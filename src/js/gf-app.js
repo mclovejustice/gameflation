@@ -349,6 +349,7 @@ function openConsoleModal(c) {
     <div class="console-modal-art">
       <img decoding="async" loading="lazy" src="${GF.esc(c.img)}" alt="${GF.esc(c.name)}" onerror="this.remove()">
     </div>
+    ${c.imgCredit ? `<p class="img-credit">Photo: <a href="${GF.esc(c.imgCredit.source)}" target="_blank" rel="noopener">${GF.esc(c.imgCredit.author)}</a>, ${GF.esc(c.imgCredit.licence)}, via Wikimedia Commons</p>` : ''}
     <div class="modal-info" style="margin-bottom:14px">
       <h2>${GF.esc(c.name)}</h2>
       <div class="info-row"><span class="info-label">MAKER</span><span class="info-val">${GF.esc(c.maker)}</span></div>

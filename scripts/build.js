@@ -301,6 +301,10 @@ ${gameTable(list)}
   return shell({ title: `${p.name} game prices then and now (${list.length} games) | Gameflation`, description: `Launch prices of ${list.length} ${p.fullName} games in dollars, pounds and yen, adjusted for inflation with official price indices.`, canonical: url, body, jsonld: ld });
 }
 // Franchise hubs
+function frArt(f, lazy) {
+  const ok = f.art && artOk(f.art);
+  return `<span class="fr-art" style="background:${esc(f.color || '#2A1C4A')}22"><span aria-hidden="true">${esc(f.emoji || '🎮')}</span>${ok ? `<img src="${esc(encodeURI(f.art))}" alt="${esc(f.name)} artwork" width="240" height="240" ${lazy ? 'loading="lazy" ' : ''}decoding="async" onerror="this.remove()">` : ''}</span>`;
+}
 function franchisePage(f) {
   const url = `/franchises/${f.slug}/`;
   const trail = [['Home', '/'], ['Franchises', '/franchises/'], [f.name, url]];
@@ -310,7 +314,7 @@ function franchisePage(f) {
     return `<tr><th scope="row">${name}</th><td>${e.year}</td><td>${e.usd != null ? fmt(e.usd, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td><td>${chip(e.usdStatus)}</td></tr>`;
   }).join('');
   const body = `${crumbs(trail)}
-<h1>${esc(f.emoji || '')} ${esc(f.name)} price history</h1>
+<div class="fr-hero">${frArt(f, false)}<h1>${esc(f.name)} price history</h1></div>
 <p class="gf-answer">${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} entries. US launch prices for each entry, and what they come to in ${esc(target)} money (US CPI-U).</p>
 <p class="gf-actions"><a class="share-btn" href="/?tab=franchises&amp;franchise=${encodeURIComponent(f.name)}">OPEN THE CHART</a></p>
 <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Entry</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th><th scope="col">Evidence</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -329,7 +333,7 @@ function indexPage(kind) {
       body: `${crumbs([['Home', '/'], ['Consoles', '/consoles/']])}<h1>Game libraries by console</h1><ul class="gf-links">${data.platforms.map((p) => `<li><a href="/consoles/${p.slug}/">${esc(p.fullName)}</a> (${GAMES.filter((g) => g.platform === p.key).length} games)</li>`).join('')}</ul><p class="gf-note">Console hardware prices are in the <a href="/?tab=consoles">consoles tab</a>.</p>` });
   }
   return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/',
-    body: `${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><ul class="gf-links">${data.franchises.map((f) => `<li><a href="/franchises/${f.slug}/">${esc(f.name)}</a> (${f.games.length} entries)</li>`).join('')}</ul>` });
+    body: `${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><ul class="fr-grid">${data.franchises.map((f) => `<li><a href="/franchises/${f.slug}/">${frArt(f, true)}<b>${esc(f.name)}</b><small>${esc(f.maker)} · ${f.games.length} entries</small></a></li>`).join('')}</ul>` });
 }
 function methodologyPage() {
   const counts = {};

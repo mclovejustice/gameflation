@@ -39,3 +39,6 @@
 .inflation-note a,.vt a{color:var(--sky)}
 .noscript-list{columns:2 260px;font-size:var(--font-size-small);line-height:2;color:var(--text2)}
 .noscript-list a{color:var(--accent2)}
+
+.img-credit{font-family:'Inter',sans-serif;font-size:11px;color:var(--text3);margin:-10px 0 14px;text-align:right}
+.img-credit a{color:var(--text2)}

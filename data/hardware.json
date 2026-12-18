@@ -10,13 +10,19 @@
   "origGBP": 119,
   "origJPY": null,
   "units": "30M",
-  "img": "https://www.inflationstation.net/img/Atari-2600-Wood-4Sw-Set-a8b273f55719570da9c91ea301f5782ab7229de797dd408a4d9aeec3c372dac3-300.jpg",
+  "img": "/art/consoles/c-01.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Atari_2600",
   "desc": "The console that launched the home gaming revolution. Defined what a games console was for an entire generation.",
   "priceStatus": {
    "USD": "estimated",
    "GBP": "estimated",
    "JPY": "unknown"
+  },
+  "imgRemote": "https://www.inflationstation.net/img/Atari-2600-Wood-4Sw-Set-a8b273f55719570da9c91ea301f5782ab7229de797dd408a4d9aeec3c372dac3-300.jpg",
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png"
   }
  },
  {
@@ -30,13 +36,19 @@
   "origGBP": 199,
   "origJPY": null,
   "units": "3M",
-  "img": "https://www.inflationstation.net/img/Intellivision-Console-Set-e49213f72a277a16d9c68c3e5df9be10a4cf1d6ef8f47ea5c74f36d767308c45-300.jpg",
+  "img": "/art/consoles/c-02.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Intellivision",
   "desc": "Mattel's answer to Atari. Advertised as the first 16-direction controller. Nearly $1,200 in today's money at launch.",
   "priceStatus": {
    "USD": "estimated",
    "GBP": "estimated",
    "JPY": "unknown"
+  },
+  "imgRemote": "https://www.inflationstation.net/img/Intellivision-Console-Set-e49213f72a277a16d9c68c3e5df9be10a4cf1d6ef8f47ea5c74f36d767308c45-300.jpg",
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Intellivision-Console-Set.png"
   }
  },
  {
@@ -70,13 +82,19 @@
   "origGBP": 129,
   "origJPY": null,
   "units": "6M",
-  "img": "https://www.inflationstation.net/img/ColecoVision-wController-L-1b6f0a4089007b9c52b8165e91564158d0717d7b9e7aa4107fe8b0ddadc63b09-300.jpg",
+  "img": "/art/consoles/c-04.jpg",
   "wiki": "https://en.wikipedia.org/wiki/ColecoVision",
   "desc": "Impressive arcade ports gave ColecoVision a strong start. Donkey Kong as a pack-in was a killer app.",
   "priceStatus": {
    "USD": "estimated",
    "GBP": "estimated",
    "JPY": "unknown"
+  },
+  "imgRemote": "https://www.inflationstation.net/img/ColecoVision-wController-L-1b6f0a4089007b9c52b8165e91564158d0717d7b9e7aa4107fe8b0ddadc63b09-300.jpg",
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ColecoVision-wController-L.jpg"
   }
  },
  {
@@ -90,13 +108,19 @@
   "origGBP": 99,
   "origJPY": 14800,
   "units": "61.9M",
-  "img": "https://www.inflationstation.net/img/NES-Console-Set-d77dc9042e3f9e32c081a3114566fb467b6809b3cd79b202e1df4cc40d7693f4-300.jpg",
+  "img": "/art/consoles/c-05.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
   "desc": "Nintendo saved the video game industry after the 1983 crash. Super Mario Bros, Zelda, Metroid — the NES defined gaming.",
   "priceStatus": {
    "USD": "estimated",
    "GBP": "estimated",
    "JPY": "estimated"
+  },
+  "imgRemote": "https://www.inflationstation.net/img/NES-Console-Set-d77dc9042e3f9e32c081a3114566fb467b6809b3cd79b202e1df4cc40d7693f4-300.jpg",
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.png"
   }
  },
  {
@@ -110,13 +134,19 @@
   "origGBP": 99,
   "origJPY": null,
   "units": "3.77M",
-  "img": "https://www.inflationstation.net/img/Atari-7800-Console-Set-fbf2b913f8852d81b77e591b7006f192849c9397f2136f68de6a0a3115a872eb-300.jpg",
+  "img": "/art/consoles/c-06.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Atari_7800",
   "desc": "Backwards compatible with the 2600, which was both its selling point and its curse. Couldn't compete with the NES.",
   "priceStatus": {
    "USD": "estimated",
    "GBP": "estimated",
    "JPY": "unknown"
+  },
+  "imgRemote": "https://www.inflationstation.net/img/Atari-7800-Console-Set-fbf2b913f8852d81b77e591b7006f192849c9397f2136f68de6a0a3115a872eb-300.jpg",
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Atari-7800-Console-Set.jpg"
   }
  },
  {
