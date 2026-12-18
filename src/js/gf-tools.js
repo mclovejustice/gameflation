@@ -104,7 +104,7 @@
       function row(name, fn) { return '<tr><th scope="row">' + name + '</th>' + cell(fa, fn) + cell(fb, fn) + '</tr>'; }
       var rows = row('Launch year', function (f) { return f.year || '—'; }) +
         row('Launch price', function (f) { return f.status === 'not-released' ? 'Not released' : f.amount === null ? 'Unknown' : fmt(f.amount, c); }) +
-        row('Evidence', function (f) { return chip(f.status); }) +
+        ((fa.status !== 'estimated' || fb.status !== 'estimated') ? row('Source', function (f) { return f.status === 'estimated' ? '—' : chip(f.status); }) : '') +
         row('In today’s money', function (f) { return f.adjusted ? '<b>' + fmt(f.adjusted.value, c) + '</b>' : '—'; }) +
         row('Hours of work then', function (f) { return f.amount === null ? '—' : hrs(f.hours); }) +
         (p ? row('Hours at your pay (' + s + p.toFixed(2) + ')', function (f) { return f.adjusted ? (f.adjusted.exact / p).toFixed(1) + 'h' : '—'; }) : '');
@@ -202,7 +202,7 @@
       var body = (pixel ? '24px "VT323"' : '15px "Space Mono"') + ', monospace', head = (pixel ? '15px "Press Start 2P"' : 'bold 20px "Space Mono"') + ', monospace';
       var rows = r.lines.map(function (l) { return [label(l.item).toUpperCase() + ' ' + l.year, l.mode === 'bundled' ? 'IN THE BOX' : l.amount === null ? 'NO PRICE' : fmt(l.amount, c) + (l.mode === 'gift' ? ' GIFT' : '')]; });
       var counts = {}; r.lines.forEach(function (l) { if (l.counted && l.amount !== null) counts[l.status] = (counts[l.status] || 0) + 1; });
-      var ev = Object.keys(counts).map(function (k) { return counts[k] + ' ' + (k === 'memory' ? 'from memory' : GF.STATUS[k].label.toLowerCase()); }).join(' · ');
+      var ev = Object.keys(counts).filter(function (k) { return k !== 'estimated'; }).map(function (k) { return counts[k] + ' ' + (k === 'memory' ? 'from memory' : GF.STATUS[k].label.toLowerCase()); }).join(' · ') || 'launch prices';
       var H = pad * 2 + lh * (rows.length + 11 + (r.all.gaps.length ? 1 : 0)) + 24;
       var cv = document.createElement('canvas'); cv.width = W; cv.height = H;
       var x = cv.getContext('2d'), y = pad + 10;

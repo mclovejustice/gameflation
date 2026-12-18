@@ -92,7 +92,7 @@ const scReceipt = `<div class="sc-receipt-wrap"><div class="sc-sticker" aria-hid
   + `<a class="sc-receipt" href="/consoles/playstation/"><p class="c b">GAMEFLATION STORES</p><p class="c">receipt • ${scPs.year} • US</p>`
   + `<p class="r"><span>PLAYSTATION</span><span>${fmt(scPs.origUSD, 'USD')}</span></p><hr>`
   + `<p class="r b"><span>TODAY</span><span>≈ ${fmt(scPsAdj.value, 'USD')}</span></p>`
-  + `<p class="s">US CPI-U • launch price ${esc(GF.STATUS[(scPs.priceStatus || {}).USD || 'estimated'].label.toLowerCase())}</p></a></div>`;
+  + `<p class="s">US CPI-U • adjusted to ${esc(short(target))}</p></a></div>`;
 const fill = (html) => html
   .replace(/\{\{CONSOLE_GRID\}\}/g, scGrid)
   .replace(/\{\{RECEIPT\}\}/g, scReceipt)
@@ -223,7 +223,7 @@ function gamePage(g) {
     return `<tr><th scope="row">${GF.FLAG[r.currency]} ${esc(r.regionName)}</th><td>${when}</td><td>${price}</td><td>${chip(r.status)}</td><td>${today}</td><td>${hrs}</td></tr>`;
   }).join('');
   const answer = h
-    ? `<p class="gf-answer"><b>${esc(g.title)}</b> launched ${h.release.regionName === 'North America' ? 'in North America' : 'in ' + esc(h.release.regionName)} in ${h.year} at <b>${fmt(h.amount, h.cur)}</b> (${GF.STATUS[h.status].label.toLowerCase()}).` +
+    ? `<p class="gf-answer"><b>${esc(g.title)}</b> launched ${h.release.regionName === 'North America' ? 'in North America' : 'in ' + esc(h.release.regionName)} in ${h.year} at <b>${fmt(h.amount, h.cur)}</b>${h.status === 'estimated' ? '' : ` (${GF.STATUS[h.status].label.toLowerCase()})`}.` +
       (h.adjusted ? ` That is about <b>${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` : '') +
       (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.') + `</p>`
     : `<p class="gf-answer">We do not have launch-price evidence for <b>${esc(g.title)}</b> yet.</p>`;
@@ -238,7 +238,7 @@ function gamePage(g) {
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
-    ? `${g.title} (${p.name}, ${h.year}) launched at ${fmt(h.amount, h.cur)}${h.status === 'estimated' ? ' (estimated)' : ''}${h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : ''}. Launch prices by region, inflation-adjusted values and hours of work to buy it.`
+    ? `${g.title} (${p.name}, ${h.year}) launched at ${fmt(h.amount, h.cur)}${h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : ''}. Launch prices by region, inflation-adjusted values and hours of work to buy it.`
     : `${g.title} (${p.name}, ${g.year}): release details on Gameflation. Launch price evidence still needed.`;
   const titleTag = h && h.adjusted ? `${g.title} (${p.name}, ${h.year}) price: ${fmt(h.amount, h.cur)} then, ${fmt(h.adjusted.value, h.cur)} today | Gameflation` : `${g.title} (${p.name}, ${g.year}) launch price | Gameflation`;
   const body = `${crumbs(trail)}
@@ -253,8 +253,8 @@ function gamePage(g) {
     </div>
   </div>
   <h2>Launch prices by territory</h2>
-  <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Evidence</th><th scope="col">In ${esc(target)} money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. ${GF.STATUS.estimated.label}: ${esc(GF.STATUS.estimated.help)}</p>
+  <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In ${esc(target)} money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
   <h2>How it is calculated</h2>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
   <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
@@ -274,14 +274,15 @@ function gamePage(g) {
 }
 
 // Console hubs
-function priceCellsFor(g) {
+function priceCellsFor(g, ev) {
   const h = headline(g);
-  if (!h) return `<td>—</td><td>—</td><td>${chip('unknown')}</td>`;
-  return `<td>${fmt(h.amount, h.cur)}</td><td>${h.adjusted ? fmt(h.adjusted.value, h.cur) : '—'}</td><td>${chip(h.status)}</td>`;
+  if (!h) return `<td>—</td><td>—</td>${ev ? `<td>${chip('unknown')}</td>` : ''}`;
+  return `<td>${fmt(h.amount, h.cur)}</td><td>${h.adjusted ? fmt(h.adjusted.value, h.cur) : '—'}</td>${ev ? `<td>${chip(h.status)}</td>` : ''}`;
 }
 function gameTable(list) {
-  return `<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Game</th><th scope="col">Year</th><th scope="col">Launch price</th><th scope="col">Today</th><th scope="col">Evidence</th></tr></thead><tbody>${list.map((g) =>
-    `<tr><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g)}</tr>`).join('')}</tbody></table></div>`;
+  const ev = list.some((g) => { const h = headline(g); return !h || h.status !== 'estimated'; });
+  return `<div class="gf-table-wrap"><table class="gf-table${ev ? '' : ' tl-fit'}"><thead><tr><th scope="col">Game</th><th scope="col">Year</th><th scope="col">Launch price</th><th scope="col">Today</th>${ev ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${list.map((g) =>
+    `<tr><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
 }
 function consolePage(p) {
   const list = GAMES.filter((g) => g.platform === p.key).sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
@@ -296,7 +297,7 @@ function consolePage(p) {
 <p class="gf-answer">${list.length} ${esc(p.name)} games from ${Math.min(...years)} to ${Math.max(...years)}. The average US launch price in the catalogue is <b>${fmt(Math.round(avgNom * 100) / 100, 'USD')}</b>, about <b>${fmt(Math.round(avgAdj), 'USD')}</b> in ${esc(target)} money.</p>
 <p class="gf-actions"><a class="share-btn" href="/?tab=byConsole&amp;console=${p.key}">BROWSE WITH FILTERS</a></p>
 ${gameTable(list)}
-<p class="gf-note">Most launch prices are still labelled estimated. <a href="/about/methodology/">How the figures are worked out</a>.</p>`;
+<p class="gf-note">Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>`;
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `${p.fullName} game prices`, url: SITE + url }] };
   return shell({ title: `${p.name} game prices then and now (${list.length} games) | Gameflation`, description: `Launch prices of ${list.length} ${p.fullName} games in dollars, pounds and yen, adjusted for inflation with official price indices.`, canonical: url, body, jsonld: ld });
 }
@@ -308,16 +309,17 @@ function frArt(f, lazy) {
 function franchisePage(f) {
   const url = `/franchises/${f.slug}/`;
   const trail = [['Home', '/'], ['Franchises', '/franchises/'], [f.name, url]];
+  const frEv = f.games.some((e) => e.usdStatus !== 'estimated');
   const rows = f.games.map((e) => {
     const a = e.usd != null ? GF.adjust(e.usd, 'USD', e.year) : null;
     const name = e.ref ? `<a href="/games/${e.ref}/">${esc(e.title)}</a>` : esc(e.title);
-    return `<tr><th scope="row">${name}</th><td>${e.year}</td><td>${e.usd != null ? fmt(e.usd, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td><td>${chip(e.usdStatus)}</td></tr>`;
+    return `<tr><th scope="row">${name}</th><td>${e.year}</td><td>${e.usd != null ? fmt(e.usd, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td>${frEv ? `<td>${chip(e.usdStatus)}</td>` : ''}</tr>`;
   }).join('');
   const body = `${crumbs(trail)}
 <div class="fr-hero">${frArt(f, false)}<h1>${esc(f.name)} price history</h1></div>
 <p class="gf-answer">${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} entries. US launch prices for each entry, and what they come to in ${esc(target)} money (US CPI-U).</p>
 <p class="gf-actions"><a class="share-btn" href="/?tab=franchises&amp;franchise=${encodeURIComponent(f.name)}">OPEN THE CHART</a></p>
-<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Entry</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th><th scope="col">Evidence</th></tr></thead><tbody>${rows}</tbody></table></div>
+<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Entry</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th>${frEv ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${rows}</tbody></table></div>
 <p class="gf-note">Entries from ${new Date().getFullYear()} show no adjusted figure until a full year of index data exists. Linked titles have their own page.</p>`;
   return shell({ title: `${f.name} game prices adjusted for inflation | Gameflation`, description: `${f.name} launch prices from ${f.years}, entry by entry, adjusted for inflation with US CPI-U.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
@@ -375,9 +377,9 @@ const HUB = Object.fromEntries(SC_CONSOLES.map(([id, slug]) => [id, slug]));
 const hwName = (h) => (HUB[h.id] ? `<a href="/consoles/${HUB[h.id]}/">${esc(h.name)}</a>` : esc(h.name));
 const hwStatus = (h, c) => (h['orig' + c] == null ? 'unknown' : (h.priceStatus || {})[c] || 'estimated');
 function hwTable(list) {
-  return `<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Console</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th><th scope="col">Evidence</th></tr></thead><tbody>${list.map((h) => {
+  return `<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Console</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th></tr></thead><tbody>${list.map((h) => {
     const a = h.origUSD != null ? GF.adjust(h.origUSD, 'USD', h.year) : null;
-    return `<tr><th scope="row">${hwName(h)}</th><td>${h.year}</td><td>${h.origUSD != null ? fmt(h.origUSD, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td><td>${chip(hwStatus(h, 'USD'))}</td></tr>`;
+    return `<tr><th scope="row">${hwName(h)}</th><td>${h.year}</td><td>${h.origUSD != null ? fmt(h.origUSD, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td></tr>`;
   }).join('')}</tbody></table></div>`;
 }
 const yearLinks = () => `<ul class="gf-years">${YEARS.map((y) => `<li><a href="/years/${y}/">${y}<small>${GAMES.filter((g) => g.year === y).length}</small></a></li>`).join('')}</ul>`;
@@ -395,7 +397,7 @@ function yearPage(y) {
 ${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwTable(hw)}` : ''}
 <h2>Games released in ${y}</h2>
 ${gameTable(list)}
-<p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Most launch prices are still labelled estimated. <a href="/about/methodology/">How the figures are worked out</a>.</p>
+<p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
 <p class="gf-pager">${prev ? `<a class="share-btn" href="/years/${prev}/">← ${prev}</a>` : '<span></span>'}<a class="share-btn" href="/years/">ALL YEARS</a>${next ? `<a class="share-btn" href="/years/${next}/">${next} →</a>` : '<span></span>'}</p>`;
   return shell({ title: `Video game prices in ${y}: what games cost then and now | Gameflation`, description: `What ${list.length} games released in ${y} cost at launch${usd.length ? `, on average ${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')} in the US,` : ''} and what that comes to in today's money. NES to PlayStation, adjusted with official price indices.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `Video game prices in ${y}`, url: SITE + url }] } });
@@ -454,14 +456,13 @@ function pairPage(p) {
 <div class="gf-table-wrap"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">United States</th><th scope="col">${hwName(p.a)}</th><th scope="col">${hwName(p.b)}</th></tr></thead><tbody>
 ${row('Launch year', (h) => h.year)}
 ${row('US launch price', (h) => fmt(h.origUSD, 'USD'))}
-${row('Evidence', (h) => chip(hwStatus(h, 'USD')))}
 ${row(`In ${esc(target)} money`, (h) => `<b>${fmt(f(h, 'USD').adj.value, 'USD')}</b>`)}
 ${row('Hours of work at the US wage of the time', (h) => { const x = f(h, 'USD').hrs; return x ? `${x.hours.toFixed(1)}h` : 'unavailable'; })}
 ${row('UK launch price → today', money('GBP'))}
 ${row('Japan launch price → today', money('JPY'))}
 ${[p.a, p.b].every((h) => /\d/.test(String(h.units || ''))) ? row('Reported lifetime sales', (h) => esc(h.units)) : ''}
 </tbody></table></div>
-<p class="gf-note">Both sides use the same market, the same kind of price (console launch price) and the same target month. Launch bundles differed from console to console and are not adjusted for. Hours of work show “unavailable” where no official wage figure is loaded for that year. Console launch prices are labelled estimated until checked against evidence. <a href="/about/methodology/">Methodology</a>.</p>
+<p class="gf-note">Both sides use the same market, the same kind of price (console launch price) and the same target month. Launch bundles differed from console to console and are not adjusted for. Hours of work show “unavailable” where no official wage figure is loaded for that year. Console launch prices are the typical US launch price. <a href="/about/methodology/">Methodology</a>.</p>
 <p class="gf-actions"><a class="share-btn" href="/compare/?a=${p.a.id}&amp;b=${p.b.id}&amp;m=USD">COMPARE IN ANOTHER COUNTRY OR AT YOUR OWN PAY</a></p>
 <h2>More match-ups</h2><ul class="gf-links">${PAIRS.filter((x) => x !== p).map((x) => `<li><a href="/compare/${x.slug}/">${esc(x.na)} vs ${esc(x.nb)}</a></li>`).join('')}</ul>`;
   return shell({ title: `${p.na} vs ${p.nb} launch price, adjusted for inflation | Gameflation`, description: `${p.a.name} (${p.a.year}, ${fmt(A.amt, 'USD')}) against ${p.b.name} (${p.b.year}, ${fmt(B.amt, 'USD')}): what each console's US launch price comes to in today's money, and the hours of work it took.`, canonical: url, body,

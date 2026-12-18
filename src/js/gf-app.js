@@ -150,7 +150,7 @@ function gfCalcDetails(game) {
   const notes = (game.releases || []).filter(r => r.status !== 'estimated' || r.evidence).map(r =>
     `<li><b>${r.currency}:</b> ${GF.esc(r.note || '')}${r.evidence ? ` <a href="${GF.esc(r.evidence)}" target="_blank" rel="noopener">Source</a>` : ''}</li>`).join('');
   return `<details class="calc-details"><summary>HOW THIS IS CALCULATED</summary><ul>${rows || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}</ul>
-    <p>Only the year is known for most launches, so the launch year's annual average index is used. Prices labelled ESTIMATED are typical launch prices carried over from the original dataset and still need evidence.</p>${notes ? `<ul>${notes}</ul>` : ''}
+    <p>Only the year is known for most launches, so the launch year's annual average index is used. Launch prices are the typical price for the platform and year unless a source is shown.</p>${notes ? `<ul>${notes}</ul>` : ''}
     <p><a href="/about/methodology/">Methodology and sources</a></p></details>`;
 }
 function openCatalogueModal(game) {
@@ -196,7 +196,7 @@ function gfShareText(game) {
   const h = gfHeadline(game);
   if (!h) return `${game.title} (${p.name}, ${game.year}) on Gameflation 🎮`;
   const adj = h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : '';
-  const label = h.status === 'estimated' ? ' (estimated launch price)' : '';
+  const label = '';
   return `${game.title} (${p.name}, ${h.year}) launched at ${fmt(h.amount, h.cur)}${label}${adj}! 🎮`;
 }
 function gfShare(title, text, url) {
@@ -363,7 +363,7 @@ function openConsoleModal(c) {
       <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>
       <div class="price-grid">${col('USD', c.origUSD)}${col('GBP', c.origGBP)}${col('JPY', c.origJPY)}</div>
     </div>
-    <div class="inflation-note">📊 Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. Launch prices are carried over from the original dataset and labelled ESTIMATED until checked. <a href="/about/methodology/">Methodology</a></div>`;
+    <div class="inflation-note">📊 Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">Methodology</a></div>`;
 }
 
 // ── Charts: every figure computed from the catalogue and the index snapshots ──
@@ -372,6 +372,7 @@ function gfUsdRows() {
   return GF_GAMES.map(g => { const f = GF.priceFacts(g, 'USD'); return f.amount != null ? { g, usd: f.amount, year: f.year, adj: f.adjusted ? f.adjusted.exact : null, hrs: f.hours ? f.hours.hours : null } : null; }).filter(Boolean);
 }
 function initFunCharts() {
+  if (typeof Chart === 'undefined') return; // chart library not loaded (offline or blocked): the tab shows its fallback note
   const gridColor = 'rgba(136,135,128,0.15)';
   const textColor = '#888780';
   const rows = gfUsdRows();
