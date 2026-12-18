@@ -168,7 +168,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
 </head>
 <body class="mode-pixel gf-page"><script>try{if(localStorage.getItem('gfMode')==='smooth')document.body.className='mode-smooth gf-page'}catch(e){}</script>
-<div class="sc-strip">THE REAL COST OF GAMING • NES TO PLAYSTATION • NOW WITH SOURCES</div>
+<div class="sc-strip">THE REAL COST OF GAMING • NES TO PLAYSTATION</div>
 <header class="gf-head"><a class="gf-logo" href="/">GAME<span>FLATION</span></a>
 <div class="gf-mode" role="group" aria-label="Text style"><button type="button" class="gf-mode-btn" data-mode="pixel" aria-pressed="true" onclick="gfSetMode('pixel')">8-BIT</button><button type="button" class="gf-mode-btn" data-mode="smooth" aria-pressed="false" onclick="gfSetMode('smooth')">NORMAL</button></div></header>
 ${NAV}
