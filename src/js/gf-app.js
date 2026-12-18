@@ -176,7 +176,7 @@ function openCatalogueModal(game) {
         ${game.publisher ? `<div class="info-row"><span class="info-label">PUBLISHER</span><span class="info-val">${GF.esc(game.publisher)}</span></div>` : ''}
         ${game.sales ? `<div class="info-row"><span class="info-label">SALES</span><span class="info-val">${GF.esc(game.sales)}</span></div>` : ''}
         <div class="info-row"><span class="info-label">RATING</span><span class="info-val" style="color:var(--accent)">${stars}</span></div>
-        <div class="info-row modal-actions"><button class="share-btn" onclick="shareGameById('${game.id}')">📤 SHARE THIS GAME</button><a class="share-btn" href="/games/${game.id}/">FULL PAGE ↗</a></div>
+        <div class="info-row modal-actions"><button class="share-btn" onclick="shareGameById('${game.id}')">📤 SHARE THIS GAME</button><a class="share-btn" href="/games/${game.id}/">OPEN FULL PAGE</a></div>
         <div class="hours-block">
           <div class="hours-block-title">⏱ HOURS WORKED TO BUY AT LAUNCH</div>
           <div class="hours-cols">${gfHoursCol(game, 'USD')}${gfHoursCol(game, 'GBP')}</div>
@@ -184,6 +184,7 @@ function openCatalogueModal(game) {
       </div>
     </div>
     ${game.desc ? `<p class="modal-desc">${GF.esc(game.desc)}</p>` : ''}
+    ${game.story ? `<p class="modal-story">${GF.esc(game.story)}</p>` : ''}
     <div class="price-breakdown">
       <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>
       <div class="price-grid">${gfPriceCol(game, 'USD')}${gfPriceCol(game, 'GBP')}${gfPriceCol(game, 'JPY')}</div>

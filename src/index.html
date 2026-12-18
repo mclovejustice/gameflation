@@ -850,6 +850,11 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 .mode-smooth .sc-card .stk{font-family:'Anton',sans-serif;font-size:22px}
 .mode-smooth .sc-card .now{font-family:'Inter',sans-serif;font-weight:700;font-size:16px}
 .tabs{border-top:4px solid #4B3577}
+.franchise-top{cursor:pointer;position:relative;padding-right:44px}
+.franchise-top:focus-visible{outline:3px solid #F7C948;outline-offset:-3px}
+.fr-chev{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:2px solid #4B3577;color:#FF8A3D;font-family:'Inter',sans-serif;font-size:20px;font-weight:700;line-height:1}
+.fr-open{flex:1 1 100%;display:flex;align-items:center;justify-content:center;min-height:44px;background:#FF8A3D;color:#1C1233;text-decoration:none;font-family:var(--font-main);font-size:var(--font-size-base);letter-spacing:1px;font-weight:700}
+.franchise-grid{align-items:start}
 @media(max-width:640px){.sc-sticker{right:2px}}
 .tab-content,#controls{scroll-margin-top:8px}
 .sc-tools{padding-top:0}
@@ -1809,6 +1814,11 @@ function renderFranchises(){
   renderFranchiseCards(FRANCHISES);
 }
 
+function gfFrToggle(top){
+  var more=top.parentNode.querySelector('.fr-more'),open=more.hidden;
+  more.hidden=!open;top.setAttribute('aria-expanded',open?'true':'false');
+  top.querySelector('.fr-chev').textContent=open?'−':'+';
+}
 function renderFranchiseCards(list){
   const grid=document.getElementById('franchiseGrid');
   if(!grid) return;
@@ -1826,8 +1836,6 @@ function renderFranchiseCards(list){
 
     const card=document.createElement('div');
     card.className='franchise-card';
-    card.style.cursor='pointer';
-    card.onclick=()=>openFranchiseModal(fr);
 
     const gamesHtml=fr.games.map(g=>`<span class="franchise-game-chip">${g.t} (${g.y})</span>`).join('');
     const factsHtml=fr.facts.map(f=>`
@@ -1836,7 +1844,7 @@ function renderFranchiseCards(list){
       </div>`).join('');
 
     card.innerHTML=`
-      <div class="franchise-top">
+      <div class="franchise-top" role="button" tabindex="0" aria-expanded="false" onclick="gfFrToggle(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();gfFrToggle(this)}">
         <div class="franchise-art" style="background:${fr.color}22">
           <img decoding="async" loading="lazy" src="${fr.art}" alt="${fr.name}" onerror="this.style.display='none'">
           <div class="franchise-art-placeholder" id="fp-${fr.name.replace(/[^a-zA-Z0-9]/g,'')}">${fr.emoji}</div>
@@ -1852,7 +1860,9 @@ function renderFranchiseCards(list){
             <span class="franchise-pill" style="color:var(--green)">${fr.totalSales}</span>
           </div>
         </div>
+        <span class="fr-chev" aria-hidden="true">+</span>
       </div>
+      <div class="fr-more" hidden>
       <div class="franchise-body">
         <div class="franchise-prices">
           <div class="franchise-price-row">
@@ -1892,9 +1902,11 @@ function renderFranchiseCards(list){
           <div class="franchise-stat-lbl">ENTRIES</div>
         </div>
       </div>
-      <div style="padding:8px 12px;border-top:1px solid var(--border2);background:var(--card2);display:flex;gap:8px">
-        <button onclick="event.stopPropagation();openFranchiseModal(FRANCHISES.find(f=>f.name===${JSON.stringify(fr.name)}))" style="flex:1;background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:6px;padding:7px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">▶ FULL BREAKDOWN</button>
-        <button onclick="event.stopPropagation();shareFranchiseCard(${JSON.stringify(fr.name)},${avgNom},${avgAdj},${JSON.stringify(fr.totalSales)})" style="background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:6px;padding:7px 10px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">📤</button>
+      <div style="padding:8px 12px;border-top:1px solid var(--border2);background:var(--card2);display:flex;gap:8px;flex-wrap:wrap">
+        <a class="fr-open" href="/franchises/${fr.slug}/">OPEN FULL PAGE</a>
+        <button onclick="event.stopPropagation();openFranchiseModal(FRANCHISES[${FRANCHISES.indexOf(fr)}])" style="flex:1;background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:6px;padding:7px 12px;min-height:44px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">📈 PRICE CHART</button>
+        <button onclick="event.stopPropagation();shareFranchiseCard(FRANCHISES[${FRANCHISES.indexOf(fr)}].name,${avgNom},${avgAdj},FRANCHISES[${FRANCHISES.indexOf(fr)}].totalSales)" style="background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:6px;padding:7px 12px;min-height:44px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">📤</button>
+      </div>
       </div>`;
 
     const img=card.querySelector('img');

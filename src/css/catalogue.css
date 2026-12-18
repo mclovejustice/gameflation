@@ -42,3 +42,6 @@
 
 .img-credit{font-family:'Inter',sans-serif;font-size:11px;color:var(--text3);margin:-10px 0 14px;text-align:right}
 .img-credit a{color:var(--text2)}
+
+.modal-story{font-family:'Inter',sans-serif;font-size:14px;line-height:1.6;color:var(--text2);margin:10px 0 0}
+.fr-facts b{color:var(--accent)}

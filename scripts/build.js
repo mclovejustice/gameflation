@@ -21,6 +21,13 @@ if (problems.errors.length) {
   process.exit(1);
 }
 problems.warnings.forEach((w) => console.warn('warning: ' + w));
+// Longer write-ups for the best-known games (data/editorial.json), attached as game.story.
+const EDITORIAL = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/editorial.json'), 'utf8')).games;
+for (const [id, text] of Object.entries(EDITORIAL)) {
+  const g = data.catalogue.games.find((x) => x.id === id);
+  if (!g) { console.error('BUILD FAILED — editorial.json: unknown game id ' + id); process.exit(1); }
+  g.story = text;
+}
 GF.setData(browserData(data));
 
 const esc = GF.esc;
@@ -249,7 +256,7 @@ function gamePage(g) {
       <h1>${esc(g.title)}</h1>
       <p class="gf-sub">${esc(p.fullName)} · ${g.year}${g.publisher ? ' · ' + esc(g.publisher) : ''}${g.genre ? ' · ' + esc(g.genre) : ''}</p>
       ${answer}
-      <p class="gf-actions"><button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">📤 SHARE</button> <a class="share-btn" href="/?game=${g.id}">OPEN IN THE MUSEUM</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
+      <p class="gf-actions"><button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">📤 SHARE</button> <a class="share-btn" href="/consoles/${p.slug}/">ALL ${esc(p.name.toUpperCase())} GAMES</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
     </div>
   </div>
   <h2>Launch prices by territory</h2>
@@ -260,7 +267,7 @@ function gamePage(g) {
   <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
   </div></details>
   ${evidence ? `<h2>Evidence notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
-  ${g.desc ? `<h2>About the game</h2><p>${esc(g.desc)}</p>` : ''}
+  ${g.desc || g.story ? `<h2>About the game</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}` : ''}
   ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}
   <h2>Explore more</h2>
   <ul class="gf-list">
@@ -320,6 +327,10 @@ function franchisePage(f) {
   const url = `/franchises/${f.slug}/`;
   const trail = [['Home', '/'], ['Franchises', '/franchises/'], [f.name, url]];
   const frEv = f.games.some((e) => e.usdStatus !== 'estimated');
+  // Facts can carry {{adj:CUR:amount:year}} tokens: fill them with the site's own calculation.
+  const fillAdj = (t) => t.replace(/\{\{adj:([A-Z]{3}):([0-9.]+):(\d{4})\}\}/g, (m, c, a, y) => { const r = GF.adjust(Number(a), c, Number(y)); return r ? fmt(r.value, c) : 'no figure'; });
+  const facts = (f.facts || []).map((x) => `<li>${fillAdj(x.text)}</li>`).join('');
+  const pills = [f.genres, f.entries ? f.entries + ' entries' : '', f.totalSales && f.totalSales !== 'null' ? f.totalSales + ' sold (reported)' : ''].filter(Boolean).map(esc).join(' · ');
   const rows = f.games.map((e) => {
     const a = e.usd != null ? GF.adjust(e.usd, 'USD', e.year) : null;
     const name = e.ref ? `<a href="/games/${e.ref}/">${esc(e.title)}</a>` : esc(e.title);
@@ -327,8 +338,11 @@ function franchisePage(f) {
   }).join('');
   const body = `${crumbs(trail)}
 <div class="fr-hero">${frArt(f, false)}<h1>${esc(f.name)} price history</h1></div>
+<p class="gf-sub">${pills}</p>
 <p class="gf-answer">${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} entries. US launch prices for each entry, and what they come to in ${esc(target)} money (US CPI-U).</p>
 <p class="gf-actions"><a class="share-btn" href="/?tab=franchises&amp;franchise=${encodeURIComponent(f.name)}">OPEN THE CHART</a></p>
+${facts ? `<h2>Worth knowing</h2><ul class="gf-list fr-facts">${facts}</ul>` : ''}
+<h2>Every entry and its launch price</h2>
 <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Entry</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th>${frEv ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${rows}</tbody></table></div>
 <p class="gf-note">Entries from ${new Date().getFullYear()} show no adjusted figure until a full year of index data exists. Linked titles have their own page.</p>`;
   return shell({ title: `${f.name} game prices adjusted for inflation | Gameflation`, description: `${f.name} launch prices from ${f.years}, entry by entry, adjusted for inflation with US CPI-U.`, canonical: url, body,
