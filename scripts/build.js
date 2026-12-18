@@ -260,7 +260,7 @@ function gamePage(g) {
     </div>
   </div>
   <h2>Launch prices by territory</h2>
-  <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In ${esc(target)} money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
   <details class="gf-details"><summary>How it is calculated</summary><div>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>

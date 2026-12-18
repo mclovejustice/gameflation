@@ -3917,8 +3917,8 @@
    "genre": "RPG",
    "publisher": "Square",
    "rating": 5,
-   "sales": null,
-   "desc": "The greatest JRPG ever made. Time travel, 13 endings.",
+   "sales": "2.5M",
+   "desc": "The greatest JRPG ever made. Time travel and a dozen endings.",
    "facts": [
     {
      "icon": "⚗️",
@@ -3926,7 +3926,7 @@
     },
     {
      "icon": "💰",
-     "text": "At $69.99 in 1995 — equivalent to $146 today — Chrono Trigger was one of the most expensive SNES games ever. The massive 32-megabit cartridge with multiple endings justified every cent."
+     "text": "Chrono Trigger shipped on a 32-megabit cartridge, large for the SNES, with twelve endings in the original release. It was one of the more expensive SNES games of 1995."
     }
    ],
    "art": "/art/snes/Chrono Trigger.png",
@@ -20394,7 +20394,7 @@
    "id": "chrono-cross-ps1",
    "title": "Chrono Cross",
    "platform": "ps1",
-   "year": 2000,
+   "year": 1999,
    "aliases": [],
    "legacyIds": [
     "ps1-063"
@@ -20411,8 +20411,8 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "2000",
-     "dateSource": "original-dataset",
+     "date": "2000-08-15",
+     "dateSource": "https://en.wikipedia.org/wiki/Chrono_Cross",
      "amount": 49.99,
      "status": "estimated",
      "priceType": "launch price (assumed recommended retail)",
@@ -20423,20 +20423,20 @@
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "2000",
+     "date": null,
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
+     "amount": null,
+     "status": "not-released",
      "priceType": "launch price (assumed recommended retail)",
      "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "note": "Chrono Cross was never released in Europe on the PlayStation. The £39.99 previously shown has been removed."
     },
     {
      "region": "JP",
      "regionName": "Japan",
      "currency": "JPY",
-     "date": "2000",
-     "dateSource": "original-dataset",
+     "date": "1999-11-18",
+     "dateSource": "https://en.wikipedia.org/wiki/Chrono_Cross",
      "amount": 6800,
      "status": "estimated",
      "priceType": "launch price (assumed recommended retail)",
