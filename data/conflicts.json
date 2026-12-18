@@ -1,0 +1,214 @@
+{
+ "_about": "Log of conflicts found while merging the legacy arrays. Values were not silently chosen: see each entry.",
+ "generated": "2026-12-18",
+ "conflicts": [
+  {
+   "type": "corrected",
+   "id": "the-legend-of-zelda-nes",
+   "detail": "The homepage list used 1986 (Japanese Disk System launch) while the NES library used 1987 (North American NES launch). Now stored per territory: JP 1986 (Disk System), US 1987, UK 1987."
+  },
+  {
+   "type": "corrected",
+   "id": "chrono-trigger-snes",
+   "detail": "Old data showed a UK launch price of £54.99 for 1995 although there was no official UK/European SNES release."
+  },
+  {
+   "type": "home-vs-library",
+   "id": "the-legend-of-zelda-nes",
+   "kept": "library values (see corrections for named examples)",
+   "diffs": [
+    "year: home 1986 vs library 1987"
+   ]
+  },
+  {
+   "type": "home-vs-library",
+   "id": "mega-man-2-nes",
+   "kept": "library values (see corrections for named examples)",
+   "diffs": [
+    "year: home 1988 vs library 1989"
+   ]
+  },
+  {
+   "type": "home-vs-library",
+   "id": "super-mario-land-2-6-golden-coins-game-boy",
+   "kept": "library values (see corrections for named examples)",
+   "diffs": [
+    "title: home \"Super Mario Land 2\" vs library \"Super Mario Land 2: 6 Golden Coins\""
+   ]
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "duck-hunt-nes",
+   "title": "Duck Hunt",
+   "firstFact": "Super Mario Bros. 2 is a reskin of a Japanese game called Doki Doki Panic. Nintendo of Ame"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "excitebike-nes",
+   "title": "Excitebike",
+   "firstFact": "The Legend of Zelda was one of the first console games to include a battery save — allowin"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "kung-fu-nes",
+   "title": "Kung Fu",
+   "firstFact": "Metroid was revolutionary for having a female protagonist — kept secret until the end. Sam"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "ice-hockey-nes",
+   "title": "Ice Hockey",
+   "firstFact": "Mega Man 2 at $39.99 in 1989 is widely considered the greatest NES game ever made. Capcom "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "volleyball-nes",
+   "title": "Volleyball",
+   "firstFact": "Castlevania launched at $39.99 in 1987. Simon Belmont fighting Dracula established an enti"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "double-dribble-nes",
+   "title": "Double Dribble",
+   "firstFact": "Contra was brutal — until players discovered the Konami Code (up up down down left right l"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "rad-racer-nes",
+   "title": "Rad Racer",
+   "firstFact": "Ninja Gaiden was the first NES game to feature cinematic cutscenes with scrolling backgrou"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "killer-instinct-snes",
+   "title": "Killer Instinct",
+   "firstFact": "Super Metroid is often cited as the greatest game ever made. Its atmospheric world-buildin"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "a-link-to-the-past-snes",
+   "title": "A Link to the Past",
+   "firstFact": "Secret of Mana was designed for the SNES-CD add-on before that was cancelled. The team had"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "lemmings-snes",
+   "title": "Lemmings",
+   "firstFact": "Street Fighter II on SNES launched at $69.99 in 1992 — equivalent to $154 today. Capcom ch"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "mortal-kombat-ii-snes",
+   "title": "Mortal Kombat II",
+   "firstFact": "A Link to the Past established the top-down Zelda template that persisted for a decade. It"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "super-castlevania-iv-snes",
+   "title": "Super Castlevania IV",
+   "firstFact": "Super Mario Kart invented the kart racing genre entirely. Nintendo Mode 7 engine allowed p"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "super-ghouls-n-ghosts-snes",
+   "title": "Super Ghouls 'n Ghosts",
+   "firstFact": "Super Mario World launched with the SNES and shipped 20 million copies — the best-selling "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "aero-the-acro-bat-mega-drive",
+   "title": "Aero the Acro-Bat",
+   "firstFact": "Sonic the Hedgehog launched as the pack-in game with the Mega Drive in 1991, replacing Alt"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "disneys-aladdin-mega-drive",
+   "title": "Disney's Aladdin",
+   "firstFact": "Sonic 2 sold 6 million copies — the best-selling Genesis game ever. Its two-player split-s"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "castlevania-bloodlines-mega-drive",
+   "title": "Castlevania: Bloodlines",
+   "firstFact": "Streets of Rage 2 features a soundtrack by Yuzo Koshiro widely regarded as the greatest ga"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "eternal-champions-mega-drive",
+   "title": "Eternal Champions",
+   "firstFact": "Gunstar Heroes is widely considered the best game on the Mega Drive. Treasure debut title "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "golden-axe-iii-mega-drive",
+   "title": "Golden Axe III",
+   "firstFact": "Mortal Kombat on Genesis kept its blood by default — players entered ABACABB to unlock it "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "jurassic-park-mega-drive",
+   "title": "Jurassic Park",
+   "firstFact": "Phantasy Star IV concluded one of gaming most ambitious sci-fi RPG series. Its comic book-"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "mortal-kombat-mega-drive",
+   "title": "Mortal Kombat",
+   "firstFact": "Aladdin on Genesis was developed with direct involvement from Disney animators. Actual Dis"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "007-the-world-is-not-enough-n64",
+   "title": "007: The World Is Not Enough",
+   "firstFact": "Ocarina of Time holds the record for the highest-rated game ever reviewed on Metacritic — "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "banjo-kazooie-n64",
+   "title": "Banjo-Kazooie",
+   "firstFact": "Super Mario 64 invented 3D platformer design from scratch. Miyamoto team had no reference "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "banjo-tooie-n64",
+   "title": "Banjo-Tooie",
+   "firstFact": "Mario Kart 64 introduced four-player split-screen racing to the series. Its Battle Mode — "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "donkey-kong-64-n64",
+   "title": "Donkey Kong 64",
+   "firstFact": "Super Smash Bros. was developed in secret — Nintendo had serious doubts about whether a cr"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "f-zero-x-n64",
+   "title": "F-Zero X",
+   "firstFact": "Banjo-Kazooie was Rare answer to Mario 64, and many consider it superior. Its collectathon"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "mario-party-n64",
+   "title": "Mario Party",
+   "firstFact": "Majora Mask was developed in under two years using recycled Ocarina of Time assets. Direct"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "pokemon-red-and-blue-game-boy",
+   "title": "Pokémon Red & Blue",
+   "firstFact": "Tetris was bundled with the Game Boy at launch and is the primary reason the Game Boy won "
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "donkey-kong-land-game-boy",
+   "title": "Donkey Kong Land",
+   "firstFact": "Pokemon Gold and Silver introduced the real-time clock — tracking actual time of day and d"
+  },
+  {
+   "type": "facts-may-be-misfiled",
+   "id": "tennis-game-boy",
+   "title": "Tennis",
+   "firstFact": "Link Awakening is set on a mysterious island with no connection to Hyrule. Its story — the"
+  }
+ ]
+}

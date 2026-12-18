@@ -1,0 +1,21 @@
+{
+  "_about": "Dated snapshots of official hourly wage measures used for 'hours worked to buy'. Hours = local launch price / hourly wage for the same country and year. A year with no value is shown as unavailable; no fallback year is substituted.",
+  "USD": {
+    "country": "United States",
+    "measure": "Average hourly earnings of production and nonsupervisory employees, total private, annual average (current dollars)",
+    "publisher": "U.S. Bureau of Labor Statistics, Current Employment Statistics (series CEU0500000008)",
+    "source": "https://www.bls.gov/ces/data/employment-and-earnings/2012/tableb2_201202.pdf (Employment and Earnings, Table B-2, annual averages 1966-2011)",
+    "retrieved": "2026-12-18",
+    "note": "Later years not yet loaded; they show as unavailable. 2011 was the latest annual figure in that edition.",
+    "hourly": {"1966":2.73,"1967":2.85,"1968":3.02,"1969":3.22,"1970":3.40,"1971":3.63,"1972":3.90,"1973":4.14,"1974":4.43,"1975":4.73,"1976":5.06,"1977":5.44,"1978":5.88,"1979":6.34,"1980":6.85,"1981":7.44,"1982":7.87,"1983":8.20,"1984":8.49,"1985":8.74,"1986":8.93,"1987":9.14,"1988":9.44,"1989":9.80,"1990":10.20,"1991":10.52,"1992":10.77,"1993":11.05,"1994":11.34,"1995":11.65,"1996":12.04,"1997":12.51,"1998":13.01,"1999":13.49,"2000":14.02,"2001":14.54,"2002":14.97,"2003":15.37,"2004":15.69,"2005":16.13,"2006":16.76,"2007":17.43,"2008":18.08,"2009":18.63,"2010":19.07,"2011":19.47}
+  },
+  "GBP": {
+    "country": "United Kingdom",
+    "measure": "Median gross hourly earnings excluding overtime, full-time employees, UK, April (Annual Survey of Hours and Earnings)",
+    "publisher": "Office for National Statistics",
+    "source": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2013-12-12 (section 7, earnings trends)",
+    "retrieved": "2026-12-18",
+    "note": "ASHE begins in 1997, so UK hours worked are unavailable for earlier years. Where ONS gives two figures for a break year (2004, 2006, 2011) the later-methodology figure is used. 2013 was provisional in this bulletin and is not used.",
+    "hourly": {"1997":7.83,"1998":8.16,"1999":8.50,"2000":8.76,"2001":9.21,"2002":9.63,"2003":9.96,"2004":10.35,"2005":10.67,"2006":11.03,"2007":11.36,"2008":11.88,"2009":12.33,"2010":12.50,"2011":12.56,"2012":12.77}
+  }
+}

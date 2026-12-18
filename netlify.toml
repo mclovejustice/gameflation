@@ -1,0 +1,16 @@
+# Netlify builds the site from data/ and src/ into dist/ (no dependencies to install).
+# The tests run in the same build, so a data error stops the deploy instead of going live.
+[build]
+  command = "node scripts/build.js && node tests/run.js"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Old single-page links (?game=, ?tab=, ?console=, ?franchise=, ?q=) keep working on the
+# homepage itself. Unknown paths get dist/404.html with a real 404 status.
+
+[[headers]]
+  for = "/art/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
