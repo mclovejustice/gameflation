@@ -86,10 +86,10 @@ const hwById = Object.fromEntries(data.hardware.map((h) => [h.id, h]));
 const scGrid = SC_CONSOLES.map(([id, slug, name, colour]) => {
   const h = hwById[id];
   if (!h) throw new Error('console grid: missing hardware ' + id);
-  const adj = h.origUSD ? GF.adjust(h.origUSD, 'USD', h.year) : null;
+  const adj = h.origUSD ? GF.adjust(h.origUSD, 'USD', GF.hwYear(h, 'USD')) : null;
   const count = GAMES.filter((g) => (data.platforms.find((p) => p.slug === slug) || {}).key === g.platform).length;
   return `<a class="sc-card" href="/consoles/${slug}/"><span class="strip" style="background:${colour}"></span><span class="body">`
-    + `<span class="yr">${h.year} • US</span><span class="nm">${esc(name)}</span>`
+    + `<span class="yr">${GF.hwYear(h, 'USD')} • US</span><span class="nm">${esc(name)}</span>`
     + `<span class="pr"><span class="stk">${h.origUSD ? fmt(h.origUSD, 'USD') : 'N/A'}</span>${adj ? `<span class="now">≈ ${fmt(adj.value, 'USD')} today</span>` : ''}</span>`
     + `<span class="go">BROWSE ${count} GAMES →</span></span></a>`;
 }).join('');
@@ -402,7 +402,7 @@ const hwName = (h) => (HUB[h.id] ? `<a href="/consoles/${HUB[h.id]}/">${esc(h.na
 const hwStatus = (h, c) => (h['orig' + c] == null ? 'unknown' : (h.priceStatus || {})[c] || 'estimated');
 function hwTable(list) {
   return `<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Console</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th></tr></thead><tbody>${list.map((h) => {
-    const a = h.origUSD != null ? GF.adjust(h.origUSD, 'USD', h.year) : null;
+    const a = h.origUSD != null ? GF.adjust(h.origUSD, 'USD', GF.hwYear(h, 'USD')) : null;
     return `<tr><th scope="row">${hwName(h)}</th><td>${h.year}</td><td>${h.origUSD != null ? fmt(h.origUSD, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td></tr>`;
   }).join('')}</tbody></table></div>`;
 }
@@ -464,21 +464,21 @@ const PAIRS = [['c-13', 'c-09', 'snes-vs-mega-drive', 'SNES', 'Mega Drive / Gene
   ['c-39', 'c-40', 'ps4-vs-xbox-one', 'PlayStation 4', 'Xbox One'], ['c-45', 'c-44', 'ps5-vs-xbox-series-x', 'PlayStation 5', 'Xbox Series X'], ['c-20', 'c-45', 'playstation-vs-ps5', 'PlayStation', 'PlayStation 5'],
   ['c-13', 'c-50', 'snes-vs-switch-2', 'SNES', 'Switch 2'], ['c-22', 'c-41', 'n64-vs-switch', 'Nintendo 64', 'Switch'], ['c-11', 'c-42', 'game-boy-vs-switch-lite', 'Game Boy', 'Switch Lite']]
   .map(([a, b, slug, na, nb]) => ({ a: HW_BY[a], b: HW_BY[b], slug, na, nb }))
-  .filter((p) => { if (!p.a || !p.b) throw new Error('compare pair: unknown console in ' + p.slug); return [p.a, p.b].every((h) => h.origUSD != null && GF.adjust(h.origUSD, 'USD', h.year)); });
+  .filter((p) => { if (!p.a || !p.b) throw new Error('compare pair: unknown console in ' + p.slug); return [p.a, p.b].every((h) => h.origUSD != null && GF.adjust(h.origUSD, 'USD', GF.hwYear(h, 'USD'))); });
 function pairPage(p) {
   const url = `/compare/${p.slug}/`, trail = [['Home', '/'], ['Compare', '/compare/'], [`${p.na} vs ${p.nb}`, url]];
-  const f = (h, c) => { const amt = h['orig' + c]; return { amt, adj: amt != null ? GF.adjust(amt, c, h.year) : null, hrs: amt != null ? GF.hours(amt, c, h.year) : null }; };
+  const f = (h, c) => { const amt = h['orig' + c]; return { amt, adj: amt != null ? GF.adjust(amt, c, GF.hwYear(h, c)) : null, hrs: amt != null ? GF.hours(amt, c, GF.hwYear(h, c)) : null }; };
   const A = f(p.a, 'USD'), B = f(p.b, 'USD');
   const hi = A.adj.exact >= B.adj.exact ? p.a : p.b, lo = hi === p.a ? p.b : p.a;
   const pct = Math.round((Math.max(A.adj.exact, B.adj.exact) / Math.min(A.adj.exact, B.adj.exact) - 1) * 100);
   const verdict = pct === 0 ? `In ${esc(target)} money the two cost about the same.` : `In ${esc(target)} money the <b>${esc(hi.name)}</b> cost about <b>${pct}% more</b> than the ${esc(lo.name)}.`;
   const row = (name, fn) => `<tr><th scope="row">${name}</th><td>${fn(p.a)}</td><td>${fn(p.b)}</td></tr>`;
-  const money = (c) => (h) => { const x = f(h, c); return x.amt == null ? 'Unknown' : `${fmt(x.amt, c)}${x.adj ? ` → <b>${fmt(x.adj.value, c)}</b>` : ' → no index for that year'}`; };
+  const money = (c) => (h) => { const x = f(h, c); return x.amt == null ? ((h.priceStatus || {})[c] === 'not-released' ? 'Not released there' : 'Unknown') : `${fmt(x.amt, c)} (${GF.hwYear(h, c)})${x.adj ? ` → <b>${fmt(x.adj.value, c)}</b>` : ' → no index for that year'}`; };
   const body = `${crumbs(trail)}
 <h1>${esc(p.na)} vs ${esc(p.nb)}: which cost more at launch?</h1>
-<p class="gf-answer">The ${esc(p.a.name)} launched in the US in ${p.a.year} at <b>${fmt(A.amt, 'USD')}</b>, about <b>${fmt(A.adj.value, 'USD')}</b> today. The ${esc(p.b.name)} launched in ${p.b.year} at <b>${fmt(B.amt, 'USD')}</b>, about <b>${fmt(B.adj.value, 'USD')}</b> today. ${verdict}</p>
+<p class="gf-answer">The ${esc(p.a.name)} launched in the US in ${GF.hwYear(p.a, 'USD')} at <b>${fmt(A.amt, 'USD')}</b>, about <b>${fmt(A.adj.value, 'USD')}</b> today. The ${esc(p.b.name)} launched in ${GF.hwYear(p.b, 'USD')} at <b>${fmt(B.amt, 'USD')}</b>, about <b>${fmt(B.adj.value, 'USD')}</b> today. ${verdict}</p>
 <div class="gf-table-wrap"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">United States</th><th scope="col">${hwName(p.a)}</th><th scope="col">${hwName(p.b)}</th></tr></thead><tbody>
-${row('Launch year', (h) => h.year)}
+${row('US launch year', (h) => GF.hwYear(h, 'USD'))}
 ${row('US launch price', (h) => fmt(h.origUSD, 'USD'))}
 ${row(`In ${esc(target)} money`, (h) => `<b>${fmt(f(h, 'USD').adj.value, 'USD')}</b>`)}
 ${row('Hours of work at the US wage of the time', (h) => { const x = f(h, 'USD').hrs; return x ? `${x.hours.toFixed(1)}h` : 'unavailable'; })}

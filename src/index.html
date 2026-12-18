@@ -1519,13 +1519,13 @@ function renderConsoles(){
   if(countEl) countEl.textContent=filtered.length+' consoles';
 
   filtered.forEach(c=>{
-    const adj2026=applyInflation(c.origUSD,'USD',c.year);
+    const adj2026=applyInflation(c.origUSD,'USD',(c.years&&c.years.USD)||c.year);
     const discStr=c.disc?c.disc:'present';
     const card=document.createElement('div');
     card.className='console-card';
     card.onclick=()=>openConsoleModal(c);
-    const gbpStr=c.origGBP?`<div class="price-cell"><span class="price-cell-label">GBP ${c.year}</span><span class="price-cell-val">£${c.origGBP}</span></div>`:'';
-    const jpyStr=c.origJPY?`<div class="price-cell"><span class="price-cell-label">JPY ${c.year}</span><span class="price-cell-val">¥${c.origJPY.toLocaleString()}</span></div>`:'';
+    const gbpStr=c.origGBP?`<div class="price-cell"><span class="price-cell-label">GBP ${(c.years&&c.years.GBP)||c.year}</span><span class="price-cell-val">${fmt(c.origGBP,'GBP')}</span></div>`:'';
+    const jpyStr=c.origJPY?`<div class="price-cell"><span class="price-cell-label">JPY ${(c.years&&c.years.JPY)||c.year}</span><span class="price-cell-val">¥${c.origJPY.toLocaleString()}</span></div>`:'';
     const typeBadge=c.type==='handheld'?'🎯 HANDHELD':'🏠 HOME';
     card.innerHTML=`
       <div class="console-art-wrap">
@@ -1543,10 +1543,10 @@ function renderConsoles(){
         </div>
         <div class="console-desc">${c.desc}</div>
         <div class="console-prices">
-          <div class="price-cell"><span class="price-cell-label">USD ${c.year}</span><span class="price-cell-val">${fmt(c.origUSD,'USD')}</span></div>
+          <div class="price-cell"><span class="price-cell-label">USD ${(c.years&&c.years.USD)||c.year}</span><span class="price-cell-val">${fmt(c.origUSD,'USD')}</span></div>
           ${gbpStr}
           ${jpyStr}
-          <div class="price-cell adjusted" style="grid-column:1/-1"><span class="price-cell-label">🪙 TODAY ${tooltipHTML(c.origUSD,c.year)}</span><span class="price-cell-val">${fmt(adj2026,'USD')}</span></div>
+          <div class="price-cell adjusted" style="grid-column:1/-1"><span class="price-cell-label">🪙 TODAY ${tooltipHTML(c.origUSD,(c.years&&c.years.USD)||c.year)}</span><span class="price-cell-val">${fmt(adj2026,'USD')}</span></div>
         </div>
       </div>`;
     grid.appendChild(card);

@@ -58,3 +58,10 @@ Data lives in `data/` (see `data/README.md`). The page template is `src/index.ht
 * **Built from the brief (sections 03 and 05):** `/years/` + a hub per release year; `/video-game-inflation-calculator/`; `/compare/` (any two games or consoles, optional personal hourly pay, used on screen only) + 15 console match-ups such as `/compare/snes-vs-switch-2/`; `/what-did-your-childhood-cost/` (launch price or remembered price with year, gifts kept apart, bundled games counted once, partial totals labelled, downloadable receipt, share link without typed prices).
 * Client code: `src/js/gf-tools.js`; styles: `src/css/tools.css`; page generators are in `scripts/build.js`. All figures go through `GF.adjust` / `GF.hours`.
 * **Still not built (need decisions, accounts or evidence):** new platforms (PS2, GameCube…), Retro Store and Amazon/eBay links, ads, birthday timeline, daily quiz, saved collections, price sourcing for the 1,211 estimated prices, local copies of console photos.
+
+## 18 Dec 2026 — fact-check pass
+- Console launch prices checked against each console's Wikipedia page (infobox "Introductory price" or launch text). 101 of 136 console prices are now `documented` with `priceSource`/`priceChecked` in data/hardware.json; 58 figures changed. The 35 Wikipedia does not give stay as typical prices.
+- `years` per market added to hardware (e.g. NES JPY 1983, GBP 1987); `GF.hwYear(h, cur)` is used for every console adjustment so each market is adjusted from its own launch year.
+- Atari 5200 and Virtual Boy marked not released in the UK. Steam Deck year 2021 -> 2022.
+- data/editorial.json: 10 corrections (sales figures, Tetris date, New Game Plus, Mega Man 2 best-seller claim).
+- NOT done: the 1,211 unsourced game launch prices.

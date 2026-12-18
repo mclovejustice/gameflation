@@ -14,7 +14,7 @@
   "wiki": "https://en.wikipedia.org/wiki/Atari_2600",
   "desc": "The console that launched the home gaming revolution. Defined what a games console was for an entire generation.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "unknown"
   },
@@ -23,7 +23,13 @@
    "author": "Evan-Amos",
    "licence": "public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Atari_2600",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 1978
+  },
+  "priceNote": "Wikipedia gives $189.95 in its infobox and $199 in the article text."
  },
  {
   "id": "c-02",
@@ -32,23 +38,28 @@
   "type": "home",
   "year": 1980,
   "disc": 1990,
-  "origUSD": 299,
+  "origUSD": 275,
   "origGBP": 199,
-  "origJPY": null,
+  "origJPY": 49800,
   "units": "3M",
   "img": "/art/consoles/c-02.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Intellivision",
-  "desc": "Mattel's answer to Atari. Advertised as the first 16-direction controller. Nearly $1,200 in today's money at launch.",
+  "desc": "Mattel's answer to Atari. Advertised as the first 16-direction controller. Over $1,000 in today's money at launch.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "unknown"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
   },
   "imgRemote": "https://www.inflationstation.net/img/Intellivision-Console-Set-e49213f72a277a16d9c68c3e5df9be10a4cf1d6ef8f47ea5c74f36d767308c45-300.jpg",
   "imgCredit": {
    "author": "Evan-Amos",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Intellivision-Console-Set.png"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Intellivision",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1982
   }
  },
  {
@@ -59,7 +70,7 @@
   "year": 1982,
   "disc": 1984,
   "origUSD": 269,
-  "origGBP": 199,
+  "origGBP": null,
   "origJPY": null,
   "units": "1M",
   "img": "https://www.inflationstation.net/img/Atari-5200-4-Port-wController-L-1a987e46ad75a94053a8f7df4051a3f53c7c506b80b371692b8a62f1ec81ff08-300.jpg",
@@ -67,9 +78,12 @@
   "desc": "Atari's failed successor to the 2600. Notoriously unreliable joysticks and no backwards compatibility doomed it.",
   "priceStatus": {
    "USD": "estimated",
-   "GBP": "estimated",
+   "GBP": "not-released",
    "JPY": "unknown"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Atari_5200",
+  "priceChecked": "2026-12-18",
+  "priceNote": "Never released in Europe: the planned 1983 launch was cancelled."
  },
  {
   "id": "c-04",
@@ -104,7 +118,7 @@
   "type": "home",
   "year": 1985,
   "disc": 1995,
-  "origUSD": 199,
+  "origUSD": 179.99,
   "origGBP": 99,
   "origJPY": 14800,
   "units": "61.9M",
@@ -112,16 +126,23 @@
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
   "desc": "Nintendo saved the video game industry after the 1983 crash. Super Mario Bros, Zelda, Metroid — the NES defined gaming.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
+   "JPY": "documented"
   },
   "imgRemote": "https://www.inflationstation.net/img/NES-Console-Set-d77dc9042e3f9e32c081a3114566fb467b6809b3cd79b202e1df4cc40d7693f4-300.jpg",
   "imgCredit": {
    "author": "Evan-Amos",
    "licence": "public domain",
    "source": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.png"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1983,
+   "GBP": 1987
+  },
+  "priceNote": "US price is the 1985 Deluxe Set; the Control Deck with Super Mario Bros. was $99.99 from 1986."
  },
  {
   "id": "c-06",
@@ -130,16 +151,16 @@
   "type": "home",
   "year": 1986,
   "disc": 1992,
-  "origUSD": 139,
-  "origGBP": 99,
+  "origUSD": 79.95,
+  "origGBP": 69.95,
   "origJPY": null,
   "units": "3.77M",
   "img": "/art/consoles/c-06.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Atari_7800",
   "desc": "Backwards compatible with the 2600, which was both its selling point and its curse. Couldn't compete with the NES.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "unknown"
   },
   "imgRemote": "https://www.inflationstation.net/img/Atari-7800-Console-Set-fbf2b913f8852d81b77e591b7006f192849c9397f2136f68de6a0a3115a872eb-300.jpg",
@@ -147,7 +168,13 @@
    "author": "Evan-Amos",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Atari-7800-Console-Set.jpg"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Atari_7800",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 1989
+  },
+  "priceNote": "$79.95 was the May 1986 launch price; $140 was the price announced in 1984."
  },
  {
   "id": "c-07",
@@ -157,17 +184,24 @@
   "year": 1986,
   "disc": 1996,
   "origUSD": 200,
-  "origGBP": 99,
-  "origJPY": 15000,
+  "origGBP": 99.95,
+  "origJPY": 16800,
   "units": "13M",
   "img": "https://www.inflationstation.net/img/Sega-Master-System-Set-587432fc20a6014bb24918386eebcfcd4796daf2cd4347ebbcf23d5535e8ade5-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Master_System",
   "desc": "More powerful than the NES but could not crack Nintendo third-party exclusivity deals in North America. Huge in Brazil.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Master_System",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1987,
+   "GBP": 1987
+  },
+  "priceNote": "Japanese price is the 1987 Master System; the 1985 Mark III differed."
  },
  {
   "id": "c-08",
@@ -176,7 +210,7 @@
   "type": "handheld",
   "year": 1989,
   "disc": 1995,
-  "origUSD": 179,
+  "origUSD": 179.99,
   "origGBP": 139,
   "origJPY": null,
   "units": "3M",
@@ -184,9 +218,14 @@
   "wiki": "https://en.wikipedia.org/wiki/Atari_Lynx",
   "desc": "First handheld with a colour backlit LCD. Landscape orientation, ambidextrous design. Battery life of ~4 hours killed it.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "unknown"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Atari_Lynx",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 1990
   }
  },
  {
@@ -197,16 +236,22 @@
   "year": 1989,
   "disc": 1997,
   "origUSD": 189,
-  "origGBP": 149,
+  "origGBP": 189.99,
   "origJPY": 21000,
   "units": "30.75M",
   "img": "https://www.inflationstation.net/img/Sega-Genesis-Mk2-6button-68c7a716c05ff8280ecb96643ab5f0467f116b5dfaa4d376c4269a392911e8fd-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Sega_Genesis",
   "desc": "SEGA DOES WHAT NINTENDON'T. Sonic, blast processing, a sports library — Sega peak console.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Sega_Genesis",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1988,
+   "GBP": 1990
   }
  },
  {
@@ -227,6 +272,9 @@
    "USD": "estimated",
    "GBP": "unknown",
    "JPY": "estimated"
+  },
+  "years": {
+   "JPY": 1987
   }
  },
  {
@@ -236,17 +284,22 @@
   "type": "handheld",
   "year": 1989,
   "disc": 2003,
-  "origUSD": 89,
-  "origGBP": 67,
+  "origUSD": 89.99,
+  "origGBP": 69.99,
   "origJPY": 12500,
   "units": "118.7M",
   "img": "https://www.inflationstation.net/img/Game-Boy-FL-6a29dff73e407cb2fac7c77eccc890c2cff53bf2cd1343cd64a4af646dc1765b-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy",
   "desc": "Tetris bundled. Grey screen in bright light only. 30-hour battery life on 4 AAs. Sold 119 million. Indestructible.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Game_Boy",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 1990
   }
  },
  {
@@ -256,7 +309,7 @@
   "type": "home",
   "year": 1990,
   "disc": 1997,
-  "origUSD": 649,
+  "origUSD": 649.99,
   "origGBP": 499,
   "origJPY": 58000,
   "units": "1M",
@@ -264,9 +317,14 @@
   "wiki": "https://en.wikipedia.org/wiki/Neo_Geo_(system)",
   "desc": "Arcade hardware in your living room. Games cost $200+ each. The most expensive home console of its era by far.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "estimated"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Neo_Geo_(system)",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "USD": 1991
   }
  },
  {
@@ -277,16 +335,22 @@
   "year": 1991,
   "disc": 2003,
   "origUSD": 199,
-  "origGBP": 149,
+  "origGBP": 150,
   "origJPY": 25000,
   "units": "49.1M",
   "img": "https://www.inflationstation.net/img/SNES-Mod1-Console-Set-68e4d91f2f8d5afe054cc44a4352b636e3cc48abc0e15191e86f39fd0242b581-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
   "desc": "The peak of 16-bit gaming. Mode 7, the best third-party library ever assembled, and Chrono Trigger. A perfect console.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1990,
+   "GBP": 1992
   }
  },
  {
@@ -296,17 +360,22 @@
   "type": "handheld",
   "year": 1991,
   "disc": 1997,
-  "origUSD": 149,
-  "origGBP": 99,
+  "origUSD": 149.99,
+  "origGBP": 99.99,
   "origJPY": 19800,
   "units": "10.6M",
   "img": "https://www.inflationstation.net/img/Game-Gear-Handheld-bac3cb675f608cecad08af702648ba184ecb482c0bf1a7161a1e1c435cd8d8cb-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Game_Gear",
   "desc": "Colour Game Boy rival with a backlit screen. Ate 6 AA batteries in ~3 hours. Game Boy outsold it 10 to 1.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Game_Gear",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1990
   }
  },
  {
@@ -316,18 +385,20 @@
   "type": "handheld",
   "year": 1990,
   "disc": 1994,
-  "origUSD": 249,
+  "origUSD": 249.99,
   "origGBP": null,
-  "origJPY": null,
+  "origJPY": 44800,
   "units": "null",
   "img": "https://www.inflationstation.net/img/NEC-TurboExpress-Upright-FL-f3456865b81dd5ea00cda4668191b802fb48212d296450627fe100cdd0154b73-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/TurboExpress",
   "desc": "A handheld TurboGrafx-16. Played the same HuCards as the home console. Stunning for its time, wildly expensive.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "unknown",
-   "JPY": "unknown"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/TurboExpress",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-16",
@@ -336,7 +407,7 @@
   "type": "home",
   "year": 1993,
   "disc": 1996,
-  "origUSD": 699,
+  "origUSD": 699.99,
   "origGBP": 599,
   "origJPY": 79800,
   "units": "2M",
@@ -344,9 +415,15 @@
   "wiki": "https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer",
   "desc": "$699 at launch — over $1,500 in today's money. CD games, impressive FMV. Too expensive to survive.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1994,
+   "GBP": 1994
   }
  },
  {
@@ -356,7 +433,7 @@
   "type": "home",
   "year": 1993,
   "disc": 1996,
-  "origUSD": 249,
+  "origUSD": 249.95,
   "origGBP": 199,
   "origJPY": null,
   "units": "0.25M",
@@ -364,9 +441,14 @@
   "wiki": "https://en.wikipedia.org/wiki/Atari_Jaguar",
   "desc": "Do the math. 64-bit marketing, complex development, tiny library. Atari's last home console.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "unknown"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Atari_Jaguar",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 1994
   }
  },
  {
@@ -376,17 +458,22 @@
   "type": "home",
   "year": 1995,
   "disc": 1998,
-  "origUSD": 399,
-  "origGBP": 399,
+  "origUSD": 399.99,
+  "origGBP": 399.99,
   "origJPY": 44800,
   "units": "9.5M",
   "img": "https://www.inflationstation.net/img/Sega-Saturn-Console-Set-Mk1-db5969d493e28c8568de4acf90ec012e335790404d09ec6ff3b837c4ea12a076-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Sega_Saturn",
-  "desc": "Launched at $399 in a surprise E3 announcement, $100 more than anticipated. Retailers furious. Lost to PlayStation decisively.",
+  "desc": "Launched four months early at $399 in a surprise E3 announcement; Sony answered with $299 for the PlayStation. Retailers furious. Lost to PlayStation decisively.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Sega_Saturn",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1994
   }
  },
  {
@@ -396,18 +483,21 @@
   "type": "home",
   "year": 1995,
   "disc": 1995,
-  "origUSD": 179,
-  "origGBP": 149,
+  "origUSD": 179.99,
+  "origGBP": null,
   "origJPY": 15000,
   "units": "0.77M",
   "img": "https://www.inflationstation.net/img/Virtual-Boy-Set-2e5e5b3348eafb1e1affeae3a02c82ba017e6269bf60c27b1de01e49fe35e208-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Virtual_Boy",
   "desc": "Nintendo biggest flop. Red monochrome 3D display that caused headaches. Discontinued after just 22 games.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "not-released",
    "JPY": "estimated"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Virtual_Boy",
+  "priceChecked": "2026-12-18",
+  "priceNote": "Not released in Europe."
  },
  {
   "id": "c-20",
@@ -424,9 +514,14 @@
   "wiki": "https://en.wikipedia.org/wiki/PlayStation",
   "desc": "Sony enters gaming and immediately wins. CDs beat cartridges. Final Fantasy VII. Metal Gear Solid. 102 million sold.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1994
   }
  },
  {
@@ -436,7 +531,7 @@
   "type": "handheld",
   "year": 1995,
   "disc": 1999,
-  "origUSD": 180,
+  "origUSD": 179,
   "origGBP": null,
   "origJPY": null,
   "units": "1M",
@@ -444,10 +539,12 @@
   "wiki": "https://en.wikipedia.org/wiki/Sega_Nomad",
   "desc": "A handheld Mega Drive. Played all Genesis cartridges. 3-hour battery life on 6 AAs made it impractical.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "unknown",
    "JPY": "unknown"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Sega_Nomad",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-22",
@@ -457,16 +554,21 @@
   "year": 1996,
   "disc": 2002,
   "origUSD": 199,
-  "origGBP": 249,
+  "origGBP": 249.99,
   "origJPY": 25000,
   "units": "32.93M",
   "img": "https://www.inflationstation.net/img/Nintendo-64-wController-L-97657400ac72b56691e5e72fcd5e517703ef1d5b436ac50f32e7eaf74c23da3c-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_64",
   "desc": "64-bit power and a revolutionary 3D controller. Mario 64, Zelda: OoT, GoldenEye. Cartridges kept third parties away.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "estimated"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_64",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 1997
   }
  },
  {
@@ -476,7 +578,7 @@
   "type": "handheld",
   "year": 1998,
   "disc": 2003,
-  "origUSD": 69,
+  "origUSD": 79.95,
   "origGBP": 49,
   "origJPY": 6800,
   "units": "32.5M",
@@ -484,10 +586,12 @@
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy_Color",
   "desc": "Colour at last. Backwards compatible with all original Game Boy games. Pokémon Gold & Silver sold 23 million copies on it.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "estimated"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-24",
@@ -496,18 +600,20 @@
   "type": "handheld",
   "year": 1999,
   "disc": 2001,
-  "origUSD": 69,
+  "origUSD": 69.95,
   "origGBP": 49,
-  "origJPY": null,
+  "origJPY": 8900,
   "units": "2M",
   "img": "https://www.inflationstation.net/img/Neo-Geo-Pocket-Color-Blue-Left-299ef0590fb9b35d9c37d2ce3901d10a3423b7395a454f94f21520a2b453e4c4-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
   "desc": "SNK's excellent handheld. Fantastic clicky thumbstick, great fighting games. Discontinued when SNK went bankrupt.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "unknown"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-25",
@@ -517,16 +623,21 @@
   "year": 1999,
   "disc": 2001,
   "origUSD": 199,
-  "origGBP": 199,
+  "origGBP": 200,
   "origJPY": 29800,
   "units": "10.6M",
   "img": "https://www.inflationstation.net/img/Dreamcast-Console-Set-9c3ab2e248ee57121ba17a689b0c544c6fca291a45113927d693a31a01d8db23-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Dreamcast",
   "desc": "The first console with a built-in modem. Sonic Adventure, Soul Calibur, Shenmue. Ahead of its time. Sega swan song.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "estimated"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Dreamcast",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 1998
   }
  },
  {
@@ -544,10 +655,12 @@
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_2",
   "desc": "The best-selling console of all time. 155 million sold. Built-in DVD player drove sales as much as the games.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_2",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-27",
@@ -556,7 +669,7 @@
   "type": "handheld",
   "year": 2001,
   "disc": 2008,
-  "origUSD": 99,
+  "origUSD": 99.99,
   "origGBP": 79,
   "origJPY": 9800,
   "units": "81.5M",
@@ -564,10 +677,12 @@
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
   "desc": "32-bit handheld that played the best portable games of its era. No backlight originally — fixed with the SP revision.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "estimated"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-28",
@@ -584,9 +699,14 @@
   "wiki": "https://en.wikipedia.org/wiki/GameCube",
   "desc": "Nintendo lunchbox. Resident Evil 4, Wind Waker, Metroid Prime. Underappreciated library on a mini-disc format.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/GameCube",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 2002
   }
  },
  {
@@ -604,9 +724,15 @@
   "wiki": "https://en.wikipedia.org/wiki/Xbox_(console)",
   "desc": "Microsoft enters gaming with a hard drive, ethernet, and Halo. The Duke controller was comically large.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "estimated"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Xbox_(console)",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 2002,
+   "JPY": 2002
   }
  },
  {
@@ -624,10 +750,12 @@
   "wiki": "https://en.wikipedia.org/wiki/N-Gage_(device)",
   "desc": "A phone that played games, or a games console you could call people on. You had to remove the battery to change games.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "unknown"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/N-Gage_(device)",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-31",
@@ -636,7 +764,7 @@
   "type": "handheld",
   "year": 2004,
   "disc": 2013,
-  "origUSD": 149,
+  "origUSD": 149.99,
   "origGBP": 99,
   "origJPY": 15000,
   "units": "154M",
@@ -644,9 +772,14 @@
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DS",
   "desc": "Dual screens, touch interface, wireless play. Second best-selling console ever at 154 million. Brain Training sold to everyone's parents.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_DS",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 2005
   }
  },
  {
@@ -656,7 +789,7 @@
   "type": "handheld",
   "year": 2005,
   "disc": 2014,
-  "origUSD": 249,
+  "origUSD": 249.99,
   "origGBP": 179,
   "origJPY": 19800,
   "units": "80M",
@@ -664,9 +797,14 @@
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_Portable",
   "desc": "Sony first handheld. UMD discs, gorgeous widescreen. Became the piracy king — CFW was trivially easy to install.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 2004
   }
  },
  {
@@ -677,17 +815,20 @@
   "year": 2005,
   "disc": 2016,
   "origUSD": 299,
-  "origGBP": 279,
+  "origGBP": 209.99,
   "origJPY": 37900,
   "units": "84M",
   "img": "https://www.inflationstation.net/img/Microsoft-Xbox-360-Pro-Flat-wController-L-28b0f36fe58b386e3c1ce250f189f1b48ae7c7799c2f4bdcc1fe6d543a349fa3-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_360",
   "desc": "Won the early 7th gen battle with great multiplayer and Xbox Live. Red Ring of Death failure rate was catastrophic.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "estimated"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Xbox_360",
+  "priceChecked": "2026-12-18",
+  "priceNote": "Core system prices. The Premium (20 GB) model was $399 / £279.99."
  },
  {
   "id": "c-34",
@@ -696,18 +837,20 @@
   "type": "home",
   "year": 2006,
   "disc": 2013,
-  "origUSD": 249,
-  "origGBP": 179,
+  "origUSD": 249.99,
+  "origGBP": 179.99,
   "origJPY": 25000,
   "units": "101.6M",
   "img": "https://www.inflationstation.net/img/Wii-console-5f36b295634af44235783d80d1b116c71139d2719e7bc7ef8876caaa27e0f639-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Wii",
   "desc": "Motion controls brought gaming to everyone's living room. Wii Sports pack-in. 101 million sold across all demographics.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Wii",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-35",
@@ -716,18 +859,24 @@
   "type": "home",
   "year": 2006,
   "disc": 2017,
-  "origUSD": 499,
+  "origUSD": 499.99,
   "origGBP": 425,
-  "origJPY": 59800,
+  "origJPY": 49980,
   "units": "87.4M",
   "img": "https://www.inflationstation.net/img/Sony-PlayStation-3-CECHA01-wController-L-dab6f43fdc644e6e1fcef15e76e9f6fc2c17d8640035e659c1fc5f12854fbf6c-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_3",
   "desc": "Launched at $499-599. Trojan horse for Blu-ray. Cell processor was a nightmare to develop for. Free online rescued it.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_3",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "GBP": 2007
+  },
+  "priceNote": "20 GB model. The 60 GB model was $599.99 / ¥60,000."
  },
  {
   "id": "c-36",
@@ -736,7 +885,7 @@
   "type": "handheld",
   "year": 2011,
   "disc": 2020,
-  "origUSD": 249,
+  "origUSD": 249.99,
   "origGBP": 219,
   "origJPY": 25000,
   "units": "75.94M",
@@ -744,10 +893,12 @@
   "wiki": "https://en.wikipedia.org/wiki/3ds",
   "desc": "Glasses-free 3D that most people turned off. Price cut from $249 to $169 within 5 months. Great library rescued it.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/3ds",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-37",
@@ -756,7 +907,7 @@
   "type": "handheld",
   "year": 2012,
   "disc": 2019,
-  "origUSD": 249,
+  "origUSD": 249.99,
   "origGBP": 229,
   "origJPY": 24980,
   "units": "16M",
@@ -764,9 +915,14 @@
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_Vita",
   "desc": "Stunning hardware let down by proprietary memory cards and Sony abandoning it. Became an indie darling in its twilight.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
    "JPY": "estimated"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 2011
   }
  },
  {
@@ -776,18 +932,21 @@
   "type": "home",
   "year": 2012,
   "disc": 2017,
-  "origUSD": 349,
+  "origUSD": 349.99,
   "origGBP": 299,
-  "origJPY": 32000,
+  "origJPY": 31500,
   "units": "13.56M",
   "img": "https://www.inflationstation.net/img/Wii_U_Console_and_Gamepad-327c9e537536df72ae5b8f2e0aef4892e7c2a89012ce9c9594642fbdae701979-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Wii_U",
   "desc": "Confusing tablet controller, poor third-party support, dismal marketing. Donkey Kong Tropical Freeze and Mario Maker were sublime though.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Wii_U",
+  "priceChecked": "2026-12-18",
+  "priceNote": "Deluxe set. The Basic set was $299.99 / ¥26,250."
  },
  {
   "id": "c-39",
@@ -798,15 +957,20 @@
   "disc": 2023,
   "origUSD": 399,
   "origGBP": 349,
-  "origJPY": 39800,
+  "origJPY": 39980,
   "units": "117.2M",
   "img": "https://www.inflationstation.net/img/Sony-PlayStation-4-wController-a31a3b28a3e66aaebf08f1f3ac612449b78525c39c47b738cf5b666c8e33bbd9-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_4",
   "desc": "Sony clean sweep of the 8th gen. Simple messaging, dev-friendly hardware, incredible exclusives. 117 million sold.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_4",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 2014
   }
  },
  {
@@ -818,15 +982,20 @@
   "disc": 2020,
   "origUSD": 499,
   "origGBP": 429,
-  "origJPY": 49800,
+  "origJPY": 49980,
   "units": "51M",
   "img": "https://www.inflationstation.net/img/Xbox-One-Console-wController-FL-96a90c60dbd2e30e9bad4f4f18ccee2a6be39d5ee6c42dea302aa2c323d5cb66-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_One",
   "desc": "Always-online DRM controversy, $499 launch, mandatory Kinect. Microsoft walked back almost every decision pre-launch.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Xbox_One",
+  "priceChecked": "2026-12-18",
+  "years": {
+   "JPY": 2014
   }
  },
  {
@@ -836,18 +1005,20 @@
   "type": "home",
   "year": 2017,
   "disc": null,
-  "origUSD": 299,
-  "origGBP": 279,
+  "origUSD": 299.99,
+  "origGBP": 279.99,
   "origJPY": 29980,
   "units": "146M",
   "img": "https://www.inflationstation.net/img/Nintendo-Switch-wJoyCons-BlRd-Standing-FL-ca69cccc17749db8a4021b23721468011c8cc93876cefe70aa648e06e624971a-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch",
   "desc": "The hybrid console concept that finally worked. Dock it for TV, undock for handheld. Zelda: BOTW at launch. 146 million and counting.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-42",
@@ -856,7 +1027,7 @@
   "type": "handheld",
   "year": 2019,
   "disc": null,
-  "origUSD": 199,
+  "origUSD": 199.99,
   "origGBP": 199,
   "origJPY": 19980,
   "units": "22.82M",
@@ -864,10 +1035,12 @@
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch_Lite",
   "desc": "Handheld-only Switch at a lower price point. No TV mode, no removable Joy-Con. Perfect for dedicated portable gaming.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_Switch_Lite",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-43",
@@ -876,18 +1049,20 @@
   "type": "home",
   "year": 2020,
   "disc": null,
-  "origUSD": 299,
-  "origGBP": 249,
+  "origUSD": 299.99,
+  "origGBP": 249.99,
   "origJPY": 32978,
   "units": "null",
   "img": "https://www.inflationstation.net/img/xbox_series_s-0d2a7ef7e9ca5d9973db0afd516783569f7b535e8224d6df9ee600c913bafebe-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
   "desc": "Digital-only next-gen at an accessible price. 1440p, 120fps capable. No disc drive and smaller SSD remain limitations.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "estimated"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-44",
@@ -896,18 +1071,20 @@
   "type": "home",
   "year": 2020,
   "disc": null,
-  "origUSD": 499,
-  "origGBP": 449,
+  "origUSD": 499.99,
+  "origGBP": 449.99,
   "origJPY": 54978,
   "units": "null",
   "img": "https://www.inflationstation.net/img/xbox_series_x-d858efbc744a4943168f2e2c4157c2ae48784c76367650a91ade56dbc3630514-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
   "desc": "The most powerful console ever made at launch. 12 teraflops, 4K/120fps, 1TB NVMe SSD. Matched immediately by PS5.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "estimated"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-45",
@@ -918,16 +1095,18 @@
   "disc": null,
   "origUSD": 499,
   "origGBP": 449,
-  "origJPY": 54978,
+  "origJPY": 49980,
   "units": "null",
   "img": "https://www.inflationstation.net/img/playstation-5-with-dualsense-front-product-shot-01-ps5-en-30jul20-3158de0f914bf23ae6c4b22f7e74728952f34d2642234ecfae92b3a626ed5e14-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
   "desc": "DualSense haptic feedback changed how games feel. Fastest load times ever. Impossible to buy for the first two years.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_5",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-46",
@@ -938,23 +1117,25 @@
   "disc": null,
   "origUSD": 399,
   "origGBP": 359,
-  "origJPY": 43978,
+  "origJPY": 39980,
   "units": "null",
   "img": "https://www.inflationstation.net/img/playstation-5-digital-edition-with-dualsense-front-product-shot-01-ps5-en-30jul20-bd7008cdd03c8eef71104bf26a0d90de93405abfb5310403f000c8f03c23bcb8-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
   "desc": "No disc drive, $100 cheaper. As supply improved, became the default recommendation for most buyers.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_5",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-47",
   "name": "Steam Deck",
   "maker": "Valve",
   "type": "handheld",
-  "year": 2021,
+  "year": 2022,
   "disc": null,
   "origUSD": 399,
   "origGBP": 349,
@@ -964,10 +1145,12 @@
   "wiki": "https://en.wikipedia.org/wiki/Steam_Deck",
   "desc": "A full PC in handheld form. Runs your entire Steam library. Linux-based SteamOS. Changed the handheld market overnight.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
+   "USD": "documented",
+   "GBP": "documented",
    "JPY": "unknown"
-  }
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Steam_Deck",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-48",
@@ -976,7 +1159,7 @@
   "type": "home",
   "year": 2021,
   "disc": null,
-  "origUSD": 349,
+  "origUSD": 349.99,
   "origGBP": 309,
   "origJPY": 37980,
   "units": "null",
@@ -984,10 +1167,12 @@
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch#OLED_model",
   "desc": "7-inch OLED screen, wider kickstand, improved speakers. Not the Pro model everyone expected, but a worthwhile upgrade.",
   "priceStatus": {
-   "USD": "estimated",
+   "USD": "documented",
    "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_Switch#OLED_model",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-49",
@@ -998,16 +1183,18 @@
   "disc": null,
   "origUSD": 699,
   "origGBP": 699,
-  "origJPY": null,
+  "origJPY": 119980,
   "units": "null",
   "img": "https://www.inflationstation.net/img/ps5-pro-745b766392396b34f2a5d9f2cfbaf9aac8ab89fff8fa2f96c40fd14545a17e5b-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
   "desc": "45% more GPU power, PlayStation Spectral Super Resolution upscaling. $699 with no disc drive and no stand included.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "unknown"
-  }
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/PlayStation_5",
+  "priceChecked": "2026-12-18"
  },
  {
   "id": "c-50",
@@ -1016,17 +1203,20 @@
   "type": "home",
   "year": 2025,
   "disc": null,
-  "origUSD": 449,
-  "origGBP": 395,
+  "origUSD": 449.99,
+  "origGBP": 395.99,
   "origJPY": 49980,
   "units": "null",
   "img": "https://www.inflationstation.net/img/radio-times-switch-2-size-comparison1-3ef5e14-a8e9a862b64a8f30cfb46bfb70d29b0fb76f037eef59538f93c3832d17b33f79-300.jpg",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
   "desc": "Nintendo follow-up to their biggest console ever. Backwards compatible with Switch games, new magnetic Joy-Con, GameChat.",
   "priceStatus": {
-   "USD": "estimated",
-   "GBP": "estimated",
-   "JPY": "estimated"
-  }
+   "USD": "documented",
+   "GBP": "documented",
+   "JPY": "documented"
+  },
+  "priceSource": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+  "priceChecked": "2026-12-18",
+  "priceNote": "Japanese price is the Japan-only model; the multi-language model was ¥69,980."
  }
 ]

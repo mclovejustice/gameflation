@@ -342,10 +342,10 @@ function openConsoleModal(c) {
   lockScroll();
   const discStr = c.disc ? c.disc : 'present';
   const col = (cur, amount) => {
-    const r = amount != null ? GF.adjust(amount, cur, c.year) : null;
+    const r = amount != null ? GF.adjust(amount, cur, GF.hwYear(c, cur)) : null;
     const st = (c.priceStatus || {})[cur] || (amount == null ? 'unknown' : 'estimated');
-    return `<div class="price-col"><div class="price-currency">${GF.FLAG[cur]} ${cur}</div>${evChip(st)}` + (amount == null ? `<span class="price-missing">No price evidence yet</span>` :
-      `<span class="price-original">${fmt(amount, cur)} in ${c.year}</span><span class="price-arrow">↓</span>` + (r ? `<span class="price-2026">${fmt(r.value, cur)} <small>${GF.esc(r.targetPeriod)}</small></span>` : `<span class="price-missing">No official index for ${c.year}</span>`)) + `</div>`;
+    return `<div class="price-col"><div class="price-currency">${GF.FLAG[cur]} ${cur}</div>${st === 'not-released' ? '' : evChip(st)}` + (amount == null ? `<span class="price-missing">${st === 'not-released' ? 'Not released here' : 'No price evidence yet'}</span>` :
+      `<span class="price-original">${fmt(amount, cur)} in ${GF.hwYear(c, cur)}</span><span class="price-arrow">↓</span>` + (r ? `<span class="price-2026">${fmt(r.value, cur)} <small>${GF.esc(r.targetPeriod)}</small></span>` : `<span class="price-missing">No official index for ${c.year}</span>`)) + `</div>`;
   };
   document.getElementById('modalBody').innerHTML = `
     <div class="console-modal-art">
@@ -365,7 +365,7 @@ function openConsoleModal(c) {
       <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>
       <div class="price-grid">${col('USD', c.origUSD)}${col('GBP', c.origGBP)}${col('JPY', c.origJPY)}</div>
     </div>
-    <div class="inflation-note">📊 Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">Methodology</a></div>`;
+    <div class="inflation-note">📊 Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. ${c.priceNote ? GF.esc(c.priceNote) + ' ' : ''}${c.priceSource ? `Launch prices checked against <a href="${GF.esc(c.priceSource)}" target="_blank" rel="noopener">Wikipedia</a>${c.priceChecked ? ' on ' + GF.esc(c.priceChecked) : ''}; any figure it does not give is our best typical price. ` : 'Launch prices are typical prices for the platform and year. '}<a href="/about/methodology/">Methodology</a></div>`;
 }
 
 // ── Charts: every figure computed from the catalogue and the index snapshots ──

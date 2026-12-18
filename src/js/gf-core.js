@@ -159,12 +159,15 @@ var GF = (function () {
     return out;
   }
 
+  // A console's launch year in one market (falls back to its first-listed year).
+  function hwYear(h, cur) { return (h && h.years && h.years[cur]) || (h ? h.year : null); }
+
   function esc(s) {
     return String(s === null || s === undefined ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
   return { STATUS: STATUS, SYMBOL: SYMBOL, FLAG: FLAG, setData: setData, fmtMoney: fmtMoney, adjust: adjust, hours: hours,
     priceYear: priceYear, release: release, priceFacts: priceFacts, norm: norm, tokens: tokens, search: search,
-    suggest: suggest, inEra: inEra, esc: esc, yearOf: yearOf };
+    suggest: suggest, inEra: inEra, esc: esc, hwYear: hwYear, yearOf: yearOf };
 })();
 if (typeof module !== 'undefined') module.exports = GF;

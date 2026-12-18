@@ -29,7 +29,8 @@
     if (i.kind === 'game') { var f = GF.priceFacts(i.game, cur); return { amount: f.amount, year: f.year || i.year, status: f.status, adjusted: f.adjusted, hours: f.hours }; }
     var a = i.hw['orig' + cur]; if (a === undefined || a === '') a = null;
     var st = a === null ? 'unknown' : ((i.hw.priceStatus || {})[cur] || 'estimated');
-    return { amount: a, year: i.year, status: st, adjusted: a === null ? null : GF.adjust(a, cur, i.year), hours: a === null ? null : GF.hours(a, cur, i.year) };
+    var y = GF.hwYear(i.hw, cur);
+    return { amount: a, year: y, status: st, adjusted: a === null ? null : GF.adjust(a, cur, y), hours: a === null ? null : GF.hours(a, cur, y) };
   }
   function find(q, n) {
     items();
