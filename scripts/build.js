@@ -27,6 +27,7 @@ const esc = GF.esc;
 const PLAT = Object.fromEntries(data.platforms.map((p) => [p.key, p]));
 const GAMES = data.catalogue.games;
 const BY_ID = Object.fromEntries(GAMES.map((g) => [g.id, g]));
+const YEARS = [...new Set(GAMES.map((g) => g.year))].sort((a, b) => a - b);
 const target = data.cpi.USD.target.period;
 const fmt = GF.fmtMoney;
 
@@ -95,6 +96,7 @@ const scReceipt = `<div class="sc-receipt-wrap"><div class="sc-sticker" aria-hid
 const fill = (html) => html
   .replace(/\{\{CONSOLE_GRID\}\}/g, scGrid)
   .replace(/\{\{RECEIPT\}\}/g, scReceipt)
+  .replace(/\{\{YEAR_LINKS\}\}/g, () => YEARS.map((y) => `<a href="/years/${y}/">${y}</a>`).join(''))
   .replace(/\{\{GAME_COUNT\}\}/g, String(GAMES.length))
   .replace(/\{\{HARDWARE_COUNT\}\}/g, String(data.hardware.length))
   .replace(/\{\{CPI_TARGET_UPPER\}\}/g, target.toUpperCase())
@@ -114,7 +116,7 @@ function noscriptHome() {
   }).join('');
   const fav = data.featured.ids.map((id) => BY_ID[id]).map((g) => `<li><a href="/games/${g.id}/">${esc(g.title)}</a> (${esc(PLAT[g.platform].name)}, ${g.year})</li>`).join('');
   return `<noscript><div class="main"><p class="search-meta">JavaScript is off, so here are plain links. The catalogue has <b>${GAMES.length}</b> games.</p>
-<h2 class="search-meta">Consoles</h2><ul class="noscript-list">${items}<li><a href="/games/">All games A–Z</a></li><li><a href="/franchises/">Franchises</a></li><li><a href="/about/methodology/">Methodology</a></li></ul>
+<h2 class="search-meta">Consoles</h2><ul class="noscript-list">${items}<li><a href="/games/">All games A–Z</a></li><li><a href="/franchises/">Franchises</a></li><li><a href="/years/">Games by year</a></li><li><a href="/compare/">Compare consoles</a></li><li><a href="/video-game-inflation-calculator/">Inflation calculator</a></li><li><a href="/what-did-your-childhood-cost/">What did your childhood cost?</a></li><li><a href="/about/methodology/">Methodology</a></li></ul>
 <h2 class="search-meta">Favourites</h2><ul class="noscript-list">${fav}</ul></div></noscript>`;
 }
 const gfDataJs = 'const GF_DATA=' + JSON.stringify(browserData(data)).replace(/</g, '\\u003c') + ';';
@@ -130,8 +132,8 @@ write('assets/site.css', fill(css));
 
 // ---------------------------------------------------------------------------
 // Shared page shell for generated pages
-const NAV = `<nav class="gf-nav" aria-label="Main"><a href="/">Home</a><a href="/games/">All games</a><a href="/consoles/">Consoles</a><a href="/franchises/">Franchises</a><a href="/about/methodology/">Methodology</a></nav>`;
-function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots }) {
+const NAV = `<nav class="gf-nav" aria-label="Main"><a href="/">Home</a><a href="/games/">All games</a><a href="/consoles/">Consoles</a><a href="/franchises/">Franchises</a><a href="/years/">Years</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a><a href="/about/methodology/">Methodology</a></nav>`;
+function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts }) {
   const img = image || SITE + '/art/banner-art.jpg';
   return `<!DOCTYPE html>
 <html lang="en">
@@ -180,6 +182,7 @@ function gfToggle(){gfSetMode(document.body.classList.contains('mode-pixel')?'sm
 gfSetMode(document.body.classList.contains('mode-smooth')?'smooth':'pixel');
 function gfShare(t,u){var d={title:t,text:t,url:u};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t+'\\n'+u).then(function(){var e=document.getElementById('gfToast');if(e){e.hidden=false;setTimeout(function(){e.hidden=true},2000)}})}else{prompt('Copy this link:',u)}}
 </script>
+${scripts || ''}
 </body>
 </html>
 `;
@@ -360,6 +363,149 @@ function notFoundPage() {
 }
 
 // ---------------------------------------------------------------------------
+// Year hubs, calculator, compare and childhood-cost pages (Dec 2026)
+const slugify = (s) => GF.norm(s).replace(/ /g, '-');
+const HW = data.hardware;
+const HW_BY = Object.fromEntries(HW.map((h) => [h.id, h]));
+const HUB = Object.fromEntries(SC_CONSOLES.map(([id, slug]) => [id, slug]));
+const hwName = (h) => (HUB[h.id] ? `<a href="/consoles/${HUB[h.id]}/">${esc(h.name)}</a>` : esc(h.name));
+const hwStatus = (h, c) => (h['orig' + c] == null ? 'unknown' : (h.priceStatus || {})[c] || 'estimated');
+function hwTable(list) {
+  return `<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Console</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th><th scope="col">Evidence</th></tr></thead><tbody>${list.map((h) => {
+    const a = h.origUSD != null ? GF.adjust(h.origUSD, 'USD', h.year) : null;
+    return `<tr><th scope="row">${hwName(h)}</th><td>${h.year}</td><td>${h.origUSD != null ? fmt(h.origUSD, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td><td>${chip(hwStatus(h, 'USD'))}</td></tr>`;
+  }).join('')}</tbody></table></div>`;
+}
+const yearLinks = () => `<ul class="gf-years">${YEARS.map((y) => `<li><a href="/years/${y}/">${y}<small>${GAMES.filter((g) => g.year === y).length}</small></a></li>`).join('')}</ul>`;
+function yearPage(y) {
+  const list = GAMES.filter((g) => g.year === y).sort((a, b) => a.title.localeCompare(b.title));
+  const hw = HW.filter((h) => h.year === y);
+  const url = `/years/${y}/`, trail = [['Home', '/'], ['Years', '/years/'], [String(y), url]];
+  const usd = list.map((g) => GF.priceFacts(g, 'USD')).filter((f) => f.amount != null && f.adjusted && f.year === y);
+  const avg = (a) => a.reduce((s, x) => s + x, 0) / a.length;
+  const one = GF.adjust(1, 'USD', y), oneUk = GF.adjust(1, 'GBP', y);
+  const i = YEARS.indexOf(y), prev = YEARS[i - 1], next = YEARS[i + 1];
+  const body = `${crumbs(trail)}
+<h1>Video game prices in ${y}</h1>
+<p class="gf-answer">${list.length} game${list.length === 1 ? '' : 's'} in the catalogue ${list.length === 1 ? 'was' : 'were'} released in ${y}.${usd.length ? ` The average US launch price was <b>${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')}</b>, about <b>${fmt(Math.round(avg(usd.map((f) => f.adjusted.exact))), 'USD')}</b> in ${esc(target)} money.` : ''}${one ? ` $1 in ${y} buys what $${one.factor.toFixed(2)} does now${oneUk ? `, and £1 what £${oneUk.factor.toFixed(2)} does` : ''}.` : ''}</p>
+${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwTable(hw)}` : ''}
+<h2>Games released in ${y}</h2>
+${gameTable(list)}
+<p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Most launch prices are still labelled estimated. <a href="/about/methodology/">How the figures are worked out</a>.</p>
+<p class="gf-pager">${prev ? `<a class="share-btn" href="/years/${prev}/">← ${prev}</a>` : '<span></span>'}<a class="share-btn" href="/years/">ALL YEARS</a>${next ? `<a class="share-btn" href="/years/${next}/">${next} →</a>` : '<span></span>'}</p>`;
+  return shell({ title: `Video game prices in ${y}: what games cost then and now | Gameflation`, description: `What ${list.length} games released in ${y} cost at launch${usd.length ? `, on average ${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')} in the US,` : ''} and what that comes to in today's money. NES to PlayStation, adjusted with official price indices.`, canonical: url, body,
+    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `Video game prices in ${y}`, url: SITE + url }] } });
+}
+function yearsIndex() {
+  const trail = [['Home', '/'], ['Years', '/years/']];
+  return shell({ title: `Video game prices by year, ${YEARS[0]}–${YEARS[YEARS.length - 1]} | Gameflation`, description: `Pick a year from ${YEARS[0]} to ${YEARS[YEARS.length - 1]} and see what that year's games and consoles cost at launch, and in today's money.`, canonical: '/years/',
+    body: `${crumbs(trail)}<h1>Game prices by year</h1><p class="gf-answer">Pick the year you remember. Each page lists that year's games and consoles with launch prices and today's money.</p>${yearLinks()}<p class="gf-note">The small number is how many catalogue games came out that year.</p>`,
+    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
+}
+const TOOL_CARDS = `<ul class="gf-cards"><li><a href="/what-did-your-childhood-cost/"><b>What did your childhood cost?</b><span>Add the consoles and games you had. Get the total in today's money and a receipt to share.</span></a></li><li><a href="/compare/"><b>Compare two</b><span>Any two games or consoles side by side, same country, same target month.</span></a></li><li><a href="/video-game-inflation-calculator/"><b>Inflation calculator</b><span>Type a price and a year. See today's money and hours of work.</span></a></li><li><a href="/years/"><b>Browse by year</b><span>Every game and console in the catalogue, year by year.</span></a></li></ul>`;
+const liteData = (() => { const b = browserData(data); return { cpi: b.cpi, wages: b.wages, platforms: [], games: [] }; })();
+const dataScript = '<script src="/assets/gf-data.js" defer></script><script src="/assets/gf-tools.js" defer></script>';
+function calculatorPage() {
+  const url = '/video-game-inflation-calculator/', trail = [['Home', '/'], ['Inflation calculator', url]];
+  const ys = Object.keys(data.cpi.USD.annual).map(Number).filter((y) => y >= 1977);
+  const cell = (amt, c, y) => { const a = GF.adjust(amt, c, y); return a ? fmt(a.value, c) : '—'; };
+  const rows = ys.map((y) => `<tr><th scope="row">${YEARS.includes(y) ? `<a href="/years/${y}/">${y}</a>` : y}</th><td>${cell(49.99, 'USD', y)}</td><td>${cell(39.99, 'GBP', y)}</td><td>${cell(5800, 'JPY', y)}</td></tr>`).join('');
+  const body = `${crumbs(trail)}
+<h1>Video game inflation calculator</h1>
+<p class="gf-answer">Type what a game or console cost and the year you paid it. The calculator shows the same buying power in ${esc(target)} money, using official price indices.</p>
+<form class="tl-form" onsubmit="return false">
+  <label>Price paid <input id="calcAmount" type="text" inputmode="decimal" value="49.99" autocomplete="off"></label>
+  <label>Country <select id="calcCur"><option value="USD">United States ($)</option><option value="GBP">United Kingdom (£)</option><option value="JPY">Japan (¥)</option></select></label>
+  <label>Year <select id="calcYear"><option>1997</option></select></label>
+</form>
+<div id="calcOut" aria-live="polite"><noscript><p class="gf-note">The calculator needs JavaScript. The table below gives the answer for three common prices in every year.</p></noscript></div>
+<h2>What a typical game price comes to today</h2>
+<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Year paid</th><th scope="col">$49.99 in the US</th><th scope="col">£39.99 in the UK</th><th scope="col">¥5,800 in Japan</th></tr></thead><tbody>${rows}</tbody></table></div>
+<p class="gf-note">US and UK figures are in ${esc(target)} money; Japan uses the ${esc(data.cpi.JPY.target.period)}. A dash means no official index is loaded for that year (UK CPI starts in 1988). These are sums on example prices, not launch prices. <a href="/about/methodology/">Methodology and sources</a>.</p>
+<h2>More to work out</h2>${TOOL_CARDS}`;
+  return shell({ title: 'Video game inflation calculator: old game prices in today\'s money | Gameflation', description: `What would a $49.99 game from 1997 cost today? Enter any price and year from ${ys[0]} on for the US, UK or Japan and get today's money and hours of work.`, canonical: url, body,
+    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'WebApplication', name: 'Video game inflation calculator', url: SITE + url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }] },
+    scripts: `<script>const GF_DATA=${JSON.stringify(liteData).replace(/</g, '\\u003c')};</script><script src="/assets/gf-core.js"></script><script src="/assets/gf-tools.js"></script>` });
+}
+// Console match-ups. Only published when both sides have a US launch price and an index for their year.
+const PAIRS = [['c-13', 'c-09', 'snes-vs-mega-drive', 'SNES', 'Mega Drive / Genesis'], ['c-22', 'c-20', 'n64-vs-playstation', 'Nintendo 64', 'PlayStation'], ['c-05', 'c-07', 'nes-vs-master-system', 'NES', 'Master System'],
+  ['c-11', 'c-14', 'game-boy-vs-game-gear', 'Game Boy', 'Game Gear'], ['c-18', 'c-20', 'saturn-vs-playstation', 'Saturn', 'PlayStation'], ['c-25', 'c-26', 'dreamcast-vs-ps2', 'Dreamcast', 'PlayStation 2'],
+  ['c-26', 'c-29', 'ps2-vs-xbox', 'PlayStation 2', 'Xbox'], ['c-28', 'c-29', 'gamecube-vs-xbox', 'GameCube', 'Xbox'], ['c-33', 'c-35', 'xbox-360-vs-ps3', 'Xbox 360', 'PlayStation 3'],
+  ['c-39', 'c-40', 'ps4-vs-xbox-one', 'PlayStation 4', 'Xbox One'], ['c-45', 'c-44', 'ps5-vs-xbox-series-x', 'PlayStation 5', 'Xbox Series X'], ['c-20', 'c-45', 'playstation-vs-ps5', 'PlayStation', 'PlayStation 5'],
+  ['c-13', 'c-50', 'snes-vs-switch-2', 'SNES', 'Switch 2'], ['c-22', 'c-41', 'n64-vs-switch', 'Nintendo 64', 'Switch'], ['c-11', 'c-42', 'game-boy-vs-switch-lite', 'Game Boy', 'Switch Lite']]
+  .map(([a, b, slug, na, nb]) => ({ a: HW_BY[a], b: HW_BY[b], slug, na, nb }))
+  .filter((p) => { if (!p.a || !p.b) throw new Error('compare pair: unknown console in ' + p.slug); return [p.a, p.b].every((h) => h.origUSD != null && GF.adjust(h.origUSD, 'USD', h.year)); });
+function pairPage(p) {
+  const url = `/compare/${p.slug}/`, trail = [['Home', '/'], ['Compare', '/compare/'], [`${p.na} vs ${p.nb}`, url]];
+  const f = (h, c) => { const amt = h['orig' + c]; return { amt, adj: amt != null ? GF.adjust(amt, c, h.year) : null, hrs: amt != null ? GF.hours(amt, c, h.year) : null }; };
+  const A = f(p.a, 'USD'), B = f(p.b, 'USD');
+  const hi = A.adj.exact >= B.adj.exact ? p.a : p.b, lo = hi === p.a ? p.b : p.a;
+  const pct = Math.round((Math.max(A.adj.exact, B.adj.exact) / Math.min(A.adj.exact, B.adj.exact) - 1) * 100);
+  const verdict = pct === 0 ? `In ${esc(target)} money the two cost about the same.` : `In ${esc(target)} money the <b>${esc(hi.name)}</b> cost about <b>${pct}% more</b> than the ${esc(lo.name)}.`;
+  const row = (name, fn) => `<tr><th scope="row">${name}</th><td>${fn(p.a)}</td><td>${fn(p.b)}</td></tr>`;
+  const money = (c) => (h) => { const x = f(h, c); return x.amt == null ? 'Unknown' : `${fmt(x.amt, c)}${x.adj ? ` → <b>${fmt(x.adj.value, c)}</b>` : ' → no index for that year'}`; };
+  const body = `${crumbs(trail)}
+<h1>${esc(p.na)} vs ${esc(p.nb)}: which cost more at launch?</h1>
+<p class="gf-answer">The ${esc(p.a.name)} launched in the US in ${p.a.year} at <b>${fmt(A.amt, 'USD')}</b>, about <b>${fmt(A.adj.value, 'USD')}</b> today. The ${esc(p.b.name)} launched in ${p.b.year} at <b>${fmt(B.amt, 'USD')}</b>, about <b>${fmt(B.adj.value, 'USD')}</b> today. ${verdict}</p>
+<div class="gf-table-wrap"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">United States</th><th scope="col">${hwName(p.a)}</th><th scope="col">${hwName(p.b)}</th></tr></thead><tbody>
+${row('Launch year', (h) => h.year)}
+${row('US launch price', (h) => fmt(h.origUSD, 'USD'))}
+${row('Evidence', (h) => chip(hwStatus(h, 'USD')))}
+${row(`In ${esc(target)} money`, (h) => `<b>${fmt(f(h, 'USD').adj.value, 'USD')}</b>`)}
+${row('Hours of work at the US wage of the time', (h) => { const x = f(h, 'USD').hrs; return x ? `${x.hours.toFixed(1)}h` : 'unavailable'; })}
+${row('UK launch price → today', money('GBP'))}
+${row('Japan launch price → today', money('JPY'))}
+${[p.a, p.b].every((h) => /\d/.test(String(h.units || ''))) ? row('Reported lifetime sales', (h) => esc(h.units)) : ''}
+</tbody></table></div>
+<p class="gf-note">Both sides use the same market, the same kind of price (console launch price) and the same target month. Launch bundles differed from console to console and are not adjusted for. Hours of work show “unavailable” where no official wage figure is loaded for that year. Console launch prices are labelled estimated until checked against evidence. <a href="/about/methodology/">Methodology</a>.</p>
+<p class="gf-actions"><a class="share-btn" href="/compare/?a=${p.a.id}&amp;b=${p.b.id}&amp;m=USD">COMPARE IN ANOTHER COUNTRY OR AT YOUR OWN PAY</a></p>
+<h2>More match-ups</h2><ul class="gf-links">${PAIRS.filter((x) => x !== p).map((x) => `<li><a href="/compare/${x.slug}/">${esc(x.na)} vs ${esc(x.nb)}</a></li>`).join('')}</ul>`;
+  return shell({ title: `${p.na} vs ${p.nb} launch price, adjusted for inflation | Gameflation`, description: `${p.a.name} (${p.a.year}, ${fmt(A.amt, 'USD')}) against ${p.b.name} (${p.b.year}, ${fmt(B.amt, 'USD')}): what each console's US launch price comes to in today's money, and the hours of work it took.`, canonical: url, body,
+    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
+}
+function comparePage() {
+  const url = '/compare/', trail = [['Home', '/'], ['Compare', url]];
+  const body = `${crumbs(trail)}
+<h1>Compare two games or consoles</h1>
+<p class="gf-answer">Pick any two games or consoles. You get both launch prices in today's money, side by side, for the same country.</p>
+<div class="tl-two">
+  <div class="tl-pick"><label for="cmpA">First game or console</label><input id="cmpA" type="search" placeholder="e.g. Super Nintendo" autocomplete="off"><ul class="tl-results" id="cmpListA" hidden></ul><p class="tl-picked" id="cmpNameA"></p></div>
+  <div class="tl-pick"><label for="cmpB">Second game or console</label><input id="cmpB" type="search" placeholder="e.g. Switch 2" autocomplete="off"><ul class="tl-results" id="cmpListB" hidden></ul><p class="tl-picked" id="cmpNameB"></p></div>
+</div>
+<form class="tl-form" onsubmit="return false">
+  <label>Country <select id="cmpCur"><option value="USD">United States ($)</option><option value="GBP">United Kingdom (£)</option><option value="JPY">Japan (¥)</option></select></label>
+  <label>Your hourly pay today (optional) <input id="cmpPay" type="text" inputmode="decimal" placeholder="e.g. 18.50" autocomplete="off"></label>
+</form>
+<div id="cmpOut" aria-live="polite"><noscript><p class="gf-note">The picker needs JavaScript. The match-ups below work without it.</p></noscript></div>
+<h2>Classic console match-ups</h2>
+<ul class="gf-links">${PAIRS.map((p) => `<li><a href="/compare/${p.slug}/">${esc(p.na)} vs ${esc(p.nb)}</a></li>`).join('')}</ul>
+<h2>More to work out</h2>${TOOL_CARDS}`;
+  return shell({ title: 'Compare game and console launch prices side by side | Gameflation', description: `Compare any two of ${GAMES.length} games and ${HW.length} consoles: launch price, today's money and hours of work, for the US, UK or Japan.`, canonical: url, body,
+    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] }, scripts: dataScript });
+}
+function childhoodPage() {
+  const url = '/what-did-your-childhood-cost/', trail = [['Home', '/'], ['What did your childhood cost?', url]];
+  const body = `${crumbs(trail)}
+<h1>What did your childhood cost?</h1>
+<p class="gf-answer">Add the consoles and games you remember having. Gameflation adds them up at their launch prices, then shows the total in ${esc(target)} money and the hours of work it took.</p>
+<form class="tl-form" onsubmit="return false">
+  <label>Where you grew up <select id="kidCur"><option value="USD">United States ($)</option><option value="GBP">United Kingdom (£)</option><option value="JPY">Japan (¥)</option></select></label>
+</form>
+<div class="tl-pick"><label for="kidAdd">Add a console or game</label><input id="kidAdd" type="search" placeholder="e.g. Game Boy, Tetris, Final Fantasy VII" autocomplete="off"><ul class="tl-results" id="kidList" hidden></ul></div>
+<ul class="tl-items" id="kidItems"><li class="tl-none">Nothing added yet. Start with the console that was under the telly.</li></ul>
+<div id="kidOut" aria-live="polite"><noscript><p class="gf-note">This tool needs JavaScript. You can still look up any game from the <a href="/games/">A–Z list</a>.</p></noscript></div>
+<h2>How it works</h2>
+<ul class="gf-list"><li>Each item starts at its launch price for your country. If you remember paying something else, type that and the year; it is then labelled as your memory.</li>
+<li>Every item is adjusted from its own year before the figures are added up. Currencies are never mixed.</li>
+<li>A game that came in the box with a console is counted once, with the console. Gifts are totalled separately from what you bought yourself.</li>
+<li>If an item has no price or no official index for its year, the total is labelled partial and the gap is listed.</li>
+<li>Your list is kept on this device only. A shared link carries the list of items, never the prices you typed.</li></ul>
+<h2>More to work out</h2>${TOOL_CARDS}`;
+  return shell({ title: 'What did your childhood cost? Add up your games in today\'s money | Gameflation', description: `Add the consoles and games you grew up with and see the total at launch prices, in today's money and in hours of work. ${GAMES.length} games, ${HW.length} consoles, a receipt to share.`, canonical: url, body,
+    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'WebApplication', name: 'What did your childhood cost?', url: SITE + url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }] }, scripts: dataScript });
+}
+
+// ---------------------------------------------------------------------------
 const pages = [];
 const gameList = only.length ? only.map((id) => { if (!BY_ID[id]) throw new Error('unknown id ' + id); return BY_ID[id]; }) : GAMES;
 for (const g of gameList) { write(`games/${g.id}/index.html`, gamePage(g)); pages.push(`/games/${g.id}/`); }
@@ -370,9 +516,18 @@ if (!only.length) {
   write('consoles/index.html', indexPage('consoles')); pages.push('/consoles/');
   write('franchises/index.html', indexPage('franchises')); pages.push('/franchises/');
   write('about/methodology/index.html', methodologyPage()); pages.push('/about/methodology/');
+  for (const y of YEARS) { write(`years/${y}/index.html`, yearPage(y)); pages.push(`/years/${y}/`); }
+  write('years/index.html', yearsIndex()); pages.push('/years/');
+  write('video-game-inflation-calculator/index.html', calculatorPage()); pages.push('/video-game-inflation-calculator/');
+  write('compare/index.html', comparePage()); pages.push('/compare/');
+  for (const p of PAIRS) { write(`compare/${p.slug}/index.html`, pairPage(p)); pages.push(`/compare/${p.slug}/`); }
+  write('what-did-your-childhood-cost/index.html', childhoodPage()); pages.push('/what-did-your-childhood-cost/');
+  write('assets/gf-core.js', coreJs);
+  write('assets/gf-data.js', gfDataJs + '\n' + coreJs);
+  write('assets/gf-tools.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-tools.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
-write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8'));
+write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);

@@ -72,7 +72,22 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('art paths relative, not encoded', () => { assert(!/https?:\/\/[^"']*netlify\.app\/art/.test(home)); assert(!/encodeURIComponent\([^)]*(art|driveFile)/.test(home)); });
   const sitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
   const locs = [...sitemap.matchAll(/<loc>https:\/\/gameflation\.com([^<]*)<\/loc>/g)].map((m) => m[1]);
-  t('sitemap lists every game, console and franchise page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4));
+  const yearSet = [...new Set(games.map((g) => g.year))];
+  const pairs = locs.filter((u) => /^\/compare\/[^/]+\/$/.test(u));
+  // home + games + console hubs + franchises + 4 indexes/methodology + year hubs + years index + 3 tools + console match-ups
+  t('sitemap lists every game, console, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length));
+  t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a href="\/games\/[^"]+\/">/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
+  t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });
+  t('tools: calculator, compare and childhood pages carry their scripts and a no-JavaScript note', () => {
+    for (const [u, id] of [['video-game-inflation-calculator', 'calcAmount'], ['compare', 'cmpA'], ['what-did-your-childhood-cost', 'kidAdd']]) {
+      const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
+      assert(h.includes(`id="${id}"`) && h.includes('/assets/gf-tools.js') && h.includes('<noscript>'), u);
+    }
+    assert(fs.readFileSync(path.join(DIST, 'assets/gf-data.js'), 'utf8').startsWith('const GF_DATA='));
+  });
+  t('calculator table reproduces the site calculation', () => { const h = fs.readFileSync(path.join(DIST, 'video-game-inflation-calculator/index.html'), 'utf8'); assert(h.includes(`<td>${GF.fmtMoney(GF.adjust(49.99, 'USD', 1997).value, 'USD')}</td>`)); });
+  t('old whole-site copy under /art/ is gone', () => assert(!fs.existsSync(path.join(DIST, 'art/index.html'))));
+  t('homepage has one h1 and no hidden text block', () => { assert.strictEqual((home.match(/<h1[\s>]/g) || []).length, 1); assert(!/clip:rect\(0,0,0,0\);white-space:nowrap" aria-hidden/.test(home)); });
   t('sitemap URLs all exist', () => locs.forEach((u) => assert(exists(u), u)));
   t('sitemap has no duplicates', () => assert.strictEqual(new Set(locs).size, locs.length));
   t('genuine 404 page', () => assert(/noindex/.test(fs.readFileSync(path.join(DIST, '404.html'), 'utf8'))));
@@ -83,6 +98,11 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     const html = fs.readFileSync(f, 'utf8');
     const markup = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
     for (const m of markup.matchAll(/(?:href|src)="(\/[^"]*)"/g)) { const u = m[1].replace(/&amp;/g, '&'); if (u.startsWith('//')) continue; if (!exists(u)) broken.add(`${path.relative(DIST, f)} -> ${u}`); }
+    const relAny = '/' + path.relative(DIST, f).split(path.sep).join('/');
+    const h1Any = (html.match(/<h1[\s>]/g) || []).length;
+    if (h1Any !== 1) broken.add(`${relAny}: ${h1Any} h1`);
+    if (!/<meta name="description" content="[^"]{50,}/.test(html) && !/noindex/.test(html)) broken.add(`${relAny}: description`);
+    if (!/rel="canonical"/.test(html) && !/noindex/.test(html)) broken.add(`${relAny}: canonical missing`);
     if (f.includes(`${path.sep}games${path.sep}`) && !f.endsWith(`games${path.sep}index.html`)) {
       const rel = '/' + path.relative(DIST, path.dirname(f)).split(path.sep).join('/') + '/';
       const h1 = (html.match(/<h1[\s>]/g) || []).length;
@@ -91,7 +111,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       if (!/property="og:title"/.test(html) || !/class="gf-answer"/.test(html)) broken.add(`${rel}: og/answer`);
     }
   }
-  t('no broken internal links; game pages have one h1, canonical, og, answer', () => assert.deepStrictEqual([...broken].slice(0, 20), []));
+  t('no broken internal links; every page has one h1, a description and a canonical; game pages have og and answer', () => assert.deepStrictEqual([...broken].slice(0, 20), []));
 }
 
 console.log(`${passed} passed, ${failed} failed`);

@@ -1,0 +1,55 @@
+/* Tools and hubs added Dec 2026: years, calculator, compare, childhood cost. */
+.gf-nav{row-gap:0}
+.gf-nav a{min-height:44px;display:inline-flex;align-items:center}
+.gf-pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0}
+.gf-years{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0;padding:0}
+.gf-years a{display:inline-flex;align-items:center;justify-content:center;min-width:64px;min-height:44px;padding:0 10px;border:2px solid var(--border);background:var(--card);color:var(--text);text-decoration:none;font-weight:700}
+.gf-years a:hover{border-color:var(--accent);color:var(--accent)}
+.gf-years small{color:var(--text3);font-weight:400;margin-left:6px}
+.tl-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0;padding:14px;background:var(--card);border:2px solid var(--border);border-radius:var(--radius)}
+.tl-form label,.tl-row-ctl label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--text2)}
+.tl-form input,.tl-form select,.tl-row-ctl input,.tl-row-ctl select,.tl-pick input{min-height:46px;padding:0 12px;border:2px solid var(--border);background:var(--price-bg);color:var(--text);font-family:'Inter',sans-serif;font-size:16px;border-radius:var(--radius);width:100%;min-width:0}
+.tl-form input:focus-visible,.tl-form select:focus-visible,.tl-row-ctl input:focus-visible,.tl-row-ctl select:focus-visible,.tl-pick input:focus-visible,.tl-x:focus-visible,.tl-results button:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.tl-two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:640px){.tl-two{grid-template-columns:1fr}}
+.tl-pick{background:var(--card);border:2px solid var(--border);border-radius:var(--radius);padding:12px;min-width:0}
+.tl-pick>label{display:block;font-size:13px;font-weight:600;color:var(--text2);margin-bottom:6px}
+.tl-picked{margin:10px 0 0;font-weight:700;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;overflow-wrap:anywhere}
+.tl-empty{color:var(--text3);font-weight:400}
+.tl-results{list-style:none;margin:6px 0 0;padding:0;border:2px solid var(--border);background:var(--price-bg);max-height:320px;overflow:auto}
+.tl-results button{display:block;width:100%;text-align:left;min-height:46px;padding:8px 12px;border:0;border-bottom:1px solid var(--border2);background:transparent;color:var(--text);font-family:'Inter',sans-serif;font-size:15px;cursor:pointer}
+.tl-results button:hover{background:var(--card);color:var(--accent)}
+.tl-results small{color:var(--text3)}
+.tl-none{padding:12px;color:var(--text3);list-style:none}
+.tl-x{flex:none;width:44px;height:44px;border:2px solid var(--border);background:transparent;color:var(--text2);font-size:22px;line-height:1;cursor:pointer;border-radius:var(--radius)}
+.tl-x:hover{border-color:var(--accent);color:var(--accent)}
+.tl-items{list-style:none;margin:14px 0;padding:0;display:grid;gap:10px}
+.tl-row{background:var(--card);border:2px solid var(--border);border-radius:var(--radius);padding:12px}
+.tl-row-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.tl-name{font-weight:700;color:var(--text);overflow-wrap:anywhere}
+.tl-name small{color:var(--text3);font-weight:400}
+.tl-row-price{margin:4px 0 10px;color:var(--text2)}
+.tl-row-price b{color:var(--accent)}
+.tl-row-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.tl-cmp td,.tl-cmp th{width:33%}
+.tl-cmp b{color:var(--accent)}
+.tl-partial{border-left-color:var(--accent2)}
+.tl-big{font-size:var(--font-size-base,10px)}
+.gf-main .share-btn{min-height:44px;display:inline-flex;align-items:center}
+.tl-cta{font-family:'Press Start 2P',monospace;font-size:12px;line-height:1.7;color:var(--accent2);text-align:center;margin:26px 0 6px}
+.mode-smooth .tl-cta{font-family:'Anton',sans-serif;font-size:26px;letter-spacing:.5px}
+.gf-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:14px 0;padding:0;list-style:none}
+.gf-cards a{display:block;height:100%;padding:14px;background:var(--card);border:2px solid var(--border);color:var(--text);text-decoration:none;box-shadow:5px 5px 0 var(--accent)}
+.gf-cards a b{display:block;color:var(--accent2);margin-bottom:6px}
+.gf-cards a span{color:var(--text2);font-size:14px}
+.gf-main{overflow-wrap:anywhere}
+.gf-table th,.gf-table td{overflow-wrap:normal}
+.gf-nav{font-size:9px;gap:0 18px}
+.mode-smooth .gf-nav{font-size:14px}
+.gf-main .share-btn{font-size:9px;padding:6px 12px;line-height:1.5}
+.mode-smooth .gf-main .share-btn{font-size:13px}
+.gf-main .ev-chip{font-size:7px}
+.mode-smooth .gf-main .ev-chip{font-size:10px}
+.gf-table.tl-fit{min-width:0;table-layout:fixed}
+.gf-table.tl-fit th,.gf-table.tl-fit td{overflow-wrap:anywhere}
+@media(max-width:520px){.gf-table.tl-fit{font-size:13px}.gf-table.tl-fit th,.gf-table.tl-fit td{padding:8px 6px}.gf-nav{gap:0 14px;padding:6px 12px}}

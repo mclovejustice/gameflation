@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#f7c948">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/art/banner-art.jpg">
+<link rel="preload" as="image" href="/art/banner-art.jpg" imagesrcset="/art/banner-art-720.jpg 720w, /art/banner-art.jpg 1322w" imagesizes="(max-width:1240px) calc(100vw - 40px), 1160px">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://gameflation.com/">
 
@@ -778,7 +778,7 @@ body.mode-pixel,body.mode-smooth{
   background-image:radial-gradient(rgba(255,255,255,0.05) 1px,transparent 1px);
   background-size:6px 6px;
 }
-body.mode-pixel{--font-vt:'VT323',monospace}
+body.mode-pixel{--font-vt:'VT323',monospace;--font-size-base:10px;--font-size-card:9px;--font-size-small:8px;--font-size-label:8px}
 body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monospace;--radius:0px;--card-shadow:6px 6px 0}
 .mode-smooth h1,.mode-smooth h2,.mode-smooth .gf-main h1,.mode-smooth .gf-main h2,.mode-smooth .section-title{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.5px}
 
@@ -850,6 +850,16 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 .mode-smooth .sc-card .stk{font-family:'Anton',sans-serif;font-size:22px}
 .mode-smooth .sc-card .now{font-family:'Inter',sans-serif;font-weight:700;font-size:16px}
 .tabs{border-top:4px solid #4B3577}
+.sc-tools{padding-top:0}
+.sc-card .ds{font-family:'VT323',monospace;font-size:20px;line-height:1.3;color:#CFC2E8}
+.mode-smooth .sc-card .ds{font-family:'Inter',sans-serif;font-size:15px;line-height:1.5}
+.sc-tools .sc-card .go{margin-top:auto}
+.sc-years{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:28px}
+.sc-years .sc-note{margin-right:6px}
+.sc-years a{display:inline-flex;align-items:center;justify-content:center;min-width:58px;min-height:44px;padding:0 8px;border:2px solid #4B3577;background:#2A1C4A;color:#F6EEFF;text-decoration:none;font-family:'VT323',monospace;font-size:22px}
+.mode-smooth .sc-years a{font-family:'Space Mono',monospace;font-size:14px;font-weight:700}
+.sc-years a:hover,.sc-years a:focus-visible{border-color:#FF8A3D;color:#FF8A3D}
+a.tab{display:block;text-decoration:none}
 .gf-logo{color:#F6EEFF}.gf-logo span{color:#FF8A3D}
 .gf-head .gf-mode{margin-left:auto}
 .mode-smooth .gf-logo{font-family:'Anton',sans-serif;font-weight:400;font-size:28px}
@@ -885,12 +895,16 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
     <button class="tab" onclick="switchTab('franchises',this);closeMobileNav()">🏆 FRANCHISES</button>
     <button class="tab" onclick="switchTab('facts',this);closeMobileNav()">💡 FUN FACTS</button>
     <button class="tab" onclick="switchTab('explainer',this);closeMobileNav()">❓ HOW IT WORKS</button>
+    <a class="tab" href="/what-did-your-childhood-cost/">🧾 CHILDHOOD COST</a>
+    <a class="tab" href="/compare/">⚖️ COMPARE TWO</a>
+    <a class="tab" href="/video-game-inflation-calculator/">🧮 CALCULATOR</a>
+    <a class="tab" href="/years/">📅 BY YEAR</a>
   </div>
 </div>
 
 <!-- HERO -->
 <section class="sc-hero">
-  <img class="sc-banner" src="/art/banner-art.jpg" width="1322" height="558" alt="Gameflation banner: a pixel-art hero on a clifftop looks out at a sunset sea and a castle, under the title Gameflation" fetchpriority="high">
+  <img class="sc-banner" src="/art/banner-art.jpg" srcset="/art/banner-art-720.jpg 720w, /art/banner-art.jpg 1322w" sizes="(max-width:1240px) calc(100vw - 40px), 1160px" width="1322" height="558" alt="Gameflation banner: a pixel-art hero on a clifftop looks out at a sunset sea and a castle, under the title Gameflation" fetchpriority="high">
   <div class="sc-hero-row">
     <div class="sc-hero-text">
       <p class="sc-label">WERE GAMES REALLY CHEAPER?</p>
@@ -909,6 +923,16 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 <section class="sc-consoles" aria-labelledby="pickConsole">
   <div class="sc-sec-head"><h2 id="pickConsole" class="sc-h2">Pick a console</h2><span class="sc-note">US LAUNCH PRICES • ADJUSTED TO {{CPI_TARGET_UPPER}}</span></div>
   <div class="sc-grid">{{CONSOLE_GRID}}</div>
+</section>
+
+<section class="sc-consoles sc-tools" aria-labelledby="workItOut">
+  <div class="sc-sec-head"><h2 id="workItOut" class="sc-h2">Work it out</h2><span class="sc-note">FREE TOOLS • NO SIGN-UP</span></div>
+  <div class="sc-grid">
+    <a class="sc-card" href="/what-did-your-childhood-cost/"><span class="strip" style="background:#F7C948"></span><span class="body"><span class="yr">ADD IT ALL UP</span><span class="nm">What did your childhood cost?</span><span class="ds">Add the consoles and games you had. Get the total in today's money and a receipt to share.</span><span class="go">START YOUR RECEIPT →</span></span></a>
+    <a class="sc-card" href="/compare/"><span class="strip" style="background:#FF8A3D"></span><span class="body"><span class="yr">SETTLE IT</span><span class="nm">Compare two</span><span class="ds">Any two games or consoles side by side. SNES vs Switch 2, PlayStation vs PS5.</span><span class="go">PICK TWO →</span></span></a>
+    <a class="sc-card" href="/video-game-inflation-calculator/"><span class="strip" style="background:#5BC8F5"></span><span class="body"><span class="yr">ANY PRICE, ANY YEAR</span><span class="nm">Inflation calculator</span><span class="ds">Type what you paid and when. See today's money and the hours of work.</span><span class="go">OPEN THE CALCULATOR →</span></span></a>
+  </div>
+  <nav class="sc-years" aria-label="Browse by year"><span class="sc-note">BROWSE BY YEAR</span>{{YEAR_LINKS}}</nav>
 </section>
 
 <!-- TABS -->
@@ -1250,24 +1274,7 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 </div>
 
 
-<!-- SEO: static content for search engine crawling -->
-<div style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap" aria-hidden="true">
-  <h1>Gameflation — Retro Video Game Prices Adjusted for Inflation</h1>
-  <h2>Classic game launch prices in USD, GBP and JPY adjusted for inflation</h2>
-  <p>Gameflation shows what retro video games cost at launch, adjusted for inflation with official price indices. Browse {{GAME_COUNT}} games across NES, SNES, Sega Mega Drive, Nintendo 64, Game Boy and PlayStation. See original launch prices in US dollars, British pounds and Japanese yen, plus how many hours of work it took to buy each game at average wages of the time.</p>
-  <h2>Consoles covered</h2>
-  <p>Nintendo Entertainment System (NES), Super Nintendo (SNES), Sega Mega Drive (Genesis), Nintendo 64 (N64), Game Boy, Game Boy Color, Game Boy Advance, PlayStation, PlayStation 2, Sega Saturn, Sega Dreamcast, Atari 2600, Neo Geo and more.</p>
-  <h2>Featured NES games and launch prices</h2>
-  <p>Super Mario Bros. ($29.99, 1985), The Legend of Zelda ($49.99, 1986), Metroid ($29.99, 1987), Mega Man 2 ($39.99, 1989), Castlevania ($39.99, 1987), Contra ($39.99, 1988), Tecmo Super Bowl, Duck Tales, Ninja Gaiden, Battletoads.</p>
-  <h2>Featured SNES games and launch prices</h2>
-  <p>Super Mario World ($49.99, 1990), The Legend of Zelda: A Link to the Past ($49.99, 1991), Super Metroid ($59.99, 1994), Donkey Kong Country ($59.99, 1994), Street Fighter II ($69.99, 1992), Final Fantasy VI ($69.99, 1994), Chrono Trigger ($74.99, 1995), Secret of Mana ($54.99, 1993).</p>
-  <h2>Featured PlayStation games and launch prices</h2>
-  <p>Gran Turismo ($49.99, 1997), Final Fantasy VII ($49.99, 1997), Metal Gear Solid ($49.99, 1998), Tekken 3 ($49.99, 1998), Crash Bandicoot ($49.99, 1996), Resident Evil 2 ($49.99, 1998), Silent Hill ($49.99, 1999), Castlevania Symphony of the Night ($49.99, 1997).</p>
-  <h2>Video game franchise price history</h2>
-  <p>Super Mario, The Legend of Zelda, Final Fantasy, Sonic the Hedgehog, Mega Man, Castlevania, Street Fighter, Mortal Kombat, Resident Evil, Gran Turismo, Crash Bandicoot, Metal Gear, Pokemon, Grand Theft Auto, Tomb Raider, Tekken, Donkey Kong, Metroid, Doom, Halo, Call of Duty, FIFA, Assassin's Creed, God of War, Fallout, Fire Emblem.</p>
-</div>
 
-<!-- End SEO content -->
 <div id="franchisesTab" class="tab-content">
   <div class="main" style="padding:24px 12px 40px">
     <div style="max-width:1000px;margin:0 auto 20px">

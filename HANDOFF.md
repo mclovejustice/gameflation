@@ -51,3 +51,10 @@ node scripts/report.js         # reports/
 ```
 
 Data lives in `data/` (see `data/README.md`). The page template is `src/index.html` plus `src/js/` and `src/css/`.
+
+## Added 18 Dec 2026 (after the Sunset Cartridge restyle)
+
+* **Fixed:** homepage had two h1s (hidden keyword block removed; it also carried stale prices); the old whole-site copy at `/art/index.html` is deleted; methodology page no longer scrolls sideways on phones; 8-bit small text raised from 6px to 8px; menu and button text on generated pages raised to 9px; "null" no longer shown for consoles without a sales figure.
+* **Built from the brief (sections 03 and 05):** `/years/` + a hub per release year; `/video-game-inflation-calculator/`; `/compare/` (any two games or consoles, optional personal hourly pay, used on screen only) + 15 console match-ups such as `/compare/snes-vs-switch-2/`; `/what-did-your-childhood-cost/` (launch price or remembered price with year, gifts kept apart, bundled games counted once, partial totals labelled, downloadable receipt, share link without typed prices).
+* Client code: `src/js/gf-tools.js`; styles: `src/css/tools.css`; page generators are in `scripts/build.js`. All figures go through `GF.adjust` / `GF.hours`.
+* **Still not built (need decisions, accounts or evidence):** new platforms (PS2, GameCube…), Retro Store and Amazon/eBay links, ads, birthday timeline, daily quiz, saved collections, price sourcing for the 1,211 estimated prices, local copies of console photos.
