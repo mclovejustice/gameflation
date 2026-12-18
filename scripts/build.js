@@ -189,7 +189,7 @@ ${scripts || ''}
 }
 const crumbs = (list) => `<nav class="gf-crumbs" aria-label="Breadcrumb">${list.map(([n, u], i) => (i < list.length - 1 ? `<a href="${u}">${esc(n)}</a> › ` : `<span aria-current="page">${esc(n)}</span>`)).join('')}</nav>`;
 const crumbsLd = (list) => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + u })) });
-const chip = (st) => `<span class="ev-chip ev-${st}" title="${esc(GF.STATUS[st].help)}">${GF.STATUS[st].short}</span>`;
+const chip = (st) => st === 'estimated' ? '' : `<span class="ev-chip ev-${st}" title="${esc(GF.STATUS[st].help)}">${GF.STATUS[st].short}</span>`;
 function titleCard(g, big) {
   const p = PLAT[g.platform];
   return `<div class="title-card${big ? ' big' : ''}" role="img" aria-label="${esc(g.title)} — ${esc(p.name)} ${g.year} (no box art yet)"><div class="title-card-sys">${esc(p.name)}</div><div class="title-card-name">${esc(g.title)}</div><div class="title-card-year">${g.year}</div></div>`;
@@ -355,7 +355,7 @@ function methodologyPage() {
   const body = `${crumbs([['Home', '/'], ['Methodology', '/about/methodology/']])}
 <h1>Methodology and sources</h1>
 <h2>Evidence labels</h2>
-<ul class="gf-list">${Object.entries(GF.STATUS).map(([k, s]) => `<li>${chip(k)} ${esc(s.help)} <small>(${counts[k] || 0} territory prices)</small></li>`).join('')}</ul>
+<ul class="gf-list">${Object.entries(GF.STATUS).map(([k, s]) => `<li><b>${esc(s.label)}:</b> ${esc(s.help)} <small>(${counts[k] || 0} territory prices)</small></li>`).join('')}</ul>
 <p>Each game is stored once per platform, with a separate record for each territory: country, currency, release date, amount, price type, evidence link and evidence label. A missing amount is never treated as zero.</p>
 <h2>Inflation</h2>
 <p><b>Adjusted price = original local price × target index ÷ launch-period index</b>, always within one country's own series. When only the launch year is known, the annual average for that year is used. Results are rounded to the nearest whole unit. If the index for a year is not loaded, no adjusted figure is shown.</p>

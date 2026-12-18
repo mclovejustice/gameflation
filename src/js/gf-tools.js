@@ -9,7 +9,7 @@
   var D = GF_DATA;
   function num(v) { var n = parseFloat(String(v).replace(/[^0-9.]/g, '')); return isFinite(n) && n > 0 ? n : null; }
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
-  function chip(st) { var s = GF.STATUS[st] || GF.STATUS.unknown; return '<span class="ev-chip ev-' + st + '" title="' + esc(s.help) + '">' + s.short + '</span>'; }
+  function chip(st) { if (st === 'estimated') return ''; var s = GF.STATUS[st] || GF.STATUS.unknown; return '<span class="ev-chip ev-' + st + '" title="' + esc(s.help) + '">' + s.short + '</span>'; }
   function hrs(h) { return h ? h.hours.toFixed(1) + 'h' : 'unavailable'; }
 
   // ---------- shared catalogue of things you can pick ----------

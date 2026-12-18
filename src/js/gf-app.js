@@ -38,6 +38,7 @@ function tooltipHTML(orig, year, cur) {
 }
 function evChip(status) {
   const s = GF.STATUS[status] || GF.STATUS.unknown;
+  if (status === 'estimated') return ''; // the default state gets no badge
   return `<span class="ev-chip ev-${status}" title="${GF.esc(s.help)}">${s.short}</span>`;
 }
 function titleCardHTML(title, platName, year, big) {
