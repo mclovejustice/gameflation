@@ -142,9 +142,9 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
 </head>
-<body class="mode-pixel gf-page">
+<body class="mode-smooth gf-page">
 <header class="gf-head"><a class="gf-logo" href="/">GAME<span>FLATION</span></a>
-<button class="share-btn gf-theme" type="button" onclick="gfToggle()" aria-label="Switch display mode"><span id="themeLabel">SMOOTH MODE</span></button></header>
+<button class="share-btn gf-theme" type="button" onclick="gfToggle()" aria-label="Switch display mode"><span id="themeLabel">16-BIT MODE</span></button></header>
 ${NAV}
 <main class="gf-main">
 ${body}
@@ -152,7 +152,7 @@ ${body}
 <footer class="gf-foot">Prices adjusted with official indices to ${esc(target)} (US: BLS CPI-U · UK: ONS CPI) — <a href="/about/methodology/">methodology and sources</a>. Gameflation is an independent fan site.</footer>
 <script>
 function gfToggle(){var b=document.body,s=b.classList.contains('mode-pixel');b.classList.toggle('mode-pixel',!s);b.classList.toggle('mode-smooth',s);document.getElementById('themeLabel').textContent=s?'16-BIT MODE':'SMOOTH MODE';try{localStorage.setItem('gfMode',s?'smooth':'pixel')}catch(e){}}
-try{if(localStorage.getItem('gfMode')==='smooth')gfToggle()}catch(e){}
+try{if(localStorage.getItem('gfMode')==='pixel')gfToggle()}catch(e){}
 function gfShare(t,u){var d={title:t,text:t,url:u};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t+'\\n'+u).then(function(){var e=document.getElementById('gfToast');if(e){e.hidden=false;setTimeout(function(){e.hidden=true},2000)}})}else{prompt('Copy this link:',u)}}
 </script>
 </body>

@@ -11,7 +11,7 @@
   "facts": [
    {
     "icon": "💰",
-    "text": "Super Mario Bros. launched at <b>$29.99</b> in 1985 — that's about <b>$96</b> in today's money. By contrast, Super Mario Odyssey at $59.99 in 2017 is only <b>$80</b> today. Games got cheaper in real terms."
+    "text": "Super Mario Bros. launched at <b>$29.99</b> in 1985 — that's about <b>{{adj:USD:29.99:1985}}</b> in today's money. By contrast, Super Mario Odyssey at $59.99 in 2017 is only <b>{{adj:USD:59.99:2017}}</b> today. Games got cheaper in real terms."
    },
    {
     "icon": "📦",
@@ -113,7 +113,7 @@
   "facts": [
    {
     "icon": "🥇",
-    "text": "The original Zelda's <b>$49.99</b> price tag in 1986 equals about <b>$155</b> today. Tears of the Kingdom at <b>$69.99</b> in 2023 is only <b>$72</b> in real terms — the most expensive Zelda ever was actually the cheapest in real money."
+    "text": "The original Zelda's <b>$49.99</b> price tag in 1987 (US) equals about <b>{{adj:USD:49.99:1987}}</b> today. Tears of the Kingdom at <b>$69.99</b> in 2023 is only <b>{{adj:USD:69.99:2023}}</b> in real terms — the most expensive Zelda ever was actually the cheapest in real money."
    },
    {
     "icon": "💾",
@@ -222,7 +222,7 @@
   "facts": [
    {
     "icon": "🎰",
-    "text": "Final Fantasy VI launched at <b>$69.99</b> in 1994 — equivalent to <b>$157</b> today. FF16 at $69.99 in 2023 is only <b>$72</b> in real terms. The series' most expensive entry in nominal dollars was actually cheaper in real money."
+    "text": "Final Fantasy VI launched at <b>$69.99</b> in 1994 — equivalent to <b>{{adj:USD:69.99:1994}}</b> today. FF16 at $69.99 in 2023 is only <b>{{adj:USD:69.99:2023}}</b> in real terms. The series' most expensive entry in nominal dollars was actually cheaper in real money."
    },
    {
     "icon": "📼",
@@ -532,7 +532,7 @@
    },
    {
     "icon": "🕹️",
-    "text": "Super Castlevania IV at <b>$59.99</b> in 1991 cost the equivalent of <b>$134</b> today — it was one of the priciest SNES launch titles, justified by its massive Mode 7 showpiece levels."
+    "text": "Super Castlevania IV at <b>$59.99</b> in 1991 cost the equivalent of <b>{{adj:USD:59.99:1991}}</b> today — it was one of the priciest SNES launch titles, justified by its massive Mode 7 showpiece levels."
    }
   ],
   "totalSales": "40M+",
@@ -637,7 +637,7 @@
   "facts": [
    {
     "icon": "💸",
-    "text": "Street Fighter II on SNES launched at <b>$69.99</b> in 1992 — the equivalent of <b>$154</b> today. Capcom charged the premium because everyone wanted it and nothing else competed."
+    "text": "Street Fighter II on SNES launched at <b>$69.99</b> in 1992 — the equivalent of <b>{{adj:USD:69.99:1992}}</b> today. Capcom charged the premium because everyone wanted it and nothing else competed."
    },
    {
     "icon": "🏬",
@@ -1204,7 +1204,7 @@
    },
    {
     "icon": "💸",
-    "text": "Red & Blue launched at just <b>$29.99</b> in 1998 — nearly $20 less than a standard N64 game. Nintendo priced Game Boy titles lower deliberately, knowing kids bought them with pocket money. In 2026 money that's about <b>$62</b> — still cheaper than a modern Switch game."
+    "text": "Red & Blue launched at just <b>$29.99</b> in 1998 — nearly $20 less than a standard N64 game. Nintendo priced Game Boy titles lower deliberately, knowing kids bought them with pocket money. In today's money that's about <b>{{adj:USD:29.99:1998}}</b> — still cheaper than a modern Switch game."
    }
   ],
   "totalSales": "480M+",
@@ -1309,11 +1309,11 @@
   "facts": [
    {
     "icon": "💰",
-    "text": "GTA V launched at <b>$59.99</b> in 2013 and has since generated over <b>$8 billion</b> in revenue — making it one of the most profitable entertainment products in history. In 2026 money that launch price is about <b>$78</b>."
+    "text": "GTA V launched at <b>$59.99</b> in 2013 and has since generated over <b>$8 billion</b> in revenue — making it one of the most profitable entertainment products in history. In today's money that launch price is about <b>{{adj:USD:59.99:2013}}</b>."
    },
    {
     "icon": "📈",
-    "text": "The original GTA sold for just <b>$29.99</b> in 1997 — the equivalent of <b>$60</b> today. Rockstar's pricing stayed flat for 16 years while development budgets grew from ~$1M to over $250M."
+    "text": "The original GTA sold for just <b>$29.99</b> in 1997 — the equivalent of <b>{{adj:USD:29.99:1997}}</b> today. Rockstar's pricing stayed flat for 16 years while development budgets grew from ~$1M to over $250M."
    }
   ],
   "totalSales": "415M+",
@@ -1570,7 +1570,7 @@
    },
    {
     "icon": "💵",
-    "text": "DKC launched at <b>$59.99</b> in 1994 — about <b>$135</b> today — one of the most expensive SNES games at launch. It still sold 9 million copies, becoming the third best-selling SNES game ever."
+    "text": "DKC launched at <b>$59.99</b> in 1994 — about <b>{{adj:USD:59.99:1994}}</b> today — one of the most expensive SNES games at launch. It still sold 9 million copies, becoming the third best-selling SNES game ever."
    }
   ],
   "totalSales": "65M+",

@@ -472,3 +472,13 @@ function gfFillExplainer() {
       return `<div class="pain-row"><div class="pain-game">${GF.esc(x.g.title)} · ${x.f.year} (${fmt(x.f.amount, 'USD')})</div><div class="pain-bar-wrap"><div class="pain-bar-fill ${lvl}" style="width:${pct}%"><span class="pain-bar-val">${x.f.hours.hours.toFixed(1)}h</span></div></div></div>`; }).join('');
   }
 }
+
+// Figures inside editorial text are written as tokens and computed on display, so they
+// follow the index snapshots: {{adj:USD:49.99:1990}}, {{wage:USD:1990}}, {{hours:USD:49.99:1990}}.
+function gfTok(text) {
+  return String(text || '').replace(/\{\{(adj|wage|hours):(USD|GBP|JPY):([0-9.]+)(?::(\d{4}))?\}\}/g, (m, kind, cur, a, y) => {
+    if (kind === 'wage') { const w = GF_DATA.wages[cur] && GF_DATA.wages[cur].hourly[a]; return w ? GF.SYMBOL[cur] + w.toFixed(2) : 'n/a'; }
+    if (kind === 'hours') { const h = GF.hours(+a, cur, +y); return h ? h.hours.toFixed(1) + ' hours' : 'n/a'; }
+    const r = GF.adjust(+a, cur, +y); return r ? fmt(r.value, cur) : 'n/a';
+  });
+}

@@ -1087,10 +1087,10 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     <!-- Chart 1: Avg price by decade -->
     <div class="chart-card">
       <div class="chart-title">Average game price by decade</div>
-      <div class="chart-sub">Nominal launch price vs inflation-adjusted to 2026 (USD). Games are cheaper in real terms than they were in the 90s.</div>
+      <div class="chart-sub">Average US launch price of catalogue games by decade, and the same prices in {{CPI_TARGET}} money (US CPI-U).</div>
       <div class="chart-legend">
         <span class="legend-item"><span class="legend-box" style="background:#7F77DD"></span>Nominal price</span>
-        <span class="legend-item"><span class="legend-line" style="border-color:#1D9E75"></span>2026 equivalent</span>
+        <span class="legend-item"><span class="legend-line" style="border-color:#1D9E75"></span>Today's equivalent</span>
       </div>
       <div style="position:relative;width:100%;height:280px"><canvas id="chart-decade" role="img" aria-label="Average game prices by decade, nominal vs inflation adjusted"></canvas></div>
     </div>
@@ -1098,7 +1098,7 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     <!-- Chart 2: Hours worked to buy -->
     <div class="chart-card">
       <div class="chart-title">Hours of work to buy a new game</div>
-      <div class="chart-sub">Based on average US hourly wage. A standard NES game in 1987 cost the equivalent of nearly 5 hours of work.</div>
+      <div class="chart-sub">Average hours of work to buy a catalogue game in each year: US launch price ÷ BLS average hourly earnings; UK launch price ÷ ONS median hourly pay (from 1997).</div>
       <div class="chart-legend">
         <span class="legend-item"><span class="legend-box" style="background:#E24B4A"></span>USA</span>
         <span class="legend-item"><span class="legend-box" style="background:#378ADD"></span>UK</span>
@@ -1116,13 +1116,13 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     <!-- Chart 4: Publisher comparison -->
     <div class="chart-card">
       <div class="chart-title">Average launch price by publisher</div>
-      <div class="chart-sub">Did first-party Nintendo titles cost more than third-party? Spoiler: not always.</div>
+      <div class="chart-sub">Average US launch price for publishers with at least six priced games in the catalogue.</div>
       <div style="position:relative;height:320px"><canvas id="chart-publisher" role="img" aria-label="Average launch price by publisher"></canvas></div>
     </div>
 
     <!-- Chart 5: Most expensive inflation adjusted -->
     <div class="chart-card">
-      <div class="chart-title">Most expensive games ever (2026 money)</div>
+      <div class="chart-title">Most expensive catalogue games in today's money</div>
       <div class="chart-sub">The twelve catalogue games with the highest US launch price in today's money (US CPI-U).</div>
       <div style="position:relative;height:420px"><canvas id="chart-expensive" role="img" aria-label="Most expensive retro games adjusted for inflation"></canvas></div>
     </div>
@@ -1166,8 +1166,8 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 <!-- SEO: static content for search engine crawling -->
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap" aria-hidden="true">
   <h1>Gameflation — Retro Video Game Prices Adjusted for Inflation</h1>
-  <h2>Classic game launch prices in USD, GBP and JPY adjusted to 2026</h2>
-  <p>Gameflation shows what retro video games cost at launch, adjusted for inflation to 2026. Browse {{GAME_COUNT}} games across NES, SNES, Sega Mega Drive, Nintendo 64, Game Boy and PlayStation. See original launch prices in US dollars, British pounds and Japanese yen, plus how many hours of work it took to buy each game at average wages of the time.</p>
+  <h2>Classic game launch prices in USD, GBP and JPY adjusted for inflation</h2>
+  <p>Gameflation shows what retro video games cost at launch, adjusted for inflation with official price indices. Browse {{GAME_COUNT}} games across NES, SNES, Sega Mega Drive, Nintendo 64, Game Boy and PlayStation. See original launch prices in US dollars, British pounds and Japanese yen, plus how many hours of work it took to buy each game at average wages of the time.</p>
   <h2>Consoles covered</h2>
   <p>Nintendo Entertainment System (NES), Super Nintendo (SNES), Sega Mega Drive (Genesis), Nintendo 64 (N64), Game Boy, Game Boy Color, Game Boy Advance, PlayStation, PlayStation 2, Sega Saturn, Sega Dreamcast, Atari 2600, Neo Geo and more.</p>
   <h2>Featured NES games and launch prices</h2>
@@ -1185,7 +1185,7 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
   <div class="main" style="padding:24px 12px 40px">
     <div style="max-width:1000px;margin:0 auto 20px">
       <div class="chart-title" style="font-size:clamp(11px,2vw,20px);margin-bottom:8px">🏆 Classic Gaming Franchises</div>
-      <div class="chart-sub" style="margin-bottom:14px">Average launch prices across every entry — adjusted to 2026 money. Some franchises cost the same for 20 years. Others quietly got more expensive.</div>
+      <div class="chart-sub" style="margin-bottom:14px">Average launch prices across every entry — adjusted to today's money with US CPI-U. Some franchises cost the same for 20 years. Others quietly got more expensive.</div>
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
         <input class="pixel-input" type="text" id="franchiseSearch" placeholder="SEARCH FRANCHISES..." oninput="filterFranchises()" style="flex:1;min-width:200px;max-width:400px">
         <div id="franchiseCount" style="font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px"></div>
@@ -1734,7 +1734,7 @@ function renderFranchiseCards(list){
     const gamesHtml=fr.games.map(g=>`<span class="franchise-game-chip">${g.t} (${g.y})</span>`).join('');
     const factsHtml=fr.facts.map(f=>`
       <div class="franchise-fact">
-        <div class="franchise-fact-text">${f.icon} ${f.text}</div>
+        <div class="franchise-fact-text">${f.icon} ${gfTok(f.text)}</div>
       </div>`).join('');
 
     card.innerHTML=`
@@ -1844,7 +1844,7 @@ function openFranchiseModal(fr){
   </div>`;
 
   const factsHtml=fr.facts.map(f=>`
-    <div class="fr-fact"><div class="fr-fact-text">${f.icon} ${f.text}</div></div>`).join('');
+    <div class="fr-fact"><div class="fr-fact-text">${f.icon} ${gfTok(f.text)}</div></div>`).join('');
 
   document.getElementById('frModalBody').innerHTML=`
     <div class="fr-hero">
@@ -2012,7 +2012,7 @@ function shareFranchise(){
 function shareFranchiseCard(name,avgNom,avgAdj,sales){
   const base=window.location.origin+window.location.pathname;
   const url=`${base}?tab=franchises&franchise=${encodeURIComponent(name)}`;
-  const text=`${name} — avg launch price $${avgNom}, worth $${avgAdj} in 2026 money. ${sales} copies sold. 🎮 Check out the full price history on Gameflation!`;
+  const text=`${name} — avg launch price $${avgNom}, worth $${avgAdj} in today's money. ${sales} copies sold. 🎮 Check out the full price history on Gameflation!`;
   const shareData={title:`${name} — Gameflation`,text,url};
   const fallback=()=>{
     navigator.clipboard.writeText(`${text}\n${url}`).then(()=>{
@@ -2133,20 +2133,20 @@ const FUN_FACTS=[
    fact:"A ROM cartridge in the early 90s cost publishers $10-15 per unit to manufacture — before a single penny of development, marketing, or retailer margin. CD-ROMs cost under $1 to press. When the PlayStation arrived in 1995 with CD games, it immediately undercut Nintendo and Sega on retail price by $10-20 per title.",
    impact:"The PS1 era halved the manufacturing cost of games overnight."},
   {icon:"📉",title:"Games are cheaper now than ever — in real terms",category:"INFLATION",color:"#1D9E75",
-   fact:"A standard NES game in 1990 cost $49.99. Adjusted for inflation, that is over $115 in 2026 money. A standard PS5 game at $69.99 is genuinely cheaper in real purchasing power than an SNES cartridge was in 1992. The reason it does not feel that way is because wages have grown slower than we remember.",
-   impact:"You would need to earn $115 today to feel what a 1990 NES purchase felt like."},
+   fact:"A standard NES game in 1990 cost $49.99. Adjusted for inflation, that is about {{adj:USD:49.99:1990}} in today's money. A standard PS5 game at $69.99 is genuinely cheaper in real purchasing power than an SNES cartridge was in 1992. The reason it does not feel that way is because wages have grown slower than we remember.",
+   impact:"You would need to spend about {{adj:USD:49.99:1990}} today to match what a $49.99 game cost in 1990."},
   {icon:"🏭",title:"The great Japanese price premium",category:"REGIONAL",color:"#EF9F27",
    fact:"Japanese games frequently cost ¥8,800-¥11,400 at launch. At 1992 exchange rates, that is $70-$90 — significantly more than the US price for the same game. Dragon Quest V cost ¥9,600 in Japan in 1992 — equivalent to $75 USD at the time.",
    impact:"Japanese gamers paid 40-60% more than American gamers for the same title."},
   {icon:"🔋",title:"The Phantasy Star IV anomaly",category:"PRICING",color:"#E24B4A",
-   fact:"Phantasy Star IV launched at $99.99 in the USA in late 1993 — the most expensive mainstream game of the 16-bit era. The reason: a massive 24-megabit ROM chip that cost significantly more to manufacture than standard chips. Adjusted for inflation that is over $210 today. It sold half a million copies anyway.",
+   fact:"Phantasy Star IV launched at $99.99 in the USA in late 1993 — the most expensive mainstream game of the 16-bit era. The reason: a massive 24-megabit ROM chip that cost significantly more to manufacture than standard chips. Adjusted for inflation that is about {{adj:USD:99.99:1993}} today. It sold half a million copies anyway.",
    impact:"The biggest ROM meant the biggest price. Quality commanded a premium."},
   {icon:"🎮",title:"The Konami Code saved Contra",category:"CULTURE",color:"#534AB7",
-   fact:"Contra cost $39.99 at launch in 1988 — $88 in 2026 money. It was genuinely hard, and many players struggled to get value from their purchase. The Konami Code (30 lives cheat) was deliberately left in the US version to make it more accessible and reduce returns. It became the most famous cheat code in history.",
+   fact:"Contra cost $39.99 at launch in 1988 — about {{adj:USD:39.99:1988}} in today's money. It was genuinely hard, and many players struggled to get value from their purchase. The Konami Code (30 lives cheat) was deliberately left in the US version to make it more accessible and reduce returns. It became the most famous cheat code in history.",
    impact:"A cheat code became a marketing strategy."},
   {icon:"⏱️",title:"Hours worked: then vs now",category:"WAGES",color:"#D85A30",
-   fact:"The average US hourly wage in 1990 was $10.19. A $49.99 SNES game cost nearly 5 hours of work. The average US hourly wage in 2024 is around $34. A $69.99 PS5 game costs just over 2 hours of work. Despite games feeling more expensive, they represent significantly less of the average worker time.",
-   impact:"Games cost half as many hours of work today as they did in 1990."},
+   fact:"Average hourly earnings of US production and nonsupervisory workers were {{wage:USD:1990}} in 1990 (BLS), so a $49.99 SNES game cost {{hours:USD:49.99:1990}} of work. In November 2026 the same BLS measure was $32.86 an hour, so a $69.99 game takes about 2.1 hours. Despite games feeling more expensive, they take far less of a worker's time.",
+   impact:"Measured in hours of work, a full-price game costs less than half what it did in 1990."},
   {icon:"📦",title:"The rental economy Nintendo hated",category:"INDUSTRY",color:"#0F6E56",
    fact:"In the late 80s and early 90s, video rental stores like Blockbuster were renting NES games for $2-3 per night. Nintendo tried to ban this, arguing it damaged sales. The courts sided with rental stores. Publishers actually priced games higher partly to compensate for expected rental cannibalization of sales.",
    impact:"Blockbuster may have added $5-10 to the price of every NES game."},
@@ -2160,10 +2160,10 @@ const FUN_FACTS=[
    fact:"Xbox Game Pass ($15/month) gives access to hundreds of games. If you play just two games a month via Game Pass, you are paying $7.50 per game — a fraction of the $69.99 launch price. This subscription model has fundamentally changed how consumers perceive game value, making $70 launches feel more expensive by comparison even though real-term prices are lower.",
    impact:"Subscriptions have reset our expectations of what games should cost."},
   {icon:"🥇",title:"The cartridge scarcity premium",category:"COLLECTING",color:"#BA7517",
-   fact:"Little Samson for NES launched at $54.99 in 1992. Today a complete-in-box copy sells for $2,000-4,000 on eBay. The game sold poorly at launch — Taito was already winding down NES support — meaning very few cartridges were manufactured. Adjusted for inflation the launch price was $136, but scarcity has added a 1,500% collector premium.",
+   fact:"Little Samson for NES launched at $54.99 in 1992. Today a complete-in-box copy sells for $2,000-4,000 on eBay. The game sold poorly at launch — Taito was already winding down NES support — meaning very few cartridges were manufactured. Adjusted for inflation the launch price was about {{adj:USD:54.99:1992}}, but scarcity has added an enormous collector premium.",
    impact:"Low sales at launch = high prices 30 years later."},
   {icon:"🔄",title:"Why $70 became the new standard",category:"MODERN",color:"#888780",
-   fact:"Games were $60 from 2005 to 2020 — fifteen years with no price increase, despite significant inflation. Publishers absorbed rising development costs through DLC and microtransactions. When Take-Two raised NBA 2K21 to $70 for PS5 in 2020, others followed. In real terms, $70 in 2020 was worth less than $60 in 2005.",
+   fact:"Games were $60 from 2005 to 2020 — fifteen years with no price increase, despite significant inflation. Publishers absorbed rising development costs through DLC and microtransactions. When Take-Two raised NBA 2K21 to $70 for PS5 in 2020, others followed. In today's money, $70 in 2020 is about {{adj:USD:70:2020}}, while $60 in 2005 is about {{adj:USD:60:2005}}.",
    impact:"The jump to $70 was publishers catching up on 15 years of frozen prices."},
 ];
 
@@ -2182,8 +2182,8 @@ function renderFacts(){
         </div>
       </div>
       <div style="padding:16px">
-        <p style="font-size:clamp(11px,1.5vw,14px);color:var(--text2);line-height:1.7;margin-bottom:12px;font-family:${document.body.classList.contains('mode-smooth')?"'Inter',sans-serif":"'VT323',monospace"}">${f.fact}</p>
-        <div style="background:${f.color}18;border-left:3px solid ${f.color};padding:8px 12px;font-size:clamp(9px,1.3vw,12px);color:var(--text);font-family:var(--font-main);letter-spacing:.5px">💡 ${f.impact}</div>
+        <p style="font-size:clamp(11px,1.5vw,14px);color:var(--text2);line-height:1.7;margin-bottom:12px;font-family:${document.body.classList.contains('mode-smooth')?"'Inter',sans-serif":"'VT323',monospace"}">${gfTok(f.fact)}</p>
+        <div style="background:${f.color}18;border-left:3px solid ${f.color};padding:8px 12px;font-size:clamp(9px,1.3vw,12px);color:var(--text);font-family:var(--font-main);letter-spacing:.5px">💡 ${gfTok(f.impact)}</div>
       </div>`;
     grid.appendChild(card);
   });
