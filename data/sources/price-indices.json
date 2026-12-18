@@ -1,0 +1,35 @@
+{
+  "_about": "Dated snapshots of official consumer price indices. Adjusted price = original local price x target index / launch-year index, within one country's series. Values are copied by hand from the official pages listed; refresh when a new release is published and keep the previous file in git history. Never fill a missing year by guessing.",
+  "USD": {
+    "country": "United States",
+    "series": "CPI-U, U.S. city average, all items, not seasonally adjusted (CUUR0000SA0), 1982-84=100",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "annualSource": "https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202306.pdf (1970-2022); https://www.bls.gov/regions/northeast/data/consumerpriceindex_us_table.htm (2023-2025 annual averages)",
+    "targetSource": "https://www.bls.gov/news.release/cpi.htm (CPI release for November 2026, published 10 December 2026)",
+    "retrieved": "2026-12-18",
+    "target": {"period": "November 2026", "value": 336.040},
+    "annual": {"1970":38.8,"1971":40.5,"1972":41.8,"1973":44.4,"1974":49.3,"1975":53.8,"1976":56.9,"1977":60.6,"1978":65.2,"1979":72.6,"1980":82.4,"1981":90.9,"1982":96.5,"1983":99.6,"1984":103.9,"1985":107.6,"1986":109.6,"1987":113.6,"1988":118.3,"1989":124.0,"1990":130.7,"1991":136.2,"1992":140.3,"1993":144.5,"1994":148.2,"1995":152.4,"1996":156.9,"1997":160.5,"1998":163.0,"1999":166.6,"2000":172.2,"2001":177.1,"2002":179.9,"2003":184.0,"2004":188.9,"2005":195.3,"2006":201.6,"2007":207.342,"2008":215.303,"2009":214.537,"2010":218.056,"2011":224.939,"2012":229.594,"2013":232.957,"2014":236.736,"2015":237.017,"2016":240.007,"2017":245.120,"2018":251.107,"2019":255.657,"2020":258.811,"2021":270.970,"2022":292.655,"2023":304.702,"2024":313.689,"2025":321.943}
+  },
+  "GBP": {
+    "country": "United Kingdom",
+    "series": "CPI INDEX 00: ALL ITEMS 2015=100 (ONS series D7BT, dataset MM23)",
+    "publisher": "Office for National Statistics",
+    "annualSource": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23 (release of 16 December 2026)",
+    "targetSource": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23 (November 2026 value, released 16 December 2026)",
+    "retrieved": "2026-12-18",
+    "note": "D7BT starts in 1988, so UK prices from earlier years are shown without an adjusted figure rather than mixed with a different index. ONS figures before 1996 are ONS modelled estimates.",
+    "target": {"period": "November 2026", "value": 144.5},
+    "annual": {"1988":49.6,"1989":52.2,"1990":55.9,"1991":60.1,"1992":62.6,"1993":64.2,"1994":65.5,"1995":67.2,"1996":68.8,"1997":70.1,"1998":71.2,"1999":72.1,"2000":72.7,"2001":73.6,"2002":74.5,"2003":75.5,"2004":76.5,"2005":78.1,"2006":79.9,"2007":81.8,"2008":84.7,"2009":86.6,"2010":89.4,"2011":93.4,"2012":96.1,"2013":98.5,"2014":100.0,"2015":100.0,"2016":100.7,"2017":103.4,"2018":105.9,"2019":107.8,"2020":108.7,"2021":111.6,"2022":121.7,"2023":130.5,"2024":133.9,"2025":138.4}
+  },
+  "JPY": {
+    "country": "Japan",
+    "series": "2020-Base Consumer Price Index, Japan, all items, annual average (2020=100)",
+    "publisher": "Statistics Bureau of Japan (Ministry of Internal Affairs and Communications), via e-Stat",
+    "annualSource": "https://www.e-stat.go.jp/en/stat-search/files?stat_infid=000032103938 (Indices of Items, 1970 - the recent year; published 23 January 2026)",
+    "targetSource": "Same table, 2025 annual average; confirmed at https://www.stat.go.jp/english/data/cpi/158c.html",
+    "retrieved": "2026-12-18",
+    "note": "Japan moved to a 2025-base index in August 2026. To keep one like-for-like series, Japanese prices are adjusted to the 2025 annual average on the 2020 base until the 2025-base history is loaded.",
+    "target": {"period": "2025 annual average", "value": 111.9},
+    "annual": {"1970":30.9,"1971":32.9,"1972":34.5,"1973":38.6,"1974":47.5,"1975":53.1,"1976":58.1,"1977":62.8,"1978":65.5,"1979":67.9,"1980":73.2,"1981":76.7,"1982":78.9,"1983":80.3,"1984":82.2,"1985":83.8,"1986":84.3,"1987":84.4,"1988":85.0,"1989":86.9,"1990":89.6,"1991":92.6,"1992":94.1,"1993":95.4,"1994":96.0,"1995":95.9,"1996":96.0,"1997":97.7,"1998":98.3,"1999":98.0,"2000":97.3,"2001":96.7,"2002":95.8,"2003":95.5,"2004":95.5,"2005":95.2,"2006":95.5,"2007":95.5,"2008":96.8,"2009":95.5,"2010":94.8,"2011":94.5,"2012":94.5,"2013":94.9,"2014":97.5,"2015":98.2,"2016":98.1,"2017":98.6,"2018":99.5,"2019":100.0,"2020":100.0,"2021":99.8,"2022":102.3,"2023":105.6,"2024":108.5,"2025":111.9}
+  }
+}

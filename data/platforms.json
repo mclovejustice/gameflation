@@ -1,0 +1,8 @@
+[
+  {"key":"nes","name":"NES","fullName":"Nintendo Entertainment System","slug":"nes","gameSuffix":"nes","artBase":"/art/nes/","legacyArray":"NES_GAMES","aliases":["nes","famicom","nintendo entertainment system","nintendo nes"]},
+  {"key":"snes","name":"SNES","fullName":"Super Nintendo Entertainment System","slug":"snes","gameSuffix":"snes","artBase":"/art/snes/","legacyArray":"SNES_GAMES","aliases":["snes","super nintendo","super famicom","sfc","super nes"]},
+  {"key":"genesis","name":"Mega Drive","fullName":"Sega Mega Drive / Genesis","slug":"mega-drive","gameSuffix":"mega-drive","artBase":"/art/genesis/","legacyArray":"GENESIS_GAMES","aliases":["mega drive","megadrive","genesis","sega genesis","sega mega drive","md"]},
+  {"key":"n64","name":"N64","fullName":"Nintendo 64","slug":"n64","gameSuffix":"n64","artBase":"/art/n64/","legacyArray":"N64_GAMES","aliases":["n64","nintendo 64"]},
+  {"key":"gb","name":"Game Boy","fullName":"Nintendo Game Boy","slug":"game-boy","gameSuffix":"game-boy","artBase":"/art/gb/","legacyArray":"GB_GAMES","aliases":["game boy","gameboy","gb","dmg"]},
+  {"key":"ps1","name":"PlayStation","fullName":"Sony PlayStation","slug":"playstation","gameSuffix":"ps1","artBase":"/art/ps1/","legacyArray":"PS1_GAMES","aliases":["playstation","ps1","psx","ps one","psone","sony playstation"]}
+]
