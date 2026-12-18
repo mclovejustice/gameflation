@@ -1,0 +1,41 @@
+/* ══ Catalogue additions (Dec 2026): evidence labels, title cards, search meta ══ */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.search-meta{font-size:var(--font-size-small);color:var(--text2);letter-spacing:.5px;line-height:1.8;margin:0 0 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.search-meta b{color:var(--accent)}
+.mode-smooth .search-meta{font-family:'Inter',sans-serif;font-size:13px}
+.reset-btn,.suggest-btn,.share-btn{background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:var(--font-size-small);padding:6px 10px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius);text-decoration:none;display:inline-block;line-height:1.4}
+.suggest-btn{color:var(--accent)}
+.reset-btn:hover,.suggest-btn:hover,.share-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mode-smooth .reset-btn,.mode-smooth .suggest-btn,.mode-smooth .share-btn{font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px}
+.no-results{grid-column:1/-1;text-align:center;padding:40px 12px;font-size:var(--font-size-small);color:var(--text3);line-height:1.8}
+.modal-actions{gap:8px;flex-wrap:wrap}
+.card-link{color:inherit;text-decoration:none}
+.box-art-wrap .box-art-img,.modal-box-art .box-art-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:var(--price-bg);padding:4px;display:block}
+.modal-box-art{position:relative}
+.title-card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:14px 10px;text-align:center;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 2px,transparent 2px 4px),linear-gradient(160deg,#1a0a2e,#111827 60%,#0a1a3a);border:3px solid var(--yellow);border-radius:var(--radius);color:#fff}
+.title-card-sys{font-family:'Press Start 2P',monospace;font-size:7px;color:var(--sky);letter-spacing:1px}
+.title-card-name{font-family:'Press Start 2P',monospace;font-size:9px;line-height:1.7;color:var(--yellow);word-break:break-word;text-shadow:2px 2px 0 #000}
+.title-card-year{font-family:'Press Start 2P',monospace;font-size:7px;color:#ccc}
+.title-card.big .title-card-name{font-size:12px}
+.mode-smooth .title-card{border-width:1px;border-color:rgba(247,201,72,.6);background:linear-gradient(160deg,#1e1b4b,#111827 60%,#0c4a6e)}
+.mode-smooth .title-card-name{font-family:'Inter',sans-serif;font-weight:700;font-size:15px;text-shadow:none}
+.mode-smooth .title-card-sys,.mode-smooth .title-card-year{font-family:'Inter',sans-serif;font-size:11px;font-weight:600}
+.ev-row{grid-column:1/-1;display:flex;justify-content:flex-end;padding-top:2px}
+.ev-chip{display:inline-block;font-family:var(--font-main);font-size:6px;letter-spacing:1px;padding:3px 5px;border:1px solid currentColor;border-radius:var(--radius);margin:2px 0 6px;line-height:1.3;white-space:nowrap}
+.mode-smooth .ev-chip{font-family:'Inter',sans-serif;font-size:10px;font-weight:600;letter-spacing:.3px}
+.ev-verified{color:var(--green)}.ev-documented{color:var(--sky)}.ev-estimated{color:var(--yellow)}.ev-unknown{color:var(--text3)}.ev-not-released{color:#ff8a80}
+.price-missing{display:block;font-size:var(--font-size-small);color:var(--text3);line-height:1.6;margin-top:4px}
+.mode-smooth .price-missing{font-family:'Inter',sans-serif;font-size:12px}
+.price-2026 small{font-size:.7em;opacity:.8;display:block}
+.calc-details{margin-top:14px;border:1px solid var(--border2);background:var(--price-bg);padding:10px 12px;border-radius:var(--radius);font-size:var(--font-size-small);color:var(--text2);line-height:1.8}
+.calc-details summary{cursor:pointer;color:var(--accent);letter-spacing:1px}
+.calc-details ul{margin:8px 0 8px 18px}.calc-details p{margin:6px 0}
+.calc-details a{color:var(--sky)}
+.calc-src{color:var(--text3)}
+.mode-smooth .calc-details{font-family:'Inter',sans-serif;font-size:13px;line-height:1.6}
+.console-modal-art{background:var(--price-bg);border-radius:var(--radius);overflow:hidden;margin-bottom:16px;max-height:200px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border)}
+.console-modal-art img{max-height:200px;max-width:100%;object-fit:contain;padding:12px}
+.inflation-note a,.vt a{color:var(--sky)}
+.noscript-list{columns:2 260px;font-size:var(--font-size-small);line-height:2;color:var(--text2)}
+.noscript-list a{color:var(--accent2)}

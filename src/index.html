@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gameflation — Retro Game Prices Adjusted for Inflation</title>
+<meta name="description" content="What did retro games actually cost? See launch prices for {{GAME_COUNT}} classic NES, SNES, Mega Drive, N64, Game Boy and PlayStation games — adjusted for inflation with official price indices in USD, GBP and JPY. Compare how many hours you'd need to work to buy them then vs now.">
+<meta name="keywords" content="retro game prices inflation, NES game prices, SNES game prices, PlayStation game prices, N64 game prices, Game Boy prices, Mega Drive prices, video game inflation calculator, retro gaming cost history, classic game launch prices, game price history, inflation adjusted game prices, how much did games cost, retro game price guide">
+<meta name="author" content="Gameflation">
+<meta name="theme-color" content="#f7c948">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/banner.jpg">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://gameflation.com/">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gameflation.com/">
+<meta property="og:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
+<meta property="og:description" content="{{GAME_COUNT}} classic games. Launch prices in USD, GBP and JPY — adjusted for inflation with official price indices. NES, SNES, PlayStation, N64, Game Boy and Mega Drive. How many hours did you have to work to buy them?">
+<meta property="og:image" content="https://gameflation.com/banner.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="710">
+<meta property="og:site_name" content="Gameflation">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://gameflation.com/">
+<meta name="twitter:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
+<meta name="twitter:description" content="Super Mario Bros. cost $29.99 in 1985 — {{SMB_TODAY}} in {{CPI_TARGET}} money. Explore {{GAME_COUNT}} retro game launch prices adjusted for inflation across NES, SNES, PlayStation, N64 and more.">
+<meta name="twitter:image" content="https://gameflation.com/banner.jpg">
+
+<!-- Schema.org structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Gameflation",
+  "url": "https://gameflation.com/",
+  "description": "Inflation-adjusted retro video game prices. See what {{GAME_COUNT}} classic NES, SNES, PlayStation, N64, Game Boy and Mega Drive games cost at launch in today's money. Compare USD, GBP and JPY prices and hours-worked to buy.",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://gameflation.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+
+/* ══════════════════════════════════════════
+   CSS VARIABLES — swapped by theme toggle
+══════════════════════════════════════════ */
+:root{
+  --red:#e52222;--yellow:#f7c948;--green:#3abf3a;
+  --sky:#5bc8f5;--brick:#c84c0c;--dark:#1a0a00;
+}
+
+/* ── 16-BIT MODE (default) ── */
+body.mode-pixel{
+  --bg:#111827;--card:#162418;--card2:#0f1e0c;
+  --border:#2a4a22;--border2:#1e3a16;
+  --text:#fff;--text2:#ccc;--text3:#4a7a3a;
+  --accent:var(--yellow);--accent2:var(--sky);
+  --header-bg:#1a0a00;--tabs-bg:#0d1f0a;
+  --controls-bg:#0f1e0c;--price-bg:#0a1508;
+  --price-adj:#1a1000;--hours-bg:#0d1a0a;
+  --font-main:'Press Start 2P',monospace;
+  --font-vt:'VT323',monospace;
+  --font-size-base:9px;--font-size-title:clamp(10px,2.2vw,18px);
+  --font-size-card:8px;--font-size-small:6px;--font-size-label:7px;
+  --radius:0px;--card-shadow:4px 4px 0;
+  --scanlines:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.08) 2px,rgba(0,0,0,0.08) 4px);
+  background:var(--bg);font-family:var(--font-main);color:var(--text);min-height:100vh;overflow-x:hidden;
+}
+
+/* ── SMOOTH MODE ── */
+body.mode-smooth{
+  --bg:#0f0f1a;--card:#1a1a2e;--card2:#16213e;
+  --border:#2a2a4a;--border2:#1e1e3a;
+  --text:#f0f0ff;--text2:#a0a0c0;--text3:#5a5a8a;
+  --accent:#f7c948;--accent2:#5bc8f5;
+  --header-bg:#0a0a14;--tabs-bg:#0d0d1e;
+  --controls-bg:#111124;--price-bg:#0a0a18;
+  --price-adj:#1a1408;--hours-bg:#0d0d1a;
+  --font-main:'Inter',sans-serif;
+  --font-vt:'Inter',sans-serif;
+  --font-size-base:13px;--font-size-title:clamp(18px,4vw,36px);
+  --font-size-card:13px;--font-size-small:11px;--font-size-label:11px;
+  --radius:12px;--card-shadow:0 8px 32px;
+  --scanlines:none;
+  background:var(--bg);font-family:var(--font-main);color:var(--text);min-height:100vh;overflow-x:hidden;
+}
+
+/* Scanline overlay — pixel only */
+body.mode-pixel::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background:var(--scanlines);pointer-events:none;z-index:9999}
+
+/* ══════════════════════════════════════════
+   HEADER
+══════════════════════════════════════════ */
+.header{background:var(--header-bg);border-bottom:3px solid var(--border2);position:relative;overflow:hidden}
+.mode-smooth .header{border-bottom:1px solid var(--border)}
+.header-clouds{padding:6px 16px;font-size:18px;color:rgba(255,255,255,0.15);letter-spacing:8px;user-select:none;min-height:32px}
+.mode-smooth .header-clouds{display:none}
+.header-ground{background:var(--header-bg);display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:48px}
+
+/* .console-badge-sales — inline sales badge inside card art */
+.console-badge-sales{position:absolute;top:6px;left:6px;background:rgba(0,0,0,0.75);border:1px solid var(--green);color:var(--green);font-size:var(--font-size-small);padding:3px 6px;letter-spacing:.5px;border-radius:var(--radius);z-index:2}
+.mode-smooth .console-badge-sales{font-family:'Inter',sans-serif;font-size:10px;font-weight:600;border-radius:6px}
+
+
+.theme-toggle{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:8px;background:rgba(0,0,0,0.4);border:1px solid rgba(247,201,72,0.4);padding:6px 10px;cursor:pointer;z-index:10;border-radius:var(--radius);transition:all 0.2s}
+.mode-smooth .theme-toggle{border-radius:20px;background:rgba(255,255,255,0.08)}
+.theme-toggle:hover{border-color:var(--accent);background:rgba(247,201,72,0.15)}
+.theme-toggle-icon{font-size:16px}
+.theme-toggle-label{font-size:9px;color:var(--accent);letter-spacing:1px;white-space:nowrap}
+.mode-smooth .theme-toggle-label{font-size:11px;letter-spacing:0;font-weight:600}
+
+.mode-smooth .exp-note{font-family:'Inter',sans-serif;font-size:10px;font-weight:500;letter-spacing:.5px}
+
+/* ══════════════════════════════════════════
+   TABS
+══════════════════════════════════════════ */
+.tabs{display:flex;background:var(--tabs-bg);border-bottom:3px solid var(--accent);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mode-smooth .tabs{border-bottom:1px solid var(--border);gap:4px;padding:8px 12px;background:var(--card2)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{font-family:var(--font-main);font-size:var(--font-size-base);padding:12px 14px;cursor:pointer;color:var(--text3);border:none;background:transparent;white-space:nowrap;border-right:2px solid var(--border2);transition:all 0.15s;letter-spacing:.5px;min-height:44px;display:flex;align-items:center}
+.mode-smooth .tab{font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:.5px;border-right:none;border-radius:8px;padding:8px 14px;min-height:36px;color:var(--text2)}
+.tab:hover{color:var(--accent);background:var(--card)}
+.tab.active{color:var(--dark);background:var(--accent);border-color:var(--accent);font-weight:700}
+.mode-smooth .tab.active{color:#1a0a00}
+
+/* ══════════════════════════════════════════
+   CONTROLS / SEARCH
+══════════════════════════════════════════ */
+.controls{padding:12px 16px;background:var(--controls-bg);border-bottom:1px solid var(--border2);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pixel-input{font-family:var(--font-main);font-size:var(--font-size-base);background:var(--price-bg);border:2px solid var(--green);color:var(--text);padding:10px 12px;outline:none;flex:1;min-width:120px;border-radius:var(--radius);min-height:44px}
+.mode-smooth .pixel-input{font-family:'Inter',sans-serif;font-size:14px;border:1px solid var(--border);border-radius:10px;padding:10px 14px}
+.pixel-input:focus{border-color:var(--accent)}
+.pixel-select{font-family:var(--font-main);font-size:var(--font-size-small);background:var(--price-bg);border:2px solid var(--green);color:var(--text);padding:10px 8px;outline:none;cursor:pointer;border-radius:var(--radius);min-height:44px}
+.mode-smooth .pixel-select{font-family:'Inter',sans-serif;font-size:13px;border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.controls-label{font-size:var(--font-size-label);color:var(--accent);white-space:nowrap}
+
+/* ══════════════════════════════════════════
+   GAME CARDS
+══════════════════════════════════════════ */
+.main{padding:12px 12px 24px}
+.games-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+@media(min-width:480px){.games-grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}}
+@media(min-width:768px){.games-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}}
+
+.game-card{background:var(--card);border:2px solid var(--border);cursor:pointer;transition:all 0.15s;position:relative;overflow:hidden;border-radius:var(--radius)}
+.mode-smooth .game-card{border:1px solid var(--border);box-shadow:0 2px 12px rgba(0,0,0,0.3)}
+.game-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.mode-pixel .game-card:hover{transform:translate(-2px,-2px);box-shadow:var(--card-shadow) var(--brick)}
+.mode-smooth .game-card:hover{box-shadow:0 8px 28px rgba(0,0,0,0.5)}
+.game-card:hover .card-overlay{opacity:1}
+.card-overlay{position:absolute;top:6px;right:6px;background:var(--accent);color:#000;font-size:var(--font-size-small);padding:4px 6px;opacity:0;transition:opacity 0.15s;letter-spacing:.5px;z-index:2;border-radius:var(--radius);font-weight:700}
+.box-art-wrap{width:100%;aspect-ratio:3/4;background:var(--price-bg);position:relative;overflow:hidden;border-radius:var(--radius) var(--radius) 0 0}
+.box-art-wrap img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--price-bg);padding:4px;display:block}
+.box-art-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:12px;text-align:center}
+.placeholder-icon{font-size:32px}
+.placeholder-text{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;line-height:1.4}
+.console-badge{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.8);font-size:var(--font-size-small);padding:4px 8px;color:var(--accent2);letter-spacing:.5px}
+.mode-smooth .console-badge{font-family:'Inter',sans-serif;font-size:11px;font-weight:500}
+.card-info{padding:10px 10px 12px;border-top:1px solid var(--border2)}
+.card-title{font-size:var(--font-size-card);color:var(--text);letter-spacing:.5px;margin-bottom:6px;line-height:1.5;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:24px}
+.mode-smooth .card-title{font-weight:600;font-size:13px;letter-spacing:0}
+.card-year{font-size:var(--font-size-small);color:var(--accent2);margin-bottom:8px}
+.price-table-mini{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.price-cell{background:var(--price-bg);border:1px solid var(--border2);padding:5px 6px;text-align:center;border-radius:var(--radius)}
+.price-cell-label{font-size:var(--font-size-small);color:var(--text3);display:block;margin-bottom:2px}
+.mode-smooth .price-cell-label{font-family:'Inter',sans-serif;font-size:10px}
+.price-cell-val{font-size:var(--font-size-label);color:var(--accent)}
+.mode-smooth .price-cell-val{font-family:'Inter',sans-serif;font-size:13px;font-weight:600}
+.price-cell.adjusted{border-color:var(--accent);grid-column:1/-1;background:var(--price-adj);position:relative}
+.price-cell.adjusted .price-cell-label{color:var(--accent)}
+.price-cell.adjusted .price-cell-val{color:var(--text);font-size:var(--font-size-label)}
+.mode-smooth .price-cell.adjusted .price-cell-val{font-size:14px}
+.hours-cell{grid-column:1/-1;background:var(--hours-bg);border:1px solid var(--border2);padding:5px 8px;display:flex;justify-content:space-between;align-items:center;border-radius:var(--radius)}
+.hours-cell-label{font-size:var(--font-size-small);color:var(--text3)}
+.mode-smooth .hours-cell-label{font-family:'Inter',sans-serif;font-size:10px}
+.hours-cell-vals{font-size:var(--font-size-label);color:var(--sky)}
+.mode-smooth .hours-cell-vals{font-family:'Inter',sans-serif;font-size:12px;font-weight:600}
+
+/* ══════════════════════════════════════════
+   TOOLTIP
+══════════════════════════════════════════ */
+.tooltip-wrap{position:relative;display:inline-block}
+.tooltip-btn{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;background:var(--border);border:1px solid var(--accent);color:var(--accent);font-size:8px;cursor:pointer;font-family:var(--font-main);line-height:1;vertical-align:middle;margin-left:4px;flex-shrink:0}
+.tooltip-box{display:none;position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);width:200px;background:var(--card2);border:1px solid var(--accent);padding:8px 10px;z-index:200;pointer-events:none;border-radius:var(--radius)}
+.tooltip-box::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--accent)}
+.tooltip-box-text{font-size:var(--font-size-small);color:var(--text2);line-height:1.8;letter-spacing:.5px}
+.mode-smooth .tooltip-box-text{font-family:'Inter',sans-serif;font-size:11px;line-height:1.5}
+.tooltip-wrap:hover .tooltip-box,.tooltip-wrap:focus-within .tooltip-box{display:block}
+
+/* ══════════════════════════════════════════
+   CONSOLE CARDS — bigger, image-ready
+══════════════════════════════════════════ */
+.consoles-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+@media(max-width:420px){
+  .modal-layout{grid-template-columns:1fr}
+  .modal-box-art{max-width:180px;margin:0 auto}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stat:nth-child(3),.hero-stat:nth-child(4){display:none}
+}
+@media(min-width:900px){.consoles-grid{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}}
+
+.console-card{background:var(--card);border:2px solid var(--border);cursor:pointer;transition:all 0.15s;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.mode-smooth .console-card{border:1px solid var(--border);box-shadow:0 2px 16px rgba(0,0,0,0.3)}
+.console-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.mode-pixel .console-card:hover{transform:translate(-2px,-2px);box-shadow:var(--card-shadow) var(--brick)}
+.mode-smooth .console-card:hover{box-shadow:0 8px 32px rgba(0,0,0,0.5)}
+
+/* Big image area — 16:9 landscape ready for console photos */
+.console-art-wrap{width:100%;aspect-ratio:16/9;background:var(--price-bg);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:2px solid var(--border2)}
+.mode-smooth .console-art-wrap{border-bottom:1px solid var(--border)}
+.console-art-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.console-icon-big{font-size:64px;line-height:1}
+.mode-smooth .console-icon-big{font-size:72px}
+
+.console-info{padding:14px 16px;flex:1;display:flex;flex-direction:column;gap:10px}
+.console-name{font-size:clamp(9px,2vw,12px);color:var(--accent);letter-spacing:1px}
+.mode-smooth .console-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(18px,3vw,24px);letter-spacing:2px;color:var(--accent)}
+.console-meta{display:flex;gap:12px;flex-wrap:wrap}
+.console-meta-item{font-size:var(--font-size-small);color:var(--text2)}
+.mode-smooth .console-meta-item{font-family:'Inter',sans-serif;font-size:12px}
+.console-desc{font-family:var(--font-vt);font-size:16px;color:var(--text2);line-height:1.5;letter-spacing:.5px}
+.mode-smooth .console-desc{font-family:'Inter',sans-serif;font-size:13px;line-height:1.6;letter-spacing:0}
+.console-prices{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+.console-prices .price-cell{padding:7px 8px}
+
+/* ══════════════════════════════════════════
+   MODAL
+══════════════════════════════════════════ */
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.88);z-index:1000;align-items:flex-end;justify-content:center;padding:0}
+@media(min-width:600px){.modal-bg{align-items:center;padding:16px}}
+.modal-bg.open{display:flex}
+.modal{background:var(--card2);border-top:3px solid var(--accent);width:100%;max-width:700px;max-height:92vh;max-height:92dvh;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;overflow-y:auto;position:relative;border-radius:var(--radius) var(--radius) 0 0}
+@media(min-width:600px){.modal{border:2px solid var(--accent);border-radius:var(--radius);box-shadow:6px 6px 0 #000}}
+.mode-smooth .modal{border-top:none;border-radius:16px 16px 0 0;border:none;box-shadow:0 -8px 40px rgba(0,0,0,0.6)}
+@media(min-width:600px){.mode-smooth .modal{border-radius:16px;border:1px solid var(--border)}}
+.modal::-webkit-scrollbar{width:6px}
+.modal::-webkit-scrollbar-track{background:var(--price-bg)}
+.modal::-webkit-scrollbar-thumb{background:var(--green)}
+.modal-header{background:var(--accent);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-radius:var(--radius) var(--radius) 0 0}
+.mode-smooth .modal-header{background:linear-gradient(135deg,var(--yellow),var(--brick));border-radius:16px 16px 0 0}
+@media(min-width:600px){.mode-smooth .modal-header{border-radius:16px 16px 0 0}}
+.modal-title{font-size:10px;color:#000;letter-spacing:.5px;flex:1;padding-right:8px}
+.mode-smooth .modal-title{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px}
+.modal-close{font-family:var(--font-main);font-size:10px;background:var(--red);border:2px solid #000;color:#fff;padding:6px 10px;cursor:pointer;border-radius:var(--radius);min-height:36px;min-width:36px;display:flex;align-items:center;justify-content:center}
+.mode-smooth .modal-close{font-family:'Inter',sans-serif;font-size:13px;font-weight:700;border-radius:8px;border:none}
+.modal-body{padding:16px}
+@media(min-width:600px){.modal-body{padding:20px}}
+.modal-layout{display:grid;grid-template-columns:140px 1fr;gap:16px;margin-bottom:16px}
+@media(min-width:480px){.modal-layout{grid-template-columns:170px 1fr}}
+.modal-box-art{border:2px solid var(--border);overflow:hidden;aspect-ratio:3/4;border-radius:var(--radius)}
+.mode-smooth .modal-box-art{border:none;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.5)}
+.modal-box-art img{width:100%;height:100%;object-fit:contain;object-position:center;background:var(--price-bg)}
+.modal-info h2{font-size:10px;color:var(--accent);margin-bottom:8px;line-height:1.6;letter-spacing:.5px}
+.mode-smooth .modal-info h2{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px}
+.info-row{display:flex;gap:6px;align-items:flex-start;margin-bottom:6px;border-bottom:1px dashed var(--border2);padding-bottom:6px}
+.info-label{font-size:var(--font-size-small);color:var(--text3);min-width:72px;padding-top:1px}
+.mode-smooth .info-label{font-family:'Inter',sans-serif;font-size:11px;font-weight:500;min-width:80px}
+.info-val{font-size:var(--font-size-label);color:var(--text)}
+.mode-smooth .info-val{font-family:'Inter',sans-serif;font-size:13px}
+.hours-block{background:var(--hours-bg);border:1px solid var(--border2);padding:10px 12px;margin-bottom:6px;border-radius:var(--radius)}
+.hours-block-title{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;margin-bottom:8px}
+.mode-smooth .hours-block-title{font-family:'Inter',sans-serif;font-size:11px;font-weight:600}
+.hours-cols{display:flex;gap:12px}
+.hours-col{flex:1;text-align:center}
+.hours-col-lbl{font-size:var(--font-size-small);color:var(--text3);margin-bottom:4px}
+.mode-smooth .hours-col-lbl{font-family:'Inter',sans-serif;font-size:11px}
+.hours-col-val{font-size:16px;color:var(--sky)}
+.mode-smooth .hours-col-val{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:1px}
+.hours-col-sub{font-size:var(--font-size-small);color:var(--text3);margin-top:2px}
+.mode-smooth .hours-col-sub{font-family:'Inter',sans-serif;font-size:10px}
+.price-breakdown{margin-top:14px;border:2px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.mode-smooth .price-breakdown{border:1px solid var(--border)}
+.price-breakdown-header{background:var(--border);padding:8px 12px;font-size:var(--font-size-small);color:var(--accent);letter-spacing:.5px}
+.mode-smooth .price-breakdown-header{font-family:'Inter',sans-serif;font-size:12px;font-weight:700;background:var(--card)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--border2)}
+@media(max-width:380px){.price-grid{grid-template-columns:1fr}}
+.price-col{padding:10px 8px;border-right:1px solid var(--border2);text-align:center}
+.price-col:last-child{border-right:none}
+.price-currency{font-size:var(--font-size-small);color:var(--text3);margin-bottom:4px;letter-spacing:.5px}
+.mode-smooth .price-currency{font-family:'Inter',sans-serif;font-size:11px;font-weight:600}
+.price-original{font-size:13px;color:var(--text2);margin-bottom:6px;display:block;text-decoration:line-through;text-decoration-color:var(--red)}
+.mode-smooth .price-original{font-family:'Inter',sans-serif;font-size:14px}
+.price-arrow{font-size:14px;color:var(--green);display:block;margin:3px 0}
+.price-2026{font-size:15px;color:var(--accent);display:block;font-weight:700}
+.mode-smooth .price-2026{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px}
+.inflation-note{background:var(--price-bg);border:1px solid var(--border2);padding:10px 12px;margin-top:10px;font-size:var(--font-size-small);color:var(--text3);line-height:2;letter-spacing:.5px;border-radius:var(--radius)}
+.mode-smooth .inflation-note{font-family:'Inter',sans-serif;font-size:11px;line-height:1.7}
+.modal-desc{font-family:var(--font-vt);font-size:17px;color:var(--text2);line-height:1.6;margin-top:10px;letter-spacing:.5px}
+.mode-smooth .modal-desc{font-family:'Inter',sans-serif;font-size:14px;line-height:1.7;letter-spacing:0}
+
+/* ══════════════════════════════════════════
+   LOADING / FOOTER
+══════════════════════════════════════════ */
+.loading-state{text-align:center;padding:60px 20px;color:var(--green);font-size:var(--font-size-base);letter-spacing:1px}
+.mode-smooth .loading-state{font-family:'Inter',sans-serif;font-size:14px}
+.blink{animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.pixel-bar-wrap{background:var(--price-bg);border:2px solid var(--border2);height:14px;margin-top:14px;max-width:280px;margin-left:auto;margin-right:auto;overflow:hidden;border-radius:var(--radius)}
+.pixel-bar-fill{height:100%;background:repeating-linear-gradient(90deg,var(--green) 0,var(--green) 8px,#2a8f2a 8px,#2a8f2a 16px);width:0%;animation:loadBar 2s ease forwards}
+.mode-smooth .pixel-bar-fill{background:linear-gradient(90deg,var(--green),var(--sky));border-radius:var(--radius)}
+@keyframes loadBar{to{width:100%}}
+.footer-stats{background:var(--tabs-bg);border-top:1px solid var(--border2);padding:12px 16px;display:flex;gap:20px;flex-wrap:wrap}
+.stat-item{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px}
+.mode-smooth .stat-item{font-family:'Inter',sans-serif;font-size:11px}
+.stat-item span{color:var(--accent)}
+.tab-content{display:none}
+.tab-content.active{display:block}
+
+/* ══ HERO BANNER ══ */
+.hero-banner{
+  border-bottom:3px solid var(--border2);
+  padding:0;
+  height:clamp(180px,44.3vw,500px);
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  position:relative;
+  overflow:hidden;
+  background-size:cover;
+  background-position:center center;
+}
+.mode-smooth .hero-banner{
+  border-bottom:1px solid var(--border);
+}
+.hero-banner-inner{
+  padding:16px 20px;
+  position:relative;
+  z-index:1;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:16px;
+  background:linear-gradient(0deg,rgba(0,0,0,0.75) 0%,rgba(0,0,0,0.0) 100%);
+}
+@media(min-width:600px){
+  .hero-banner-inner{padding:20px 28px}
+}
+
+.hero-left{}
+.hero-title{
+  font-size:clamp(11px,2.5vw,20px);
+  color:var(--accent);
+  letter-spacing:2px;
+  margin-bottom:8px;
+  line-height:1.4;
+}
+.mode-pixel .hero-title{text-shadow:3px 3px 0 #c84c0c,-1px -1px 0 #000}
+.mode-smooth .hero-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(28px,5vw,52px);
+  letter-spacing:5px;
+  background:linear-gradient(135deg,var(--yellow),var(--red));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  margin-bottom:10px;
+}
+.hero-subtitle{
+  font-family:var(--font-vt);
+  font-size:18px;
+  color:var(--accent2);
+  letter-spacing:2px;
+  margin-bottom:14px;
+}
+.mode-smooth .hero-subtitle{
+  font-family:'Inter',sans-serif;
+  font-size:14px;
+  font-weight:500;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--text2);
+  -webkit-text-fill-color:var(--text2);
+}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap}
+.hero-stat{
+  background:rgba(0,0,0,0.3);
+  border:1px solid var(--border2);
+  padding:6px 12px;
+  text-align:center;
+}
+.mode-smooth .hero-stat{border-radius:8px;background:rgba(255,255,255,0.05);border:1px solid var(--border)}
+.hero-stat-num{font-size:13px;color:var(--accent);display:block;letter-spacing:1px}
+.mode-smooth .hero-stat-num{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px}
+.hero-stat-lbl{font-size:6px;color:var(--text3);display:block;margin-top:2px;letter-spacing:1px}
+.mode-smooth .hero-stat-lbl{font-family:'Inter',sans-serif;font-size:10px;font-weight:600;letter-spacing:1px}
+.hero-right{text-align:right}
+.hero-badge{
+  font-size:7px;
+  color:var(--text3);
+  border:1px solid var(--border2);
+  padding:4px 8px;
+  letter-spacing:1px;
+  margin-bottom:6px;
+  display:inline-block;
+}
+.mode-smooth .hero-badge{font-family:'Inter',sans-serif;font-size:10px;border-radius:20px;background:rgba(255,255,255,0.05)}
+.hero-tagline{
+  font-family:var(--font-vt);
+  font-size:15px;
+  color:var(--text3);
+  letter-spacing:1px;
+  line-height:1.6;
+  max-width:200px;
+  text-align:right;
+}
+.mode-smooth .hero-tagline{font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0}
+@media(max-width:480px){
+  .hero-banner{grid-template-columns:1fr}
+  .hero-right{display:none}
+  .hero-title{font-size:clamp(10px,4vw,16px)}
+}
+/* ══ HAMBURGER MENU ══ */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:10px;background:none;border:1px solid var(--border2);border-radius:var(--radius);position:absolute;right:12px;top:50%;transform:translateY(-50%)}
+.hamburger span{display:block;width:22px;height:2px;background:var(--accent);transition:all 0.3s}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-nav{display:none;flex-direction:column;background:var(--header-bg);border-bottom:2px solid var(--border2);position:relative;z-index:100}
+.mobile-nav.open{display:flex}
+.mobile-nav .tab{width:100%;text-align:left;padding:14px 20px;border-bottom:1px solid var(--border2);border-radius:0;font-size:var(--font-size-small)}
+.mode-smooth .mobile-nav .tab{font-size:13px;font-weight:600}
+@media(max-width:600px){
+  .tabs{display:none}
+  .hamburger{display:flex}
+  .header-ground{position:relative;min-height:44px}
+  .theme-toggle{right:58px;padding:5px 8px}
+  .theme-toggle-label{display:none}
+}
+.sub-tabs{display:flex;background:var(--card2);border-bottom:2px solid var(--border2);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 4px}
+.sub-tabs::-webkit-scrollbar{display:none}
+.sub-tab{font-family:var(--font-main);font-size:var(--font-size-small);padding:10px 14px;cursor:pointer;color:var(--text3);border:none;background:transparent;white-space:nowrap;border-right:1px solid var(--border2);transition:all 0.15s;letter-spacing:.5px;min-height:40px;display:flex;align-items:center}
+.mode-smooth .sub-tab{font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.5px}
+.sub-tab:hover{color:var(--accent);background:var(--card)}
+.sub-tab.active{color:var(--dark);background:var(--accent)}
+.sub-tab-coming{font-family:var(--font-main);font-size:var(--font-size-small);padding:10px 12px;color:var(--text3);opacity:0.35;white-space:nowrap;border-right:1px solid var(--border2);display:flex;align-items:center;min-height:40px;letter-spacing:.5px}
+.mode-smooth .sub-tab-coming{font-family:'Inter',sans-serif;font-size:12px}
+
+
+.sort-bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:8px 16px;background:var(--card2);border-bottom:1px solid var(--border2)}
+.sort-btn{font-family:var(--font-main);font-size:6px;padding:5px 8px;border:1px solid var(--border2);background:transparent;color:var(--text3);cursor:pointer;letter-spacing:.5px;transition:all 0.15s}
+.mode-smooth .sort-btn{font-family:'Inter',sans-serif;font-size:10px;font-weight:600;border-radius:6px}
+.sort-btn.active,.sort-btn:hover{background:var(--accent);color:var(--dark);border-color:var(--accent)}
+.sort-label{font-size:6px;color:var(--text3);letter-spacing:1px;font-family:var(--font-main)}
+.mode-smooth .sort-label{font-family:'Inter',sans-serif;font-size:10px}
+.chart-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px 20px 16px}
+.mode-smooth .chart-card{border-radius:var(--border-radius-lg,12px)}
+.chart-title{font-size:clamp(10px,1.8vw,15px);color:var(--text);font-family:var(--font-main);letter-spacing:1px;margin-bottom:6px}
+.mode-smooth .chart-title{font-family:'Inter',sans-serif;font-size:16px;font-weight:500;letter-spacing:0}
+.chart-sub{font-size:clamp(9px,1.4vw,12px);color:var(--text3);font-family:var(--font-vt);line-height:1.5;margin-bottom:14px}
+.mode-smooth .chart-sub{font-family:'Inter',sans-serif;font-size:13px}
+.chart-legend{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.legend-item{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--text2)}
+.legend-box{width:10px;height:10px;border-radius:2px;display:inline-block}
+.legend-line{display:inline-block;width:18px;height:0;border-top:2.5px dashed;margin-right:2px}
+.console-panel{display:none}
+.console-panel.active{display:block}
+@keyframes coinSpin{0%,100%{transform:scaleX(1)}50%{transform:scaleX(0.1)}}
+.coin{display:inline-block;animation:coinSpin 0.8s infinite;color:var(--accent)}
+
+/* ══════════════════════════════════════════
+   EXPLAINER TAB
+══════════════════════════════════════════ */
+.exp-tab{padding:0 0 40px}
+.exp-hero{background:var(--header-bg);border-bottom:3px solid var(--accent);padding:24px 20px;text-align:center}
+.mode-smooth .exp-hero{border-bottom:1px solid var(--border);background:var(--card2)}
+.exp-hero-title{font-size:clamp(10px,2vw,14px);color:var(--accent);letter-spacing:2px;margin-bottom:8px}
+.mode-smooth .exp-hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(24px,5vw,40px);letter-spacing:4px}
+.exp-hero-sub{font-family:var(--font-vt);font-size:18px;color:var(--accent2);letter-spacing:1px}
+.mode-smooth .exp-hero-sub{font-family:'Inter',sans-serif;font-size:14px;color:var(--text2);letter-spacing:.5px}
+.exp-section{padding:20px 16px;border-bottom:1px solid var(--border2)}
+@media(min-width:600px){.exp-section{padding:24px 24px}}
+.exp-section-title{font-size:var(--font-size-label);color:var(--accent);letter-spacing:1px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.mode-smooth .exp-section-title{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px}
+.exp-section-title::before{content:'';display:block;height:2px;width:18px;background:var(--accent);flex-shrink:0}
+.vt{font-family:var(--font-vt);font-size:18px;line-height:1.7;color:var(--text2);letter-spacing:.5px}
+.mode-smooth .vt{font-family:'Inter',sans-serif;font-size:15px;line-height:1.8;letter-spacing:0}
+.vt b{color:var(--text)}.vt .hi{color:var(--accent)}.vt .red{color:#ff8888}.vt .grn{color:var(--green)}
+.formula-box{background:var(--price-bg);border:2px solid var(--accent);padding:14px;margin:14px 0;text-align:center;border-radius:var(--radius)}
+.mode-smooth .formula-box{border:1px solid var(--accent);border-radius:12px;background:rgba(247,201,72,0.05)}
+.formula{font-size:11px;color:var(--accent);letter-spacing:1px;line-height:2}
+.mode-smooth .formula{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px}
+.formula .op{color:var(--sky)}.formula .eq{color:var(--green)}
+.cpi-basket{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media(min-width:480px){.cpi-basket{grid-template-columns:repeat(6,1fr)}}
+.basket-item{background:var(--card);border:1px solid var(--border);padding:8px 4px;text-align:center;border-radius:var(--radius)}
+.basket-icon{font-size:18px;margin-bottom:4px}
+.basket-name{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px}
+.mode-smooth .basket-name{font-family:'Inter',sans-serif;font-size:10px;font-weight:600}
+.basket-change{font-size:var(--font-size-small);margin-top:3px}
+.mode-smooth .basket-change{font-family:'Inter',sans-serif;font-size:10px;font-weight:600}
+.basket-change.up{color:#ff8888}.basket-change.down{color:var(--green)}
+.wage-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.wage-card{background:var(--card);border:2px solid var(--border);padding:12px;border-radius:var(--radius)}
+.mode-smooth .wage-card{border:1px solid var(--border)}
+.wage-card.then{border-color:#5a1a1a}
+.wage-card.now{border-color:#1a3a1a}
+.wage-flag{font-size:var(--font-size-small);letter-spacing:.5px;margin-bottom:5px}
+.mode-smooth .wage-flag{font-family:'Inter',sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.wage-flag.then{color:#ff8888}.wage-flag.now{color:var(--green)}
+.wage-country{font-size:13px;color:var(--accent);margin-bottom:8px}
+.mode-smooth .wage-country{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px}
+.wage-stat{margin-bottom:6px;border-bottom:1px dashed var(--border2);padding-bottom:6px}
+.wage-stat:last-child{border:none;margin:0;padding:0}
+.wage-stat-lbl{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;margin-bottom:2px}
+.mode-smooth .wage-stat-lbl{font-family:'Inter',sans-serif;font-size:10px;font-weight:600}
+.wage-stat-val{font-size:var(--font-size-label);color:var(--text)}
+.mode-smooth .wage-stat-val{font-family:'Inter',sans-serif;font-size:14px;font-weight:600}
+.wage-stat-sub{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px}
+.mode-smooth .wage-stat-sub{font-family:'Inter',sans-serif;font-size:10px}
+.pain-row{display:flex;gap:8px;margin-bottom:8px;align-items:center}
+.pain-game{font-size:var(--font-size-small);color:var(--accent2);width:160px;flex-shrink:0;letter-spacing:.5px;line-height:1.5}
+.mode-smooth .pain-game{font-family:'Inter',sans-serif;font-size:11px;font-weight:500}
+.pain-bar-wrap{flex:1;background:var(--price-bg);border:1px solid var(--border2);height:22px;overflow:hidden;border-radius:var(--radius)}
+.pain-bar-fill{height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;border-radius:var(--radius)}
+.pain-bar-fill.low{background:repeating-linear-gradient(90deg,#1a4a1a,#1a4a1a 8px,#142e14 8px,#142e14 16px)}
+.pain-bar-fill.mid{background:repeating-linear-gradient(90deg,#4a3a00,#4a3a00 8px,#2e2400 8px,#2e2400 16px)}
+.pain-bar-fill.high{background:repeating-linear-gradient(90deg,#4a1a1a,#4a1a1a 8px,#2e1010 8px,#2e1010 16px)}
+.mode-smooth .pain-bar-fill.low{background:linear-gradient(90deg,#1a4a1a,#2a7a2a);border-radius:var(--radius)}
+.mode-smooth .pain-bar-fill.mid{background:linear-gradient(90deg,#4a3a00,#7a6000);border-radius:var(--radius)}
+.mode-smooth .pain-bar-fill.high{background:linear-gradient(90deg,#6a1a1a,#c84c0c);border-radius:var(--radius)}
+.pain-bar-val{font-size:var(--font-size-small);color:#fff;letter-spacing:.5px;white-space:nowrap}
+.mode-smooth .pain-bar-val{font-family:'Inter',sans-serif;font-size:11px;font-weight:600}
+.note-box{background:var(--header-bg);border-left:3px solid var(--accent);padding:12px 14px;margin:14px 0;border-radius:0 var(--radius) var(--radius) 0}
+.mode-smooth .note-box{border-left:3px solid var(--accent);background:rgba(247,201,72,0.06);border-radius:0 12px 12px 0}
+.note-text{font-family:var(--font-vt);font-size:17px;color:var(--text2);line-height:1.6;letter-spacing:.5px}
+.mode-smooth .note-text{font-family:'Inter',sans-serif;font-size:14px;line-height:1.7;letter-spacing:0}
+.note-text b{color:var(--accent)}
+.calc-box{background:var(--price-bg);border:2px solid var(--green);padding:16px;margin:14px 0;border-radius:var(--radius)}
+.mode-smooth .calc-box{border:1px solid var(--border);border-radius:12px}
+.calc-row{display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.calc-lbl{font-size:var(--font-size-small);color:var(--text3);min-width:72px;letter-spacing:.5px}
+.mode-smooth .calc-lbl{font-family:'Inter',sans-serif;font-size:12px;font-weight:600}
+.pix-sel{font-family:var(--font-main);font-size:var(--font-size-small);background:var(--price-bg);border:2px solid var(--green);color:var(--text);padding:8px;outline:none;cursor:pointer;border-radius:var(--radius);min-height:44px;flex:1}
+.mode-smooth .pix-sel{font-family:'Inter',sans-serif;font-size:13px;border:1px solid var(--border);border-radius:10px;min-height:44px;background:var(--card)}
+.pix-inp{font-family:var(--font-main);font-size:var(--font-size-small);background:var(--price-bg);border:2px solid var(--green);color:var(--text);padding:8px;outline:none;width:90px;border-radius:var(--radius);min-height:44px}
+.mode-smooth .pix-inp{font-family:'Inter',sans-serif;font-size:13px;border:1px solid var(--border);border-radius:10px;background:var(--card)}
+.calc-result{background:var(--header-bg);border:2px solid var(--accent);padding:10px 14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;border-radius:var(--radius)}
+.mode-smooth .calc-result{border:1px solid var(--accent);border-radius:10px;background:rgba(247,201,72,0.06)}
+.calc-result-lbl{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px}
+.mode-smooth .calc-result-lbl{font-family:'Inter',sans-serif;font-size:11px;font-weight:600}
+.calc-result-val{font-size:18px;color:var(--accent);font-weight:700}
+.mode-smooth .calc-result-val{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px}
+.calc-ctx{font-family:var(--font-vt);font-size:15px;color:var(--text2);margin-top:8px;letter-spacing:.5px;line-height:1.6}
+.mode-smooth .calc-ctx{font-family:'Inter',sans-serif;font-size:13px;letter-spacing:0}
+
+/* ══════════════════════════════════════════
+   FRANCHISES TAB
+══════════════════════════════════════════ */
+.franchise-grid{display:grid;grid-template-columns:1fr;gap:12px;max-width:1000px;margin:0 auto;padding:0 4px}
+@media(min-width:640px){.franchise-grid{grid-template-columns:1fr 1fr;gap:14px}}
+@media(min-width:1050px){.franchise-grid{grid-template-columns:1fr 1fr 1fr;gap:16px}}
+
+.franchise-card{background:var(--card);border:2px solid var(--border);display:flex;flex-direction:column;cursor:default;transition:border-color 0.15s;position:relative;overflow:hidden;border-radius:var(--radius)}
+.mode-smooth .franchise-card{border:1px solid var(--border);box-shadow:0 2px 16px rgba(0,0,0,0.3)}
+.franchise-card:hover{border-color:var(--accent)}
+.mode-smooth .franchise-card:hover{box-shadow:0 8px 32px rgba(0,0,0,0.5)}
+
+/* ── Top section: square art left + header right ── */
+.franchise-top{display:flex;flex-direction:row;gap:0}
+
+/* Square art — fixed size, contains anything */
+.franchise-art{width:120px;height:120px;flex-shrink:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+@media(min-width:480px){.franchise-art{width:130px;height:130px}}
+.franchise-art img{width:100%;height:100%;object-fit:contain;display:block;padding:8px}
+.franchise-art-placeholder{font-size:52px;line-height:1;filter:drop-shadow(0 0 8px rgba(0,0,0,0.9))}
+
+/* Header panel beside the art */
+.franchise-header{flex:1;padding:12px 12px 10px;display:flex;flex-direction:column;justify-content:space-between;min-width:0;border-bottom:1px solid var(--border2)}
+.franchise-name{font-family:var(--font-main);font-size:var(--font-size-card);color:var(--accent);letter-spacing:.5px;line-height:1.5;margin-bottom:4px}
+.mode-smooth .franchise-name{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:var(--accent)}
+.franchise-maker-badge{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;margin-bottom:8px}
+.mode-smooth .franchise-maker-badge{font-family:'Inter',sans-serif;font-size:10px;font-weight:600}
+.franchise-meta-pills{display:flex;gap:4px;flex-wrap:wrap}
+.franchise-pill{font-size:var(--font-size-small);padding:2px 7px;border:1px solid var(--border2);color:var(--text2);letter-spacing:.3px;border-radius:var(--radius)}
+.mode-smooth .franchise-pill{font-family:'Inter',sans-serif;font-size:10px;border-radius:10px}
+
+/* ── Body: price bars, games, facts ── */
+.franchise-body{padding:12px 14px 0;flex:1;display:flex;flex-direction:column;gap:10px}
+
+/* Price comparison bar */
+.franchise-prices{display:flex;flex-direction:column;gap:5px}
+.franchise-price-row{display:flex;align-items:center;gap:8px}
+.franchise-price-lbl{font-size:var(--font-size-small);color:var(--text3);min-width:52px;letter-spacing:.5px;flex-shrink:0}
+.mode-smooth .franchise-price-lbl{font-family:'Inter',sans-serif;font-size:10px;font-weight:600}
+.franchise-price-bar-wrap{flex:1;height:8px;background:var(--price-bg);border:1px solid var(--border2);border-radius:var(--radius);overflow:hidden}
+.franchise-price-bar{height:100%;border-radius:var(--radius);transition:width 0.7s cubic-bezier(.4,0,.2,1)}
+.franchise-price-val{font-size:var(--font-size-small);color:var(--accent);min-width:42px;text-align:right;letter-spacing:.5px;flex-shrink:0}
+.mode-smooth .franchise-price-val{font-family:'Inter',sans-serif;font-size:11px;font-weight:700}
+.franchise-price-mult{font-size:var(--font-size-small);color:var(--sky);letter-spacing:.5px;text-align:right;padding:2px 0}
+.mode-smooth .franchise-price-mult{font-family:'Inter',sans-serif;font-size:11px;font-weight:600;color:var(--accent2)}
+
+/* Games chips */
+.franchise-games-row{display:flex;flex-wrap:wrap;gap:4px}
+.franchise-game-chip{background:var(--price-bg);border:1px solid var(--border2);font-size:var(--font-size-small);color:var(--text2);padding:2px 6px;border-radius:var(--radius);letter-spacing:.3px}
+.mode-smooth .franchise-game-chip{font-family:'Inter',sans-serif;font-size:10px;border-radius:6px}
+
+/* Fun facts */
+.franchise-fact{background:var(--header-bg);border-left:3px solid var(--accent);padding:7px 10px;border-radius:0 var(--radius) var(--radius) 0}
+.mode-smooth .franchise-fact{background:rgba(247,201,72,0.06);border-radius:0 8px 8px 0}
+.franchise-fact-text{font-family:var(--font-vt);font-size:14px;color:var(--text2);line-height:1.5;letter-spacing:.3px}
+.mode-smooth .franchise-fact-text{font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;letter-spacing:0}
+.franchise-fact-text b{color:var(--accent)}
+
+/* Stats footer */
+.franchise-stats{display:flex;gap:0;border-top:1px solid var(--border2);background:var(--card2)}
+.franchise-stat{display:flex;flex-direction:column;align-items:center;gap:2px;flex:1;padding:8px 4px;border-right:1px solid var(--border2)}
+.franchise-stat:last-child{border-right:none}
+.franchise-stat-val{font-size:var(--font-size-small);color:var(--sky);letter-spacing:.3px;text-align:center}
+.mode-smooth .franchise-stat-val{font-family:'Inter',sans-serif;font-size:12px;font-weight:700;color:var(--accent2)}
+.franchise-stat-lbl{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;text-align:center}
+.mode-smooth .franchise-stat-lbl{font-family:'Inter',sans-serif;font-size:9px;font-weight:600}
+
+/* ── Franchise modal ── */
+.fr-modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:1100;align-items:flex-end;justify-content:center;padding:0;overflow:hidden}
+@media(min-width:640px){.fr-modal-bg{align-items:center;padding:16px}}
+.fr-modal-bg.open{display:flex}
+.fr-modal{background:var(--card2);width:100%;max-width:860px;max-height:95vh;overflow-y:auto;position:relative;border-top:3px solid var(--accent);border-radius:var(--radius) var(--radius) 0 0;display:flex;flex-direction:column}
+@media(min-width:640px){.fr-modal{border:2px solid var(--accent);border-radius:var(--radius);box-shadow:6px 6px 0 #000;max-height:88vh}}
+.mode-smooth .fr-modal{border-top:none;border-radius:20px 20px 0 0;border:none;box-shadow:0 -8px 60px rgba(0,0,0,0.7)}
+@media(min-width:640px){.mode-smooth .fr-modal{border-radius:20px}}
+
+.fr-modal-head{background:var(--accent);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;gap:12px;border-radius:var(--radius) var(--radius) 0 0}
+.mode-smooth .fr-modal-head{background:linear-gradient(135deg,var(--yellow),var(--brick));border-radius:20px 20px 0 0}
+.fr-modal-title{font-family:var(--font-main);font-size:var(--font-size-card);color:#000;letter-spacing:1px}
+.mode-smooth .fr-modal-title{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px}
+.fr-modal-close{font-family:var(--font-main);font-size:10px;background:var(--red);border:2px solid #000;color:#fff;padding:6px 10px;cursor:pointer;border-radius:var(--radius);min-height:36px;min-width:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mode-smooth .fr-modal-close{font-family:'Inter',sans-serif;font-size:13px;font-weight:700;border-radius:8px;border:none}
+
+.fr-modal-body{padding:16px;display:flex;flex-direction:column;gap:20px}
+@media(min-width:640px){.fr-modal-body{padding:20px 24px}}
+
+/* Hero strip inside modal */
+.fr-hero{display:flex;gap:16px;align-items:flex-start;padding-bottom:16px;border-bottom:1px solid var(--border2)}
+.fr-hero-art{width:80px;height:80px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border:2px solid var(--border2);border-radius:var(--radius);overflow:hidden}
+.fr-hero-art img{width:100%;height:100%;object-fit:contain;padding:4px}
+.fr-hero-art-emoji{font-size:36px;line-height:1}
+.fr-hero-info{flex:1;min-width:0}
+.fr-hero-name{font-family:var(--font-main);font-size:var(--font-size-title);color:var(--accent);letter-spacing:1px;margin-bottom:4px}
+.mode-smooth .fr-hero-name{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px}
+.fr-hero-sub{font-size:var(--font-size-small);color:var(--text2);letter-spacing:.5px;line-height:1.6}
+.mode-smooth .fr-hero-sub{font-family:'Inter',sans-serif;font-size:12px}
+.fr-hero-pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+
+/* Section headers */
+.fr-section-title{font-family:var(--font-main);font-size:var(--font-size-label);color:var(--accent);letter-spacing:1px;margin-bottom:10px;padding-bottom:4px;border-bottom:1px solid var(--border2)}
+.mode-smooth .fr-section-title{font-family:'Inter',sans-serif;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+
+/* Game rows table */
+.fr-game-table{display:flex;flex-direction:column;gap:6px}
+.fr-game-row{display:grid;grid-template-columns:1fr auto auto auto;gap:8px;align-items:center;padding:7px 10px;background:var(--price-bg);border:1px solid var(--border2);border-radius:var(--radius)}
+.mode-smooth .fr-game-row{border-radius:8px}
+.fr-game-row:hover{border-color:var(--border)}
+.fr-game-title{font-size:var(--font-size-small);color:var(--text);letter-spacing:.3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mode-smooth .fr-game-title{font-family:'Inter',sans-serif;font-size:12px;font-weight:500}
+.fr-game-year{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;text-align:right;white-space:nowrap}
+.mode-smooth .fr-game-year{font-family:'Inter',sans-serif;font-size:11px}
+.fr-game-price{font-size:var(--font-size-small);color:var(--text2);letter-spacing:.5px;text-align:right;white-space:nowrap;min-width:44px}
+.mode-smooth .fr-game-price{font-family:'Inter',sans-serif;font-size:11px}
+.fr-game-adj{font-size:var(--font-size-small);color:var(--accent);letter-spacing:.5px;text-align:right;white-space:nowrap;min-width:44px;font-weight:700}
+.mode-smooth .fr-game-adj{font-family:'Inter',sans-serif;font-size:11px}
+
+/* Chart container */
+.fr-chart-wrap{position:relative;width:100%;height:260px}
+@media(min-width:640px){.fr-chart-wrap{height:300px}}
+
+/* Facts in modal */
+.fr-facts{display:flex;flex-direction:column;gap:10px}
+.fr-fact{background:var(--header-bg);border-left:3px solid var(--accent);padding:10px 12px;border-radius:0 var(--radius) var(--radius) 0}
+.mode-smooth .fr-fact{background:rgba(247,201,72,0.06);border-radius:0 10px 10px 0}
+.fr-fact-text{font-family:var(--font-vt);font-size:16px;color:var(--text2);line-height:1.6;letter-spacing:.3px}
+.mode-smooth .fr-fact-text{font-family:'Inter',sans-serif;font-size:13px;line-height:1.7;letter-spacing:0}
+.fr-fact-text b{color:var(--accent)}
+
+/* Price comparison bar */
+.franchise-prices{display:flex;flex-direction:column;gap:6px}
+.franchise-price-row{display:flex;align-items:center;gap:8px}
+.franchise-price-lbl{font-size:var(--font-size-small);color:var(--text3);min-width:52px;letter-spacing:.5px;flex-shrink:0}
+.mode-smooth .franchise-price-lbl{font-family:'Inter',sans-serif;font-size:10px;font-weight:600}
+.franchise-price-bar-wrap{flex:1;height:10px;background:var(--price-bg);border:1px solid var(--border2);border-radius:var(--radius);overflow:hidden}
+.franchise-price-bar{height:100%;border-radius:var(--radius);transition:width 0.6s ease}
+.franchise-price-val{font-size:var(--font-size-small);color:var(--accent);min-width:44px;text-align:right;letter-spacing:.5px;flex-shrink:0}
+.mode-smooth .franchise-price-val{font-family:'Inter',sans-serif;font-size:11px;font-weight:700}
+
+/* Games list */
+.franchise-games-row{display:flex;flex-wrap:wrap;gap:4px}
+.franchise-game-chip{background:var(--price-bg);border:1px solid var(--border2);font-size:var(--font-size-small);color:var(--text2);padding:3px 6px;border-radius:var(--radius);letter-spacing:.3px}
+.mode-smooth .franchise-game-chip{font-family:'Inter',sans-serif;font-size:10px;border-radius:6px}
+
+/* Fun fact */
+.franchise-fact{background:var(--header-bg);border-left:3px solid var(--accent);padding:8px 10px;margin:0;border-radius:0 var(--radius) var(--radius) 0}
+.mode-smooth .franchise-fact{background:rgba(247,201,72,0.06);border-radius:0 8px 8px 0}
+.franchise-fact-text{font-family:var(--font-vt);font-size:15px;color:var(--text2);line-height:1.5;letter-spacing:.3px}
+.mode-smooth .franchise-fact-text{font-family:'Inter',sans-serif;font-size:12px;line-height:1.6;letter-spacing:0}
+.franchise-fact-text b{color:var(--accent)}
+
+/* Stats row */
+.franchise-stats{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid var(--border2);background:var(--card2)}
+.franchise-stat{display:flex;flex-direction:column;align-items:center;gap:2px;flex:1;min-width:60px}
+.franchise-stat-val{font-size:var(--font-size-label);color:var(--accent);letter-spacing:.5px}
+.mode-smooth .franchise-stat-val{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px}
+.franchise-stat-lbl{font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px;text-align:center}
+.mode-smooth .franchise-stat-lbl{font-family:'Inter',sans-serif;font-size:9px;font-weight:600;letter-spacing:.5px}
+
+/* ══ MOBILE FIXES ══ */
+body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
+.fr-modal{overscroll-behavior:contain}
+@media(hover:none){.game-card:hover,.console-card:hover,.franchise-card:hover{transform:none}}
+@media(max-width:600px){body.mode-pixel::before{opacity:.5}}
+@media(max-width:420px){.modal-layout{grid-template-columns:1fr}.modal-box-art{width:100%;max-width:180px;margin:0 auto}}
+/* ══ Catalogue additions (Dec 2026): evidence labels, title cards, search meta ══ */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.search-meta{font-size:var(--font-size-small);color:var(--text2);letter-spacing:.5px;line-height:1.8;margin:0 0 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.search-meta b{color:var(--accent)}
+.mode-smooth .search-meta{font-family:'Inter',sans-serif;font-size:13px}
+.reset-btn,.suggest-btn,.share-btn{background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:var(--font-size-small);padding:6px 10px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius);text-decoration:none;display:inline-block;line-height:1.4}
+.suggest-btn{color:var(--accent)}
+.reset-btn:hover,.suggest-btn:hover,.share-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mode-smooth .reset-btn,.mode-smooth .suggest-btn,.mode-smooth .share-btn{font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.3px}
+.no-results{grid-column:1/-1;text-align:center;padding:40px 12px;font-size:var(--font-size-small);color:var(--text3);line-height:1.8}
+.modal-actions{gap:8px;flex-wrap:wrap}
+.card-link{color:inherit;text-decoration:none}
+.box-art-wrap .box-art-img,.modal-box-art .box-art-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:var(--price-bg);padding:4px;display:block}
+.modal-box-art{position:relative}
+.title-card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:14px 10px;text-align:center;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 2px,transparent 2px 4px),linear-gradient(160deg,#1a0a2e,#111827 60%,#0a1a3a);border:3px solid var(--yellow);border-radius:var(--radius);color:#fff}
+.title-card-sys{font-family:'Press Start 2P',monospace;font-size:7px;color:var(--sky);letter-spacing:1px}
+.title-card-name{font-family:'Press Start 2P',monospace;font-size:9px;line-height:1.7;color:var(--yellow);word-break:break-word;text-shadow:2px 2px 0 #000}
+.title-card-year{font-family:'Press Start 2P',monospace;font-size:7px;color:#ccc}
+.title-card.big .title-card-name{font-size:12px}
+.mode-smooth .title-card{border-width:1px;border-color:rgba(247,201,72,.6);background:linear-gradient(160deg,#1e1b4b,#111827 60%,#0c4a6e)}
+.mode-smooth .title-card-name{font-family:'Inter',sans-serif;font-weight:700;font-size:15px;text-shadow:none}
+.mode-smooth .title-card-sys,.mode-smooth .title-card-year{font-family:'Inter',sans-serif;font-size:11px;font-weight:600}
+.ev-row{grid-column:1/-1;display:flex;justify-content:flex-end;padding-top:2px}
+.ev-chip{display:inline-block;font-family:var(--font-main);font-size:6px;letter-spacing:1px;padding:3px 5px;border:1px solid currentColor;border-radius:var(--radius);margin:2px 0 6px;line-height:1.3;white-space:nowrap}
+.mode-smooth .ev-chip{font-family:'Inter',sans-serif;font-size:10px;font-weight:600;letter-spacing:.3px}
+.ev-verified{color:var(--green)}.ev-documented{color:var(--sky)}.ev-estimated{color:var(--yellow)}.ev-unknown{color:var(--text3)}.ev-not-released{color:#ff8a80}
+.price-missing{display:block;font-size:var(--font-size-small);color:var(--text3);line-height:1.6;margin-top:4px}
+.mode-smooth .price-missing{font-family:'Inter',sans-serif;font-size:12px}
+.price-2026 small{font-size:.7em;opacity:.8;display:block}
+.calc-details{margin-top:14px;border:1px solid var(--border2);background:var(--price-bg);padding:10px 12px;border-radius:var(--radius);font-size:var(--font-size-small);color:var(--text2);line-height:1.8}
+.calc-details summary{cursor:pointer;color:var(--accent);letter-spacing:1px}
+.calc-details ul{margin:8px 0 8px 18px}.calc-details p{margin:6px 0}
+.calc-details a{color:var(--sky)}
+.calc-src{color:var(--text3)}
+.mode-smooth .calc-details{font-family:'Inter',sans-serif;font-size:13px;line-height:1.6}
+.console-modal-art{background:var(--price-bg);border-radius:var(--radius);overflow:hidden;margin-bottom:16px;max-height:200px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border)}
+.console-modal-art img{max-height:200px;max-width:100%;object-fit:contain;padding:12px}
+.inflation-note a,.vt a{color:var(--sky)}
+.noscript-list{columns:2 260px;font-size:var(--font-size-small);line-height:2;color:var(--text2)}
+.noscript-list a{color:var(--accent2)}
+
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2XF7ED1Z60');
+</script>
+</head>
+<body class="mode-smooth"><div id="shareToast" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--dark);padding:8px 18px;font-size:10px;font-family:var(--font-main);letter-spacing:1px;opacity:0;transition:opacity 0.3s;z-index:9999;pointer-events:none">COPIED TO CLIPBOARD ✓</div>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-clouds">☁️ &nbsp; ☁️ &nbsp; ☁️ &nbsp; ☁️</div>
+  <div class="header-ground" style="padding:8px 60px 8px">
+    <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <!-- Mobile hamburger nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="tab" onclick="switchTab('games',this);closeMobileNav()">🎮 GAMES</button>
+    <button class="tab" onclick="switchTab('byConsole',this);closeMobileNav()">🕹️ GAMES BY CONSOLE</button>
+    <button class="tab" onclick="switchTab('consoles',this);closeMobileNav()">📺 CONSOLES</button>
+    <button class="tab" onclick="switchTab('charts',this);closeMobileNav()">📊 FUN CHARTS</button>
+    <button class="tab" onclick="switchTab('franchises',this);closeMobileNav()">🏆 FRANCHISES</button>
+    <button class="tab" onclick="switchTab('facts',this);closeMobileNav()">💡 FUN FACTS</button>
+    <button class="tab" onclick="switchTab('explainer',this);closeMobileNav()">❓ HOW IT WORKS</button>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Switch theme">
+    <span class="theme-toggle-icon" id="themeIcon">👾</span>
+    <span class="theme-toggle-label" id="themeLabel">16-BIT MODE</span>
+  </button>
+</div>
+
+<!-- HERO BANNER -->
+<div class="hero-banner" style="background-image:url('banner.jpg'),linear-gradient(135deg,#0a0a1a 0%,#1a0a2e 40%,#0a1a3a 100%)">
+  <div class="hero-banner-inner">
+  <div class="hero-left">
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-num" id="heroGames">{{GAME_COUNT}}</span>
+        <span class="hero-stat-lbl">GAMES IN DB</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num" id="heroConsoles">{{HARDWARE_COUNT}}</span>
+        <span class="hero-stat-lbl">CONSOLES</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num" id="heroEarliest">1977</span>
+        <span class="hero-stat-lbl">EARLIEST GAME</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">{{CPI_TARGET_SHORT}}</span>
+        <span class="hero-stat-lbl">PRICES ADJUSTED TO</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-badge">📊 CPI INFLATION DATA</div>
+    <div class="hero-tagline">See what retro games<br>really cost in today's money.<br>USD · GBP · JPY</div>
+  </div>
+  </div>
+</div>
+
+<!-- TABS -->
+<div class="tabs">
+  <button class="tab active" onclick="switchTab('games',this)">🎮 GAMES</button>
+  <button class="tab" onclick="switchTab('byConsole',this)">🕹️ GAMES BY CONSOLE</button>
+  <button class="tab" onclick="switchTab('consoles',this)">📺 CONSOLES</button>
+  <button class="tab" onclick="switchTab('charts',this)">📊 FUN CHARTS</button>
+  <button class="tab" onclick="switchTab('franchises',this)">🏆 FRANCHISES</button>
+  <button class="tab" onclick="switchTab('facts',this)">💡 FUN FACTS</button>
+  <button class="tab" onclick="switchTab('explainer',this)">❓ HOW IT WORKS</button>
+</div>
+
+<div class="controls" id="controls">
+  <div class="controls-label">🔍</div>
+  <label for="searchInput" class="sr-only">Search all games</label><input class="pixel-input" type="search" id="searchInput" placeholder="SEARCH ALL {{GAME_COUNT}} GAMES..." oninput="filterGames()" autocomplete="off">
+  <select class="pixel-select" id="consoleFilter" onchange="filterGames()" aria-label="Console">
+    <option value="">ALL CONSOLES</option>
+  </select>
+  <select class="pixel-select" id="eraFilter" onchange="filterGames()" aria-label="Era">
+    <option value="">ALL ERAS</option>
+    <option value="70s">70s</option>
+    <option value="80s">80s</option>
+    <option value="90s">90s</option>
+    <option value="00s">2000s</option>
+  </select>
+</div>
+
+<!-- GAMES TAB -->
+<div id="gamesTab" class="tab-content active">
+  <div class="main">
+    <div id="loadingState" class="loading-state">
+      <div aria-hidden="true"><span class="coin">🪙</span> LOADING CARTRIDGE DATABASE <span class="blink">_</span></div>
+      <div class="pixel-bar-wrap"><div class="pixel-bar-fill"></div></div>
+    </div>
+    <div id="searchMeta" class="search-meta" aria-live="polite"></div>
+    <div id="gamesGrid" class="games-grid" style="display:none"></div>
+<!--@@NOSCRIPT@@-->
+  </div>
+  <div class="footer-stats" id="footerStats" style="display:none">
+    <div class="stat-item">GAMES: <span id="statGames">-</span></div>
+    <div class="stat-item">CONSOLES: <span id="statConsoles">-</span></div>
+    <div class="stat-item">ERAS: <span id="statEras">-</span></div>
+    <div class="stat-item">INDEX DATA: <span>{{CPI_TARGET}} (BLS · ONS)</span></div>
+  </div>
+</div>
+
+<!-- CONSOLES TAB -->
+<div id="consolesTab" class="tab-content">
+  <div class="main">
+    <div id="consolesGrid" class="consoles-grid"></div>
+  </div>
+</div>
+
+<!-- GAMES BY CONSOLE TAB -->
+<div id="byConsoleTab" class="tab-content">
+  <!-- Console sub-tabs -->
+  <div class="sub-tabs" id="subTabs">
+    <button class="sub-tab active" onclick="switchConsole('nes',this)">🎮 NES</button>
+    <button class="sub-tab" onclick="switchConsole('snes',this)">🕹️ SNES</button>
+    <button class="sub-tab" onclick="switchConsole('genesis',this)">⚡ MEGA DRIVE</button>
+    <button class="sub-tab" onclick="switchConsole('n64',this)">🟡 N64</button>
+    <button class="sub-tab" onclick="switchConsole('gb',this)">🎯 GAME BOY</button>
+    <button class="sub-tab" onclick="switchConsole('ps1',this)">🔵 PLAYSTATION</button>
+    <span class="sub-tab-coming">MORE SOON...</span>
+  </div>
+
+  <!-- NES sub-panel -->
+  <div id="consolePanel-nes" class="console-panel active">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="nesSearch" placeholder="SEARCH NES..." oninput="filterNES()">
+      <select class="pixel-select" id="nesGenre" onchange="filterNES()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <select class="pixel-select" id="nesYear" onchange="filterNES()">
+        <option value="">ALL YEARS</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="nesCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('nes','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('nes','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('nes','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('nes','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('nes','title',this)">A–Z</button>
+    </div>
+    <div style="background:#1a0500;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">🟢 Art served from /art/nes/</span>
+    </div>
+    <div class="main">
+      <div id="nesGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">NES IN DB: <span id="nesFooterCount">63</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>677</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+  <!-- SNES sub-panel -->
+  <div id="consolePanel-snes" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="snesSearch" placeholder="SEARCH SNES..." oninput="filterSNES()">
+      <select class="pixel-select" id="snesGenre" onchange="filterSNES()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="snesCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('snes','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('snes','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('snes','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('snes','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('snes','title',this)">A–Z</button>
+    </div>
+    <div style="background:#1a0500;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">🟢 Art served from /art/snes/</span>
+    </div>
+    <div class="main">
+      <div id="snesGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">SNES IN DB: <span>80</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+  <!-- GENESIS sub-panel -->
+  <div id="consolePanel-genesis" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="genesisSearch" placeholder="SEARCH MEGA DRIVE..." oninput="filterGenesis()">
+      <select class="pixel-select" id="genesisGenre" onchange="filterGenesis()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="genesisCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('genesis','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('genesis','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('genesis','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('genesis','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('genesis','title',this)">A–Z</button>
+    </div>
+    <div style="background:#001a00;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+
+    </div>
+    <div class="main">
+      <div id="genesisGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">MEGA DRIVE IN DB: <span>52</span></div>
+      <div class="stat-item">INCLUDES: <span>ALL BEST SELLERS + CLASSICS</span></div>
+    </div>
+  </div>
+
+  <!-- N64 sub-panel -->
+  <div id="consolePanel-n64" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="n64Search" placeholder="SEARCH N64..." oninput="filterN64()">
+      <select class="pixel-select" id="n64Genre" onchange="filterN64()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="n64Count"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('n64','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('n64','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('n64','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('n64','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('n64','title',this)">A–Z</button>
+    </div>
+    <div style="background:#001a00;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/n64/</span>
+    </div>
+    <div class="main">
+      <div id="n64Grid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">N64 IN DB: <span>52</span></div>
+    </div>
+  </div>
+
+  <!-- GAME BOY sub-panel -->
+  <div id="consolePanel-gb" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="gbSearch" placeholder="SEARCH GAME BOY..." oninput="filterGB()">
+      <select class="pixel-select" id="gbGenre" onchange="filterGB()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="gbCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('gb','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('gb','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('gb','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('gb','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('gb','title',this)">A–Z</button>
+    </div>
+    <div style="background:#001a00;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gb/</span>
+    </div>
+    <div class="main">
+      <div id="gbGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">GAME BOY IN DB: <span>50</span></div>
+    </div>
+  </div>
+
+  <!-- PLAYSTATION sub-panel -->
+  <div id="consolePanel-ps1" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="ps1Search" placeholder="SEARCH PLAYSTATION..." oninput="filterPS1()">
+      <select class="pixel-select" id="ps1Genre" onchange="filterPS1()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="ps1Count"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('ps1','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('ps1','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('ps1','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('ps1','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('ps1','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/ps1/</span>
+    </div>
+    <div class="main">
+      <div id="ps1Grid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">PS1 IN DB: <span>134</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~7,900</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- FUN CHARTS TAB -->
+<div id="chartsTab" class="tab-content">
+  <div class="main" style="max-width:900px;margin:0 auto;padding:24px 16px;display:flex;flex-direction:column;gap:40px">
+
+    <!-- Chart 1: Avg price by decade -->
+    <div class="chart-card">
+      <div class="chart-title">Average game price by decade</div>
+      <div class="chart-sub">Nominal launch price vs inflation-adjusted to 2026 (USD). Games are cheaper in real terms than they were in the 90s.</div>
+      <div class="chart-legend">
+        <span class="legend-item"><span class="legend-box" style="background:#7F77DD"></span>Nominal price</span>
+        <span class="legend-item"><span class="legend-line" style="border-color:#1D9E75"></span>2026 equivalent</span>
+      </div>
+      <div style="position:relative;width:100%;height:280px"><canvas id="chart-decade" role="img" aria-label="Average game prices by decade, nominal vs inflation adjusted"></canvas></div>
+    </div>
+
+    <!-- Chart 2: Hours worked to buy -->
+    <div class="chart-card">
+      <div class="chart-title">Hours of work to buy a new game</div>
+      <div class="chart-sub">Based on average US hourly wage. A standard NES game in 1987 cost the equivalent of nearly 5 hours of work.</div>
+      <div class="chart-legend">
+        <span class="legend-item"><span class="legend-box" style="background:#E24B4A"></span>USA</span>
+        <span class="legend-item"><span class="legend-box" style="background:#378ADD"></span>UK</span>
+      </div>
+      <div style="position:relative;width:100%;height:280px"><canvas id="chart-hours" role="img" aria-label="Hours of work needed to buy a game by year"></canvas></div>
+    </div>
+
+    <!-- Chart 3: Price by genre -->
+    <div class="chart-card">
+      <div class="chart-title">Average launch price by genre</div>
+      <div class="chart-sub">Average US launch price for each genre with at least five priced games in the catalogue.</div>
+      <div style="position:relative;height:380px"><canvas id="chart-genre" role="img" aria-label="Average launch price by genre horizontal bar chart"></canvas></div>
+    </div>
+
+    <!-- Chart 4: Publisher comparison -->
+    <div class="chart-card">
+      <div class="chart-title">Average launch price by publisher</div>
+      <div class="chart-sub">Did first-party Nintendo titles cost more than third-party? Spoiler: not always.</div>
+      <div style="position:relative;height:320px"><canvas id="chart-publisher" role="img" aria-label="Average launch price by publisher"></canvas></div>
+    </div>
+
+    <!-- Chart 5: Most expensive inflation adjusted -->
+    <div class="chart-card">
+      <div class="chart-title">Most expensive games ever (2026 money)</div>
+      <div class="chart-sub">The twelve catalogue games with the highest US launch price in today's money (US CPI-U).</div>
+      <div style="position:relative;height:420px"><canvas id="chart-expensive" role="img" aria-label="Most expensive retro games adjusted for inflation"></canvas></div>
+    </div>
+
+    <!-- Chart 6: Console avg price -->
+    <div class="chart-card">
+      <div class="chart-title">Average game price per console</div>
+      <div class="chart-sub">Average US launch price of the games in each console library, then and in today's money.</div>
+      <div class="chart-legend">
+        <span class="legend-item"><span class="legend-box" style="background:#7F77DD"></span>Nominal</span>
+        <span class="legend-item"><span class="legend-box" style="background:#EF9F27"></span>Today (adjusted)</span>
+      </div>
+      <div style="position:relative;width:100%;height:320px"><canvas id="chart-console" role="img" aria-label="Average game price per console nominal vs adjusted"></canvas></div>
+    </div>
+
+    <!-- Chart 7: Console vs games ratio -->
+    <div class="chart-card">
+      <div class="chart-title">How many games could you buy for the price of the console?</div>
+      <div class="chart-sub">Console launch price divided by the average US launch price of its games in the catalogue.</div>
+      <div style="position:relative;height:420px"><canvas id="chart-ratio" role="img" aria-label="Number of games you could buy for the price of each console"></canvas></div>
+    </div>
+
+    <!-- Chart 8: Price scatter by year -->
+    <div class="chart-card">
+      <div class="chart-title">Game prices over time</div>
+      <div class="chart-sub">Every catalogue game with a US launch price, plotted by year.</div>
+      <div style="position:relative;width:100%;height:320px"><canvas id="chart-scatter" role="img" aria-label="Scatter plot of all game prices by launch year"></canvas></div>
+    </div>
+
+    <!-- Chart 9: What $50 bought across eras -->
+    <div class="chart-card">
+      <div class="chart-title">What did $50 buy in each era?</div>
+      <div class="chart-sub">How many average-priced catalogue games $50 bought in that year, and what that $50 is worth today (US CPI-U).</div>
+      <div style="position:relative;width:100%;height:260px"><canvas id="chart-fifty" role="img" aria-label="Purchasing power of 50 dollars in each gaming era"></canvas></div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- SEO: static content for search engine crawling -->
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap" aria-hidden="true">
+  <h1>Gameflation — Retro Video Game Prices Adjusted for Inflation</h1>
+  <h2>Classic game launch prices in USD, GBP and JPY adjusted to 2026</h2>
+  <p>Gameflation shows what retro video games cost at launch, adjusted for inflation to 2026. Browse {{GAME_COUNT}} games across NES, SNES, Sega Mega Drive, Nintendo 64, Game Boy and PlayStation. See original launch prices in US dollars, British pounds and Japanese yen, plus how many hours of work it took to buy each game at average wages of the time.</p>
+  <h2>Consoles covered</h2>
+  <p>Nintendo Entertainment System (NES), Super Nintendo (SNES), Sega Mega Drive (Genesis), Nintendo 64 (N64), Game Boy, Game Boy Color, Game Boy Advance, PlayStation, PlayStation 2, Sega Saturn, Sega Dreamcast, Atari 2600, Neo Geo and more.</p>
+  <h2>Featured NES games and launch prices</h2>
+  <p>Super Mario Bros. ($29.99, 1985), The Legend of Zelda ($49.99, 1986), Metroid ($29.99, 1987), Mega Man 2 ($39.99, 1989), Castlevania ($39.99, 1987), Contra ($39.99, 1988), Tecmo Super Bowl, Duck Tales, Ninja Gaiden, Battletoads.</p>
+  <h2>Featured SNES games and launch prices</h2>
+  <p>Super Mario World ($49.99, 1990), The Legend of Zelda: A Link to the Past ($49.99, 1991), Super Metroid ($59.99, 1994), Donkey Kong Country ($59.99, 1994), Street Fighter II ($69.99, 1992), Final Fantasy VI ($69.99, 1994), Chrono Trigger ($74.99, 1995), Secret of Mana ($54.99, 1993).</p>
+  <h2>Featured PlayStation games and launch prices</h2>
+  <p>Gran Turismo ($49.99, 1997), Final Fantasy VII ($49.99, 1997), Metal Gear Solid ($49.99, 1998), Tekken 3 ($49.99, 1998), Crash Bandicoot ($49.99, 1996), Resident Evil 2 ($49.99, 1998), Silent Hill ($49.99, 1999), Castlevania Symphony of the Night ($49.99, 1997).</p>
+  <h2>Video game franchise price history</h2>
+  <p>Super Mario, The Legend of Zelda, Final Fantasy, Sonic the Hedgehog, Mega Man, Castlevania, Street Fighter, Mortal Kombat, Resident Evil, Gran Turismo, Crash Bandicoot, Metal Gear, Pokemon, Grand Theft Auto, Tomb Raider, Tekken, Donkey Kong, Metroid, Doom, Halo, Call of Duty, FIFA, Assassin's Creed, God of War, Fallout, Fire Emblem.</p>
+</div>
+
+<!-- End SEO content -->
+<div id="franchisesTab" class="tab-content">
+  <div class="main" style="padding:24px 12px 40px">
+    <div style="max-width:1000px;margin:0 auto 20px">
+      <div class="chart-title" style="font-size:clamp(11px,2vw,20px);margin-bottom:8px">🏆 Classic Gaming Franchises</div>
+      <div class="chart-sub" style="margin-bottom:14px">Average launch prices across every entry — adjusted to 2026 money. Some franchises cost the same for 20 years. Others quietly got more expensive.</div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <input class="pixel-input" type="text" id="franchiseSearch" placeholder="SEARCH FRANCHISES..." oninput="filterFranchises()" style="flex:1;min-width:200px;max-width:400px">
+        <div id="franchiseCount" style="font-size:var(--font-size-small);color:var(--text3);letter-spacing:.5px"></div>
+      </div>
+    </div>
+    <div class="franchise-grid" id="franchiseGrid"></div>
+  </div>
+</div>
+
+<!-- FUN FACTS TAB -->
+<div id="factsTab" class="tab-content">
+  <div class="main" style="max-width:800px;margin:0 auto;padding:24px 16px">
+
+    <div style="margin-bottom:32px">
+      <div class="chart-title" style="font-size:clamp(11px,2vw,18px);margin-bottom:8px">💡 Fun Facts & Gaming Economics</div>
+      <div class="chart-sub">The surprising economics of retro gaming — from cartridge costs to the streaming effect.</div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:20px" id="factsGrid"></div>
+
+  </div>
+</div>
+
+<!-- EXPLAINER TAB -->
+<div id="explainerTab" class="tab-content exp-tab">
+  <div class="exp-hero">
+    <div class="exp-hero-title">WHY YOUR $50 ISN'T $50 ANYMORE</div>
+    <div class="exp-hero-sub">A plain-english guide to inflation and gaming costs</div>
+  </div>
+  <div class="exp-section">
+    <div class="exp-section-title">THE CORE IDEA</div>
+    <div class="vt">Imagine a <span class="hi">magic shrinking machine</span> that quietly makes your money worth less every year.<br><br>Your $50 note still says $50. But each year it buys you slightly <span class="red">less stuff</span> — smaller shopping, fewer litres of petrol, a shorter taxi ride.<br><br>That's <b>inflation</b>. Over 40 years it adds up to something enormous.</div>
+    <div class="formula-box"><div class="formula">$50 in 1985 <span class="op">×</span> <span id="exFactor">{{EX_FACTOR}}</span> <span class="op">=</span> <span class="eq"><span id="exResult">{{EX_RESULT}}</span> in <span id="exTarget">{{CPI_TARGET}}</span></span></div><div style="font-size:var(--font-size-small);color:var(--text3);margin-top:6px">THE SAME PURCHASING POWER · US CPI-U, BUREAU OF LABOR STATISTICS</div></div>
+    <div class="vt">So when we say Super Mario Bros cost <span class="hi">$29.99 in 1985</span>, in today's money that is closer to <span class="red" id="exSmb">{{SMB_TODAY}}</span> (an estimated launch price, adjusted with official CPI). For a single cartridge.</div>
+  </div>
+  <div class="exp-section">
+    <div class="exp-section-title">HOW WE MEASURE IT: THE BASKET</div>
+    <div class="vt">Governments use the <b>Consumer Price Index (CPI)</b> — they track the price of a fixed "basket" of everyday things. When the basket costs more than last year, that rise <span class="hi">is</span> the inflation rate.</div>
+    <div style="background:var(--price-bg);border:1px solid var(--border2);padding:14px;margin:14px 0;border-radius:var(--radius)">
+      <div style="font-size:var(--font-size-label);color:var(--accent);letter-spacing:.5px;margin-bottom:10px">TYPICAL ITEMS IN THE INFLATION BASKET</div>
+      <div class="cpi-basket">
+        <div class="basket-item"><div class="basket-icon">🍞</div><div class="basket-name">FOOD</div></div>
+        <div class="basket-item"><div class="basket-icon">🏠</div><div class="basket-name">HOUSING</div></div>
+        <div class="basket-item"><div class="basket-icon">⛽</div><div class="basket-name">FUEL</div></div>
+        <div class="basket-item"><div class="basket-icon">👕</div><div class="basket-name">CLOTHING</div></div>
+        <div class="basket-item"><div class="basket-icon">📺</div><div class="basket-name">ELECTRONICS</div></div>
+        <div class="basket-item"><div class="basket-icon">🏥</div><div class="basket-name">HEALTH</div></div>
+      </div>
+    </div>
+    <div class="vt">Some things in the basket get dearer faster than others, and some (like TVs and electronics) get <span class="grn">cheaper</span>. We use each country's own all-items index: <b>BLS CPI-U</b> for dollars, <b>ONS CPI</b> for pounds and the <b>Statistics Bureau of Japan CPI</b> for yen. <a href="/about/methodology/">See the methodology</a>.</div>
+  </div>
+  <div class="exp-section">
+    <div class="exp-section-title">WHAT PEOPLE ACTUALLY EARNED</div>
+    <div class="vt" style="margin-bottom:12px">A $50 game means something very different on a $10,000 salary vs a $100,000 one. So for every game we also divide the launch price by an official hourly wage for the same country and year.</div>
+    <div class="note-box"><div class="note-text"><b>US:</b> average hourly earnings of production and nonsupervisory employees (Bureau of Labor Statistics), 1966–2011.<br><b>UK:</b> median gross hourly earnings of full-time employees, excluding overtime (ONS Annual Survey of Hours and Earnings), 1997–2012.<br>Where no official figure is loaded for a year we show “unavailable” rather than borrowing another year.</div></div>
+  </div>
+  <div class="exp-section">
+    <div class="exp-section-title">THE PAIN INDEX</div>
+    <div class="vt" style="margin-bottom:12px">Hours of work at the average <b>US hourly wage</b> needed to buy each game in its launch year.</div>
+    <div id="painList"></div>
+    <div class="vt" style="margin-top:12px">Launch prices here are still labelled <span class="hi">estimated</span> until we find the original adverts. The wage figures are official BLS annual averages.</div>
+  </div>
+  <div class="exp-section" style="border:none">
+    <div class="exp-section-title">TRY IT YOURSELF</div>
+    <div class="calc-box">
+      <div style="font-size:var(--font-size-label);color:var(--green);letter-spacing:.5px;margin-bottom:12px;font-weight:600">PURCHASING POWER CALCULATOR</div>
+      <div class="calc-row"><div class="calc-lbl">AMOUNT</div><input class="pix-inp" type="number" id="calcAmt" value="50" min="1" max="9999" oninput="doCalc()"></div>
+      <div class="calc-row"><div class="calc-lbl">FROM YEAR</div><select class="pix-sel" id="calcYear" onchange="doCalc()"><option value="1977">1977 — Atari 2600</option><option value="1983">1983 — NES Famicom</option><option value="1985" selected>1985 — NES US launch</option><option value="1989">1989 — Game Boy</option><option value="1990">1990 — SNES</option><option value="1991">1991 — Mega Drive</option><option value="1994">1994 — PlayStation</option><option value="1996">1996 — N64</option><option value="2000">2000 — PS2</option></select></div>
+      <div class="calc-row"><div class="calc-lbl">CURRENCY</div><select class="pix-sel" id="calcCur" onchange="doCalc()"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="JPY">JPY (¥)</option></select></div>
+      <div class="calc-result"><div><div class="calc-result-lbl" id="calcResLbl">{{CPI_TARGET_UPPER}} EQUIVALENT</div><div class="calc-result-val" id="calcRes">{{EX_RESULT}}</div></div><div><div class="calc-result-lbl">MULTIPLIER</div><div class="calc-result-val" id="calcMul">{{EX_FACTOR}}×</div></div></div>
+      <div class="calc-ctx" id="calcCtx">That $50 in 1985 had the same buying power as $160 today.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modalBg" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <div class="modal-title" id="modalTitle" aria-hidden="true">LOADING...</div>
+      <button class="modal-close" onclick="closeModalBtn()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- FRANCHISE MODAL -->
+<div class="fr-modal-bg" id="frModalBg" onclick="closeFrModal(event)">
+  <div class="fr-modal" id="frModal">
+    <div class="fr-modal-head">
+      <div class="fr-modal-title" id="frModalTitle">FRANCHISE</div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button id="frShareBtn" onclick="shareFranchise()" style="background:rgba(0,0,0,0.25);border:1px solid rgba(0,0,0,0.3);color:#000;font-family:var(--font-main);font-size:6px;padding:6px 10px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">📤 SHARE</button>
+        <button class="fr-modal-close" onclick="closeFrModalBtn()">✕</button>
+      </div>
+    </div>
+    <div class="fr-modal-body" id="frModalBody"></div>
+  </div>
+</div>
+
+<script>
+let _lockY=0;
+function lockScroll(){if(document.body.classList.contains('scroll-locked'))return;_lockY=window.scrollY;document.body.style.top=(-_lockY)+'px';document.body.classList.add('scroll-locked');}
+function unlockScroll(){if(!document.body.classList.contains('scroll-locked'))return;document.body.classList.remove('scroll-locked');document.body.style.top='';window.scrollTo(0,_lockY);}
+</script>
+<script>
+// ── Theme toggle ─────────────────────────────────────────────────
+function toggleTheme(){
+  const body=document.body;
+  if(body.classList.contains('mode-smooth')){
+    body.classList.replace('mode-smooth','mode-pixel');
+    document.getElementById('themeIcon').textContent='🎮';
+    document.getElementById('themeLabel').textContent='SMOOTH MODE';
+  } else {
+    body.classList.replace('mode-pixel','mode-smooth');
+    document.getElementById('themeIcon').textContent='👾';
+    document.getElementById('themeLabel').textContent='16-BIT MODE';
+  }
+}
+
+// ── Inflation tables ─────────────────────────────────────────────
+/*@@GF_DATA@@*/
+/*@@GF_CORE@@*/
+/*@@GF_APP@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let filteredGames=GAMES;
+const CONSOLE_COLORS={'NES':'#8b1a00','SNES':'#6a0080','Mega Drive':'#001a8b','N64':'#005500','PlayStation':'#00006b','Game Boy':'#3a4e1e','Atari 2600':'#6b3000','PC Engine':'#6b0000','Sega Saturn':'#350060'};
+
+
+
+
+
+let chartsInited=false;
+function switchTab(tab,btn){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  const map={games:'gamesTab',byConsole:'byConsoleTab',consoles:'consolesTab',charts:'chartsTab',franchises:'franchisesTab',facts:'factsTab',explainer:'explainerTab'};
+  document.getElementById(map[tab]).classList.add('active');
+  document.getElementById('controls').style.display=tab==='games'?'flex':'none';
+  if(tab==='charts'&&!chartsInited){chartsInited=true;setTimeout(initFunCharts,50);}
+  if(tab==='franchises'){franchisesInited=false;renderFranchises();}
+  if(tab==='facts')renderFacts();
+  // Push URL state — but not if we're in the middle of restoring from URL
+  if(!_restoringUrl){
+    const params=new URLSearchParams(window.location.search);
+    params.set('tab',tab);
+    params.delete('console');
+    try{history.pushState({tab},'',`?${params}`);}catch(e){}
+  }
+}
+const _consoleInited={};
+function switchConsole(console_id,btn){
+  document.querySelectorAll('.sub-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.console-panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  const panel=document.getElementById('consolePanel-'+console_id);
+  if(panel) panel.classList.add('active');
+  // Lazy init — only render the first time this panel is opened
+  if(!_consoleInited[console_id]){
+    _consoleInited[console_id]=true;
+    if(console_id==='nes'){initNESFilters();renderNES();}
+    else if(console_id==='snes'){initSNESFilters();renderSNES();}
+    else if(console_id==='genesis'){initGenesisFilters();renderGenesis();}
+    else if(console_id==='n64'){initN64Filters();renderN64();}
+    else if(console_id==='gb'){initGBFilters();renderGB();}
+    else if(console_id==='ps1'){initPS1Filters();renderPS1();}
+  }
+  // Push URL state
+  if(!_restoringUrl){
+    const params=new URLSearchParams(window.location.search);
+    params.set('tab','byConsole');
+    params.set('console',console_id);
+    try{history.pushState({tab:'byConsole',console:console_id},'',`?${params}`);}catch(e){}
+  }
+}
+let _restoringUrl=false;
+function renderConsoles(){
+  const grid=document.getElementById('consolesGrid');
+  // Read current filter values BEFORE rebuilding the DOM
+  const prevType=(document.getElementById('consoleTypeFilter')||{}).value||'';
+  const prevMaker=(document.getElementById('consoleMakerFilter')||{}).value||'';
+
+  // Rebuild filter bar
+  const filterBar=document.createElement('div');
+  filterBar.style.cssText='grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:4px';
+  filterBar.innerHTML=`
+    <select class="pixel-select" id="consoleTypeFilter" style="min-height:40px">
+      <option value="">ALL TYPES</option>
+      <option value="home"${prevType==='home'?' selected':''}>🏠 HOME</option>
+      <option value="handheld"${prevType==='handheld'?' selected':''}>🎯 HANDHELD</option>
+    </select>
+    <select class="pixel-select" id="consoleMakerFilter" style="min-height:40px">
+      <option value="">ALL MAKERS</option>
+      ${[...new Set(CONSOLES.map(c=>c.maker))].sort().map(m=>`<option value="${m}"${prevMaker===m?' selected':''}>${m}</option>`).join('')}
+    </select>
+    <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="consoleCount"></div>`;
+  grid.innerHTML='';
+  grid.appendChild(filterBar);
+
+  // Wire up change handlers AFTER appending so elements exist
+  document.getElementById('consoleTypeFilter').onchange=renderConsoles;
+  document.getElementById('consoleMakerFilter').onchange=renderConsoles;
+
+  // Use the values we captured before the rebuild
+  const typeF=prevType;
+  const makerF=prevMaker;
+  const filtered=CONSOLES.filter(c=>(!typeF||c.type===typeF)&&(!makerF||c.maker===makerF));
+  const countEl=document.getElementById('consoleCount');
+  if(countEl) countEl.textContent=filtered.length+' consoles';
+
+  filtered.forEach(c=>{
+    const adj2026=applyInflation(c.origUSD,'USD',c.year);
+    const discStr=c.disc?c.disc:'present';
+    const card=document.createElement('div');
+    card.className='console-card';
+    card.onclick=()=>openConsoleModal(c);
+    const gbpStr=c.origGBP?`<div class="price-cell"><span class="price-cell-label">GBP ${c.year}</span><span class="price-cell-val">£${c.origGBP}</span></div>`:'';
+    const jpyStr=c.origJPY?`<div class="price-cell"><span class="price-cell-label">JPY ${c.year}</span><span class="price-cell-val">¥${c.origJPY.toLocaleString()}</span></div>`:'';
+    const typeBadge=c.type==='handheld'?'🎯 HANDHELD':'🏠 HOME';
+    card.innerHTML=`
+      <div class="console-art-wrap">
+        <img decoding="async" loading="lazy" src="${c.img}" alt="${c.name}" style="width:100%;height:100%;object-fit:contain;padding:8px" onerror="this.style.display='none'">
+      </div>
+      <div class="console-info">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px">
+          <div class="console-name">${c.name}</div>
+          <div style="font-size:var(--font-size-small);color:var(--text3);white-space:nowrap;flex-shrink:0">${typeBadge}</div>
+        </div>
+        <div class="console-meta">
+          <span class="console-meta-item">📅 ${c.year}–${discStr}</span>
+          <span class="console-meta-item">🏭 ${c.maker}</span>
+          ${c.units!=='null'?`<span class="console-meta-item">📦 ${c.units} sold</span>`:''}
+        </div>
+        <div class="console-desc">${c.desc}</div>
+        <div class="console-prices">
+          <div class="price-cell"><span class="price-cell-label">USD ${c.year}</span><span class="price-cell-val">${fmt(c.origUSD,'USD')}</span></div>
+          ${gbpStr}
+          ${jpyStr}
+          <div class="price-cell adjusted" style="grid-column:1/-1"><span class="price-cell-label">🪙 TODAY ${tooltipHTML(c.origUSD,c.year)}</span><span class="price-cell-val">${fmt(adj2026,'USD')}</span></div>
+        </div>
+      </div>`;
+    grid.appendChild(card);
+  });
+}
+
+
+function closeModal(e){if(e.target===document.getElementById('modalBg'))closeModalBtn();}
+function closeModalBtn(){document.getElementById('modalBg').classList.remove('open');unlockScroll();clearGameUrl();}
+
+const NES_ART_BASE='/art/nes/';
+
+
+
+
+// NES GENRE/YEAR colours for placeholders
+const NES_GENRE_COLORS={
+  'Platformer':'#2a0080','Shooter':'#003a00','Action':'#4a0000',
+  "Beat'em Up":'#3a2000','RPG':'#001a4a','Action-RPG':'#002a3a',
+  'Puzzle':'#1a003a','Sports':'#003020','Racing':'#2a1a00',
+  'Arcade':'#1a1a00','Adventure':'#00202a','Puzzle-Action':'#2a0030',
+  'Strategy':'#001a00',"Run 'n Gun":'#3a1a00','Fighting':'#3a0020',
+  'Action-Adventure':'#002020','Light Gun':'#1a1a1a','Board Game':'#1a1000',
+  'Stealth':'#0a0a1a'
+};
+
+let nesFiltered=[...NES_GAMES];
+
+function initNESFilters(){
+  const genres=[...new Set(NES_GAMES.map(g=>g.genre))].sort();
+  const years=[...new Set(NES_GAMES.map(g=>g.year))].sort();
+  const gSel=document.getElementById('nesGenre');
+  const ySel=document.getElementById('nesYear');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+  years.forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;ySel.appendChild(o);});
+}
+
+function filterNES(){
+  const s=document.getElementById('nesSearch').value.toLowerCase().trim();
+  const g=document.getElementById('nesGenre').value;
+  const y=document.getElementById('nesYear').value;
+  nesFiltered=NES_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(word=>searchIn.includes(word));
+    const mg=!g||n.genre===g;
+    const my=!y||n.year==y;
+    return ms&&mg&&my;
+  });
+  renderNES();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+const SNES_GENRE_COLORS={
+  'Platformer':'#2a0080','Shooter':'#003a00','Action':'#4a0000',
+  "Beat'em Up":'#3a2000','RPG':'#001a4a','Action-RPG':'#002a3a',
+  'Puzzle':'#1a003a','Sports':'#003020','Racing':'#2a1a00',
+  'Simulation':'#1a1a00',"Run'n Gun":'#3a1a00','Fighting':'#3a0020',
+  'Strategy-RPG':'#001a20','Rail Shooter':'#003a3a','Action-Adventure':'#002020'
+};
+
+let snesFiltered=[...SNES_GAMES];
+
+function initSNESFilters(){
+  const genres=[...new Set(SNES_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('snesGenre');
+  if(!gSel) return;
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterSNES(){
+  const s=document.getElementById('snesSearch').value.toLowerCase();
+  const g=document.getElementById('snesGenre').value;
+  snesFiltered=SNES_GAMES.filter(n=>{
+    const ms=!s||n.title.toLowerCase().includes(s)||n.publisher.toLowerCase().includes(s);
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderSNES();
+}
+
+
+
+
+
+const SNES_ART_BASE='/art/snes/';
+const GENESIS_ART_BASE='/art/genesis/';
+
+const GENESIS_GENRE_COLORS={
+  'Platformer':'#003a00','Shooter':'#002a00','Action':'#3a0000',
+  "Beat'em Up":'#2a1500','RPG':'#00002a','Fighting':'#2a001a',
+  'Sports':'#002020','Racing':'#1a1500','Arcade':'#1a1a00',
+  "Run'n Gun":'#2a1000','Action-Adventure':'#001520'
+};
+
+
+
+
+let genesisFiltered=[...GENESIS_GAMES];
+
+function initGenesisFilters(){
+  const genres=[...new Set(GENESIS_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('genesisGenre');
+  if(!gSel) return;
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterGenesis(){
+  const s=document.getElementById('genesisSearch').value.toLowerCase().trim();
+  const g=document.getElementById('genesisGenre').value;
+  genesisFiltered=GENESIS_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderGenesis();
+}
+
+
+
+
+
+const N64_ART_BASE='/art/n64/';
+
+
+const N64_GENRE_COLORS={
+  'Platformer':'#001a4a','FPS':'#2a0000','Racing':'#1a1000',
+  'Sports':'#001a00','Action':'#2a0a00','RPG':'#1a001a',
+  'Action-Adventure':'#001530','Fighting':'#2a0015',
+  'Party':'#1a1a00','Strategy':'#001520','Simulation':'#001a1a',
+  'Rail Shooter':'#0a0a2a','Arcade':'#1a0a00','Adventure':'#0a1a0a'
+};
+
+let n64Filtered=[...N64_GAMES];
+
+function initN64Filters(){
+  const genres=[...new Set(N64_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('n64Genre');
+  if(!gSel) return;
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterN64(){
+  const s=document.getElementById('n64Search').value.toLowerCase().trim();
+  const g=document.getElementById('n64Genre').value;
+  n64Filtered=N64_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderN64();
+}
+
+
+
+
+
+const GB_ART_BASE='/art/gb/';
+
+
+const GB_GENRE_COLORS={
+  'Platformer':'#002a00','Puzzle':'#1a0030','RPG':'#00001a',
+  'Action-Adventure':'#001a20','Sports':'#001a00','Racing':'#1a1000',
+  'Arcade':'#1a0a00','Shooter':'#0a0020','Fighting':'#2a0000','Action':'#1a0010'
+};
+
+let gbFiltered=[...GB_GAMES];
+
+function initGBFilters(){
+  const genres=[...new Set(GB_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('gbGenre');
+  if(!gSel) return;
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterGB(){
+  const s=document.getElementById('gbSearch').value.toLowerCase().trim();
+  const g=document.getElementById('gbGenre').value;
+  gbFiltered=GB_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderGB();
+}
+
+
+
+
+
+
+// ══════════════════════════════════════════
+// PLAYSTATION
+// ══════════════════════════════════════════
+const PS1_ART_BASE='/art/ps1/';
+
+
+const PS1_GENRE_COLORS={
+  'Racing':'#001a3a','RPG':'#1a0030','Fighting':'#3a0000',
+  'Platformer':'#001a1a','Action-Adventure':'#001a10','Stealth':'#0a0a20',
+  'Survival Horror':'#1a0010','Strategy-RPG':'#0a001a','Action-RPG':'#001030',
+  'Action':'#1a0a00','Rhythm':'#001a00','Sports':'#1a1000',
+  'Party':'#0a0a00','FPS':'#1a0a0a','Puzzle':'#0a001a',
+  'Compilation':'#0a0a0a','Board Game':'#0a0800','Simulation':'#001a0a',
+  'Strategy':'#001a0a',
+};
+
+let ps1Filtered=[...PS1_GAMES];
+
+function initPS1Filters(){
+  const genres=[...new Set(PS1_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('ps1Genre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterPS1(){
+  const s=document.getElementById('ps1Search').value.toLowerCase().trim();
+  const g=document.getElementById('ps1Genre').value;
+  ps1Filtered=PS1_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderPS1();
+}
+
+
+
+
+
+
+// ══════════════════════════════════════════
+// FRANCHISES
+// ══════════════════════════════════════════
+
+
+let franchisesInited=false;
+
+function filterFranchises(){
+  const s=document.getElementById('franchiseSearch').value.toLowerCase().trim();
+  const filtered=s?FRANCHISES.filter(fr=>[fr.name,fr.maker,fr.genres].join(' ').toLowerCase().includes(s)):FRANCHISES;
+  const countEl=document.getElementById('franchiseCount');
+  if(countEl) countEl.textContent=filtered.length+' of '+FRANCHISES.length+' franchises';
+  renderFranchiseCards(filtered);
+}
+
+function renderFranchises(){
+  if(franchisesInited) return;
+  franchisesInited=true;
+  const countEl=document.getElementById('franchiseCount');
+  if(countEl) countEl.textContent=FRANCHISES.length+' franchises';
+  renderFranchiseCards(FRANCHISES);
+}
+
+function renderFranchiseCards(list){
+  const grid=document.getElementById('franchiseGrid');
+  if(!grid) return;
+  grid.innerHTML='';
+
+  const maxAdj=120;
+
+  if(!list.length){grid.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:40px;font-size:10px;color:var(--text3)">NO FRANCHISES FOUND</div>';return;}
+  list.forEach(fr=>{
+    const priced=fr.games.filter(g=>g.usd&&applyInflation(g.usd,'USD',g.y)!=null);
+    const avgNom=priced.length?Math.round(priced.reduce((s,g)=>s+g.usd,0)/priced.length):0;
+    const avgAdj=priced.length?Math.round(priced.reduce((s,g)=>s+applyInflation(g.usd,'USD',g.y),0)/priced.length):0;
+    const nomPct=Math.min(100,Math.round(avgNom/maxAdj*100));
+    const adjPct=Math.min(100,Math.round(avgAdj/maxAdj*100));
+
+    const card=document.createElement('div');
+    card.className='franchise-card';
+    card.style.cursor='pointer';
+    card.onclick=()=>openFranchiseModal(fr);
+
+    const gamesHtml=fr.games.map(g=>`<span class="franchise-game-chip">${g.t} (${g.y})</span>`).join('');
+    const factsHtml=fr.facts.map(f=>`
+      <div class="franchise-fact">
+        <div class="franchise-fact-text">${f.icon} ${f.text}</div>
+      </div>`).join('');
+
+    card.innerHTML=`
+      <div class="franchise-top">
+        <div class="franchise-art" style="background:${fr.color}22">
+          <img decoding="async" loading="lazy" src="${fr.art}" alt="${fr.name}" onerror="this.style.display='none'">
+          <div class="franchise-art-placeholder" id="fp-${fr.name.replace(/[^a-zA-Z0-9]/g,'')}">${fr.emoji}</div>
+        </div>
+        <div class="franchise-header">
+          <div>
+            <div class="franchise-name">${fr.name}</div>
+            <div class="franchise-maker-badge">${fr.maker} · ${fr.years}</div>
+          </div>
+          <div class="franchise-meta-pills">
+            <span class="franchise-pill" style="border-color:${fr.color2}44;color:var(--text)">${fr.genres}</span>
+            <span class="franchise-pill">${fr.entries} entries</span>
+            <span class="franchise-pill" style="color:var(--green)">${fr.totalSales}</span>
+          </div>
+        </div>
+      </div>
+      <div class="franchise-body">
+        <div class="franchise-prices">
+          <div class="franchise-price-row">
+            <div class="franchise-price-lbl">AVG LAUNCH</div>
+            <div class="franchise-price-bar-wrap">
+              <div class="franchise-price-bar" style="width:${nomPct}%;background:${fr.color2}66"></div>
+            </div>
+            <div class="franchise-price-val" style="color:var(--text2)">$${avgNom}</div>
+          </div>
+          <div class="franchise-price-row">
+            <div class="franchise-price-lbl">2026 VALUE</div>
+            <div class="franchise-price-bar-wrap">
+              <div class="franchise-price-bar" style="width:${adjPct}%;background:${fr.color2}"></div>
+            </div>
+            <div class="franchise-price-val">$${avgAdj}</div>
+          </div>
+          <div class="franchise-price-mult">📈 avg inflation multiplier: <b>${((avgAdj/avgNom)).toFixed(1)}×</b> — a $${avgNom} game cost the equivalent of <b>$${avgAdj}</b> in today's money</div>
+        </div>
+        <div class="franchise-games-row">${gamesHtml}</div>
+        ${factsHtml}
+      </div>
+      <div class="franchise-stats">
+        <div class="franchise-stat">
+          <div class="franchise-stat-val">$${avgNom}</div>
+          <div class="franchise-stat-lbl">AVG PRICE</div>
+        </div>
+        <div class="franchise-stat">
+          <div class="franchise-stat-val">$${avgAdj}</div>
+          <div class="franchise-stat-lbl">2026 AVG</div>
+        </div>
+        <div class="franchise-stat">
+          <div class="franchise-stat-val">${fr.totalSales}</div>
+          <div class="franchise-stat-lbl">SOLD</div>
+        </div>
+        <div class="franchise-stat">
+          <div class="franchise-stat-val">${fr.entries}</div>
+          <div class="franchise-stat-lbl">ENTRIES</div>
+        </div>
+      </div>
+      <div style="padding:8px 12px;border-top:1px solid var(--border2);background:var(--card2);display:flex;gap:8px">
+        <button onclick="event.stopPropagation();openFranchiseModal(FRANCHISES.find(f=>f.name===${JSON.stringify(fr.name)}))" style="flex:1;background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:6px;padding:7px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">▶ FULL BREAKDOWN</button>
+        <button onclick="event.stopPropagation();shareFranchiseCard(${JSON.stringify(fr.name)},${avgNom},${avgAdj},${JSON.stringify(fr.totalSales)})" style="background:var(--border2);border:1px solid var(--border);color:var(--text2);font-family:var(--font-main);font-size:6px;padding:7px 10px;cursor:pointer;letter-spacing:1px;border-radius:var(--radius)">📤</button>
+      </div>`;
+
+    const img=card.querySelector('img');
+    const ph=card.querySelector(`#fp-${fr.name.replace(/[^a-zA-Z0-9]/g,'')}`);
+    if(img&&ph){
+      img.onload=()=>{if(ph)ph.style.display='none';};
+      img.onerror=()=>{img.style.display='none';if(ph)ph.style.display='block';};
+    }
+    grid.appendChild(card);
+  });
+}
+
+let frChartInst=null;
+function openFranchiseModal(fr){
+  if(!fr) return;
+  _currentFranchise=fr;
+  pushFranchiseUrl(fr.name);
+  document.getElementById('frModalTitle').textContent=fr.name.toUpperCase();
+  document.getElementById('frModalBg').classList.add('open');
+  lockScroll();
+
+  const priced=fr.games.filter(g=>g.usd&&applyInflation(g.usd,'USD',g.y)!=null);
+  const avgNom=priced.length?Math.round(priced.reduce((s,g)=>s+g.usd,0)/priced.length):0;
+  const avgAdj=priced.length?Math.round(priced.reduce((s,g)=>s+applyInflation(g.usd,'USD',g.y),0)/priced.length):0;
+  const mostExpNom=priced.length?priced.reduce((a,b)=>b.usd>a.usd?b:a):null;
+  const mostExpAdj=priced.length?priced.reduce((a,b)=>applyInflation(b.usd,'USD',b.y)>applyInflation(a.usd,'USD',a.y)?b:a):null;
+
+  // Build game rows
+  const rowsHtml=fr.games.map(g=>{
+    const adj=g.usd?applyInflation(g.usd,'USD',g.y):null;
+    return `<div class="fr-game-row">
+      <div class="fr-game-title">${g.t}</div>
+      <div class="fr-game-year">${g.y}</div>
+      <div class="fr-game-price">${g.usd?'$'+g.usd.toFixed(2):'N/A'}</div>
+      <div class="fr-game-adj">${adj?'$'+adj:'—'}</div>
+    </div>`;
+  }).join('');
+
+  // Column headers for table
+  const tableHeader=`<div class="fr-game-row" style="background:var(--card);border-color:var(--border)">
+    <div class="fr-game-title" style="color:var(--text3)">TITLE</div>
+    <div class="fr-game-year" style="color:var(--text3)">YEAR</div>
+    <div class="fr-game-price" style="color:var(--text3)">LAUNCH</div>
+    <div class="fr-game-adj" style="color:var(--accent)">2026 $</div>
+  </div>`;
+
+  const factsHtml=fr.facts.map(f=>`
+    <div class="fr-fact"><div class="fr-fact-text">${f.icon} ${f.text}</div></div>`).join('');
+
+  document.getElementById('frModalBody').innerHTML=`
+    <div class="fr-hero">
+      <div class="fr-hero-art" style="background:${fr.color}22">
+        <img decoding="async" loading="lazy" src="${fr.art}" alt="${fr.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="fr-hero-art-emoji" style="display:none">${fr.emoji}</div>
+      </div>
+      <div class="fr-hero-info">
+        <div class="fr-hero-name">${fr.name}</div>
+        <div class="fr-hero-sub">${fr.maker} · ${fr.years} · ${fr.genres}</div>
+        <div class="fr-hero-pills">
+          <span class="franchise-pill" style="color:var(--green)">${fr.totalSales} sold</span>
+          <span class="franchise-pill">${fr.entries} entries</span>
+          <span class="franchise-pill" style="color:var(--accent)">avg launch $${avgNom}</span>
+          <span class="franchise-pill" style="color:var(--sky)">avg 2026 $${avgAdj}</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="fr-section-title">📊 LAUNCH PRICE vs 2026 VALUE — ALL ENTRIES</div>
+      <div class="fr-chart-wrap"><canvas id="frChart"></canvas></div>
+    </div>
+
+    <div>
+      <div class="fr-section-title">💰 EVERY GAME — LAUNCH PRICE + INFLATION</div>
+      ${tableHeader}
+      <div class="fr-game-table">${rowsHtml}</div>
+    </div>
+
+    <div>
+      <div class="fr-section-title">📌 KEY STATS</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="fr-game-row" style="grid-template-columns:1fr auto;gap:8px">
+          <div class="fr-game-title">Average launch price</div>
+          <div class="fr-game-adj">$${avgNom}</div>
+        </div>
+        <div class="fr-game-row" style="grid-template-columns:1fr auto;gap:8px">
+          <div class="fr-game-title">Average 2026 value</div>
+          <div class="fr-game-adj">$${avgAdj}</div>
+        </div>
+        ${mostExpNom?`<div class="fr-game-row" style="grid-template-columns:1fr auto;gap:8px">
+          <div class="fr-game-title">Most expensive (nominal)</div>
+          <div class="fr-game-adj" style="color:var(--red)">$${mostExpNom.usd}</div>
+        </div>`:''}
+        ${mostExpAdj?`<div class="fr-game-row" style="grid-template-columns:1fr auto;gap:8px">
+          <div class="fr-game-title">Most expensive (2026)</div>
+          <div class="fr-game-adj" style="color:var(--red)">$${applyInflation(mostExpAdj.usd,'USD',mostExpAdj.y)}</div>
+        </div>`:''}
+      </div>
+    </div>
+
+    <div>
+      <div class="fr-section-title">💡 FUN FACTS</div>
+      <div class="fr-facts">${factsHtml}</div>
+    </div>`;
+
+  // Build the chart once DOM is ready
+  requestAnimationFrame(()=>{
+    const canvas=document.getElementById('frChart');
+    if(!canvas||typeof Chart==='undefined') return;
+    if(frChartInst){frChartInst.destroy();frChartInst=null;}
+    const labels=fr.games.map(g=>g.t.length>22?g.t.substring(0,20)+'…':g.t);
+    const nomData=fr.games.map(g=>g.usd||null);
+    const adjData=fr.games.map(g=>g.usd?applyInflation(g.usd,'USD',g.y):null);
+    const tc='#888780';
+    frChartInst=new Chart(canvas,{
+      type:'bar',
+      data:{
+        labels,
+        datasets:[
+          {label:'Launch price',data:nomData,backgroundColor:fr.color2+'99',borderRadius:3,order:2},
+          {label:'2026 value',data:adjData,type:'line',borderColor:fr.color2,borderWidth:2.5,pointRadius:5,pointBackgroundColor:fr.color2,fill:false,tension:0.3,order:1},
+        ]
+      },
+      options:{
+        responsive:true,maintainAspectRatio:false,
+        plugins:{
+          legend:{display:false},
+          tooltip:{callbacks:{label:c=>(c.dataset.label||'')+': $'+c.parsed.y}}
+        },
+        scales:{
+          x:{ticks:{color:tc,maxRotation:35,font:{size:10}},grid:{display:false}},
+          y:{beginAtZero:true,ticks:{color:tc,callback:v=>'$'+v},grid:{color:'rgba(136,135,128,0.15)'}}
+        }
+      }
+    });
+  });
+}
+
+function closeFrModal(e){if(e.target===document.getElementById('frModalBg'))closeFrModalBtn();}
+function closeFrModalBtn(){
+  document.getElementById('frModalBg').classList.remove('open');
+  unlockScroll();
+  _currentFranchise=null;
+  clearFranchiseUrl();
+  if(frChartInst){frChartInst.destroy();frChartInst=null;}
+}
+
+
+function toggleMobileNav(){
+  const nav=document.getElementById('mobileNav');
+  const btn=document.getElementById('hamburger');
+  nav.classList.toggle('open');
+  btn.classList.toggle('open');
+}
+function closeMobileNav(){
+  document.getElementById('mobileNav').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+}
+
+
+
+// ── SORT ─────────────────────────────────────────────────────────
+const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year'};
+
+function sortGames(console_id, method, btn){
+  sortState[console_id]=method;
+  // Update active button
+  btn.closest('.sort-bar').querySelectorAll('.sort-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  // Re-apply sort to filtered array and re-render
+  const sortFn = getSortFn(method);
+  if(console_id==='nes'){nesFiltered.sort(sortFn);renderNES();}
+  else if(console_id==='snes'){snesFiltered.sort(sortFn);renderSNES();}
+  else if(console_id==='genesis'){genesisFiltered.sort(sortFn);renderGenesis();}
+  else if(console_id==='n64'){n64Filtered.sort(sortFn);renderN64();}
+  else if(console_id==='gb'){gbFiltered.sort(sortFn);renderGB();}
+  else if(console_id==='ps1'){ps1Filtered.sort(sortFn);renderPS1();}
+}
+
+
+
+// ── SHARE ─────────────────────────────────────────────────────────
+
+
+// ── Deep linking ─────────────────────────────────────────────
+
+
+
+function pushFranchiseUrl(name){
+  const params=new URLSearchParams(window.location.search);
+  params.set('tab','franchises');
+  params.set('franchise',name);
+  try{history.pushState({tab:'franchises',franchise:name},'',`?${params}`);}catch(e){}
+}
+function clearFranchiseUrl(){
+  const params=new URLSearchParams(window.location.search);
+  params.delete('franchise');
+  params.set('tab','franchises');
+  try{history.pushState({tab:'franchises'},'',`?${params}`);}catch(e){}
+}
+
+let _currentFranchise=null;
+
+function shareFranchise(){
+  if(!_currentFranchise) return;
+  shareFranchiseCard(_currentFranchise.name,
+    Math.round(_currentFranchise.games.filter(g=>g.usd&&applyInflation(g.usd,'USD',g.y)!=null).reduce((s,g)=>s+g.usd,0)/(_currentFranchise.games.filter(g=>g.usd&&applyInflation(g.usd,'USD',g.y)!=null).length||1)),
+    Math.round(_currentFranchise.games.filter(g=>g.usd&&applyInflation(g.usd,'USD',g.y)!=null).reduce((s,g)=>s+applyInflation(g.usd,'USD',g.y),0)/(_currentFranchise.games.filter(g=>g.usd&&applyInflation(g.usd,'USD',g.y)!=null).length||1)),
+    _currentFranchise.totalSales
+  );
+}
+
+function shareFranchiseCard(name,avgNom,avgAdj,sales){
+  const base=window.location.origin+window.location.pathname;
+  const url=`${base}?tab=franchises&franchise=${encodeURIComponent(name)}`;
+  const text=`${name} — avg launch price $${avgNom}, worth $${avgAdj} in 2026 money. ${sales} copies sold. 🎮 Check out the full price history on Gameflation!`;
+  const shareData={title:`${name} — Gameflation`,text,url};
+  const fallback=()=>{
+    navigator.clipboard.writeText(`${text}\n${url}`).then(()=>{
+      const el=document.getElementById('shareToast');
+      if(el){el.textContent='COPIED TO CLIPBOARD ✓';el.style.opacity='1';setTimeout(()=>el.style.opacity='0',2000);}
+    }).catch(()=>{
+      // Last resort — prompt
+      prompt('Copy this link:',url);
+    });
+  };
+  if(navigator.share&&navigator.canShare&&navigator.canShare(shareData)){
+    navigator.share(shareData).catch(fallback);
+  } else if(navigator.share){
+    navigator.share({title:shareData.title,text:shareData.text,url:shareData.url}).catch(fallback);
+  } else {
+    fallback();
+  }
+}
+
+// All game arrays in one flat lookup
+
+
+let gameIndex={};
+let currentModalGame=null;
+
+
+
+// Handle browser back/forward
+window.addEventListener('popstate',e=>{
+  _restoringUrl=true;
+  const params=new URLSearchParams(window.location.search);
+  const gameId=params.get('game');
+  const tab=params.get('tab');
+  const console_id=params.get('console');
+  const franchiseName=params.get('franchise');
+
+  // Close any open modals first
+  document.getElementById('modalBg').classList.remove('open');
+  document.getElementById('frModalBg').classList.remove('open');
+  unlockScroll();
+  if(frChartInst){frChartInst.destroy();frChartInst=null;}
+
+  // Restore tab
+  if(tab){
+    const tabBtn=document.querySelector(`.tab[onclick*="switchTab('${tab}'"]`);
+    if(tabBtn) switchTab(tab,tabBtn);
+  }
+  // Restore console sub-tab
+  if(console_id){
+    const consoleBtn=document.querySelector(`.sub-tab[onclick*="switchConsole('${console_id}'"]`);
+    if(consoleBtn) switchConsole(console_id,consoleBtn);
+  }
+  // Re-open game modal if present
+  if(gameId) openGameById(gameId);
+  if(franchiseName){
+    const fr=FRANCHISES.find(f=>f.name===franchiseName);
+    if(fr) openFranchiseModal(fr);
+  }
+
+  _restoringUrl=false;
+});
+
+// ── CONSOLE PRICE HISTORY ─────────────────────────────────────────
+const CONSOLE_PRICE_HISTORY={
+  'Nintendo Entertainment System':[
+    {year:1985,price:199,note:'Launch — Action Set'},
+    {year:1988,price:149,note:'Price cut'},
+    {year:1990,price:129,note:'SNES incoming'},
+    {year:1992,price:99,note:'Budget range'},
+    {year:1993,price:89,note:'Final retail price'},
+  ],
+  'Super Nintendo':[
+    {year:1990,price:199,note:'Launch'},
+    {year:1992,price:179,note:'First cut'},
+    {year:1993,price:129,note:'Post-Genesis rivalry'},
+    {year:1995,price:99,note:'N64 incoming'},
+    {year:1997,price:79,note:'Final price'},
+  ],
+  'Sega Genesis':[
+    {year:1989,price:189,note:'Launch with Altered Beast'},
+    {year:1991,price:149,note:'Sonic bundle'},
+    {year:1993,price:129,note:'32X era'},
+    {year:1995,price:99,note:'Saturn launched'},
+    {year:1997,price:49,note:'Clearance'},
+  ],
+  'Nintendo 64':[
+    {year:1996,price:199,note:'Launch'},
+    {year:1997,price:149,note:'After holiday season'},
+    {year:1999,price:129,note:'Dreamcast pressure'},
+    {year:2001,price:99,note:'GameCube incoming'},
+    {year:2002,price:79,note:'Final price'},
+  ],
+  'Game Boy':[
+    {year:1989,price:89,note:'Launch with Tetris'},
+    {year:1992,price:79,note:'First cut'},
+    {year:1995,price:59,note:'Game Gear competition'},
+    {year:1997,price:49,note:'Game Boy Color incoming'},
+    {year:1998,price:29,note:'Final original GB price'},
+  ],
+  'PlayStation':[
+    {year:1995,price:299,note:'Launch'},
+    {year:1996,price:249,note:'First cut'},
+    {year:1998,price:149,note:'PS1 hits mainstream'},
+    {year:2000,price:99,note:'PS2 launched'},
+    {year:2002,price:49,note:'Final price'},
+  ],
+  'Sega Saturn':[
+    {year:1995,price:399,note:'Surprise E3 launch'},
+    {year:1996,price:299,note:'Price war with PS1'},
+    {year:1997,price:199,note:'Desperate cut'},
+    {year:1998,price:99,note:'Dreamcast incoming'},
+  ],
+};
+
+
+const FUN_FACTS=[
+  {icon:"💾",title:"Why cartridges cost so much",category:"TECHNOLOGY",color:"#7F77DD",
+   fact:"A ROM cartridge in the early 90s cost publishers $10-15 per unit to manufacture — before a single penny of development, marketing, or retailer margin. CD-ROMs cost under $1 to press. When the PlayStation arrived in 1995 with CD games, it immediately undercut Nintendo and Sega on retail price by $10-20 per title.",
+   impact:"The PS1 era halved the manufacturing cost of games overnight."},
+  {icon:"📉",title:"Games are cheaper now than ever — in real terms",category:"INFLATION",color:"#1D9E75",
+   fact:"A standard NES game in 1990 cost $49.99. Adjusted for inflation, that is over $115 in 2026 money. A standard PS5 game at $69.99 is genuinely cheaper in real purchasing power than an SNES cartridge was in 1992. The reason it does not feel that way is because wages have grown slower than we remember.",
+   impact:"You would need to earn $115 today to feel what a 1990 NES purchase felt like."},
+  {icon:"🏭",title:"The great Japanese price premium",category:"REGIONAL",color:"#EF9F27",
+   fact:"Japanese games frequently cost ¥8,800-¥11,400 at launch. At 1992 exchange rates, that is $70-$90 — significantly more than the US price for the same game. Dragon Quest V cost ¥9,600 in Japan in 1992 — equivalent to $75 USD at the time.",
+   impact:"Japanese gamers paid 40-60% more than American gamers for the same title."},
+  {icon:"🔋",title:"The Phantasy Star IV anomaly",category:"PRICING",color:"#E24B4A",
+   fact:"Phantasy Star IV launched at $99.99 in the USA in late 1993 — the most expensive mainstream game of the 16-bit era. The reason: a massive 24-megabit ROM chip that cost significantly more to manufacture than standard chips. Adjusted for inflation that is over $210 today. It sold half a million copies anyway.",
+   impact:"The biggest ROM meant the biggest price. Quality commanded a premium."},
+  {icon:"🎮",title:"The Konami Code saved Contra",category:"CULTURE",color:"#534AB7",
+   fact:"Contra cost $39.99 at launch in 1988 — $88 in 2026 money. It was genuinely hard, and many players struggled to get value from their purchase. The Konami Code (30 lives cheat) was deliberately left in the US version to make it more accessible and reduce returns. It became the most famous cheat code in history.",
+   impact:"A cheat code became a marketing strategy."},
+  {icon:"⏱️",title:"Hours worked: then vs now",category:"WAGES",color:"#D85A30",
+   fact:"The average US hourly wage in 1990 was $10.19. A $49.99 SNES game cost nearly 5 hours of work. The average US hourly wage in 2024 is around $34. A $69.99 PS5 game costs just over 2 hours of work. Despite games feeling more expensive, they represent significantly less of the average worker time.",
+   impact:"Games cost half as many hours of work today as they did in 1990."},
+  {icon:"📦",title:"The rental economy Nintendo hated",category:"INDUSTRY",color:"#0F6E56",
+   fact:"In the late 80s and early 90s, video rental stores like Blockbuster were renting NES games for $2-3 per night. Nintendo tried to ban this, arguing it damaged sales. The courts sided with rental stores. Publishers actually priced games higher partly to compensate for expected rental cannibalization of sales.",
+   impact:"Blockbuster may have added $5-10 to the price of every NES game."},
+  {icon:"🌊",title:"The PlayStation price war that broke Sega",category:"HISTORY",color:"#185FA5",
+   fact:"When Sony launched the PlayStation at E3 1995, they announced a $299 price — $100 less than the Sega Saturn which had surprise-launched at $399 just days earlier. Sony simply held up a sign saying $299. Sega burned retailer relationships and the price gap proved fatal. The Saturn never recovered.",
+   impact:"A $100 price difference ended one of gaming greatest console makers."},
+  {icon:"🇬🇧",title:"Why UK gamers paid so much more",category:"REGIONAL",color:"#AFA9EC",
+   fact:"British gamers consistently paid 30-50% more than Americans for the same games throughout the 8-bit and 16-bit era. A SNES game costing $49.99 in the USA often retailed for £49.99 in the UK — effectively double the price at 1992 exchange rates. High import duties, distribution costs, and smaller market size all contributed.",
+   impact:"UK gamers were paying American prices — in pounds."},
+  {icon:"📱",title:"The streaming effect on perceived value",category:"MODERN",color:"#639922",
+   fact:"Xbox Game Pass ($15/month) gives access to hundreds of games. If you play just two games a month via Game Pass, you are paying $7.50 per game — a fraction of the $69.99 launch price. This subscription model has fundamentally changed how consumers perceive game value, making $70 launches feel more expensive by comparison even though real-term prices are lower.",
+   impact:"Subscriptions have reset our expectations of what games should cost."},
+  {icon:"🥇",title:"The cartridge scarcity premium",category:"COLLECTING",color:"#BA7517",
+   fact:"Little Samson for NES launched at $54.99 in 1992. Today a complete-in-box copy sells for $2,000-4,000 on eBay. The game sold poorly at launch — Taito was already winding down NES support — meaning very few cartridges were manufactured. Adjusted for inflation the launch price was $136, but scarcity has added a 1,500% collector premium.",
+   impact:"Low sales at launch = high prices 30 years later."},
+  {icon:"🔄",title:"Why $70 became the new standard",category:"MODERN",color:"#888780",
+   fact:"Games were $60 from 2005 to 2020 — fifteen years with no price increase, despite significant inflation. Publishers absorbed rising development costs through DLC and microtransactions. When Take-Two raised NBA 2K21 to $70 for PS5 in 2020, others followed. In real terms, $70 in 2020 was worth less than $60 in 2005.",
+   impact:"The jump to $70 was publishers catching up on 15 years of frozen prices."},
+];
+
+function renderFacts(){
+  const grid=document.getElementById('factsGrid');
+  if(!grid||grid.children.length>0) return;
+  FUN_FACTS.forEach(f=>{
+    const card=document.createElement('div');
+    card.style.cssText='border:1px solid var(--border);border-radius:var(--radius);overflow:hidden';
+    card.innerHTML=`
+      <div style="background:${f.color}22;border-bottom:2px solid ${f.color}44;padding:12px 16px;display:flex;align-items:center;gap:12px">
+        <span style="font-size:24px">${f.icon}</span>
+        <div>
+          <div style="font-size:6px;color:${f.color};letter-spacing:2px;font-family:var(--font-main);margin-bottom:3px">${f.category}</div>
+          <div style="font-size:clamp(10px,1.8vw,14px);color:var(--text);font-family:var(--font-main);letter-spacing:.5px">${f.title}</div>
+        </div>
+      </div>
+      <div style="padding:16px">
+        <p style="font-size:clamp(11px,1.5vw,14px);color:var(--text2);line-height:1.7;margin-bottom:12px;font-family:${document.body.classList.contains('mode-smooth')?"'Inter',sans-serif":"'VT323',monospace"}">${f.fact}</p>
+        <div style="background:${f.color}18;border-left:3px solid ${f.color};padding:8px 12px;font-size:clamp(9px,1.3vw,12px);color:var(--text);font-family:var(--font-main);letter-spacing:.5px">💡 ${f.impact}</div>
+      </div>`;
+    grid.appendChild(card);
+  });
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  populateFilters();
+  renderConsoles();
+  doCalc();
+  // Console tabs render lazily on first visit — see switchConsole()
+  // NES is the default active panel so init it now
+  _consoleInited['nes']=true;
+  initNESFilters();renderNES();
+
+  // Compute total games across all arrays
+  const totalGames=GF_TOTAL;
+  const earliestYear=Math.min(...GF_GAMES.map(g=>g.year));
+  const latestYear=Math.max(...GF_GAMES.map(g=>g.year));
+  gfFillExplainer();
+
+  // Update hero stats from live data
+  const heroGamesEl=document.getElementById('heroGames');
+  if(heroGamesEl) heroGamesEl.textContent=totalGames;
+  const heroConsolesEl=document.getElementById('heroConsoles');
+  if(heroConsolesEl) heroConsolesEl.textContent=CONSOLES.length;
+  const heroEarliestEl=document.getElementById('heroEarliest');
+  if(heroEarliestEl) heroEarliestEl.textContent=earliestYear;
+
+  setTimeout(()=>{
+    document.getElementById('loadingState').style.display='none';
+    document.getElementById('gamesGrid').style.display='grid';
+    document.getElementById('footerStats').style.display='flex';
+    document.getElementById('statGames').textContent=GF_TOTAL;
+    document.getElementById('statConsoles').textContent=CONSOLES.length;
+    document.getElementById('statEras').textContent=earliestYear+'–'+latestYear;
+    // Build game index for deep linking
+    gameIndex=buildGameIndex();
+
+    // Resolve URL params — tab, console, game, search
+    _restoringUrl=true;
+    const params=new URLSearchParams(window.location.search);
+    const urlTab=params.get('tab');
+    const urlConsole=params.get('console');
+    const urlGame=params.get('game');
+    const urlFranchise=params.get('franchise');
+    const urlQ=params.get('q');
+
+    if(urlTab){
+      const tabBtn=document.querySelector(`.tab[onclick*="switchTab('${urlTab}'"]`);
+      if(tabBtn) switchTab(urlTab,tabBtn);
+    }
+    if(urlConsole){
+      const consoleBtn=document.querySelector(`.sub-tab[onclick*="switchConsole('${urlConsole}'"]`);
+      if(consoleBtn) switchConsole(urlConsole,consoleBtn);
+    }
+    if(urlGame) openGameById(urlGame);
+    if(urlFranchise){
+      const fr=FRANCHISES.find(f=>f.name===urlFranchise);
+      if(fr) openFranchiseModal(fr);
+    }
+    _restoringUrl=true;
+    const urlPlatform=params.get('platform'),urlEra=params.get('era');
+    if(urlQ) document.getElementById('searchInput').value=urlQ;
+    if(urlPlatform&&GF_PLAT[urlPlatform]) document.getElementById('consoleFilter').value=urlPlatform;
+    if(urlEra) document.getElementById('eraFilter').value=urlEra;
+    filterGames();
+    _restoringUrl=false;
+  },200);
+});
+</script>
+<script>
+// Chart.js CDN with fallback message if unavailable
+(function(){
+  const s=document.createElement('script');
+  s.src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js';
+  s.onerror=function(){
+    // CDN failed — show a friendly note inside the charts tab
+    document.querySelectorAll('.chart-card').forEach(card=>{
+      if(!card.querySelector('.chart-cdn-error')){
+        const note=document.createElement('div');
+        note.className='chart-cdn-error';
+        note.style.cssText='padding:16px;color:var(--text3);font-size:var(--font-size-small);text-align:center;letter-spacing:.5px';
+        note.textContent='⚠ Chart.js could not be loaded. Check your connection and reload.';
+        card.appendChild(note);
+      }
+    });
+    chartsInited=false; // allow retry on next tab visit
+  };
+  document.head.appendChild(s);
+})();
+</script></body>
+</html>
