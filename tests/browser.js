@@ -121,7 +121,7 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   const txt = await nj.locator('main').innerText();
   ok(/Chrono Trigger/.test(txt) && /Not released/.test(txt) && /\$69\.99/.test(txt), 'game page useful without JS');
   await nj.screenshot({ path: SHOTS + '/game-nojs.png', fullPage: true });
-  await nj.goto(BASE + '/consoles/playstation/'); ok((await nj.locator('tbody tr').count()) === 133, 'console page lists 133 games without JS');
+  await nj.goto(BASE + '/consoles/playstation/'); ok((await nj.locator('.gc-grid li a').count()) === 133, 'console page lists 133 games without JS');
   // 404
   const r404 = await (await newPage()).goto(BASE + '/no-such-page/');
   ok(r404.status() === 404, '404 status for unknown URL');
