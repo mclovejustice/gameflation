@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#f7c948">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/banner.jpg">
+<link rel="preload" as="image" href="/art/banner-art.jpg">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://gameflation.com/">
 
@@ -19,7 +19,7 @@
 <meta property="og:url" content="https://gameflation.com/">
 <meta property="og:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
 <meta property="og:description" content="{{GAME_COUNT}} classic games. Launch prices in USD, GBP and JPY — adjusted for inflation with official price indices. NES, SNES, PlayStation, N64, Game Boy and Mega Drive. How many hours did you have to work to buy them?">
-<meta property="og:image" content="https://gameflation.com/banner.jpg">
+<meta property="og:image" content="https://gameflation.com/art/banner-art.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="710">
 <meta property="og:site_name" content="Gameflation">
@@ -30,7 +30,7 @@
 <meta name="twitter:url" content="https://gameflation.com/">
 <meta name="twitter:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
 <meta name="twitter:description" content="Super Mario Bros. cost $29.99 in 1985 — {{SMB_TODAY}} in {{CPI_TARGET}} money. Explore {{GAME_COUNT}} retro game launch prices adjusted for inflation across NES, SNES, PlayStation, N64 and more.">
-<meta name="twitter:image" content="https://gameflation.com/banner.jpg">
+<meta name="twitter:image" content="https://gameflation.com/art/banner-art.jpg">
 
 <!-- Schema.org structured data -->
 <script type="application/ld+json">
@@ -50,7 +50,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&family=Bebas+Neue&family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 
@@ -760,6 +760,99 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 .noscript-list{columns:2 260px;font-size:var(--font-size-small);line-height:2;color:var(--text2)}
 .noscript-list a{color:var(--accent2)}
 
+
+/* ══════════════════════════════════════════
+   SUNSET CARTRIDGE THEME (Dec 2026)
+   8-BIT = mode-pixel, NORMAL = mode-smooth
+══════════════════════════════════════════ */
+body.mode-pixel,body.mode-smooth{
+  --bg:#1C1233;--card:#2A1C4A;--card2:#231640;
+  --border:#4B3577;--border2:#3A2860;
+  --text:#F6EEFF;--text2:#CFC2E8;--text3:#B3A6D4;
+  --accent:#FF8A3D;--accent2:#F7C948;--yellow:#F7C948;--sky:#F7C948;
+  --header-bg:#150D29;--tabs-bg:#150D29;
+  --controls-bg:#231640;--price-bg:#150D29;
+  --price-adj:#2B1A14;--hours-bg:#1A1230;
+  --dark:#1C1233;
+  background-color:#1C1233;
+  background-image:radial-gradient(rgba(255,255,255,0.05) 1px,transparent 1px);
+  background-size:6px 6px;
+}
+body.mode-pixel{--font-vt:'VT323',monospace}
+body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monospace;--radius:0px;--card-shadow:6px 6px 0}
+.mode-smooth h1,.mode-smooth h2,.mode-smooth .gf-main h1,.mode-smooth .gf-main h2,.mode-smooth .section-title{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.5px}
+
+.sc-strip{background:#F7C948;color:#1C1233;text-align:center;padding:9px 14px;font-family:'Press Start 2P',monospace;font-size:9px;letter-spacing:1px;line-height:1.7}
+.mode-smooth .sc-strip{font-family:'Space Mono',monospace;font-weight:700;font-size:12px}
+.header{background:#150D29;border-bottom:4px solid #4B3577}
+.header-ground.sc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;min-height:64px;flex-wrap:wrap}
+.sc-logo{font-family:'Press Start 2P',monospace;font-size:clamp(14px,2.4vw,20px);color:#F6EEFF;text-decoration:none;letter-spacing:1px}
+.sc-logo span{color:#FF8A3D}
+.mode-smooth .sc-logo{font-family:'Anton',sans-serif;font-size:clamp(24px,3.4vw,34px);letter-spacing:1px}
+.gf-mode{display:flex;border:3px solid #F7C948;margin-left:auto}
+.gf-mode-btn{min-height:44px;padding:0 14px;border:0;background:transparent;color:#F7C948;cursor:pointer;font-family:'Press Start 2P',monospace;font-size:10px}
+.gf-mode-btn[data-mode="smooth"]{font-family:'Inter',sans-serif;font-weight:700;font-size:13px;letter-spacing:1px}
+.gf-mode-btn[aria-pressed="true"]{background:#F7C948;color:#1C1233}
+.gf-mode-btn:focus-visible{outline:3px solid #FF8A3D;outline-offset:2px}
+.header .hamburger{position:static;transform:none}
+
+.sc-hero,.sc-consoles{max-width:1200px;margin:0 auto;padding:32px 20px 0}
+.sc-banner{display:block;width:100%;height:auto;aspect-ratio:1322/558;object-fit:cover;border:4px solid #4B3577;box-shadow:10px 10px 0 #FF8A3D}
+.sc-hero-row{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px 0 8px}
+.sc-hero-text{flex:1 1 480px;min-width:0}
+.sc-label{font-family:'Press Start 2P',monospace;font-size:10px;color:#FF8A3D;margin:0 0 14px;letter-spacing:1px}
+.mode-smooth .sc-label{font-family:'Space Mono',monospace;font-weight:700;font-size:13px}
+.sc-h1{font-family:'Press Start 2P',monospace;font-size:clamp(22px,3.6vw,38px);line-height:1.35;color:#F6EEFF;text-transform:uppercase;margin:0}
+.sc-h1 span{color:#FF8A3D}
+.mode-smooth .sc-h1{font-family:'Anton',sans-serif;font-size:clamp(44px,7vw,84px);line-height:1;letter-spacing:1px}
+.sc-intro{margin:18px 0 24px;max-width:560px;color:#CFC2E8;font-family:'VT323',monospace;font-size:22px;line-height:1.35}
+.mode-smooth .sc-intro{font-family:'Inter',sans-serif;font-size:17px;line-height:1.55}
+.sc-search{display:flex;flex-wrap:wrap;max-width:560px;border:4px solid #4B3577;background:#2A1C4A}
+.sc-search input{flex:1 1 240px;min-width:0;height:54px;padding:0 16px;border:0;background:#2A1C4A;color:#F6EEFF;font-family:'VT323',monospace;font-size:22px}
+.mode-smooth .sc-search input{font-family:'Inter',sans-serif;font-size:16px}
+.sc-search input::placeholder{color:#B3A6D4}
+.sc-search button{height:54px;padding:0 22px;border:0;background:#FF8A3D;color:#1C1233;font-family:'Press Start 2P',monospace;font-size:11px;cursor:pointer}
+.mode-smooth .sc-search button{font-family:'Anton',sans-serif;font-size:20px;letter-spacing:1px}
+.sc-receipt-wrap{flex:0 1 380px;min-width:280px;position:relative;padding:30px 24px 0 0}
+.sc-receipt{display:block;background:#F6EEFF;color:#1C1233;padding:24px;font-family:'VT323',monospace;font-size:23px;line-height:1.3;box-shadow:8px 8px 0 #FF8A3D;transform:rotate(-2deg);text-decoration:none}
+.mode-smooth .sc-receipt{font-family:'Space Mono',monospace;font-size:15px}
+.sc-receipt p{margin:0}
+.sc-receipt .c{text-align:center}
+.sc-receipt .r{display:flex;justify-content:space-between;gap:12px}
+.sc-receipt hr{border:0;border-top:2px dashed #1C1233;margin:10px 0}
+.sc-receipt .b{font-weight:700}
+.sc-receipt .s{opacity:.85;font-size:.8em;text-align:center;margin-top:10px}
+.sc-sticker{position:absolute;top:-34px;right:-12px;width:96px;height:96px;border-radius:50%;background:#F7C948;color:#1C1233;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Press Start 2P',monospace;font-size:9px;line-height:1.5;transform:rotate(-12deg);z-index:1}
+.mode-smooth .sc-sticker{font-family:'Anton',sans-serif;font-size:18px;line-height:1.1}
+
+.sc-consoles{padding-bottom:40px}
+.sc-sec-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;border-bottom:4px solid #4B3577;padding-bottom:10px;margin:24px 0 24px}
+.sc-h2{font-family:'Press Start 2P',monospace;font-size:clamp(14px,2vw,20px);color:#F6EEFF;text-transform:uppercase;margin:0}
+.mode-smooth .sc-h2{font-family:'Anton',sans-serif;font-size:38px}
+.sc-note{font-family:'Press Start 2P',monospace;font-size:8px;color:#CFC2E8;line-height:1.6}
+.mode-smooth .sc-note{font-family:'Space Mono',monospace;font-size:12px}
+.sc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:900px){.sc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sc-grid{grid-template-columns:1fr}.sc-hero-row{gap:28px}}
+.sc-card{display:flex;flex-direction:column;min-height:200px;background:#2A1C4A;border:3px solid #4B3577;color:#F6EEFF;text-decoration:none;box-shadow:6px 6px 0 #FF8A3D;transition:transform .1s}
+@media(hover:hover){.sc-card:hover{transform:translate(-2px,-2px)}}
+.sc-card:focus-visible{outline:3px solid #F7C948;outline-offset:3px}
+.sc-card .strip{height:12px}
+.sc-card .body{padding:18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sc-card .yr{font-family:'Press Start 2P',monospace;font-size:9px;color:#CFC2E8}
+.sc-card .nm{font-family:'Press Start 2P',monospace;font-size:14px;line-height:1.5;text-transform:uppercase}
+.sc-card .pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-top:auto}
+.sc-card .stk{background:#F7C948;color:#1C1233;padding:2px 12px;font-family:'VT323',monospace;font-size:30px;transform:rotate(-3deg);display:inline-block}
+.sc-card .now{font-family:'VT323',monospace;font-size:22px;color:#FF8A3D}
+.sc-card .go{font-family:'Press Start 2P',monospace;font-size:8px;color:#F7C948}
+.mode-smooth .sc-card .yr,.mode-smooth .sc-card .go{font-family:'Space Mono',monospace;font-size:12px;font-weight:700}
+.mode-smooth .sc-card .nm{font-family:'Anton',sans-serif;font-size:30px;line-height:1.1}
+.mode-smooth .sc-card .stk{font-family:'Anton',sans-serif;font-size:22px}
+.mode-smooth .sc-card .now{font-family:'Inter',sans-serif;font-weight:700;font-size:16px}
+.tabs{border-top:4px solid #4B3577}
+.gf-logo{color:#F6EEFF}.gf-logo span{color:#FF8A3D}
+.gf-head .gf-mode{margin-left:auto}
+.mode-smooth .gf-logo{font-family:'Anton',sans-serif;font-weight:400;font-size:28px}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
@@ -770,12 +863,17 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
   gtag('config', 'G-2XF7ED1Z60');
 </script>
 </head>
-<body class="mode-smooth"><div id="shareToast" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--dark);padding:8px 18px;font-size:10px;font-family:var(--font-main);letter-spacing:1px;opacity:0;transition:opacity 0.3s;z-index:9999;pointer-events:none">COPIED TO CLIPBOARD ✓</div>
+<body class="mode-pixel"><script>try{if(localStorage.getItem('gfMode')==='smooth')document.body.className='mode-smooth'}catch(e){}</script><div id="shareToast" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--dark);padding:8px 18px;font-size:10px;font-family:var(--font-main);letter-spacing:1px;opacity:0;transition:opacity 0.3s;z-index:9999;pointer-events:none">COPIED TO CLIPBOARD ✓</div>
 
 <!-- HEADER -->
+<div class="sc-strip">THE REAL COST OF GAMING • NES TO PLAYSTATION • NOW WITH SOURCES</div>
 <div class="header">
-  <div class="header-clouds">☁️ &nbsp; ☁️ &nbsp; ☁️ &nbsp; ☁️</div>
-  <div class="header-ground" style="padding:8px 60px 8px">
+  <div class="header-ground sc-head">
+    <a class="sc-logo" href="/">GAME<span>FLATION</span></a>
+    <div class="gf-mode" role="group" aria-label="Text style">
+      <button type="button" class="gf-mode-btn" data-mode="pixel" aria-pressed="true" onclick="gfSetMode('pixel')">8-BIT</button>
+      <button type="button" class="gf-mode-btn" data-mode="smooth" aria-pressed="false" onclick="gfSetMode('smooth')">NORMAL</button>
+    </div>
     <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
   <!-- Mobile hamburger nav -->
@@ -788,41 +886,30 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     <button class="tab" onclick="switchTab('facts',this);closeMobileNav()">💡 FUN FACTS</button>
     <button class="tab" onclick="switchTab('explainer',this);closeMobileNav()">❓ HOW IT WORKS</button>
   </div>
-  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Switch theme">
-    <span class="theme-toggle-icon" id="themeIcon">👾</span>
-    <span class="theme-toggle-label" id="themeLabel">16-BIT MODE</span>
-  </button>
 </div>
 
-<!-- HERO BANNER -->
-<div class="hero-banner" style="background-image:url('banner.jpg'),linear-gradient(135deg,#0a0a1a 0%,#1a0a2e 40%,#0a1a3a 100%)">
-  <div class="hero-banner-inner">
-  <div class="hero-left">
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <span class="hero-stat-num" id="heroGames">{{GAME_COUNT}}</span>
-        <span class="hero-stat-lbl">GAMES IN DB</span>
-      </div>
-      <div class="hero-stat">
-        <span class="hero-stat-num" id="heroConsoles">{{HARDWARE_COUNT}}</span>
-        <span class="hero-stat-lbl">CONSOLES</span>
-      </div>
-      <div class="hero-stat">
-        <span class="hero-stat-num" id="heroEarliest">1977</span>
-        <span class="hero-stat-lbl">EARLIEST GAME</span>
-      </div>
-      <div class="hero-stat">
-        <span class="hero-stat-num">{{CPI_TARGET_SHORT}}</span>
-        <span class="hero-stat-lbl">PRICES ADJUSTED TO</span>
-      </div>
+<!-- HERO -->
+<section class="sc-hero">
+  <img class="sc-banner" src="/art/banner-art.jpg" width="1322" height="558" alt="Gameflation banner: a pixel-art hero on a clifftop looks out at a sunset sea and a castle, under the title Gameflation" fetchpriority="high">
+  <div class="sc-hero-row">
+    <div class="sc-hero-text">
+      <p class="sc-label">WERE GAMES REALLY CHEAPER?</p>
+      <h1 class="sc-h1">The real cost of gaming <span>over time.</span></h1>
+      <p class="sc-intro">Every console and cartridge you wanted, with its launch price, today's money and the hours it took to earn it. <span id="heroGames">{{GAME_COUNT}}</span> games, prices adjusted to {{CPI_TARGET}}.</p>
+      <form class="sc-search" role="search" onsubmit="return gfHeroSearch(this)">
+        <label for="heroSearch" class="sr-only">Search a game or console</label>
+        <input id="heroSearch" type="search" placeholder="Search a game or console…" autocomplete="off">
+        <button type="submit">FIND IT</button>
+      </form>
     </div>
+    {{RECEIPT}}
   </div>
-  <div class="hero-right">
-    <div class="hero-badge">📊 CPI INFLATION DATA</div>
-    <div class="hero-tagline">See what retro games<br>really cost in today's money.<br>USD · GBP · JPY</div>
-  </div>
-  </div>
-</div>
+</section>
+
+<section class="sc-consoles" aria-labelledby="pickConsole">
+  <div class="sc-sec-head"><h2 id="pickConsole" class="sc-h2">Pick a console</h2><span class="sc-note">US LAUNCH PRICES • ADJUSTED TO {{CPI_TARGET_UPPER}}</span></div>
+  <div class="sc-grid">{{CONSOLE_GRID}}</div>
+</section>
 
 <!-- TABS -->
 <div class="tabs">
@@ -1293,17 +1380,18 @@ function unlockScroll(){if(!document.body.classList.contains('scroll-locked'))re
 </script>
 <script>
 // ── Theme toggle ─────────────────────────────────────────────────
-function toggleTheme(){
-  const body=document.body;
-  if(body.classList.contains('mode-smooth')){
-    body.classList.replace('mode-smooth','mode-pixel');
-    document.getElementById('themeIcon').textContent='🎮';
-    document.getElementById('themeLabel').textContent='SMOOTH MODE';
-  } else {
-    body.classList.replace('mode-pixel','mode-smooth');
-    document.getElementById('themeIcon').textContent='👾';
-    document.getElementById('themeLabel').textContent='16-BIT MODE';
-  }
+function gfSetMode(m){
+  var b=document.body;b.classList.toggle('mode-pixel',m==='pixel');b.classList.toggle('mode-smooth',m!=='pixel');
+  document.querySelectorAll('.gf-mode-btn').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')});
+  try{localStorage.setItem('gfMode',m)}catch(e){}
+}
+function toggleTheme(){gfSetMode(document.body.classList.contains('mode-pixel')?'smooth':'pixel')}
+(function(){var m=document.body.classList.contains('mode-smooth')?'smooth':'pixel';document.querySelectorAll('.gf-mode-btn').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')})})();
+function gfHeroSearch(f){
+  var v=f.querySelector('input').value,i=document.getElementById('searchInput'),t=document.querySelector('.tabs .tab');
+  if(t&&!t.classList.contains('active'))switchTab('games',t);
+  if(i){i.value=v;filterGames();document.getElementById('controls').scrollIntoView({behavior:'smooth'});}
+  return false;
 }
 
 // ── Inflation tables ─────────────────────────────────────────────
