@@ -71,7 +71,30 @@ const appJs = fs.readFileSync(path.join(ROOT, 'src/js/gf-app.js'), 'utf8');
 const smb = GF.priceFacts(BY_ID['super-mario-bros-nes'], 'USD');
 const ex = GF.adjust(50, 'USD', 1985);
 const short = (p) => p.replace(/^([A-Z][a-z]{2})[a-z]* (\d{4})$/, '$1 $2');
+// Sunset Cartridge homepage: console grid and receipt, figures from the data (never typed in).
+const SC_CONSOLES = [['c-05', 'nes', 'NES', '#C8413A'], ['c-09', 'mega-drive', 'Mega Drive / Genesis', '#6B6B80'], ['c-11', 'game-boy', 'Game Boy', '#A9A48E'],
+  ['c-13', 'snes', 'Super Nintendo', '#7B6CC4'], ['c-20', 'playstation', 'PlayStation', '#5BC8F5'], ['c-22', 'n64', 'Nintendo 64', '#3ABF3A']];
+const hwById = Object.fromEntries(data.hardware.map((h) => [h.id, h]));
+const scGrid = SC_CONSOLES.map(([id, slug, name, colour]) => {
+  const h = hwById[id];
+  if (!h) throw new Error('console grid: missing hardware ' + id);
+  const adj = h.origUSD ? GF.adjust(h.origUSD, 'USD', h.year) : null;
+  const count = GAMES.filter((g) => (data.platforms.find((p) => p.slug === slug) || {}).key === g.platform).length;
+  return `<a class="sc-card" href="/consoles/${slug}/"><span class="strip" style="background:${colour}"></span><span class="body">`
+    + `<span class="yr">${h.year} • US</span><span class="nm">${esc(name)}</span>`
+    + `<span class="pr"><span class="stk">${h.origUSD ? fmt(h.origUSD, 'USD') : 'N/A'}</span>${adj ? `<span class="now">≈ ${fmt(adj.value, 'USD')} today</span>` : ''}</span>`
+    + `<span class="go">BROWSE ${count} GAMES →</span></span></a>`;
+}).join('');
+const scPs = hwById['c-20'];
+const scPsAdj = GF.adjust(scPs.origUSD, 'USD', scPs.year);
+const scReceipt = `<div class="sc-receipt-wrap"><div class="sc-sticker" aria-hidden="true">WAS IT<br>CHEAPER?</div>`
+  + `<a class="sc-receipt" href="/consoles/playstation/"><p class="c b">GAMEFLATION STORES</p><p class="c">receipt • ${scPs.year} • US</p>`
+  + `<p class="r"><span>PLAYSTATION</span><span>${fmt(scPs.origUSD, 'USD')}</span></p><hr>`
+  + `<p class="r b"><span>TODAY</span><span>≈ ${fmt(scPsAdj.value, 'USD')}</span></p>`
+  + `<p class="s">US CPI-U • launch price ${esc(GF.STATUS[(scPs.priceStatus || {}).USD || 'estimated'].label.toLowerCase())}</p></a></div>`;
 const fill = (html) => html
+  .replace(/\{\{CONSOLE_GRID\}\}/g, scGrid)
+  .replace(/\{\{RECEIPT\}\}/g, scReceipt)
   .replace(/\{\{GAME_COUNT\}\}/g, String(GAMES.length))
   .replace(/\{\{HARDWARE_COUNT\}\}/g, String(data.hardware.length))
   .replace(/\{\{CPI_TARGET_UPPER\}\}/g, target.toUpperCase())
@@ -109,7 +132,7 @@ write('assets/site.css', fill(css));
 // Shared page shell for generated pages
 const NAV = `<nav class="gf-nav" aria-label="Main"><a href="/">Home</a><a href="/games/">All games</a><a href="/consoles/">Consoles</a><a href="/franchises/">Franchises</a><a href="/about/methodology/">Methodology</a></nav>`;
 function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots }) {
-  const img = image || SITE + '/banner.jpg';
+  const img = image || SITE + '/art/banner-art.jpg';
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -136,23 +159,25 @@ ${imageAlt ? `<meta property="og:image:alt" content="${esc(imageAlt)}">` : ''}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/pages.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
 </head>
-<body class="mode-smooth gf-page">
+<body class="mode-pixel gf-page"><script>try{if(localStorage.getItem('gfMode')==='smooth')document.body.className='mode-smooth gf-page'}catch(e){}</script>
+<div class="sc-strip">THE REAL COST OF GAMING • NES TO PLAYSTATION • NOW WITH SOURCES</div>
 <header class="gf-head"><a class="gf-logo" href="/">GAME<span>FLATION</span></a>
-<button class="share-btn gf-theme" type="button" onclick="gfToggle()" aria-label="Switch display mode"><span id="themeLabel">16-BIT MODE</span></button></header>
+<div class="gf-mode" role="group" aria-label="Text style"><button type="button" class="gf-mode-btn" data-mode="pixel" aria-pressed="true" onclick="gfSetMode('pixel')">8-BIT</button><button type="button" class="gf-mode-btn" data-mode="smooth" aria-pressed="false" onclick="gfSetMode('smooth')">NORMAL</button></div></header>
 ${NAV}
 <main class="gf-main">
 ${body}
 </main>
 <footer class="gf-foot">Prices adjusted with official indices to ${esc(target)} (US: BLS CPI-U · UK: ONS CPI) — <a href="/about/methodology/">methodology and sources</a>. Gameflation is an independent fan site.</footer>
 <script>
-function gfToggle(){var b=document.body,s=b.classList.contains('mode-pixel');b.classList.toggle('mode-pixel',!s);b.classList.toggle('mode-smooth',s);document.getElementById('themeLabel').textContent=s?'16-BIT MODE':'SMOOTH MODE';try{localStorage.setItem('gfMode',s?'smooth':'pixel')}catch(e){}}
-try{if(localStorage.getItem('gfMode')==='pixel')gfToggle()}catch(e){}
+function gfSetMode(m){var b=document.body;b.classList.toggle('mode-pixel',m==='pixel');b.classList.toggle('mode-smooth',m!=='pixel');document.querySelectorAll('.gf-mode-btn').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')});try{localStorage.setItem('gfMode',m)}catch(e){}}
+function gfToggle(){gfSetMode(document.body.classList.contains('mode-pixel')?'smooth':'pixel')}
+gfSetMode(document.body.classList.contains('mode-smooth')?'smooth':'pixel');
 function gfShare(t,u){var d={title:t,text:t,url:u};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t+'\\n'+u).then(function(){var e=document.getElementById('gfToast');if(e){e.hidden=false;setTimeout(function(){e.hidden=true},2000)}})}else{prompt('Copy this link:',u)}}
 </script>
 </body>
