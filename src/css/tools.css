@@ -64,3 +64,23 @@
 .fr-hero .fr-art{width:120px;height:120px;flex:none;position:relative;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:52px}
 .fr-hero .fr-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px;background:var(--card)}
 .fr-hero h1{flex:1 1 220px}
+@media(max-width:440px){.gf-head{padding:12px}.gf-head .gf-logo{font-size:13px}.gf-head .gf-mode-btn{padding:0 9px}.gf-head .gf-mode-btn[data-mode="pixel"]{font-size:9px}}
+.gf-head{flex-wrap:wrap}
+.gc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;list-style:none;margin:14px 0;padding:0}
+.gc{display:flex;flex-direction:column;height:100%;background:var(--card);border:2px solid var(--border);color:var(--text);text-decoration:none}
+.gc:hover,.gc:focus-visible{border-color:var(--accent)}
+.gc-art{position:relative;aspect-ratio:1/1;background:var(--price-bg)}
+.gc-art .box-art-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6px;background:var(--price-bg)}
+.gc-t{padding:10px 10px 2px;font-weight:700;font-size:14px;line-height:1.3;color:var(--text);overflow-wrap:anywhere}
+.gc-m{padding:0 10px;font-size:12px;color:var(--text3)}
+.gc-p{padding:6px 10px 10px;margin-top:auto;font-size:14px;color:var(--text2)}
+.gc-p b{color:var(--accent)}
+.gc .ev-chip{margin:0 10px 8px;align-self:flex-start}
+.gf-details{border:2px solid var(--border);background:var(--card);margin:22px 0 8px;border-radius:var(--radius)}
+.gf-details summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;padding:0 14px;font-family:var(--font-main);font-size:11px;letter-spacing:1px;color:var(--accent2);list-style:none}
+.gf-details summary::-webkit-details-marker{display:none}
+.gf-details summary::before{content:'+';font-size:16px;color:var(--accent)}
+.gf-details[open] summary::before{content:'−'}
+.mode-smooth .gf-details summary{font-family:'Inter',sans-serif;font-size:16px;font-weight:700;letter-spacing:0}
+.gf-details>div{padding:0 14px 12px}
+@media(max-width:640px){.gf-nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:0 18px}.gf-nav::-webkit-scrollbar{display:none}.gf-nav a{flex:none}}

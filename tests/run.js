@@ -76,7 +76,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   const pairs = locs.filter((u) => /^\/compare\/[^/]+\/$/.test(u));
   // home + games + console hubs + franchises + 4 indexes/methodology + year hubs + years index + 3 tools + console match-ups
   t('sitemap lists every game, console, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length));
-  t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a href="\/games\/[^"]+\/">/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
+  t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
   t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });
   t('tools: calculator, compare and childhood pages carry their scripts and a no-JavaScript note', () => {
     for (const [u, id] of [['video-game-inflation-calculator', 'calcAmount'], ['compare', 'cmpA'], ['what-did-your-childhood-cost', 'kidAdd']]) {

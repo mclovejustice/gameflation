@@ -255,9 +255,10 @@ function gamePage(g) {
   <h2>Launch prices by territory</h2>
   <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In ${esc(target)} money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
-  <h2>How it is calculated</h2>
+  <details class="gf-details"><summary>How it is calculated</summary><div>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
   <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
+  </div></details>
   ${evidence ? `<h2>Evidence notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
   ${g.desc ? `<h2>About the game</h2><p>${esc(g.desc)}</p>` : ''}
   ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}
@@ -284,6 +285,15 @@ function gameTable(list) {
   return `<div class="gf-table-wrap"><table class="gf-table${ev ? '' : ' tl-fit'}"><thead><tr><th scope="col">Game</th><th scope="col">Year</th><th scope="col">Launch price</th><th scope="col">Today</th>${ev ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${list.map((g) =>
     `<tr><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
 }
+// Picture cards: one link per game, cover art (or its title card), launch price and today's money.
+function gameCards(list) {
+  const mixed = list.some((x) => x.platform !== list[0].platform);
+  return `<ul class="gc-grid">${list.map((g) => {
+    const h = headline(g);
+    const price = h ? `${fmt(h.amount, h.cur)}${h.adjusted ? ` → <b>${fmt(h.adjusted.value, h.cur)}</b> today` : ''}` : 'No price yet';
+    return `<li><a class="gc" href="/games/${g.id}/"><div class="gc-art">${art(g, false)}</div><span class="gc-t">${esc(g.title)}</span><span class="gc-m">${g.year}${mixed ? ' · ' + esc(PLAT[g.platform].name) : ''}</span><span class="gc-p">${price}</span>${h && h.status !== 'estimated' ? chip(h.status) : ''}</a></li>`;
+  }).join('')}</ul>`;
+}
 function consolePage(p) {
   const list = GAMES.filter((g) => g.platform === p.key).sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
   const url = `/consoles/${p.slug}/`;
@@ -296,7 +306,7 @@ function consolePage(p) {
 <h1>${esc(p.fullName)} game prices</h1>
 <p class="gf-answer">${list.length} ${esc(p.name)} games from ${Math.min(...years)} to ${Math.max(...years)}. The average US launch price in the catalogue is <b>${fmt(Math.round(avgNom * 100) / 100, 'USD')}</b>, about <b>${fmt(Math.round(avgAdj), 'USD')}</b> in ${esc(target)} money.</p>
 <p class="gf-actions"><a class="share-btn" href="/?tab=byConsole&amp;console=${p.key}">BROWSE WITH FILTERS</a></p>
-${gameTable(list)}
+${gameCards(list)}
 <p class="gf-note">Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>`;
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `${p.fullName} game prices`, url: SITE + url }] };
   return shell({ title: `${p.name} game prices then and now (${list.length} games) | Gameflation`, description: `Launch prices of ${list.length} ${p.fullName} games in dollars, pounds and yen, adjusted for inflation with official price indices.`, canonical: url, body, jsonld: ld });
@@ -396,7 +406,7 @@ function yearPage(y) {
 <p class="gf-answer">${list.length} game${list.length === 1 ? '' : 's'} in the catalogue ${list.length === 1 ? 'was' : 'were'} released in ${y}.${usd.length ? ` The average US launch price was <b>${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')}</b>, about <b>${fmt(Math.round(avg(usd.map((f) => f.adjusted.exact))), 'USD')}</b> in ${esc(target)} money.` : ''}${one ? ` $1 in ${y} buys what $${one.factor.toFixed(2)} does now${oneUk ? `, and £1 what £${oneUk.factor.toFixed(2)} does` : ''}.` : ''}</p>
 ${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwTable(hw)}` : ''}
 <h2>Games released in ${y}</h2>
-${gameTable(list)}
+${gameCards(list)}
 <p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
 <p class="gf-pager">${prev ? `<a class="share-btn" href="/years/${prev}/">← ${prev}</a>` : '<span></span>'}<a class="share-btn" href="/years/">ALL YEARS</a>${next ? `<a class="share-btn" href="/years/${next}/">${next} →</a>` : '<span></span>'}</p>`;
   return shell({ title: `Video game prices in ${y}: what games cost then and now | Gameflation`, description: `What ${list.length} games released in ${y} cost at launch${usd.length ? `, on average ${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')} in the US,` : ''} and what that comes to in today's money. NES to PlayStation, adjusted with official price indices.`, canonical: url, body,
