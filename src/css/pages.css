@@ -41,3 +41,4 @@
 .gf-404 h1{font-size:28px;color:var(--red)}
 .gf-search{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0}
 .gf-search .pixel-input{min-width:240px}
+.gf-story{margin:22px 0}.gf-story p{line-height:1.6;max-width:70ch;margin:0 0 12px}.gf-story .gf-credit{margin-top:10px}

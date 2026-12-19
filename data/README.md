@@ -9,6 +9,7 @@ Edit the JSON here, never the HTML in `dist/`.
 | `featured.json` | The homepage favourites, as catalogue ids. |
 | `franchises.json` | Franchise entries. `ref` links an entry to a catalogue game. |
 | `hardware.json` | Console hardware launch prices. |
+| `history.json` | "The story behind it" sections for hardware and game pages: our own summaries of Gaming Historian videos, each credited and linked. Unknown ids or sources fail the build. |
 | `platforms.json` | The six game libraries, their URL slugs, art folders and search aliases (Genesis = Mega Drive). |
 | `sources/price-indices.json` | Dated snapshots of official CPI series: BLS (US), ONS (UK), Statistics Bureau of Japan. |
 | `sources/wages.json` | Dated snapshots of official hourly wages: BLS (US), ONS ASHE (UK). |
