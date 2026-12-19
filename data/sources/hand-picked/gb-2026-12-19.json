@@ -1,0 +1,1502 @@
+[
+  {
+    "title": "Castlevania: The Adventure",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ドラキュラ伝説",
+      "EU": "The Castlevania Adventure"
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "The first Game Boy Castlevania is a short, difficult side-scroller that collectors still discuss, and it helped establish the Game Boy as a platform for third-party action games.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1989-12-15",
+        "currency": "USD",
+        "amount": 27.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro, December 1990, Handheld Holiday Catalog, scan p. 79",
+        "url": "https://archive.org/details/GamePro_Issue_017_December_1990/page/n79/mode/2up",
+        "note": "The GamePro holiday catalogue lists Castlevania: The Adventure at $27.95. The game had launched in December 1989, so this is a 1990 catalogue price rather than a launch-month advert."
+      },
+      {
+        "region": "UK",
+        "date": "1991-08-08",
+        "currency": "GBP",
+        "amount": 19.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 12 (September 1991), BEEP! shop advertisement, scan p. 78",
+        "url": "https://archive.org/details/mean-machines-12/page/n78/mode/2up",
+        "note": "The BEEP! shop advert lists Castlevania at £19.99. This is a shop price, not a publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": "1989-10-27",
+        "currency": "JPY",
+        "amount": 3300,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 13 (ドラキュラ伝説)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,300 for ドラキュラ伝説, recorded under Game Boy Soft List entry 13. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Gargoyle's Quest",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "レッドアリーマー 魔界村外伝",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "Firebrand's Game Boy debut mixes platforming with RPG-style overworld exploration; it is a cult favourite and the start of its own short-lived trilogy.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-07",
+        "currency": "USD",
+        "amount": 29.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro, December 1990, Handheld Holiday Catalog, scan p. 80",
+        "url": "https://archive.org/details/GamePro_Issue_017_December_1990/page/n80/mode/2up",
+        "note": "The GamePro holiday catalogue lists Gargoyle's Quest at $29.95."
+      },
+      {
+        "region": "UK",
+        "date": "1991",
+        "currency": "GBP",
+        "amount": 22.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 12 (September 1991), BEEP! shop advertisement, scan p. 78",
+        "url": "https://archive.org/details/mean-machines-12/page/n78/mode/2up",
+        "note": "The BEEP! shop advert lists Gargoyles Quest at £22.99. This is a shop price, not a publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": "1990-05-02",
+        "currency": "JPY",
+        "amount": 3300,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 55 (レッドアリーマー 魔界村外伝)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,300 for レッドアリーマー 魔界村外伝, recorded under Game Boy Soft List entry 55. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Balloon Kid",
+    "platform": "gb",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Nintendo R&D1",
+    "genre": "Platformer",
+    "whyPicked": "price story",
+    "whyNote": "Nintendo priced Balloon Kid at $19.95, well below most Game Boy games, and it never saw an original Game Boy release in Japan.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-10",
+        "currency": "USD",
+        "amount": 19.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro, December 1990, Handheld Holiday Catalog, scan p. 78",
+        "url": "https://archive.org/details/GamePro_Issue_017_December_1990/page/n78/mode/2up",
+        "note": "The GamePro holiday catalogue lists Balloon Kid at $19.95."
+      },
+      {
+        "region": "UK",
+        "date": "1991-01-31",
+        "currency": "GBP",
+        "amount": 19.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 12 (September 1991), BEEP! shop advertisement, scan p. 78",
+        "url": "https://archive.org/details/mean-machines-12/page/n78/mode/2up",
+        "note": "The BEEP! shop advert lists Balloon Kid at £19.99. This is a shop price, not a publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Not released for the original Game Boy in Japan; the later Game Boy Color game Balloon Fight GB is a separate release."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Catrap",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "PITMAN",
+      "EU": null
+    },
+    "publisher": "Asmik",
+    "developer": "ASK Kodansha",
+    "genre": "Puzzle-platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "A clever puzzle-platformer with a rewind mechanic long before rewind was standard; it reached the US and Japan but never got an official UK release, where a renamed version was reviewed but shelved.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-10",
+        "currency": "USD",
+        "amount": 24.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro, December 1990, Handheld Holiday Catalog, scan p. 79",
+        "url": "https://archive.org/details/GamePro_Issue_017_December_1990/page/n79/mode/2up",
+        "note": "The GamePro holiday catalogue lists Catrap at $24.95."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No official UK/PAL Game Boy release. A renamed version, Power Paws, was reviewed in some British magazines but never released."
+      },
+      {
+        "region": "JP",
+        "date": "1990-06-01",
+        "currency": "JPY",
+        "amount": 2980,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 60 (PITMAN)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥2,980 for PITMAN, recorded under Game Boy Soft List entry 60. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Burai Fighter Deluxe",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "無頼戦士デラックス",
+      "EU": null
+    },
+    "publisher": "Taxan",
+    "developer": "KID",
+    "genre": "Shoot 'em up",
+    "whyPicked": "cult classic",
+    "whyNote": "A fast, difficult shoot-'em-up from KID that is remembered for its multiple firing directions; its Game Boy port is a cult item and its Japanese title differs from the Western one.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-01",
+        "currency": "USD",
+        "amount": 24.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro's Handheld Video Games, Fall 1991, Game Boy catalogue, scan p. 43",
+        "url": "https://archive.org/details/gamepros-handheld-video-games-issue-2-fall-1991/page/n43/mode/2up",
+        "note": "The Fall 1991 Game Boy catalogue lists Burai Fighter Deluxe at $24.95."
+      },
+      {
+        "region": "UK",
+        "date": "1991",
+        "currency": "GBP",
+        "amount": 19.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 12 (September 1991), BEEP! shop advertisement, scan p. 78",
+        "url": "https://archive.org/details/mean-machines-12/page/n78/mode/2up",
+        "note": "The BEEP! shop advert lists Burai Fighter at £19.99. This is a shop price, not a publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": "1990-06-27",
+        "currency": "JPY",
+        "amount": 3400,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 66 (無頼戦士デラックス)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,400 for 無頼戦士デラックス, recorded under Game Boy Soft List entry 66. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Final Fantasy Legend II",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "Sa・Ga2 秘宝伝説",
+      "EU": null
+    },
+    "publisher": "Square",
+    "developer": "Square",
+    "genre": "Role-playing",
+    "whyPicked": "collector favourite",
+    "whyNote": "The second SaGa game was rebranded as a Final Fantasy title for the West; its battery-backed saves, 84-page manual and 1991 release make it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-11",
+        "currency": "USD",
+        "amount": 34.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro's Handheld Video Games, Fall 1991, Game Boy catalogue, scan p. 46",
+        "url": "https://archive.org/details/gamepros-handheld-video-games-issue-2-fall-1991/page/n46/mode/2up",
+        "note": "The Fall 1991 Game Boy catalogue lists Final Fantasy Legend II at $34.95."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release; the game was released in Japan and North America only."
+      },
+      {
+        "region": "JP",
+        "date": "1990-12-14",
+        "currency": "JPY",
+        "amount": 4800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 130 (Sa・Ga2 秘宝伝説)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,800 for Sa・Ga2 秘宝伝説, recorded under Game Boy Soft List entry 130. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Final Fantasy Legend III",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "時空の覇者 Sa・Ga3 完結編",
+      "EU": null
+    },
+    "publisher": "Square",
+    "developer": "Square",
+    "genre": "Role-playing",
+    "whyPicked": "collector favourite",
+    "whyNote": "The third and final Game Boy SaGa game closed the trilogy; its 1993 North American release and limited print run make it a sought-after cartridge.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1993-08",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release; the game was released in Japan and North America only."
+      },
+      {
+        "region": "JP",
+        "date": "1991-12-13",
+        "currency": "JPY",
+        "amount": 4900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 234 (時空の覇者 Sa・Ga3 完結編)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,900 for 時空の覇者 Sa・Ga3 完結編, recorded under Game Boy Soft List entry 234. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Final Fantasy Adventure",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "聖剣伝説 〜ファイナルファンタジー外伝〜",
+      "EU": "Mystic Quest"
+    },
+    "publisher": "Square",
+    "developer": "Square",
+    "genre": "Action role-playing",
+    "whyPicked": "cult classic",
+    "whyNote": "The first Mana game, marketed in the West as a Final Fantasy spin-off; it is a cult action RPG and was released in Europe as Mystic Quest.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-11",
+        "currency": "USD",
+        "amount": 34.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine catalogue",
+        "source": "GamePro's Handheld Video Games, Fall 1991, Game Boy catalogue, scan p. 46",
+        "url": "https://archive.org/details/gamepros-handheld-video-games-issue-2-fall-1991/page/n46/mode/2up",
+        "note": "The Fall 1991 Game Boy catalogue lists Final Fantasy Adventure (under 'Final Adventure') at $34.95."
+      },
+      {
+        "region": "UK",
+        "date": "1993-06-17",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European release as Mystic Quest; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1991-06-28",
+        "currency": "JPY",
+        "amount": 4800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 195 (聖剣伝説 〜ファイナルファンタジー外伝〜)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,800 for 聖剣伝説 〜ファイナルファンタジー外伝〜, recorded under Game Boy Soft List entry 195. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Operation C",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "コントラ",
+      "EU": "Probotector"
+    },
+    "publisher": "Ultra Games",
+    "developer": "Konami",
+    "genre": "Run and gun",
+    "whyPicked": "cult classic",
+    "whyNote": "The first portable Contra game, released as Operation C in North America and Probotector in Europe; it is a cult run-and-gun with a tough final stage.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-02",
+        "currency": "USD",
+        "amount": 29.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "GamePro's Handheld Video Games, Fall 1991, review of Operation C, scan p. 22",
+        "url": "https://archive.org/details/gamepros-handheld-video-games-issue-2-fall-1991/page/n22/mode/2up",
+        "note": "The review states Operation C by Ultra at $29.99 and says it is available in March 1991."
+      },
+      {
+        "region": "UK",
+        "date": "1992-05-21",
+        "currency": "GBP",
+        "amount": 22.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 12 (September 1991), BEEP! shop advertisement, scan p. 78",
+        "url": "https://archive.org/details/mean-machines-12/page/n78/mode/2up",
+        "note": "The BEEP! shop advert lists Operation C at £22.99. The advert predates the European PAL release and appears to be an early/import price."
+      },
+      {
+        "region": "JP",
+        "date": "1991-01-08",
+        "currency": "JPY",
+        "amount": 3500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 144 (コントラ)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,500 for コントラ, recorded under Game Boy Soft List entry 144. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Castlevania II: Belmont's Revenge",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ドラキュラ伝説II",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "The second Game Boy Castlevania is often called one of the strongest early handheld action games, and its four-castle structure makes it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-08",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1992-11-26",
+        "currency": "GBP",
+        "amount": 24.0,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 18 (March 1992), Console Concepts shop advertisement, scan p. 70",
+        "url": "https://archive.org/details/mean-machines-18/page/n70/mode/2up",
+        "note": "The Console Concepts advert's US-import Game Boy list includes Castlevania II at £24.00. It predates the European PAL release and is an import shop price, not a UK publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": "1991-07-12",
+        "currency": "JPY",
+        "amount": 3800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 198 (ドラキュラ伝説II)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,800 for ドラキュラ伝説II, recorded under Game Boy Soft List entry 198. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Ninja Gaiden Shadow",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "忍者龍剣伝GB 摩天楼決戦",
+      "EU": "Shadow Warriors"
+    },
+    "publisher": "Tecmo",
+    "developer": "Natsume",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "A Natsume-developed prequel to the NES trilogy, released in Europe as Shadow Warriors; it is a cult ninja platformer with a surprisingly strong Game Boy presentation.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1992",
+        "currency": "GBP",
+        "amount": 24.0,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 18 (March 1992), Console Concepts shop advertisement, scan p. 70",
+        "url": "https://archive.org/details/mean-machines-18/page/n70/mode/2up",
+        "note": "The Console Concepts advert's US-import list includes Ninja Gaiden at £24.00. This is an import shop price; the European title is Shadow Warriors."
+      },
+      {
+        "region": "JP",
+        "date": "1991-12-13",
+        "currency": "JPY",
+        "amount": 3800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 235 (忍者龍剣伝GB 摩天楼決戦)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,800 for 忍者龍剣伝GB 摩天楼決戦, recorded under Game Boy Soft List entry 235. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "R-Type",
+    "platform": "gb",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Irem",
+    "developer": "Irem",
+    "genre": "Shoot 'em up",
+    "whyPicked": "cult classic",
+    "whyNote": "Irem's Game Boy port of R-Type is a compact, tough shooter on a 1-meg cartridge; it is a cult title among handheld shoot-'em-up fans.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-05",
+        "currency": "USD",
+        "amount": 29.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "GamePro's Handheld Video Games, Fall 1991, review of R-Type, scan p. 24",
+        "url": "https://archive.org/details/gamepros-handheld-video-games-issue-2-fall-1991/page/n24/mode/2up",
+        "note": "The review states a suggested retail price of $29.95 and says it is available in May 1991."
+      },
+      {
+        "region": "UK",
+        "date": "1991",
+        "currency": "GBP",
+        "amount": 22.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 12 (September 1991), BEEP! shop advertisement, scan p. 78",
+        "url": "https://archive.org/details/mean-machines-12/page/n78/mode/2up",
+        "note": "The BEEP! shop advert lists R-Type at £22.99. This is a shop price, not a publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": "1991-03-19",
+        "currency": "JPY",
+        "amount": 3600,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 160 (R-TYPE)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,600 for R-TYPE, recorded under Game Boy Soft List entry 160. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Bionic Commando",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "バイオニックコマンドー",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Minakuchi Engineering",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "The Game Boy Bionic Commando reworks the NES game into a future setting; its grappling-arm gameplay and late 1992 release make it a cult action favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-09-19",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1992",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1992-07-24",
+        "currency": "JPY",
+        "amount": 3500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 304 (バイオニックコマンドー)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,500 for バイオニックコマンドー, recorded under Game Boy Soft List entry 304. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Mega Man III",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ロックマンワールド3",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Minakuchi Engineering",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "The third Game Boy Mega Man game mixes NES robot masters with original stages; it is a collector favourite and the first of the later Game Boy entries.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1993",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1992-12-11",
+        "currency": "JPY",
+        "amount": 3500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 349 (ロックマンワールド3)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,500 for ロックマンワールド3, recorded under Game Boy Soft List entry 349. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Mega Man IV",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ロックマンワールド4",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Minakuchi Engineering",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "Mega Man IV added a shop and the Mega Ball weapon; its late 1993 release and Capcom polish make it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1993-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1993",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located; some sources give a 1995 European reissue date."
+      },
+      {
+        "region": "JP",
+        "date": "1993-10-29",
+        "currency": "JPY",
+        "amount": 3500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 432 (ロックマンワールド4)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,500 for ロックマンワールド4, recorded under Game Boy Soft List entry 432. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Mega Man V",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ロックマンワールド5",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Minakuchi Engineering",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "The final Game Boy Mega Man game introduced the Stardroid bosses and a chargeable Mega Arm; it is a late Game Boy release that collectors chase.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1994-09",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1994",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1994-07-22",
+        "currency": "JPY",
+        "amount": 3800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 493 (ロックマンワールド5)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,800 for ロックマンワールド5, recorded under Game Boy Soft List entry 493. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Battletoads",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "バトルトード",
+      "EU": null
+    },
+    "publisher": "Tradewest",
+    "developer": "Rare",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "Rare's Game Boy Battletoads is a one-player reworking of the NES game; it is a cult action title with a notorious difficulty curve.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-11",
+        "currency": "USD",
+        "amount": 29.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, December 1991, review of Battletoads, scan p. 89",
+        "url": "https://archive.org/details/video-games-computer-entertainment-december-1991/page/n89/mode/2up",
+        "note": "The review lists the Game Boy version at $29.95."
+      },
+      {
+        "region": "UK",
+        "date": "1992",
+        "currency": "GBP",
+        "amount": 24.0,
+        "status": "verified",
+        "sourceType": "contemporary magazine shop advert",
+        "source": "Mean Machines, issue 18 (March 1992), Game Magick shop advertisement, scan p. 97",
+        "url": "https://archive.org/details/mean-machines-18/page/n97/mode/2up",
+        "note": "The Game Magick advert's Game Boy list includes Battletoads at £24.00. This is a shop price, not a publisher RRP."
+      },
+      {
+        "region": "JP",
+        "date": "1994-01-07",
+        "currency": "JPY",
+        "amount": 4200,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 450 (バトルトード)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,200 for バトルトード, recorded under Game Boy Soft List entry 450. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Kirby's Block Ball",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "カービィのブロックボール",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Tose / Nintendo R&D1",
+    "genre": "Action puzzle",
+    "whyPicked": "cult classic",
+    "whyNote": "A Breakout-style Kirby spin-off with four paddles and boss fights; it is a cult favourite from the late Game Boy period.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1996-05",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1995",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1995-12-14",
+        "currency": "JPY",
+        "amount": 3900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 596 (カービィのブロックボール)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,900 for カービィのブロックボール, recorded under Game Boy Soft List entry 596. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Mole Mania",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "モグラ〜ニャ",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Nintendo EAD / Pax Softnica",
+    "genre": "Action puzzle",
+    "whyPicked": "cult classic",
+    "whyNote": "A clever late Game Boy action puzzle about rolling a mole through mazes; it is a cult favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1997-02",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1997-05",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1996-07-21",
+        "currency": "JPY",
+        "amount": 3900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 610 (モグラ〜ニャ)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,900 for モグラ〜ニャ, recorded under Game Boy Soft List entry 610. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "The Legend of Zelda: Link's Awakening DX",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ゼルダの伝説 夢をみる島DX",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Nintendo R&D2",
+    "genre": "Action-adventure",
+    "whyPicked": "notable hardware or history",
+    "whyNote": "The Game Boy Color version of Link's Awakening added color and a new Color Dungeon, making it the definitive handheld version of the game and a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1998-12-15",
+        "currency": "USD",
+        "amount": 29.95,
+        "status": "verified",
+        "sourceType": "contemporary newspaper review",
+        "source": "Los Angeles Times, 18 January 1999, 'Game Boy Color Gives Some Old Games a New Look'",
+        "url": "https://www.latimes.com/archives/la-xpm-1999-jan-18-fi-64750-story.html",
+        "note": "The review lists Link's Awakening DX at $29.95."
+      },
+      {
+        "region": "UK",
+        "date": "1999-01",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1998-12-12",
+        "currency": "JPY",
+        "amount": 3500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 785 (ゼルダの伝説 夢をみる島DX)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,500 for ゼルダの伝説 夢をみる島DX, recorded under Game Boy Soft List entry 785. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Metal Gear Solid",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "メタルギア ゴーストバベル",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Japan / Tose",
+    "genre": "Action-adventure",
+    "whyPicked": "collector favourite",
+    "whyNote": "Known in Japan as Metal Gear: Ghost Babel, this Game Boy Color spin-off is a full stealth-action adventure and a cult favourite among Metal Gear fans.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2000-05-02",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "2000-05-05",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "2000-04-27",
+        "currency": "JPY",
+        "amount": 4500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 996 (メタルギア ゴーストバベル)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,500 for メタルギア ゴーストバベル, recorded under Game Boy Soft List entry 996. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Resident Evil Gaiden",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "BIOHAZARD GAIDEN",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "M4",
+    "genre": "Survival horror",
+    "whyPicked": "collector favourite",
+    "whyNote": "A late Game Boy Color Resident Evil spin-off with a top-down and side-view hybrid and an original story; its limited print run makes it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-06-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-12-14",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release; a UK-specific launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-03-29",
+        "currency": "JPY",
+        "amount": 4200,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 1234 (BIOHAZARD GAIDEN)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,200 for BIOHAZARD GAIDEN, recorded under Game Boy Soft List entry 1234. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Lufia: The Legend Returns",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "エストポリス伝記 よみがえる伝説",
+      "EU": null
+    },
+    "publisher": "Natsume",
+    "developer": "Neverland",
+    "genre": "Role-playing",
+    "whyPicked": "collector favourite",
+    "whyNote": "The last Lufia game and one of the final Game Boy Color RPGs; its late 2001 release and small print run make it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-09-20",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-10-23",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-09-07",
+        "currency": "JPY",
+        "amount": 4800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 1205 (エストポリス伝記 よみがえる伝説)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,800 for エストポリス伝記 よみがえる伝説, recorded under Game Boy Soft List entry 1205. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Dragon Warrior III",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ゲームボーイ ドラゴンクエストIII そして伝説へ…",
+      "EU": null
+    },
+    "publisher": "Enix",
+    "developer": "Tose",
+    "genre": "Role-playing",
+    "whyPicked": "price story",
+    "whyNote": "The Game Boy Color remake of Dragon Warrior III launched in Japan at ¥6,400, a premium price for a Game Boy Color RPG, and arrived late in the system's life.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-07-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release; the Game Boy Color remake was released in Japan and North America only."
+      },
+      {
+        "region": "JP",
+        "date": "2000-12-08",
+        "currency": "JPY",
+        "amount": 6400,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 1102 (ゲームボーイ ドラゴンクエストIII そして伝説へ…)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥6,400 for ゲームボーイ ドラゴンクエストIII そして伝説へ…, recorded under Game Boy Soft List entry 1102. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Pokémon Trading Card Game",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ポケモンカードGB",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Hudson Soft / Creatures",
+    "genre": "Digital collectible card game",
+    "whyPicked": "cult classic",
+    "whyNote": "A full RPG built around the Pokémon Trading Card Game; it is a cult favourite with a dedicated retro and speedrunning following.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2000-04-10",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "2000-12-15",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1998-12-18",
+        "currency": "JPY",
+        "amount": 3500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 787 (ポケモンカードGB)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,500 for ポケモンカードGB, recorded under Game Boy Soft List entry 787. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Survival Kids",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "サバイバルキッズ 孤島の冒険者",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Sapporo",
+    "genre": "Survival adventure",
+    "whyPicked": "cult classic",
+    "whyNote": "A survival adventure with multiple endings and item crafting; it is a cult favourite and the start of Konami's Lost in Blue series.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1999-11-23",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1999-12-10",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1999-06-17",
+        "currency": "JPY",
+        "amount": 4300,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 851 (サバイバルキッズ 孤島の冒険者)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,300 for サバイバルキッズ 孤島の冒険者, recorded under Game Boy Soft List entry 851. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Harvest Moon GB",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "牧場物語GB",
+      "EU": null
+    },
+    "publisher": "Natsume",
+    "developer": "Victor Interactive Software",
+    "genre": "Farm simulation",
+    "whyPicked": "cult classic",
+    "whyNote": "The first portable Harvest Moon is a slow, gentle farming sim that has become a cult favourite among Game Boy collectors.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1998-08-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1998-08-21",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1997-12-19",
+        "currency": "JPY",
+        "amount": 3980,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 696 (牧場物語GB)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,980 for 牧場物語GB, recorded under Game Boy Soft List entry 696. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Bomberman Quest",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "ボンバーマンクエスト",
+      "EU": null
+    },
+    "publisher": "Electro Brain",
+    "developer": "Eleven",
+    "genre": "Action role-playing",
+    "whyPicked": "collector favourite",
+    "whyNote": "A Bomberman action RPG with a quest structure and boss fights; its late 1998/1999 release makes it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1999-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1999",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1998-12-24",
+        "currency": "JPY",
+        "amount": 3800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 792 (ボンバーマンクエスト)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥3,800 for ボンバーマンクエスト, recorded under Game Boy Soft List entry 792. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Kirby Tilt 'n' Tumble",
+    "platform": "gb",
+    "altTitles": {
+      "JP": "コロコロカービィ",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Nintendo R&D2",
+    "genre": "Action puzzle",
+    "whyPicked": "notable hardware or history",
+    "whyNote": "The cartridge contains a tilt sensor, so players physically tilt the Game Boy Color itself to roll Kirby; it is one of the system's most distinctive hardware experiments.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-04-09",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Not released in Europe; the game was released in Japan and North America only."
+      },
+      {
+        "region": "JP",
+        "date": "2000-08-23",
+        "currency": "JPY",
+        "amount": 4500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Game Boy Soft List, entry 1051 (コロコロカービィ)",
+        "url": "https://github.com/game-soft/gameboy/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,500 for コロコロカービィ, recorded under Game Boy Soft List entry 1051. The catalogue quotes prices before consumption tax."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Shantae",
+    "platform": "gb",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "WayForward",
+    "genre": "Action platformer",
+    "whyPicked": "price story",
+    "whyNote": "A late Game Boy Color platformer with a $24.99 suggested price and a limited print run; it is now one of the rarest and most collectible GBC games.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-06-04",
+        "currency": "USD",
+        "amount": 24.99,
+        "status": "verified",
+        "sourceType": "contemporary press release",
+        "source": "WorthPlaying, 5 June 2002, 'Shantae (GBA) Ships'",
+        "url": "https://www.worthplaying.com/article/2002/6/5/news/4152-shantae-gba-ships/",
+        "note": "The article reproduces Capcom's release announcement and states a suggested retail price of $24.99."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release; the original 2002 Game Boy Color game was North America only."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release in 2002; the original Game Boy Color game was North America only."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  }
+]
