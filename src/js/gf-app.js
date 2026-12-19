@@ -52,9 +52,11 @@ function gfArtHTML(game, big) {
   return `${card}<img decoding="async" loading="lazy" width="480" height="480" src="${GF.esc(game.art)}" alt="${GF.esc(game.title)} box art (${GF.esc(p.name)})" class="box-art-img" onload="this.previousElementSibling&&this.previousElementSibling.remove()" onerror="this.remove()">`;
 }
 function gfHeadline(game) {
-  // The figure used on cards and in share text: US first, then UK, then Japan.
-  for (const c of ['USD', 'GBP', 'JPY']) { const f = GF.priceFacts(game, c); if (f.amount != null && f.adjusted) return Object.assign({ cur: c }, f); }
-  for (const c of ['USD', 'GBP', 'JPY']) { const f = GF.priceFacts(game, c); if (f.amount != null) return Object.assign({ cur: c }, f); }
+  // The figure used on cards and in share text: US first, then UK. Never yen by default (the yen price stays in the game's own table).
+  for (const c of ['USD', 'GBP']) { const f = GF.priceFacts(game, c); if (f.amount != null && f.adjusted) return Object.assign({ cur: c }, f); }
+  for (const c of ['USD', 'GBP']) { const f = GF.priceFacts(game, c); if (f.amount != null) return Object.assign({ cur: c }, f); }
+  // Japan-only games (never released in the US or UK) still lead with their yen price
+  if (!game.releases.some((r) => ['USD', 'GBP'].includes(r.currency) && r.status !== 'not-released')) { const f = GF.priceFacts(game, 'JPY'); if (f.amount != null) return Object.assign({ cur: 'JPY' }, f); }
   return null;
 }
 function gfPriceCell(game, cur) {
