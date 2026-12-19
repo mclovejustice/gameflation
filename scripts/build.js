@@ -28,6 +28,16 @@ for (const [id, text] of Object.entries(EDITORIAL)) {
   if (!g) { console.error('BUILD FAILED — editorial.json: unknown game id ' + id); process.exit(1); }
   g.story = text;
 }
+// "The story behind it" (data/history.json): our own summaries of Gaming Historian videos, with a credit link.
+const HISTORY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/history.json'), 'utf8'));
+for (const [kind, entries] of [['games', HISTORY.games], ['hardware', HISTORY.hardware]]) {
+  for (const [id, e] of Object.entries(entries)) {
+    const ok = kind === 'games' ? data.catalogue.games.some((x) => x.id === id) : data.hardware.some((x) => x.id === id);
+    if (!ok) { console.error(`BUILD FAILED — history.json: unknown ${kind} id ${id}`); process.exit(1); }
+    if (!Array.isArray(e.text) || !e.text.length || !Array.isArray(e.source) || !e.source.length) { console.error('BUILD FAILED — history.json: ' + id + ' needs text and source lists'); process.exit(1); }
+    for (const s of e.source) if (!HISTORY.sources[s]) { console.error('BUILD FAILED — history.json: unknown source ' + s + ' on ' + id); process.exit(1); }
+  }
+}
 GF.setData(browserData(data));
 
 const esc = GF.esc;
@@ -37,6 +47,11 @@ const BY_ID = Object.fromEntries(GAMES.map((g) => [g.id, g]));
 const YEARS = [...new Set(GAMES.map((g) => g.year))].sort((a, b) => a - b);
 const target = data.cpi.USD.target.period;
 const fmt = GF.fmtMoney;
+function storyBlock(e) {
+  if (!e) return '';
+  const links = e.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id])}”</a>`).join(' and ');
+  return `<section class="gf-story"><h2>The story behind it</h2>${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by <a href="https://www.youtube.com/@GamingHistorian" rel="noopener">Gaming Historian</a> on YouTube. Summary written by Gameflation; watch the video for the full story.</p></section>`;
+}
 
 // ---------------------------------------------------------------------------
 function browserData(d) {
@@ -290,6 +305,7 @@ function gamePage(g) {
   ${evidence ? `<h2>Evidence notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
   ${g.desc || g.story ? `<h2>About the game</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}` : ''}
   ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}
+  ${storyBlock(HISTORY.games[g.id])}
   <p class="gf-actions">${addToChildhood([g.id], 'ADD TO MY CHILDHOOD LIST')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">
@@ -660,6 +676,7 @@ ${hwAnswer(h)}
 <p class="gf-actions">${addToChildhood([h.id])} <a class="share-btn" href="/compare/?a=${h.id}&amp;m=${f ? f.cur : 'USD'}">COMPARE IT</a></p>
 </div></div>
 <p>${esc(h.desc)}</p>
+${storyBlock(HISTORY.hardware[h.id])}
 ${h.hybrid ? `<p class="gf-note">The ${esc(h.name)} is a hybrid: it docks to a TV or plays in the hand. It is listed beside the handhelds but left out of the handheld rankings. The dedicated handheld model is the <a href="${hwUrl(HW_BY['c-42'])}">Nintendo Switch Lite</a>.</p>` : ''}
 ${hwBlock(h)}
 ${pairs.length ? `<h2>Head to head</h2><ul class="gf-links">${pairs.map((p) => `<li><a href="/compare/${p.slug}/">${esc(p.na)} vs ${esc(p.nb)}</a></li>`).join('')}</ul>` : ''}
@@ -676,7 +693,7 @@ ${h.imgCredit ? `<p class="img-credit gf-note">Photo: <a href="${esc(h.imgCredit
 // Platform hubs carry their console's price block too (the hub is that console's canonical page).
 function hubHardware(p) {
   const h = HW_BY[p.console];
-  return `<div class="hw-top hw-hub"><div class="hw-photo">${hwImg(h, { lazy: false })}</div><div><h2>The ${esc(h.name)} itself</h2>${hwAnswer(h)}<p class="gf-actions">${addToChildhood([h.id])}${h.type === 'handheld' ? ' <a class="share-btn" href="/handhelds/">ALL HANDHELDS</a>' : ''}</p></div></div>${hwBlock(h, `${esc(h.name)} launch price by country`)}<h2>${esc(p.fullName)} games</h2>`;
+  return `<div class="hw-top hw-hub"><div class="hw-photo">${hwImg(h, { lazy: false })}</div><div><h2>The ${esc(h.name)} itself</h2>${hwAnswer(h)}<p class="gf-actions">${addToChildhood([h.id])}${h.type === 'handheld' ? ' <a class="share-btn" href="/handhelds/">ALL HANDHELDS</a>' : ''}</p></div></div>${hwBlock(h, `${esc(h.name)} launch price by country`)}${storyBlock(HISTORY.hardware[h.id])}<h2>${esc(p.fullName)} games</h2>`;
 }
 
 // /handhelds/: chronological gallery, sortable by year, today's cost and hours, per market.

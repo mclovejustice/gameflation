@@ -81,3 +81,9 @@ Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for 
 **Tests**: `node tests/run.js` (537, runs on Netlify), `node tests/serve.js 8765` then `node tests/browser.js` (68) and `node tests/browser-release.js` (483). Chromium only: WebKit couldn't be downloaded in the build workspace. Phone sizes are emulated, not real devices.
 
 **Rollback**: revert the merge commit on main (or redeploy the previous production deploy in Netlify). Saved lists upgrade to v2 on first visit; v1 code ignores the `v`/`mem` fields and would show the items without remembered prices, so a rollback loses no items.
+
+## 19 Dec 2026 — "The story behind it" (branch `content/story-behind-it`)
+
+* New `data/history.json`: 12 hardware pages (NES, Mega Drive, Game Boy, PlayStation and N64 hubs; Virtual Boy, Saturn, Dreamcast, GameCube, Game Gear, Game & Watch, WonderSwan) and 9 game pages (Donkey Kong, Gradius, Gyromite, Hogan's Alley, Kirby's Adventure, Mike Tyson's Punch-Out!!, Punch-Out!!, Super Mario Bros. 2, Tetris NES) get a short history section.
+* Written in our own words from Daniel's private Gaming Historian transcript archive (Desktop\gaming-historian), facts kept to what the videos say, no prices. Every section credits and links the video. Don't paste transcript text into the site.
+* Rendered by `storyBlock()` in `scripts/build.js`; styles `.gf-story` in `src/css/pages.css`.

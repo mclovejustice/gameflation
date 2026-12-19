@@ -1,0 +1,172 @@
+{
+  "_about": "The story behind a console, handheld or game: our own summaries of research by Gaming Historian (Norman Caruso, youtube.com/@GamingHistorian). Shown as 'The story behind it' on hardware pages (keyed by hardware id, including the six library hubs) and game pages (keyed by catalogue id), with a credit link to the video. Plain text, one string per paragraph. Never paste or closely paraphrase his script: write it in our own words, keep to what the video says, and keep prices out (they belong in catalogue.json / hardware.json). 'source' is a key in 'sources'.",
+  "sources": {
+    "Jjz4bls_gPs": "Virtual Boy",
+    "6xdBVHSrdzg": "Sega Dreamcast",
+    "6faA00CvFhI": "Game Boy",
+    "q1C57a8w3PE": "Sega Game Gear",
+    "w2FuHErzhVE": "The Story of R.O.B. the Robot",
+    "ijwXQ2wUJd8": "Panasonic Q: The Ultimate Nintendo GameCube",
+    "_VYYsRAAvGU": "Nintendo 64DD",
+    "CnmMDzgTB7o": "Who Invented the D-Pad?",
+    "UGHul1PrXCE": "From Shady to Legal: How Bleem & VGS Battled Sony",
+    "JkYS9v9BMyI": "SEGA Power Base Converter: Master System on the Genesis",
+    "_fQtxKmgJC8": "The Story of Tetris",
+    "aTyxQfpOEbE": "How the Mario Characters Got Their Names",
+    "2EUYSN5aFcE": "The Story of Super Mario Bros. 2",
+    "XAwM-lCI4YU": "The Story of Punch-Out!!",
+    "nu82Ol8tLgw": "History of Kirby",
+    "keyDD-Eqom0": "The Ultimate Guide to NES Light Guns",
+    "MkSYX0N07CQ": "The Story of the Konami Code"
+  },
+  "hardware": {
+    "c-05": {
+      "source": ["w2FuHErzhVE"],
+      "text": [
+        "After the crash of 1983, American shops wanted nothing to do with video games, so Nintendo disguised the Famicom. Its first makeover, the computer-like Advanced Video System with a keyboard and tape drive, drew crowds at the January 1985 Consumer Electronics Show and did not win a single order. Next came the grey box that swallowed cartridges like a VCR, plus a toy robot, R.O.B., built by Gunpei Yokoi's team. The words 'video game' were kept off the packaging: this was an 'entertainment system', and the games were 'Game Paks'.",
+        "Nintendo tried it out in New York in October 1985, setting up displays in around 500 shops itself and letting them pay after 90 days for whatever sold. It beat its target of 50,000 that year, and when early owners were surveyed, R.O.B. topped the list of reasons children gave for wanting one. The national launch followed in 1986, now with Super Mario Bros. in the box."
+      ]
+    },
+    "c-09": {
+      "source": ["JkYS9v9BMyI"],
+      "text": [
+        "Sega used backward compatibility as a weapon against Nintendo. The Power Base Converter, out in 1989, slots into the top of a Mega Drive / Genesis and runs more than 80 Master System games, both cartridges and the credit-card-sized Sega Cards. It even adds a pause button on top, because the old Master System pads never had one.",
+        "It fits the first model as it is, the second only after snapping off a tab at the back, and not the third at all. It never sold in big numbers, but it gave Sega something to say to parents who were annoyed that the Super Nintendo couldn't play any of their old games. Because so few were sold, it now costs more than it did new."
+      ]
+    },
+    "c-11": {
+      "source": ["6faA00CvFhI", "_fQtxKmgJC8"],
+      "text": [
+        "The Game Boy grew out of Game & Watch, Gunpei Yokoi's one-game LCD handhelds, which he is said to have dreamed up after watching a commuter fiddle with a calculator on a train. His team kept the pocket size but added swappable cartridges and the same button layout as the NES pad. The green screen with no backlight was a choice, not a cheap shortcut: colour would have pushed up the price and eaten batteries, and four AAs kept it going far longer than the colour rivals that followed.",
+        "The pack-in game was a story of its own. Henk Rogers, a games publisher based in Japan, told Nintendo of America that Mario would make the Game Boy a toy for little boys, but Tetris would make it a machine for everyone. He then flew to Moscow in 1989 and won the handheld rights from ELORG, the Soviet trade agency. Of the 118 million Game Boys Nintendo had sold by 2003, about 35 million came with Tetris."
+      ]
+    },
+    "c-14": {
+      "source": ["q1C57a8w3PE"],
+      "text": [
+        "Sega's first handheld, code-named Mercury, was built to answer every complaint about the Game Boy. It was wider and easier to hold, had a backlit colour screen, played games from any region, and was close to a pocket Master System inside. The price of all that light was batteries: six AAs lasted around four hours.",
+        "Sega surrounded it with add-ons, including a TV tuner with a very long aerial that turned it into a portable television, and the Master Gear Converter for Master System cartridges. A tip for anyone buying one now: many were built with poor capacitors, which is the usual reason a Game Gear has a faint picture or no sound."
+      ]
+    },
+    "c-18": {
+      "source": ["6xdBVHSrdzg"],
+      "text": [
+        "The Saturn was due in North America in September 1995, but Sega brought it forward to 11 May to get ahead of Sony, leaving many developers without time to finish launch games. The head start counted for little. In about four months the Saturn sold around 80,000 units; the PlayStation sold about 100,000 on its first day that September.",
+        "The Nintendo 64 arrived in 1996, and by 1997 Sega held only about 12 per cent of the console market. Its answer was one last machine: the Dreamcast."
+      ]
+    },
+    "c-19": {
+      "source": ["Jjz4bls_gPs"],
+      "text": [
+        "The Virtual Boy started outside Nintendo. An American firm, Reflection Technology, had a display that beamed a separate LED image to each eye to fake depth. Toy companies and then Sega turned it down, but Gunpei Yokoi, the engineer behind Game & Watch and the Game Boy, was hooked, and Nintendo bought the worldwide rights in 1992. Red on black kept the cost down, and a stand replaced the headset idea.",
+        "Yokoi's team needed more time; Nintendo's president Hiroshi Yamauchi wanted new hardware out while the Nintendo 64 was still a way off. Players complained about headaches and neck ache, the box carried health warnings, and Nintendo kept the technology away from most outside developers. It was dropped in North America by March 1996 after about 800,000 sales and 22 games, and Europe never got it. Yokoi left Nintendo soon afterwards, after 31 years there."
+      ]
+    },
+    "c-20": {
+      "source": ["UGHul1PrXCE"],
+      "text": [
+        "The PlayStation was the first console to face emulators sold in shops. In 1999 two programs let computers run original PlayStation discs: Connectix's Virtual Game Station for the Mac, unveiled on stage by Steve Jobs, and Bleem for Windows PCs, which even sharpened the graphics. Sony sued both.",
+        "In February 2000 an appeals court ruled that Connectix's reverse engineering of the PlayStation BIOS was fair use, a decision that still underpins legal emulation. Sony lost the arguments but won the long game: it bought the Virtual Game Station in 2001 and shelved it, and Bleem, worn down by lawsuits and by shops pressured into dropping it, closed that November."
+      ]
+    },
+    "c-22": {
+      "source": ["_VYYsRAAvGU"],
+      "text": [
+        "Nintendo's reply to CD-based rivals was meant to be the 64DD, a disk drive that sat underneath the console. Announced in 1995, it promised 64 MB disks, saved data and online updates, and magazines filled pages with the big games coming for it. One by one they turned up on cartridge or were cancelled.",
+        "It finally came out in Japan in December 1999, mostly by mail-order subscription bundled with the Randnet online service, a modem, keyboard and mouse. About 15,000 were sold, nine games were made, Randnet shut in February 2001 and the drive never left Japan."
+      ]
+    },
+    "c-25": {
+      "source": ["6xdBVHSrdzg"],
+      "text": [
+        "After the Saturn slipped to third place, Sega bet everything on the Dreamcast. Code-named Katana, it was the first home console with a modem in the box, and its GD-ROM discs held about a gigabyte. Japan got it in November 1998, short of stock because of an NEC graphics chip shortage. North America got it on 9/9/99, and with launch games like Soulcalibur, NFL 2K and Sonic Adventure it sold more than half a million in two weeks.",
+        "The problem was the PlayStation 2, announced in March 1999, months before the Dreamcast reached America, with far more power and a DVD player built in. EA Sports stayed away after the Saturn, and because the console read burned CD-Rs without any modification, piracy was everywhere. In January 2001 Sega said it would stop making the Dreamcast and leave hardware for good. About 10.6 million were sold."
+      ]
+    },
+    "c-28": {
+      "source": ["ijwXQ2wUJd8"],
+      "text": [
+        "The GameCube used its own small discs and couldn't play DVDs. Panasonic's parent company, Matsushita, had built the GameCube's disc drive, and the deal let it make a DVD player that ran GameCube games too. The result was the Panasonic Q, sold in Japan from December 2001: stainless steel, a mirrored front, a backlit display, Dolby Digital output and a DVD remote.",
+        "It cost about $100 more than a GameCube, was locked to Japanese games and DVDs, and soon a GameCube plus a separate DVD player worked out cheaper. It was dropped after about two years with fewer than 100,000 thought to have been sold, which is why collectors chase it now."
+      ]
+    },
+    "c-52": {
+      "source": ["CnmMDzgTB7o"],
+      "text": [
+        "The D-pad was invented for a Game & Watch. In 1982 Gunpei Yokoi's team was squeezing Donkey Kong into the fold-up, two-screen format and needed four directions. A tiny joystick was fragile and stopped the case closing; four separate buttons made players look down at their thumbs. Yokoi's answer was one flat cross rocking on a ball over four switches, thin enough to fold shut. He put it on the left to match arcade joysticks.",
+        "Nintendo didn't realise what it had: some later Game & Watch games went back to buttons, and the patent was filed in 1983 only because a colleague, Ichiro Shirai, made sure of it. From the Famicom pad onwards the cross became the standard, and rivals redesigned theirs just enough to avoid the patent until it ran out in 2005."
+      ]
+    },
+    "c-57": {
+      "source": ["Jjz4bls_gPs"],
+      "text": [
+        "The WonderSwan has a sad link to the Virtual Boy. Gunpei Yokoi, who created Game & Watch and the Game Boy, felt responsible for the Virtual Boy's failure and left Nintendo after 31 years. He set up his own company, Koto, which went on to develop the WonderSwan for Bandai. Yokoi was killed in a car accident about a year after leaving Nintendo and never saw it on sale."
+      ]
+    }
+  },
+  "games": {
+    "donkey-kong-nes": {
+      "source": ["aTyxQfpOEbE"],
+      "text": [
+        "Donkey Kong was a rescue job. Nintendo had a stock of unsold Radar Scope arcade cabinets and needed a new game to put in them. It began as a Popeye game; when that fell through, Shigeru Miyamoto drew his own gorilla, his own damsel and a small carpenter with a moustache. In the English instructions he was Jumpman. Nintendo of America soon renamed him Mario, after the landlord of its warehouse near Seattle, Mario Segale.",
+        "Court papers from Universal's King Kong lawsuit show the name Donkey Kong came from Nintendo's export manager, Shinichi Todori, who looked up an English word for 'fool' and found 'donkey'. Distributors laughed at it, but the arcade game was a smash, and the home version was one of the three games on sale when the Famicom launched in Japan in 1983."
+      ]
+    },
+    "gradius-nes": {
+      "source": ["MkSYX0N07CQ"],
+      "text": [
+        "Gradius gave the world the Konami Code. Programmer Kazuhisa Hashimoto, porting the arcade shooter to the Famicom, couldn't get far enough into it to test for bugs, so he added a shortcut: pause, then up, up, down, down, left, right, left, right, B, A for a full set of power-ups. He picked it because it was easy to remember.",
+        "Nobody is sure whether it was left in the 1986 release on purpose. Colleagues copied it into their own games, it became famous when the first issue of Nintendo Power printed it for 30 lives in Contra, and it has since turned up in more than 100 games."
+      ]
+    },
+    "gyromite-nes": {
+      "source": ["w2FuHErzhVE"],
+      "text": [
+        "Gyromite was one of only two games made for R.O.B., the robot Nintendo used to talk wary American shops into stocking the NES, and it came in the Deluxe Set. You guide Professor Hector to collect dynamite while red and blue pipes block the way. Player two's controller sits in a tray at R.O.B.'s feet: you send him orders through flashes on the TV screen, and he slowly lifts spinning gyros and drops them onto the A or B button to move the pipes.",
+        "It is very slow, and most players soon pressed the second pad themselves. To save time Nintendo never fully localised it: the cartridge is the Japanese game, Robot Gyro, with an adapter inside, which is why the title screen still shows the Japanese name."
+      ]
+    },
+    "hogans-alley-nes": {
+      "source": ["keyDD-Eqom0"],
+      "text": [
+        "Hogan's Alley takes its name from the FBI's real training ground. It was one of the first three light gun games Nintendo made for the Famicom, with Wild Gunman and Duck Hunt. Cardboard figures slide into view and you shoot the gangsters while sparing the lady, the professor and the police officer. Game B moves the shoot-out to a mock town, and Game C is a trick-shot round of bouncing cans onto ledges.",
+        "The Zapper doesn't read where you aim. When you pull the trigger the game blacks out the screen, then flashes a white box over each target for a single frame, and the sensor in the barrel checks for light. That is why it only works on an old CRT television, and why pointing it at a light bulb doesn't work."
+      ]
+    },
+    "kirbys-adventure-nes": {
+      "source": ["nu82Ol8tLgw"],
+      "text": [
+        "Kirby started as a placeholder. Masahiro Sakurai at HAL Laboratory drew a round blob to stand in for the hero of a beginner's Game Boy game, and the team liked it so much that it stayed. Kirby's Dream Land had no copying, so for this NES follow-up Sakurai added the Copy Ability, giving experienced players more to play with while newcomers could still just swallow and spit.",
+        "Released in North America in May 1993, long after the SNES had arrived, it pushed the NES hard with bright colours and smooth scrolling. It also showed Kirby in pink on an American box for the first time; the Game Boy cover had made him white."
+      ]
+    },
+    "mike-tysons-punch-out-nes": {
+      "source": ["XAwM-lCI4YU"],
+      "text": [
+        "Punch-Out!! began in the arcades in 1983, partly to use up a surplus of monitors: the cabinet had two screens. Bringing it to the NES, Genyo Takeda's R&D3 team made a new memory chip so the console could draw the huge boxers, and turned the shrunken hero into a story: Little Mac, the 17-year-old underdog from the Bronx.",
+        "Nintendo of America's president, Minoru Arakawa, saw a young Mike Tyson fight during a trade show and signed him for three years, reportedly for around $50,000. By the time the game came out in October 1987 Tyson held the WBC and WBA titles. Japan had already had a gold-cartridge prize edition with Super Macho Man as the final fight. The Tyson version sold more than three million copies."
+      ]
+    },
+    "punch-out-nes": {
+      "source": ["XAwM-lCI4YU"],
+      "text": [
+        "This is Mike Tyson's Punch-Out!! with the champion taken out. Tyson's three-year deal ran out in 1989 and Nintendo let it go: the game had already made its name, a new deal with the heavyweight champion would cost far more, and his private life was in the headlines.",
+        "Nintendo Power announced the reissue at the end of 1990: the same game, with a new final opponent, Mr. Dream. Little Mac, Doc Louis, Glass Joe and King Hippo are all still there."
+      ]
+    },
+    "super-mario-bros-2-nes": {
+      "source": ["2EUYSN5aFcE"],
+      "text": [
+        "The Super Mario Bros. 2 most of the world played is a different game in a Mario costume. Japan's real sequel, on the Famicom Disk System, was so cruel that Howard Phillips, who judged new games for Nintendo of America, called it punishment, and it looked just like the first game. So Nintendo turned to Doki Doki Panic, a 1987 Disk System game the Mario team had made for a Fuji TV festival, and swapped its four heroes for Mario, Luigi, Princess Toadstool and Toad.",
+        "Players first heard about it from the first issue of Nintendo Power in July 1988, and it came out that October. It sold more than 10 million copies and introduced Shy Guys, Bob-ombs and Birdo. Japan finally got this version in 1992 as Super Mario USA, and the original sequel reached the West as The Lost Levels on Super Mario All-Stars."
+      ]
+    },
+    "tetris-nes": {
+      "source": ["_fQtxKmgJC8"],
+      "text": [
+        "There were two Tetris games for the NES, and only one was legal. Atari Games released its own version under its Tengen label in May 1989, through a chain of sublicences that led back to a 1988 deal for computer rights. In Moscow, the Soviet trade agency ELORG held that a games console was not a computer, and sold the console rights to Nintendo in March 1989.",
+        "Tengen sold about 150,000 copies in a few weeks before a judge stopped it in June 1989; it later destroyed the copies left in its warehouse. Nintendo's version came out that November and sold more than five million. Tetris's creator, Alexey Pajitnov, earned nothing from any of it until the rights came back to him in 1995."
+      ]
+    }
+  }
+}
