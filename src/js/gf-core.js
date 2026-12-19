@@ -16,7 +16,7 @@ var GF = (function () {
   var SYMBOL = { USD: '$', GBP: '£', JPY: '¥' };
   var FLAG = { USD: '🇺🇸', GBP: '🇬🇧', JPY: '🇯🇵' };
 
-  function setData(d) { D = d; index = null; }
+  function setData(d) { D = d; index = null; hwIndex = null; }
 
   // ---------- numbers ----------
   function fmtMoney(a, cur) {
@@ -162,12 +162,121 @@ var GF = (function () {
   // A console's launch year in one market (falls back to its first-listed year).
   function hwYear(h, cur) { return (h && h.years && h.years[cur]) || (h ? h.year : null); }
 
+  // ---------- money and year input ----------
+  // One strict parser for every money box (calculator, hourly pay, remembered prices).
+  // Returns { blank: true } | { ok: true, value } | { ok: false, error }.
+  // Accepts 49.99 and 49,99 (both mean 49.99), 1,234.56 and 1.234,56 where unambiguous,
+  // whole yen only, and an optional currency sign. Never guesses: ambiguous input is refused.
+  var PRECISION = { USD: 2, GBP: 2, JPY: 0 };
+  var MAX_MONEY = { USD: 10000000, GBP: 10000000, JPY: 1000000000 };
+  function parseMoney(text, cur) {
+    var p = PRECISION[cur] === undefined ? 2 : PRECISION[cur], sym = SYMBOL[cur] || '';
+    var s = String(text === null || text === undefined ? '' : text).replace(/[\u00a0\u202f\u2009]/g, ' ').trim();
+    if (!s) return { blank: true };
+    if (s.length > 24) return { ok: false, error: 'That is too long for a price.' };
+    s = s.replace(/^(US\$|USD|GBP|JPY|[$£¥￥])\s*/i, '').replace(/\s*(USD|GBP|JPY|[$£¥￥]|円)$/i, '').trim();
+    if (/^[-−–]/.test(s)) return { ok: false, error: 'Prices can’t be negative.' };
+    if (/^(nan|inf|infinity)$/i.test(s)) return { ok: false, error: 'Type a number, for example ' + example(cur) + '.' };
+    if (!/^[0-9][0-9 .,]*$/.test(s) || /[ .,]$/.test(s) || /[ .,]{2}/.test(s)) return { ok: false, error: 'Use digits only, for example ' + example(cur) + '.' };
+    var groups = /^\d{1,3}([ .,]\d{3})+$/;
+    var lastDot = s.lastIndexOf('.'), lastComma = s.lastIndexOf(','), seps = (s.match(/[.,]/g) || []), kinds = {};
+    seps.forEach(function (c) { kinds[c] = 1; });
+    var intPart, frac = '';
+    if (s.indexOf(' ') >= 0) {
+      // spaces only as thousands separators ("1 234" or "1 234,56")
+      var m = s.match(/^(\d{1,3}(?: \d{3})+)(?:[.,](\d+))?$/);
+      if (!m) return { ok: false, error: 'Check the spacing, for example ' + example(cur) + '.' };
+      intPart = m[1].replace(/ /g, ''); frac = m[2] || '';
+    } else if (!seps.length) intPart = s;
+    else if (Object.keys(kinds).length === 2) {
+      // both kinds: the last one is the decimal mark, the other groups thousands
+      var dec = lastDot > lastComma ? '.' : ',', grp = dec === '.' ? ',' : '.';
+      var i = s.lastIndexOf(dec), head = s.slice(0, i);
+      if (s.indexOf(dec) !== i) return { ok: false, error: 'That number has too many decimal marks.' };
+      if (!new RegExp('^\\d{1,3}(\\' + grp + '\\d{3})+$').test(head)) return { ok: false, error: 'The thousands separators look wrong. Try ' + example(cur, true) + '.' };
+      intPart = head.split(grp).join(''); frac = s.slice(i + 1);
+    } else {
+      var c = seps[0], parts = s.split(c);
+      if (parts.length > 2) {
+        if (!groups.test(s)) return { ok: false, error: 'That number has too many ' + (c === '.' ? 'dots' : 'commas') + '. Try ' + example(cur) + '.' };
+        intPart = parts.join('');
+      } else if (parts[1].length === 3) {
+        // "1,234" or "1.234": thousands for whole-unit currencies; otherwise ambiguous
+        if (p === 0) intPart = parts.join('');
+        else return { ok: false, error: '“' + s + '” could mean ' + sym + parts[0] + parts[1] + ' or ' + sym + parts[0] + '.' + parts[1] + '. Type ' + sym + parts[0] + parts[1] + ' for thousands, or use two decimal places such as ' + sym + parts[0] + '.' + parts[1].slice(0, 2) + '.' };
+      } else { intPart = parts[0]; frac = parts[1]; }
+    }
+    if (frac.length > p) return { ok: false, error: p === 0 ? 'Yen prices are whole numbers, for example ¥5,800.' : 'Use at most two decimal places.' };
+    if (intPart.length > 1 && intPart.charAt(0) === '0' && !frac) intPart = intPart.replace(/^0+(?=\d)/, '');
+    var v = Number(intPart + (frac ? '.' + frac : ''));
+    if (!isFinite(v)) return { ok: false, error: 'Type a number, for example ' + example(cur) + '.' };
+    if (v > (MAX_MONEY[cur] || 1e7)) return { ok: false, error: 'That is more than ' + fmtMoney(MAX_MONEY[cur] || 1e7, cur) + '. Check the number.' };
+    return { ok: true, value: p === 0 ? Math.round(v) : Math.round(v * 100) / 100 };
+  }
+  function example(cur, grouped) { return cur === 'JPY' ? (grouped ? '¥5,800' : '¥5800') : (SYMBOL[cur] || '$') + (grouped ? '1,234.56' : '49.99'); }
+  // A four-digit year inside [min, max]. Blank is not an error.
+  function parseYear(text, min, max) {
+    var s = String(text === null || text === undefined ? '' : text).trim();
+    if (!s) return { blank: true };
+    if (!/^\d{4}$/.test(s)) return { ok: false, error: 'Type a four-digit year, for example 1997.' };
+    var y = Number(s);
+    if (y < min || y > max) return { ok: false, error: 'Pick a year from ' + min + ' to ' + max + '.' };
+    return { ok: true, value: y };
+  }
+
+  // ---------- hardware ----------
+  function slug(s) { return norm(s).replace(/ /g, '-'); }
+  var hwIndex = null;
+  // Where a console or handheld lives: a platform hub (its game library) when it has one,
+  // otherwise its own page under /handhelds/ or /consoles/.
+  function hwUrl(h) {
+    var hub = (D.platforms || []).filter(function (p) { return p.console === h.id; })[0];
+    if (hub) return '/consoles/' + hub.slug + '/';
+    return (h.type === 'handheld' ? '/handhelds/' : '/consoles/') + slug(h.name) + '/';
+  }
+  function buildHwIndex() {
+    hwIndex = (D.hardware || []).map(function (h) {
+      var names = [h.name].concat(h.aliases || []).map(norm);
+      return { h: h, names: names, compact: names.map(function (n) { return n.replace(/ /g, ''); }), hay: ' ' + tokens([h.name, h.maker].concat(h.aliases || []).join(' ')).join(' ') + ' ' };
+    });
+    return hwIndex;
+  }
+  function searchHardware(query) {
+    if (!hwIndex) buildHwIndex();
+    var q = norm(query); if (!q) return [];
+    var qc = q.replace(/ /g, ''), qt = q.split(' '), out = [];
+    hwIndex.forEach(function (e) {
+      var score = 0;
+      if (e.names.indexOf(q) >= 0) score = e.names[0] === q ? 120 : 110;
+      else if (e.compact.indexOf(qc) >= 0) score = 105;
+      else if (e.names.some(function (n) { return n.indexOf(q + ' ') === 0; })) score = 70;
+      else if (qt.every(function (t) { return e.hay.indexOf(' ' + t + ' ') >= 0 || (t.length >= 3 && !/^\d+$/.test(t) && e.hay.indexOf(' ' + t) >= 0); })) score = 40;
+      if (score) out.push({ h: e.h, score: score });
+    });
+    out.sort(function (a, b) { return b.score - a.score || a.h.year - b.h.year || a.h.name.localeCompare(b.h.name); });
+    return out;
+  }
+  // Hardware and games together. Exact models and aliases lead; fuzzy game matches follow.
+  function searchAll(query, n) {
+    var hw = searchHardware(query), games = search(query), q = norm(query);
+    var exactHw = hw.length && hw[0].score >= 105;
+    var exactGame = games.length && index.some(function (e) { return e.game === games[0] && (e.names.indexOf(q) >= 0 || e.compact.indexOf(q.replace(/ /g, '')) >= 0); });
+    var isPlat = D.platforms.some(function (p) { return [p.name, p.fullName].concat(p.aliases || []).map(norm).indexOf(q) >= 0; });
+    if (exactHw && !isPlat) {
+      // a model name was typed: only games whose own title carries every word stay
+      games = games.filter(function (g) { var t = tokens([g.title].concat(g.aliases || []).join(' ')); return norm(query).split(' ').every(function (w) { return t.indexOf(w) >= 0; }); });
+    }
+    var hwList = hw.filter(function (x) { return exactHw ? x.score >= 70 : x.score >= 40; }).map(function (x) { return x.h; });
+    return { hardware: hwList.slice(0, n || 6), games: games.slice(0, n || 6), hardwareFirst: !!exactHw || (!exactGame && hwList.length > 0 && !games.length), exact: exactHw ? hw[0].h : null };
+  }
+
   function esc(s) {
     return String(s === null || s === undefined ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
   return { STATUS: STATUS, SYMBOL: SYMBOL, FLAG: FLAG, setData: setData, fmtMoney: fmtMoney, adjust: adjust, hours: hours,
     priceYear: priceYear, release: release, priceFacts: priceFacts, norm: norm, tokens: tokens, search: search,
-    suggest: suggest, inEra: inEra, esc: esc, hwYear: hwYear, yearOf: yearOf };
+    suggest: suggest, inEra: inEra, esc: esc, hwYear: hwYear, yearOf: yearOf,
+    parseMoney: parseMoney, parseYear: parseYear, PRECISION: PRECISION, slug: slug, hwUrl: hwUrl, searchHardware: searchHardware, searchAll: searchAll };
 })();
 if (typeof module !== 'undefined') module.exports = GF;

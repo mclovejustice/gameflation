@@ -65,3 +65,19 @@ Data lives in `data/` (see `data/README.md`). The page template is `src/index.ht
 - Atari 5200 and Virtual Boy marked not released in the UK. Steam Deck year 2021 -> 2022.
 - data/editorial.json: 10 corrections (sales figures, Tetris date, New Game Plus, Mega Man 2 best-seller claim).
 - NOT done: the 1,211 unsourced game launch prices.
+
+## 19 Dec 2026 — bug-fix release + Handhelds (branch `release/handhelds-and-fixes`)
+
+Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for section 9 (Handhelds) in the same release, plus more handheld models.
+
+* **Shared childhood links** (`src/js/gf-tools.js`): `?i=` opens a read-only preview with a "Viewing a shared collection" banner and Add to mine / Replace mine / Back to mine. Nothing is saved while previewing (refresh, back, close, market change, malformed links). Merge is by id, keeps local edits, asks on mode conflicts and on a different country. Replace asks first, keeps a backup (`gfChildhoodBackup`, last 3) and offers Undo. Old links (`.g`, `.b`) still work; unknown ids are skipped and reported; input is bounded (4,000 chars, 60 items) and escaped; no-storage browsers get a warning.
+* **Money input**: one parser, `GF.parseMoney` (gf-core.js), used by the calculator, hourly pay and remembered prices. Saved list is now v2: remembered price/year stored per item *and* market (`mem.USD`), so $25 is never shown as £25 or ¥25. v1 lists with typed prices ask which currency they were in (never guessed), with a backup first.
+* **Bundles**: "Came in the box" needs a compatible console (`platforms.json` `compat`); otherwise the row offers the console(s) or undo, is left out, and empty totals/download/share are suppressed.
+* **Homepage**: compact first screen (whole banner kept, smaller), desktop nav row, tool shortcuts, combobox search over hardware + games (exact models/aliases first), Handhelds in menus.
+* **Share card**: `netlify/edge-functions/lib/gf-card.js` draws a pixel-font till receipt (no fonts or images, so no canvas/CORS failures) in the browser (1200×630, 1080×1350) and at the edge. Opt-in `&s=` summary (totals and counts only) gives personalised OG/Twitter tags (`childhood-share.js`) and image (`og-card.js`); shared variants are noindex, canonical to the tool, not in the sitemap. Static default card: `/og/childhood-card.png`.
+* **SEO/assets**: every console and handheld now has a canonical page (`/consoles/<slug>/`, `/handhelds/<slug>/`; the six library consoles keep their hub, now with a price block). Generated local SVG fallbacks for every console photo (`/art/consoles/fallback/`). Tables are labelled scroll regions with a sticky first column. 589 sitemap URLs (was 509).
+* **Handhelds**: 25 models added (40 handhelds). Every price is from Wikipedia or a cited source; prices not found are left blank ("No price yet"), never estimated. Photos are hotlinked from Wikimedia Commons (couldn't be downloaded from the build workspace) with a credit link and the local fallback. `/handhelds/` gallery (country + sort, crawlable without JS), hybrids strip (Switch, OLED, Switch 2) outside the rankings, 10 new handheld match-ups.
+
+**Tests**: `node tests/run.js` (537, runs on Netlify), `node tests/serve.js 8765` then `node tests/browser.js` (68) and `node tests/browser-release.js` (483). Chromium only: WebKit couldn't be downloaded in the build workspace. Phone sizes are emulated, not real devices.
+
+**Rollback**: revert the merge commit on main (or redeploy the previous production deploy in Netlify). Saved lists upgrade to v2 on first visit; v1 code ignores the `v`/`mem` fields and would show the items without remembered prices, so a rollback loses no items.
