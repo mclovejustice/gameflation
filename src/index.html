@@ -956,7 +956,7 @@ a.tab{display:block;text-decoration:none}
     </div>
     <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
   </div>
-  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/years/">Years</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
+  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/?tab=charts" onclick="return gfNavTab('charts')">Fun charts</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/years/">Years</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
   <!-- Mobile hamburger nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="tab" onclick="switchTab('games',this);closeMobileNav()">🎮 GAMES</button>
@@ -1471,6 +1471,8 @@ function gfSetMode(m){
 }
 function toggleTheme(){gfSetMode(document.body.classList.contains('mode-pixel')?'smooth':'pixel')}
 (function(){var m=document.body.classList.contains('mode-smooth')?'smooth':'pixel';document.querySelectorAll('.gf-mode-btn').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')})})();
+// Top-menu links to homepage tabs: switch in place instead of reloading.
+function gfNavTab(t){var b=document.querySelector('.tabs .tab[onclick*="switchTab(\''+t+'\'"]');if(!b||typeof switchTab!=='function')return true;switchTab(t,b);try{history.pushState({tab:t},'','/?tab='+t);}catch(e){}gfShowTabContent(true);return false;}
 // ── Hero search: consoles, handhelds and games together ─────────
 // Exact models and aliases lead (PS5, Switch 2, Mega Drive); games follow. Each result goes to its
 // canonical page. Enter with no choice opens the top exact match, otherwise filters the catalogue below.
