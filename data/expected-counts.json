@@ -1,6 +1,6 @@
 {
   "_about": "The build fails if any of these counts changes unexpectedly. Update deliberately when adding or removing records.",
-  "games": 455,
+  "games": 485,
   "featured": 36,
   "franchises": 31,
   "hardware": 75,
@@ -8,6 +8,6 @@
   "platform:snes": 80,
   "platform:genesis": 52,
   "platform:n64": 52,
-  "platform:gb": 50,
+  "platform:gb": 80,
   "platform:ps1": 133
 }

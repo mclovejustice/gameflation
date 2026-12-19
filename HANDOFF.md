@@ -94,3 +94,10 @@ Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for 
 * Games carry `layer: "hand-picked"` and `pick`; pages show a "Hand-picked for Gameflation" line and the source name in Evidence notes.
 * Checked: all 23 Japanese prices and dates match the Famicom Soft List; spot-checked US prices for Crystalis ($59.95) and Pool of Radiance ($69.95) against the archive.org magazine text.
 * Box art: libretro-thumbnails (USA) covers, resized to 480px, in `art/nes/`.
+
+## Game Boy hand-picked layer (19 Dec 2026)
+
+- 30 Game Boy / Game Boy Color games added as `layer: "hand-picked"` from DeepSeek research, raw file kept verbatim at `data/sources/hand-picked/gb-2026-12-19.json`. Imported with `scripts/import-hand-picked.js` (same mapping as the NES layer), box art from libretro-thumbnails (Game Boy and Game Boy Color sets) in `art/gb/`.
+- GBC-only titles stay on platform `gb`, as the existing Game Boy list already mixes GB and GBC. No new platform.
+- Known caveats kept in the evidence notes, not changed: several US prices come from GamePro's Dec 1990 / Fall 1991 catalogues after launch; UK prices are shop or import adverts, not RRPs; Japanese prices are before consumption tax.
+- Counts: 485 games, 80 Game Boy.
