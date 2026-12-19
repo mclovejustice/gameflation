@@ -58,7 +58,7 @@ function browserData(d) {
   // Trim notes that repeat the default wording, to keep the homepage light.
   const DEFAULT = d.catalogue.games[0].releases.find((r) => r.status === 'estimated').note;
   const games = d.catalogue.games.map((g) => {
-    const { facts, homeDesc, releaseEvidence, ...rest } = g;
+    const { facts, homeDesc, releaseEvidence, pick, altTitles, salesSource, ...rest } = g;
     return Object.assign(rest, { releases: g.releases.map((r) => {
       const o = { region: r.region, regionName: r.regionName, currency: r.currency, date: r.date, amount: r.amount, status: r.status };
       if (r.observed) o.observed = r.observed;
@@ -277,7 +277,7 @@ function gamePage(g) {
     return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = ${GF.SYMBOL[c]}${a.exact.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})} → <b>${fmt(a.value, c)}</b>. <span class="calc-src">${esc(a.publisher)}, ${esc(a.series)}.</span></li>`;
   }).join('');
   const hoursNotes = ['USD', 'GBP'].map((c) => { const f = GF.priceFacts(g, c); return f.hours ? `<li>${c === 'USD' ? 'US' : 'UK'}: ${fmt(f.amount, c)} ÷ ${GF.SYMBOL[c]}${f.hours.wage.toFixed(2)} an hour (${f.year}) = ${f.hours.hours.toFixed(1)} hours. <span class="calc-src">${esc(f.hours.measure)} — ${esc(f.hours.publisher)}.</span></li>` : ''; }).join('');
-  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(r.note || GF.STATUS[r.status].help)}${r.evidence ? ` <a href="${esc(r.evidence)}" rel="noopener">Source</a>` : ''}</li>`).join('');
+  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(r.note || GF.STATUS[r.status].help)}${r.source ? ` <i>${esc(r.source)}.</i>` : ''}${r.evidence ? ` <a href="${esc(r.evidence)}" rel="noopener">Source</a>` : ''}</li>`).join('');
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
@@ -303,6 +303,7 @@ function gamePage(g) {
   <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
   </div></details>
   ${evidence ? `<h2>Evidence notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
+  ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
   ${g.desc || g.story ? `<h2>About the game</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}` : ''}
   ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}
   ${storyBlock(HISTORY.games[g.id])}

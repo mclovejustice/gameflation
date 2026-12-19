@@ -1,0 +1,1252 @@
+[
+  {
+    "title": "Mega Man",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ロックマン",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action platformer",
+    "whyPicked": "price story",
+    "whyNote": "Capcom's first NES game carried a $34.95 list price, well below the $40–$50 that quickly became normal for NES cartridges, and the series went on to become a collector staple.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1987-12",
+        "currency": "USD",
+        "amount": 34.95,
+        "status": "verified",
+        "sourceType": "contemporary trade newsletter review",
+        "source": "Computer Entertainer, January 1988, review of MEGA-MAN, p. 10",
+        "url": "https://archive.org/details/computer-entertainer-6-10/page/n10/mode/2up",
+        "note": "The review states the manufacturer's suggested retail price as $34.95."
+      },
+      {
+        "region": "UK",
+        "date": "1989-12-13",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "The game had a European PAL release in December 1989; a UK-specific launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1987-12-17",
+        "currency": "JPY",
+        "amount": 5300,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 290 (ロックマン)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,300 for ロックマン, recorded under Famicom Soft List entry 290. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Bionic Commando",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ヒットラーの復活 トップシークレット",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "The NES game reimagines Capcom's arcade original without a jump button and adds a famous grappling arm; its Japanese title named Hitler and its notorious ending was kept in the West.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1988-12",
+        "currency": "USD",
+        "amount": 44.95,
+        "status": "verified",
+        "sourceType": "contemporary trade newsletter review",
+        "source": "Computer Entertainer, February 1989, review of BIONIC COMMANDO, p. 10",
+        "url": "https://archive.org/details/computer-entertainer-7-11/page/n10/mode/2up",
+        "note": "The review states MSR $44.95. Earlier 1988 trade notes had quoted $39.95 and $42.95, so surviving launch-period price reports are not perfectly consistent."
+      },
+      {
+        "region": "UK",
+        "date": "1990-11",
+        "currency": "GBP",
+        "amount": 34.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "Mean Machines, issue 1 (October 1990), Bionic Commando review, scan p. 67",
+        "url": "https://archive.org/details/Mean_Machines_Issue_01_1990-10_EMAP_Images_GB/page/n67/mode/2up",
+        "note": "Review lists £34.99 and release date November (1990)."
+      },
+      {
+        "region": "JP",
+        "date": "1988-07-20",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 359 (ヒットラーの復活 TOP SECRET)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for ヒットラーの復活 TOP SECRET, recorded under Famicom Soft List entry 359. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Blaster Master",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "超惑星戦記 メタファイト",
+      "EU": null
+    },
+    "publisher": "Sunsoft",
+    "developer": "Sunsoft",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "A cult favourite that mixes side-scrolling tank action with overhead on-foot sections; the Japanese version, Metafight, tells a completely different story.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1988-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1992-03",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "The UK release was covered by Mean Machines in March 1992; no launch price was found. Some databases list a 1991 European/PAL release."
+      },
+      {
+        "region": "JP",
+        "date": "1988-06-17",
+        "currency": "JPY",
+        "amount": 5300,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 350 (超惑星戦記 メタファイト)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,300 for 超惑星戦記 メタファイト, recorded under Famicom Soft List entry 350. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Life Force",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "沙羅曼蛇",
+      "EU": "Life Force Salamander"
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Shoot 'em up",
+    "whyPicked": "cult classic",
+    "whyNote": "Konami's two-player shoot-'em-up is remembered for alternating horizontal and vertical stages and for being one of the stronger NES arcade conversions.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1988-08",
+        "currency": "USD",
+        "amount": 39.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, February 1989, review of Life Force, scan p. 47",
+        "url": "https://archive.org/details/video-games-computer-entertainment-february-1989/page/n47/mode/2up",
+        "note": "The review lists the NES game at $39.95."
+      },
+      {
+        "region": "UK",
+        "date": "1990-10",
+        "currency": "GBP",
+        "amount": 29.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "Mean Machines, issue 1 (October 1990), Life Force review, scan p. 32",
+        "url": "https://archive.org/details/Mean_Machines_Issue_01_1990-10_EMAP_Images_GB/page/n32/mode/2up",
+        "note": "Review lists £29.99 and gives the release date as 'out now' in October 1990. Some databases list a 22 November 1989 European release, so the UK street date is uncertain."
+      },
+      {
+        "region": "JP",
+        "date": "1987-09-25",
+        "currency": "JPY",
+        "amount": 4900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 254 (沙羅曼蛇)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥4,900 for 沙羅曼蛇, recorded under Famicom Soft List entry 254. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Ninja Gaiden",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "忍者龍剣伝",
+      "EU": "Shadow Warriors"
+    },
+    "publisher": "Tecmo",
+    "developer": "Tecmo",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "Tecmo's cinematic ninja platformer is a defining NES cult hit; in Britain it was renamed Shadow Warriors, which makes its UK release a collector's footnote.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1989-03",
+        "currency": "USD",
+        "amount": 39.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, November 1989, review of Ninja Gaiden, scan p. 53",
+        "url": "https://archive.org/details/video-games-computer-entertainment-november-1989/page/n53/mode/2up",
+        "note": "The review lists the NES game at $39.99."
+      },
+      {
+        "region": "UK",
+        "date": "1991-09",
+        "currency": "GBP",
+        "amount": 39.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "Mean Machines, issue 15 (December 1991), Ninja Gaiden review, scan p. 107",
+        "url": "https://archive.org/details/Mean_Machines_Issue_15_1991-12_EMAP_Images_GB/page/n107/mode/2up",
+        "note": "The UK release was sold as Shadow Warriors: Ninja Gaiden. The review lists £39.99 and a September release."
+      },
+      {
+        "region": "JP",
+        "date": "1988-12-09",
+        "currency": "JPY",
+        "amount": 5500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 420 (忍者龍剣伝)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,500 for 忍者龍剣伝, recorded under Famicom Soft List entry 420. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Faxanadu",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ファザナドゥ",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Hudson Soft",
+    "genre": "Action role-playing",
+    "whyPicked": "price story",
+    "whyNote": "Nintendo's NES release carried a $54.95 list price, one of the higher standard NES prices of 1989, for a demanding action RPG that has since become a cult favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1989-08",
+        "currency": "USD",
+        "amount": 54.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, April 1990, review of Faxanadu, scan p. 31",
+        "url": "https://archive.org/details/video-games-computer-entertainment-april-1990/page/n31/mode/2up",
+        "note": "The review lists the NES game at $54.95."
+      },
+      {
+        "region": "UK",
+        "date": "1990-12",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Released in Europe in December 1990; a UK-specific launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1987-11-16",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 272 (ファザナドゥ)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for ファザナドゥ, recorded under Famicom Soft List entry 272. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Shadowgate",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "シャドウゲイト",
+      "EU": null
+    },
+    "publisher": "Kemco-Seika",
+    "developer": "ICOM Simulations / Kemco",
+    "genre": "Point-and-click adventure",
+    "whyPicked": "cult classic",
+    "whyNote": "A point-and-click adventure that brought MacVenture-style puzzle deaths to the NES and remains a cult favourite among adventure-game collectors.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1989-12",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, March 1990, review of Shadowgate, scan p. 27",
+        "url": "https://archive.org/details/video-games-computer-entertainment-march-1990/page/n27/mode/2up",
+        "note": "The review lists the NES game at $49.95."
+      },
+      {
+        "region": "UK",
+        "date": "1991-05-30",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL release dated 30 May 1991; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1989-03-31",
+        "currency": "JPY",
+        "amount": 6200,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 477 (シャドウゲイト)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥6,200 for シャドウゲイト, recorded under Famicom Soft List entry 477. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Crystalis",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ゴッド・スレイヤー はるか天空のソナタ",
+      "EU": null
+    },
+    "publisher": "SNK",
+    "developer": "SNK",
+    "genre": "Action role-playing",
+    "whyPicked": "price story",
+    "whyNote": "SNK's post-apocalyptic action RPG had a $59.95 list price and a battery-backed cartridge, making it unusually expensive for an NES game; fans still call it one of the system's best Zelda alternatives.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-07",
+        "currency": "USD",
+        "amount": 59.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, September 1990, review of Crystalis, scan p. 63",
+        "url": "https://archive.org/details/video-games-computer-entertainment-september-1990/page/n63/mode/2up",
+        "note": "The review lists the NES game at $59.95."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No official UK/PAL NES release."
+      },
+      {
+        "region": "JP",
+        "date": "1990-04-13",
+        "currency": "JPY",
+        "amount": 7600,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 628 (ゴッド・スレイヤー はるか天空のソナタ)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥7,600 for ゴッド・スレイヤー はるか天空のソナタ, recorded under Famicom Soft List entry 628. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Ninja Gaiden II: The Dark Sword of Chaos",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "忍者龍剣伝II 暗黒の邪神剣",
+      "EU": "Shadow Warriors II: The Dark Sword of Chaos"
+    },
+    "publisher": "Tecmo",
+    "developer": "Tecmo",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "Tecmo's sequel added a shadow-doubling mechanic and more elaborate set pieces, and it remains a staple of NES action-platformer collections.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-05",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, June 1990, review of Ninja Gaiden II, scan p. 45",
+        "url": "https://archive.org/details/video-games-computer-entertainment-june-1990/page/n45/mode/2up",
+        "note": "The review lists the NES game at $49.95."
+      },
+      {
+        "region": "UK",
+        "date": "1994-10-27",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release as Shadow Warriors II: The Dark Sword of Chaos dated 27 October 1994; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1990-04-06",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 624 (忍者龍剣伝II 暗黒の邪神剣)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for 忍者龍剣伝II 暗黒の邪神剣, recorded under Famicom Soft List entry 624. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Castlevania III: Dracula's Curse",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "悪魔城伝説",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Action platformer",
+    "whyPicked": "notable hardware or history",
+    "whyNote": "The Japanese Famicom release used Konami's VRC6 chip for extra sound channels, while the NES version was reworked to use Nintendo's MMC5; the difference is a long-running topic among collectors.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-09-19",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, November 1990, review of Castlevania III: Dracula's Curse, scan p. 93",
+        "url": "https://archive.org/details/video-games-computer-entertainment-november-1990/page/n93/mode/2up",
+        "note": "The review lists the NES game at $49.95."
+      },
+      {
+        "region": "UK",
+        "date": "1992-05",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release in May 1992; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1989-12-22",
+        "currency": "JPY",
+        "amount": 6500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 585 (悪魔城伝説)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥6,500 for 悪魔城伝説, recorded under Famicom Soft List entry 585. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "River City Ransom",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ダウンタウン熱血物語",
+      "EU": "Street Gangs"
+    },
+    "publisher": "American Technos",
+    "developer": "Technōs Japan",
+    "genre": "Beat 'em up",
+    "whyPicked": "cult classic",
+    "whyNote": "Technos's open-city brawler mixes fighting with shops, stats and two-player chaos, and its European release as Street Gangs makes the NES version a cult import.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-01",
+        "currency": "USD",
+        "amount": 49.99,
+        "status": "verified",
+        "sourceType": "mail-order price list",
+        "source": "VideoGames & Computer Entertainment, April 1990, Ultimate Game Club advertisement, scan p. 124",
+        "url": "https://archive.org/details/video-games-computer-entertainment-april-1990/page/n124/mode/2up",
+        "note": "The advertisement lists River City Ransom at $49.99 in its new-game list. This is a mail-order price, not necessarily the manufacturer's MSRP."
+      },
+      {
+        "region": "UK",
+        "date": "1991",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL release as Street Gangs by Infogrames in 1991; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1989-04-25",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 485 (ダウンタウン熱血物語)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for ダウンタウン熱血物語, recorded under Famicom Soft List entry 485. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Little Nemo: The Dream Master",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "NEMO パジャマヒーロー",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "Capcom's colourful platformer turns animal helpers into the core mechanic and remains a cult favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-09",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1991-12-12",
+        "currency": "GBP",
+        "amount": 34.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "Mean Machines, issue 22 (July 1992), Little Nemo: The Dream Master review, scan p. 109",
+        "url": "https://archive.org/details/mean-machines-22/page/n109/mode/2up",
+        "note": "The UK/PAL release date is 12 December 1991. The Mean Machines review, published seven months later, lists £34.99 and gives the game as 'out now'."
+      },
+      {
+        "region": "JP",
+        "date": "1990-12-07",
+        "currency": "JPY",
+        "amount": 6200,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 719 (NEMO パジャマヒーロー)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥6,200 for NEMO パジャマヒーロー, recorded under Famicom Soft List entry 719. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "StarTropics",
+    "platform": "nes",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Nintendo R&D3",
+    "genre": "Action-adventure",
+    "whyPicked": "notable hardware or history",
+    "whyNote": "A Nintendo-developed adventure never released in Japan, famous for the real letter in the box whose hidden code was needed in-game; it is a favourite among NES historians.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-12-26",
+        "currency": "USD",
+        "amount": 49.99,
+        "status": "verified",
+        "sourceType": "mail-order price list (pre-release)",
+        "source": "VideoGames & Computer Entertainment, May 1990, Ultimate Game Club advertisement, scan p. 124",
+        "url": "https://archive.org/details/video-games-computer-entertainment-may-1990/page/n124/mode/2up",
+        "note": "Lists Star Tropics at $49.99 as a new/pre-order title. This was published seven months before the game's December 1990 release, so it is an advertised price rather than a confirmed launch MSRP."
+      },
+      {
+        "region": "UK",
+        "date": "1992-08-20",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "UK/European PAL release dated 20 August 1992; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Not released in Japan; the game was designed for North America and Europe."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Battletoads",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "バトルトード",
+      "EU": null
+    },
+    "publisher": "Tradewest",
+    "developer": "Rare",
+    "genre": "Action platformer",
+    "whyPicked": "cult classic",
+    "whyNote": "Rare's genre-hopping brawler is notorious for the Turbo Tunnel and is still one of the most discussed NES action games.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-06",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, May 1991, review of Battletoads, scan p. 41",
+        "url": "https://archive.org/details/video-games-computer-entertainment-may-1991/page/n41/mode/2up",
+        "note": "The review lists the NES game at $49.95."
+      },
+      {
+        "region": "UK",
+        "date": "1992-05",
+        "currency": "GBP",
+        "amount": 39.99,
+        "status": "documented",
+        "sourceType": "retro game history website (secondary)",
+        "source": "Code Like It's 198x, Battletoads, citing Mean Machines, issue 19 (April 1992), pp. 57–58",
+        "url": "https://code198x.com/vault/games/battletoads/",
+        "note": "States that Mean Machines listed the game at £39.99 for a May 1992 British release. The magazine issue is the underlying source."
+      },
+      {
+        "region": "JP",
+        "date": "1991-12-20",
+        "currency": "JPY",
+        "amount": 6500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 888 (バトルトード)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥6,500 for バトルトード, recorded under Famicom Soft List entry 888. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Shadow of the Ninja",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "闇の仕事人 KAGE",
+      "EU": null
+    },
+    "publisher": "Natsume",
+    "developer": "Natsume",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "Natsume's two-player ninja action game was a late NES release and is now a sought-after cartridge, especially in North America.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1990-12",
+        "currency": "USD",
+        "amount": 44.99,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, December 1990, review of Shadow of the Ninja, scan p. 91",
+        "url": "https://archive.org/details/VGCE23Dec1990/page/n91/mode/2up",
+        "note": "The review lists the NES game at $44.99."
+      },
+      {
+        "region": "UK",
+        "date": "1991-07-25",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release dated 25 July 1991; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1990-08-10",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 670 (闇の仕事人 KAGE)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for 闇の仕事人 KAGE, recorded under Famicom Soft List entry 670. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Princess Tomato in the Salad Kingdom",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "サラダの国のトマト姫",
+      "EU": null
+    },
+    "publisher": "Hudson Soft",
+    "developer": "Hudson Soft",
+    "genre": "Adventure",
+    "whyPicked": "cult classic",
+    "whyNote": "A surreal vegetable-kingdom adventure from Hudson, now a cult curiosity and a fairly uncommon NES release.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-02",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, February 1991, review of Princess Tomato in the Salad Kingdom, scan p. 49",
+        "url": "https://archive.org/details/video-games-computer-entertainment-february-1991/page/n49/mode/2up",
+        "note": "The review lists the NES game at $49.95."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No official UK release."
+      },
+      {
+        "region": "JP",
+        "date": "1988-05-27",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 345 (サラダの国のトマト姫)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for サラダの国のトマト姫, recorded under Famicom Soft List entry 345. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Mega Man 4",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ロックマン4 新たなる野望!!",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "The fourth Mega Man launched at $54.95, a full $20 above the original game, and its 1992 release makes it a later-system collector target.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-01",
+        "currency": "USD",
+        "amount": 54.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, March 1992, review of Mega Man 4, scan p. 43",
+        "url": "https://archive.org/details/video-games-computer-entertainment-march-1992/page/n43/mode/2up",
+        "note": "The review lists the NES game at $54.95."
+      },
+      {
+        "region": "UK",
+        "date": "1993-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release in August 1993; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1991-12-06",
+        "currency": "JPY",
+        "amount": 7800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 871 (ロックマン4 新たなる野望!!)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥7,800 for ロックマン4 新たなる野望!!, recorded under Famicom Soft List entry 871. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Felix the Cat",
+    "platform": "nes",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Hudson Soft",
+    "developer": "Shimada Kikaku",
+    "genre": "Platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "Hudson's late NES platformer is a licensed cartoon game that has become a collector favourite because of its late 1992 release.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-10",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, November 1992, review of Felix the Cat, scan p. 43",
+        "url": "https://archive.org/details/video-games-computer-entertainment-november-1992/page/n43/mode/2up",
+        "note": "The review lists the NES game at $49.95."
+      },
+      {
+        "region": "UK",
+        "date": "1992",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "UK release in 1992 (reviewed in Nintendo Magazine System issue 3, December 1992); a launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Not released in Japan."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Uncharted Waters",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "大航海時代",
+      "EU": null
+    },
+    "publisher": "Koei",
+    "developer": "Koei",
+    "genre": "Strategy role-playing",
+    "whyPicked": "price story",
+    "whyNote": "Koei's seafaring strategy/RPG carried a $74.95 NES list price, among the highest US launch prices on the system.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1991-11",
+        "currency": "USD",
+        "amount": 74.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, December 1991, review of Uncharted Waters, scan p. 161",
+        "url": "https://archive.org/details/video-games-computer-entertainment-december-1991/page/n161/mode/2up",
+        "note": "The review lists the NES game at $74.95."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No official UK release."
+      },
+      {
+        "region": "JP",
+        "date": "1991-03-15",
+        "currency": "JPY",
+        "amount": 11800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 773 (大航海時代)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥11,800 for 大航海時代, recorded under Famicom Soft List entry 773. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Advanced Dungeons & Dragons: Pool of Radiance",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "AD&D プール・オブ・レイディアンス",
+      "EU": null
+    },
+    "publisher": "FCI",
+    "developer": "Strategic Simulations / Marionette",
+    "genre": "Role-playing",
+    "whyPicked": "price story",
+    "whyNote": "FCI's NES port of SSI's Dungeons & Dragons RPG shipped at $69.95, a high price point for a cartridge RPG.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-04",
+        "currency": "USD",
+        "amount": 69.95,
+        "status": "verified",
+        "sourceType": "contemporary magazine review",
+        "source": "VideoGames & Computer Entertainment, December 1991, review of Pool of Radiance, scan p. 49",
+        "url": "https://archive.org/details/video-games-computer-entertainment-december-1991/page/n49/mode/2up",
+        "note": "The review lists the NES game at $69.95."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No official UK release."
+      },
+      {
+        "region": "JP",
+        "date": "1991-06-28",
+        "currency": "JPY",
+        "amount": 9800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 813 (AD&D プール・オブ・レイディアンス)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥9,800 for AD&D プール・オブ・レイディアンス, recorded under Famicom Soft List entry 813. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Little Samson",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "聖鈴伝説リックル",
+      "EU": null
+    },
+    "publisher": "Taito",
+    "developer": "Takeru",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "A late, low-profile Taito release with a tiny print run; it is now one of the most expensive licensed NES games.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1993-03-13",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release dated 13 March 1993; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1992-06-26",
+        "currency": "JPY",
+        "amount": 6800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 940 (聖鈴伝説リックル)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥6,800 for 聖鈴伝説リックル, recorded under Famicom Soft List entry 940. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "DuckTales 2",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ダックテイルズ2",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Make Software",
+    "genre": "Platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "Capcom's late 1993 sequel had a small production run and now ranks among the rarest licensed NES platformers.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1993-06",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1993-11-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "UK release dated 8 November 1993; a launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1993-04-23",
+        "currency": "JPY",
+        "amount": 5800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 1018 (ダックテイルズ2)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,800 for ダックテイルズ2, recorded under Famicom Soft List entry 1018. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Panic Restaurant",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "わんぱくコックンのグルメワールド",
+      "EU": null
+    },
+    "publisher": "Taito",
+    "developer": "EIM",
+    "genre": "Platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "Taito's late, quirky platformer was released in small numbers and is now a collector's target.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1992-10",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": "1994-05-26",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "European PAL release dated 26 May 1994; a UK launch price was not located."
+      },
+      {
+        "region": "JP",
+        "date": "1992-04-24",
+        "currency": "JPY",
+        "amount": 5900,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 930 (わんぱくコックンのグルメワールド)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,900 for わんぱくコックンのグルメワールド, recorded under Famicom Soft List entry 930. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Dragon Warrior",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ドラゴンクエスト",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Chunsoft",
+    "genre": "Role-playing",
+    "whyPicked": "price story",
+    "whyNote": "Nintendo's 1989 launch is inseparable from its price story: after weak initial sales, the game was given away free with a Nintendo Power subscription, one of the most famous promotions in NES history.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1989-08",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A reliable standalone US launch MSRP was not located. Nintendo's 1989 subscription promotion is the game's best-known price story."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No official UK release."
+      },
+      {
+        "region": "JP",
+        "date": "1986-05-27",
+        "currency": "JPY",
+        "amount": 5500,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 121 (ドラゴンクエスト)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥5,500 for ドラゴンクエスト, recorded under Famicom Soft List entry 121. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  },
+  {
+    "title": "Mega Man 6",
+    "platform": "nes",
+    "altTitles": {
+      "JP": "ロックマン6 史上最大の戦い!!",
+      "EU": null
+    },
+    "publisher": "Nintendo",
+    "developer": "Capcom",
+    "genre": "Action platformer",
+    "whyPicked": "collector favourite",
+    "whyNote": "The last NES Mega Man was published by Nintendo in North America in 1994, long after the system's peak, and its late release makes it a collector favourite.",
+    "releases": [
+      {
+        "region": "US",
+        "date": "1994-03",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "A contemporary US launch price was not located."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL NES release; the game was published only in Japan and North America."
+      },
+      {
+        "region": "JP",
+        "date": "1993-11-05",
+        "currency": "JPY",
+        "amount": 7800,
+        "status": "documented",
+        "sourceType": "retro game database",
+        "source": "Famicom Soft List, entry 1037 (ロックマン6 史上最大の戦い!!)",
+        "url": "https://github.com/webcyou-org/famicom-soft-list/blob/master/data/soft_list.csv",
+        "note": "Japanese list price ¥7,800 for ロックマン6 史上最大の戦い!!, recorded under Famicom Soft List entry 1037. The catalogue quotes prices before consumption tax (tax-exclusive)."
+      }
+    ],
+    "reportedSales": null,
+    "salesSource": null
+  }
+]

@@ -6,6 +6,7 @@ Edit the JSON here, never the HTML in `dist/`.
 | File | What it holds |
 | --- | --- |
 | `catalogue.json` | One record per game per platform (430). Stable `id` (also the page URL: `/games/<id>/`), `aliases`, `legacyIds` (old `nes-001` style ids and homepage numbers, so old links still open), artwork path and a `releases` list. |
+| `sources/hand-picked/*.json` | Raw research files for the hand-picked layer (cult classics, collector favourites, price stories), kept exactly as received. `node scripts/import-hand-picked.js <file> <art dir> <date>` adds them to `catalogue.json` with `layer: "hand-picked"`, `pick` (reason, note, file) and per-release `source`/`sourceType`; it stops on any title that already exists. `tests/run.js` checks every imported field still matches the file. |
 | `featured.json` | The homepage favourites, as catalogue ids. |
 | `franchises.json` | Franchise entries. `ref` links an entry to a catalogue game. |
 | `hardware.json` | Console hardware launch prices. |
