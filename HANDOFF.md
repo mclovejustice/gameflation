@@ -101,3 +101,12 @@ Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for 
 - GBC-only titles stay on platform `gb`, as the existing Game Boy list already mixes GB and GBC. No new platform.
 - Known caveats kept in the evidence notes, not changed: several US prices come from GamePro's Dec 1990 / Fall 1991 catalogues after launch; UK prices are shop or import adverts, not RRPs; Japanese prices are before consumption tax.
 - Counts: 485 games, 80 Game Boy.
+
+## PS2 best-sellers (19 Dec 2026)
+
+- New platform `ps2` (console `c-26`, already in hardware.json): 100 best-selling PS2 games ranked by PS2-only lifetime sales (Wikipedia's list, accessed 19 Dec 2026). Raw research kept verbatim at `data/sources/best-sellers/ps2-2026-12-19.json`.
+- Imported as best-sellers, not as a hand-picked layer: `node scripts/import-hand-picked.js data/sources/best-sellers/ps2-2026-12-19.json "/art/ps2/" "2026-12-19" best-sellers`.
+- Prices: JP 88 documented (tax-inclusive list prices from Japanese Wikipedia PS2 lists). US/UK: top five from the original research, then a second pass (`data/sources/price-research/ps2-us-uk-2026-12-19.json`, applied with `scripts/apply-price-research.js`, which only fills `unknown` releases) found 49 more US and 7 UK prices from launch-period news and press releases. Bundle-only prices (Guitar Hero II/III, SOCOM headset pack), an NPD average (God of War) and an all-format EA Store price (Madden 2003) were rejected and left unknown. Now US 54/99 priced, UK 12/97. No platform-typical estimate was filled in. The rest, especially UK, need archived retailer pages (web.archive.org is not reachable from Claude's sessions).
+- Box art: 97 of 100 from libretro-thumbnails (PS2 set, some via its symlinks). The three World Soccer Winning Eleven International games have no US cover there and show a title card.
+- Homepage "By console" now has a PS2 tab; the console price-ratio chart knows PS2.
+- Counts: 585 games, 100 PS2.

@@ -1,0 +1,4902 @@
+[
+  {
+    "rank": 1,
+    "title": "Grand Theft Auto: San Andreas",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Rockstar Games",
+    "developer": "Rockstar North",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-10-26",
+        "currency": "USD",
+        "amount": 49.99,
+        "status": "documented",
+        "sourceType": "contemporary games news article",
+        "source": "GameSpot, \"Grand Theft Auto: San Andreas hits the road\"",
+        "url": "https://www.gamespot.com/articles/grand-theft-auto-san-andreas-hits-the-road/1100-6111284/",
+        "note": "Retail price $49.99 at launch."
+      },
+      {
+        "region": "UK",
+        "date": "2004-10-29",
+        "currency": "GBP",
+        "amount": 39.99,
+        "status": "documented",
+        "sourceType": "contemporary games news article",
+        "source": "Eurogamer, \"GTA: San Andreas eclipses UK movie box office record\"",
+        "url": "https://www.eurogamer.net/news-031104-gtaboxoffice",
+        "note": "Recommended UK retail price £39.99."
+      },
+      {
+        "region": "JP",
+        "date": "2007-01-25",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2007), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314106",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 17.33,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 2,
+    "title": "Gran Turismo 3: A-Spec",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "グランツーリスモ3 A-spec",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Polyphony Digital",
+    "genre": "Sim racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-07-10",
+        "currency": "USD",
+        "amount": 49.99,
+        "status": "documented",
+        "sourceType": "official publisher press release",
+        "source": "Sony Computer Entertainment America press release, 10 July 2001",
+        "url": "https://sony.mediaroom.com/2001-07-10-Highly-Anticipated-PlayStation-2-Racing-Game-Gran-Turismo-3-A-spec-Races-Onto-Store-Shelves-Today",
+        "note": "US MSRP $49.99."
+      },
+      {
+        "region": "UK",
+        "date": "2001-07-20",
+        "currency": "GBP",
+        "amount": 34.99,
+        "status": "documented",
+        "sourceType": "contemporary news article",
+        "source": "BBC Sport, \"Let's play...Gran Turismo\", 24 July 2001",
+        "url": "http://news.bbc.co.uk/sport2/hi/funny_old_game/1453305.stm",
+        "note": "UK price £34.99 quoted by BBC (Sony); not explicitly labelled RRP or shop price."
+      },
+      {
+        "region": "JP",
+        "date": "2001-04-28",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 14.89,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games Sales include copies sold in the PS2 GT3 Racing Pack console bundle."
+  },
+  {
+    "rank": 3,
+    "title": "Grand Theft Auto: Vice City",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Rockstar Games",
+    "developer": "Rockstar North",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-10-29",
+        "currency": "USD",
+        "amount": 49.99,
+        "status": "documented",
+        "sourceType": "contemporary newspaper article",
+        "source": "The Honolulu Advertiser, \"Adult action video game offers musical bonus\", 12 November 2002",
+        "url": "http://honoluluadvertiser.com/article/2002/Nov/12/tc/tc03a.html",
+        "note": "US price $49.99."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-08",
+        "currency": "GBP",
+        "amount": 39.99,
+        "status": "documented",
+        "sourceType": "contemporary newspaper article",
+        "source": "Coventry Evening Telegraph, 23 November 2002 (via TheFreeLibrary)",
+        "url": "https://www.thefreelibrary.com/_/print/PrintArticle.aspx?id=94581996",
+        "note": "UK price £39.99 quoted in a contemporary review; not explicitly labelled RRP."
+      },
+      {
+        "region": "JP",
+        "date": "2004-05-20",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 14.2,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 4,
+    "title": "Gran Turismo 4",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "グランツーリスモ4",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Polyphony Digital",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-02-22",
+        "currency": "USD",
+        "amount": 49.99,
+        "status": "documented",
+        "sourceType": "official publisher press release",
+        "source": "Sony Computer Entertainment America press release, February 2005",
+        "url": "https://www.sony.com/content/sony/en/en_us/SCA/company-news/press-releases/sony-computer-entertainment-america-inc/2005/gran-turismo4-for-playstation2-will-launch-february-22-2005-in-north-america.html",
+        "note": "US MSRP $49.99."
+      },
+      {
+        "region": "UK",
+        "date": "2005-03-09",
+        "currency": "GBP",
+        "amount": 39.99,
+        "status": "documented",
+        "sourceType": "contemporary newspaper article",
+        "source": "The Guardian, \"Circuit breaker\", 8 May 2005",
+        "url": "https://www.theguardian.com/technology/2005/may/08/games.martinloveonmotoring",
+        "note": "UK price £39.99 quoted by The Guardian; not explicitly labelled RRP."
+      },
+      {
+        "region": "JP",
+        "date": "2004-12-28",
+        "currency": "JPY",
+        "amount": 7665,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,665, tax-inclusive."
+      }
+    ],
+    "reportedSales": 11.76,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 5,
+    "title": "Grand Theft Auto III",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Rockstar Games",
+    "developer": "DMA Design",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-10-23",
+        "currency": "USD",
+        "amount": 49.95,
+        "status": "documented",
+        "sourceType": "contemporary games news article",
+        "source": "IGN, \"Grand Theft Auto III Release Date Confirmed\", 18 October 2001",
+        "url": "https://www.ign.com/articles/2001/10/18/grand-theft-auto-iii-release-date-confirmed",
+        "note": "US MSRP $49.95."
+      },
+      {
+        "region": "UK",
+        "date": "2001-10-26",
+        "currency": "GBP",
+        "amount": 39.99,
+        "status": "documented",
+        "sourceType": "contemporary newspaper article",
+        "source": "The Independent, \"Games: Max Payne; Egypt II; Spiderman 2; Grand Theft Auto 3\"",
+        "url": "https://www.independent.co.uk/news/business/analysis-and-features/games-max-payne-egypt-ii-spiderman-2-grand-theft-auto-3-9140130.html",
+        "note": "UK price £39.99 quoted in a contemporary review; not explicitly labelled RRP."
+      },
+      {
+        "region": "JP",
+        "date": "2003-09-25",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 11.6,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 6,
+    "title": "Tekken 5",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "鉄拳5",
+      "EU": null
+    },
+    "publisher": "Namco",
+    "developer": "Namco",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-02-25",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-06-24",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-03-31",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 9.43,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 7,
+    "title": "Final Fantasy X",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ファイナルファンタジーX",
+      "EU": null
+    },
+    "publisher": "Square",
+    "developer": "Square Product Development Division 1",
+    "genre": "Role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-12-18",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-05-24",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-07-19",
+        "currency": "JPY",
+        "amount": 9240,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥9,240, tax-inclusive."
+      }
+    ],
+    "reportedSales": 8.6,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 8,
+    "title": "Metal Gear Solid 2: Sons of Liberty",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "METAL GEAR SOLID2 SONS OF LIBERTY",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Japan",
+    "genre": "Action-adventure, stealth",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-11-13",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-03-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-11-29",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 7.03,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 9,
+    "title": "Final Fantasy XII",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ファイナルファンタジーXII",
+      "EU": null
+    },
+    "publisher": "Square Enix",
+    "developer": "Square Enix",
+    "genre": "Role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-10-31",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2007-02-23",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2006-03-16",
+        "currency": "JPY",
+        "amount": 8990,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2006), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314105",
+        "note": "List price ¥8,990, tax-inclusive."
+      }
+    ],
+    "reportedSales": 6.4,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 10,
+    "title": "Kingdom Hearts",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "キングダム ハーツ",
+      "EU": null
+    },
+    "publisher": "Square",
+    "developer": "Square",
+    "genre": "Action role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-09-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-15",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-03-28",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 6.3,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 11,
+    "title": "Final Fantasy X-2",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ファイナルファンタジーX-2",
+      "EU": null
+    },
+    "publisher": "Square",
+    "developer": "Square Product Development Division 1",
+    "genre": "Role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-18",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-02-20",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-03-13",
+        "currency": "JPY",
+        "amount": 8190,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥8,190, tax-inclusive."
+      }
+    ],
+    "reportedSales": 5.5,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 12,
+    "title": "Kingdom Hearts II",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "キングダム ハーツII",
+      "EU": null
+    },
+    "publisher": "Square Enix",
+    "developer": "Square Enix Product Development Division 1",
+    "genre": "Action role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-03-28",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-09-29",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-12-22",
+        "currency": "JPY",
+        "amount": 7770,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,770, tax-inclusive."
+      }
+    ],
+    "reportedSales": 5.2,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 13,
+    "title": "Dragon Quest VIII: Journey of the Cursed King",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ドラゴンクエストVIII 空と海と大地と呪われし姫君",
+      "EU": "Dragon Quest: The Journey of the Cursed King"
+    },
+    "publisher": "Square Enix",
+    "developer": "Level-5",
+    "genre": "Role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-11-15",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-04-13",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-11-27",
+        "currency": "JPY",
+        "amount": 9240,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥9,240, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.84,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 14,
+    "title": "God of War",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ゴッド・オブ・ウォー",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Santa Monica Studio",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-03-22",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-07-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-11-17",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.62,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 15,
+    "title": "Madden NFL 2005",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マッデンNFL スーパーボウル 2005",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-08-10",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-09-17",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-11-18",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.35,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 16,
+    "title": "Tekken 4",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "鉄拳4",
+      "EU": null
+    },
+    "publisher": "Namco",
+    "developer": "Namco",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-09-23",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-09-13",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-03-28",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.35,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 17,
+    "title": "Tekken Tag Tournament",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "鉄拳TAG TOURNAMENT",
+      "EU": null
+    },
+    "publisher": "Namco",
+    "developer": "Namco",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2000-10-26",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2000-11-24",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2000-03-30",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.35,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 18,
+    "title": "God of War II",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ゴッド・オブ・ウォーII 終焉への序曲",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Santa Monica Studio",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2007-03-13",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2007-04-27",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2007-10-25",
+        "currency": "JPY",
+        "amount": 7340,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2007), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314106",
+        "note": "List price ¥7,340, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.24,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 19,
+    "title": "Metal Gear Solid 3: Snake Eater",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "メタルギアソリッド3",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Japan",
+    "genre": "Action-adventure, stealth",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-03-04",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-12-16",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,329, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.23,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 20,
+    "title": "Jak and Daxter: The Precursor Legacy",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ジャック×ダクスター 旧世界の遺産",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Naughty Dog",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-12-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-12",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-12-20",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 4.2,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 21,
+    "title": "EyeToy: Play",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "EyeToy:Play",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "London Studio",
+    "genre": "Party",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-07-04",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-02-11",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,329, tax-inclusive. Japanese release appears to include the EyeToy camera."
+      }
+    ],
+    "reportedSales": 4.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 22,
+    "title": "Madden NFL 2004",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "Madden NFL Super Bowl 2004",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-08-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-09-12",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-12-31",
+        "currency": "JPY",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Japanese release date reported; launch price not located."
+      }
+    ],
+    "reportedSales": 3.95,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 23,
+    "title": "Madden NFL 06",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マッデンNFL 06",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-08-09",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-09-16",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-12-01",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.77,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 24,
+    "title": "Ratchet & Clank",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ラチェット&クランク",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Insomniac Games",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-11-06",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-12-03",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.71,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 25,
+    "title": "Need for Speed: Underground",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ニード・フォー・スピード アンダーグラウンド",
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "EA Black Box",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-11-21",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-12-25",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.69,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 26,
+    "title": "Star Wars: Battlefront",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "スター・ウォーズ バトルフロント",
+      "EU": null
+    },
+    "publisher": "LucasArts",
+    "developer": "Pandemic Studios",
+    "genre": "First-person shooter, third-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-09-21",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-09-24",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-10-07",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.61,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 27,
+    "title": "Star Wars: Battlefront II",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "スター・ウォーズ バトルフロントII",
+      "EU": null
+    },
+    "publisher": "LucasArts",
+    "developer": "Pandemic Studios",
+    "genre": "Action, third-person shooter, first-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-11-01",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-10-28",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2006-01-26",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2006), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314105",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.59,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 28,
+    "title": "Medal of Honor: Frontline",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "メダル・オブ・オナー 史上最大の作戦",
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "EA Los Angeles",
+    "genre": "First-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-05-29",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-06-07",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-10-24",
+        "currency": "JPY",
+        "amount": 5712,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥5,712, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.55,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 29,
+    "title": "Lego Star Wars: The Video Game",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "レゴ スター・ウォーズ",
+      "EU": null
+    },
+    "publisher": "Eidos Interactive",
+    "developer": "Traveller's Tales",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-03-29",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-04-22",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-07-07",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.53,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 30,
+    "title": "Guitar Hero II",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "RedOctane",
+    "developer": "Harmonix",
+    "genre": "Music, rhythm",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-11-07",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-11-24",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 3.41,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 31,
+    "title": "World Soccer: Winning Eleven 7 International",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ワールドサッカーウイニングイレブン7",
+      "EU": "Pro Evolution Soccer 3"
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Tokyo",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-02-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-10-17",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-08-07",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,329, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.36,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 32,
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "スター・ウォーズ エピソード3/シスの復讐",
+      "EU": null
+    },
+    "publisher": "LucasArts",
+    "developer": "The Collective",
+    "genre": "Action",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-05-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-05-06",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-07-09",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.32,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 33,
+    "title": "Guitar Hero III: Legends of Rock",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ギターヒーロー3 レジェンド オブ ロック",
+      "EU": null
+    },
+    "publisher": "Activision",
+    "developer": "Neversoft",
+    "genre": "Music, rhythm",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2007-10-28",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2007-11-23",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2008-03-06",
+        "currency": "JPY",
+        "amount": 11667,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2008), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40305516",
+        "note": "List price ¥11,667, tax-inclusive. Japanese release appears to be the guitar-controller bundle."
+      }
+    ],
+    "reportedSales": 3.23,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 34,
+    "title": "Ratchet & Clank: Up Your Arsenal",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ラチェット&クランク3 突撃!ガラクチック★レンジャーズ",
+      "EU": "Ratchet & Clank 3"
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Insomniac Games",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-02",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-11-12",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-11-25",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.22,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 35,
+    "title": "Madden NFL 2003",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マッデンNFLスーパーボウル2003",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon, Budcat Creations",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-08-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-09-27",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-12-19",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.18,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 36,
+    "title": "World Soccer: Winning Eleven 8 International",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ワールドサッカーウイニングイレブン8",
+      "EU": "Pro Evolution Soccer 4"
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Tokyo",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-02-01",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-10-15",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-08-05",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,329, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.13,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 37,
+    "title": "The Getaway",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ゲッタウェイ",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Team Soho",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-01-19",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-12-11",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-11-20",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 3.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 38,
+    "title": "Ratchet & Clank: Going Commando",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ラチェット&クランク2 ガガガ!銀河のコマンドーっす",
+      "EU": "Ratchet & Clank 2: Locked and Loaded"
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Insomniac Games",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-11-21",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-12-11",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.966,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 39,
+    "title": "Sonic Heroes",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ソニック ヒーローズ",
+      "EU": null
+    },
+    "publisher": "Sega",
+    "developer": "Sonic Team",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-01-27",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-02-02",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-12-30",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,329, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.9,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 40,
+    "title": "WWE SmackDown! vs. Raw 2006",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "エキサイティングプロレス7 SMACKDOWN! VS. RAW 2006",
+      "EU": null
+    },
+    "publisher": "THQ",
+    "developer": "Yuke's",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-11-14",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-11-11",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2006-02-02",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2006), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314105",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.9,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 41,
+    "title": "Pro Evolution Soccer 2008",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ワールドサッカー ウイニングイレブン 2008",
+      "EU": null
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2008-03-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2007-10-26",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2007-11-22",
+        "currency": "JPY",
+        "amount": 6930,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2007), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314106",
+        "note": "List price ¥6,930, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.86,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 42,
+    "title": "World Soccer: Winning Eleven 6 International",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ワールドサッカーウイニングイレブン6",
+      "EU": "Pro Evolution Soccer 2"
+    },
+    "publisher": "Konami",
+    "developer": "Konami Computer Entertainment Tokyo",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-03-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-10-25",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-04-25",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.84,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 43,
+    "title": "Spider-Man",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "スパイダーマン",
+      "EU": null
+    },
+    "publisher": "Activision",
+    "developer": "Treyarch",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-04-16",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-06-07",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-02-13",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.81,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 44,
+    "title": "Madden NFL 07",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マッデンNFL 07",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-08-22",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-08-25",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2006-12-07",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2006), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314105",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.8,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 45,
+    "title": "SOCOM U.S. Navy SEALs",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "SOCOM:U.S.NAVY SEALs",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Zipper Interactive",
+    "genre": "Tactical shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-08-27",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-06-13",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-07-24",
+        "currency": "JPY",
+        "amount": 9240,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥9,240, tax-inclusive. Japanese release appears to include the headset."
+      }
+    ],
+    "reportedSales": 2.78,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 46,
+    "title": "Crash Bandicoot: The Wrath of Cortex",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "クラッシュ・バンディクー4 さくれつ!魔神パワー",
+      "EU": null
+    },
+    "publisher": "Universal Interactive Studios",
+    "developer": "Traveller's Tales",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-10-30",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-11-23",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-12-20",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.76,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 47,
+    "title": "Ace Combat 04: Shattered Skies",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ACE COMBAT 04 shattered skies",
+      "EU": "Ace Combat: Distant Thunder"
+    },
+    "publisher": "Namco",
+    "developer": "Namco",
+    "genre": "Combat flight simulator",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-10-23",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-02-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-09-13",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.64,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 48,
+    "title": "Dragon Ball Z: Budokai",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ドラゴンボールZ",
+      "EU": null
+    },
+    "publisher": "Bandai Games",
+    "developer": "Dimps",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-12-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-29",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-02-13",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.61,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 49,
+    "title": "The Simpsons: Hit & Run",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Vivendi Universal Games",
+    "developer": "Radical Entertainment",
+    "genre": "Action-adventure, racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-09-16",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-10-31",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 2.57,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 50,
+    "title": "Need for Speed: Most Wanted",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ニード・フォー・スピード モスト・ウォンテッド",
+      "EU": null
+    },
+    "publisher": "Electronic Arts",
+    "developer": "EA Canada, EA Black Box",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-11-16",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-11-25",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-12-22",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.53,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 51,
+    "title": "Medal of Honor: Rising Sun",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "メダル・オブ・オナー ライジングサン",
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "EA Los Angeles",
+    "genre": "First-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-11-28",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-12-04",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.52,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 52,
+    "title": "The Lord of the Rings: The Two Towers",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ロード・オブ・ザ・リング/二つの塔",
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "Stormfront Studios",
+    "genre": "Action, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-10-22",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-02-13",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.51,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 53,
+    "title": "Driver 3",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "DRIV3R",
+      "EU": null
+    },
+    "publisher": "Atari",
+    "developer": "Reflections Interactive",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-06-21",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-06-22",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-10-28",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.5,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 54,
+    "title": "Dynasty Warriors 4",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "真・三國無双3",
+      "EU": null
+    },
+    "publisher": "Koei",
+    "developer": "Omega Force",
+    "genre": "Hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-03-25",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-06-27",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-02-27",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.5,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 55,
+    "title": "Tony Hawk's Underground",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Activision",
+    "developer": "Neversoft",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-10-27",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-11-21",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 2.42,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 56,
+    "title": "Tony Hawk's Pro Skater 3",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "トニー・ホーク プロスケーター3",
+      "EU": null
+    },
+    "publisher": "Activision O2",
+    "developer": "Neversoft",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-10-30",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-11-30",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-11-21",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.4,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 57,
+    "title": "Devil May Cry 3: Dante's Awakening",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "Devil May Cry 3",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-03-01",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-03-25",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-02-17",
+        "currency": "JPY",
+        "amount": 6980,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥6,980, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.3,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 58,
+    "title": "Madden NFL 2002",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マッデンNFL スーパーボウル2002",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon, Budcat Creations",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-08-20",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-10-12",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-01-31",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.3,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 59,
+    "title": "Resident Evil 4",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "バイオハザード4",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom Production Studio 4",
+    "genre": "Survival horror, third-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-10-25",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-11-04",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-12-01",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.3,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 60,
+    "title": "Dynasty Warriors 3",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "真・三國無双2",
+      "EU": null
+    },
+    "publisher": "Koei",
+    "developer": "Omega Force",
+    "genre": "Hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-11-26",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-03-22",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-09-20",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.29,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 61,
+    "title": "The Simpsons: Road Rage",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Electronic Arts",
+    "developer": "Radical Entertainment",
+    "genre": "Vehicular combat",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-11-19",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-11-30",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 2.24,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 62,
+    "title": "Ratchet: Deadlocked",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ラチェット&クランク4th ギリギリ銀河のギガバトル",
+      "EU": "Ratchet: Gladiator"
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Insomniac Games",
+    "genre": "Platformer",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-10-25",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-11-18",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-11-23",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.17,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 63,
+    "title": "SOCOM II U.S. Navy SEALs",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "SOCOM II: U.S. NAVY SEALs",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Zipper Interactive",
+    "genre": "Tactical shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-03-05",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-08-05",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.17,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 64,
+    "title": "Devil May Cry",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "デビルメイクライ",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom Production Studio 4",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-10-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-12-07",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-08-23",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.16,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 65,
+    "title": "Hot Shots Golf 3",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "みんなのGOLF3",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Clap Hanz",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-03-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release."
+      },
+      {
+        "region": "JP",
+        "date": "2001-07-26",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.16,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 66,
+    "title": "Max Payne",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マックスペイン",
+      "EU": null
+    },
+    "publisher": "Rockstar Games",
+    "developer": "Remedy Entertainment",
+    "genre": "Third-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-12-11",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-01-11",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-05-22",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.12,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 67,
+    "title": "Need for Speed: Underground 2",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ニード・フォー・スピード アンダーグラウンド2",
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "EA Black Box",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-15",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-11-19",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-12-22",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.1,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 68,
+    "title": "Onimusha 2: Samurai's Destiny",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "鬼武者2",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-08-27",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-10-04",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-03-07",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.1,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 69,
+    "title": "Dragon Ball Z: Budokai 2",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ドラゴンボールZ2",
+      "EU": null
+    },
+    "publisher": "Bandai Games",
+    "developer": "Dimps",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-12-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-11-14",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-02-05",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.08,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 70,
+    "title": "True Crime: Streets of LA",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "True Crime:Streets of LA",
+      "EU": null
+    },
+    "publisher": "Activision",
+    "developer": "Luxoflux",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-11-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-11-07",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-10-28",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.08,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 71,
+    "title": "007: Agent Under Fire",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "EA Redwood Shores",
+    "genre": "First-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-11-13",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-11-30",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-02",
+        "currency": "JPY",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Japanese release date reported (SLPM-67505); launch price not located."
+      }
+    ],
+    "reportedSales": 2.07,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 72,
+    "title": "Onimusha: Warlords",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "鬼武者",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-03-14",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-07-06",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-01-25",
+        "currency": "JPY",
+        "amount": 8190,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥8,190, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.02,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 73,
+    "title": "Dragon Ball Z: Budokai Tenkaichi",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ドラゴンボールZ Sparking!",
+      "EU": null
+    },
+    "publisher": "Bandai Games",
+    "developer": "Spike",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2005-10-18",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-10-21",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-10-06",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 74,
+    "title": "ESPN NFL 2K5",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Sega",
+    "developer": "Visual Concepts",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-07-20",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-02-04",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 2.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 75,
+    "title": "Killzone",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "KILLZONE",
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Guerrilla Games",
+    "genre": "First-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-02",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-11-26",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-10-27",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 76,
+    "title": "World Soccer: Winning Eleven 9",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ワールドサッカーウイニングイレブン9",
+      "EU": "Pro Evolution Soccer 5"
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-02-07",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-10-21",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-08-04",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,329, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 77,
+    "title": "WWE SmackDown! vs. Raw",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "エキサイティングプロレス6 SMACKDOWN! VS RAW",
+      "EU": null
+    },
+    "publisher": "THQ",
+    "developer": "Yuke's",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-02",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-11-12",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-02-03",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 2.0,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 78,
+    "title": "ATV Offroad Fury",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Rainbow Studios",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-02-06",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-07-13",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 1.99,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 79,
+    "title": "NBA Live 2005",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "NBAライブ2005",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Canada",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-09-28",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-10-29",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-12-02",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.98,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 80,
+    "title": "Midnight Club: Street Racing",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "MIDNIGHT CLUB 〜STREET RACING〜",
+      "EU": null
+    },
+    "publisher": "Rockstar Games",
+    "developer": "Angel Studios",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2000-10-26",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-02-08",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-03-01",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.97,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 81,
+    "title": "Spider-Man 2",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "スパイダーマン2",
+      "EU": null
+    },
+    "publisher": "Activision",
+    "developer": "Treyarch",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-06-29",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-09-01",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-09-30",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.93,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 82,
+    "title": "Madden NFL 08",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "マッデン NFL 08",
+      "EU": null
+    },
+    "publisher": "EA Sports",
+    "developer": "EA Tiburon",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2007-08-14",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2007-08-24",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2007-09-20",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2007), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314106",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.9,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 83,
+    "title": "Winning Eleven: Pro Evolution Soccer 2007",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ワールドサッカーウイニングイレブン10",
+      "EU": "Pro Evolution Soccer 6"
+    },
+    "publisher": "Konami",
+    "developer": "Konami",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2007-02-06",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-10-27",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2006-04-27",
+        "currency": "JPY",
+        "amount": 7329,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2006), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314105",
+        "note": "List price ¥7,329, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.88,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 84,
+    "title": "Hot Shots Golf Fore!",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "みんなのGOLF4",
+      "EU": "Everybody's Golf"
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Clap Hanz",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-08-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-09-23",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-11-27",
+        "currency": "JPY",
+        "amount": 6090,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥6,090, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.86,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 85,
+    "title": "Dragon Ball Z: Budokai 3",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ドラゴンボールZ3",
+      "EU": null
+    },
+    "publisher": "Bandai Games",
+    "developer": "Dimps",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-16",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-12-03",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-02-10",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.83,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 86,
+    "title": "Dragon Quest V: Hand of the Heavenly Bride",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ドラゴンクエストV 天空の花嫁",
+      "EU": null
+    },
+    "publisher": "Square Enix",
+    "developer": "ArtePiazza, Matrix Software",
+    "genre": "Role-playing",
+    "releases": [
+      {
+        "region": "US",
+        "date": null,
+        "currency": "USD",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No North American release."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release."
+      },
+      {
+        "region": "JP",
+        "date": "2004-03-25",
+        "currency": "JPY",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Japanese release date from the list; price not stated."
+      }
+    ],
+    "reportedSales": 1.811,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 87,
+    "title": "007: Nightfire",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "007 ナイトファイア",
+      "EU": null
+    },
+    "publisher": "EA Games",
+    "developer": "Eurocom",
+    "genre": "First-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-11-19",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-29",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-01-30",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.8,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 88,
+    "title": "Ace Combat 5: The Unsung War",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "エースコンバット5 ジ・アンサング・ウォー",
+      "EU": "Ace Combat: Squadron Leader"
+    },
+    "publisher": "Namco",
+    "developer": "Project Aces",
+    "genre": "Combat flight simulator",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-10-25",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-02-18",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-10-21",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.8,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 89,
+    "title": "Namco Museum",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Namco",
+    "developer": "Namco",
+    "genre": "Compilation",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-12-04",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": null,
+        "currency": "GBP",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No UK/PAL release."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 1.8,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 90,
+    "title": "ATV Offroad Fury 2",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Sony Computer Entertainment",
+    "developer": "Rainbow Studios",
+    "genre": "Racing",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-11-12",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-10-03",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 1.77,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 91,
+    "title": "Sonic Mega Collection Plus",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ソニック メガコレクション プラス",
+      "EU": null
+    },
+    "publisher": "Sega",
+    "developer": "Sonic Team",
+    "genre": "Compilation",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-02",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2005-02-04",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2004-12-09",
+        "currency": "JPY",
+        "amount": 5040,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2004), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314091",
+        "note": "List price ¥5,040, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.74,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 92,
+    "title": "WWE SmackDown! Shut Your Mouth",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "エキサイティングプロレス4",
+      "EU": null
+    },
+    "publisher": "THQ",
+    "developer": "Yuke's",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-11-13",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-11-15",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-02-06",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.74,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 93,
+    "title": "Call of Duty: Finest Hour",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "コール オブ デューティー ファイネストアワー",
+      "EU": null
+    },
+    "publisher": "Activision",
+    "developer": "Spark Unlimited",
+    "genre": "First-person shooter",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2004-11-16",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2004-12-03",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-10-27",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.71,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 94,
+    "title": "NBA Street",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "NBA STREET",
+      "EU": null
+    },
+    "publisher": "EA Sports BIG",
+    "developer": "NuFX, EA Canada",
+    "genre": "Sports",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2001-06-19",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2001-07-05",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2001-08-23",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2000-2001), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314085",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.71,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 95,
+    "title": "Devil May Cry 2",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "デビルメイクライ2",
+      "EU": null
+    },
+    "publisher": "Capcom",
+    "developer": "Capcom",
+    "genre": "Action-adventure, hack and slash",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-01-28",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-03-28",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-01-30",
+        "currency": "JPY",
+        "amount": 7800,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,800, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.7,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 96,
+    "title": "Grand Theft Auto: Liberty City Stories",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Rockstar Games",
+    "developer": "Rockstar Leeds, Rockstar North",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-06-06",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-06-23",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2007-09-06",
+        "currency": "JPY",
+        "amount": 4179,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2007), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314106",
+        "note": "List price ¥4,179, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.7,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 97,
+    "title": "Mortal Kombat: Deadly Alliance",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": null,
+      "EU": null
+    },
+    "publisher": "Midway Games",
+    "developer": "Midway Games",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-11-22",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-02-14",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": null,
+        "currency": "JPY",
+        "amount": null,
+        "status": "not-released",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "No Japanese release."
+      }
+    ],
+    "reportedSales": 1.7,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 98,
+    "title": "Yakuza",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "龍が如く",
+      "EU": null
+    },
+    "publisher": "Sega",
+    "developer": "Sega NE R&D",
+    "genre": "Action-adventure",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2006-09-05",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2006-09-15",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2005-12-08",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2005), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40537026",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.7,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 99,
+    "title": "Virtua Fighter 4",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "バーチャファイター4",
+      "EU": null
+    },
+    "publisher": "Sega",
+    "developer": "SEGA AM2",
+    "genre": "Fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2002-03-17",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2002-05-10",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2002-01-31",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2002), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314087",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.68,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  },
+  {
+    "rank": 100,
+    "title": "Enter the Matrix",
+    "platform": "ps2",
+    "altTitles": {
+      "JP": "ENTER THE MATRIX",
+      "EU": null
+    },
+    "publisher": "Infogrames",
+    "developer": "Shiny Entertainment",
+    "genre": "Action-adventure, fighting",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2003-05-15",
+        "currency": "USD",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "UK",
+        "date": "2003-05-15",
+        "currency": "GBP",
+        "amount": null,
+        "status": "unknown",
+        "sourceType": null,
+        "source": null,
+        "url": null,
+        "note": "Launch price not located."
+      },
+      {
+        "region": "JP",
+        "date": "2003-06-19",
+        "currency": "JPY",
+        "amount": 7140,
+        "status": "documented",
+        "sourceType": "published Japanese price list",
+        "source": "Japanese Wikipedia, PlayStation 2 game list (2003), tax-inclusive price",
+        "url": "https://ja.wikipedia.org/w/index.php?oldid=40314088",
+        "note": "List price ¥7,140, tax-inclusive."
+      }
+    ],
+    "reportedSales": 1.61,
+    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+  }
+]
