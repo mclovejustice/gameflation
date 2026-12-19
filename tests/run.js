@@ -140,6 +140,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
         assert.strictEqual(g.releases.length, s.releases.length, s.title);
         for (const r of s.releases) {
           const m = g.releases.find((x) => x.region === r.region);
+          if (m.priceResearch) { assert.strictEqual(r.status, 'unknown', `${s.title}/${r.region}: price research only fills unknowns`); assert.deepStrictEqual(m.date, r.date); continue; }
           for (const [a, b] of [['date', 'date'], ['currency', 'currency'], ['amount', 'amount'], ['status', 'status'], ['evidence', 'url'], ['sourceType', 'sourceType'], ['source', 'source'], ['note', 'note']]) assert.deepStrictEqual(m[a], r[b], `${s.title}/${r.region}/${b}`);
         }
       }
@@ -150,6 +151,23 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       console.log(`    ${f}: ${bs.length} games, ${rs.length} releases, ${rs.filter((r) => r.amount != null).length} priced, ${c('unknown')} unknown, ${c('not-released')} not released`);
       rs.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
       bs.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h), g.id); assert(!h.includes('Hand-picked for Gameflation'), g.id); });
+    });
+  }
+  // Price-research files: every sourced entry is in the catalogue exactly, every filled release points back to its file
+  const prDir = path.join(__dirname, '..', 'data/sources/price-research');
+  for (const f of fs.existsSync(prDir) ? fs.readdirSync(prDir).filter((x) => x.endsWith('.json')) : []) {
+    const src = JSON.parse(fs.readFileSync(path.join(prDir, f), 'utf8'));
+    t(`price research ${f}: every sourced price applied exactly, nothing else`, () => {
+      const filled = games.flatMap((g) => g.releases.filter((r) => r.priceResearch && r.priceResearch.file === 'data/sources/price-research/' + f).map((r) => ({ g, r })));
+      const sourced = src.filter((e) => ['verified', 'documented'].includes(e.status));
+      assert.strictEqual(filled.length, sourced.length);
+      for (const e of sourced) {
+        const g = games.find((x) => x.title === e.title && x.platform === e.platform); const r = g.releases.find((x) => x.region === e.region);
+        assert(e.amount > 0 && e.url, e.title);
+        for (const [a, b] of [['amount', 'amount'], ['status', 'status'], ['currency', 'currency'], ['evidence', 'url'], ['sourceType', 'sourceType'], ['source', 'source'], ['note', 'note']]) assert.deepStrictEqual(r[a], e[b], `${e.title}/${e.region}/${b}`);
+      }
+      src.filter((e) => !sourced.includes(e)).forEach((e) => assert.strictEqual(e.amount, null, e.title));
+      console.log(`    ${f}: ${src.length} searched, ${sourced.length} prices found`);
     });
   }
   t('genuine 404 page', () => assert(/noindex/.test(fs.readFileSync(path.join(DIST, '404.html'), 'utf8'))));

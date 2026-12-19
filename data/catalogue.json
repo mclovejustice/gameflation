@@ -28557,13 +28557,17 @@
      "currency": "USD",
      "date": "2005-02-25",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/tekken-5-now-bruising-ps2s/1100-6119215/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Tekken 5 now bruising PS2s', 25 Feb 2005 (also WorthPlaying, 'Tekken 5 (PS2) fights its way to retail', 25 Feb 2005: MSRP $49.99)",
+     "note": "Launch-day news says the game retails for $49.99. A $99.99 bundle with a Hori stick existed but is not the game price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -28571,13 +28575,17 @@
      "currency": "GBP",
      "date": "2005-06-24",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/tekken5",
+     "sourceType": "review",
+     "source": "DVD Fever, Tekken 5 (PS2) review by Dominic Robinson, review copyright 2005 (page republished 2018)",
+     "note": "Review's product box lists Price £39.99. Review was written in 2005; it doesn't say whether that is RRP or a shop price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -28625,13 +28633,17 @@
      "currency": "USD",
      "date": "2001-12-18",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 50,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2001/12/18/news/1591",
+     "sourceType": "contemporary games news article",
+     "source": "Worthplaying, Final Fantasy X ship news (reproducing Square EA release), 18 Dec 2001",
+     "note": "Square EA's launch announcement gives a suggested retail price of $50 (stated as a round $50, not $49.99). Same figure in Worthplaying 28 Nov 2001 and AWN 29 Nov 2001.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -28693,13 +28705,17 @@
      "currency": "USD",
      "date": "2001-11-13",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamesfirst.com/articles/2001/metal-gear-solid-2-sons-of-liberty-release-date-announced",
+     "sourceType": "contemporary games news article",
+     "source": "GamesFirst, 'Metal Gear Solid 2: Sons of Liberty release date announced' (Konami announcement, 2001; page dated 20 Nov 2001, dateline 6 Jul 2001)",
+     "note": "Konami announcement says the PS2 game arrives in November at a suggested retail price of $49.99. Pre-launch SRP; page date/dateline mismatch on the site.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -28761,13 +28777,17 @@
      "currency": "USD",
      "date": "2006-10-31",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/final-fantasy-xii-lands-at-retail/1100-6160785/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Final Fantasy XII lands at retail', Oct 31/Nov 2 2006",
+     "note": "Launch news says the standard edition sells for $49.99; Collector's Edition $59.99 (GameStop/EB exclusive). Same prices given in GameSpot's 28 Jun 2006 date announcement.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -28829,13 +28849,17 @@
      "currency": "USD",
      "date": "2002-09-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://classic.rpgfan.com/news/2002/1943.html",
+     "sourceType": "contemporary games news article",
+     "source": "RPGFan news, 'Kingdom Hearts Ships', 17 Sep 2002",
+     "note": "Launch-day news says the game retails at $49.99. A Worthplaying copy of the Aug 2002 date announcement rounds it to a $50 suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -28897,13 +28921,17 @@
      "currency": "USD",
      "date": "2003-11-18",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://classic.rpgfan.com/news/2003/1873.html",
+     "sourceType": "contemporary games news article",
+     "source": "RPGFan news, 'Square Enix USA Sets Official Final Fantasy X-2 Release Date', 2 Sep 2003",
+     "note": "Square Enix USA release-date announcement gives a US retail price of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -28911,13 +28939,17 @@
      "currency": "GBP",
      "date": "2004-02-20",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/kfffx2/",
+     "sourceType": "review",
+     "source": "DVD Fever, Final Fantasy X-2 (PS2) review (archive republished 19 Jan 2018)",
+     "note": "UK review lists 'Price: £39.99' for the PS2 game; does not say whether RRP or a shop price. Page date is a 2018 site migration of an older review.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -28965,13 +28997,17 @@
      "currency": "USD",
      "date": "2006-03-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2006/5/3/news/33005-kingdom-hearts-ii-ps2-one-million-sold-and-counting",
+     "sourceType": "publisher press release",
+     "source": "WorthPlaying, 'Kingdom Hearts II (PS2) - One Million Sold and Counting', 3 May 2006",
+     "note": "Square Enix release reprinted about five weeks after launch says the game is at North American retailers at a suggested retail price of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29034,13 +29070,17 @@
      "currency": "USD",
      "date": "2005-11-15",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/dragon-quest-viii-commences-in-us/1100-6139829/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Dragon Quest VIII commences in US', 15 Nov 2005 (also WorthPlaying launch news same day)",
+     "note": "Launch-day news says the game retails for $49.99; WorthPlaying's launch story gives the same suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29170,13 +29210,17 @@
      "currency": "USD",
      "date": "2004-08-10",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/9787/madden-2005-now-available",
+     "sourceType": "publisher press release",
+     "source": "EA press release 'Madden 2005 Now Available', via Nintendo World Report, 9 Aug 2004",
+     "note": "EA lists MSRP $49.95 for PS2 (same for Xbox and GameCube). GameSpot's ship story of 9 Aug 2004 also says console versions sell for $49.95.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29374,13 +29418,17 @@
      "currency": "USD",
      "date": "2007-03-13",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://sony.mediaroom.com/2007-03-13-Award-Winning-Franchise-Returns-With-God-of-War-II-For-PlayStation-2",
+     "sourceType": "publisher press release",
+     "source": "Sony Computer Entertainment America press release, 'Award-Winning Franchise Returns With God of War II For PlayStation 2', 13 Mar 2007",
+     "note": "Launch press release says the game is available at $49.99 (includes bonus DVD). Worthplaying's 13 Mar 2007 shipping list also says $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29442,13 +29490,17 @@
      "currency": "USD",
      "date": "2004-11-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/mgs3-snake-eater-cooks-up-retail/1100-6113414",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'MGS3: Snake Eater cooks up retail', 17 Nov 2004",
+     "note": "Launch-day news: PS2 exclusive retailing for $49.99. WorthPlaying (17 Nov 2004) also gives an SRP of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29578,13 +29630,17 @@
      "currency": "USD",
      "date": "2003-11-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://sony.mediaroom.com/2003-11-26-Retailers-and-Consumer-Research-Reports-Point-to-Playstation-2-as-Top-Holiday-Contender",
+     "sourceType": "publisher press release",
+     "source": "Sony Computer Entertainment America press release, 'Retailers and Consumer Research Reports Point to PlayStation 2 as Top Holiday Contender', 26 Nov 2003",
+     "note": "SCEA gives $49.99 suggested retail for the EyeToy USB camera, which ships bundled with the EyeToy: Play disc. Sold only as camera+game bundle.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29714,13 +29770,17 @@
      "currency": "USD",
      "date": "2005-08-09",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/8/9/news/26418-madden-nfl-06-all-kicks-off-in-stores-today",
+     "sourceType": "contemporary games news article",
+     "source": "Worthplaying, 'Madden NFL 06 (All) Kicks Off in Stores Today', 9 Aug 2005",
+     "note": "Ship-day release gives MSRP $49.99 for PS2 (also Xbox, GameCube, PSP). Same in EA press release on Nintendo World Report (pr/10713).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29850,13 +29910,17 @@
      "currency": "USD",
      "date": "2003-11-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.mobygames.com/game/11175/need-for-speed-underground/adblurbs/",
+     "sourceType": "publisher press release",
+     "source": "EA press release, 17 Nov 2003 (reproduced on MobyGames ad blurbs page)",
+     "note": "EA's ship announcement says the game retails for $49.95 on console platforms (PS2, Xbox, GameCube); PC $39.95. Figure is as printed ($49.95, not $49.99).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29986,13 +30050,17 @@
      "currency": "USD",
      "date": "2005-11-01",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/pc/action/starwarsbattlefront2/news_6129756.html",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Star Wars: Battlefront II dated', 2005",
+     "note": "Pre-launch news (Nov 1 release) says the PC, Xbox and PS2 versions will retail for $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30054,13 +30122,17 @@
      "currency": "USD",
      "date": "2002-05-29",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2002/5/29/news/4077-medal-of-honor-frontline-ps2-ships-to-stores",
+     "sourceType": "publisher press release",
+     "source": "WorthPlaying, 'Medal of Honor Frontline (PS2) Ships To Stores', 29 May 2002",
+     "note": "EA ship announcement gives the PS2 version a US MSRP of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30122,13 +30194,17 @@
      "currency": "USD",
      "date": "2005-03-29",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/lego-star-wars-pieces-together-gold/1100-6120957/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Lego Star Wars pieces together gold', 23 Mar 2005",
+     "note": "Gone-gold news says the Xbox and PS2 versions retail for $39.99 (GBA and PC $29.99).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30256,13 +30332,17 @@
      "currency": "USD",
      "date": "2004-02-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/2/17/news/15316-winning-eleven-7-ps2-ships-to-stores",
+     "sourceType": "contemporary games news article",
+     "source": "Worthplaying, 'Winning Eleven 7 (PS2) Ships to Stores', 17 Feb 2004",
+     "note": "Konami ship announcement states MSRP $39.99 for the PS2 game.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30598,13 +30678,17 @@
      "currency": "USD",
      "date": "2005-02-01",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/winning-eleven-8-bounces-into-stores/1100-6117745/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Winning Eleven 8 bounces into stores', Tim Surette, 2 Feb 2005",
+     "note": "Ship story for the PS2 and Xbox versions says the game retails for $39.99 (one price, not split by platform).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30803,13 +30887,17 @@
      "currency": "USD",
      "date": "2004-01-27",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://morguefile.wiki/Press_Release:_Sonic_Heroes_Ships_on_PlayStation_2_and_Xbox;_Dubbed_%22Breathtakingly_Gorgeous%22_by_Electronic_Gaming_Monthly",
+     "sourceType": "publisher press release",
+     "source": "Sega of America press release 'Sonic Heroes Ships on PlayStation 2 and Xbox', 27 Jan 2004 (archived on morguefile.wiki)",
+     "note": "Sega's PS2/Xbox ship release gives MSRP $49.95. Text is a wiki copy of the original press release, not Sega's own site.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30939,13 +31027,17 @@
      "currency": "USD",
      "date": "2008-03-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 29.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamefreaks365.com/pro-evolution-soccer-2008-ships-for-ps3-360-psp-and-ds/",
+     "sourceType": "contemporary games news article",
+     "source": "GameFreaks365, 'Pro Evolution Soccer 2008 ships for PS3, 360, PSP and DS', Mar 11 2008",
+     "note": "Konami ship announcement: PS2, PSP, DS and PC versions at a suggested retail price of $29.99; PS3/360 at $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31008,13 +31100,17 @@
      "currency": "USD",
      "date": "2003-03-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/3/11/news/8759-konamis-winning-eleven-6-ps2-ships-to-stores",
+     "sourceType": "contemporary games news article",
+     "source": "Worthplaying, 'Konami's Winning Eleven 6 (PS2) ships to stores', 11 Mar 2003",
+     "note": "Launch-day news says it is available at an MSRP of $39.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31144,13 +31240,17 @@
      "currency": "USD",
      "date": "2006-08-22",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/madden-rumbles-into-stores/1100-6156190/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Madden rumbles into stores', 22 Aug 2006",
+     "note": "Launch-day story lists prices per platform: $49.99 on PS2 and Xbox ($59.99 on 360). EA's release reprinted at nintendoworldreport.com/pr/11941 gives the same PS2 figure.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31417,13 +31517,17 @@
      "currency": "USD",
      "date": "2002-12-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2002/12/4/news/7199-dragon-ball-z-budokai-ps2-ships-to-stores",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'Dragon Ball Z: Budokai (PS2) ships to stores', 4 Dec 2002",
+     "note": "Ship-date announcement states the PS2 game is available now at a suggested retail price of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31482,13 +31586,17 @@
      "currency": "USD",
      "date": "2003-09-16",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/8984/simpsons-hit-n-run-released",
+     "sourceType": "publisher press release",
+     "source": "Vivendi Universal Games press release 'Simpsons Hit & Run Released', Nintendo World Report, Sep 16 2003",
+     "note": "Ship announcement gives a suggested retail price of $49.99 for PS2, Xbox and GameCube.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31496,13 +31604,17 @@
      "currency": "GBP",
      "date": "2003-10-31",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://n-europe.com/news/news-the-simpsons-hit-run-pr",
+     "sourceType": "publisher press release",
+     "source": "Press release reproduced on N-Europe, 'The Simpsons: Hit & Run PR', Oct 14 2003",
+     "note": "UK release text lists the PS2, Xbox and GameCube versions at £39.99 (PC £34.99), out 31 Oct 2003. Publisher price (RRP), not a shop price; page shows the £ sign garbled.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -31550,13 +31662,17 @@
      "currency": "USD",
      "date": "2005-11-16",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/11/15/news/29014-need-for-speed-most-wanted-all-races-into-stores",
+     "sourceType": "contemporary games news article",
+     "source": "Worthplaying, 'Need for Speed Most Wanted (All) races into stores', 15 Nov 2005",
+     "note": "Launch news gives an MSRP of $49.99 for all versions except Xbox 360 ($59.99); PS2 is not named separately, it falls under the $49.99 figure.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31618,13 +31734,17 @@
      "currency": "USD",
      "date": "2003-11-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/11/11/news/13724-medal-of-honor-rising-sun-ngcps2xbox-ships-to-stores",
+     "sourceType": "publisher press release",
+     "source": "EA ship announcement via WorthPlaying, 'Medal of Honor Rising Sun (NGC/PS2/Xbox) ships to stores', 11 Nov 2003",
+     "note": "Ship announcement for GameCube/PS2/Xbox gives a US MSRP of $49.99 (single price for all three).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31686,13 +31806,17 @@
      "currency": "USD",
      "date": "2002-10-22",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2002/10/21/news/6454-the-lord-of-the-rings-the-two-towers-ps2-on-its-way-to-stores/",
+     "sourceType": "publisher press release",
+     "source": "WorthPlaying, 'The Lord of the Rings: The Two Towers (PS2) On Its Way To Stores', 21 Oct 2002",
+     "note": "EA ship announcement says the PS2 version carries an MSRP of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31754,13 +31878,17 @@
      "currency": "USD",
      "date": "2004-06-21",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/6/21/news/17618-driv3r-ps2xbox-ships-to-stores",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'DRIV3R (PS2/Xbox) ships to stores', 21 Jun 2004 (same text on GameZone 'Atari's Driv3r Ships')",
+     "note": "Atari ship announcement for PS2 and Xbox gives an estimated North American retail price of $49.95 (not split by platform).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31822,13 +31950,17 @@
      "currency": "USD",
      "date": "2003-03-25",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2003/3/25/news/9039-dynasty-warriors-4-ps2-ships-to-stores",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'Dynasty Warriors 4 (PS2) ships to stores', 25 Mar 2003",
+     "note": "Launch-day news (Koei release) gives a suggested retail price of US$49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31887,13 +32019,17 @@
      "currency": "USD",
      "date": "2003-10-27",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://investor.activision.com/node/15396",
+     "sourceType": "publisher press release",
+     "source": "Activision investor press release, 28 Oct 2003",
+     "note": "Activision's ship release gives a suggested retail price of $49.99 for PS2, Xbox and GameCube. Worthplaying's ship story the same day matches.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -31955,13 +32091,17 @@
      "currency": "USD",
      "date": "2001-10-30",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamezone.com/news/tony_hawk_s_pro_skater_3_for_ps2_and_psx_ship/amp",
+     "sourceType": "contemporary games news article",
+     "source": "GameZone, 'Tony Hawk's Pro Skater 3 for PS2 and PSX ship', 1 Nov 2001 (Activision release)",
+     "note": "Activision ship announcement gives a $49.99 suggested retail price for PS2 (PS one version $39.99).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -32091,13 +32231,17 @@
      "currency": "USD",
      "date": "2001-08-20",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.mobygames.com/game/5163/madden-nfl-2002/adblurbs/",
+     "sourceType": "publisher press release",
+     "source": "EA press release dated 21 Aug 2001, reproduced on MobyGames ad blurbs page",
+     "note": "EA's launch release says available for a suggested retail price of $49.95 on PlayStation 2 (as written, not $49.99).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -32159,13 +32303,17 @@
      "currency": "USD",
      "date": "2005-10-25",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/resident-evil-4-hits-ps2-in-time-for-halloween/1100-6130322",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Resident Evil 4 hits PS2 in time for Halloween', Oct 2005",
+     "note": "PS2 version released Oct 25 with a suggested retail price of $39.99 (page did not show its exact article date).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -32361,13 +32509,17 @@
      "currency": "USD",
      "date": "2005-10-25",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/ratchet-deadlocked-breaks-into-stores/1100-6136502/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Ratchet: Deadlocked breaks into stores', 25 Oct 2005",
+     "note": "Launch-day news says the game retails for $39.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -32701,13 +32853,17 @@
      "currency": "USD",
      "date": "2004-11-15",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/11/15/news/20592-need-for-speed-underground-2-gbangcps2xboxpc-speeds-to-stores",
+     "sourceType": "publisher press release",
+     "source": "EA ship announcement via WorthPlaying, 'Need for Speed Underground 2 speeds to stores', 15 Nov 2004",
+     "note": "MSRP $49.99 for PS2, Xbox and GameCube ($39.99 PC, $29.99 GBA).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -32837,13 +32993,17 @@
      "currency": "USD",
      "date": "2003-12-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/12/4/news/14080-dragon-ball-z-budokai-2-ps2-ships-to-stores",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'Dragon Ball Z: Budokai 2 (PS2) ships to stores', 4 Dec 2003",
+     "note": "Ship announcement says it is in stores at a suggested retail price of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33106,13 +33266,17 @@
      "currency": "USD",
      "date": "2005-10-18",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/10/18/news/28302-dragon-ball-z-budokai-tenkaichi-ps2-animates-retail-stores",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, Atari ship announcement, Oct 18 2005 (also on GameZone)",
+     "note": "Atari's ship news says the PS2 game is available at a suggested retail price of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33171,13 +33335,17 @@
      "currency": "USD",
      "date": "2004-07-20",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 19.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.mobygames.com/game/14152/espn-nfl-2k5/adblurbs/",
+     "sourceType": "publisher press release",
+     "source": "Sega/ESPN Videogames press release, 20 Jul 2004, reproduced on MobyGames; also GameSpot 'ESPN NFL 2K5 ships', 20 Jul 2004",
+     "note": "Launch release says suggested retail price $19.99 (deliberate budget launch price, PS2 and Xbox). GameSpot launch story also says $19.99: https://www.gamespot.com/articles/espn-nfl-2k5-ships/1100-6103045/",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33253,13 +33421,17 @@
      "currency": "GBP",
      "date": "2004-11-26",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/killzone/",
+     "sourceType": "review",
+     "source": "DVD Fever, Killzone (PS2) review (archive republished 19 Jan 2018)",
+     "note": "UK review lists 'Price: £39.99'; not stated whether RRP or shop price. Page date is a 2018 site migration of an older review.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -33308,13 +33480,17 @@
      "currency": "USD",
      "date": "2006-02-07",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2006/2/7/news/30873-world-soccer-winning-eleven-9-all-kicks-off-in-stores",
+     "sourceType": "publisher press release",
+     "source": "WorthPlaying, 'World Soccer Winning Eleven 9 (ALL) Kicks Off In Stores', 7 Feb 2006",
+     "note": "Konami ship announcement gives one SRP of $39.99 covering all versions, PS2 included.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33376,13 +33552,17 @@
      "currency": "USD",
      "date": "2004-11-02",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamespot.com/articles/wwe-smackdown-vs-raw-now-entering-the-ring/1100-6112155/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'WWE SmackDown! vs. RAW now entering the ring', 2 Nov 2004",
+     "note": "Launch-day news says it is available at an MSRP of $49.99 (PS2-only game).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33509,13 +33689,17 @@
      "currency": "USD",
      "date": "2004-09-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/news/2004/09/23/news_6108292.html",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'NBA Live 2005 goes gold, moves forward, drops price', Sept 2004 (URL dated 23 Sep 2004)",
+     "note": "EA cut the console versions to $39.99 ($10 below its standard $49.99) before the 28 Sep 2004 ship date, so $39.99 was the launch price. EA's ship release itself states no price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33713,13 +33897,17 @@
      "currency": "USD",
      "date": "2007-08-14",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/shippin-out-august-13-17-madden-metroid-hexic-2/1100-6176587/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Shippin' Out August 13-17: Madden, Metroid, Hexic 2', Aug 2007",
+     "note": "Launch-week shipping roundup says the PS2 and Wii versions run for $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33851,13 +34039,17 @@
      "currency": "USD",
      "date": "2004-08-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.neowin.net/amp/hot-shots-golf-fore-released/",
+     "sourceType": "contemporary games news article",
+     "source": "Neowin, 'Hot Shots Golf Fore! released', 18 Aug 2004",
+     "note": "Release-day news item says the game is available for $39.99. Sony's own press release and WorthPlaying's ship story give no price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -33919,13 +34111,17 @@
      "currency": "USD",
      "date": "2004-11-16",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/11/16/news/20619-dragon-ball-z-budokai-3-ps2-kicks-its-way-into-stores",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'Dragon Ball Z: Budokai 3 (PS2) kicks its way into stores', 16 Nov 2004",
+     "note": "Ship news gives suggested retail of $49.99 for the standard edition and $59.99 for the Limited Edition; standard recorded.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34322,13 +34518,17 @@
      "currency": "USD",
      "date": "2004-11-02",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 19.95,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/11/2/news/20317-sonic-mega-collection-plus-ps2xbox-tumbles-into-stores",
+     "sourceType": "contemporary games news article",
+     "source": "Worthplaying, 'Sonic Mega Collection Plus (PS2/Xbox) tumbles into stores', 2 Nov 2004",
+     "note": "Launch news gives a $19.95 MSRP (as written); Sega's 11 Aug 2004 release on MobyGames also says $19.95. A 2005 GamingTarget Xbox review says $19.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34458,13 +34658,17 @@
      "currency": "USD",
      "date": "2004-11-16",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamespot.com/articles/call-of-duty-finest-hour-storms-consoles/1100-6113458/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Call of Duty: Finest Hour storms consoles', Tor Thorsen, 17 Nov 2004",
+     "note": "Ship story says the game is available nationwide at a suggested retail price of $49.99 (one price for PS2, Xbox and GameCube). Activision's release on WorthPlaying (16 Nov 2004) gives the same figure.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34608,13 +34812,17 @@
      "currency": "GBP",
      "date": "2003-03-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/devmc2",
+     "sourceType": "review",
+     "source": "DVD Fever, Devil May Cry 2 (PS2) review by Dominic Robinson, review copyright 2003 (page republished 2017)",
+     "note": "Review's product box lists Price £34.99. Review written in 2003; not labelled RRP or shop price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -34792,13 +35000,17 @@
      "currency": "USD",
      "date": "2006-09-05",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2006/9/6/news/35973-wednesday-september-6-2006-shipping-announcements/",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'Wednesday, September 6, 2006 shipping announcements'",
+     "note": "Shipping round-up says Yakuza for PS2 is at retail for an MSRP of $49.95 (figure as printed).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34874,13 +35086,17 @@
      "currency": "GBP",
      "date": "2002-05-10",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/vfight4",
+     "sourceType": "review",
+     "source": "DVD Fever, Virtua Fighter 4 (PS2) review by Dominic Robinson (review copyright 2002, page reposted 2018)",
+     "note": "UK review lists Price: £44.99. Not stated whether RRP or a shop price; original review from 2002 but page date is 2018 repost, so marked documented.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -34928,13 +35144,17 @@
      "currency": "USD",
      "date": "2003-05-15",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/5/6/news/9883-enter-the-matrix-all-ships-to-retails",
+     "sourceType": "publisher press release",
+     "source": "Infogrames/Atari ship announcement via WorthPlaying, 'Enter the Matrix all ships to retail', 6 May 2003",
+     "note": "Estimated retail price $49.99 for PS2, Xbox, GameCube and PC versions.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34942,13 +35162,17 @@
      "currency": "GBP",
      "date": "2003-05-15",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/prrda019/",
+     "sourceType": "publisher press release",
+     "source": "Atari UK press release reproduced by DVD Fever, 10 May 2003",
+     "note": "UK press release gives an estimated retail price of £39.99 for PS2, Xbox, GameCube and PC (RRP-style figure, not a shop price).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
