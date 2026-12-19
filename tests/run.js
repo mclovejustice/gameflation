@@ -93,6 +93,35 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('homepage has one h1 and no hidden text block', () => { assert.strictEqual((home.match(/<h1[\s>]/g) || []).length, 1); assert(!/clip:rect\(0,0,0,0\);white-space:nowrap" aria-hidden/.test(home)); });
   t('sitemap URLs all exist', () => locs.forEach((u) => assert(exists(u), u)));
   t('sitemap has no duplicates', () => assert.strictEqual(new Set(locs).size, locs.length));
+  // Hand-picked layer: every research file is carried over field for field, nothing invented, nothing overwritten
+  const hpDir = path.join(__dirname, '..', 'data/sources/hand-picked');
+  for (const f of fs.existsSync(hpDir) ? fs.readdirSync(hpDir).filter((x) => x.endsWith('.json')) : []) {
+    const src = JSON.parse(fs.readFileSync(path.join(hpDir, f), 'utf8'));
+    const hp = games.filter((g) => g.pick && g.pick.file === 'data/sources/hand-picked/' + f);
+    t(`hand-picked ${f}: every game imported once`, () => { assert.strictEqual(hp.length, src.length); assert.strictEqual(new Set(hp.map((g) => g.title)).size, src.length); });
+    t(`hand-picked ${f}: no title clashes with the best-sellers`, () => { const n = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); const base = new Set(games.filter((g) => g.layer !== 'hand-picked').map((g) => n(g.title) + '|' + g.platform)); hp.forEach((g) => assert(!base.has(n(g.title) + '|' + g.platform), g.title)); });
+    t(`hand-picked ${f}: releases preserved exactly`, () => {
+      for (const s of src) {
+        const g = hp.find((x) => x.title === s.title);
+        assert(g, s.title);
+        assert.strictEqual(g.desc, s.whyNote); assert.strictEqual(g.pick.reason, s.whyPicked); assert.deepStrictEqual(g.altTitles, s.altTitles);
+        assert.strictEqual(g.publisher, s.publisher); assert.strictEqual(g.developer, s.developer); assert.strictEqual(g.genre, s.genre);
+        assert.strictEqual(g.sales, s.reportedSales); assert.strictEqual(g.salesSource, s.salesSource);
+        assert.strictEqual(g.releases.length, s.releases.length, s.title);
+        for (const r of s.releases) {
+          const m = g.releases.find((x) => x.region === r.region);
+          for (const [a, b] of [['date', 'date'], ['currency', 'currency'], ['amount', 'amount'], ['status', 'status'], ['evidence', 'url'], ['sourceType', 'sourceType'], ['source', 'source'], ['note', 'note']]) assert.deepStrictEqual(m[a], r[b], `${s.title}/${r.region}/${b}`);
+        }
+      }
+    });
+    t(`hand-picked ${f}: price states`, () => {
+      const rs = hp.flatMap((g) => g.releases);
+      const c = (st) => rs.filter((r) => r.status === st).length;
+      console.log(`    ${f}: ${hp.length} games, ${rs.length} releases, ${rs.filter((r) => r.amount != null).length} priced, ${c('unknown')} unknown, ${c('not-released')} not released`);
+      rs.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
+    });
+    t(`hand-picked ${f}: pages never show a missing price as 0 or free`, () => hp.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h.replace(/given away free/gi, '')), g.id); assert(h.includes('Hand-picked for Gameflation'), g.id); }));
+  }
   t('genuine 404 page', () => assert(/noindex/.test(fs.readFileSync(path.join(DIST, '404.html'), 'utf8'))));
   // Every internal link in every generated page resolves
   const broken = new Set();

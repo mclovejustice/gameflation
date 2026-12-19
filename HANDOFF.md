@@ -87,3 +87,10 @@ Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for 
 * New `data/history.json`: 12 hardware pages (NES, Mega Drive, Game Boy, PlayStation and N64 hubs; Virtual Boy, Saturn, Dreamcast, GameCube, Game Gear, Game & Watch, WonderSwan) and 9 game pages (Donkey Kong, Gradius, Gyromite, Hogan's Alley, Kirby's Adventure, Mike Tyson's Punch-Out!!, Punch-Out!!, Super Mario Bros. 2, Tetris NES) get a short history section.
 * Written in our own words from Daniel's private Gaming Historian transcript archive (Desktop\gaming-historian), facts kept to what the videos say, no prices. Every section credits and links the video. Don't paste transcript text into the site.
 * Rendered by `storyBlock()` in `scripts/build.js`; styles `.gf-story` in `src/css/pages.css`.
+
+## 19 Dec 2026 — NES hand-picked layer (branch `content/nes-hand-picked`)
+
+* 25 NES cult classics / collector favourites / price stories from DeepSeek research (`data/sources/hand-picked/nes-2026-12-19.json`, kept verbatim) imported with `scripts/import-hand-picked.js`. NES 63 → 88, catalogue 430 → 455.
+* Games carry `layer: "hand-picked"` and `pick`; pages show a "Hand-picked for Gameflation" line and the source name in Evidence notes.
+* Checked: all 23 Japanese prices and dates match the Famicom Soft List; spot-checked US prices for Crystalis ($59.95) and Pool of Radiance ($69.95) against the archive.org magazine text.
+* Box art: libretro-thumbnails (USA) covers, resized to 480px, in `art/nes/`.

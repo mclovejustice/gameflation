@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Browser checks (run locally, not on Netlify):  node tests/browser.js http://localhost:8765
 // Needs Playwright + Chromium. Chart.js is served from node_modules if CHARTJS points at it.
+const TOTAL = require('../data/expected-counts.json').games;
 const { chromium } = require('playwright');
 const fs = require('fs');
 const BASE = process.argv[2] || 'http://localhost:8765';
@@ -28,8 +29,8 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   let page = await newPage();
   await page.goto(BASE + '/'); await page.waitForSelector('#gamesGrid .game-card');
   ok((await page.locator('#gamesGrid .game-card').count()) === 36, 'homepage shows 36 favourites');
-  ok(/430/.test(await page.locator('#searchMeta').innerText()), 'homepage shows catalogue total');
-  ok((await page.locator('#heroGames').innerText()) === '430', 'hero count 430');
+  ok(new RegExp(String(TOTAL)).test(await page.locator('#searchMeta').innerText()), 'homepage shows catalogue total');
+  ok((await page.locator('#heroGames').innerText()) === String(TOTAL), 'hero count matches catalogue total');
   ok(await page.locator('#consoleFilter option[value="ps1"]').count() === 1, 'PlayStation filter on homepage');
   await search(page, 'FF7'); ok((await titles(page))[0] === 'Final Fantasy VII', 'FF7 search');
   await search(page, 'Final Fantasy 7'); ok((await titles(page))[0] === 'Final Fantasy VII', 'Final Fantasy 7 search');
