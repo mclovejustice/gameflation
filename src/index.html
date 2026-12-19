@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gameflation — Retro Game Prices Adjusted for Inflation</title>
-<meta name="description" content="What did retro games actually cost? See launch prices for {{GAME_COUNT}} classic NES, SNES, Mega Drive, N64, Game Boy and PlayStation games — adjusted for inflation with official price indices in USD, GBP and JPY. Compare how many hours you'd need to work to buy them then vs now.">
+<meta name="description" content="What did retro games actually cost? See launch prices for {{GAME_COUNT}} classic NES, SNES, Mega Drive, N64, Game Boy, PlayStation and PS2 games — adjusted for inflation with official price indices in USD, GBP and JPY. Compare how many hours you'd need to work to buy them then vs now.">
 <meta name="keywords" content="retro game prices inflation, NES game prices, SNES game prices, PlayStation game prices, N64 game prices, Game Boy prices, Mega Drive prices, video game inflation calculator, retro gaming cost history, classic game launch prices, game price history, inflation adjusted game prices, how much did games cost, retro game price guide">
 <meta name="author" content="Gameflation">
 <meta name="theme-color" content="#f7c948">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gameflation.com/">
 <meta property="og:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
-<meta property="og:description" content="{{GAME_COUNT}} classic games. Launch prices in USD, GBP and JPY — adjusted for inflation with official price indices. NES, SNES, PlayStation, N64, Game Boy and Mega Drive. How many hours did you have to work to buy them?">
+<meta property="og:description" content="{{GAME_COUNT}} classic games. Launch prices in USD, GBP and JPY — adjusted for inflation with official price indices. NES, SNES, PlayStation, PS2, N64, Game Boy and Mega Drive. How many hours did you have to work to buy them?">
 <meta property="og:image" content="https://gameflation.com/art/banner-art.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="710">
@@ -39,7 +39,7 @@
   "@type": "WebSite",
   "name": "Gameflation",
   "url": "https://gameflation.com/",
-  "description": "Inflation-adjusted retro video game prices. See what {{GAME_COUNT}} classic NES, SNES, PlayStation, N64, Game Boy and Mega Drive games cost at launch in today's money. Compare USD, GBP and JPY prices and hours-worked to buy.",
+  "description": "Inflation-adjusted retro video game prices. See what {{GAME_COUNT}} classic NES, SNES, PlayStation, PS2, N64, Game Boy and Mega Drive games cost at launch in today's money. Compare USD, GBP and JPY prices and hours-worked to buy.",
   "potentialAction": {
     "@type": "SearchAction",
     "target": "https://gameflation.com/?q={search_term_string}",
@@ -1074,6 +1074,7 @@ a.tab{display:block;text-decoration:none}
     <button class="sub-tab" onclick="switchConsole('n64',this)">🟡 N64</button>
     <button class="sub-tab" onclick="switchConsole('gb',this)">🎯 GAME BOY</button>
     <button class="sub-tab" onclick="switchConsole('ps1',this)">🔵 PLAYSTATION</button>
+    <button class="sub-tab" onclick="switchConsole('ps2',this)">⚫ PS2</button>
     <span class="sub-tab-coming">MORE SOON...</span>
   </div>
 
@@ -1261,6 +1262,38 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">PS1 IN DB: <span>134</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~7,900</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+  <!-- PS2 sub-panel -->
+  <div id="consolePanel-ps2" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="ps2Search" placeholder="SEARCH PS2..." oninput="filterPS2()">
+      <select class="pixel-select" id="ps2Genre" onchange="filterPS2()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="ps2Count"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('ps2','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('ps2','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('ps2','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('ps2','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('ps2','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/ps2/</span>
+    </div>
+    <div class="main">
+      <div id="ps2Grid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">PS2 IN DB: <span>100</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~4,000</span></div>
       <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
@@ -1599,6 +1632,7 @@ function switchConsole(console_id,btn){
     else if(console_id==='n64'){initN64Filters();renderN64();}
     else if(console_id==='gb'){initGBFilters();renderGB();}
     else if(console_id==='ps1'){initPS1Filters();renderPS1();}
+    else if(console_id==='ps2'){initPS2Filters();renderPS2();}
   }
   // Push URL state
   if(!_restoringUrl){
@@ -1912,6 +1946,29 @@ function filterPS1(){
   renderPS1();
 }
 
+// ══════════════════════════════════════════
+// PLAYSTATION 2
+// ══════════════════════════════════════════
+let ps2Filtered=[...PS2_GAMES];
+
+function initPS2Filters(){
+  const genres=[...new Set(PS2_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('ps2Genre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterPS2(){
+  const s=document.getElementById('ps2Search').value.toLowerCase().trim();
+  const g=document.getElementById('ps2Genre').value;
+  ps2Filtered=PS2_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderPS2();
+}
+
 
 
 
@@ -2207,7 +2264,7 @@ function gfShowTabContent(smooth){
 
 
 // ── SORT ─────────────────────────────────────────────────────────
-const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year'};
+const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year'};
 
 function sortGames(console_id, method, btn){
   sortState[console_id]=method;
@@ -2222,6 +2279,7 @@ function sortGames(console_id, method, btn){
   else if(console_id==='n64'){n64Filtered.sort(sortFn);renderN64();}
   else if(console_id==='gb'){gbFiltered.sort(sortFn);renderGB();}
   else if(console_id==='ps1'){ps1Filtered.sort(sortFn);renderPS1();}
+  else if(console_id==='ps2'){ps2Filtered.sort(sortFn);renderPS2();}
 }
 
 

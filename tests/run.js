@@ -122,6 +122,36 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     });
     t(`hand-picked ${f}: pages never show a missing price as 0 or free`, () => hp.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h.replace(/given away free/gi, '')), g.id); assert(h.includes('Hand-picked for Gameflation'), g.id); }));
   }
+  // Best-seller research files (new platforms): same field-for-field rule, plus rank order and no hand-picked label
+  const bsDir = path.join(__dirname, '..', 'data/sources/best-sellers');
+  for (const f of fs.existsSync(bsDir) ? fs.readdirSync(bsDir).filter((x) => x.endsWith('.json')) : []) {
+    const src = JSON.parse(fs.readFileSync(path.join(bsDir, f), 'utf8')).filter((x) => x.title);
+    const bs = games.filter((g) => g.research && g.research.file === 'data/sources/best-sellers/' + f);
+    t(`best-sellers ${f}: every game imported once, ranked, not marked hand-picked`, () => {
+      assert.strictEqual(bs.length, src.length); assert.strictEqual(new Set(bs.map((g) => g.title)).size, src.length);
+      bs.forEach((g) => { assert(!g.layer && !g.pick, g.id); });
+      src.forEach((s) => assert.strictEqual(bs.find((g) => g.title === s.title).salesRank, s.rank, s.title));
+    });
+    t(`best-sellers ${f}: releases preserved exactly`, () => {
+      for (const s of src) {
+        const g = bs.find((x) => x.title === s.title);
+        assert.deepStrictEqual(g.altTitles, s.altTitles); assert.strictEqual(g.publisher, s.publisher); assert.strictEqual(g.developer, s.developer); assert.strictEqual(g.genre, s.genre);
+        assert.strictEqual(g.sales, typeof s.reportedSales === 'number' ? s.reportedSales + 'M' : s.reportedSales); assert.strictEqual(g.salesSource, s.salesSource);
+        assert.strictEqual(g.releases.length, s.releases.length, s.title);
+        for (const r of s.releases) {
+          const m = g.releases.find((x) => x.region === r.region);
+          for (const [a, b] of [['date', 'date'], ['currency', 'currency'], ['amount', 'amount'], ['status', 'status'], ['evidence', 'url'], ['sourceType', 'sourceType'], ['source', 'source'], ['note', 'note']]) assert.deepStrictEqual(m[a], r[b], `${s.title}/${r.region}/${b}`);
+        }
+      }
+    });
+    t(`best-sellers ${f}: price states and pages`, () => {
+      const rs = bs.flatMap((g) => g.releases);
+      const c = (st) => rs.filter((r) => r.status === st).length;
+      console.log(`    ${f}: ${bs.length} games, ${rs.length} releases, ${rs.filter((r) => r.amount != null).length} priced, ${c('unknown')} unknown, ${c('not-released')} not released`);
+      rs.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
+      bs.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h), g.id); assert(!h.includes('Hand-picked for Gameflation'), g.id); });
+    });
+  }
   t('genuine 404 page', () => assert(/noindex/.test(fs.readFileSync(path.join(DIST, '404.html'), 'utf8'))));
   // Every internal link in every generated page resolves
   const broken = new Set();
