@@ -151,6 +151,13 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert(/<h1>What would your first handheld cost today\?<\/h1>/.test(hhPage));
     ['/compare/game-boy-vs-game-gear/', '/compare/ds-vs-psp/', '/compare/game-boy-vs-steam-deck/'].forEach((u) => { assert(hhPage.includes(`href="${u}"`), u); assert(locs.includes(u), u); });
   });
+  t('listing pages use picture cards, not text tables', () => {
+    const c = pageOf('/consoles/'), home = data.hardware.filter((h) => h.type !== 'handheld');
+    assert(!/<table/.test(c), '/consoles/ has a table');
+    home.forEach((h) => assert(c.includes(`href="${GF.hwUrl(h)}"><span class="hh-art"><img`), h.id));
+    data.platforms.forEach((p) => assert(c.includes(`href="/consoles/${p.slug}/"><span class="hh-art"><img`), p.slug));
+    const y = pageOf('/years/1989/'); assert(!/<h2>Consoles launched in 1989<\/h2><div class="gf-table-wrap"/.test(y) && /Consoles launched in 1989<\/h2><ul class="hh-grid">/.test(y), 'year page consoles');
+  });
   t('nav links to Handhelds from every generated page', () => { for (const u of ['/games/chrono-trigger-snes/', '/years/1995/', '/consoles/', '/compare/']) assert(pageOf(u).includes('<a href="/handhelds/"'), u); });
   t('handheld pages link back from hardware, game and year pages', () => {
     assert(pageOf('/games/tetris-game-boy/').includes('href="/handhelds/"'), 'game');

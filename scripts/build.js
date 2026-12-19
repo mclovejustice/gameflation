@@ -380,7 +380,7 @@ function indexPage(kind) {
   }
   if (kind === 'consoles') {
     return shell({ title: 'Consoles | Gameflation', description: 'Retro game libraries by console, with launch prices adjusted for inflation.', canonical: '/consoles/',
-      body: `${crumbs([['Home', '/'], ['Consoles', '/consoles/']])}<h1>Consoles: launch prices then and now</h1><p class="gf-answer">${HW.filter((h) => h.type !== 'handheld').length} home consoles and ${HANDHELDS.length} handhelds, each with its launch price in today's money. Handhelds have <a href="/handhelds/">their own gallery</a>.</p><h2>Game libraries by console</h2><ul class="gf-links">${data.platforms.map((p) => `<li><a href="/consoles/${p.slug}/">${esc(p.fullName)}</a> (${GAMES.filter((g) => g.platform === p.key).length} games)</li>`).join('')}</ul><h2>Home consoles</h2>${hwTable(HW.filter((h) => h.type !== 'handheld').sort((a, b) => a.year - b.year))}<h2>Handhelds</h2><p><a href="/handhelds/">What would your first handheld cost today?</a> Every handheld from the ${esc(HANDHELDS[0].name)} to the ${esc(HANDHELDS[HANDHELDS.length - 1].name)}, sortable by today's cost and hours of work.</p>` });
+      body: `${crumbs([['Home', '/'], ['Consoles', '/consoles/']])}<h1>Consoles: launch prices then and now</h1><p class="gf-answer">${HW.filter((h) => h.type !== 'handheld').length} home consoles and ${HANDHELDS.length} handhelds, each with its launch price in today's money. Handhelds have <a href="/handhelds/">their own gallery</a>.</p><h2>Game libraries by console</h2>${hwCards(data.platforms.map((p) => HW_BY[p.console]), false)}<h2>Home consoles</h2>${hwCards(HW.filter((h) => h.type !== 'handheld').sort((a, b) => a.year - b.year || a.name.localeCompare(b.name)), true)}<h2>Handhelds</h2><p><a href="/handhelds/">What would your first handheld cost today?</a> Every handheld from the ${esc(HANDHELDS[0].name)} to the ${esc(HANDHELDS[HANDHELDS.length - 1].name)}, sortable by today's cost and hours of work.</p>${hwCards(['c-11', 'c-14', 'c-31', 'c-32', 'c-42', 'c-47'].map((id) => HW_BY[id]), false)}<p class="gf-actions"><a class="share-btn" href="/handhelds/">ALL ${HANDHELDS.length} HANDHELDS →</a></p>` });
   }
   return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/',
     body: `${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><ul class="fr-grid">${data.franchises.map((f) => `<li><a href="/franchises/${f.slug}/">${frArt(f, true)}<b>${esc(f.name)}</b><small>${esc(f.maker)} · ${f.games.length} entries</small></a></li>`).join('')}</ul>` });
@@ -452,6 +452,16 @@ function hwTable(list) {
     return `<tr><th scope="row">${hwName(h)}${h.type === 'handheld' ? ' <small>(handheld)</small>' : ''}</th><td>${f.year}</td><td>${f.amt != null ? fmt(f.amt, 'USD') : f.status === 'not-released' ? 'Not released' : 'Unknown'}</td><td>${f.adj ? fmt(f.adj.value, 'USD') : '—'}</td></tr>`;
   }).join('')}</tbody></table></div>`;
 }
+// Picture cards for consoles and handhelds: photo (or its local fallback), US launch price, today's money.
+function hwCards(list, extra) {
+  return `<ul class="hh-grid">${list.map((h) => {
+    const f = hwFacts(h, 'USD'), hub = HUB[h.id];
+    const price = f.amt != null ? `<span class="hh-l">${fmt(f.amt, 'USD')} in ${f.year}</span>${f.adj ? `<span class="hh-t">≈ <b>${fmt(f.adj.value, 'USD')}</b> today</span>` : ''}${f.hrs ? `<span class="hh-h">${f.hrs.hours.toFixed(1)} hours of work</span>` : ''}`
+      : `<span class="hh-l">${f.status === 'not-released' ? 'Not released in the US' : 'No US price yet'}</span>`;
+    const lib = hub ? `<span class="hh-h">Browse ${GAMES.filter((g) => (data.platforms.find((p) => p.console === h.id) || {}).key === g.platform).length} games →</span>` : '';
+    return `<li class="hh-card"><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}${h.type === 'handheld' ? ' · handheld' : h.hybrid ? ' · hybrid' : ''}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${price}${lib}</span></a>${extra ? `<a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a>` : ''}</li>`;
+  }).join('')}</ul>`;
+}
 // The first market (US, then UK, then Japan) with a price and an index: the headline figure.
 function hwHeadline(h) {
   for (const c of ['USD', 'GBP', 'JPY']) { const f = hwFacts(h, c); if (f.amt != null && f.adj) return Object.assign({ cur: c }, f); }
@@ -473,7 +483,7 @@ function yearPage(y) {
   const body = `${crumbs(trail)}
 <h1>Video game prices in ${y}</h1>
 <p class="gf-answer">${list.length} game${list.length === 1 ? '' : 's'} in the catalogue ${list.length === 1 ? 'was' : 'were'} released in ${y}.${usd.length ? ` The average US launch price was <b>${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')}</b>, about <b>${fmt(Math.round(avg(usd.map((f) => f.adjusted.exact))), 'USD')}</b> in ${esc(target)} money.` : ''}${one ? ` $1 in ${y} buys what $${one.factor.toFixed(2)} does now${oneUk ? `, and £1 what £${oneUk.factor.toFixed(2)} does` : ''}.` : ''}</p>
-${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwTable(hw)}${hw.some((h) => h.type === 'handheld') ? `<p class="gf-note">Handhelds side by side: <a href="/handhelds/">what would your first handheld cost today?</a></p>` : ''}` : ''}
+${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwCards(hw, true)}${hw.some((h) => h.type === 'handheld') ? `<p class="gf-note">Handhelds side by side: <a href="/handhelds/">what would your first handheld cost today?</a></p>` : ''}` : ''}
 <h2>Games released in ${y}</h2>
 ${gameCards(list)}
 <p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
@@ -701,8 +711,7 @@ function handheldsPage() {
 <ul class="hh-grid hh-hybrids">${HYBRIDS.map((h) => { const f = hwFacts(h, 'USD'); return `<li class="hh-card"><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · hybrid</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p"><span class="hh-l">${fmt(f.amt, 'USD')} in ${f.year}</span>${f.adj ? `<span class="hh-t">≈ <b>${fmt(f.adj.value, 'USD')}</b> today</span>` : ''}</span></a></li>`; }).join('')}</ul>
 <h2>Handheld head-to-heads</h2>
 <ul class="gf-links">${hpairs.map((p) => `<li><a href="/compare/${p.slug}/">${esc(p.na)} vs ${esc(p.nb)}</a></li>`).join('')}</ul>
-<h2>Every handheld at a glance</h2>
-${hwTable(HANDHELDS)}
+<details class="gf-details"><summary>Every handheld in one table</summary><div>${hwTable(HANDHELDS)}</div></details>
 <h2>Handheld games</h2>
 <p>The catalogue's handheld library is the original <a href="/consoles/game-boy/">Game Boy</a>, ${GAMES.filter((g) => g.platform === 'gb').length} games with their launch prices. They also play on the Game Boy Pocket, Light, Color, Advance and Advance SP. More handheld libraries are on the way.</p>
 <p class="gf-note">Prices are each handheld's cheapest model at launch, in the country shown, adjusted from that year with the country's official index. A handheld with no price for a country, or no official index for its year, is never given a figure. <a href="/about/methodology/">Methodology and sources</a>.</p>
