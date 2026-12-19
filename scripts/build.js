@@ -775,7 +775,7 @@ const today = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
-for (const f of ['art', 'banner.jpg', 'banner.png', 'favicon.png', 'apple-touch-icon.png']) copy(f);
+for (const f of ['art', 'banner.jpg', 'banner.png', 'favicon.png', 'apple-touch-icon.png', 'google962ad5dfc21f39ce.html']) copy(f);
 // Share cards: the browser copy of the card renderer, and the static childhood card used as the
 // default link preview (personalised previews are drawn by netlify/edge-functions/og-card.js).
 const CARD_SRC = fs.readFileSync(path.join(ROOT, 'netlify/edge-functions/lib/gf-card.js'), 'utf8');
