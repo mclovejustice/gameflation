@@ -349,7 +349,7 @@ function openConsoleModal(c) {
   };
   document.getElementById('modalBody').innerHTML = `
     <div class="console-modal-art">
-      <img decoding="async" loading="lazy" src="${GF.esc(c.img)}" alt="${GF.esc(c.name)}" onerror="this.remove()">
+      <img decoding="async" loading="lazy" src="${GF.esc(c.img)}" alt="${GF.esc(c.name)}" width="330" height="330" onerror="this.onerror=null;this.src='/art/consoles/fallback/${c.id}.svg'">
     </div>
     ${c.imgCredit ? `<p class="img-credit">Photo: <a href="${GF.esc(c.imgCredit.source)}" target="_blank" rel="noopener">${GF.esc(c.imgCredit.author)}</a>, ${GF.esc(c.imgCredit.licence)}, via Wikimedia Commons</p>` : ''}
     <div class="modal-info" style="margin-bottom:14px">
@@ -365,6 +365,7 @@ function openConsoleModal(c) {
       <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>
       <div class="price-grid">${col('USD', c.origUSD)}${col('GBP', c.origGBP)}${col('JPY', c.origJPY)}</div>
     </div>
+    <p class="gf-actions" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><a class="share-btn" href="${GF.hwUrl(c)}">OPEN FULL PAGE</a> <a class="share-btn" href="/what-did-your-childhood-cost/?add=${c.id}">＋ ADD TO MY CHILDHOOD LIST</a></p>
     <div class="inflation-note">📊 Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. ${c.priceNote ? GF.esc(c.priceNote) + ' ' : ''}${c.priceSource ? `Launch prices checked against <a href="${GF.esc(c.priceSource)}" target="_blank" rel="noopener">Wikipedia</a>${c.priceChecked ? ' on ' + GF.esc(c.priceChecked) : ''}; any figure it does not give is our best typical price. ` : 'Launch prices are typical prices for the platform and year. '}<a href="/about/methodology/">Methodology</a></div>`;
 }
 

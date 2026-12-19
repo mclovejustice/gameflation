@@ -18,7 +18,7 @@ t('data validation has no errors', () => assert.deepStrictEqual(v.errors, []));
 
 // Same shape the browser gets
 const games = data.catalogue.games;
-GF.setData({ cpi: data.cpi, wages: data.wages, platforms: data.platforms, games });
+GF.setData({ cpi: data.cpi, wages: data.wages, platforms: data.platforms, games, hardware: data.hardware });
 const byId = Object.fromEntries(games.map((g) => [g.id, g]));
 
 // 1. Every canonical title is found, and with its platform filter it comes first.
@@ -74,8 +74,11 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   const locs = [...sitemap.matchAll(/<loc>https:\/\/gameflation\.com([^<]*)<\/loc>/g)].map((m) => m[1]);
   const yearSet = [...new Set(games.map((g) => g.year))];
   const pairs = locs.filter((u) => /^\/compare\/[^/]+\/$/.test(u));
-  // home + games + console hubs + franchises + 4 indexes/methodology + year hubs + years index + 3 tools + console match-ups
-  t('sitemap lists every game, console, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length));
+  // home + games + console hubs + franchises + 4 indexes/methodology + year hubs + years index + 3 tools + match-ups
+  // + /handhelds/ + one page per console or handheld without a library hub
+  const hwPages = data.hardware.filter((h) => !data.platforms.some((p) => p.console === h.id)).length;
+  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages));
+  t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
   t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });
   t('tools: calculator, compare and childhood pages carry their scripts and a no-JavaScript note', () => {
@@ -112,7 +115,119 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     }
   }
   t('no broken internal links; every page has one h1, a description and a canonical; game pages have og and answer', () => assert.deepStrictEqual([...broken].slice(0, 20), []));
+
+  // ---- SEO re-crawl (Dec 2026 release) ----
+  const pageOf = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
+  const crawl = locs.map((u) => ({ u, h: u === '/' ? home : pageOf(u) }));
+  t('baseline kept: at least 509 distinct sitemap URLs', () => assert(locs.length >= 509, String(locs.length)));
+  t('unique titles across the sitemap', () => { const seen = {}; const dup = []; crawl.forEach(({ u, h }) => { const m = h.match(/<title>([^<]*)<\/title>/); const k = m && m[1]; if (!k) dup.push(u + ' no title'); else if (seen[k]) dup.push(`${seen[k]} = ${u}`); else seen[k] = u; }); assert.deepStrictEqual(dup.slice(0, 10), []); });
+  t('every sitemap page is self-canonical', () => { const bad = crawl.filter(({ u, h }) => !h.includes(`<link rel="canonical" href="https://gameflation.com${u}">`)).map((x) => x.u); assert.deepStrictEqual(bad.slice(0, 10), []); });
+  t('every sitemap page has incoming internal links', () => {
+    const inc = new Set(['/']);
+    for (const f of walk(DIST)) { const h = fs.readFileSync(f, 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); for (const m of h.matchAll(/href="(\/[^"#?]*)/g)) inc.add(m[1]); }
+    const orphans = locs.filter((u) => !inc.has(u)); assert.deepStrictEqual(orphans.slice(0, 10), []);
+  });
+  t('element ids are unique on every page', () => { const bad = []; for (const f of walk(DIST)) { const h = fs.readFileSync(f, 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); const ids = [...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]); const d = ids.filter((x, i) => ids.indexOf(x) !== i); if (d.length) bad.push(path.relative(DIST, f) + ': ' + d[0]); } assert.deepStrictEqual(bad.slice(0, 10), []); });
+  t('structured data parses on every page', () => { const bad = []; crawl.forEach(({ u, h }) => { for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1]); } catch (e) { bad.push(u); } } }); assert.deepStrictEqual(bad, []); });
+  t('robots.txt allows crawling and names the sitemap', () => { const r = fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8'); assert(/Allow: \//.test(r) && /Sitemap: https:\/\/gameflation\.com\/sitemap\.xml/.test(r)); });
+  t('shared tool variants are not in the sitemap', () => assert(!locs.some((u) => /[?&](i|s|add)=/.test(u))));
+
+  // ---- Handhelds (Dec 2026 release) ----
+  const hh = data.hardware.filter((h) => h.type === 'handheld');
+  const hhPage = pageOf('/handhelds/');
+  t('/handhelds/ lists every handheld as a crawlable card, launch order, without JavaScript', () => {
+    const cards = [...hhPage.split('id="hhGrid"')[1].split('</ol>')[0].matchAll(/<li class="hh-card" id="hh-([^"]+)"[^>]*>\s*<a class="hh-link" href="([^"]+)"/g)];
+    assert.strictEqual(cards.length, hh.length);
+    const years = cards.map((c) => data.hardware.find((h) => h.id === c[1]).year); assert.deepStrictEqual(years, [...years].sort((a, b) => a - b));
+    cards.forEach((c) => assert(exists(c[2]), c[2]));
+  });
+  t('hybrids shown apart and left out of the handheld rankings', () => {
+    const grid = hhPage.split('id="hhGrid"')[1].split('</ol>')[0];
+    ['c-41', 'c-48', 'c-50'].forEach((id) => assert(!grid.includes(`hh-${id}"`), id));
+    assert(grid.includes('hh-c-42"'), 'Switch Lite is a handheld');
+    assert(/Related hybrids[\s\S]*Nintendo Switch 2/.test(hhPage));
+  });
+  t('handheld page: title, h1, canonical, lead question, comparisons', () => {
+    assert(/<h1>What would your first handheld cost today\?<\/h1>/.test(hhPage));
+    ['/compare/game-boy-vs-game-gear/', '/compare/ds-vs-psp/', '/compare/game-boy-vs-steam-deck/'].forEach((u) => { assert(hhPage.includes(`href="${u}"`), u); assert(locs.includes(u), u); });
+  });
+  t('nav links to Handhelds from every generated page', () => { for (const u of ['/games/chrono-trigger-snes/', '/years/1995/', '/consoles/', '/compare/']) assert(pageOf(u).includes('<a href="/handhelds/"'), u); });
+  t('handheld pages link back from hardware, game and year pages', () => {
+    assert(pageOf('/games/tetris-game-boy/').includes('href="/handhelds/"'), 'game');
+    assert(pageOf('/years/1989/').includes('href="/handhelds/"'), 'year');
+    assert(pageOf('/consoles/game-boy/').includes('href="/handhelds/"'), 'hub');
+    assert(pageOf('/handhelds/game-boy-pocket/').includes('href="/handhelds/"'), 'hardware');
+  });
+  t('handheld prices: documented ones carry a source, missing ones show no figure', () => {
+    hh.forEach((h) => ['USD', 'GBP', 'JPY'].forEach((c) => { const st = (h.priceStatus || {})[c]; if (h['orig' + c] == null) assert(st !== 'documented' && st !== 'verified', h.id + c); if (st === 'documented') assert(h.priceSource, h.id); }));
+    const ws = pageOf('/handhelds/wonderswan/'); assert(/Not released/.test(ws) && /¥4,800/.test(ws));
+  });
+  t('every console photo has a dimensioned local fallback', () => data.hardware.forEach((h) => assert(fs.existsSync(path.join(DIST, 'art/consoles/fallback', h.id + '.svg')), h.id)));
+  t('hardware images are dimensioned and fall back locally', () => { const h = pageOf('/consoles/playstation-5/'); assert(/<img class="hw-img" src="https:[^"]+" alt="PlayStation 5" width="330" height="330"[^>]*onerror="this.onerror=null;this.src='\/art\/consoles\/fallback\/c-45\.svg'"/.test(h)); });
+  t('add-to-childhood links point at known items', () => { const bad = []; for (const f of walk(DIST)) { const h = fs.readFileSync(f, 'utf8'); for (const m of h.matchAll(/\?add=([a-z0-9,-]+)/g)) m[1].split(',').forEach((id) => { if (!byId[id] && !data.hardware.some((x) => x.id === id)) bad.push(id); }); } assert.deepStrictEqual([...new Set(bad)], []); });
+  t('local artwork decodes (valid JPEG/PNG headers with sizes)', () => {
+    const bad = [];
+    const check = (f) => { const b = fs.readFileSync(f); if (/\.png$/i.test(f)) { if (b.readUInt32BE(0) !== 0x89504e47 || !(b.readUInt32BE(16) > 0 && b.readUInt32BE(20) > 0)) bad.push(f); } else if (/\.jpe?g$/i.test(f)) { if (b[0] !== 0xff || b[1] !== 0xd8) { bad.push(f); return; } let i = 2, ok = false; while (i < b.length - 9) { if (b[i] !== 0xff) { i++; continue; } const m = b[i + 1]; if (m >= 0xc0 && m <= 0xc3) { ok = b.readUInt16BE(i + 5) > 0 && b.readUInt16BE(i + 7) > 0; break; } i += 2 + b.readUInt16BE(i + 2); } if (!ok) bad.push(f); } };
+    const art = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => (e.isDirectory() ? art(path.join(d, e.name)) : check(path.join(d, e.name))));
+    art(path.join(DIST, 'art')); ['banner.jpg', 'banner.png', 'favicon.png', 'apple-touch-icon.png', 'og/childhood-card.png'].forEach((f) => check(path.join(DIST, f)));
+    assert.deepStrictEqual(bad.slice(0, 10), []);
+  });
+  t('childhood page: static share card is the default preview, canonical is the base tool', () => { const h = pageOf('/what-did-your-childhood-cost/'); assert(h.includes('<meta property="og:image" content="https://gameflation.com/og/childhood-card.png">') && h.includes('content="1200"') && h.includes('<link rel="canonical" href="https://gameflation.com/what-did-your-childhood-cost/">')); });
 }
 
-console.log(`${passed} passed, ${failed} failed`);
-if (failed) { console.error(fails.slice(0, 40).join('\n')); process.exit(1); }
+// ---- Money and year input (one parser for every box) ----
+const pm = (t, c) => GF.parseMoney(t, c || 'USD');
+t('parser: 49.99 and 49,99 are the same in USD', () => { assert.strictEqual(pm('49.99').value, 49.99); assert.strictEqual(pm('49,99').value, 49.99); });
+t('parser: grouped 1,234.56 and 1.234,56', () => { assert.strictEqual(pm('1,234.56').value, 1234.56); assert.strictEqual(pm('1.234,56').value, 1234.56); assert.strictEqual(pm('1 234,56', 'GBP').value, 1234.56); assert.strictEqual(pm('1,234,567').value, 1234567); });
+t('parser: ambiguous 1,234 and 1.234 rejected with guidance in USD/GBP', () => { for (const x of ['1,234', '1.234']) { const r = pm(x); assert(r.ok === false && /thousands/.test(r.error), x); } });
+t('parser: whole yen', () => { assert.strictEqual(pm('5,800', 'JPY').value, 5800); assert.strictEqual(pm('¥5800', 'JPY').value, 5800); assert.strictEqual(pm('5800.5', 'JPY').ok, false); });
+t('parser: rejects negatives, junk, NaN, infinity, overflow, malformed grouping', () => { for (const x of ['-5', '−5', '25abc', '1.2.3', 'NaN', 'Infinity', '1e9', '99999999', '12,34,567', '1,,2', '1.', '$', '49.999']) assert.strictEqual(pm(x).ok, false, x); });
+t('parser: blank is not zero; zero is a value', () => { assert.strictEqual(pm('').blank, true); assert.strictEqual(pm('   ').blank, true); assert.strictEqual(pm('0').value, 0); });
+t('parser: both decimal forms give identical adjusted results, never 100x apart', () => { const a = GF.adjust(pm('49.99').value, 'USD', 1997), b = GF.adjust(pm('49,99').value, 'USD', 1997); assert.strictEqual(a.exact, b.exact); });
+t('year parser: four digits within bounds', () => { assert.strictEqual(GF.parseYear('1999', 1995, 2026).value, 1999); for (const y of ['99', '1990', '2099', '19a9']) assert.strictEqual(GF.parseYear(y, 1995, 2026).ok, false, y); assert(GF.parseYear('', 1995, 2026).blank); });
+
+// ---- Homepage search: hardware and games together ----
+const all = (q) => GF.searchAll(q, 6);
+t('search: PS5 and PlayStation 5 lead to the PlayStation 5', () => { for (const q of ['PS5', 'PlayStation 5', 'ps 5']) { const r = all(q); assert(r.hardwareFirst && r.hardware[0].id === 'c-45', q); } });
+t('search: Switch 2 leads to its console', () => { const r = all('Switch 2'); assert(r.hardwareFirst && r.hardware[0].id === 'c-50'); });
+t('search: Genesis and Mega Drive lead to the same hardware, games kept', () => { for (const q of ['Genesis', 'Mega Drive']) { const r = all(q); assert(r.hardware[0].id === 'c-09' && r.games.length, q); } });
+t('search: FF7, Final Fantasy VII, Pokémon and Pokemon still find games first', () => { assert.strictEqual(all('FF7').games[0].id, 'final-fantasy-vii-ps1'); assert.strictEqual(all('Final Fantasy VII').games[0].id, 'final-fantasy-vii-ps1'); for (const q of ['Pokémon', 'Pokemon']) { const r = all(q); assert(!r.hardwareFirst && r.games.length >= 6, q); } });
+t('search: handheld models by alias', () => { assert.strictEqual(all('ds lite').hardware[0].id, 'c-61'); assert.strictEqual(all('gba sp').hardware[0].id, 'c-59'); assert.strictEqual(all('steam deck').hardware[0].id, 'c-47'); });
+t('search: no results is empty, not an error', () => { const r = all('xyzzq'); assert(!r.hardware.length && !r.games.length); });
+t('hardware destinations: hubs for library consoles, own pages for the rest', () => { assert.strictEqual(GF.hwUrl(data.hardware.find((h) => h.id === 'c-11')), '/consoles/game-boy/'); assert.strictEqual(GF.hwUrl(data.hardware.find((h) => h.id === 'c-45')), '/consoles/playstation-5/'); assert.strictEqual(GF.hwUrl(data.hardware.find((h) => h.id === 'c-42')), '/handhelds/nintendo-switch-lite/'); });
+
+// ---- Share card summaries and link previews (async: ES modules) ----
+(async () => {
+  const C = await import(path.join(ROOT, 'netlify/edge-functions/lib/gf-card.js'));
+  const E = await import(path.join(ROOT, 'netlify/edge-functions/childhood-share.js'));
+  const O = (await import(path.join(ROOT, 'netlify/edge-functions/og-card.js'))).default;
+  t('summary: round trip and bounds', () => {
+    const s = { cur: 'GBP', now: 4782, then: 1203, consoles: 3, games: 27, y1: 1992, y2: 2001 };
+    assert.deepStrictEqual(C.parseSummary(C.encodeSummary(s)), s);
+    for (const bad of ['', '1.EUR.1.1.1.1.-.-', '1.USD.0.1.1.1.-.-', '1.USD.5.1.0.0.-.-', '1.USD.5.1.1.1.2001.1990', '1.USD.5.1.1.1.1990.-', '1.USD.<b>.1.1.1.-.-', '2.USD.5.1.1.1.-.-', '1.USD.5.1.300.1.-.-', '1.USD.' + '9'.repeat(70)]) assert.strictEqual(C.parseSummary(bad), null, bad);
+  });
+  t('card text: pluralised counts, no invented years', () => {
+    const a = C.cardText({ cur: 'USD', now: 100, then: 50, consoles: 1, games: 1, y1: null, y2: null }); assert.strictEqual(a.line, '1 CONSOLE · 1 GAME'); assert.strictEqual(a.big, '$100');
+    const b = C.cardText({ cur: 'JPY', now: 30000, then: 0, consoles: 0, games: 2, y1: 1995, y2: 1995 }); assert.strictEqual(b.line, '2 GAMES · 1995'); assert.strictEqual(b.big, '¥30,000'); assert.strictEqual(b.then, '');
+  });
+  for (const [w, h] of [[1200, 630], [1080, 1350]]) {
+    const png = Buffer.from(await C.encodePNG(C.drawCard(C.cardText({ cur: 'GBP', now: 4782, then: 1203, consoles: 3, games: 27, y1: 1992, y2: 2001 }), w, h), (b) => require('zlib').deflateSync(b)));
+    t(`card ${w}x${h}`, () => { assert.strictEqual(png.readUInt32BE(0), 0x89504e47); assert.strictEqual(png.readUInt32BE(16), w); assert.strictEqual(png.readUInt32BE(20), h); });
+  }
+  if (fs.existsSync(path.join(DIST, 'what-did-your-childhood-cost/index.html'))) {
+    const base = fs.readFileSync(path.join(DIST, 'what-did-your-childhood-cost/index.html'), 'utf8');
+    const ctx = { next: async () => new Response(base, { headers: { 'content-type': 'text/html; charset=utf-8' } }) };
+    const get = async (q) => (await E.default(new Request('https://gameflation.com/what-did-your-childhood-cost/' + q), ctx)).text();
+    const a = await get('?c=GBP&i=c-11&s=1.GBP.4782.1203.3.27.1992.2001'), b = await get('?c=USD&i=c-11&s=1.USD.999.100.1.0.-.-'), plain = await get('?c=USD&i=c-11'), evil = await get('?s=1.USD.%3Cscript%3E.1.1.1.-.-');
+    t('link preview: personalised OG and Twitter tags in the first HTML response', () => { assert(a.includes('<meta property="og:title" content="My childhood cost £4,782 in today&#39;s money | Gameflation">') || a.includes("My childhood cost £4,782 in today's money")); assert(a.includes('og:image" content="https://gameflation.com/og/childhood.png?s=1.GBP.4782.1203.3.27.1992.2001"')); assert(a.includes('name="twitter:card" content="summary_large_image"')); });
+    t('link preview: two links never share artwork or text', () => { const img = (h) => h.match(/og:image" content="([^"]+)"/)[1]; assert.notStrictEqual(img(a), img(b)); assert(b.includes('$999') && !b.includes('£4,782')); });
+    t('link preview: shared variants noindex and canonical to the base tool', () => { assert(a.includes('content="noindex, follow"') && a.includes('<link rel="canonical" href="https://gameflation.com/what-did-your-childhood-cost/">')); });
+    t('link preview: no summary or a bad one leaves the page untouched', () => { assert.strictEqual(plain, base); assert.strictEqual(evil, base); assert(!/<script>\.1/.test(evil)); });
+    const ok = await O(new Request('https://gameflation.com/og/childhood.png?s=1.GBP.4782.1203.3.27.1992.2001')), bad = await O(new Request('https://gameflation.com/og/childhood.png?s=nope'));
+    const okB = Buffer.from(await ok.arrayBuffer());
+    t('card image: valid summary draws a PNG; anything else gets the static card', () => { assert.strictEqual(ok.headers.get('content-type'), 'image/png'); assert.strictEqual(okB.readUInt32BE(16), 1200); assert.strictEqual(bad.status, 302); assert(/\/og\/childhood-card\.png$/.test(bad.headers.get('location'))); assert(/query=s/.test(ok.headers.get('netlify-vary'))); });
+  }
+  console.log(`${passed} passed, ${failed} failed`);
+  if (failed) { console.error(fails.slice(0, 40).join('\n')); process.exit(1); }
+})();
+
