@@ -28651,13 +28651,17 @@
      "currency": "GBP",
      "date": "2002-05-24",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/reviews/ff10.shtml",
+     "sourceType": "review",
+     "source": "DVDfever.co.uk, Final Fantasy X review for Sony PlayStation 2, posted 11 May 2002",
+     "note": "DVDfever's PS2 review (UK release month) gives 'Price: £44.99' in its product box. May be a typical shop price rather than an official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -28795,13 +28799,17 @@
      "currency": "GBP",
      "date": "2007-02-23",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.trustedreviews.com/Final-Fantasy-XII-review",
+     "sourceType": "review",
+     "source": "TrustedReviews, Final Fantasy XII review (undated page, review from the 2007 PAL release)",
+     "note": "Review's Key Specifications box gives 'Review Price £29.99'. This is the price the reviewer quoted (likely a typical shop price), not a confirmed publisher RRP; the page has no visible date.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -29015,13 +29023,17 @@
      "currency": "GBP",
      "date": "2006-09-29",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.coventrytelegraph.net/whats-on/find-things-to-do/improving-capture-your-heart-again-3122631",
+     "sourceType": "newspaper review",
+     "source": "Coventry Telegraph, Kingdom Hearts 2 review (PS2), c. 2006, undated on page",
+     "note": "Newspaper review fact box lists Platform PS2, 'Price: #39.99' (the # is the archive's broken £ sign). Page shows no date; not stated whether RRP or shop price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -29142,13 +29154,17 @@
      "currency": "USD",
      "date": "2005-03-22",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/god-of-war-descends-on-the-ps2/1100-6120903/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'God of War descends on the PS2', 22 Mar 2005",
+     "note": "Launch-day ship story says the game is rated M and has an SRP of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -29576,13 +29592,17 @@
      "currency": "GBP",
      "date": "2001-12",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/jakdax/",
+     "sourceType": "review",
+     "source": "DVDfever.co.uk, Jak and Daxter: The Precursor Legacy review for Sony PlayStation 2 (launch-era review, re-posted 18 Jan 2018)",
+     "note": "DVDfever's PS2 review product box gives 'Price: £39.99'. Original review is from the launch period but the page carries a 2018 repost date; may be a shop price rather than RRP.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -29702,13 +29722,17 @@
      "currency": "USD",
      "date": "2003-08-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/8/25/reviews/11987-ps2-review-madden-nfl-football-2004/",
+     "sourceType": "review",
+     "source": "WorthPlaying, 'PS2 Review - Madden NFL Football 2004', 25 Aug 2003",
+     "note": "Launch-period PS2 review says the game is worth its $49.99 retail price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30404,13 +30428,17 @@
      "currency": "USD",
      "date": "2005-05-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.austinchronicle.com/screens/small-screen-blockbusters-11672487/",
+     "sourceType": "contemporary newspaper games preview",
+     "source": "Austin Chronicle, 'Screens String' summer games preview by Marcel Meyer, 29 Apr 2005",
+     "note": "Pre-launch preview lists the game as LucasArts, $49.99, platform Xbox/PS2, shipping 5 May. Single price given for both Xbox and PS2.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30609,13 +30637,17 @@
      "currency": "USD",
      "date": "2002-08-12",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.austinchronicle.com/screens/reindeer-games-11714427/",
+     "sourceType": "contemporary newspaper holiday gift guide",
+     "source": "Austin Chronicle, 'Reindeer Games' gift guide by Mark Fagan, 13 Dec 2002",
+     "note": "Gift-guide entry lists Madden NFL 2003, EA Sports, PlayStation2, $49.99. Printed four months after release, so it shows the standard price that season rather than a launch-day listing; replaces the round-1 lead that gave one EA Store price for all formats.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -30764,13 +30796,17 @@
      "currency": "GBP",
      "date": "2002-12-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/getaway",
+     "sourceType": "review",
+     "source": "DVDfever, The Getaway (PlayStation 2) review by Dom Robinson (republished on current site; original review c. 2002-03)",
+     "note": "Review's product box lists the price as £39.99 for the PS2 game, distributed by Sony. Not labelled RRP, so it may be a shop price.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "JP",
@@ -33407,13 +33443,17 @@
      "currency": "USD",
      "date": "2004-11-02",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/scea-sends-killzone-into-battle/1100-6112054/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'SCEA sends Killzone into battle', 2 Nov 2004 (page metadata publish date; byline shows a 2010 migration date)",
+     "note": "Launch story states Killzone carries an SRP of $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34320,13 +34360,17 @@
      "currency": "USD",
      "date": "2004-10-25",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/ace-combat-5-strafes-factory/1100-6110309/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 'Ace Combat 5 strafes factory', 12 Oct 2004 (also 'Ace Combat 5 bundle arrives in the States', 28 Sep 2004)",
+     "note": "Gone-gold story says the PS2-exclusive game will retail for $49.99; a flightstick bundle was $129.99 (not used). The 28 Sep 2004 story also says the game alone retails for $49.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34867,13 +34911,17 @@
      "currency": "USD",
      "date": "2006-06-06",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 19.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2006/6/7/news/33768-wednesday-june-7-2006-shipping-announcements/",
+     "sourceType": "contemporary games news article",
+     "source": "WorthPlaying, 'Wednesday, June 7, 2006 Shipping Announcements', 7 Jun 2006",
+     "note": "Shipping roundup says the PS2 version is now in North American stores with an MSRP of $19.99 (a deliberately low launch price, not a budget re-release).",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "UK",
@@ -34881,13 +34929,17 @@
      "currency": "GBP",
      "date": "2006-06-23",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 19.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.videogamer.com/news/gta-liberty-city-stories-dated-and-priced/",
+     "sourceType": "contemporary games news article",
+     "source": "VideoGamer, 'GTA: Liberty City Stories dated and priced', 19 Apr 2006 (also SPOnG, 'GTA: Liberty City Stories on PS2 in June', 19 Apr 2006)",
+     "note": "Launch-period news says the PS2 version would retail in the UK for £19.99 (SPOnG gives €29.99/£19.99 for Europe, out 9 June). A deliberately low launch price, not a budget re-release. DVD Fever's later review also lists £19.99.",
+     "priceResearch": {
+      "researched": "2026-12-19",
+      "file": "data/sources/price-research/ps2-us-uk-round2-2026-12-19.json"
+     }
     },
     {
      "region": "JP",

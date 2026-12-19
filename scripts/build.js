@@ -244,9 +244,11 @@ function art(g, big) {
 const artCache = {};
 function artOk(u) { if (!(u in artCache)) artCache[u] = fs.existsSync(path.join(ROOT, decodeURI(u))); return artCache[u]; }
 function headline(g) {
-  for (const c of ['USD', 'GBP', 'JPY']) { const f = GF.priceFacts(g, c); if (f.amount != null && f.adjusted) return Object.assign({ cur: c }, f); }
-  for (const c of ['USD', 'GBP', 'JPY']) { const f = GF.priceFacts(g, c); if (f.amount != null) return Object.assign({ cur: c }, f); }
-  return null;
+  for (const c of ['USD', 'GBP']) { const f = GF.priceFacts(g, c); if (f.amount != null && f.adjusted) return Object.assign({ cur: c }, f); }
+  for (const c of ['USD', 'GBP']) { const f = GF.priceFacts(g, c); if (f.amount != null) return Object.assign({ cur: c }, f); }
+  // Japan-only games (never released in the US or UK) still lead with their yen price
+  if (!g.releases.some((r) => ['USD', 'GBP'].includes(r.currency) && r.status !== 'not-released')) { const f = GF.priceFacts(g, 'JPY'); if (f.amount != null) return Object.assign({ cur: 'JPY' }, f); }
+  return null; // never lead with yen: a Japan-only price stays in the game's own table
 }
 function franchisesFor(g) { return data.franchises.filter((f) => f.games.some((e) => e.ref === g.id)); }
 
@@ -269,7 +271,7 @@ function gamePage(g) {
     ? `<p class="gf-answer"><b>${esc(g.title)}</b> launched ${h.release.regionName === 'North America' ? 'in North America' : 'in ' + esc(h.release.regionName)} in ${h.year} at <b>${fmt(h.amount, h.cur)}</b>${h.status === 'estimated' ? '' : ` (${GF.STATUS[h.status].label.toLowerCase()})`}.` +
       (h.adjusted ? ` That is about <b>${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` : '') +
       (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.') + `</p>`
-    : `<p class="gf-answer">We do not have launch-price evidence for <b>${esc(g.title)}</b> yet.</p>`;
+    : `<p class="gf-answer">We have not found the ${g.releases.some((r) => r.currency === 'USD' && r.status !== 'not-released') ? 'US' : 'UK'} launch price for <b>${esc(g.title)}</b> yet.${g.releases.some((r) => r.currency === 'JPY' && r.amount != null) ? ' The Japanese launch price is in the table below.' : ''}</p>`;
   const calc = ['USD', 'GBP', 'JPY'].map((c) => {
     const f = GF.priceFacts(g, c);
     if (!f.adjusted) return '';
@@ -337,7 +339,7 @@ function gameCards(list) {
   const mixed = list.some((x) => x.platform !== list[0].platform);
   return `<ul class="gc-grid">${list.map((g) => {
     const h = headline(g);
-    const price = h ? `${fmt(h.amount, h.cur)}${h.adjusted ? ` → <b>${fmt(h.adjusted.value, h.cur)}</b> today` : ''}` : 'No price yet';
+    const price = h ? `${fmt(h.amount, h.cur)}${h.adjusted ? ` → <b>${fmt(h.adjusted.value, h.cur)}</b> today` : ''}` : 'US price not found yet';
     return `<li><a class="gc" href="/games/${g.id}/"><div class="gc-art">${art(g, false)}</div><span class="gc-t">${esc(g.title)}</span><span class="gc-m">${g.year}${mixed ? ' · ' + esc(PLAT[g.platform].name) : ''}</span><span class="gc-p">${price}</span>${h && h.status !== 'estimated' ? chip(h.status) : ''}</a></li>`;
   }).join('')}</ul>`;
 }
