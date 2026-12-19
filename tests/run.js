@@ -96,7 +96,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('genuine 404 page', () => assert(/noindex/.test(fs.readFileSync(path.join(DIST, '404.html'), 'utf8'))));
   // Every internal link in every generated page resolves
   const broken = new Set();
-  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? (e.name === 'art' ? [] : walk(path.join(d, e.name))) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []);
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? (e.name === 'art' ? [] : walk(path.join(d, e.name))) : e.name.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(e.name) ? [path.join(d, e.name)] : []);
   for (const f of walk(DIST)) {
     const html = fs.readFileSync(f, 'utf8');
     const markup = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
