@@ -4276,25 +4276,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1992",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1992",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -6449,25 +6449,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1992",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1992",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -19079,25 +19079,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1994",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1994",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -20136,25 +20136,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1995",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Not released on its own in this territory. In North America it only appeared later as part of the Arc the Lad Collection (2002)."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1995",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Never released in this territory (the later Arc the Lad Collection was North America only)."
     },
     {
      "region": "JP",
@@ -21511,25 +21511,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "2001",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "2001",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -21896,25 +21896,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1996",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Not released on its own in this territory. In North America it only appeared later as part of the Arc the Lad Collection (2002)."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1996",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Never released in this territory (the later Arc the Lad Collection was North America only)."
     },
     {
      "region": "JP",
@@ -22006,25 +22006,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1997",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1997",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -22501,25 +22501,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1999",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1999",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -22611,25 +22611,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1999",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1999",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
@@ -23161,25 +23161,25 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1997",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1997",
+     "date": null,
      "dateSource": "original-dataset",
      "amount": null,
-     "status": "unknown",
+     "status": "not-released",
      "priceType": null,
      "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "note": "Japan-only release; never released in this territory."
     },
     {
      "region": "JP",
