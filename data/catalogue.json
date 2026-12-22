@@ -28727,13 +28727,17 @@
      "currency": "GBP",
      "date": "2002-03-08",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2002/2/18/news/2399-metal-gear-solid-2-special-press-event/",
+     "sourceType": "publisher press release",
+     "source": "WorthPlaying news, 'Metal Gear Solid 2 Special Press Event' (Konami of Europe release), 18 Feb 2002",
+     "note": "Konami of Europe announcement reproduced by WorthPlaying says the PS2 game launches 8 March 2002 at £39.99 (publisher's stated price, effectively the RRP).",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "JP",
@@ -32199,13 +32203,17 @@
      "currency": "USD",
      "date": "2005-03-01",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.triblive.com/news/third-release-of-devil-is-so-hard-it-will-make-you-cry/",
+     "sourceType": "review",
+     "source": "Pittsburgh Tribune-Review (TribLIVE), J.C. Schisler review of Devil May Cry 3, 28 Apr 2005",
+     "note": "Review details box lists platform PS2 and retail price $49.99, about two months after US launch.",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "UK",
@@ -32563,13 +32571,17 @@
      "currency": "GBP",
      "date": "2005-11-18",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/inbrx05/",
+     "sourceType": "review",
+     "source": "DVDfever, 'DVDs and Games: In Brief Vol.11: Xmas 2005' (Christmas 2005 round-up, reposted on the site in 2018)",
+     "note": "UK round-up lists the game under its UK title Ratchet Gladiator as £29.99, PS2, Sony, 'out now'; the text also calls it Ratchet: Deadlocked. Price not labelled as RRP, but Sony titles in the same list (Jak X, EyeToy Play 3) are also £29.99.",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "JP",
@@ -33675,13 +33687,17 @@
      "currency": "GBP",
      "date": "2001-07-13",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/atvoff/",
+     "sourceType": "review",
+     "source": "DVDfever, 'ATV Offroad on PS2' review by Dominic Robinson (review copyright 2001, reposted 18 Apr 2017)",
+     "note": "ATV Offroad Fury was sold in Europe as 'ATV Offroad' by Sony. DVDfever's PS2 review lists Price: £39.99, distributed by Sony. Reviewer's quoted price, not stated as RRP.",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "JP",
@@ -33869,13 +33885,17 @@
      "currency": "USD",
      "date": "2004-06-29",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.washingtontimes.com/news/2004/jul/16/20040716-083944-2480r/",
+     "sourceType": "newspaper review column",
+     "source": "The Washington Times, 'Zadzooks!' column by Joseph Szadkowski, 16 Jul 2004",
+     "note": "Launch-period review gives Spider-Man 2 at $49.99 and names Xbox, PlayStation 2 and GameCube as the platforms, so the price covers the PS2 version.",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "UK",
@@ -34291,13 +34311,17 @@
      "currency": "USD",
      "date": "2002-11-19",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://mi6-hq.com/sections/nfgame",
+     "sourceType": "publisher press release",
+     "source": "EA PS2 launch press release (Redwood City, 19 Nov 2002), reproduced on MI6-HQ.com NightFire game page",
+     "note": "EA's PS2 ship release, copied on the MI6-HQ fan site, gives an MSRP of US$49.95. University Daily Kansan review (13 Feb 2003) separately says about $50 on PS2.",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "UK",
@@ -34998,13 +35022,17 @@
      "currency": "GBP",
      "date": "2003-02-14",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/mkda",
+     "sourceType": "review",
+     "source": "DVDfever, 'Mortal Kombat: Deadly Alliance' PS2 review by Dom Robinson (original c.2003 review, reposted on site 27 Jan 2018)",
+     "note": "DVDfever's PS2 review fact box lists Price: £39.99. UK site, reviewer's quoted price (not stated as RRP or a shop price).",
+     "priceResearch": {
+      "researched": "2026-12-22",
+      "file": "data/sources/price-research/ps2-us-uk-round3-2026-12-22.json"
+     }
     },
     {
      "region": "JP",
