@@ -1,0 +1,38 @@
+[
+ {
+  "title": "Ratchet & Clank: Going Commando",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine scan",
+  "source": "PSM2 (UK) issue 42, December 2003, review of 'Ratchet & Clank 2: Locked and Loaded' (UK title), fact box (scan page index 73)",
+  "url": "https://archive.org/details/psm-2-issue-42-december-2003",
+  "note": "PSM2's UK review fact box (PAL UK code; developer Insomniac Games, publisher Sony) lists the price as £39.99. Magazine's quoted price, not an official RRP. UK title was 'Locked and Loaded'."
+ },
+ {
+  "title": "Tony Hawk's Pro Skater 3",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine scan",
+  "source": "PSM2 (UK) issue 17, Xmas 2001, review of Tony Hawk's Pro Skater 3, fact box (scan page index 56)",
+  "url": "https://archive.org/details/psm-2-issue-17-xmas-2001",
+  "note": "PSM2's review fact box (PAL UK, developer Neversoft) shows the price; the scan's OCR reads '£3999', i.e. £39.99 with the decimal point lost. Magazine's quoted price, not an official RRP. Worth a visual check of the scan page."
+ },
+ {
+  "title": "WWE SmackDown! Shut Your Mouth",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine scan",
+  "source": "PSM2 (UK) issue 29, December 2002, review of WWE SmackDown! Shut Your Mouth, fact box (scan page index 64)",
+  "url": "https://archive.org/details/psm-2-issue-29-december-2002",
+  "note": "PSM2's review fact box (PAL UK; developer Yuke's, publisher THQ, fighting) gives the price as £44.99. Magazine's quoted price, not an official RRP."
+ }
+]
