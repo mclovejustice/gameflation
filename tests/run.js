@@ -293,6 +293,16 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     assert.deepStrictEqual(C.parseSummary(C.encodeSummary(s)), s);
     for (const bad of ['', '1.EUR.1.1.1.1.-.-', '1.USD.0.1.1.1.-.-', '1.USD.5.1.0.0.-.-', '1.USD.5.1.1.1.2001.1990', '1.USD.5.1.1.1.1990.-', '1.USD.<b>.1.1.1.-.-', '2.USD.5.1.1.1.-.-', '1.USD.5.1.300.1.-.-', '1.USD.' + '9'.repeat(70)]) assert.strictEqual(C.parseSummary(bad), null, bad);
   });
+  t('facts sit on the game they describe (no fact names another catalogue game without naming its own)', () => {
+    const titles = games.map((g) => g.title).filter((x) => x.length > 6), bad = [];
+    for (const g of games) for (const f of g.facts || []) {
+      const own = g.title.split(':')[0].split(' ').slice(0, 2).join(' ').toLowerCase(), x = f.text.toLowerCase();
+      if (x.includes(own)) continue;
+      const hit = titles.find((o) => o !== g.title && x.includes(o.toLowerCase()) && !g.title.toLowerCase().includes(o.toLowerCase()));
+      if (hit) bad.push(`${g.id} <- ${hit}`);
+    }
+    assert.deepStrictEqual(bad, []);
+  });
   t('card text: pluralised counts, no invented years', () => {
     const a = C.cardText({ cur: 'USD', now: 100, then: 50, consoles: 1, games: 1, y1: null, y2: null }); assert.strictEqual(a.line, '1 CONSOLE · 1 GAME'); assert.strictEqual(a.big, '$100');
     const b = C.cardText({ cur: 'JPY', now: 30000, then: 0, consoles: 0, games: 2, y1: 1995, y2: 1995 }); assert.strictEqual(b.line, '2 GAMES · 1995'); assert.strictEqual(b.big, '¥30,000'); assert.strictEqual(b.then, '');
