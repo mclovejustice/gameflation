@@ -1199,7 +1199,12 @@
    "rating": 5,
    "sales": "2M",
    "desc": "Up up down down left right left right B A. The game that made the Konami Code famous.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "💀",
+     "text": "Contra was brutal — until players discovered the Konami Code (up up down down left right left right B A) which granted 30 lives. The code became the most famous cheat in gaming history."
+    }
+   ],
    "art": "/art/nes/Contra (USA).png",
    "releases": [
     {
@@ -1254,16 +1259,7 @@
    "rating": 3,
    "sales": "2M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "💀",
-     "text": "Contra was brutal — until players discovered the Konami Code (up up down down left right left right B A) which granted 30 lives. The code became the most famous cheat in gaming history."
-    },
-    {
-     "icon": "💰",
-     "text": "At $44.99 in 1988, Contra two-player simultaneous mode was a major selling point — families bought it specifically because two people could play at the same time on one console."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Double Dribble (USA).png",
    "releases": [
     {
@@ -11318,10 +11314,6 @@
    "desc": "Bigger, bolder sequel. Interconnected worlds, more moves, unforgettable moments.",
    "facts": [
     {
-     "icon": "🗺️",
-     "text": "Rainbow Road on N64 is 7 kilometres long — the longest Mario Kart track ever made. Without walls, at high speed, falling off is almost certain. It remains the most notorious track in the series."
-    },
-    {
      "icon": "🧩",
      "text": "The worlds of Banjo-Tooie are linked to one another, so something you do in one level can open a path in another."
     }
@@ -14116,16 +14108,7 @@
    "rating": 5,
    "sales": "31.37M",
    "desc": "Gotta catch em all. The phenomenon that swept the world. 151 Pokémon, two versions, one obsession.",
-   "facts": [
-    {
-     "icon": "🟩",
-     "text": "Tetris was bundled with the Game Boy at launch and is the primary reason the Game Boy won the handheld war against the technically superior Atari Lynx and Sega Game Gear."
-    },
-    {
-     "icon": "📦",
-     "text": "Tetris on Game Boy has sold 35 million copies. Nintendo deal to secure the rights triggered an international legal dispute involving the Soviet government."
-    }
-   ],
+   "facts": [],
    "art": "/art/gb/Pokemon---Red-Version--USA--Europe-.png",
    "releases": [
     {
@@ -14237,7 +14220,16 @@
    "rating": 5,
    "sales": "35M",
    "desc": "The game that sold the Game Boy. Bundled in most regions. The greatest puzzle game ever made.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🟩",
+     "text": "Tetris was bundled with the Game Boy at launch and is the primary reason the Game Boy won the handheld war against the technically superior Atari Lynx and Sega Game Gear."
+    },
+    {
+     "icon": "📦",
+     "text": "Tetris on Game Boy has sold 35 million copies. Nintendo deal to secure the rights triggered an international legal dispute involving the Soviet government."
+    }
+   ],
    "art": "/art/gb/Tetris--World---Rev-A-.png",
    "releases": [
     {

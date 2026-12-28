@@ -42,7 +42,7 @@ module.exports = function makeFranchisePages(ctx) {
       if (g) taken.add(g.id);
       const usd = (g && usPrice(g) != null && Math.abs(g.year - e.year) <= 1) ? usPrice(g) : e.usd;
       const adj = usd != null ? GF.adjust(usd, 'USD', e.year) : null;
-      return { title: e.title, year: e.year, usd, adj: adj ? adj.value : null, g };
+      return { title: e.title, year: e.year, usd, adj: adj ? adj.value : null, g, art: e.art, artW: e.artW, artH: e.artH };
     });
   }
   function alsoInCatalogue(f, list) {
@@ -80,7 +80,7 @@ module.exports = function makeFranchisePages(ctx) {
 
   function gameCard(e) {
     const g = e.g;
-    const img = cover(g, 'fx-g-art', true);
+    const img = cover(g, 'fx-g-art', true) || ((e.art && artOk(e.art)) ? `<img class="fx-g-art" src="${esc(encodeURI(e.art))}" alt="${esc(e.title)} cover art" width="${e.artW || 480}" height="${e.artH || 480}" loading="lazy" decoding="async">` : '');
     const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : '<span>US price not found yet</span>';
     const story = g ? (EDITORIAL[g.id] || g.desc || '') : '';
     const fact = g && Array.isArray(g.facts) && g.facts[0] ? fillAdj(g.facts[0].text) : '';

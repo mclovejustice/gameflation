@@ -62,42 +62,66 @@
     "year": 2006,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/super-mario-5.webp",
+    "artW": 256,
+    "artH": 230,
+    "artSource": "Wikipedia: New Super Mario Bros."
    },
    {
     "title": "Super Mario Galaxy",
     "year": 2007,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/super-mario-6.webp",
+    "artW": 256,
+    "artH": 362,
+    "artSource": "Wikipedia: Super Mario Galaxy"
    },
    {
     "title": "Super Mario Galaxy 2",
     "year": 2010,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/super-mario-7.webp",
+    "artW": 250,
+    "artH": 354,
+    "artSource": "Wikipedia: Super Mario Galaxy 2"
    },
    {
     "title": "Super Mario 3D World",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/super-mario-8.webp",
+    "artW": 250,
+    "artH": 353,
+    "artSource": "Wikipedia: Super Mario 3D World"
    },
    {
     "title": "Super Mario Odyssey",
     "year": 2017,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/super-mario-9.webp",
+    "artW": 300,
+    "artH": 300,
+    "artSource": "Wikipedia: Super Mario Odyssey"
    },
    {
     "title": "Super Mario Bros. Wonder",
     "year": 2023,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/super-mario-10.webp",
+    "artW": 298,
+    "artH": 296,
+    "artSource": "Wikipedia: Super Mario Bros. Wonder"
    }
   ]
  },
@@ -171,42 +195,66 @@
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-6.webp",
+    "artW": 256,
+    "artH": 309,
+    "artSource": "Wikipedia: The Legend of Zelda: The Wind Waker"
    },
    {
     "title": "Twilight Princess",
     "year": 2006,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-7.webp",
+    "artW": 250,
+    "artH": 354,
+    "artSource": "Wikipedia: The Legend of Zelda: Twilight Princess"
    },
    {
     "title": "Skyward Sword",
     "year": 2011,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-8.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: The Legend of Zelda: Skyward Sword"
    },
    {
     "title": "A Link Between Worlds",
     "year": 2013,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-9.webp",
+    "artW": 250,
+    "artH": 250,
+    "artSource": "Wikipedia: The Legend of Zelda: A Link Between Worlds"
    },
    {
     "title": "Breath of the Wild",
     "year": 2017,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-10.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: The Legend of Zelda: Breath of the Wild"
    },
    {
     "title": "Tears of the Kingdom",
     "year": 2023,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-11.webp",
+    "artW": 268,
+    "artH": 372,
+    "artSource": "Wikipedia: The Legend of Zelda: Tears of the Kingdom"
    }
   ]
  },
@@ -294,28 +342,44 @@
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/final-fantasy-8.webp",
+    "artW": 250,
+    "artH": 310,
+    "artSource": "Wikipedia: Final Fantasy XIII"
    },
    {
     "title": "Final Fantasy XV",
     "year": 2016,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/final-fantasy-9.webp",
+    "artW": 281,
+    "artH": 355,
+    "artSource": "Wikipedia: Final Fantasy XV"
    },
    {
     "title": "Final Fantasy VII Remake",
     "year": 2020,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/final-fantasy-10.webp",
+    "artW": 264,
+    "artH": 377,
+    "artSource": "Wikipedia: Final Fantasy VII Remake"
    },
    {
     "title": "Final Fantasy XVI",
     "year": 2023,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/final-fantasy-11.webp",
+    "artW": 300,
+    "artH": 330,
+    "artSource": "Wikipedia: Final Fantasy XVI"
    }
   ]
  },
@@ -361,7 +425,11 @@
     "year": 1993,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/sonic-the-hedgehog-2.webp",
+    "artW": 242,
+    "artH": 409,
+    "artSource": "Wikipedia: Sonic CD"
    },
    {
     "title": "Sonic the Hedgehog 3",
@@ -403,21 +471,33 @@
     "year": 2011,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/sonic-the-hedgehog-8.webp",
+    "artW": 295,
+    "artH": 337,
+    "artSource": "Wikipedia: Sonic Generations"
    },
    {
     "title": "Sonic Mania",
     "year": 2017,
     "usd": 19.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/sonic-the-hedgehog-9.webp",
+    "artW": 300,
+    "artH": 333,
+    "artSource": "Wikipedia: Sonic Mania"
    },
    {
     "title": "Sonic Frontiers",
     "year": 2022,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/sonic-the-hedgehog-10.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: Sonic Frontiers"
    }
   ]
  },
@@ -484,35 +564,55 @@
     "year": 1995,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mega-man-5.webp",
+    "artW": 250,
+    "artH": 183,
+    "artSource": "Wikipedia: Mega Man 7"
    },
    {
     "title": "Mega Man X4",
     "year": 1997,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mega-man-6.webp",
+    "artW": 295,
+    "artH": 338,
+    "artSource": "Wikipedia: Mega Man X4"
    },
    {
     "title": "Mega Man 9",
     "year": 2008,
     "usd": 9.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mega-man-7.webp",
+    "artW": 219,
+    "artH": 260,
+    "artSource": "Wikipedia: Mega Man 9"
    },
    {
     "title": "Mega Man 10",
     "year": 2010,
     "usd": 9.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mega-man-8.webp",
+    "artW": 250,
+    "artH": 333,
+    "artSource": "Wikipedia: Mega Man 10"
    },
    {
     "title": "Mega Man 11",
     "year": 2018,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mega-man-9.webp",
+    "artW": 295,
+    "artH": 338,
+    "artSource": "Wikipedia: Mega Man 11"
    }
   ]
  },
@@ -558,7 +658,11 @@
     "year": 1990,
     "usd": 44.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-2.webp",
+    "artW": 277,
+    "artH": 377,
+    "artSource": "Wikipedia: Castlevania III: Dracula's Curse"
    },
    {
     "title": "Super Castlevania IV",
@@ -586,42 +690,66 @@
     "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-6.webp",
+    "artW": 382,
+    "artH": 261,
+    "artSource": "Wikipedia: Castlevania (1999 video game)"
    },
    {
     "title": "Circle of the Moon",
     "year": 2001,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-7.webp",
+    "artW": 277,
+    "artH": 266,
+    "artSource": "Wikipedia: Castlevania: Circle of the Moon"
    },
    {
     "title": "Aria of Sorrow",
     "year": 2003,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-8.webp",
+    "artW": 256,
+    "artH": 256,
+    "artSource": "Wikipedia: Castlevania: Aria of Sorrow"
    },
    {
     "title": "Dawn of Sorrow",
     "year": 2005,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-9.webp",
+    "artW": 332,
+    "artH": 301,
+    "artSource": "Wikipedia: Castlevania: Dawn of Sorrow"
    },
    {
     "title": "Order of Ecclesia",
     "year": 2008,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-10.webp",
+    "artW": 256,
+    "artH": 230,
+    "artSource": "Wikipedia: Castlevania: Order of Ecclesia"
    },
    {
     "title": "Lords of Shadow",
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/castlevania-11.webp",
+    "artW": 256,
+    "artH": 315,
+    "artSource": "Wikipedia: Castlevania: Lords of Shadow"
    }
   ]
  },
@@ -674,7 +802,11 @@
     "year": 1996,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/street-fighter-3.webp",
+    "artW": 277,
+    "artH": 359,
+    "artSource": "Wikipedia: Street Fighter Alpha"
    },
    {
     "title": "Street Fighter Alpha 2",
@@ -702,21 +834,33 @@
     "year": 2009,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/street-fighter-7.webp",
+    "artW": 250,
+    "artH": 348,
+    "artSource": "Wikipedia: Street Fighter IV"
    },
    {
     "title": "Street Fighter V",
     "year": 2016,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/street-fighter-8.webp",
+    "artW": 300,
+    "artH": 298,
+    "artSource": "Wikipedia: Street Fighter V"
    },
    {
     "title": "Street Fighter 6",
     "year": 2023,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/street-fighter-9.webp",
+    "artW": 282,
+    "artH": 354,
+    "artSource": "Wikipedia: Street Fighter 6"
    }
   ]
  },
@@ -783,49 +927,77 @@
     "year": 1998,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-5.webp",
+    "artW": 288,
+    "artH": 300,
+    "artSource": "Wikipedia: Mortal Kombat 4"
    },
    {
     "title": "Deadly Alliance",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-6.webp",
+    "artW": 233,
+    "artH": 350,
+    "artSource": "Wikipedia: Mortal Kombat: Deadly Alliance"
    },
    {
     "title": "Deception",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-7.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: Mortal Kombat: Deception"
    },
    {
     "title": "Mortal Kombat (2011)",
     "year": 2011,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-8.webp",
+    "artW": 300,
+    "artH": 332,
+    "artSource": "Wikipedia: Mortal Kombat (2011 video game)"
    },
    {
     "title": "Mortal Kombat X",
     "year": 2015,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-9.webp",
+    "artW": 274,
+    "artH": 364,
+    "artSource": "Wikipedia: Mortal Kombat X"
    },
    {
     "title": "Mortal Kombat 11",
     "year": 2019,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-10.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Mortal Kombat 11"
    },
    {
     "title": "Mortal Kombat 1",
     "year": 2023,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/mortal-kombat-11.webp",
+    "artW": 288,
+    "artH": 346,
+    "artSource": "Wikipedia: Mortal Kombat 1"
    }
   ]
  },
@@ -885,7 +1057,11 @@
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-4.webp",
+    "artW": 259,
+    "artH": 345,
+    "artSource": "Wikipedia: Resident Evil Zero"
    },
    {
     "title": "Resident Evil 4",
@@ -899,42 +1075,66 @@
     "year": 2009,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-6.webp",
+    "artW": 256,
+    "artH": 314,
+    "artSource": "Wikipedia: Resident Evil 5"
    },
    {
     "title": "Resident Evil 7",
     "year": 2017,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-7.webp",
+    "artW": 250,
+    "artH": 370,
+    "artSource": "Wikipedia: Resident Evil 7: Biohazard"
    },
    {
     "title": "Resident Evil 2 Remake",
     "year": 2019,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-8.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Resident Evil 2 (2019 video game)"
    },
    {
     "title": "Resident Evil Village",
     "year": 2021,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-9.webp",
+    "artW": 250,
+    "artH": 375,
+    "artSource": "Wikipedia: Resident Evil Village"
    },
    {
     "title": "Resident Evil 4 Remake",
     "year": 2023,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-10.webp",
+    "artW": 259,
+    "artH": 388,
+    "artSource": "Wikipedia: Resident Evil 4 (2023 video game)"
    },
    {
     "title": "Resident Evil 9: Requiem",
     "year": 2026,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/resident-evil-11.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Resident Evil Requiem"
    }
   ]
  },
@@ -980,7 +1180,11 @@
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/gran-turismo-2.webp",
+    "artW": 268,
+    "artH": 372,
+    "artSource": "Wikipedia: Gran Turismo 3: A-Spec"
    },
    {
     "title": "Gran Turismo 4",
@@ -994,28 +1198,44 @@
     "year": 2008,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/gran-turismo-4.webp",
+    "artW": 296,
+    "artH": 336,
+    "artSource": "Wikipedia: Gran Turismo 5 Prologue"
    },
    {
     "title": "Gran Turismo 5",
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/gran-turismo-5.webp",
+    "artW": 256,
+    "artH": 295,
+    "artSource": "Wikipedia: Gran Turismo 5"
    },
    {
     "title": "Gran Turismo 6",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/gran-turismo-6.webp",
+    "artW": 250,
+    "artH": 288,
+    "artSource": "Wikipedia: Gran Turismo 6"
    },
    {
     "title": "Gran Turismo 7",
     "year": 2022,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/gran-turismo-7.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Gran Turismo 7"
    }
   ]
  },
@@ -1054,7 +1274,11 @@
     "year": 1997,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/crash-bandicoot-1.webp",
+    "artW": 300,
+    "artH": 303,
+    "artSource": "Wikipedia: Crash Bandicoot 2: Cortex Strikes Back"
    },
    {
     "title": "Crash Bandicoot: Warped",
@@ -1089,21 +1313,33 @@
     "year": 2004,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/crash-bandicoot-6.webp",
+    "artW": 252,
+    "artH": 319,
+    "artSource": "Wikipedia: Crash Twinsanity"
    },
    {
     "title": "Crash N. Sane Trilogy",
     "year": 2017,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/crash-bandicoot-7.webp",
+    "artW": 281,
+    "artH": 354,
+    "artSource": "Wikipedia: Crash Bandicoot N. Sane Trilogy"
    },
    {
     "title": "Crash Bandicoot 4: It's About Time",
     "year": 2020,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/crash-bandicoot-8.webp",
+    "artW": 316,
+    "artH": 316,
+    "artSource": "Wikipedia: Crash Bandicoot 4: It's About Time"
    }
   ]
  },
@@ -1142,7 +1378,11 @@
     "year": 1990,
     "usd": null,
     "usdStatus": "unknown",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metal-gear-1.webp",
+    "artW": 272,
+    "artH": 367,
+    "artSource": "Wikipedia: Metal Gear 2: Solid Snake"
    },
    {
     "title": "Metal Gear Solid",
@@ -1156,35 +1396,55 @@
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metal-gear-3.webp",
+    "artW": 260,
+    "artH": 368,
+    "artSource": "Wikipedia: Metal Gear Solid 2: Sons of Liberty"
    },
    {
     "title": "Metal Gear Solid 3",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metal-gear-4.webp",
+    "artW": 266,
+    "artH": 375,
+    "artSource": "Wikipedia: Metal Gear Solid 3: Snake Eater"
    },
    {
     "title": "Metal Gear Solid 4",
     "year": 2008,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metal-gear-5.webp",
+    "artW": 294,
+    "artH": 339,
+    "artSource": "Wikipedia: Metal Gear Solid 4: Guns of the Patriots"
    },
    {
     "title": "Metal Gear Rising",
     "year": 2013,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metal-gear-6.webp",
+    "artW": 250,
+    "artH": 307,
+    "artSource": "Wikipedia: Metal Gear Rising: Revengeance"
    },
    {
     "title": "MGSV: The Phantom Pain",
     "year": 2015,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metal-gear-7.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Metal Gear Solid V: The Phantom Pain"
    }
   ]
  },
@@ -1244,56 +1504,88 @@
     "year": 2003,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-4.webp",
+    "artW": 446,
+    "artH": 223,
+    "artSource": "Wikipedia: Pokémon Ruby and Sapphire"
    },
    {
     "title": "Pokémon FireRed & LeafGreen",
     "year": 2004,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-5.webp",
+    "artW": 446,
+    "artH": 223,
+    "artSource": "Wikipedia: Pokémon FireRed and LeafGreen"
    },
    {
     "title": "Pokémon Diamond & Pearl",
     "year": 2007,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-6.webp",
+    "artW": 472,
+    "artH": 211,
+    "artSource": "Wikipedia: Pokémon Diamond and Pearl"
    },
    {
     "title": "Pokémon Black & White",
     "year": 2011,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-7.webp",
+    "artW": 471,
+    "artH": 211,
+    "artSource": "Wikipedia: Pokémon Black and White"
    },
    {
     "title": "Pokémon X & Y",
     "year": 2013,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-8.webp",
+    "artW": 476,
+    "artH": 209,
+    "artSource": "Wikipedia: Pokémon X and Y"
    },
    {
     "title": "Pokémon Sun & Moon",
     "year": 2016,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-9.webp",
+    "artW": 474,
+    "artH": 210,
+    "artSource": "Wikipedia: Pokémon Sun and Moon"
    },
    {
     "title": "Pokémon Sword & Shield",
     "year": 2019,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-10.webp",
+    "artW": 446,
+    "artH": 223,
+    "artSource": "Wikipedia: Pokémon Sword and Shield"
    },
    {
     "title": "Pokémon Scarlet & Violet",
     "year": 2022,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/pokemon-11.webp",
+    "artW": 420,
+    "artH": 237,
+    "artSource": "Wikipedia: Pokémon Scarlet and Violet"
    }
   ]
  },
@@ -1346,35 +1638,55 @@
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/grand-theft-auto-3.webp",
+    "artW": 256,
+    "artH": 325,
+    "artSource": "Wikipedia: Grand Theft Auto: Vice City"
    },
    {
     "title": "GTA: San Andreas",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/grand-theft-auto-4.webp",
+    "artW": 284,
+    "artH": 351,
+    "artSource": "Wikipedia: Grand Theft Auto: San Andreas"
    },
    {
     "title": "Grand Theft Auto IV",
     "year": 2008,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/grand-theft-auto-5.webp",
+    "artW": 256,
+    "artH": 320,
+    "artSource": "Wikipedia: Grand Theft Auto IV"
    },
    {
     "title": "Grand Theft Auto V",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/grand-theft-auto-6.webp",
+    "artW": 284,
+    "artH": 351,
+    "artSource": "Wikipedia: Grand Theft Auto V"
    },
    {
     "title": "Grand Theft Auto VI",
     "year": 2025,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/grand-theft-auto-7.webp",
+    "artW": 282,
+    "artH": 353,
+    "artSource": "Wikipedia: Grand Theft Auto VI"
    }
   ]
  },
@@ -1427,7 +1739,11 @@
     "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tomb-raider-3.webp",
+    "artW": 279,
+    "artH": 358,
+    "artSource": "Wikipedia: Tomb Raider: The Last Revelation"
    },
    {
     "title": "Tomb Raider: Chronicles",
@@ -1441,28 +1757,44 @@
     "year": 2006,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tomb-raider-5.webp",
+    "artW": 281,
+    "artH": 354,
+    "artSource": "Wikipedia: Tomb Raider: Legend"
    },
    {
     "title": "Tomb Raider (2013)",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tomb-raider-6.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Tomb Raider (2013 video game)"
    },
    {
     "title": "Rise of the Tomb Raider",
     "year": 2015,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tomb-raider-7.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Rise of the Tomb Raider"
    },
    {
     "title": "Shadow of the Tomb Raider",
     "year": 2018,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tomb-raider-8.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Shadow of the Tomb Raider"
    }
   ]
  },
@@ -1536,21 +1868,33 @@
     "year": 2009,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tekken-6.webp",
+    "artW": 265,
+    "artH": 376,
+    "artSource": "Wikipedia: Tekken 6"
    },
    {
     "title": "Tekken 7",
     "year": 2017,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tekken-7.webp",
+    "artW": 265,
+    "artH": 376,
+    "artSource": "Wikipedia: Tekken 7"
    },
    {
     "title": "Tekken 8",
     "year": 2024,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tekken-8.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Tekken 8"
    }
   ]
  },
@@ -1624,14 +1968,22 @@
     "year": 2010,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/donkey-kong-6.webp",
+    "artW": 250,
+    "artH": 355,
+    "artSource": "Wikipedia: Donkey Kong Country Returns"
    },
    {
     "title": "Donkey Kong Country: Tropical Freeze",
     "year": 2014,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/donkey-kong-7.webp",
+    "artW": 250,
+    "artH": 353,
+    "artSource": "Wikipedia: Donkey Kong Country: Tropical Freeze"
    }
   ]
  },
@@ -1705,14 +2057,22 @@
     "year": 2007,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metroid-6.webp",
+    "artW": 256,
+    "artH": 360,
+    "artSource": "Wikipedia: Metroid Prime 3: Corruption"
    },
    {
     "title": "Metroid Dread",
     "year": 2021,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/metroid-7.webp",
+    "artW": 268,
+    "artH": 372,
+    "artSource": "Wikipedia: Metroid Dread"
    }
   ]
  },
@@ -1744,21 +2104,33 @@
     "year": 1993,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/doom-0.webp",
+    "artW": 256,
+    "artH": 380,
+    "artSource": "Wikipedia: Doom (1993 video game)"
    },
    {
     "title": "Doom II",
     "year": 1994,
     "usd": 44.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/doom-1.webp",
+    "artW": 273,
+    "artH": 364,
+    "artSource": "Wikipedia: Doom II"
    },
    {
     "title": "Doom 64",
     "year": 1997,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/doom-2.webp",
+    "artW": 381,
+    "artH": 261,
+    "artSource": "Wikipedia: Doom 64"
    },
    {
     "title": "Doom 3",
@@ -1772,14 +2144,22 @@
     "year": 2016,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/doom-4.webp",
+    "artW": 260,
+    "artH": 370,
+    "artSource": "Wikipedia: Doom (2016 video game)"
    },
    {
     "title": "Doom Eternal",
     "year": 2020,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/doom-5.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Doom Eternal"
    }
   ]
  },
@@ -1825,42 +2205,66 @@
     "year": 2007,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/halo-2.webp",
+    "artW": 256,
+    "artH": 325,
+    "artSource": "Wikipedia: Halo 3"
    },
    {
     "title": "Halo 3: ODST",
     "year": 2009,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/halo-3.webp",
+    "artW": 268,
+    "artH": 323,
+    "artSource": "Wikipedia: Halo 3: ODST"
    },
    {
     "title": "Halo: Reach",
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/halo-4.webp",
+    "artW": 256,
+    "artH": 326,
+    "artSource": "Wikipedia: Halo: Reach"
    },
    {
     "title": "Halo 4",
     "year": 2012,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/halo-5.webp",
+    "artW": 250,
+    "artH": 317,
+    "artSource": "Wikipedia: Halo 4"
    },
    {
     "title": "Halo 5: Guardians",
     "year": 2015,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/halo-6.webp",
+    "artW": 275,
+    "artH": 350,
+    "artSource": "Wikipedia: Halo 5: Guardians"
    },
    {
     "title": "Halo Infinite",
     "year": 2021,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/halo-7.webp",
+    "artW": 280,
+    "artH": 356,
+    "artSource": "Wikipedia: Halo Infinite"
    }
   ]
  },
@@ -1913,7 +2317,11 @@
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tony-hawks-3.webp",
+    "artW": 256,
+    "artH": 318,
+    "artSource": "Wikipedia: Tony Hawk's Pro Skater 4"
    },
    {
     "title": "Tony Hawk's Underground",
@@ -1927,21 +2335,33 @@
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tony-hawks-5.webp",
+    "artW": 256,
+    "artH": 327,
+    "artSource": "Wikipedia: Tony Hawk's Underground 2"
    },
    {
     "title": "Tony Hawk's American Wasteland",
     "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tony-hawks-6.webp",
+    "artW": 250,
+    "artH": 310,
+    "artSource": "Wikipedia: Tony Hawk's American Wasteland"
    },
    {
     "title": "Tony Hawk's Pro Skater 1+2",
     "year": 2020,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/tony-hawks-7.webp",
+    "artW": 290,
+    "artH": 344,
+    "artSource": "Wikipedia: Tony Hawk's Pro Skater 1 + 2"
    }
   ]
  },
@@ -2015,21 +2435,33 @@
     "year": 2010,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/kirby-6.webp",
+    "artW": 256,
+    "artH": 360,
+    "artSource": "Wikipedia: Kirby's Epic Yarn"
    },
    {
     "title": "Kirby and the Forgotten Land",
     "year": 2022,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/kirby-7.webp",
+    "artW": 316,
+    "artH": 316,
+    "artSource": "Wikipedia: Kirby and the Forgotten Land"
    },
    {
     "title": "Kirby's Return to Dream Land Deluxe",
     "year": 2023,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/kirby-8.webp",
+    "artW": 264,
+    "artH": 378,
+    "artSource": "Wikipedia: Kirby's Return to Dream Land"
    }
   ]
  },
@@ -2061,84 +2493,132 @@
     "year": 2003,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-0.webp",
+    "artW": 264,
+    "artH": 377,
+    "artSource": "Wikipedia: Call of Duty (video game)"
    },
    {
     "title": "Call of Duty 2",
     "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-1.webp",
+    "artW": 261,
+    "artH": 380,
+    "artSource": "Wikipedia: Call of Duty 2"
    },
    {
     "title": "Call of Duty 4: Modern Warfare",
     "year": 2007,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-2.webp",
+    "artW": 261,
+    "artH": 380,
+    "artSource": "Wikipedia: Call of Duty 4: Modern Warfare"
    },
    {
     "title": "Call of Duty: World at War",
     "year": 2008,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-3.webp",
+    "artW": 270,
+    "artH": 371,
+    "artSource": "Wikipedia: Call of Duty: World at War"
    },
    {
     "title": "Modern Warfare 2",
     "year": 2009,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-4.webp",
+    "artW": 261,
+    "artH": 380,
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare 2"
    },
    {
     "title": "Black Ops",
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-5.webp",
+    "artW": 256,
+    "artH": 363,
+    "artSource": "Wikipedia: Call of Duty: Black Ops"
    },
    {
     "title": "Modern Warfare 3",
     "year": 2011,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-6.webp",
+    "artW": 261,
+    "artH": 380,
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare 3"
    },
    {
     "title": "Black Ops II",
     "year": 2012,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-7.webp",
+    "artW": 269,
+    "artH": 372,
+    "artSource": "Wikipedia: Call of Duty: Black Ops II"
    },
    {
     "title": "Advanced Warfare",
     "year": 2014,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-8.webp",
+    "artW": 270,
+    "artH": 368,
+    "artSource": "Wikipedia: Call of Duty: Advanced Warfare"
    },
    {
     "title": "Modern Warfare (2019)",
     "year": 2019,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-9.webp",
+    "artW": 282,
+    "artH": 352,
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare (2019 video game)"
    },
    {
     "title": "Black Ops Cold War",
     "year": 2020,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-10.webp",
+    "artW": 270,
+    "artH": 371,
+    "artSource": "Wikipedia: Call of Duty: Black Ops Cold War"
    },
    {
     "title": "Modern Warfare III",
     "year": 2023,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/call-of-duty-11.webp",
+    "artW": 286,
+    "artH": 350,
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare III (2023 video game)"
    }
   ]
  },
@@ -2170,70 +2650,110 @@
     "year": 1993,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-0.webp",
+    "artW": 237,
+    "artH": 320,
+    "artSource": "Wikipedia: FIFA International Soccer"
    },
    {
     "title": "FIFA 96",
     "year": 1995,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-1.webp",
+    "artW": 244,
+    "artH": 408,
+    "artSource": "Wikipedia: FIFA Soccer 96"
    },
    {
     "title": "FIFA 98",
     "year": 1997,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-2.webp",
+    "artW": 316,
+    "artH": 316,
+    "artSource": "Wikipedia: FIFA: Road to World Cup 98"
    },
    {
     "title": "FIFA 2000",
     "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-3.webp",
+    "artW": 247,
+    "artH": 299,
+    "artSource": "Wikipedia: FIFA 2000"
    },
    {
     "title": "FIFA Football 2004",
     "year": 2003,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-4.webp",
+    "artW": 280,
+    "artH": 354,
+    "artSource": "Wikipedia: FIFA Football 2004"
    },
    {
     "title": "FIFA 07",
     "year": 2006,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-5.webp",
+    "artW": 281,
+    "artH": 348,
+    "artSource": "Wikipedia: FIFA 07"
    },
    {
     "title": "FIFA 14",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-6.webp",
+    "artW": 284,
+    "artH": 350,
+    "artSource": "Wikipedia: FIFA 14"
    },
    {
     "title": "FIFA 22",
     "year": 2021,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-7.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: FIFA 22"
    },
    {
     "title": "EA Sports FC 24",
     "year": 2023,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-8.webp",
+    "artW": 314,
+    "artH": 318,
+    "artSource": "Wikipedia: EA Sports FC 24"
    },
    {
     "title": "EA Sports FC 25",
     "year": 2024,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fifa-ea-sports-fc-9.webp",
+    "artW": 324,
+    "artH": 324,
+    "artSource": "Wikipedia: EA Sports FC 25"
    }
   ]
  },
@@ -2265,70 +2785,110 @@
     "year": 2007,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-0.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed (video game)"
    },
    {
     "title": "Assassin's Creed II",
     "year": 2009,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-1.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed II"
    },
    {
     "title": "Assassin's Creed: Brotherhood",
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-2.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed: Brotherhood"
    },
    {
     "title": "Assassin's Creed III",
     "year": 2012,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-3.webp",
+    "artW": 256,
+    "artH": 327,
+    "artSource": "Wikipedia: Assassin's Creed III"
    },
    {
     "title": "Assassin's Creed IV: Black Flag",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-4.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed IV: Black Flag"
    },
    {
     "title": "Assassin's Creed: Origins",
     "year": 2017,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-5.webp",
+    "artW": 283,
+    "artH": 352,
+    "artSource": "Wikipedia: Assassin's Creed Origins"
    },
    {
     "title": "Assassin's Creed: Odyssey",
     "year": 2018,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-6.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed Odyssey"
    },
    {
     "title": "Assassin's Creed: Valhalla",
     "year": 2020,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-7.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed Valhalla"
    },
    {
     "title": "Assassin's Creed Mirage",
     "year": 2023,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-8.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed Mirage"
    },
    {
     "title": "Assassin's Creed Shadows",
     "year": 2025,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/assassins-creed-9.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Assassin's Creed Shadows"
    }
   ]
  },
@@ -2360,56 +2920,88 @@
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-0.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry (video game)"
    },
    {
     "title": "Far Cry 2",
     "year": 2008,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-1.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry 2"
    },
    {
     "title": "Far Cry 3",
     "year": 2012,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-2.webp",
+    "artW": 283,
+    "artH": 352,
+    "artSource": "Wikipedia: Far Cry 3"
    },
    {
     "title": "Far Cry 4",
     "year": 2014,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-3.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry 4"
    },
    {
     "title": "Far Cry Primal",
     "year": 2016,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-4.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry Primal"
    },
    {
     "title": "Far Cry 5",
     "year": 2018,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-5.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry 5"
    },
    {
     "title": "Far Cry 6",
     "year": 2021,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-6.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry 6"
    },
    {
     "title": "Far Cry New Dawn",
     "year": 2019,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-7.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry New Dawn"
    }
   ]
  },
@@ -2441,56 +3033,88 @@
     "year": 2000,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-0.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: Hitman: Codename 47"
    },
    {
     "title": "Hitman 2: Silent Assassin",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-1.webp",
+    "artW": 258,
+    "artH": 386,
+    "artSource": "Wikipedia: Hitman 2: Silent Assassin"
    },
    {
     "title": "Hitman: Contracts",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-2.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: Hitman: Contracts"
    },
    {
     "title": "Hitman: Blood Money",
     "year": 2006,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-3.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: Hitman: Blood Money"
    },
    {
     "title": "Hitman: Absolution",
     "year": 2012,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-4.webp",
+    "artW": 258,
+    "artH": 387,
+    "artSource": "Wikipedia: Hitman: Absolution"
    },
    {
     "title": "Hitman (2016)",
     "year": 2016,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-5.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Hitman (2016 video game)"
    },
    {
     "title": "Hitman 2",
     "year": 2018,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-6.webp",
+    "artW": 288,
+    "artH": 346,
+    "artSource": "Wikipedia: Hitman 2 (2018 video game)"
    },
    {
     "title": "Hitman 3",
     "year": 2021,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/hitman-7.webp",
+    "artW": 277,
+    "artH": 358,
+    "artSource": "Wikipedia: Hitman 3"
    }
   ]
  },
@@ -2522,14 +3146,22 @@
     "year": 1996,
     "usd": null,
     "usdStatus": "unknown",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fire-emblem-0.webp",
+    "artW": 235,
+    "artH": 424,
+    "artSource": "Wikipedia: Fire Emblem: Genealogy of the Holy War"
    },
    {
     "title": "Fire Emblem (GBA)",
     "year": 2003,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fire-emblem-1.webp",
+    "artW": 316,
+    "artH": 316,
+    "artSource": "Wikipedia: Fire Emblem: The Blazing Blade"
    },
    {
     "title": "Fire Emblem: The Sacred Stones",
@@ -2550,28 +3182,44 @@
     "year": 2007,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fire-emblem-4.webp",
+    "artW": 258,
+    "artH": 364,
+    "artSource": "Wikipedia: Fire Emblem: Radiant Dawn"
    },
    {
     "title": "Fire Emblem: Awakening",
     "year": 2013,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fire-emblem-5.webp",
+    "artW": 250,
+    "artH": 250,
+    "artSource": "Wikipedia: Fire Emblem Awakening"
    },
    {
     "title": "Fire Emblem Fates",
     "year": 2016,
     "usd": 39.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fire-emblem-6.webp",
+    "artW": 365,
+    "artH": 265,
+    "artSource": "Wikipedia: Fire Emblem Fates"
    },
    {
     "title": "Fire Emblem: Three Houses",
     "year": 2019,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fire-emblem-7.webp",
+    "artW": 300,
+    "artH": 300,
+    "artSource": "Wikipedia: Fire Emblem: Three Houses"
    }
   ]
  },
@@ -2617,28 +3265,44 @@
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/god-of-war-2.webp",
+    "artW": 294,
+    "artH": 337,
+    "artSource": "Wikipedia: God of War III"
    },
    {
     "title": "God of War: Ascension",
     "year": 2013,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/god-of-war-3.webp",
+    "artW": 250,
+    "artH": 289,
+    "artSource": "Wikipedia: God of War: Ascension"
    },
    {
     "title": "God of War (2018)",
     "year": 2018,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/god-of-war-4.webp",
+    "artW": 273,
+    "artH": 364,
+    "artSource": "Wikipedia: God of War (2018 video game)"
    },
    {
     "title": "God of War: Ragnarök",
     "year": 2022,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/god-of-war-5.webp",
+    "artW": 287,
+    "artH": 352,
+    "artSource": "Wikipedia: God of War Ragnarök"
    }
   ]
  },
@@ -2670,42 +3334,66 @@
     "year": 1997,
     "usd": 44.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fallout-0.webp",
+    "artW": 357,
+    "artH": 285,
+    "artSource": "Wikipedia: Fallout (video game)"
    },
    {
     "title": "Fallout 2",
     "year": 1998,
     "usd": 44.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fallout-1.webp",
+    "artW": 316,
+    "artH": 316,
+    "artSource": "Wikipedia: Fallout 2"
    },
    {
     "title": "Fallout 3",
     "year": 2008,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fallout-2.webp",
+    "artW": 244,
+    "artH": 408,
+    "artSource": "Wikipedia: Fallout 3"
    },
    {
     "title": "Fallout: New Vegas",
     "year": 2010,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fallout-3.webp",
+    "artW": 300,
+    "artH": 358,
+    "artSource": "Wikipedia: Fallout: New Vegas"
    },
    {
     "title": "Fallout 4",
     "year": 2015,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fallout-4.webp",
+    "artW": 285,
+    "artH": 350,
+    "artSource": "Wikipedia: Fallout 4"
    },
    {
     "title": "Fallout 76",
     "year": 2018,
     "usd": 59.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/fallout-5.webp",
+    "artW": 285,
+    "artH": 350,
+    "artSource": "Wikipedia: Fallout 76"
    }
   ]
  },
@@ -2758,7 +3446,11 @@
     "year": 2020,
     "usd": 24.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "art": "/art/franchises/games/streets-of-rage-3.webp",
+    "artW": 273,
+    "artH": 365,
+    "artSource": "Wikipedia: Streets of Rage 4"
    }
   ]
  }
