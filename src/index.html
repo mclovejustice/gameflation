@@ -2871,8 +2871,8 @@ const FUN_FACTS=[
    fact:"Japanese games frequently cost ¥8,800-¥11,400 at launch. At 1992 exchange rates, that is $70-$90 — significantly more than the US price for the same game. Dragon Quest V cost ¥9,600 in Japan in 1992 — equivalent to $75 USD at the time.",
    impact:"Japanese gamers paid 40-60% more than American gamers for the same title."},
   {icon:"🔋",title:"The Phantasy Star IV anomaly",category:"PRICING",color:"#E24B4A",
-   fact:"Phantasy Star IV launched at $99.99 in the USA in late 1993 — the most expensive mainstream game of the 16-bit era. The reason: a massive 24-megabit ROM chip that cost significantly more to manufacture than standard chips. Adjusted for inflation that is about {{adj:USD:99.99:1993}} today. It sold half a million copies anyway.",
-   impact:"The biggest ROM meant the biggest price. Quality commanded a premium."},
+   fact:"Phantasy Star IV reached the USA in February 1995 priced at just under $100, according to Electronic Gaming Monthly's review at the time. That made it one of the most expensive cartridges of the 16-bit era. It shipped on a 24-megabit cartridge, large for the Genesis. $100 in 1995 is about {{adj:USD:100:1995}} in today's money.",
+   impact:"A bigger cartridge meant a bigger price."},
   {icon:"🎮",title:"The Konami Code saved Contra",category:"CULTURE",color:"#534AB7",
    fact:"Contra cost $39.99 at launch in 1988 — about {{adj:USD:39.99:1988}} in today's money. It was genuinely hard, and many players struggled to get value from their purchase. The Konami Code (30 lives cheat) was deliberately left in the US version to make it more accessible and reduce returns. It became the most famous cheat code in history.",
    impact:"A cheat code became a marketing strategy."},
@@ -2918,7 +2918,7 @@ const FF_ORDER=[3,2,4,5,7,0,10,8,6,11,9];
 const ffArt=(path,alt,cls)=>`<img class="ff-cover ${cls||''}" src="${encodeURI(path)}" alt="${alt}" loading="lazy" decoding="async">`;
 function ffVisual(v){
   const adj=(a,y)=>gfTok('{{adj:USD:'+a+':'+y+'}}');
-  if(v==='ps4') return `<div class="ff-rel">${ffArt('/art/genesis/Phantasy Star IV (USA).png','Phantasy Star IV box art','ff-tl')}<span class="ff-stick ff-s1">$99.99</span></div>`;
+  if(v==='ps4') return `<div class="ff-rel">${ffArt('/art/genesis/Phantasy Star IV (USA).png','Phantasy Star IV box art','ff-tl')}<span class="ff-stick ff-s1">≈ $100</span></div>`;
   if(v==='jp') return `<div class="ff-rel">${ffArt('/art/snes/Dragon Quest V.jpg','Dragon Quest V box art','ff-wide ff-tr')}<span class="ff-stick ff-s2">¥9,600</span></div>`;
   if(v==='contra') return `<div class="ff-row">${ffArt('/art/nes/Contra (USA).png','Contra box art','ff-tl')}<div class="ff-keys" role="img" aria-label="The Konami Code: up, up, down, down, left, right, left, right, B, A">${['↑','↑','↓','↓','←','→','←','→','B','A'].map(k=>`<span${k==='B'||k==='A'?' class="ff-btn"':''}>${k}</span>`).join('')}</div></div>`;
   if(v==='hours'){

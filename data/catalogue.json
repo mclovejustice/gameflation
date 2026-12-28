@@ -9875,7 +9875,7 @@
    "id": "phantasy-star-iv-mega-drive",
    "title": "Phantasy Star IV",
    "platform": "genesis",
-   "year": 1993,
+   "year": 1995,
    "aliases": [],
    "legacyIds": [
     "gen-031"
@@ -9884,15 +9884,15 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": null,
-   "desc": "The series peak. Combo attacks, manga cutscenes, unforgettable villain. $100 at launch.",
+   "desc": "The series peak. Combo attacks, manga cutscenes and an unforgettable villain.",
    "facts": [
     {
      "icon": "👻",
-     "text": "Phantasy Star IV concluded one of gaming most ambitious sci-fi RPG series. Its comic book-style cutscenes presenting dialogue as manga panels were a technical and artistic innovation for 1994."
+     "text": "Phantasy Star IV concluded one of gaming most ambitious sci-fi RPG series. Its comic book-style cutscenes presenting dialogue as manga panels were a technical and artistic innovation for their time."
     },
     {
      "icon": "💰",
-     "text": "At $84.99 in 1995, Phantasy Star IV was one of the most expensive cartridge games ever sold in North America. The 24-megabit ROM priced at a premium that made it a genuine rarity today."
+     "text": "Electronic Gaming Monthly noted in its April 1995 review that Phantasy Star IV retailed for just under $100 in the United States, among the most expensive cartridges of its day. It shipped on a 24-megabit cartridge, large for the Genesis."
     }
    ],
    "art": "/art/genesis/Phantasy Star IV (USA).png",
@@ -9901,37 +9901,39 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1993",
-     "dateSource": "original-dataset",
-     "amount": 99.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
+     "date": "1995-02",
+     "dateSource": "Sega Retro release table, citing VideoGames (US) issue 73, p.54",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
      "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "note": "Electronic Gaming Monthly issue 69 (April 1995, Review Crew, p.35) says the game retailed for just under $100 in the United States. No exact launch price has been confirmed, so none is shown."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1993",
-     "dateSource": "original-dataset",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "date": "1995-11",
+     "dateSource": "Sega Retro release table, citing Sega Saturn Magazine (UK) issue 2, p.91",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Phantasy_Star_IV:_The_End_of_the_Millennium",
+     "note": "Sega Retro lists the UK RRP as £49.99, from a newspaper scan dated January 1996, two months after release. Taken from their cited source, not checked against the original scan by us.",
+     "sourceType": "scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: scan \"IrvineHeraldAndKilwinningChronicle UK 1996-01-19 89.jpg\""
     },
     {
      "region": "JP",
      "regionName": "Japan",
      "currency": "JPY",
-     "date": "1993",
-     "dateSource": "original-dataset",
-     "amount": 9800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
+     "date": "1993-12-17",
+     "dateSource": "Sega Retro release table, citing Sega's Mega Drive software list",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
      "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "note": "Sega Retro lists ¥8,800 without a citation, so it is not used. The earlier ¥9,800 figure was an unchecked estimate and has been removed."
     }
    ]
   },
