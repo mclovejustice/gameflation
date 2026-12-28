@@ -10,7 +10,7 @@
   "origGBP": 119,
   "origJPY": null,
   "units": "30M",
-  "img": "/art/consoles/c-01.jpg",
+  "img": "/art/consoles/c-01.webp",
   "wiki": "https://en.wikipedia.org/wiki/Atari_2600",
   "desc": "The console that launched the home gaming revolution. Defined what a games console was for an entire generation.",
   "priceStatus": {
@@ -34,7 +34,10 @@
    "atari 2600",
    "vcs",
    "2600"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 314
  },
  {
   "id": "c-02",
@@ -47,7 +50,7 @@
   "origGBP": 199,
   "origJPY": 49800,
   "units": "3M",
-  "img": "/art/consoles/c-02.jpg",
+  "img": "/art/consoles/c-02.webp",
   "wiki": "https://en.wikipedia.org/wiki/Intellivision",
   "desc": "Mattel's answer to Atari. Advertised as the first 16-direction controller. Over $1,000 in today's money at launch.",
   "priceStatus": {
@@ -65,7 +68,10 @@
   "priceChecked": "2026-12-18",
   "years": {
    "JPY": 1982
-  }
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 281
  },
  {
   "id": "c-03",
@@ -78,7 +84,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "1M",
-  "img": "https://www.inflationstation.net/img/Atari-5200-4-Port-wController-L-1a987e46ad75a94053a8f7df4051a3f53c7c506b80b371692b8a62f1ec81ff08-300.jpg",
+  "img": "/art/consoles/c-03.webp",
   "wiki": "https://en.wikipedia.org/wiki/Atari_5200",
   "desc": "Atari's failed successor to the 2600. Notoriously unreliable joysticks and no backwards compatibility doomed it.",
   "priceStatus": {
@@ -88,7 +94,15 @@
   },
   "priceSource": "https://en.wikipedia.org/wiki/Atari_5200",
   "priceChecked": "2026-12-18",
-  "priceNote": "Never released in Europe: the planned 1983 launch was cancelled."
+  "priceNote": "Never released in Europe: the planned 1983 launch was cancelled.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 278,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Atari-5200-4-Port-wController-L.jpg"
+  }
  },
  {
   "id": "c-04",
@@ -101,7 +115,7 @@
   "origGBP": 129,
   "origJPY": null,
   "units": "6M",
-  "img": "/art/consoles/c-04.jpg",
+  "img": "/art/consoles/c-04.webp",
   "wiki": "https://en.wikipedia.org/wiki/ColecoVision",
   "desc": "Impressive arcade ports gave ColecoVision a strong start. Donkey Kong as a pack-in was a killer app.",
   "priceStatus": {
@@ -114,7 +128,10 @@
    "author": "Evan-Amos",
    "licence": "public domain",
    "source": "https://commons.wikimedia.org/wiki/File:ColecoVision-wController-L.jpg"
-  }
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 248
  },
  {
   "id": "c-05",
@@ -127,7 +144,7 @@
   "origGBP": 99,
   "origJPY": 14800,
   "units": "61.9M",
-  "img": "/art/consoles/c-05.jpg",
+  "img": "/art/consoles/c-05.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
   "desc": "Nintendo saved the video game industry after the 1983 crash. Super Mario Bros, Zelda, Metroid — the NES defined gaming.",
   "priceStatus": {
@@ -152,7 +169,10 @@
    "nes",
    "famicom",
    "nintendo entertainment system"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 289
  },
  {
   "id": "c-06",
@@ -165,7 +185,7 @@
   "origGBP": 69.95,
   "origJPY": null,
   "units": "3.77M",
-  "img": "/art/consoles/c-06.jpg",
+  "img": "/art/consoles/c-06.webp",
   "wiki": "https://en.wikipedia.org/wiki/Atari_7800",
   "desc": "Backwards compatible with the 2600, which was both its selling point and its curse. Couldn't compete with the NES.",
   "priceStatus": {
@@ -184,7 +204,10 @@
   "years": {
    "GBP": 1989
   },
-  "priceNote": "$79.95 was the May 1986 launch price; $140 was the price announced in 1984."
+  "priceNote": "$79.95 was the May 1986 launch price; $140 was the price announced in 1984.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 272
  },
  {
   "id": "c-07",
@@ -197,7 +220,7 @@
   "origGBP": 99.95,
   "origJPY": 16800,
   "units": "13M",
-  "img": "https://www.inflationstation.net/img/Sega-Master-System-Set-587432fc20a6014bb24918386eebcfcd4796daf2cd4347ebbcf23d5535e8ade5-300.jpg",
+  "img": "/art/consoles/c-07.webp",
   "wiki": "https://en.wikipedia.org/wiki/Master_System",
   "desc": "More powerful than the NES but could not crack Nintendo third-party exclusivity deals in North America. Huge in Brazil.",
   "priceStatus": {
@@ -216,7 +239,15 @@
    "master system",
    "sms",
    "sega master system"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 298,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.png"
+  }
  },
  {
   "id": "c-08",
@@ -229,7 +260,7 @@
   "origGBP": 139,
   "origJPY": null,
   "units": "3M",
-  "img": "https://www.inflationstation.net/img/Atari-Lynx-Handheld-Angled-7a415e971edb206faf44d28c1bfb7798d69797be5fb7a0595fa7f36efa3633c9-300.jpg",
+  "img": "/art/consoles/c-08.webp",
   "wiki": "https://en.wikipedia.org/wiki/Atari_Lynx",
   "desc": "First handheld with a colour backlit LCD. Landscape orientation, ambidextrous design. Battery life of ~4 hours killed it.",
   "priceStatus": {
@@ -245,7 +276,15 @@
   "aliases": [
    "lynx",
    "atari lynx"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 326,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Atari-Lynx-Handheld-Angled.jpg"
+  }
  },
  {
   "id": "c-09",
@@ -258,7 +297,7 @@
   "origGBP": 189.99,
   "origJPY": 21000,
   "units": "30.75M",
-  "img": "https://www.inflationstation.net/img/Sega-Genesis-Mk2-6button-68c7a716c05ff8280ecb96643ab5f0467f116b5dfaa4d376c4269a392911e8fd-300.jpg",
+  "img": "/art/consoles/c-09.webp",
   "wiki": "https://en.wikipedia.org/wiki/Sega_Genesis",
   "desc": "SEGA DOES WHAT NINTENDON'T. Sonic, blast processing, a sports library — Sega peak console.",
   "priceStatus": {
@@ -279,7 +318,15 @@
    "sega genesis",
    "sega mega drive",
    "md"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 266,
+  "imgCredit": {
+   "author": "Original by Evan-AmosDerivative version by ReneeWrites",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Mk2-6button.png"
+  }
  },
  {
   "id": "c-10",
@@ -292,7 +339,7 @@
   "origGBP": null,
   "origJPY": 24800,
   "units": "10M",
-  "img": "https://www.inflationstation.net/img/TurboGrafx16-Console-Set-6ef207d9472edf70023b42d8dac728243520724aa09700441d19f5edbff1e897-300.jpg",
+  "img": "/art/consoles/c-10.webp",
   "wiki": "https://en.wikipedia.org/wiki/TurboGrafx-16",
   "desc": "Japan's secret weapon. Technically 8-bit CPU but 16-bit graphics. First console with a CD-ROM drive add-on.",
   "priceStatus": {
@@ -308,7 +355,15 @@
    "turbografx-16",
    "pc engine",
    "tg16"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 354,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:TurboGrafx16-Console-Set.png"
+  }
  },
  {
   "id": "c-11",
@@ -321,7 +376,7 @@
   "origGBP": 69.99,
   "origJPY": 12500,
   "units": "118.7M",
-  "img": "https://www.inflationstation.net/img/Game-Boy-FL-6a29dff73e407cb2fac7c77eccc890c2cff53bf2cd1343cd64a4af646dc1765b-300.jpg",
+  "img": "/art/consoles/c-11.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy",
   "desc": "Tetris bundled. Grey screen in bright light only. 30-hour battery life on 4 AAs. Sold 119 million. Indestructible.",
   "priceStatus": {
@@ -339,7 +394,15 @@
    "gameboy",
    "gb",
    "dmg"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 460,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos.",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+  }
  },
  {
   "id": "c-12",
@@ -352,7 +415,7 @@
   "origGBP": 499,
   "origJPY": 58000,
   "units": "1M",
-  "img": "https://www.inflationstation.net/img/Neo-Geo-AES-Console-Set-4584d07b8e492add67585d859ea0a06ccd1c8412c815b29696ab78359b2087b0-300.jpg",
+  "img": "/art/consoles/c-12.webp",
   "wiki": "https://en.wikipedia.org/wiki/Neo_Geo_(system)",
   "desc": "Arcade hardware in your living room. Games cost $200+ each. The most expensive home console of its era by far.",
   "priceStatus": {
@@ -364,6 +427,14 @@
   "priceChecked": "2026-12-18",
   "years": {
    "USD": 1991
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 172,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neo-Geo-AES-Console-Set.png"
   }
  },
  {
@@ -377,7 +448,7 @@
   "origGBP": 150,
   "origJPY": 25000,
   "units": "49.1M",
-  "img": "https://www.inflationstation.net/img/SNES-Mod1-Console-Set-68e4d91f2f8d5afe054cc44a4352b636e3cc48abc0e15191e86f39fd0242b581-300.jpg",
+  "img": "/art/consoles/c-13.webp",
   "wiki": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
   "desc": "The peak of 16-bit gaming. Mode 7, the best third-party library ever assembled, and Chrono Trigger. A perfect console.",
   "priceStatus": {
@@ -397,7 +468,15 @@
    "super famicom",
    "sfc",
    "super nes"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 267,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.png"
+  }
  },
  {
   "id": "c-14",
@@ -410,7 +489,7 @@
   "origGBP": 99.99,
   "origJPY": 19800,
   "units": "10.6M",
-  "img": "https://www.inflationstation.net/img/Game-Gear-Handheld-bac3cb675f608cecad08af702648ba184ecb482c0bf1a7161a1e1c435cd8d8cb-300.jpg",
+  "img": "/art/consoles/c-14.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Gear",
   "desc": "Colour Game Boy rival with a backlit screen. Ate 6 AA batteries in ~3 hours. Game Boy outsold it 10 to 1.",
   "priceStatus": {
@@ -426,7 +505,15 @@
   "aliases": [
    "game gear",
    "gg"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 340,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Game-Gear-Handheld.jpg"
+  }
  },
  {
   "id": "c-15",
@@ -439,7 +526,7 @@
   "origGBP": null,
   "origJPY": 44800,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/NEC-TurboExpress-Upright-FL-f3456865b81dd5ea00cda4668191b802fb48212d296450627fe100cdd0154b73-300.jpg",
+  "img": "/art/consoles/c-15.webp",
   "wiki": "https://en.wikipedia.org/wiki/TurboExpress",
   "desc": "A handheld TurboGrafx-16. Played the same HuCards as the home console. Stunning for its time, wildly expensive.",
   "priceStatus": {
@@ -453,7 +540,15 @@
    "turboexpress",
    "turbo express",
    "pc engine gt"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 371,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NEC-TurboExpress-Upright-FL.png"
+  }
  },
  {
   "id": "c-16",
@@ -466,7 +561,7 @@
   "origGBP": 599,
   "origJPY": 79800,
   "units": "2M",
-  "img": "https://www.inflationstation.net/img/3DO-FZ1-Console-Set-e54aba8766d7aec4a5fa95806d1e64357e77a9f6a98641cc01a103e548eb4b67-300.jpg",
+  "img": "/art/consoles/c-16.webp",
   "wiki": "https://en.wikipedia.org/wiki/3DO_Interactive_Multiplayer",
   "desc": "$699 at launch — over $1,500 in today's money. CD games, impressive FMV. Too expensive to survive.",
   "priceStatus": {
@@ -479,6 +574,14 @@
   "years": {
    "JPY": 1994,
    "GBP": 1994
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 248,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:3DO-FZ1-Console-Set.png"
   }
  },
  {
@@ -492,7 +595,7 @@
   "origGBP": 199,
   "origJPY": null,
   "units": "0.25M",
-  "img": "https://www.inflationstation.net/img/Atari-Jaguar-Console-Set-0fe4ef8f6bc6779f3ed88b437b3307316a16a9eaff8bd2083118b23c5e5a4c6f-300.jpg",
+  "img": "/art/consoles/c-17.webp",
   "wiki": "https://en.wikipedia.org/wiki/Atari_Jaguar",
   "desc": "Do the math. 64-bit marketing, complex development, tiny library. Atari's last home console.",
   "priceStatus": {
@@ -504,6 +607,14 @@
   "priceChecked": "2026-12-18",
   "years": {
    "GBP": 1994
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 225,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Atari-Jaguar-Console-Set.png"
   }
  },
  {
@@ -517,7 +628,7 @@
   "origGBP": 399.99,
   "origJPY": 44800,
   "units": "9.5M",
-  "img": "https://www.inflationstation.net/img/Sega-Saturn-Console-Set-Mk1-db5969d493e28c8568de4acf90ec012e335790404d09ec6ff3b837c4ea12a076-300.jpg",
+  "img": "/art/consoles/c-18.webp",
   "wiki": "https://en.wikipedia.org/wiki/Sega_Saturn",
   "desc": "Launched four months early at $399 in a surprise E3 announcement; Sony answered with $299 for the PlayStation. Retailers furious. Lost to PlayStation decisively.",
   "priceStatus": {
@@ -533,7 +644,15 @@
   "aliases": [
    "saturn",
    "sega saturn"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 303,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-Console-Set-Mk1.png"
+  }
  },
  {
   "id": "c-19",
@@ -546,7 +665,7 @@
   "origGBP": null,
   "origJPY": 15000,
   "units": "0.77M",
-  "img": "https://www.inflationstation.net/img/Virtual-Boy-Set-2e5e5b3348eafb1e1affeae3a02c82ba017e6269bf60c27b1de01e49fe35e208-300.jpg",
+  "img": "/art/consoles/c-19.webp",
   "wiki": "https://en.wikipedia.org/wiki/Virtual_Boy",
   "desc": "Nintendo biggest flop. Red monochrome 3D display that caused headaches. Discontinued after just 22 games.",
   "priceStatus": {
@@ -556,7 +675,15 @@
   },
   "priceSource": "https://en.wikipedia.org/wiki/Virtual_Boy",
   "priceChecked": "2026-12-18",
-  "priceNote": "Not released in Europe."
+  "priceNote": "Not released in Europe.",
+  "imgCut": true,
+  "imgW": 436,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Virtual-Boy-Set.png"
+  }
  },
  {
   "id": "c-20",
@@ -569,7 +696,7 @@
   "origGBP": 299,
   "origJPY": 39800,
   "units": "102.5M",
-  "img": "https://www.inflationstation.net/img/PSX-Console-wController-f55f4acd1f102d245d5caad6f2f3b466feb04199255fba43dbc67dd3b550d85d-300.jpg",
+  "img": "/art/consoles/c-20.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation",
   "desc": "Sony enters gaming and immediately wins. CDs beat cartridges. Final Fantasy VII. Metal Gear Solid. 102 million sold.",
   "priceStatus": {
@@ -588,7 +715,15 @@
    "ps one",
    "playstation 1",
    "psone"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 247,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png"
+  }
  },
  {
   "id": "c-21",
@@ -601,7 +736,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "1M",
-  "img": "https://www.inflationstation.net/img/Sega-Nomad-Front-9724a4ead8f82e95a6975925e97910f5311be013bfc0e1c5b3af103bc3bcc525-300.jpg",
+  "img": "/art/consoles/c-21.webp",
   "wiki": "https://en.wikipedia.org/wiki/Sega_Nomad",
   "desc": "A handheld Mega Drive. Played all Genesis cartridges. 3-hour battery life on 6 AAs made it impractical.",
   "priceStatus": {
@@ -614,7 +749,15 @@
   "aliases": [
    "nomad",
    "sega nomad"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 365,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sega-Nomad-Front.png"
+  }
  },
  {
   "id": "c-22",
@@ -627,7 +770,7 @@
   "origGBP": 249.99,
   "origJPY": 25000,
   "units": "32.93M",
-  "img": "https://www.inflationstation.net/img/Nintendo-64-wController-L-97657400ac72b56691e5e72fcd5e517703ef1d5b436ac50f32e7eaf74c23da3c-300.jpg",
+  "img": "/art/consoles/c-22.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_64",
   "desc": "64-bit power and a revolutionary 3D controller. Mario 64, Zelda: OoT, GoldenEye. Cartridges kept third parties away.",
   "priceStatus": {
@@ -643,7 +786,15 @@
   "aliases": [
    "n64",
    "nintendo 64"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 243,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"
+  }
  },
  {
   "id": "c-23",
@@ -656,7 +807,7 @@
   "origGBP": 49,
   "origJPY": 6800,
   "units": "32.5M",
-  "img": "https://www.inflationstation.net/img/Nintendo-Game-Boy-Color-FL-b7a2e9c7bf38a76aac4e858e870f19ea8f32d7d1b1da10642bdf3cc23f9a6d4f-300.jpg",
+  "img": "/art/consoles/c-23.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy_Color",
   "desc": "Colour at last. Backwards compatible with all original Game Boy games. Pokémon Gold & Silver sold 23 million copies on it.",
   "priceStatus": {
@@ -670,7 +821,15 @@
    "gbc",
    "game boy color",
    "gameboy color"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 405,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Evan-Amos, modified by Gunnar.offel",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png"
+  }
  },
  {
   "id": "c-24",
@@ -683,7 +842,7 @@
   "origGBP": 49,
   "origJPY": 8900,
   "units": "2M",
-  "img": "https://www.inflationstation.net/img/Neo-Geo-Pocket-Color-Blue-Left-299ef0590fb9b35d9c37d2ce3901d10a3423b7395a454f94f21520a2b453e4c4-300.jpg",
+  "img": "/art/consoles/c-24.webp",
   "wiki": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket_Color",
   "desc": "SNK's excellent handheld. Fantastic clicky thumbstick, great fighting games. Discontinued when SNK went bankrupt.",
   "priceStatus": {
@@ -696,7 +855,15 @@
   "aliases": [
    "ngpc",
    "neo geo pocket color"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 404,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.png"
+  }
  },
  {
   "id": "c-25",
@@ -709,7 +876,7 @@
   "origGBP": 200,
   "origJPY": 29800,
   "units": "10.6M",
-  "img": "https://www.inflationstation.net/img/Dreamcast-Console-Set-9c3ab2e248ee57121ba17a689b0c544c6fca291a45113927d693a31a01d8db23-300.jpg",
+  "img": "/art/consoles/c-25.webp",
   "wiki": "https://en.wikipedia.org/wiki/Dreamcast",
   "desc": "The first console with a built-in modem. Sonic Adventure, Soul Calibur, Shenmue. Ahead of its time. Sega swan song.",
   "priceStatus": {
@@ -725,7 +892,15 @@
   "aliases": [
    "dreamcast",
    "dc"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 260,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png"
+  }
  },
  {
   "id": "c-26",
@@ -738,7 +913,7 @@
   "origGBP": 299,
   "origJPY": 39800,
   "units": "155M",
-  "img": "https://www.inflationstation.net/img/Sony-PlayStation-2-30001-Console-FL-9ded397feade5d7b6cd1d7b03da96928dc7eb47b190707b09e29017c87693c71-300.jpg",
+  "img": "/art/consoles/c-26.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_2",
   "desc": "The best-selling console of all time. 155 million sold. Built-in DVD player drove sales as much as the games.",
   "priceStatus": {
@@ -751,7 +926,15 @@
   "aliases": [
    "ps2",
    "playstation 2"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 316,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-Console-FL.jpg"
+  }
  },
  {
   "id": "c-27",
@@ -764,7 +947,7 @@
   "origGBP": 79,
   "origJPY": 9800,
   "units": "81.5M",
-  "img": "https://www.inflationstation.net/img/Nintendo-Game-Boy-Advance-Purple-FL-b813e292851f33cf231e3fa50a55ca706494e904710121e3859f5c9fb4263c26-300.jpg",
+  "img": "/art/consoles/c-27.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
   "desc": "32-bit handheld that played the best portable games of its era. No backlight originally — fixed with the SP revision.",
   "priceStatus": {
@@ -778,7 +961,15 @@
    "gba",
    "game boy advance",
    "gameboy advance"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 366,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png"
+  }
  },
  {
   "id": "c-28",
@@ -791,7 +982,7 @@
   "origGBP": 149,
   "origJPY": 25000,
   "units": "21.74M",
-  "img": "https://www.inflationstation.net/img/GameCube-Set-6fb912e7e9274d15fb4e03ae791adc689c7fb85582025a03ccc8597e6ec39351-300.jpg",
+  "img": "/art/consoles/c-28.webp",
   "wiki": "https://en.wikipedia.org/wiki/GameCube",
   "desc": "Nintendo lunchbox. Resident Evil 4, Wind Waker, Metroid Prime. Underappreciated library on a mini-disc format.",
   "priceStatus": {
@@ -808,7 +999,15 @@
    "gamecube",
    "gcn",
    "ngc"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 307,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg"
+  }
  },
  {
   "id": "c-29",
@@ -821,7 +1020,7 @@
   "origGBP": 299,
   "origJPY": 34800,
   "units": "24M",
-  "img": "https://www.inflationstation.net/img/Xbox-Console-wDuke-L-2dfa55c9dd5a1f116fc07ba1454f835a821feddd2427580024e4839663320ab5-300.jpg",
+  "img": "/art/consoles/c-29.webp",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_(console)",
   "desc": "Microsoft enters gaming with a hard drive, ethernet, and Halo. The Duke controller was comically large.",
   "priceStatus": {
@@ -838,7 +1037,15 @@
   "aliases": [
    "xbox",
    "original xbox"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 233,
+  "imgCredit": {
+   "author": "Remove white background. Original by Evan-Amos.",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png"
+  }
  },
  {
   "id": "c-30",
@@ -851,7 +1058,7 @@
   "origGBP": 299,
   "origJPY": null,
   "units": "3M",
-  "img": "https://www.inflationstation.net/img/Nokia-NGage-LL-62e04762f0b03ada72a83cfda778881b7545b1c55cd5da51990beb51000b94b4-300.jpg",
+  "img": "/art/consoles/c-30.webp",
   "wiki": "https://en.wikipedia.org/wiki/N-Gage_(device)",
   "desc": "A phone that played games, or a games console you could call people on. You had to remove the battery to change games.",
   "priceStatus": {
@@ -864,7 +1071,15 @@
   "aliases": [
    "n-gage",
    "ngage"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 315,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nokia-NGage-LL.png"
+  }
  },
  {
   "id": "c-31",
@@ -877,7 +1092,7 @@
   "origGBP": 99,
   "origJPY": 15000,
   "units": "154M",
-  "img": "https://www.inflationstation.net/img/Nintendo-DS-Lite-Black-Open-e2d67708826bdefada1f727e1971aad57e3f28300e455c5798680d7cb0d97a6c-300.jpg",
+  "img": "/art/consoles/c-31.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DS",
   "desc": "Dual screens, touch interface, wireless play. Second best-selling console ever at 154 million. Brain Training sold to everyone's parents.",
   "priceStatus": {
@@ -894,7 +1109,15 @@
    "ds",
    "nintendo ds",
    "nds"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 466,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png"
+  }
  },
  {
   "id": "c-32",
@@ -907,7 +1130,7 @@
   "origGBP": 179,
   "origJPY": 19800,
   "units": "80M",
-  "img": "https://www.inflationstation.net/img/Psp-1000-4380d4426878e37882e34ca3461e1813bf83d976182c5720193827369ecdd9d0-300.jpg",
+  "img": "/art/consoles/c-32.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_Portable",
   "desc": "Sony first handheld. UMD discs, gorgeous widescreen. Became the piracy king — CFW was trivially easy to install.",
   "priceStatus": {
@@ -923,7 +1146,15 @@
   "aliases": [
    "psp",
    "playstation portable"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 307,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Psp-1000.jpg"
+  }
  },
  {
   "id": "c-33",
@@ -936,7 +1167,7 @@
   "origGBP": 209.99,
   "origJPY": 37900,
   "units": "84M",
-  "img": "https://www.inflationstation.net/img/Microsoft-Xbox-360-Pro-Flat-wController-L-28b0f36fe58b386e3c1ce250f189f1b48ae7c7799c2f4bdcc1fe6d543a349fa3-300.jpg",
+  "img": "/art/consoles/c-33.webp",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_360",
   "desc": "Won the early 7th gen battle with great multiplayer and Xbox Live. Red Ring of Death failure rate was catastrophic.",
   "priceStatus": {
@@ -950,7 +1181,15 @@
   "aliases": [
    "xbox 360",
    "360"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 254,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-360-Pro-Flat-wController-L.png"
+  }
  },
  {
   "id": "c-34",
@@ -963,7 +1202,7 @@
   "origGBP": 179.99,
   "origJPY": 25000,
   "units": "101.6M",
-  "img": "https://www.inflationstation.net/img/Wii-console-5f36b295634af44235783d80d1b116c71139d2719e7bc7ef8876caaa27e0f639-300.jpg",
+  "img": "/art/consoles/c-34.webp",
   "wiki": "https://en.wikipedia.org/wiki/Wii",
   "desc": "Motion controls brought gaming to everyone's living room. Wii Sports pack-in. 101 million sold across all demographics.",
   "priceStatus": {
@@ -975,7 +1214,15 @@
   "priceChecked": "2026-12-18",
   "aliases": [
    "wii"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 509,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wii-Console.png"
+  }
  },
  {
   "id": "c-35",
@@ -988,7 +1235,7 @@
   "origGBP": 425,
   "origJPY": 49980,
   "units": "87.4M",
-  "img": "https://www.inflationstation.net/img/Sony-PlayStation-3-CECHA01-wController-L-dab6f43fdc644e6e1fcef15e76e9f6fc2c17d8640035e659c1fc5f12854fbf6c-300.jpg",
+  "img": "/art/consoles/c-35.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_3",
   "desc": "Launched at $499-599. Trojan horse for Blu-ray. Cell processor was a nightmare to develop for. Free online rescued it.",
   "priceStatus": {
@@ -1005,7 +1252,15 @@
   "aliases": [
    "ps3",
    "playstation 3"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 224,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-CECHA01-wController-L.png"
+  }
  },
  {
   "id": "c-36",
@@ -1018,7 +1273,7 @@
   "origGBP": 219,
   "origJPY": 25000,
   "units": "75.94M",
-  "img": "https://www.inflationstation.net/img/Nintendo-3DS-AquaOpen-8faaaefa23f2cdfe31c4dc71b775386b3b638d4e8e919ac9326565f333261386-300.jpg",
+  "img": "/art/consoles/c-36.webp",
   "wiki": "https://en.wikipedia.org/wiki/3ds",
   "desc": "Glasses-free 3D that most people turned off. Price cut from $249 to $169 within 5 months. Great library rescued it.",
   "priceStatus": {
@@ -1031,7 +1286,15 @@
   "aliases": [
    "3ds",
    "nintendo 3ds"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 508,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png"
+  }
  },
  {
   "id": "c-37",
@@ -1044,7 +1307,7 @@
   "origGBP": 229,
   "origJPY": 24980,
   "units": "16M",
-  "img": "https://www.inflationstation.net/img/PlayStation-Vita-1101-FL-493af012cffa51f9f1303db998ccda1519cc9bfb7e19e021d6f5b2e204634aa0-300.jpg",
+  "img": "/art/consoles/c-37.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_Vita",
   "desc": "Stunning hardware let down by proprietary memory cards and Sony abandoning it. Became an indie darling in its twilight.",
   "priceStatus": {
@@ -1061,7 +1324,15 @@
    "vita",
    "ps vita",
    "psvita"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 324,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.png"
+  }
  },
  {
   "id": "c-38",
@@ -1074,7 +1345,7 @@
   "origGBP": 299,
   "origJPY": 31500,
   "units": "13.56M",
-  "img": "https://www.inflationstation.net/img/Wii_U_Console_and_Gamepad-327c9e537536df72ae5b8f2e0aef4892e7c2a89012ce9c9594642fbdae701979-300.jpg",
+  "img": "/art/consoles/c-38.webp",
   "wiki": "https://en.wikipedia.org/wiki/Wii_U",
   "desc": "Confusing tablet controller, poor third-party support, dismal marketing. Donkey Kong Tropical Freeze and Mario Maker were sublime though.",
   "priceStatus": {
@@ -1087,7 +1358,15 @@
   "priceNote": "Deluxe set. The Basic set was $299.99 / ¥26,250.",
   "aliases": [
    "wii u"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 247,
+  "imgCredit": {
+   "author": "Takimata (edited by:Tokyoship)",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wii_U_Console_and_Gamepad.png"
+  }
  },
  {
   "id": "c-39",
@@ -1100,7 +1379,7 @@
   "origGBP": 349,
   "origJPY": 39980,
   "units": "117.2M",
-  "img": "https://www.inflationstation.net/img/Sony-PlayStation-4-wController-a31a3b28a3e66aaebf08f1f3ac612449b78525c39c47b738cf5b666c8e33bbd9-300.jpg",
+  "img": "/art/consoles/c-39.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_4",
   "desc": "Sony clean sweep of the 8th gen. Simple messaging, dev-friendly hardware, incredible exclusives. 117 million sold.",
   "priceStatus": {
@@ -1116,7 +1395,15 @@
   "aliases": [
    "ps4",
    "playstation 4"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 262,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-4-wController.jpg"
+  }
  },
  {
   "id": "c-40",
@@ -1129,7 +1416,7 @@
   "origGBP": 429,
   "origJPY": 49980,
   "units": "51M",
-  "img": "https://www.inflationstation.net/img/Xbox-One-Console-wController-FL-96a90c60dbd2e30e9bad4f4f18ccee2a6be39d5ee6c42dea302aa2c323d5cb66-300.jpg",
+  "img": "/art/consoles/c-40.webp",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_One",
   "desc": "Always-online DRM controversy, $499 launch, mandatory Kinect. Microsoft walked back almost every decision pre-launch.",
   "priceStatus": {
@@ -1145,7 +1432,15 @@
   "aliases": [
    "xbox one",
    "xb1"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 260,
+  "imgCredit": {
+   "author": "Evan-Amos",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Xbox-One-Console-wController-FL.jpg"
+  }
  },
  {
   "id": "c-41",
@@ -1158,7 +1453,7 @@
   "origGBP": 279.99,
   "origJPY": 29980,
   "units": "146M",
-  "img": "https://www.inflationstation.net/img/Nintendo-Switch-wJoyCons-BlRd-Standing-FL-ca69cccc17749db8a4021b23721468011c8cc93876cefe70aa648e06e624971a-300.jpg",
+  "img": "/art/consoles/c-41.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch",
   "desc": "The hybrid console concept that finally worked. Dock it for TV, undock for handheld. Zelda: BOTW at launch. 146 million and counting.",
   "priceStatus": {
@@ -1174,7 +1469,15 @@
    "nintendo switch",
    "ns"
   ],
-  "hybrid": true
+  "hybrid": true,
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 302,
+  "imgCredit": {
+   "author": "Evan-Amos, modified by Gunnar.offel",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png"
+  }
  },
  {
   "id": "c-42",
@@ -1187,7 +1490,7 @@
   "origGBP": 199,
   "origJPY": 19980,
   "units": "22.82M",
-  "img": "https://www.inflationstation.net/img/Nintendo_Switch_Lite_representation-976fad24a1c074c1c862d5aa5c2edda08a9161480f73b9da9fc0c2f1c6cfccfc-300.jpg",
+  "img": "/art/consoles/c-42.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch_Lite",
   "desc": "Handheld-only Switch at a lower price point. No TV mode, no removable Joy-Con. Perfect for dedicated portable gaming.",
   "priceStatus": {
@@ -1200,7 +1503,15 @@
   "aliases": [
    "switch lite",
    "lite"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 248,
+  "imgCredit": {
+   "author": "GerdeeX",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Lite_representation.png"
+  }
  },
  {
   "id": "c-43",
@@ -1266,7 +1577,7 @@
   "origGBP": 449,
   "origJPY": 49980,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/playstation-5-with-dualsense-front-product-shot-01-ps5-en-30jul20-3158de0f914bf23ae6c4b22f7e74728952f34d2642234ecfae92b3a626ed5e14-300.jpg",
+  "img": "/art/consoles/c-45.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
   "desc": "DualSense haptic feedback changed how games feel. Fastest load times ever. Impossible to buy for the first two years.",
   "priceStatus": {
@@ -1280,7 +1591,15 @@
    "ps5",
    "playstation 5",
    "playstation five"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 302,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Howardcorn33",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+  }
  },
  {
   "id": "c-46",
@@ -1293,7 +1612,7 @@
   "origGBP": 359,
   "origJPY": 39980,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/playstation-5-digital-edition-with-dualsense-front-product-shot-01-ps5-en-30jul20-bd7008cdd03c8eef71104bf26a0d90de93405abfb5310403f000c8f03c23bcb8-300.jpg",
+  "img": "/art/consoles/c-46.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
   "desc": "No disc drive, $100 cheaper. As supply improved, became the default recommendation for most buyers.",
   "priceStatus": {
@@ -1306,7 +1625,15 @@
   "aliases": [
    "ps5 digital",
    "ps5 digital edition"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 302,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Howardcorn33",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+  }
  },
  {
   "id": "c-47",
@@ -1319,7 +1646,7 @@
   "origGBP": 349,
   "origJPY": null,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/Steam-Deck-fbb06b3a13479461bd8413bc97f569422bdd14233043db59c4c69f52a884b7e2-300.jpg",
+  "img": "/art/consoles/c-47.webp",
   "wiki": "https://en.wikipedia.org/wiki/Steam_Deck",
   "desc": "A full PC in handheld form. Runs your entire Steam library. Linux-based SteamOS. Changed the handheld market overnight.",
   "priceStatus": {
@@ -1332,7 +1659,15 @@
   "aliases": [
    "steam deck",
    "deck"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 208,
+  "imgCredit": {
+   "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png"
+  }
  },
  {
   "id": "c-48",
@@ -1345,7 +1680,7 @@
   "origGBP": 309,
   "origJPY": 37980,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/Nintendo-Switch-wJoyCons-BlRd-Standing-FL-ca69cccc17749db8a4021b23721468011c8cc93876cefe70aa648e06e624971a-300.jpg",
+  "img": "/art/consoles/c-48.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch#OLED_model",
   "desc": "7-inch OLED screen, wider kickstand, improved speakers. Not the Pro model everyone expected, but a worthwhile upgrade.",
   "priceStatus": {
@@ -1359,7 +1694,15 @@
    "switch oled",
    "oled switch"
   ],
-  "hybrid": true
+  "hybrid": true,
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 302,
+  "imgCredit": {
+   "author": "Evan-Amos, modified by Gunnar.offel",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png"
+  }
  },
  {
   "id": "c-49",
@@ -1372,7 +1715,7 @@
   "origGBP": 699,
   "origJPY": 119980,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/ps5-pro-745b766392396b34f2a5d9f2cfbaf9aac8ab89fff8fa2f96c40fd14545a17e5b-300.jpg",
+  "img": "/art/consoles/c-49.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
   "desc": "45% more GPU power, PlayStation Spectral Super Resolution upscaling. $699 with no disc drive and no stand included.",
   "priceStatus": {
@@ -1384,7 +1727,15 @@
   "priceChecked": "2026-12-18",
   "aliases": [
    "ps5 pro"
-  ]
+  ],
+  "imgCut": true,
+  "imgW": 302,
+  "imgH": 560,
+  "imgCredit": {
+   "author": "Howardcorn33",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+  }
  },
  {
   "id": "c-50",
@@ -1397,7 +1748,7 @@
   "origGBP": 395.99,
   "origJPY": 49980,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/radio-times-switch-2-size-comparison1-3ef5e14-a8e9a862b64a8f30cfb46bfb70d29b0fb76f037eef59538f93c3832d17b33f79-300.jpg",
+  "img": "/art/consoles/c-50.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
   "desc": "Nintendo follow-up to their biggest console ever. Backwards compatible with Switch games, new magnetic Joy-Con, GameChat.",
   "priceStatus": {
@@ -1414,7 +1765,15 @@
    "ns2",
    "nintendo switch 2"
   ],
-  "hybrid": true
+  "hybrid": true,
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 233,
+  "imgCredit": {
+   "author": "Crisco 1492",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg"
+  }
  },
  {
   "id": "c-51",
@@ -1427,7 +1786,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Milton-Bradley-Microvision-Handheld-FL.jpg/330px-Milton-Bradley-Microvision-Handheld-FL.jpg",
+  "img": "/art/consoles/c-51.webp",
   "wiki": "https://en.wikipedia.org/wiki/Microvision",
   "desc": "The first handheld with swappable cartridges. Each cartridge carried its own processor and screen overlay. Fragile LCDs mean few survive working.",
   "priceStatus": {
@@ -1436,8 +1795,8 @@
    "JPY": "not-released"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Milton-Bradley-Microvision-Handheld-FL.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Microvision",
@@ -1446,7 +1805,10 @@
    "microvision",
    "milton bradley microvision"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 391,
+  "imgH": 560
  },
  {
   "id": "c-52",
@@ -1459,7 +1821,7 @@
   "origGBP": null,
   "origJPY": 5800,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Game-and-watch-ball.png/330px-Game-and-watch-ball.png",
+  "img": "/art/consoles/c-52.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_%26_Watch",
   "desc": "Gunpei Yokoi's calculator-sized LCD games, one game per unit. The D-pad was invented for it. Ball was the first in 1980.",
   "priceStatus": {
@@ -1468,8 +1830,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "masatsu",
+   "licence": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Game-and-watch-ball.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Game_%26_Watch",
@@ -1479,7 +1841,10 @@
    "game & watch",
    "g&w"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 342
  },
  {
   "id": "c-53",
@@ -1492,7 +1857,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Game-Boy-Pocket-FL.png/330px-Game-Boy-Pocket-FL.png",
+  "img": "/art/consoles/c-53.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy#Game_Boy_Pocket",
   "desc": "A slimmer Game Boy that ran on two AAA batteries with a sharper black-and-white screen. Arrived just in time for Pokémon.",
   "priceStatus": {
@@ -1501,8 +1866,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-Pocket-FL.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Game_Boy#Game_Boy_Pocket",
@@ -1512,7 +1877,10 @@
    "gameboy pocket",
    "game boy pocket"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 469,
+  "imgH": 560
  },
  {
   "id": "c-54",
@@ -1525,7 +1893,7 @@
   "origGBP": null,
   "origJPY": 6800,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Game-Boy-Light-FL.png/330px-Game-Boy-Light-FL.png",
+  "img": "/art/consoles/c-54.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy#Game_Boy_Light",
   "desc": "The first backlit Game Boy, sold only in Japan in gold and silver. Superseded within months by the Game Boy Color.",
   "priceStatus": {
@@ -1534,8 +1902,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-Light-FL.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Game_Boy#Game_Boy_Light",
@@ -1544,7 +1912,10 @@
    "gb light",
    "gameboy light"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 464,
+  "imgH": 560
  },
  {
   "id": "c-55",
@@ -1557,7 +1928,7 @@
   "origGBP": 79.99,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Tiger-Game-Com-FL.jpg/330px-Tiger-Game-Com-FL.jpg",
+  "img": "/art/consoles/c-55.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game.com",
   "desc": "A touchscreen handheld with a stylus and a cartridge that could go online, years before the DS. Ambitious, blurry, short-lived.",
   "priceStatus": {
@@ -1566,8 +1937,8 @@
    "JPY": "not-released"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Tiger-Game-Com-FL.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Game.com",
@@ -1577,7 +1948,10 @@
    "tiger game com",
    "gamecom"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 415
  },
  {
   "id": "c-56",
@@ -1590,7 +1964,7 @@
   "origGBP": null,
   "origJPY": 7800,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Neo-Geo-Pocket-Anthra-Left.jpg/330px-Neo-Geo-Pocket-Anthra-Left.jpg",
+  "img": "/art/consoles/c-56.webp",
   "wiki": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
   "desc": "SNK's black-and-white handheld with a clicky microswitch stick. Replaced by the Color model within a year.",
   "priceStatus": {
@@ -1599,8 +1973,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
@@ -1610,7 +1984,10 @@
    "neo geo pocket",
    "neogeo pocket"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 397
  },
  {
   "id": "c-57",
@@ -1623,7 +2000,7 @@
   "origGBP": null,
   "origJPY": 4800,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/WonderSwan-Black-Left.jpg/330px-WonderSwan-Black-Left.jpg",
+  "img": "/art/consoles/c-57.webp",
   "wiki": "https://en.wikipedia.org/wiki/WonderSwan",
   "desc": "Designed by Gunpei Yokoi's Koto studio. Ran for 30 hours on one AA battery and could be played upright or sideways. Japan only.",
   "priceStatus": {
@@ -1632,8 +2009,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:WonderSwan-Black-Left.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/WonderSwan",
@@ -1643,7 +2020,10 @@
    "wonder swan",
    "ws"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 396
  },
  {
   "id": "c-58",
@@ -1656,7 +2036,7 @@
   "origGBP": null,
   "origJPY": 6800,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/WonderSwan-Color-Blue-Left.jpg/330px-WonderSwan-Color-Blue-Left.jpg",
+  "img": "/art/consoles/c-58.webp",
   "wiki": "https://en.wikipedia.org/wiki/WonderSwan#WonderSwan_Color",
   "desc": "The colour WonderSwan, home to Final Fantasy remakes in Japan. Undercut the Game Boy Advance on price.",
   "priceStatus": {
@@ -1665,8 +2045,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:WonderSwan-Color-Blue-Left.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/WonderSwan#WonderSwan_Color",
@@ -1676,7 +2056,10 @@
    "wsc",
    "wonder swan color"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 383
  },
  {
   "id": "c-59",
@@ -1689,7 +2072,7 @@
   "origGBP": 89,
   "origJPY": 12500,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Game-Boy-Advance-SP-Mk1-Blue.png/330px-Game-Boy-Advance-SP-Mk1-Blue.png",
+  "img": "/art/consoles/c-59.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy_Advance_SP",
   "desc": "A clamshell GBA with a lit screen and a rechargeable battery. The model most people remember playing Pokémon Ruby on.",
   "priceStatus": {
@@ -1698,8 +2081,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-Advance-SP-Mk1-Blue.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Game_Boy_Advance_SP",
@@ -1710,7 +2093,10 @@
    "sp"
   ],
   "added": "2026-12-19",
-  "priceNote": "Wikipedia lists £89 for the UK launch."
+  "priceNote": "Wikipedia lists £89 for the UK launch.",
+  "imgCut": true,
+  "imgW": 554,
+  "imgH": 560
  },
  {
   "id": "c-60",
@@ -1723,7 +2109,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Game-Boy-Micro.png/330px-Game-Boy-Micro.png",
+  "img": "/art/consoles/c-60.webp",
   "wiki": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
   "desc": "A tiny metal Game Boy Advance with swappable faceplates and a superb screen. Launched a year after the DS and sold little.",
   "priceStatus": {
@@ -1732,8 +2118,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-Micro.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Game_Boy_Micro",
@@ -1742,7 +2128,10 @@
    "gb micro",
    "gameboy micro"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 305
  },
  {
   "id": "c-61",
@@ -1755,7 +2144,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Nintendo-DS-Lite-Black-Open.png/330px-Nintendo-DS-Lite-Black-Open.png",
+  "img": "/art/consoles/c-61.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DS#DS_Lite",
   "desc": "The slimmer, brighter redesign that turned the DS into a phenomenon. Brain Training and Nintendogs sold millions on it.",
   "priceStatus": {
@@ -1764,8 +2153,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Nintendo_DS#DS_Lite",
@@ -1774,7 +2163,10 @@
    "ds lite",
    "nintendo ds lite"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 466
  },
  {
   "id": "c-62",
@@ -1787,7 +2179,7 @@
   "origGBP": 149.99,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Nintendo-DSi-Bl-Open.png/330px-Nintendo-DSi-Bl-Open.png",
+  "img": "/art/consoles/c-62.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DSi",
   "desc": "Added cameras, an SD card slot and a download shop, and dropped the Game Boy Advance slot.",
   "priceStatus": {
@@ -1796,8 +2188,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DSi-Bl-Open.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Nintendo_DSi",
@@ -1810,7 +2202,10 @@
   "years": {
    "JPY": 2008
   },
-  "priceNote": "Japan launched it in November 2008; the US and UK prices are from April 2009."
+  "priceNote": "Japan launched it in November 2008; the US and UK prices are from April 2009.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 459
  },
  {
   "id": "c-63",
@@ -1823,7 +2218,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Nintendo-DSi-XL-Burg.jpg/330px-Nintendo-DSi-XL-Burg.jpg",
+  "img": "/art/consoles/c-63.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DSi#Nintendo_DSi_XL",
   "desc": "A DSi with 4.2-inch screens and wide viewing angles, pitched at older players.",
   "priceStatus": {
@@ -1832,8 +2227,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DSi-XL-Burg.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Nintendo_DSi#Nintendo_DSi_XL",
@@ -1845,7 +2240,10 @@
   "added": "2026-12-19",
   "years": {
    "JPY": 2009
-  }
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 459
  },
  {
   "id": "c-64",
@@ -1858,7 +2256,7 @@
   "origGBP": 179.99,
   "origJPY": 18900,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Nintendo-3DS-XL-angled.png/330px-Nintendo-3DS-XL-angled.png",
+  "img": "/art/consoles/c-64.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_3DS#Nintendo_3DS_XL",
   "desc": "The big-screen 3DS, with screens 90% larger than the original. Cheaper at launch than the 3DS had been.",
   "priceStatus": {
@@ -1867,8 +2265,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Nintendo_3DS#Nintendo_3DS_XL",
@@ -1878,7 +2276,10 @@
    "3ds ll"
   ],
   "added": "2026-12-19",
-  "priceNote": "UK prices were set by retailers; £179.99 is the price Wikipedia lists."
+  "priceNote": "UK prices were set by retailers; £179.99 is the price Wikipedia lists.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 439
  },
  {
   "id": "c-65",
@@ -1891,7 +2292,7 @@
   "origGBP": 109.99,
   "origJPY": 9980,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Nintendo-2DS-angle.png/330px-Nintendo-2DS-angle.png",
+  "img": "/art/consoles/c-65.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_3DS#Nintendo_2DS",
   "desc": "A flat, hinge-free 3DS without the 3D effect, built for younger children and for price.",
   "priceStatus": {
@@ -1900,8 +2301,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-2DS-angle.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Nintendo_3DS#Nintendo_2DS",
@@ -1913,7 +2314,10 @@
   "added": "2026-12-19",
   "years": {
    "JPY": 2016
-  }
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 426
  },
  {
   "id": "c-66",
@@ -1926,7 +2330,7 @@
   "origGBP": 149.99,
   "origJPY": 16000,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/New_Nintendo_3DS.png/330px-New_Nintendo_3DS.png",
+  "img": "/art/consoles/c-66.webp",
   "wiki": "https://en.wikipedia.org/wiki/New_Nintendo_3DS",
   "desc": "A faster 3DS with face-tracking 3D, a C-stick and amiibo support. The small model came with swappable cover plates.",
   "priceStatus": {
@@ -1935,8 +2339,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Philip Terry Graham",
+   "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/New_Nintendo_3DS",
@@ -1948,7 +2352,10 @@
   "added": "2026-12-19",
   "years": {
    "JPY": 2014
-  }
+  },
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 550
  },
  {
   "id": "c-67",
@@ -1961,7 +2368,7 @@
   "origGBP": 179.99,
   "origJPY": 18800,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/New-3DS-XL-Black.jpg/330px-New-3DS-XL-Black.jpg",
+  "img": "/art/consoles/c-67.webp",
   "wiki": "https://en.wikipedia.org/wiki/New_Nintendo_3DS",
   "desc": "The large New 3DS and the last big 3DS model. Required for a handful of exclusives such as Xenoblade Chronicles 3D.",
   "priceStatus": {
@@ -1970,8 +2377,8 @@
    "JPY": "documented"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Ejay",
+   "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:New-3DS-XL-Black.jpg"
   },
   "priceSource": "https://en.wikipedia.org/wiki/New_Nintendo_3DS",
@@ -1985,7 +2392,10 @@
   "years": {
    "JPY": 2014
   },
-  "priceNote": "Wikipedia gives ¥18,800 in the New 3DS article and ¥18,900 in its 3DS family table."
+  "priceNote": "Wikipedia gives ¥18,800 in the New 3DS article and ¥18,900 in its 3DS family table.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 541
  },
  {
   "id": "c-68",
@@ -1998,7 +2408,7 @@
   "origGBP": 129.99,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/New_Nintendo_2ds_XL.png/330px-New_Nintendo_2ds_XL.png",
+  "img": "/art/consoles/c-68.webp",
   "wiki": "https://en.wikipedia.org/wiki/New_Nintendo_2DS_XL",
   "desc": "A lighter, cheaper clamshell with all the New 3DS power but no 3D screen. Released the same year as the Switch.",
   "priceStatus": {
@@ -2007,8 +2417,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "LBDCOM12",
+   "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:New_Nintendo_2ds_XL.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/New_Nintendo_2DS_XL",
@@ -2018,7 +2428,10 @@
    "new 2ds ll",
    "2ds xl"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgCut": true,
+  "imgW": 559,
+  "imgH": 560
  },
  {
   "id": "c-69",
@@ -2031,7 +2444,7 @@
   "origGBP": 224.99,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/PSP-Go-FL.jpg/330px-PSP-Go-FL.jpg",
+  "img": "/art/consoles/c-69.webp",
   "wiki": "https://en.wikipedia.org/wiki/PSP_Go",
   "desc": "A sliding, download-only PSP with no UMD drive. Cost more than the PSP-3000 and was discontinued outside North America in 2011.",
   "priceStatus": {
@@ -2040,8 +2453,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Evan-Amos",
+   "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:PSP-Go-FL.jpg"
   },
   "priceSource": "https://sonyinteractive.com/en/press-releases/2009/psp-go-psp-playstationportable-evolves-to-match-the-digital-lifestyle/",
@@ -2051,7 +2464,10 @@
    "pspgo"
   ],
   "added": "2026-12-19",
-  "priceNote": "Sony announced a US$249 recommended price; UK retailers listed it at £224.99 at launch (GamesIndustry)."
+  "priceNote": "Sony announced a US$249 recommended price; UK retailers listed it at £224.99 at launch (GamesIndustry).",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 412
  },
  {
   "id": "c-70",
@@ -2064,7 +2480,7 @@
   "origGBP": 479,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Steam_Deck_%28front%29.png/330px-Steam_Deck_%28front%29.png",
+  "img": "/art/consoles/c-70.webp",
   "wiki": "https://en.wikipedia.org/wiki/Steam_Deck",
   "desc": "A brighter HDR OLED screen, bigger battery and faster Wi-Fi in the same Steam Deck shape. Photo shows the original LCD model.",
   "priceStatus": {
@@ -2073,8 +2489,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+   "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png"
   },
   "priceSource": "https://gg.deals/new-game/steam-deck-oled-is-now-available-the-prices-start-from-549/",
@@ -2084,7 +2500,10 @@
    "deck oled"
   ],
   "added": "2026-12-19",
-  "priceNote": "Cheapest OLED model at launch (512 GB, November 2023). Valve raised it to $789 in May 2026."
+  "priceNote": "Cheapest OLED model at launch (512 GB, November 2023). Valve raised it to $789 in May 2026.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 208
  },
  {
   "id": "c-71",
@@ -2228,7 +2647,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Playdate_front-view.png/330px-Playdate_front-view.png",
+  "img": "/art/consoles/c-75.webp",
   "wiki": "https://en.wikipedia.org/wiki/Playdate_(console)",
   "desc": "A yellow pocket console with a black-and-white screen and a crank on the side. Games arrive in weekly seasons.",
   "priceStatus": {
@@ -2237,8 +2656,8 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
+   "author": "Louiemantia",
+   "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Playdate_front-view.png"
   },
   "priceSource": "https://en.wikipedia.org/wiki/Playdate_(console)",
@@ -2248,6 +2667,9 @@
    "panic playdate"
   ],
   "added": "2026-12-19",
-  "priceNote": "Launch price; later raised to $199 and $229, and back to $199 in December 2026."
+  "priceNote": "Launch price; later raised to $199 and $229, and back to $199 in December 2026.",
+  "imgCut": true,
+  "imgW": 560,
+  "imgH": 471
  }
 ]

@@ -250,7 +250,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     const ws = pageOf('/handhelds/wonderswan/'); assert(/Not released/.test(ws) && /¥4,800/.test(ws));
   });
   t('every console photo has a dimensioned local fallback', () => data.hardware.forEach((h) => assert(fs.existsSync(path.join(DIST, 'art/consoles/fallback', h.id + '.svg')), h.id)));
-  t('hardware images are dimensioned and fall back locally', () => { const h = pageOf('/consoles/playstation-5/'); assert(/<img class="hw-img" src="https:[^"]+" alt="PlayStation 5" width="330" height="330"[^>]*onerror="this.onerror=null;this.src='\/art\/consoles\/fallback\/c-45\.svg'"/.test(h)); });
+  t('hardware images are dimensioned and fall back locally', () => { const h = pageOf('/consoles/playstation-5/'); assert(/<img class="hw-img" src="\/art\/consoles\/c-45\.webp" alt="PlayStation 5" width="\d+" height="\d+"[^>]*onerror="this.onerror=null;this.src='\/art\/consoles\/fallback\/c-45\.svg'"/.test(h)); });
   t('add-to-childhood links point at known items', () => { const bad = []; for (const f of walk(DIST)) { const h = fs.readFileSync(f, 'utf8'); for (const m of h.matchAll(/\?add=([a-z0-9,-]+)/g)) m[1].split(',').forEach((id) => { if (!byId[id] && !data.hardware.some((x) => x.id === id)) bad.push(id); }); } assert.deepStrictEqual([...new Set(bad)], []); });
   t('local artwork decodes (valid JPEG/PNG headers with sizes)', () => {
     const bad = [];

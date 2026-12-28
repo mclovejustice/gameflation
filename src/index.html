@@ -940,6 +940,78 @@ a.tab{display:block;text-decoration:none}
 .console-page-link{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border:2px solid var(--border);color:var(--accent2);text-decoration:none;font-family:var(--font-main);font-size:var(--font-size-small);letter-spacing:1px}
 .mode-smooth .console-page-link{font-family:'Space Mono',monospace;font-size:13px;font-weight:700}
 .console-page-link:hover,.console-page-link:focus-visible{border-color:var(--accent);color:var(--accent)}
+
+/* Fun facts tab */
+.ff{max-width:1180px;margin:0 auto;padding:28px 16px 48px;font-family:'Inter',sans-serif;color:#F4EEFF}
+.ff *{box-sizing:border-box}
+.ff-kicker{margin:0 0 12px;font:400 12px 'Space Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:#F7C948}
+.ff-hero{display:flex;align-items:center;gap:24px;margin-bottom:22px}
+.ff .ff-h1{flex:1;margin:0;font:400 clamp(44px,8.4vw,88px)/.95 'Anton',sans-serif;letter-spacing:.5px;text-transform:uppercase;color:#F4EEFF}
+.ff .ff-h1 span{color:#FF8A3D}
+.ff-fan{position:relative;flex:none;width:46%;max-width:560px;aspect-ratio:560/250}
+.ff-fan img{position:absolute;height:74%;width:auto;border:2px solid #120B22;box-shadow:6px 6px 0 rgba(0,0,0,.6)}
+.ff-f1{left:0;top:16%;transform:rotate(-12deg)}.ff-f2{left:19%;top:6%;transform:rotate(-4deg)}.ff-f3{left:40%;top:2%;transform:rotate(3deg)}.ff-f4{left:61%;top:9%;transform:rotate(9deg)}.ff-f5{left:80%;top:21%;transform:rotate(15deg);height:66%}
+.ff-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.ff-chips button{flex:none;min-height:44px;padding:0 16px;border:2px solid #4B3577;background:transparent;color:#CFC2EC;font:600 13px 'Inter',sans-serif;cursor:pointer}
+.ff-chips button[aria-pressed="true"]{background:#F7C948;border-color:#F7C948;color:#1C1233;font-weight:700}
+.ff-chips button:focus-visible{outline:3px solid #5BC8F5;outline-offset:2px}
+.ff [hidden]{display:none!important}
+.ff-dots,.ff-vis,.ff-lead{background-image:radial-gradient(rgba(255,255,255,.1) 1.5px,transparent 1.7px);background-size:14px 14px}
+.ff-lead{display:flex;background-color:#FF8A3D;color:#120B22;border:3px solid #120B22;box-shadow:9px 9px 0 #000;margin-bottom:28px}
+.ff-lead-n{flex:0 0 33%;padding:28px 30px;display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
+.ff-lead-n b{font:400 clamp(84px,12vw,156px)/.9 'Anton',sans-serif}
+.ff-lead-n p{margin:0;font-size:16px;font-weight:700;line-height:1.4}
+.ff-lead-v{flex:0 0 25%;position:relative;display:flex;align-items:center;justify-content:center;min-width:0}
+.ff-lead-v img{width:112%;max-width:none;height:auto;filter:drop-shadow(10px 10px 0 rgba(0,0,0,.55))}
+.ff-lead-t{flex:1;min-width:0;padding:28px 30px;display:flex;flex-direction:column;justify-content:center;gap:14px;border-left:3px solid #120B22;background:#FF8A3D}
+.ff h3{margin:0;font:400 28px/1.06 'Anton',sans-serif;letter-spacing:.3px;text-transform:uppercase;color:inherit}
+.ff-lead-t h3{font-size:clamp(27px,3.2vw,38px)}
+.ff-lead-t p{margin:0;font-size:15.5px;line-height:1.6}
+.ff-lead .ff-impact{background:#120B22;color:#F4EEFF;border:0;padding:12px 16px;font-size:14px}
+.ff-lead .ff-cat{color:#120B22}
+.ff-cat{margin:0;font:700 11px 'Space Mono',monospace;letter-spacing:2px;color:var(--a)}
+.ff-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:dense;gap:26px}
+.ff-card{display:flex;flex-direction:column;min-width:0;background:#2A1C4A;border:3px solid #120B22;box-shadow:7px 7px 0 #000}
+.ff-vis{min-height:236px;display:flex;align-items:center;justify-content:center;padding:26px 22px;background-color:var(--g);border-bottom:3px solid #120B22;overflow:hidden}
+.ff-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px;padding:22px 24px 24px}
+.ff-txt p{margin:0;font-size:14.5px;line-height:1.6;color:#E4DAF7}
+.ff-txt .ff-cat{font-size:11px;line-height:1.3;color:var(--a)}
+.ff-impact{margin-top:auto!important;border-left:5px solid var(--a);background:#1C1233;padding:10px 14px;font-size:13.5px!important;font-weight:700;color:#F4EEFF!important;line-height:1.45!important}
+@media(min-width:900px){.ff-wide-card{grid-column:span 2;flex-direction:row}.ff-wide-card .ff-vis{flex:0 0 330px;border-bottom:0;border-right:3px solid #120B22}.ff-wide-card .ff-txt{justify-content:center;gap:16px;padding:30px 32px}.ff-wide-card h3{font-size:40px}.ff-wide-card .ff-txt p{font-size:16.5px}.ff-wide-card .ff-impact{margin-top:0!important;font-size:15.5px!important}}
+.ff-vis small{font:400 11px 'Space Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#F4EEFF}
+.ff-vis b{font-family:'Anton',sans-serif;font-weight:400;line-height:1;color:#F4EEFF}
+.ff-vis .ff-hot,.ff-hot{color:var(--a)}.ff-hotbg{background:var(--a)!important}
+.ff-rel{position:relative}.ff-row{display:flex;align-items:center;gap:20px}.ff-end{align-items:flex-end}.ff-col{display:flex;flex-direction:column;align-items:center;gap:8px}.ff-left{align-items:flex-start;gap:6px}
+.ff-cover{display:block;height:190px;width:auto;border:2px solid #120B22;box-shadow:7px 7px 0 rgba(0,0,0,.6)}
+.ff-cover.ff-wide{height:132px}.ff-row .ff-cover{height:170px}
+.ff-tl{transform:rotate(-5deg)}.ff-tr{transform:rotate(4deg)}
+.ff-stick{position:absolute;font:400 32px/1 'Anton',sans-serif;padding:8px 12px 6px;border:2px solid #120B22;box-shadow:4px 4px 0 #000;white-space:nowrap}
+.ff-s1{right:-46px;top:-14px;background:#F7C948;color:#120B22;transform:rotate(8deg)}
+.ff-s2{left:-22px;bottom:-16px;background:#E24B4A;color:#fff;transform:rotate(-7deg);font-size:30px}
+.ff-s3{left:-4px;top:12%;background:#120B22;color:#F7C948;transform:rotate(-8deg);font-size:22px}
+.ff-keys{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;max-width:150px}
+.ff-keys span{width:31px;height:31px;display:flex;align-items:center;justify-content:center;font:700 15px 'Space Mono',monospace;background:#F4EEFF;color:#120B22;border:2px solid #120B22;border-radius:5px;box-shadow:0 4px 0 #000}
+.ff-keys .ff-btn{background:#E24B4A;color:#fff;border-radius:50%}
+.ff-hours{display:flex;flex-direction:column;gap:14px}.ff-hrow{display:flex;flex-direction:column;gap:4px}.ff-hrow div{display:flex;align-items:center;gap:4px}
+.ff-hrow i{width:30px;height:30px;background:#F4EEFF;border:2px solid #120B22}.ff-hrow b{font-size:30px;margin-left:8px;text-transform:uppercase}.ff-hrow:nth-child(2) i{background:var(--a)}
+.ff-bars{display:flex;align-items:flex-end;gap:18px}.ff-bars div{width:104px;display:flex;flex-direction:column;gap:5px}.ff-bars img{width:100%;height:56px;object-fit:contain;filter:drop-shadow(4px 4px 0 rgba(0,0,0,.55))}.ff-bars b{font-size:34px}.ff-bars i{background:#F4EEFF;border:2px solid #120B22;box-shadow:5px 5px 0 rgba(0,0,0,.5)}
+.ff-vs{font-size:30px!important;padding-bottom:50px}.ff-row:not(.ff-end) .ff-vs{padding:0;font-size:34px!important}
+.ff-cart{width:104px;height:112px;background:#8E8AA8;border:3px solid #120B22;border-radius:8px 8px 3px 3px;box-shadow:6px 6px 0 rgba(0,0,0,.6);padding:12px 12px 0;display:flex;flex-direction:column;justify-content:space-between}
+.ff-cart b{height:52px;background:#F7C948;border:2px solid #120B22;display:flex;align-items:center;justify-content:center;font-size:20px;color:#120B22}
+.ff-cart i{height:18px;background:repeating-linear-gradient(90deg,#120B22 0 5px,#C9B037 5px 10px);border:2px solid #120B22;border-bottom:0}
+.ff-cd{width:112px;height:112px;border-radius:50%;border:3px solid #120B22;box-shadow:6px 6px 0 rgba(0,0,0,.6);background:conic-gradient(#B4AEF5,#5BC8F5,#F7C948,#FF8A3D,#B4AEF5);display:flex;align-items:center;justify-content:center}
+.ff-cd b{width:66px;height:66px;border-radius:50%;background:#F4EEFF;border:3px solid #120B22;display:flex;align-items:center;justify-content:center;font-size:15px;color:#120B22;text-align:center}
+.ff-mid{font-size:28px}.ff-big{font-size:40px}
+.ff-tag{background:#F4EEFF;border:3px solid #120B22;box-shadow:6px 6px 0 rgba(0,0,0,.6);padding:12px 16px 10px;text-align:center}.ff-tag2{background:#C9C3FA}
+.ff-tag small{display:block;color:#120B22;font-weight:700}.ff-tag b{font-size:40px;color:#120B22}
+.ff-ticket{display:flex;background:#F7C948;border:3px solid #120B22;box-shadow:6px 6px 0 rgba(0,0,0,.6);transform:rotate(-3deg)}
+.ff-ticket div{padding:14px 16px;border-right:3px dashed #120B22;display:flex;flex-direction:column;gap:2px}.ff-ticket small{color:#120B22;font-weight:700}.ff-ticket b{font-size:46px;color:#120B22}
+.ff-ticket span{padding:14px 12px;display:flex;align-items:center;font:400 16px 'Anton',sans-serif;color:#120B22;writing-mode:vertical-rl}
+.ff-step{width:100%;max-width:330px;display:block}
+.ff-hbars{width:88%;display:flex;flex-direction:column;gap:10px}.ff-hbars span{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.ff-hbars b{font-size:26px;text-transform:uppercase}
+.ff-hbars i{display:block;height:16px;background:rgba(0,0,0,.45);border:2px solid #120B22}.ff-hbars u{display:block;height:100%;background:#F4EEFF}
+@media(max-width:899px){.ff-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ff-fan{display:none}.ff-lead{flex-wrap:wrap}.ff-lead-n{flex:1 1 55%}.ff-lead-v{flex:1 1 30%}.ff-lead-t{flex:1 1 100%;border-left:0;border-top:3px solid #120B22}}
+@media(max-width:640px){.ff{padding:22px 14px 36px}.ff-grid{grid-template-columns:minmax(0,1fr);gap:20px}.ff-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -14px 20px;padding:0 14px 4px;scrollbar-width:none}.ff-lead{box-shadow:7px 7px 0 #000;margin-bottom:20px}.ff-lead-n{padding:20px 0 16px 18px;flex:1 1 52%}.ff-lead-n p{font-size:14px}.ff-lead-v img{width:124%}.ff-lead-t{padding:18px}.ff-txt{padding:18px 18px 20px}.ff h3{font-size:25px}.ff-s3{display:none}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
@@ -1605,15 +1677,15 @@ a.tab{display:block;text-decoration:none}
 
 <!-- FUN FACTS TAB -->
 <div id="factsTab" class="tab-content">
-  <div class="main" style="max-width:800px;margin:0 auto;padding:24px 16px">
-
-    <div style="margin-bottom:32px">
-      <div class="chart-title" style="font-size:clamp(11px,2vw,18px);margin-bottom:8px">💡 Fun Facts & Gaming Economics</div>
-      <div class="chart-sub">The surprising economics of retro gaming — from cartridge costs to the streaming effect.</div>
+  <div class="ff">
+    <p class="ff-kicker">Fun facts · <span id="ffCount">12</span> stories</p>
+    <div class="ff-hero">
+      <h2 class="ff-h1">The strange economics of <span>retro gaming</span></h2>
+      <div class="ff-fan" aria-hidden="true" id="ffFan"></div>
     </div>
-
-    <div style="display:flex;flex-direction:column;gap:20px" id="factsGrid"></div>
-
+    <div class="ff-chips" id="ffChips" role="group" aria-label="Show facts by theme"></div>
+    <div id="factsLead"></div>
+    <div class="ff-grid" id="factsGrid"></div>
   </div>
 </div>
 
@@ -2827,26 +2899,54 @@ const FUN_FACTS=[
    impact:"The jump to $70 was publishers catching up on 15 years of frozen prices."},
 ];
 
+// How each fact is drawn: ground colour, accent, picture type, and whether it runs wide on desktop.
+const FF_LOOK=[
+  {g:'#3B3690',a:'#B4AEF5',v:'cartcd'},
+  {g:'#FF8A3D',a:'#120B22',v:'lead'},
+  {g:'#7A4A06',a:'#F7C36B',v:'jp'},
+  {g:'#8E1F1E',a:'#FF8E8D',v:'ps4',wide:1},
+  {g:'#35307F',a:'#B4AEF5',v:'contra'},
+  {g:'#8A3214',a:'#FFB199',v:'hours',wide:1},
+  {g:'#0B5745',a:'#5FD9B5',v:'ticket'},
+  {g:'#0F3F70',a:'#7CC4FF',v:'war',wide:1},
+  {g:'#4A4494',a:'#C9C3FA',v:'tags'},
+  {g:'#3F6412',a:'#B6E36A',v:'pass'},
+  {g:'#6B4209',a:'#F2B95C',v:'samson'},
+  {g:'#4A4840',a:'#F7C948',v:'step',wide:1},
+];
+const FF_ORDER=[3,2,4,5,7,0,10,8,6,11,9];
+const ffArt=(path,alt,cls)=>`<img class="ff-cover ${cls||''}" src="${encodeURI(path)}" alt="${alt}" loading="lazy" decoding="async">`;
+function ffVisual(v){
+  const adj=(a,y)=>gfTok('{{adj:USD:'+a+':'+y+'}}');
+  if(v==='ps4') return `<div class="ff-rel">${ffArt('/art/genesis/Phantasy Star IV (USA).png','Phantasy Star IV box art','ff-tl')}<span class="ff-stick ff-s1">$99.99</span></div>`;
+  if(v==='jp') return `<div class="ff-rel">${ffArt('/art/snes/Dragon Quest V.jpg','Dragon Quest V box art','ff-wide ff-tr')}<span class="ff-stick ff-s2">¥9,600</span></div>`;
+  if(v==='contra') return `<div class="ff-row">${ffArt('/art/nes/Contra (USA).png','Contra box art','ff-tl')}<div class="ff-keys" role="img" aria-label="The Konami Code: up, up, down, down, left, right, left, right, B, A">${['↑','↑','↓','↓','←','→','←','→','B','A'].map(k=>`<span${k==='B'||k==='A'?' class="ff-btn"':''}>${k}</span>`).join('')}</div></div>`;
+  if(v==='hours'){
+    const then=parseFloat(gfTok('{{hours:USD:49.99:1990}}'))||0, now=2.1;
+    const row=(lab,n,cls)=>`<div class="ff-hrow"><small>${lab}</small><div>${'<i></i>'.repeat(Math.floor(n))}${n%1>0.05?`<i style="width:${Math.round(30*(n%1))}px"></i>`:''}<b class="${cls}">${n.toFixed(1)} hrs</b></div></div>`;
+    return `<div class="ff-hours">${row('1990 · $49.99 game',then,'')}${row('Today · $69.99 game',now,'ff-hot')}<small>Each block = one hour of work</small></div>`;
+  }
+  if(v==='war') return `<div class="ff-bars"><div><img src="/art/consoles/c-20.webp" alt="PlayStation" loading="lazy"><b class="ff-hot">$299</b><i style="height:84px" class="ff-hotbg"></i><small>PlayStation</small></div><div><img src="/art/consoles/c-18.webp" alt="Sega Saturn" loading="lazy"><b>$399</b><i style="height:112px"></i><small>Saturn</small></div></div>`;
+  if(v==='cartcd') return `<div class="ff-row ff-end"><div class="ff-col"><div class="ff-cart"><b>$10–15</b><i></i></div><small>Cartridge</small></div><b class="ff-vs">VS</b><div class="ff-col"><div class="ff-cd"><b>UNDER<br>$1</b></div><small>CD-ROM</small></div></div>`;
+  if(v==='samson') return `<div class="ff-row">${ffArt('/art/nes/Little Samson (USA).png','Little Samson box art','ff-tr')}<div class="ff-col ff-left"><small>1992</small><b class="ff-mid">$54.99</b><b class="ff-hot ff-mid">↓</b><small>Today, boxed</small><b class="ff-hot ff-big">$2,000+</b></div></div>`;
+  if(v==='tags') return `<div class="ff-row"><div class="ff-tag ff-tl"><small>USA</small><b>$49.99</b></div><b class="ff-vs">=</b><div class="ff-tag ff-tr ff-tag2"><small>UK</small><b>£49.99</b></div></div>`;
+  if(v==='ticket') return `<div class="ff-ticket"><div><small>Game rental</small><b>$2–3</b><small>per night</small></div><span>ADMIT ONE</span></div>`;
+  if(v==='step') return `<svg class="ff-step" viewBox="0 0 300 150" role="img" aria-label="Game prices held at $60 from 2005 to 2020, then stepped to $70"><line x1="10" y1="128" x2="290" y2="128" stroke="#F4EEFF" stroke-width="2"/><polyline points="18,96 226,96 226,50 290,50" fill="none" stroke="#000" stroke-width="9"/><polyline points="14,92 222,92 222,46 286,46" fill="none" stroke="#F7C948" stroke-width="9"/><text x="14" y="80" fill="#F4EEFF" font-family="Anton, sans-serif" font-size="26">$60</text><text x="232" y="34" fill="#F7C948" font-family="Anton, sans-serif" font-size="26">$70</text><text x="14" y="146" fill="#F4EEFF" font-family="Space Mono, monospace" font-size="11">2005</text><text x="204" y="146" fill="#F4EEFF" font-family="Space Mono, monospace" font-size="11">2020</text><text x="62" y="114" fill="#F4EEFF" font-family="Space Mono, monospace" font-size="10">15 YEARS, NO CHANGE</text></svg>`;
+  if(v==='pass') return `<div class="ff-hbars"><div><span><small>Full-price launch</small><b>$69.99</b></span><i><u style="width:100%"></u></i></div><div><span><small>Game Pass, 2 games a month</small><b class="ff-hot">$7.50 each</b></span><i><u class="ff-hotbg" style="width:11%"></u></i></div></div>`;
+  return '';
+}
 function renderFacts(){
   const grid=document.getElementById('factsGrid');
   if(!grid||grid.children.length>0) return;
-  FUN_FACTS.forEach(f=>{
-    const card=document.createElement('div');
-    card.style.cssText='border:1px solid var(--border);border-radius:var(--radius);overflow:hidden';
-    card.innerHTML=`
-      <div style="background:${f.color}22;border-bottom:2px solid ${f.color}44;padding:12px 16px;display:flex;align-items:center;gap:12px">
-        <span style="font-size:24px">${f.icon}</span>
-        <div>
-          <div style="font-size:6px;color:${f.color};letter-spacing:2px;font-family:var(--font-main);margin-bottom:3px">${f.category}</div>
-          <div style="font-size:clamp(10px,1.8vw,14px);color:var(--text);font-family:var(--font-main);letter-spacing:.5px">${f.title}</div>
-        </div>
-      </div>
-      <div style="padding:16px">
-        <p style="font-size:clamp(11px,1.5vw,14px);color:var(--text2);line-height:1.7;margin-bottom:12px;font-family:${document.body.classList.contains('mode-smooth')?"'Inter',sans-serif":"'VT323',monospace"}">${gfTok(f.fact)}</p>
-        <div style="background:${f.color}18;border-left:3px solid ${f.color};padding:8px 12px;font-size:clamp(9px,1.3vw,12px);color:var(--text);font-family:var(--font-main);letter-spacing:.5px">💡 ${gfTok(f.impact)}</div>
-      </div>`;
-    grid.appendChild(card);
-  });
+  const lead=FUN_FACTS[1], big=gfTok('{{adj:USD:49.99:1990}}');
+  document.getElementById('ffCount').textContent=FUN_FACTS.length;
+  document.getElementById('ffFan').innerHTML=[['/art/nes/Super Mario Bros. 3 (USA).png'],['/art/genesis/Phantasy Star IV (USA).png'],['/art/genesis/Sonic the Hedgehog 2 (USA).png'],['/art/nes/Contra (USA).png'],['/art/nes/Little Samson (USA).png']].map((x,i)=>`<img class="ff-f${i+1}" src="${encodeURI(x[0])}" alt="" decoding="async">`).join('');
+  document.getElementById('factsLead').innerHTML=`<article class="ff-lead" data-cat="${lead.category}"><div class="ff-lead-n"><p class="ff-cat">${lead.category}</p><b>${big}</b><p>what a $49.99 NES game from 1990 costs in today's money</p></div><div class="ff-lead-v"><img src="/art/consoles/c-05.webp" alt="Nintendo Entertainment System" decoding="async"><span class="ff-stick ff-s3">$49.99 · 1990</span></div><div class="ff-lead-t"><h3>${lead.title.replace(' — ',', ')}</h3><p>${gfTok(lead.fact)}</p><p class="ff-impact">${gfTok(lead.impact)}</p></div></article>`;
+  grid.innerHTML=FF_ORDER.map(i=>{const f=FUN_FACTS[i],k=FF_LOOK[i];return `<article class="ff-card${k.wide?' ff-wide-card':''}" data-cat="${f.category}" style="--g:${k.g};--a:${k.a}"><div class="ff-vis">${ffVisual(k.v)}</div><div class="ff-txt"><p class="ff-cat">${f.category}</p><h3>${f.title}</h3><p>${gfTok(f.fact)}</p><p class="ff-impact">${gfTok(f.impact)}</p></div></article>`;}).join('');
+  const cats=[...new Set(FUN_FACTS.map(f=>f.category))], chips=document.getElementById('ffChips');
+  const nice=c=>c.charAt(0)+c.slice(1).toLowerCase();
+  chips.innerHTML=`<button type="button" aria-pressed="true" data-cat="">All ${FUN_FACTS.length}</button>`+cats.map(c=>`<button type="button" aria-pressed="false" data-cat="${c}">${nice(c)}</button>`).join('');
+  chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.cat;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));document.querySelectorAll('#factsTab [data-cat]').forEach(el=>{if(el.tagName!=='BUTTON')el.hidden=!!c&&el.dataset.cat!==c;});});
 }
 
 document.addEventListener('DOMContentLoaded',()=>{
