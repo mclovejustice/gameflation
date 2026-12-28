@@ -19,6 +19,7 @@ for (const e of src) {
   if (!g) { problems.push(`${e.title}: not in catalogue`); continue; }
   const r = g.releases.find((x) => x.region === e.region);
   if (!r) { problems.push(`${e.title}/${e.region}: no release`); continue; }
+  if (r.priceResearch && r.priceResearch.file === file && r.amount === e.amount) continue; // already applied from this file: re-runs are safe
   if (!['unknown', 'estimated'].includes(r.status)) { problems.push(`${e.title}/${e.region}: already ${r.status}, not overwritten`); continue; }
   if (r.currency !== e.currency) { problems.push(`${e.title}/${e.region}: currency mismatch`); continue; }
   Object.assign(r, { amount: e.amount, status: e.status, priceType: 'price as stated in the source (see note)', evidence: e.url, sourceType: e.sourceType, source: e.source, note: e.note, priceResearch: { researched, file } });

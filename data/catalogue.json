@@ -35312,13 +35312,17 @@
      "currency": "USD",
      "date": "2001-12-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/6736/nintendo-hypes-the-18th",
+     "sourceType": "press release",
+     "source": "Nintendo of America launch press release, 15 Nov 2001, as published by Nintendo World Report (\"Nintendo Hypes the 18th\")",
+     "note": "Press release lists it among the first-party launch titles: \"These NINTENDO GAMECUBE titles carry a suggested retail price of $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -35448,13 +35452,17 @@
      "currency": "USD",
      "date": "2002-08-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/7683/mario--bling-bling",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 26 Aug 2002, as published by Nintendo World Report",
+     "note": "Press release: \"launches today for a suggested retail price of $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -35584,13 +35592,17 @@
      "currency": "USD",
      "date": "2001-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/6736/nintendo-hypes-the-18th",
+     "sourceType": "press release",
+     "source": "Nintendo of America launch press release, 15 Nov 2001, as published by Nintendo World Report (\"Nintendo Hypes the 18th\")",
+     "note": "Press release lists it among the first-party launch titles: \"These NINTENDO GAMECUBE titles carry a suggested retail price of $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -35652,13 +35664,17 @@
      "currency": "USD",
      "date": "2002-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8020/4-days-until-metroid-returns",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 14 Nov 2002, as published by Nintendo World Report",
+     "note": "Press release: \"will be available at a suggested retail price of $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -35720,13 +35736,17 @@
      "currency": "USD",
      "date": "2002-09-16",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/7622/lucky-gamers-play-animal-crossing-early",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 6 Aug 2002, as published by Nintendo World Report (\"Lucky Gamers Play Animal Crossing Early\")",
+     "note": "Press release: \"Animal Crossing launches September 16 with an MSRP of $49.95.\" The US release came packed with a memory card.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -35856,13 +35876,17 @@
      "currency": "USD",
      "date": "2004-03-22",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/forums/index.php?topic=23948.0",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 12 Feb 2004, as posted on Nintendo World Report",
+     "note": "Press release: \"Pokemon Colosseum, Rated E for Everyone, launches March 24 at an MSRP of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36128,13 +36152,17 @@
      "currency": "USD",
      "date": "2002-09-23",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/7172/mario-sunshine-gets-us-release-date",
+     "sourceType": "press release",
+     "source": "Nintendo of America announcement, 25 Mar 2002, as published by Nintendo World Report",
+     "note": "Announced six months before release: \"will be available this fall only for NINTENDO GAMECUBE, retailing for $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36345,13 +36373,17 @@
      "currency": "USD",
      "date": "2001-12-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/6736/nintendo-hypes-the-18th",
+     "sourceType": "press release",
+     "source": "Nintendo of America launch press release, 15 Nov 2001, as published by Nintendo World Report (\"Nintendo Hypes the 18th\")",
+     "note": "Press release lists it among the first-party launch titles: \"These NINTENDO GAMECUBE titles carry a suggested retail price of $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36410,13 +36442,17 @@
      "currency": "USD",
      "date": "2005-01-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/resident-evil-4-finally-spooks-stores/1100-6116158/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Resident Evil 4 finally spooks stores\", January 2005",
+     "note": "Launch-week news: \"is rated M and retails for $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37030,13 +37066,17 @@
      "currency": "USD",
      "date": "2004-02-09",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8842/nintendo-product-update",
+     "sourceType": "press release",
+     "source": "Nintendo of America \"Nintendo Product Update\" press release, 22 Jul 2003, as published by Nintendo World Report",
+     "note": "Press release: \"launches Feb. 9, 2004, for a suggested retail price of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37231,13 +37271,17 @@
      "currency": "USD",
      "date": "2004-09-27",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/forums/index.php?topic=10493.0",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Donkey Konga Bounces to Stores\", 28 Sep 2004, as posted on Nintendo World Report",
+     "note": "Press release: \"available now at an MSRP of $49.99, which includes one DK Bongos controller.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37436,13 +37480,17 @@
      "currency": "USD",
      "date": "2004-08-30",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/9848/nintendo-ships-pikmin-2",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Nintendo Ships Pikmin 2\", 30 Aug 2004, as published by Nintendo World Report",
+     "note": "Press release: \"Pikmin 2, Rated E for Everyone, sells at an MSRP of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37777,13 +37825,17 @@
      "currency": "USD",
      "date": "2002-06-24",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/7550/eternal-darkness-films-contest-winner-announced",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 15 Jul 2002, as published by Nintendo World Report",
+     "note": "Press release says the game is available now for GameCube at an MSRP of $49.95.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37988,13 +38040,17 @@
      "currency": "USD",
      "date": "2004-07-13",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/9631/tales-of-symphonia-movies",
+     "sourceType": "press release",
+     "source": "Namco press release, 2 Jun 2004, as published by Nintendo World Report",
+     "note": "Press release: \"carries a suggested retail price of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38422,13 +38478,17 @@
      "currency": "USD",
      "date": "2001-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/6736/nintendo-hypes-the-18th",
+     "sourceType": "press release",
+     "source": "Nintendo of America launch press release, 15 Nov 2001, as published by Nintendo World Report (\"Nintendo Hypes the 18th\")",
+     "note": "Press release lists it among the first-party launch titles: \"These NINTENDO GAMECUBE titles carry a suggested retail price of $49.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38774,13 +38834,17 @@
      "currency": "USD",
      "date": "2003-01-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8213/skies-of-arcadia-ships",
+     "sourceType": "press release",
+     "source": "Sega press release \"Skies of Arcadia Ships\", 28 Jan 2003, as published by Nintendo World Report",
+     "note": "Press release: \"will be available at retailers nationwide for an MSRP of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -40804,13 +40868,17 @@
      "currency": "USD",
      "date": "2002-02-09",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/7014/nintendo-shows-appreciation-for-pets",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 17 Feb 2002, as published by Nintendo World Report",
+     "note": "Press release: \"was released on February 11 with an MSRP of $29.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -41138,13 +41206,17 @@
      "currency": "USD",
      "date": "2002-09-24",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/7820/the-clash-of-the-tongues",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 28 Sep 2002, as published by Nintendo World Report",
+     "note": "Press release: \"is available now for an MSRP of $34.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -41339,13 +41411,17 @@
      "currency": "USD",
      "date": "2004-06-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/9456/nintendo-announces-nes-gba-sp-plus-retro-games",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 29 Mar 2004, as published by Nintendo World Report",
+     "note": "Press release names Super Mario Bros. among the eight Classic NES Series games, \"each one at an MSRP of $19.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -42075,13 +42151,17 @@
      "currency": "USD",
      "date": "2002-11-17",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8020/4-days-until-metroid-returns",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 14 Nov 2002, as published by Nintendo World Report",
+     "note": "Press release: \"carries a suggested retail price of $34.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -43214,13 +43294,17 @@
      "currency": "USD",
      "date": "2004-11-09",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-madness-frenzy/",
+     "sourceType": "press release",
+     "source": "Microsoft press release, 8 Nov 2004",
+     "note": "Press release: \"Made exclusively for Xbox, \"Halo 2\" will be sold for $49.99.\" The Limited Collector's Edition was $54.99.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -43345,13 +43429,17 @@
      "currency": "USD",
      "date": "2004-09-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/fable-ships/1100-6107455/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Fable ships\", 15 Sep 2004",
+     "note": "Launch news: \"is rated \"M\" for Mature and retails for $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -43735,13 +43823,17 @@
      "currency": "USD",
      "date": "2004-03-02",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/2/24/news/15464-ninja-gaiden-xbox-release-date-announced",
+     "sourceType": "press release",
+     "source": "Tecmo release-date announcement, 24 Feb 2004, as published by WorthPlaying",
+     "note": "Announcement a week before launch gives a \"suggested retail price of $49.99\".",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -44068,13 +44160,17 @@
      "currency": "USD",
      "date": "2005-11-01",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/10905/big-red-one-ships",
+     "sourceType": "press release",
+     "source": "Activision press release \"Big Red One Ships\", 1 Nov 2005, as published by Nintendo World Report",
+     "note": "Press release gives a suggested retail price of $49.99 for the PlayStation 2, Xbox and GameCube versions. The Collector's Edition was $59.99.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -44133,13 +44229,17 @@
      "currency": "USD",
      "date": "2004-07-20",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/espn-nfl-2k5-ships/1100-6103045/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"ESPN NFL 2K5 ships\", 20 Jul 2004",
+     "note": "Launch news: \"the now-$19.99 football sim has shipped to stores\" (PlayStation 2 and Xbox). The famous budget-price launch.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -45509,13 +45609,17 @@
      "currency": "USD",
      "date": "2005-05-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/5/3/news/24306-forza-motorsport-xbox-screeches-into-retail",
+     "sourceType": "press release",
+     "source": "Microsoft Game Studios announcement, 3 May 2005, as published by WorthPlaying",
+     "note": "Announcement that the game shipped \"for a suggested retail price of $49.99 (U.S.)\".",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -45781,13 +45885,17 @@
      "currency": "USD",
      "date": "2004-12-06",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/news/2004/12/06/news_6114502.html",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Xbox KOTOR II slashes its way into retail\", 6 Dec 2004",
+     "note": "Launch news: \"The game is rated T, and is priced at $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -46325,13 +46433,17 @@
      "currency": "USD",
      "date": "2005-04-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/doom-3-unleashed-on-xbox-pcs-see-resurrection-of-evil/1100-6121592/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Doom 3 unleashed on Xbox; PCs see Resurrection of Evil\", April 2005",
+     "note": "Launch news: \"is rated M for Mature and retails for $49.99.\" The Limited Collector's Edition was $59.99.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-round2-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
