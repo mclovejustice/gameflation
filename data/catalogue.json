@@ -84,16 +84,7 @@
    "rating": 3,
    "sales": "28.31M",
    "desc": "That laughing dog. Bundled with the Zapper light gun.",
-   "facts": [
-    {
-     "icon": "🎮",
-     "text": "Super Mario Bros. 2 is a reskin of a Japanese game called Doki Doki Panic. Nintendo of America rejected the real SMB2 as too difficult for Western audiences and swapped characters into a different game."
-    },
-    {
-     "icon": "🌎",
-     "text": "The original Japanese Super Mario Bros. 2 — known as The Lost Levels — was not released in the West until 1993 on the SNES. It was considered too punishing even by Nintendo own standards."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Duck Hunt (USA).png",
    "releases": [
     {
@@ -497,10 +488,6 @@
    "desc": null,
    "facts": [
     {
-     "icon": "⚔️",
-     "text": "The Legend of Zelda was one of the first console games to include a battery save — allowing players to save progress without passwords. The gold cart became iconic partly because of this premium feature."
-    },
-    {
      "icon": "💰",
      "text": "At $49.99 in 1986 — equivalent to $155 today — Zelda was one of the priciest NES games at launch. The save battery added real cost to each unit, which Nintendo passed to consumers."
     }
@@ -669,16 +656,7 @@
    "rating": 3,
    "sales": "3.5M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "👾",
-     "text": "Metroid was revolutionary for having a female protagonist — kept secret until the end. Samus gender was only revealed if you finished quickly enough. A genuine shock twist in 1987."
-    },
-    {
-     "icon": "🔋",
-     "text": "Like Zelda, Metroid shipped with a battery-backed save on its cartridge — a premium feature that contributed to its higher price point versus standard NES titles."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Kung Fu (USA).png",
    "releases": [
     {
@@ -899,16 +877,7 @@
    "rating": 3,
    "sales": "2.42M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🤖",
-     "text": "Mega Man 2 at $39.99 in 1989 is widely considered the greatest NES game ever made. Capcom nearly cancelled the series after the original sold poorly — the sequel was made on a shoestring budget by a skeleton crew."
-    },
-    {
-     "icon": "🎵",
-     "text": "The Mega Man 2 soundtrack by Takashi Tateishi is one of the most beloved in gaming history. Flash Man theme has been covered thousands of times and performed at orchestral game music concerts worldwide."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Ice Hockey (USA).png",
    "releases": [
     {
@@ -1073,16 +1042,7 @@
    "rating": 2,
    "sales": "2.15M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🏰",
-     "text": "Castlevania launched at $39.99 in 1987. Simon Belmont fighting Dracula established an entire franchise, a genre (Metroidvania), and a template for gothic action games that persists today."
-    },
-    {
-     "icon": "🎮",
-     "text": "The NES version of Castlevania is notably harder than the arcade original. Konami rebalanced the difficulty for home play — but players expected to be able to actually finish it."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Volleyball (USA).png",
    "releases": [
     {
@@ -1316,10 +1276,6 @@
     {
      "icon": "👟",
      "text": "Duck Tales is one of the best licensed games ever made. The pogo-stick mechanic — using Scrooge cane to bounce on enemies — was invented specifically for this game and felt completely natural."
-    },
-    {
-     "icon": "🎵",
-     "text": "The Moon stage theme from Duck Tales is one of the most famous pieces of game music ever composed. Capcom included a full orchestral version in the 2013 remaster DuckTales: Remastered."
     }
    ],
    "art": "/art/nes/Top Gun (USA).png",
@@ -1431,16 +1387,7 @@
    "rating": 3,
    "sales": "1.96M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🥷",
-     "text": "Ninja Gaiden was the first NES game to feature cinematic cutscenes with scrolling backgrounds and dramatic storytelling between stages. It raised the bar for narrative in action games across the entire industry."
-    },
-    {
-     "icon": "😤",
-     "text": "Ninja Gaiden final boss is infamous — if you die to the last two bosses, the game sends you back three stages. This caused widespread rage but also fuelled obsessive replaying."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Rad Racer (USA).png",
    "releases": [
     {
@@ -5029,16 +4976,7 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🌑",
-     "text": "Super Metroid is often cited as the greatest game ever made. Its atmospheric world-building with zero dialogue — telling the story entirely through environment — influenced every action-adventure game made since 1994."
-    },
-    {
-     "icon": "💸",
-     "text": "Super Metroid sold only 1.4 million copies at launch — a disappointment that led Nintendo to shelve the franchise for 8 years. It launched at $59.99, equivalent to $134 today."
-    }
-   ],
+   "facts": [],
    "art": "/art/snes/Killer Instinct (USA).png",
    "releases": [
     {
@@ -5204,16 +5142,7 @@
    "rating": 5,
    "sales": null,
    "desc": "The definitive Zelda blueprint. Dark World, Master Sword, six sages.",
-   "facts": [
-    {
-     "icon": "🔮",
-     "text": "Secret of Mana was designed for the SNES-CD add-on before that was cancelled. The team had to compress everything onto a cartridge in months — the rushed ending is acknowledged even by its creators."
-    },
-    {
-     "icon": "🎵",
-     "text": "Hiroki Kikuta composed the Secret of Mana soundtrack in three months after joining Square with no prior game music experience. It is now considered one of the finest game scores ever written."
-    }
-   ],
+   "facts": [],
    "art": "/art/snes/Legend of Zelda, The - A Link to the Past (USA).png",
    "releases": [
     {
@@ -5269,10 +5198,6 @@
    "sales": null,
    "desc": null,
    "facts": [
-    {
-     "icon": "🏎️",
-     "text": "Street Fighter II on SNES launched at $69.99 in 1992 — equivalent to $154 today. Capcom charged the premium because it had a monopoly on home SF2 and knew it."
-    },
     {
      "icon": "💽",
      "text": "The SNES cart used a special DSP chip to reproduce the arcade experience. Despite being a technical marvel, it still had fewer colours than arcade — and still sold 6.3 million copies."
@@ -5829,10 +5754,6 @@
    "sales": null,
    "desc": null,
    "facts": [
-    {
-     "icon": "⏰",
-     "text": "A Link to the Past established the top-down Zelda template that persisted for a decade. Its Light and Dark World mechanic — two parallel versions of the same map — was a genuinely new concept in 1991."
-    },
     {
      "icon": "💰",
      "text": "LTTP launched at $49.99 in 1991 and sold 4.61 million copies. Today it remains the definitive 2D Zelda entry and a frequent top pick in greatest games ever lists."
@@ -7052,16 +6973,7 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🚗",
-     "text": "Super Mario Kart invented the kart racing genre entirely. Nintendo Mode 7 engine allowed pseudo-3D tracks on 2D hardware — every racing game that followed for the next decade tried to replicate it."
-    },
-    {
-     "icon": "👬",
-     "text": "Super Mario Kart Battle Mode with four human players was one of the first genuinely competitive couch multiplayer experiences. Friendships were reportedly destroyed at scale."
-    }
-   ],
+   "facts": [],
    "art": "/art/snes/Super Castlevania IV (USA).png",
    "releases": [
     {
@@ -7116,16 +7028,7 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🌍",
-     "text": "Super Mario World launched with the SNES and shipped 20 million copies — the best-selling SNES game ever. Yoshi, Koopa Troopas with shells, and the Cape Feather all debuted here."
-    },
-    {
-     "icon": "🗺️",
-     "text": "Super Mario World contains 96 exits across 72 levels. The Star Road secret area and Special Zone were designed specifically to reward completionists — a new concept in mainstream games."
-    }
-   ],
+   "facts": [],
    "art": "/art/snes/Super Ghouls n Ghosts.jpg",
    "releases": [
     {
@@ -8124,10 +8027,6 @@
    "desc": "Circus-themed platformer with tight controls. Part of the early 90s mascot wars.",
    "facts": [
     {
-     "icon": "⚡",
-     "text": "Sonic the Hedgehog launched as the pack-in game with the Mega Drive in 1991, replacing Altered Beast. This single decision doubled Sega market share — Sonic was the reason millions chose a Genesis over an SNES."
-    },
-    {
      "icon": "📊",
      "text": "At $49.99 in 1991, Sonic launched at a time when Sega priced the Genesis $30 cheaper than the SNES. The combination gave Sega 55% of the US market by 1992."
     }
@@ -8418,16 +8317,7 @@
    "rating": 5,
    "sales": null,
    "desc": "The only mainline Castlevania on Genesis. Two playable characters, European settings, superb soundtrack.",
-   "facts": [
-    {
-     "icon": "🎵",
-     "text": "Streets of Rage 2 features a soundtrack by Yuzo Koshiro widely regarded as the greatest game music ever written. Koshiro composed it entirely on a computer using self-coded sequencing software in his bedroom."
-    },
-    {
-     "icon": "👊",
-     "text": "Streets of Rage 2 was deliberately designed to be the definitive beat-em-up. Sega gave the team full creative freedom — the result outsold every rival brawler on Genesis."
-    }
-   ],
+   "facts": [],
    "art": "/art/genesis/Castlevania - Bloodlines (USA).png",
    "releases": [
     {
@@ -8659,16 +8549,7 @@
    "rating": 3,
    "sales": "1.6M",
    "desc": "Sega's answer to Street Fighter. Dark backstory, shockingly violent finishers.",
-   "facts": [
-    {
-     "icon": "🌌",
-     "text": "Gunstar Heroes is widely considered the best game on the Mega Drive. Treasure debut title pushed the hardware so far beyond its limits that other developers could not figure out how it was technically possible."
-    },
-    {
-     "icon": "🎮",
-     "text": "Treasure was formed by former Konami employees who left to make games without corporate interference. Gunstar Heroes was their first game — made by a tiny team who had never shipped a product before."
-    }
-   ],
+   "facts": [],
    "art": "/art/genesis/Eternal Champions (USA).png",
    "releases": [
     {
@@ -8890,10 +8771,6 @@
    "desc": "Japan-only release that made it west via compilations. Divisive but completes the trilogy.",
    "facts": [
     {
-     "icon": "🩸",
-     "text": "Mortal Kombat on Genesis kept its blood by default — players entered ABACABB to unlock it on SNES. The Genesis version outsold the SNES version 3-to-1 primarily because of this."
-    },
-    {
      "icon": "⚖️",
      "text": "MK violence directly triggered the 1993 US Senate hearings on video game violence, leading to the creation of the ESRB rating system in 1994 — which changed how all games were marketed forever."
     }
@@ -9009,16 +8886,7 @@
    "rating": 3,
    "sales": null,
    "desc": "Clever dual-gameplay letting you play as Grant or a raptor. One of the better Jurassic Park adaptations.",
-   "facts": [
-    {
-     "icon": "👻",
-     "text": "Phantasy Star IV concluded one of gaming most ambitious sci-fi RPG series. Its comic book-style cutscenes presenting dialogue as manga panels were a technical and artistic innovation for 1994."
-    },
-    {
-     "icon": "💰",
-     "text": "At $84.99 in 1995, Phantasy Star IV was one of the most expensive cartridge games ever sold in North America. The 24-megabit ROM priced at a premium that made it a genuine rarity today."
-    }
-   ],
+   "facts": [],
    "art": "/art/genesis/Jurassic Park (USA).png",
    "releases": [
     {
@@ -9348,16 +9216,7 @@
    "rating": 4,
    "sales": "4.33M",
    "desc": "GET OVER HERE. The Genesis version kept the blood by default. Outsold the SNES version 3-to-1.",
-   "facts": [
-    {
-     "icon": "🌴",
-     "text": "Aladdin on Genesis was developed with direct involvement from Disney animators. Actual Disney animation cels were digitised as references — making it the most cinematically authentic Disney game of the era."
-    },
-    {
-     "icon": "⚔️",
-     "text": "The Genesis and SNES versions of Aladdin are completely different games by different developers. Most critics consider the Genesis version superior — its fluid animation beats the SNES version cape mechanics."
-    }
-   ],
+   "facts": [],
    "art": "/art/genesis/Mortal Kombat (USA).png",
    "releases": [
     {
@@ -11192,10 +11051,6 @@
    "desc": "Rare's 3D platformer masterpiece. Bear and bird team up to stop a witch.",
    "facts": [
     {
-     "icon": "🌟",
-     "text": "Super Mario 64 invented 3D platformer design from scratch. Miyamoto team had no reference points — they were solving problems nobody had solved before. The triple jump and wing cap emerged from pure experimentation."
-    },
-    {
      "icon": "📦",
      "text": "Mario 64 launched with the N64 and sold 11.9 million copies — an extraordinary attach rate. Virtually everyone who bought an N64 on launch day bought Mario 64 with it."
     }
@@ -11255,10 +11110,6 @@
    "sales": "3.49M",
    "desc": "Bigger, bolder sequel. Interconnected worlds, more moves, unforgettable moments.",
    "facts": [
-    {
-     "icon": "🏎️",
-     "text": "Mario Kart 64 introduced four-player split-screen racing to the series. Its Battle Mode — last man standing — became a defining social gaming experience that kept the N64 at parties for years."
-    },
     {
      "icon": "🗺️",
      "text": "Rainbow Road on N64 is 7 kilometres long — the longest Mario Kart track ever made. Without walls, at high speed, falling off is almost certain. It remains the most notorious track in the series."
@@ -11540,10 +11391,6 @@
    "desc": "The Expansion Pak game. Five Kongs, hundreds of collectibles.",
    "facts": [
     {
-     "icon": "👊",
-     "text": "Super Smash Bros. was developed in secret — Nintendo had serious doubts about whether a crossover fighter could work commercially. The Japan-only test sold so well they rushed a global launch."
-    },
-    {
      "icon": "🎮",
      "text": "The original Smash Bros. had a $200,000 budget — tiny even by 1999 standards. HAL Laboratory made it as a passion project. Its sequel Melee had a budget 30 times larger."
     }
@@ -11712,16 +11559,7 @@
    "rating": 5,
    "sales": "1.07M",
    "desc": "30 racers at 60fps. Death Race mode. The fastest game on N64.",
-   "facts": [
-    {
-     "icon": "💛",
-     "text": "Banjo-Kazooie was Rare answer to Mario 64, and many consider it superior. Its collectathon design — jiggies, musical notes, Mumbo tokens — became its own genre template inspiring countless platformers."
-    },
-    {
-     "icon": "🐻",
-     "text": "Banjo-Kazooie voice clips — grunts and mumbles — were a deliberate choice because Rare could not afford real voice acting. The technique accidentally created one of gaming most charming audio identities."
-    }
-   ],
+   "facts": [],
    "art": "/art/n64/F-ZERO-X--U-----.jpg",
    "releases": [
     {
@@ -11955,16 +11793,7 @@
    "rating": 4,
    "sales": "1.06M",
    "desc": "Rare's TPS with a dark twist. Three characters, interconnected worlds.",
-   "facts": [
-    {
-     "icon": "🌌",
-     "text": "Star Fox 64 introduced the Rumble Pak — the first force-feedback accessory for a home console. Nintendo packed one in the box, making it the first game most players experienced with physical feedback."
-    },
-    {
-     "icon": "✈️",
-     "text": "Star Fox 64 branching mission structure — completing levels differently leads to different routes — was one of the first examples of meaningful player agency over narrative path in an action game."
-    }
-   ],
+   "facts": [],
    "art": "/art/n64/Jet-Force-Gemini--U-----.jpg",
    "releases": [
     {
@@ -15872,16 +15701,7 @@
    "rating": 3,
    "sales": null,
    "desc": "Claim territory without touching the Qix. Addictive arcade puzzle.",
-   "facts": [
-    {
-     "icon": "🕹️",
-     "text": "Metroid II takes place on planet SR388 — the Metroid homeworld. It is the only game featuring Samus systematically hunting and exterminating an entire species. Critics noted the moral weight even in 1991."
-    },
-    {
-     "icon": "⬛",
-     "text": "Metroid II monochrome aesthetic — dark, oppressive, atmospheric — was partly forced by hardware limitations and partly intentional. It is significantly darker in tone than the original NES Metroid."
-    }
-   ],
+   "facts": [],
    "art": "/art/gb/Qix--World-.png",
    "releases": [
     {
@@ -56679,6 +56499,2386 @@
      "sourceType": null,
      "source": null,
      "note": "No Japanese release on this console is listed."
+    }
+   ]
+  },
+  {
+   "id": "shining-force-mega-drive",
+   "title": "Shining Force",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Strategy RPG",
+   "publisher": "Sega",
+   "developer": "Climax Entertainment / Sonic! Software Planning",
+   "desc": "Turn-based battles with a party you grow to love. The game that brought tactical role-playing to Sega owners.",
+   "pick": {
+    "reason": "genre landmark",
+    "note": "Turn-based battles with a party you grow to love. The game that brought tactical role-playing to Sega owners.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Shining Force (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 64.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Shining_Force",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 51, p.34",
+     "note": "Sega Retro lists the US RRP as $64.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Shining_Force",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mega issue 9, p.55; MegaTech issue 17, p.76",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-03-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,700 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "shining-force-ii-mega-drive",
+   "title": "Shining Force II",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Strategy RPG",
+   "publisher": "Sega",
+   "developer": "Sonic! Software Planning",
+   "desc": "A bigger, freer sequel with an open map. Often named the best strategy game on the console.",
+   "pick": {
+    "reason": "fan favourite",
+    "note": "A bigger, freer sequel with an open map. Often named the best strategy game on the console.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Shining Force II (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-10-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Shining_Force_II",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 155, p.83; Sega Magazine (UK) issue 8, p.92",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-10-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "ecco-the-dolphin-mega-drive",
+   "title": "Ecco the Dolphin",
+   "platform": "genesis",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Sega",
+   "developer": "Novotrade",
+   "desc": "A dolphin, a missing pod and a surprisingly dark science-fiction story. Beautiful and famously hard.",
+   "pick": {
+    "reason": "one of a kind",
+    "note": "A dolphin, a missing pod and a surprisingly dark science-fiction story. Beautiful and famously hard.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Ecco the Dolphin (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Ecco_the_Dolphin",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 43, p.41",
+     "note": "Sega Retro lists the US RRP as $59.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Ecco_the_Dolphin",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 136, p.24; Mean Machines Sega issue 3, p.24",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-07-30",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥6,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "columns-mega-drive",
+   "title": "Columns",
+   "platform": "genesis",
+   "year": 1990,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Falling jewels, matched in threes. Sega's own puzzle game and an early Genesis staple.",
+   "pick": {
+    "reason": "Sega's answer to Tetris",
+    "note": "Falling jewels, matched in threes. Sega's own puzzle game and an early Genesis staple.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Columns (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1990-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Columns",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 22, p.66",
+     "note": "Sega Retro lists the US RRP as $29.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1990-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Columns",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 11, p.76; Sega Power issue 20, p.12",
+     "note": "Sega Retro lists the UK RRP as £29.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1990-06-30",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥5,500 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "the-lion-king-mega-drive",
+   "title": "The Lion King",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Virgin Interactive",
+   "developer": "Westwood Studios",
+   "desc": "The film tie-in almost everyone owned, remembered for its looks and its brutal second level.",
+   "pick": {
+    "reason": "huge seller",
+    "note": "The film tie-in almost everyone owned, remembered for its looks and its brutal second level.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/The Lion King (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-11-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_Lion_King",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Games World issue 6, p.15",
+     "note": "Sega Retro lists the UK RRP as £44.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-12-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥7,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "earthworm-jim-2-mega-drive",
+   "title": "Earthworm Jim 2",
+   "platform": "genesis",
+   "year": 1995,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Playmates Interactive",
+   "developer": "Shiny Entertainment",
+   "desc": "Stranger and more varied than the first, with a new idea on almost every level.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Stranger and more varied than the first, with a new idea on almost every level.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Earthworm Jim 2 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-11-15",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Earthworm_Jim_2",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 76, p.76",
+     "note": "Sega Retro lists the US RRP as $69.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-12-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Earthworm_Jim_2",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 169, p.24; Sega Saturn Magazine (UK) issue 2, p.89",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "beyond-oasis-mega-drive",
+   "title": "Beyond Oasis",
+   "platform": "genesis",
+   "year": 1995,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Sega",
+   "developer": "Ancient",
+   "desc": "A top-down action adventure with huge sprites and music by Yuzo Koshiro. Sold as The Story of Thor in Europe.",
+   "pick": {
+    "reason": "late-era showpiece",
+    "note": "A top-down action adventure with huge sprites and music by Yuzo Koshiro. Sold as The Story of Thor in Europe.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Beyond Oasis (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-03",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 79.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_Story_of_Thor:_A_Successor_of_the_Light",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 70, p.105",
+     "note": "Sega Retro lists the US RRP as $79.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-03-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_Story_of_Thor:_A_Successor_of_the_Light",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mean Machines Sega issue 29, p.56",
+     "note": "Sega Retro lists the UK RRP as £59.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-12-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "landstalker-mega-drive",
+   "title": "Landstalker",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Sega",
+   "developer": "Climax Entertainment",
+   "desc": "An isometric treasure hunt with sharp writing and fiendish jumping puzzles.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "An isometric treasure hunt with sharp writing and fiendish jumping puzzles.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Landstalker (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Landstalker:_The_Treasures_of_King_Nole",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 52, p.213",
+     "note": "Sega Retro lists the US RRP as $69.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Landstalker:_The_Treasures_of_King_Nole",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 151, p.62; Mega issue 14, p.33",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-10-30",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 8700,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Landstalker:_The_Treasures_of_King_Nole",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Beep! MegaDrive issue 1992-11, p.5",
+     "note": "Sega Retro lists the JP RRP as ¥8,700. Price is before consumption tax. Taken from their cited source, not checked against the original scan by us."
+    }
+   ]
+  },
+  {
+   "id": "shining-in-the-darkness-mega-drive",
+   "title": "Shining in the Darkness",
+   "platform": "genesis",
+   "year": 1991,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "RPG",
+   "publisher": "Sega",
+   "developer": "Climax Entertainment",
+   "desc": "A first-person dungeon crawl that began the Shining series, and one of the dearest cartridges of 1991.",
+   "pick": {
+    "reason": "series starter",
+    "note": "A first-person dungeon crawl that began the Shining series, and one of the dearest cartridges of 1991.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Shining in the Darkness (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 79.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Shining_in_the_Darkness",
+     "sourceType": "scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: scan \"CGW US 091.pdf\"",
+     "note": "Sega Retro lists the US RRP as $79.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-11-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Shining_in_the_Darkness",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 120, p.83",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-03-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,700 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "dynamite-headdy-mega-drive",
+   "title": "Dynamite Headdy",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Treasure",
+   "desc": "A puppet who fights with his detachable head. Treasure at its most inventive.",
+   "pick": {
+    "reason": "Treasure classic",
+    "note": "A puppet who fights with his detachable head. Treasure at its most inventive.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Dynamite Headdy (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Dynamite_Headdy",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Game Players issue 0710, p.80",
+     "note": "Sega Retro lists the US RRP as $59.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-10-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Dynamite_Headdy",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Sega Magazine (UK) issue 10, p.84; Sega Pro issue 38, p.57",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-08-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥6,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "alex-kidd-in-the-enchanted-castle-mega-drive",
+   "title": "Alex Kidd in the Enchanted Castle",
+   "platform": "genesis",
+   "year": 1990,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Sega's first mascot on 16-bit hardware, complete with rock-paper-scissors boss fights.",
+   "pick": {
+    "reason": "launch-era title",
+    "note": "Sega's first mascot on 16-bit hardware, complete with rock-paper-scissors boss fights.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Alex Kidd in the Enchanted Castle (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1990-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Alex_Kidd_in_the_Enchanted_Castle",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 16, p.38; GamePro issue 10, p.45",
+     "note": "Sega Retro lists the US RRP as $44.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1990-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Alex_Kidd_in_the_Enchanted_Castle",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 3, p.59",
+     "note": "Sega Retro lists the UK RRP as £29.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1989-02-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥5,500 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "the-revenge-of-shinobi-mega-drive",
+   "title": "The Revenge of Shinobi",
+   "platform": "genesis",
+   "year": 1989,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The game that showed what the new console could do, with a Yuzo Koshiro soundtrack.",
+   "pick": {
+    "reason": "early showpiece",
+    "note": "The game that showed what the new console could do, with a Yuzo Koshiro soundtrack.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/The Revenge of Shinobi (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1989-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 64.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_Revenge_of_Shinobi",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 9, p.47",
+     "note": "Sega Retro lists the US RRP as $64.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1990-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_Revenge_of_Shinobi",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 3, p.59; ACE issue 37, p.51",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1989-12-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥6,000 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "strider-mega-drive",
+   "title": "Strider",
+   "platform": "genesis",
+   "year": 1990,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The first 8-megabit Genesis cartridge, and the closest thing to the arcade game you could buy in 1990.",
+   "pick": {
+    "reason": "arcade conversion",
+    "note": "The first 8-megabit Genesis cartridge, and the closest thing to the arcade game you could buy in 1990.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Strider (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1990-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 72.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Strider",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 24, p.54",
+     "note": "Sega Retro lists the US RRP as $72.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Strider",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 8, p.25",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1990-09-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥7,000 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "lightening-force-quest-for-the-darkstar-mega-drive",
+   "title": "Lightening Force: Quest for the Darkstar",
+   "platform": "genesis",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Shoot 'em up",
+   "publisher": "Sega",
+   "developer": "Technosoft",
+   "desc": "Thunder Force IV under its misspelled American name. Among the best-looking shooters of the generation.",
+   "pick": {
+    "reason": "technical showpiece",
+    "note": "Thunder Force IV under its misspelled American name. Among the best-looking shooters of the generation.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Lightening Force - Quest for the Darkstar (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro cites $29.99 from a late GamePro review and flags it as probably not the original price. Not used."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-12-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Thunder_Force_IV",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 151, p.106",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-07-24",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 8800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Thunder_Force_IV",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Beep! MegaDrive issue 1992-07, p.146",
+     "note": "Sega Retro lists the JP RRP as ¥8,800. Price is before consumption tax. Taken from their cited source, not checked against the original scan by us."
+    }
+   ]
+  },
+  {
+   "id": "toejam-earl-in-panic-on-funkotron-mega-drive",
+   "title": "ToeJam & Earl in Panic on Funkotron",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Johnson Voorsanger Productions",
+   "desc": "The funk aliens return in a side-scrolling platformer instead of the original's roaming adventure.",
+   "pick": {
+    "reason": "sequel to a cult hit",
+    "note": "The funk aliens return in a side-scrolling platformer instead of the original's roaming adventure.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/ToeJam _ Earl in Panic on Funkotron (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/ToeJam_%26_Earl_in_Panic_on_Funkotron",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 53, p.89",
+     "note": "Sega Retro lists the US RRP as $49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-01-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/ToeJam_%26_Earl_in_Panic_on_Funkotron",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Sega Magazine (UK) issue 1, p.104; Sega Power issue 50, p.60",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "virtua-racing-mega-drive",
+   "title": "Virtua Racing",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Sega AM2",
+   "desc": "3D polygons on a Genesis, thanks to an extra chip in the cartridge that pushed the price to about $100.",
+   "pick": {
+    "reason": "most expensive cartridge",
+    "note": "3D polygons on a Genesis, thanks to an extra chip in the cartridge that pushed the price to about $100.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Virtua Racing (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-06",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 99.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Virtua_Racing",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 57, p.160",
+     "note": "Sega Retro lists the US RRP as $99.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-05-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Virtua_Racing",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 157, p.134; Sega Power issue 54, p.28",
+     "note": "Sega Retro lists the UK RRP as £69.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-03-18",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥9,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "outrun-mega-drive",
+   "title": "OutRun",
+   "platform": "genesis",
+   "year": 1991,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The arcade driving classic, with its branching roads and radio stations, brought home.",
+   "pick": {
+    "reason": "arcade conversion",
+    "note": "The arcade driving classic, with its branching roads and radio stations, brought home.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/OutRun (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/OutRun",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 35, p.58",
+     "note": "Sega Retro lists the US RRP as $49.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-12-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists £39.99 for UK but gives no citation, so not used."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-08-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥7,000 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "after-burner-ii-mega-drive",
+   "title": "After Burner II",
+   "platform": "genesis",
+   "year": 1990,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Shoot 'em up",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The jet-fighter arcade hit, converted for the new console.",
+   "pick": {
+    "reason": "arcade conversion",
+    "note": "The jet-fighter arcade hit, converted for the new console.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/After Burner II (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1990-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/After_Burner_II",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 20, p.62",
+     "note": "Sega Retro lists the US RRP as $49.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/After_Burner_II",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: ACE issue 49, p.78; Sega Power issue 18, p.44",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1990-03-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥6,900 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "michael-jacksons-moonwalker-mega-drive",
+   "title": "Michael Jackson's Moonwalker",
+   "platform": "genesis",
+   "year": 1990,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Michael Jackson rescues children with dance moves, to chip-tune versions of his hits.",
+   "pick": {
+    "reason": "pop-culture oddity",
+    "note": "Michael Jackson rescues children with dance moves, to chip-tune versions of his hits.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Michael Jackson's Moonwalker (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1990-09",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Michael_Jackson%27s_Moonwalker",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 11, p.76; Sega Power issue 17, p.11",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1990-08-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥6,000 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "mickey-mania-the-timeless-adventures-of-mickey-mouse-mega-drive",
+   "title": "Mickey Mania: The Timeless Adventures of Mickey Mouse",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sony Imagesoft",
+   "developer": "Traveller's Tales",
+   "desc": "Mickey walks through his own cartoons, from Steamboat Willie onwards.",
+   "pick": {
+    "reason": "Disney classic",
+    "note": "Mickey walks through his own cartoons, from Steamboat Willie onwards.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Mickey Mania - The Timeless Adventures of Mickey Mouse (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Mickey_Mania:_The_Timeless_Adventures_of_Mickey_Mouse",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Game Players issue 0710, p.84",
+     "note": "Sega Retro lists the US RRP as $59.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Mickey_Mania:_The_Timeless_Adventures_of_Mickey_Mouse",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 157, p.65; Mega issue 26, p.50",
+     "note": "Sega Retro lists the UK RRP as £44.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-03-31",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥7,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "desert-strike-return-to-the-gulf-mega-drive",
+   "title": "Desert Strike: Return to the Gulf",
+   "platform": "genesis",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Shoot 'em up",
+   "publisher": "Electronic Arts",
+   "developer": "Electronic Arts",
+   "desc": "An isometric helicopter game where fuel and ammunition matter as much as aim. One of EA's biggest Genesis hits.",
+   "pick": {
+    "reason": "huge seller",
+    "note": "An isometric helicopter game where fuel and ammunition matter as much as aim. One of EA's biggest Genesis hits.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Desert Strike - Return to the Gulf (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-03",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Desert_Strike:_Return_to_the_Gulf",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 32, p.46; VideoGames & Computer Entertainment issue 40, p.50",
+     "note": "Sega Retro lists the US RRP as $49.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Desert_Strike:_Return_to_the_Gulf",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mean Machines issue 17, p.21; Computer & Video Games issue 128, p.30",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-04-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,900 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "jungle-strike-mega-drive",
+   "title": "Jungle Strike",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Shoot 'em up",
+   "publisher": "Electronic Arts",
+   "developer": "High Score Productions",
+   "desc": "The Strike series moves to Washington and the jungle, with more vehicles to fly.",
+   "pick": {
+    "reason": "hit sequel",
+    "note": "The Strike series moves to Washington and the jungle, with more vehicles to fly.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Jungle Strike (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-08",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Jungle_Strike",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 55, p.50",
+     "note": "Sega Retro lists the US RRP as $59.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-07-16",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Jungle_Strike",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 156, p.87; MegaTech issue 15, p.13; Sega Zone issue 9, p.49",
+     "note": "Sega Retro lists the UK RRP as £44.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-12-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,900 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "flashback-the-quest-for-identity-mega-drive",
+   "title": "Flashback: The Quest for Identity",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "U.S. Gold",
+   "developer": "Delphine Software",
+   "desc": "Rotoscoped animation and a science-fiction mystery. It was sold as a CD-ROM game on a cartridge.",
+   "pick": {
+    "reason": "cinematic classic",
+    "note": "Rotoscoped animation and a science-fiction mystery. It was sold as a CD-ROM game on a cartridge.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Flashback - The Quest for Identity (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-02-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 64.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Flashback",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 50, p.32",
+     "note": "Sega Retro lists the US RRP as $64.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-05-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Flashback",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 156, p.71; Mega issue 9, p.53",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-12-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥8,000 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "out-of-this-world-mega-drive",
+   "title": "Out of This World",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Virgin Games",
+   "developer": "Delphine Software / Interplay",
+   "desc": "Another World under its American title. A physicist, an alien planet and no on-screen display at all.",
+   "pick": {
+    "reason": "cinematic classic",
+    "note": "Another World under its American title. A physicist, an alien planet and no on-screen display at all.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Out of This World (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-03",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Another_World",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 134, p.30; GamesMaster issue 4, p.81",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "zombies-ate-my-neighbors-mega-drive",
+   "title": "Zombies Ate My Neighbors",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Konami",
+   "developer": "LucasArts",
+   "desc": "A two-player B-movie spoof with water pistols and chainsaw maniacs.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A two-player B-movie spoof with water pistols and chainsaw maniacs.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Zombies Ate My Neighbors (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-01-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Zombies_Ate_My_Neighbors",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mega issue 14, p.43; Mega Power issue 5, p.57; Mega Drive Advanced Gaming issue 18, p.33",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "pitfall-the-mayan-adventure-mega-drive",
+   "title": "Pitfall: The Mayan Adventure",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Activision",
+   "developer": "Activision",
+   "desc": "Pitfall Harry's son in a lavishly animated revival, with the 1982 original hidden inside.",
+   "pick": {
+    "reason": "revival",
+    "note": "Pitfall Harry's son in a lavishly animated revival, with the 1982 original hidden inside.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Pitfall - The Mayan Adventure (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Pitfall:_The_Mayan_Adventure",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 64, p.82",
+     "note": "Sega Retro lists the US RRP as $69.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Pitfall:_The_Mayan_Adventure",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mega issue 27, p.48; Sega Pro issue 40, p.75",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "splatterhouse-2-mega-drive",
+   "title": "Splatterhouse 2",
+   "platform": "genesis",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Namco",
+   "developer": "Now Production",
+   "desc": "A gory horror brawler that arrived with a parental warning on the box.",
+   "pick": {
+    "reason": "horror classic",
+    "note": "A gory horror brawler that arrived with a parental warning on the box.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Splatterhouse 2 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Splatterhouse_2",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 34, p.39; VideoGames & Computer Entertainment issue 41, p.37",
+     "note": "Sega Retro lists the US RRP as $54.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-10-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Splatterhouse_2",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mean Machines issue 23, p.54; MegaTech issue 8, p.34",
+     "note": "Sega Retro lists the UK RRP as £44.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-08-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥5,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "super-street-fighter-ii-the-new-challengers-mega-drive",
+   "title": "Super Street Fighter II: The New Challengers",
+   "platform": "genesis",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Fighting",
+   "publisher": "Capcom",
+   "developer": "Capcom",
+   "desc": "Four new fighters on a 40-megabit cartridge, the largest the console had seen.",
+   "pick": {
+    "reason": "biggest cartridge",
+    "note": "Four new fighters on a 40-megabit cartridge, the largest the console had seen.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Super Street Fighter II - The New Challengers (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-08-19",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Super_Street_Fighter_II:_The_New_Challengers",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Sega Magazine (UK) issue 8, p.78",
+     "note": "Sega Retro lists the UK RRP as £59.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-06-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 10900,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Super_Street_Fighter_II:_The_New_Challengers",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Beep! MegaDrive issue 1994-07, p.138",
+     "note": "Sega Retro lists the JP RRP as ¥10,900. Price is before consumption tax. Taken from their cited source, not checked against the original scan by us."
+    }
+   ]
+  },
+  {
+   "id": "virtua-fighter-2-mega-drive",
+   "title": "Virtua Fighter 2",
+   "platform": "genesis",
+   "year": 1996,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Fighting",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The 3D arcade fighter rebuilt as a 2D game for a console in its final year.",
+   "pick": {
+    "reason": "late release",
+    "note": "The 3D arcade fighter rebuilt as a 2D game for a console in its final year.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Virtua Fighter 2 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1996-11-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Virtua_Fighter_2_(Mega_Drive)",
+     "sourceType": "scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: scan \"SegaFY1997BrandReview US.pdf\"",
+     "note": "Sega Retro lists the US RRP as $59.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1996-11-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Virtua_Fighter_2_(Mega_Drive)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 182, p.84",
+     "note": "Sega Retro lists the UK RRP as £44.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "light-crusader-mega-drive",
+   "title": "Light Crusader",
+   "platform": "genesis",
+   "year": 1995,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Sega",
+   "developer": "Treasure",
+   "desc": "Treasure's one isometric dungeon adventure, all puzzles and pushing blocks.",
+   "pick": {
+    "reason": "Treasure oddity",
+    "note": "Treasure's one isometric dungeon adventure, all puzzles and pushing blocks.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Light Crusader (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-10-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-09-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Light_Crusader",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Games World issue 15, p.60; scan \"IrvineHeraldAndKilwinningChronicle UK 1996-11-08 108.jpg\"",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-05-26",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥7,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "wonder-boy-in-monster-world-mega-drive",
+   "title": "Wonder Boy in Monster World",
+   "platform": "genesis",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Sega",
+   "developer": "Westone",
+   "desc": "A gentle side-scrolling adventure with shops, towns and equipment to upgrade.",
+   "pick": {
+    "reason": "series favourite",
+    "note": "A gentle side-scrolling adventure with shops, towns and equipment to upgrade.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Wonder Boy in Monster World (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Wonder_Boy_in_Monster_World",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 35, p.58",
+     "note": "Sega Retro lists the US RRP as $54.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Wonder_Boy_in_Monster_World",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Sega Force issue 4, p.69",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-10-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 7000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Wonder_Boy_in_Monster_World",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Beep! MegaDrive issue 1991-11, p.2",
+     "note": "Sega Retro lists the JP RRP as ¥7,000. Price is before consumption tax. Taken from their cited source, not checked against the original scan by us."
+    }
+   ]
+  },
+  {
+   "id": "herzog-zwei-mega-drive",
+   "title": "Herzog Zwei",
+   "platform": "genesis",
+   "year": 1990,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Strategy",
+   "publisher": "Sega",
+   "developer": "Technosoft",
+   "desc": "A two-player real-time strategy game from 1989, years before the genre had a name.",
+   "pick": {
+    "reason": "ahead of its time",
+    "note": "A two-player real-time strategy game from 1989, years before the genre had a name.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Herzog Zwei (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1990-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Herzog_Zwei",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment issue 16, p.38",
+     "note": "Sega Retro lists the US RRP as $44.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1990-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Herzog_Zwei",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 5, p.59; Sega Power issue 20, p.27",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1989-12-15",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Herzog_Zwei",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Beep! MegaDrive issue 1990-02, p.115",
+     "note": "Sega Retro lists the JP RRP as ¥6,800. Price is before consumption tax. Taken from their cited source, not checked against the original scan by us."
+    }
+   ]
+  },
+  {
+   "id": "space-harrier-ii-mega-drive",
+   "title": "Space Harrier II",
+   "platform": "genesis",
+   "year": 1989,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Shoot 'em up",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "One of the games on sale with the console on day one in the United States.",
+   "pick": {
+    "reason": "launch title",
+    "note": "One of the games on sale with the console on day one in the United States.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Space Harrier II (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1989-08-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1990-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Space_Harrier_II",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 3, p.63",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1988-10-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥5,800 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "super-hang-on-mega-drive",
+   "title": "Super Hang-On",
+   "platform": "genesis",
+   "year": 1989,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The arcade motorbike racer, with an added career mode for the home version.",
+   "pick": {
+    "reason": "launch-era title",
+    "note": "The arcade motorbike racer, with an added career mode for the home version.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Super Hang-On (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1989-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1990-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Super_Hang-On",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Raze issue 3, p.66; Mean Machines issue 1, p.84",
+     "note": "Sega Retro lists the UK RRP as £34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1989-10-06",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥6,000 for JP but gives no citation, so not used."
+    }
+   ]
+  },
+  {
+   "id": "dr-robotniks-mean-bean-machine-mega-drive",
+   "title": "Dr. Robotnik's Mean Bean Machine",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "Sega",
+   "developer": "Compile",
+   "desc": "The Japanese puzzle hit Puyo Puyo, reskinned with characters from the Sonic cartoon.",
+   "pick": {
+    "reason": "Puyo Puyo in disguise",
+    "note": "The Japanese puzzle hit Puyo Puyo, reskinned with characters from the Sonic cartoon.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Dr. Robotnik's Mean Bean Machine (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Dr._Robotnik%27s_Mean_Bean_Machine",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Game Players issue 0703, p.40",
+     "note": "Sega Retro lists the US RRP as $34.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-01-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Dr._Robotnik%27s_Mean_Bean_Machine",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 152, p.61; Mega Power issue 7, p.59",
+     "note": "Sega Retro lists the UK RRP as £44.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese Mega Drive release is listed by Sega Retro."
     }
    ]
   }
