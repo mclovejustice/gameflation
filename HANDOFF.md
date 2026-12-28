@@ -142,3 +142,16 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 - Homepage "By console" now has 13 tabs.
 - Halo: Combat Evolved's $49.99 comes from an April 2002 release, so it carries `observed: 2002-04-08`.
 - 1,078 data checks and 66 browser checks pass; every new tab, hub and a sample of game pages checked at 390px.
+
+## Price research round, 28 Dec 2026 (branch `prices-segaretro`)
+
+- **Sega Retro release tables** are the bulk source for Sega platforms. Raw wikitext (`https://segaretro.org/index.php?title=<Page>&action=raw`) has `| dc_rrp_us=49.95{{magref|odmus|1|103}}` style fields (prefixes: dc, sat, sms, gc, gba, xbox) with a citation per price. `data/sources/price-research/segaretro-2026-12-28.json` holds 278 lookups, 210 prices applied. Only cited figures used; a budget re-release (Hang-On UK), a bundle (Samba de Amigo UK) and a conflicting pair (Master of Darkness UK) left unknown. JP figures are pre-tax.
+- **Nintendo World Report press-release archive** (`/pr/<id>/…`, `/news/<id>/…`) carries 2001–2006 publisher press releases with MSRPs, including multi-platform ones that name Xbox. `us-press-releases-2026-12-28.json`: 11 US prices, each checked on the page. Next step: walk the NWR archive by year (20 per page, `?start=N&year=YYYY`), match headlines to games still missing a US price, scrape and read the MSRP line.
+- Plain web searches for "<game> MSRP" do not work (results are resale listings). Don't repeat.
+- Coverage after this round (US/UK/JP priced of total): GC 22/3/49 of 75, GBA 6/1/31 of 51, Xbox 8/2/2 of 48, Dreamcast 36/36/37 of 43, Saturn 25/26/39 of 40, Master System 9/34/18 of 40.
+- Still open: UK for GC/GBA/Xbox (needs magazine review boxes: CUBE, NGC, Official Xbox Magazine UK), Xbox JP (Famitsu or Japanese Wikipedia lists), Master System US.
+- `tests/run.js`: hand-picked releases may now be filled by price research when the original was `unknown` (same rule the best-seller files had).
+- Round 2 (`us-press-releases-round2-2026-12-28.json`): 27 more US prices, each read on the page. Firecrawl credits ran out mid-round, so this was done with plain web search + page fetch, which works fine: search `"<game>" ships "retail price"` and open the GameSpot "ships" story, the WorthPlaying reprint, the Microsoft press release or the Nintendo World Report page. Nintendo's own launch releases often price several games at once (e.g. the 15 Nov 2001 launch release, the 22 Jul 2003 "Nintendo Product Update").
+- IGN pages cannot be opened from Claude's sessions; two IGN-only prices (Ninja Gaiden Black, Jade Empire) are recorded as unknown with a note. ja.wikipedia's Xbox list has no prices.
+- `scripts/apply-price-research.js` is now safe to re-run on a file that was already applied.
+- Coverage after round 2 (US/UK/JP priced of total): GC 38/3/49 of 75, GBA 10/1/31 of 51, Xbox 16/2/2 of 48, Dreamcast 36/36/37 of 43, Saturn 25/26/39 of 40, Master System 9/34/18 of 40.
