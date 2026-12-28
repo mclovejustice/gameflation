@@ -118,7 +118,27 @@
       if (!r) { out.innerHTML = '<p class="gf-answer">No official index is loaded for ' + esc(y) + ' in ' + CUR[c] + ', so no figure is shown.</p>'; return; }
       out.innerHTML = '<p class="gf-answer"><b>' + fmt(a, c) + '</b> in ' + esc(y) + ' is about <b>' + fmt(r.value, c) + '</b> in ' + esc(r.targetPeriod) + ' money' +
         (h ? ', or <b>' + h.hours.toFixed(1) + ' hours</b> of work at the average hourly wage of ' + esc(y) + ' (' + s + h.wage.toFixed(2) + ').' : '. Hours of work: unavailable, no official wage figure is loaded for that year.') + '</p>' +
-        '<p class="gf-note">' + fmt(a, c) + ' × ' + r.targetIndex + ' (' + esc(r.targetPeriod) + ') ÷ ' + r.baseIndex + ' (' + esc(y) + ' annual average) = ' + s + r.exact.toFixed(2) + '. ' + esc(r.publisher) + ', ' + esc(r.series) + '.</p>';
+        '<p class="gf-note">' + fmt(a, c) + ' × ' + r.targetIndex + ' (' + esc(r.targetPeriod) + ') ÷ ' + r.baseIndex + ' (' + esc(y) + ' annual average) = ' + s + r.exact.toFixed(2) + '. ' + esc(r.publisher) + ', ' + esc(r.series) + '.</p>' + picture(a, c, y, r, h);
+    }
+    // The picture: then-and-now card, a year-by-year climb with game covers riding the bars, and what that money bought.
+    function picture(a, c, y, r, h) {
+      var P = typeof GF_CALC !== 'undefined' ? GF_CALC : null; if (!P) return '';
+      var ann = D.cpi[c].annual, ys = Object.keys(ann).map(Number).filter(function (x) { return x >= +y; }).sort(function (p, q) { return p - q; });
+      var base = ann[y], pts = ys.map(function (x) { return { y: x, v: a * ann[x] / base }; });
+      pts.push({ y: 'Now', v: r.exact, now: 1 });
+      var max = Math.max.apply(null, pts.map(function (p) { return p.v; })), step = Math.max(1, Math.round(pts.length / 6));
+      var bars = pts.map(function (p, i) {
+        var t = !p.now && i > 0 && i % step === 0 && i < pts.length - 2 ? P.top[p.y] : null, lab = p.now || i === 0 || (i % step === 0 && i < pts.length - 2);
+        return '<li' + (p.now ? ' class="cc-now"' : '') + ' style="--h:' + Math.max(4, Math.round(p.v / max * 100)) + '%">' +
+          (t ? '<a class="cc-sp" href="/years/' + p.y + '/" title="' + esc(t.t) + ' (' + p.y + ')"><img src="' + encodeURI(t.a) + '" alt="' + esc(t.t) + '" loading="lazy"></a>' : '') +
+          (p.now ? '<b>' + fmt(r.value, c) + '</b>' : i === 0 ? '<b>' + fmt(a, c) + '</b>' : '') + '<i></i>' + (lab ? '<small>' + p.y + '</small>' : '') + '</li>';
+      }).join('');
+      var hw = P.hw[y], buy = (P.buy[c] || {})[y] || [];
+      var hrs = h ? '<p class="cc-hrs"><span>' + new Array(Math.min(40, Math.floor(h.hours)) + 1).join('<i></i>') + '</span>' + h.hours.toFixed(1) + ' hours of work in ' + esc(y) + '</p>' : '';
+      return '<div class="cc"><div class="cc-top"><div><small>' + esc(y) + '</small><b>' + fmt(a, c) + '</b></div><span class="cc-arrow" aria-hidden="true">→</span><div class="cc-big"><small>' + esc(r.targetPeriod) + '</small><b>' + fmt(r.value, c) + '</b></div>' +
+        (hw ? '<a class="cc-hw" href="' + hw.u + '"><img src="' + hw.i + '" alt="' + esc(hw.n) + '"><small>New in ' + hw.y + ': ' + esc(hw.n) + '</small></a>' : '') + '</div>' + hrs +
+        '<h2 class="cc-h">The same money, year by year</h2><ol class="cc-chart" aria-label="Value of ' + fmt(a, c) + ' from ' + esc(y) + ' in each later year">' + bars + '</ol><p class="gf-note">Each bar is what you would need that year to match ' + fmt(a, c) + ' in ' + esc(y) + '. The covers are a big game from that year.</p>' +
+        (buy.length ? '<h2 class="cc-h">Games that launched in ' + esc(y) + '</h2><ul class="cc-shelf">' + buy.map(function (g) { return '<li><a href="' + g.u + '"><img src="' + encodeURI(g.a) + '" alt="" loading="lazy"><span>' + esc(g.t) + '</span><b>' + g.p + '</b></a></li>'; }).join('') + '</ul>' : '') + '</div>';
     }
     cur.addEventListener('change', function () { rememberMarket(cur.value); years(); run(); });
     yr.addEventListener('change', run); amt.addEventListener('input', run);
