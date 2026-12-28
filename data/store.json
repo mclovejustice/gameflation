@@ -1,5 +1,5 @@
 {
- "_about": "Retro store gift list. url is the affiliate link once there is one; until then the page links to an Amazon search for `search`. band: a under $25, b $25-60, c $60-150, d $150+ (guide only, from published gift guides and maker prices, Dec 2026).",
+ "_about": "Retro store gift list. url is the affiliate link once there is one; until then the page links to an Amazon search for `search`. band: a under $25, b $25-60, c $60-150, d $150+ (guide only, from published gift guides and maker prices, Dec 2026). type, franchise and console drive the page filters; leave franchise or console null when a gift is not tied to one.",
  "bands": {
   "a": "Under $25",
   "b": "$25–60",
@@ -17,7 +17,10 @@
    "fan": "nintendo",
    "glyph": "cart",
    "search": "Paladone NES cartridge coasters",
-   "url": null
+   "url": null,
+   "type": "Drinkware",
+   "franchise": null,
+   "console": "NES"
   },
   {
    "id": "ghost-light",
@@ -29,7 +32,10 @@
    "fan": "arcade",
    "glyph": "ghost",
    "search": "Paladone Pac-Man ghost light",
-   "url": null
+   "url": null,
+   "type": "Lights",
+   "franchise": "Pac-Man",
+   "console": "Arcade"
   },
   {
    "id": "game-boy-light",
@@ -41,7 +47,10 @@
    "fan": "nintendo",
    "glyph": "hand",
    "search": "Paladone Game Boy light",
-   "url": null
+   "url": null,
+   "type": "Lights",
+   "franchise": null,
+   "console": "Game Boy"
   },
   {
    "id": "tamagotchi",
@@ -53,7 +62,10 @@
    "fan": "any",
    "glyph": "pet",
    "search": "Tamagotchi Original",
-   "url": null
+   "url": null,
+   "type": "Toys and games",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "warp-pipe-mug",
@@ -65,7 +77,10 @@
    "fan": "nintendo",
    "glyph": "mug",
    "search": "Super Mario warp pipe mug",
-   "url": null
+   "url": null,
+   "type": "Drinkware",
+   "franchise": "Super Mario",
+   "console": null
   },
   {
    "id": "oregon-trail",
@@ -77,7 +92,10 @@
    "fan": "any",
    "glyph": "cards",
    "search": "The Oregon Trail card game",
-   "url": null
+   "url": null,
+   "type": "Toys and games",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "simon",
@@ -89,7 +107,10 @@
    "fan": "any",
    "glyph": "simon",
    "search": "Simon electronic memory game Hasbro",
-   "url": null
+   "url": null,
+   "type": "Toys and games",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "ocarina",
@@ -101,7 +122,10 @@
    "fan": "nintendo",
    "glyph": "ocarina",
    "search": "12 hole ocarina Zelda songbook",
-   "url": null
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Zelda",
+   "console": "Nintendo 64"
   },
   {
    "id": "patent-prints",
@@ -113,7 +137,10 @@
    "fan": "any",
    "glyph": "frame",
    "search": "vintage video game controller patent prints",
-   "url": null
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "ps2-hdmi",
@@ -125,7 +152,10 @@
    "fan": "playstation",
    "glyph": "plug",
    "search": "Kaico PS2 to HDMI adapter",
-   "url": null
+   "url": null,
+   "type": "Controllers and add-ons",
+   "franchise": null,
+   "console": "PlayStation"
   },
   {
    "id": "retro-receiver",
@@ -137,7 +167,10 @@
    "fan": "any",
    "glyph": "plug",
    "search": "8BitDo retro receiver",
-   "url": null
+   "url": null,
+   "type": "Controllers and add-ons",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "tetris-light",
@@ -149,7 +182,10 @@
    "fan": "any",
    "glyph": "tet",
    "search": "Paladone Tetris Tetrimino light",
-   "url": null
+   "url": null,
+   "type": "Lights",
+   "franchise": "Tetris",
+   "console": null
   },
   {
    "id": "gb-alarm",
@@ -161,7 +197,10 @@
    "fan": "nintendo",
    "glyph": "hand",
    "search": "Paladone Game Boy alarm clock",
-   "url": null
+   "url": null,
+   "type": "Clocks and watches",
+   "franchise": "Super Mario",
+   "console": "Game Boy"
   },
   {
    "id": "question-lamp",
@@ -173,7 +212,10 @@
    "fan": "nintendo",
    "glyph": "lamp",
    "search": "Super Mario question block lamp",
-   "url": null
+   "url": null,
+   "type": "Lights",
+   "franchise": "Super Mario",
+   "console": null
   },
   {
    "id": "piranha-light",
@@ -185,7 +227,10 @@
    "fan": "nintendo",
    "glyph": "lamp",
    "search": "Paladone Piranha Plant light",
-   "url": null
+   "url": null,
+   "type": "Lights",
+   "franchise": "Super Mario",
+   "console": null
   },
   {
    "id": "triforce-light",
@@ -197,7 +242,10 @@
    "fan": "nintendo",
    "glyph": "lamp",
    "search": "Paladone Zelda Triforce light",
-   "url": null
+   "url": null,
+   "type": "Lights",
+   "franchise": "Zelda",
+   "console": null
   },
   {
    "id": "retro-keyboard",
@@ -209,7 +257,10 @@
    "fan": "nintendo",
    "glyph": "keys",
    "search": "8BitDo retro mechanical keyboard",
-   "url": null
+   "url": null,
+   "type": "Controllers and add-ons",
+   "franchise": null,
+   "console": "NES"
   },
   {
    "id": "pixel-frames",
@@ -221,7 +272,10 @@
    "fan": "sega",
    "glyph": "frame",
    "search": "Pixel Frames shadow box Streets of Rage",
-   "url": null
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": "Genesis"
   },
   {
    "id": "gb-watch",
@@ -233,7 +287,10 @@
    "fan": "nintendo",
    "glyph": "watch",
    "search": "Paladone Game Boy watch",
-   "url": null
+   "url": null,
+   "type": "Clocks and watches",
+   "franchise": null,
+   "console": "Game Boy"
   },
   {
    "id": "sn30",
@@ -245,7 +302,10 @@
    "fan": "nintendo",
    "glyph": "pad",
    "search": "8BitDo SN30 Pro",
-   "url": null
+   "url": null,
+   "type": "Controllers and add-ons",
+   "franchise": null,
+   "console": "Super Nintendo"
   },
   {
    "id": "atari-2600-plus",
@@ -257,7 +317,10 @@
    "fan": "arcade",
    "glyph": "cart",
    "search": "Atari 2600+",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": null,
+   "console": "Atari"
   },
   {
    "id": "super-pocket",
@@ -269,7 +332,10 @@
    "fan": "arcade",
    "glyph": "hand",
    "search": "HyperMegaTech Super Pocket",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": null,
+   "console": "Arcade"
   },
   {
    "id": "micro-player",
@@ -281,7 +347,10 @@
    "fan": "arcade",
    "glyph": "cab",
    "search": "My Arcade Pac-Man Micro Player",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": "Pac-Man",
+   "console": "Arcade"
   },
   {
    "id": "game-and-watch",
@@ -293,7 +362,10 @@
    "fan": "nintendo",
    "glyph": "hand",
    "search": "Nintendo Game and Watch Super Mario Bros",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": "Super Mario",
+   "console": "Game & Watch"
   },
   {
    "id": "neogeo-mini",
@@ -305,7 +377,10 @@
    "fan": "arcade",
    "glyph": "cab",
    "search": "Neo Geo Mini",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": null,
+   "console": "Neo Geo"
   },
   {
    "id": "c64-mini",
@@ -317,7 +392,10 @@
    "fan": "any",
    "glyph": "keys",
    "search": "TheC64 Mini",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": null,
+   "console": "Commodore 64"
   },
   {
    "id": "tiny-arcade-atari",
@@ -329,7 +407,10 @@
    "fan": "arcade",
    "glyph": "cart",
    "search": "Tiny Arcade Atari 2600",
-   "url": null
+   "url": null,
+   "type": "Mini consoles",
+   "franchise": null,
+   "console": "Atari"
   },
   {
    "id": "game-console-book",
@@ -341,7 +422,10 @@
    "fan": "any",
    "glyph": "book",
    "search": "The Game Console 2.0 Evan Amos",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "console-wars",
@@ -353,7 +437,10 @@
    "fan": "sega",
    "glyph": "book",
    "search": "Console Wars Blake Harris book",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "ultimate-history",
@@ -365,7 +452,10 @@
    "fan": "any",
    "glyph": "book",
    "search": "The Ultimate History of Video Games Steven Kent",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "gb-box-art",
@@ -377,7 +467,10 @@
    "fan": "nintendo",
    "glyph": "book",
    "search": "Game Boy The Box Art Collection Bitmap Books",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": null,
+   "console": "Game Boy"
   },
   {
    "id": "hyrule-historia",
@@ -389,7 +482,10 @@
    "fan": "nintendo",
    "glyph": "book",
    "search": "Hyrule Historia",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": "Zelda",
+   "console": null
   },
   {
    "id": "masters-of-doom",
@@ -401,7 +497,10 @@
    "fan": "any",
    "glyph": "book",
    "search": "Masters of Doom David Kushner",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": "Doom",
+   "console": null
   },
   {
    "id": "blood-sweat-pixels",
@@ -413,7 +512,10 @@
    "fan": "any",
    "glyph": "book",
    "search": "Blood Sweat and Pixels Jason Schreier",
-   "url": null
+   "url": null,
+   "type": "Books",
+   "franchise": null,
+   "console": null
   },
   {
    "id": "master-sword",
@@ -425,7 +527,10 @@
    "fan": "nintendo",
    "glyph": "sword",
    "search": "Legend of Zelda Master Sword replica with plaque",
-   "url": null
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Zelda",
+   "console": null
   },
   {
    "id": "zelda-monopoly",
@@ -437,7 +542,10 @@
    "fan": "nintendo",
    "glyph": "cards",
    "search": "Monopoly Legend of Zelda",
-   "url": null
+   "url": null,
+   "type": "Toys and games",
+   "franchise": "Zelda",
+   "console": null
   },
   {
    "id": "mario-chess",
@@ -449,7 +557,10 @@
    "fan": "nintendo",
    "glyph": "cards",
    "search": "Super Mario chess set USAopoly",
-   "url": null
+   "url": null,
+   "type": "Toys and games",
+   "franchise": "Super Mario",
+   "console": null
   },
   {
    "id": "lego-game-boy",
@@ -461,7 +572,10 @@
    "fan": "nintendo",
    "glyph": "brick",
    "search": "LEGO Game Boy",
-   "url": null
+   "url": null,
+   "type": "LEGO",
+   "franchise": null,
+   "console": "Game Boy"
   },
   {
    "id": "lego-pac-man",
@@ -473,7 +587,10 @@
    "fan": "arcade",
    "glyph": "brick",
    "search": "LEGO Icons Pac-Man Arcade",
-   "url": null
+   "url": null,
+   "type": "LEGO",
+   "franchise": "Pac-Man",
+   "console": "Arcade"
   },
   {
    "id": "lego-deku-tree",
@@ -485,7 +602,85 @@
    "fan": "nintendo",
    "glyph": "brick",
    "search": "LEGO Legend of Zelda Great Deku Tree",
-   "url": null
+   "url": null,
+   "type": "LEGO",
+   "franchise": "Zelda",
+   "console": null
+  },
+  {
+   "id": "ps-icons-light",
+   "name": "PlayStation icons light",
+   "maker": "Paladone",
+   "why": "The triangle, circle, cross and square as a desk light that reacts to sound.",
+   "band": "b",
+   "section": "desk",
+   "fan": "playstation",
+   "glyph": "lamp",
+   "search": "Paladone PlayStation icons light",
+   "url": null,
+   "type": "Lights",
+   "franchise": null,
+   "console": "PlayStation"
+  },
+  {
+   "id": "sonic-encyclopedia",
+   "name": "Sonic the Hedgehog Encyclo-speed-ia",
+   "maker": "Dark Horse",
+   "why": "Thirty years of Sonic games in one hardback, from the Genesis original onwards.",
+   "band": "b",
+   "section": "books",
+   "fan": "sega",
+   "glyph": "book",
+   "search": "Sonic the Hedgehog Encyclo-speed-ia",
+   "url": null,
+   "type": "Books",
+   "franchise": "Sonic",
+   "console": "Genesis"
+  },
+  {
+   "id": "mario-encyclopedia",
+   "name": "Super Mario Encyclopedia",
+   "maker": "Dark Horse",
+   "why": "Every enemy, item and level from the first thirty years of Super Mario games.",
+   "band": "b",
+   "section": "books",
+   "fan": "nintendo",
+   "glyph": "book",
+   "search": "Super Mario Encyclopedia Dark Horse",
+   "url": null,
+   "type": "Books",
+   "franchise": "Super Mario",
+   "console": null
+  },
+  {
+   "id": "mega-drive-works",
+   "name": "Sega Mega Drive/Genesis: Collected Works",
+   "maker": "Read-Only Memory",
+   "why": "A heavyweight art book of design documents, box art and interviews from Sega's 16-bit years.",
+   "band": "c",
+   "section": "books",
+   "fan": "sega",
+   "glyph": "book",
+   "search": "Sega Mega Drive Genesis Collected Works book",
+   "url": null,
+   "type": "Books",
+   "franchise": null,
+   "console": "Genesis"
+  },
+  {
+   "id": "poke-ball",
+   "name": "Poké Ball replica",
+   "maker": "The Wand Company",
+   "why": "A metal, light-up Poké Ball in a display case. Made for the shelf, not for throwing.",
+   "band": "c",
+   "section": "fans",
+   "fan": "nintendo",
+   "glyph": "ball",
+   "search": "Wand Company Poke Ball replica",
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Pokémon",
+   "console": null
   }
  ]
 }
