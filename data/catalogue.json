@@ -84,7 +84,16 @@
    "rating": 3,
    "sales": "28.31M",
    "desc": "That laughing dog. Bundled with the Zapper light gun.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🔫",
+     "text": "Duck Hunt was one of the games on sale when the NES launched in North America in 1985, and it needs the Zapper light gun to play."
+    },
+    {
+     "icon": "🦆",
+     "text": "In the one-duck mode, a second player can steer the duck with a controller plugged into port two. Many owners never found out."
+    }
+   ],
    "art": "/art/nes/Duck Hunt (USA).png",
    "releases": [
     {
@@ -260,7 +269,16 @@
    "rating": 4,
    "sales": "7.46M",
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🎮",
+     "text": "Super Mario Bros. 2 is a reskin of a Japanese game called Doki Doki Panic. Nintendo of America rejected the real SMB2 as too difficult for Western audiences and swapped characters into a different game."
+    },
+    {
+     "icon": "🌎",
+     "text": "The original Japanese Super Mario Bros. 2 — known as The Lost Levels — was not released in the West until 1993 on the SNES. It was considered too punishing even by Nintendo own standards."
+    }
+   ],
    "art": "/art/nes/Super Mario Bros. 2 (USA).png",
    "releases": [
     {
@@ -319,7 +337,12 @@
    "rating": 5,
    "sales": "6.51M",
    "desc": "Link's first quest. The gold cartridge that became iconic.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "⚔️",
+     "text": "The Legend of Zelda was one of the first console games to include a battery save — allowing players to save progress without passwords. The gold cart became iconic partly because of this premium feature."
+    }
+   ],
    "art": "/art/nes/Legend of Zelda, The (USA).png",
    "releases": [
     {
@@ -490,6 +513,10 @@
     {
      "icon": "💰",
      "text": "At $49.99 in 1986 — equivalent to $155 today — Zelda was one of the priciest NES games at launch. The save battery added real cost to each unit, which Nintendo passed to consumers."
+    },
+    {
+     "icon": "🏍️",
+     "text": "Excitebike lets you build your own tracks. Saving them needed a tape recorder add-on that was only sold in Japan, so Western tracks vanished when the console was switched off."
     }
    ],
    "art": "/art/nes/Excitebike (USA).png",
@@ -656,7 +683,12 @@
    "rating": 3,
    "sales": "3.5M",
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🥋",
+     "text": "Kung Fu is the home version of the arcade game Kung-Fu Master by Irem. Nintendo converted it and released it among the first NES games in North America."
+    }
+   ],
    "art": "/art/nes/Kung Fu (USA).png",
    "releases": [
     {
@@ -822,7 +854,16 @@
    "rating": 5,
    "sales": "2.73M",
    "desc": "Samus Aran arrives. One of the greatest adventures on the NES.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "👾",
+     "text": "Metroid was revolutionary for having a female protagonist — kept secret until the end. Samus gender was only revealed if you finished quickly enough. A genuine shock twist in 1987."
+    },
+    {
+     "icon": "🔋",
+     "text": "Like Zelda, Metroid shipped with a battery-backed save on its cartridge — a premium feature that contributed to its higher price point versus standard NES titles."
+    }
+   ],
    "art": "/art/nes/Metroid (USA).png",
    "releases": [
     {
@@ -877,7 +918,12 @@
    "rating": 3,
    "sales": "2.42M",
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🏒",
+     "text": "Ice Hockey lets you build a team from three body types. Thin players are fast but easy to knock over, heavy ones are slow and strong, and medium ones sit in between."
+    }
+   ],
    "art": "/art/nes/Ice Hockey (USA).png",
    "releases": [
     {
@@ -1387,7 +1433,16 @@
    "rating": 3,
    "sales": "1.96M",
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🕶️",
+     "text": "Rad Racer was made by Square, the studio behind Final Fantasy, and came with a pair of 3D glasses in the box."
+    },
+    {
+     "icon": "🎬",
+     "text": "It appears in the 1989 film The Wizard, played with the Power Glove."
+    }
+   ],
    "art": "/art/nes/Rad Racer (USA).png",
    "releases": [
     {
@@ -1663,7 +1718,12 @@
    "rating": 5,
    "sales": "1.67M",
    "desc": "Scrooge McDuck's pogo cane. One of the finest platformers on the NES.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🎵",
+     "text": "The Moon stage theme from Duck Tales is one of the most famous pieces of game music ever composed. Capcom included a full orchestral version in the 2013 remaster DuckTales: Remastered."
+    }
+   ],
    "art": "/art/nes/DuckTales.jpg",
    "releases": [
     {
@@ -1884,7 +1944,16 @@
    "rating": 5,
    "sales": "1.51M",
    "desc": "The pinnacle of the Mega Man series. Eight robot masters, unforgettable music.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🤖",
+     "text": "Mega Man 2 at $39.99 in 1989 is widely considered the greatest NES game ever made. Capcom nearly cancelled the series after the original sold poorly — the sequel was made on a shoestring budget by a skeleton crew."
+    },
+    {
+     "icon": "🎵",
+     "text": "The Mega Man 2 soundtrack by Takashi Tateishi is one of the most beloved in gaming history. Flash Man theme has been covered thousands of times and performed at orchestral game music concerts worldwide."
+    }
+   ],
    "art": "/art/nes/Mega Man 2 (USA).png",
    "releases": [
     {
@@ -3040,7 +3109,16 @@
    "rating": 5,
    "sales": "1M",
    "desc": "Simon Belmont's whip-cracking journey through Dracula's castle.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🏰",
+     "text": "Castlevania launched at $39.99 in 1987. Simon Belmont fighting Dracula established an entire franchise, a genre (Metroidvania), and a template for gothic action games that persists today."
+    },
+    {
+     "icon": "🎮",
+     "text": "The NES version of Castlevania is notably harder than the arcade original. Konami rebalanced the difficulty for home play — but players expected to be able to actually finish it."
+    }
+   ],
    "art": "/art/nes/Castlevania (USA).png",
    "releases": [
     {
@@ -4976,7 +5054,12 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "💿",
+     "text": "The Super Nintendo version of Killer Instinct came on a black cartridge with a soundtrack CD called Killer Cuts in the box."
+    }
+   ],
    "art": "/art/snes/Killer Instinct (USA).png",
    "releases": [
     {
@@ -5142,7 +5225,12 @@
    "rating": 5,
    "sales": null,
    "desc": "The definitive Zelda blueprint. Dark World, Master Sword, six sages.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "⏰",
+     "text": "A Link to the Past established the top-down Zelda template that persisted for a decade. Its Light and Dark World mechanic — two parallel versions of the same map — was a genuinely new concept in 1991."
+    }
+   ],
    "art": "/art/snes/Legend of Zelda, The - A Link to the Past (USA).png",
    "releases": [
     {
@@ -5757,6 +5845,10 @@
     {
      "icon": "💰",
      "text": "LTTP launched at $49.99 in 1991 and sold 4.61 million copies. Today it remains the definitive 2D Zelda entry and a frequent top pick in greatest games ever lists."
+    },
+    {
+     "icon": "🩸",
+     "text": "The first Mortal Kombat was censored on the Super Nintendo. For the sequel Nintendo let the blood and fatalities stay, with a warning label on the box."
     }
    ],
    "art": "/art/snes/Mortal Kombat 2 (USA).png",
@@ -6474,7 +6566,16 @@
    "rating": 5,
    "sales": null,
    "desc": "Real-time combat, co-op multiplayer, a soundtrack that still gives chills.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🔮",
+     "text": "Secret of Mana was designed for the SNES-CD add-on before that was cancelled. The team had to compress everything onto a cartridge in months — the rushed ending is acknowledged even by its creators."
+    },
+    {
+     "icon": "🎵",
+     "text": "Hiroki Kikuta composed the Secret of Mana soundtrack in three months after joining Square with no prior game music experience. It is now considered one of the finest game scores ever written."
+    }
+   ],
    "art": "/art/snes/Secret of Mana (USA).png",
    "releases": [
     {
@@ -6973,7 +7074,12 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "⛓️",
+     "text": "Super Castlevania IV lets Simon swing his whip in eight directions, something no earlier game in the series allowed."
+    }
+   ],
    "art": "/art/snes/Super Castlevania IV (USA).png",
    "releases": [
     {
@@ -7028,7 +7134,12 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "👻",
+     "text": "To see the real ending of Super Ghouls 'n Ghosts you have to finish the whole game twice, a tradition of the series."
+    }
+   ],
    "art": "/art/snes/Super Ghouls n Ghosts.jpg",
    "releases": [
     {
@@ -7138,7 +7249,16 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🚗",
+     "text": "Super Mario Kart invented the kart racing genre entirely. Nintendo Mode 7 engine allowed pseudo-3D tracks on 2D hardware — every racing game that followed for the next decade tried to replicate it."
+    },
+    {
+     "icon": "👬",
+     "text": "Super Mario Kart Battle Mode with four human players was one of the first genuinely competitive couch multiplayer experiences. Friendships were reportedly destroyed at scale."
+    }
+   ],
    "art": "/art/snes/Super Mario Kart (USA).png",
    "releases": [
     {
@@ -7249,7 +7369,16 @@
    "rating": 5,
    "sales": null,
    "desc": "Mario's SNES debut introduced Yoshi and 96 exits.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🌍",
+     "text": "Super Mario World launched with the SNES and shipped 20 million copies — the best-selling SNES game ever. Yoshi, Koopa Troopas with shells, and the Cape Feather all debuted here."
+    },
+    {
+     "icon": "🗺️",
+     "text": "Super Mario World contains 96 exits across 72 levels. The Star Road secret area and Special Zone were designed specifically to reward completionists — a new concept in mainstream games."
+    }
+   ],
    "art": "/art/snes/Super Mario World (USA).png",
    "releases": [
     {
@@ -7363,7 +7492,16 @@
    "rating": 5,
    "sales": null,
    "desc": "The definitive 2D Metroid. Atmosphere, controls, ending — perfect.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🌑",
+     "text": "Super Metroid is often cited as the greatest game ever made. Its atmospheric world-building with zero dialogue — telling the story entirely through environment — influenced every action-adventure game made since 1994."
+    },
+    {
+     "icon": "💸",
+     "text": "Super Metroid sold only 1.4 million copies at launch — a disappointment that led Nintendo to shelve the franchise for 8 years. It launched at $59.99, equivalent to $134 today."
+    }
+   ],
    "art": "/art/snes/Super Metroid.png",
    "releases": [
     {
@@ -8094,6 +8232,14 @@
     {
      "icon": "🎮",
      "text": "The spin dash — Sonic signature move — was introduced in Sonic 2. It was not in the original. Sega added it specifically because players kept trying to do it and expecting it to work."
+    },
+    {
+     "icon": "🌴",
+     "text": "Aladdin on Genesis was developed with direct involvement from Disney animators. Actual Disney animation cels were digitised as references — making it the most cinematically authentic Disney game of the era."
+    },
+    {
+     "icon": "⚔️",
+     "text": "The Genesis and SNES versions of Aladdin are completely different games by different developers. Most critics consider the Genesis version superior — its fluid animation beats the SNES version cape mechanics."
     }
    ],
    "art": "/art/genesis/Aladdin (USA).png",
@@ -8317,7 +8463,12 @@
    "rating": 5,
    "sales": null,
    "desc": "The only mainline Castlevania on Genesis. Two playable characters, European settings, superb soundtrack.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🧛",
+     "text": "Bloodlines is the only Castlevania released for the Genesis. In Europe it was renamed Castlevania: The New Generation and toned down."
+    }
+   ],
    "art": "/art/genesis/Castlevania - Bloodlines (USA).png",
    "releases": [
     {
@@ -8773,6 +8924,10 @@
     {
      "icon": "⚖️",
      "text": "MK violence directly triggered the 1993 US Senate hearings on video game violence, leading to the creation of the ESRB rating system in 1994 — which changed how all games were marketed forever."
+    },
+    {
+     "icon": "📡",
+     "text": "Golden Axe III was never sold in shops in North America. It was offered there through the Sega Channel cable service instead."
     }
    ],
    "art": "/art/genesis/Golden Axe III (Custom USA Box Art 1993 Style).png",
@@ -8830,7 +8985,16 @@
    "rating": 5,
    "sales": null,
    "desc": "Treasure's debut. Insane action, combinable weapons, boss battles that pushed the Genesis to its limits.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🌌",
+     "text": "Gunstar Heroes is widely considered the best game on the Mega Drive. Treasure debut title pushed the hardware so far beyond its limits that other developers could not figure out how it was technically possible."
+    },
+    {
+     "icon": "🎮",
+     "text": "Treasure was formed by former Konami employees who left to make games without corporate interference. Gunstar Heroes was their first game — made by a tiny team who had never shipped a product before."
+    }
+   ],
    "art": "/art/genesis/Gunstar Heroes (USA).png",
    "releases": [
     {
@@ -8886,7 +9050,12 @@
    "rating": 3,
    "sales": null,
    "desc": "Clever dual-gameplay letting you play as Grant or a raptor. One of the better Jurassic Park adaptations.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🦖",
+     "text": "Sega's Jurassic Park lets you play as Dr. Grant or as a velociraptor, and each has its own set of levels."
+    }
+   ],
    "art": "/art/genesis/Jurassic Park (USA).png",
    "releases": [
     {
@@ -9216,7 +9385,12 @@
    "rating": 4,
    "sales": "4.33M",
    "desc": "GET OVER HERE. The Genesis version kept the blood by default. Outsold the SNES version 3-to-1.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🩸",
+     "text": "Mortal Kombat on Genesis kept its blood by default — players entered ABACABB to unlock it on SNES. The Genesis version outsold the SNES version 3-to-1 primarily because of this."
+    }
+   ],
    "art": "/art/genesis/Mortal Kombat (USA).png",
    "releases": [
     {
@@ -9711,7 +9885,16 @@
    "rating": 5,
    "sales": null,
    "desc": "The series peak. Combo attacks, manga cutscenes, unforgettable villain. $100 at launch.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "👻",
+     "text": "Phantasy Star IV concluded one of gaming most ambitious sci-fi RPG series. Its comic book-style cutscenes presenting dialogue as manga panels were a technical and artistic innovation for 1994."
+    },
+    {
+     "icon": "💰",
+     "text": "At $84.99 in 1995, Phantasy Star IV was one of the most expensive cartridge games ever sold in North America. The 24-megabit ROM priced at a premium that made it a genuine rarity today."
+    }
+   ],
    "art": "/art/genesis/Phantasy Star IV (USA).png",
    "releases": [
     {
@@ -10209,7 +10392,12 @@
    "rating": 5,
    "sales": "15M",
    "desc": "The blue blur that defined a console generation. Pack-in game that sold 15 million copies.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "⚡",
+     "text": "Sonic the Hedgehog launched as the pack-in game with the Mega Drive in 1991, replacing Altered Beast. This single decision doubled Sega market share — Sonic was the reason millions chose a Genesis over an SNES."
+    }
+   ],
    "art": "/art/genesis/Sonic the Hedgehog (USA).png",
    "releases": [
     {
@@ -10488,7 +10676,16 @@
    "rating": 5,
    "sales": null,
    "desc": "The definitive beat'em up. Mr. X's army vs four fighters. Yuzo Koshiro's best work. A masterpiece.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🎵",
+     "text": "Streets of Rage 2 features a soundtrack by Yuzo Koshiro widely regarded as the greatest game music ever written. Koshiro composed it entirely on a computer using self-coded sequencing software in his bedroom."
+    },
+    {
+     "icon": "👊",
+     "text": "Streets of Rage 2 was deliberately designed to be the definitive beat-em-up. Sega gave the team full creative freedom — the result outsold every rival brawler on Genesis."
+    }
+   ],
    "art": "/art/genesis/Streets of Rage 2 (USA).png",
    "releases": [
     {
@@ -11053,6 +11250,14 @@
     {
      "icon": "📦",
      "text": "Mario 64 launched with the N64 and sold 11.9 million copies — an extraordinary attach rate. Virtually everyone who bought an N64 on launch day bought Mario 64 with it."
+    },
+    {
+     "icon": "💛",
+     "text": "Banjo-Kazooie was Rare answer to Mario 64, and many consider it superior. Its collectathon design — jiggies, musical notes, Mumbo tokens — became its own genre template inspiring countless platformers."
+    },
+    {
+     "icon": "🐻",
+     "text": "Banjo-Kazooie voice clips — grunts and mumbles — were a deliberate choice because Rare could not afford real voice acting. The technique accidentally created one of gaming most charming audio identities."
     }
    ],
    "art": "/art/n64/Banjo-Kazooie--U---V1.1-----.jpg",
@@ -11113,6 +11318,10 @@
     {
      "icon": "🗺️",
      "text": "Rainbow Road on N64 is 7 kilometres long — the longest Mario Kart track ever made. Without walls, at high speed, falling off is almost certain. It remains the most notorious track in the series."
+    },
+    {
+     "icon": "🧩",
+     "text": "The worlds of Banjo-Tooie are linked to one another, so something you do in one level can open a path in another."
     }
    ],
    "art": "/art/n64/Banjo-Tooie--U-----.jpg",
@@ -11393,6 +11602,10 @@
     {
      "icon": "🎮",
      "text": "The original Smash Bros. had a $200,000 budget — tiny even by 1999 standards. HAL Laboratory made it as a passion project. Its sequel Melee had a budget 30 times larger."
+    },
+    {
+     "icon": "📦",
+     "text": "Donkey Kong 64 came bundled with the Expansion Pak, the memory upgrade it needs to run."
     }
    ],
    "art": "/art/n64/Donkey-Kong-64--U-----.jpg",
@@ -11559,7 +11772,12 @@
    "rating": 5,
    "sales": "1.07M",
    "desc": "30 racers at 60fps. Death Race mode. The fastest game on N64.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🏁",
+     "text": "F-Zero X puts 30 cars on the track at 60 frames per second. Nintendo kept the speed by stripping detail out of the scenery."
+    }
+   ],
    "art": "/art/n64/F-ZERO-X--U-----.jpg",
    "releases": [
     {
@@ -11793,7 +12011,12 @@
    "rating": 4,
    "sales": "1.06M",
    "desc": "Rare's TPS with a dark twist. Three characters, interconnected worlds.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🤖",
+     "text": "Jet Force Gemini was made by Rare. A second player can join in as Floyd, a floating robot who follows the hero."
+    }
+   ],
    "art": "/art/n64/Jet-Force-Gemini--U-----.jpg",
    "releases": [
     {
@@ -12135,7 +12358,12 @@
    "rating": 5,
    "sales": "9.87M",
    "desc": "Rainbow Road. Blue shells. Four-player chaos. The best-selling N64 racer.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🏎️",
+     "text": "Mario Kart 64 introduced four-player split-screen racing to the series. Its Battle Mode — last man standing — became a defining social gaming experience that kept the N64 at parties for years."
+    }
+   ],
    "art": "/art/n64/Mario-Kart-64--U-----.jpg",
    "releases": [
     {
@@ -12970,7 +13198,16 @@
    "rating": 5,
    "sales": "4M",
    "desc": "DO A BARREL ROLL! Rumble Pak pack-in. Multiple routes, expert path. A masterclass in rail shooting.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🌌",
+     "text": "Star Fox 64 introduced the Rumble Pak — the first force-feedback accessory for a home console. Nintendo packed one in the box, making it the first game most players experienced with physical feedback."
+    },
+    {
+     "icon": "✈️",
+     "text": "Star Fox 64 branching mission structure — completing levels differently leads to different routes — was one of the first examples of meaningful player agency over narrative path in an action game."
+    }
+   ],
    "art": "/art/n64/Star-Fox-64--U---V1.1-----.jpg",
    "releases": [
     {
@@ -13194,7 +13431,12 @@
    "rating": 5,
    "sales": "11.91M",
    "desc": "The game that invented 3D platforming. 120 stars, Bowser battles, Jolly Roger Bay. A perfect game.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🌟",
+     "text": "Super Mario 64 invented 3D platformer design from scratch. Miyamoto team had no reference points — they were solving problems nobody had solved before. The triple jump and wing cap emerged from pure experimentation."
+    }
+   ],
    "art": "/art/n64/Super-Mario-64--U-----.jpg",
    "releases": [
     {
@@ -13254,7 +13496,12 @@
    "rating": 5,
    "sales": "5.55M",
    "desc": "The original crossover brawler. 12 fighters, simple controls, endless depth. A phenomenon.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "👊",
+     "text": "Super Smash Bros. was developed in secret — Nintendo had serious doubts about whether a crossover fighter could work commercially. The Japan-only test sold so well they rushed a global launch."
+    }
+   ],
    "art": "/art/n64/Super-Smash-Bros.--U-----.jpg",
    "releases": [
     {
@@ -15206,7 +15453,16 @@
    "rating": 4,
    "sales": "1.65M",
    "desc": "Samus hunts Metroids on SR388. Dark, isolated, and brilliant. The hardest to find on original hardware.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🕹️",
+     "text": "Metroid II takes place on planet SR388 — the Metroid homeworld. It is the only game featuring Samus systematically hunting and exterminating an entire species. Critics noted the moral weight even in 1991."
+    },
+    {
+     "icon": "⬛",
+     "text": "Metroid II monochrome aesthetic — dark, oppressive, atmospheric — was partly forced by hardware limitations and partly intentional. It is significantly darker in tone than the original NES Metroid."
+    }
+   ],
    "art": "/art/gb/Metroid-II---Return-of-Samus--World-.png",
    "releases": [
     {
@@ -15701,7 +15957,12 @@
    "rating": 3,
    "sales": null,
    "desc": "Claim territory without touching the Qix. Addictive arcade puzzle.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🎮",
+     "text": "The Game Boy version of Qix was published by Nintendo, and Mario turns up in its cutscenes."
+    }
+   ],
    "art": "/art/gb/Qix--World-.png",
    "releases": [
     {
@@ -24472,6 +24733,16 @@
      "sourceType": "retro game database",
      "source": "Famicom Soft List, entry 420 (忍者龍剣伝)",
      "note": "Japanese list price ¥5,500 for 忍者龍剣伝, recorded under Famicom Soft List entry 420. The catalogue quotes prices before consumption tax (tax-exclusive)."
+    }
+   ],
+   "facts": [
+    {
+     "icon": "🥷",
+     "text": "Ninja Gaiden was the first NES game to feature cinematic cutscenes with scrolling backgrounds and dramatic storytelling between stages. It raised the bar for narrative in action games across the entire industry."
+    },
+    {
+     "icon": "😤",
+     "text": "Ninja Gaiden final boss is infamous — if you die to the last two bosses, the game sends you back three stages. This caused widespread rage but also fuelled obsessive replaying."
     }
    ]
   },
@@ -42617,7 +42888,7 @@
    },
    "sales": "1.35M",
    "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games",
-   "art": null,
+   "art": "/art/gba/Mega Man Battle Network 4 - Red Sun and Blue Moon (USA).png",
    "releases": [
     {
      "region": "US",
@@ -58879,6 +59150,3950 @@
      "sourceType": null,
      "source": null,
      "note": "No Japanese Mega Drive release is listed by Sega Retro."
+    }
+   ]
+  },
+  {
+   "id": "star-wars-republic-commando-xbox",
+   "title": "Star Wars: Republic Commando",
+   "platform": "xbox",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "First-person shooter",
+   "publisher": "LucasArts",
+   "developer": "LucasArts",
+   "desc": "A squad shooter seen from inside a clone trooper's helmet.",
+   "pick": {
+    "reason": "fan favourite",
+    "note": "A squad shooter seen from inside a clone trooper's helmet.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Star Wars - Republic Commando (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-03-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-03-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "max-payne-2-the-fall-of-max-payne-xbox",
+   "title": "Max Payne 2: The Fall of Max Payne",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Third-person shooter",
+   "publisher": "Rockstar Games",
+   "developer": "Remedy Entertainment",
+   "desc": "A film-noir love story told through slow-motion gunfights.",
+   "pick": {
+    "reason": "acclaimed sequel",
+    "note": "A film-noir love story told through slow-motion gunfights.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Max Payne 2 - The Fall of Max Payne (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-11-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-12-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "prince-of-persia-the-sands-of-time-xbox",
+   "title": "Prince of Persia: The Sands of Time",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Ubisoft",
+   "developer": "Ubisoft Montreal",
+   "desc": "The revival that let you rewind your own mistakes.",
+   "pick": {
+    "reason": "genre landmark",
+    "note": "The revival that let you rewind your own mistakes.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Prince of Persia - The Sands of Time (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-11-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-02-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "beyond-good-evil-xbox",
+   "title": "Beyond Good & Evil",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Ubisoft",
+   "developer": "Ubisoft Pictures",
+   "desc": "A photojournalist uncovers a conspiracy. Loved by critics and ignored at the tills.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A photojournalist uncovers a conspiracy. Loved by critics and ignored at the tills.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Beyond Good _ Evil (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-12-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-02-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "tony-hawks-underground-xbox",
+   "title": "Tony Hawk's Underground",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Sports",
+   "publisher": "Activision",
+   "developer": "Neversoft",
+   "desc": "The first Tony Hawk game with a story, and the first to let you get off the board.",
+   "pick": {
+    "reason": "series high point",
+    "note": "The first Tony Hawk game with a story, and the first to let you get off the board.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Tony Hawk's Underground (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-10-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-11-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "soulcalibur-ii-xbox",
+   "title": "Soulcalibur II",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Fighting",
+   "publisher": "Namco",
+   "developer": "Namco",
+   "desc": "The weapons fighter with a different guest on each console. The Xbox got Spawn.",
+   "pick": {
+    "reason": "huge seller",
+    "note": "The weapons fighter with a different guest on each console. The Xbox got Spawn.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Soulcalibur II (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-08-26",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-09-26",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-03-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "tom-clancys-splinter-cell-pandora-tomorrow-xbox",
+   "title": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+   "platform": "xbox",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Stealth",
+   "publisher": "Ubisoft",
+   "developer": "Ubisoft Shanghai",
+   "desc": "The sequel that added the spies-against-mercenaries online mode.",
+   "pick": {
+    "reason": "hit sequel",
+    "note": "The sequel that added the spies-against-mercenaries online mode.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Tom Clancy's Splinter Cell - Pandora Tomorrow (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-03-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-03-26",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "ssx-3-xbox",
+   "title": "SSX 3",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Sports",
+   "publisher": "EA Sports BIG",
+   "developer": "EA Canada",
+   "desc": "One whole mountain you could ride from peak to base without a loading screen.",
+   "pick": {
+    "reason": "series high point",
+    "note": "One whole mountain you could ride from peak to base without a loading screen.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/SSX 3 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-10-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-10-31",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "unreal-championship-xbox",
+   "title": "Unreal Championship",
+   "platform": "xbox",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "First-person shooter",
+   "publisher": "Infogrames",
+   "developer": "Digital Extremes / Epic Games",
+   "desc": "The arena shooter that helped launch Xbox Live in November 2002.",
+   "pick": {
+    "reason": "Xbox Live launch title",
+    "note": "The arena shooter that helped launch Xbox Live in November 2002.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Unreal Championship (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-11-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-11-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "grabbed-by-the-ghoulies-xbox",
+   "title": "Grabbed by the Ghoulies",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Rare",
+   "desc": "The first game Rare released after Microsoft bought the studio.",
+   "pick": {
+    "reason": "Rare's Xbox debut",
+    "note": "The first game Rare released after Microsoft bought the studio.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Grabbed by the Ghoulies (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-10-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-11-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "the-warriors-xbox",
+   "title": "The Warriors",
+   "platform": "xbox",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Rockstar Games",
+   "developer": "Rockstar Toronto",
+   "desc": "A brawler based on the 1979 film, made with members of the original cast.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A brawler based on the 1979 film, made with members of the original cast.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/The Warriors (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-10-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-10-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "midtown-madness-3-xbox",
+   "title": "Midtown Madness 3",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Digital Illusions CE",
+   "desc": "Open-city racing through Paris and Washington, with online play.",
+   "pick": {
+    "reason": "series entry",
+    "note": "Open-city racing through Paris and Washington, with online play.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Midtown Madness 3 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-06-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-06-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "brute-force-xbox",
+   "title": "Brute Force",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Third-person shooter",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Digital Anvil",
+   "desc": "A squad shooter that set a first-week sales record for an Xbox game published by Microsoft.",
+   "pick": {
+    "reason": "big launch",
+    "note": "A squad shooter that set a first-week sales record for an Xbox game published by Microsoft.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Brute Force (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-05-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-06-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "fuzion-frenzy-xbox",
+   "title": "Fuzion Frenzy",
+   "platform": "xbox",
+   "year": 2001,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Party",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Blitz Games",
+   "desc": "The four-player party game that sat beside Halo on launch day.",
+   "pick": {
+    "reason": "launch title",
+    "note": "The four-player party game that sat beside Halo on launch day.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Fuzion Frenzy (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2001-11-15",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-03-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "voodoo-vince-xbox",
+   "title": "Voodoo Vince",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Beep Industries",
+   "desc": "A voodoo doll who hurts enemies by hurting himself, in a cartoon New Orleans.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A voodoo doll who hurts enemies by hurting himself, in a cartoon New Orleans.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Voodoo Vince (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-09-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-10-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-07-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "sudeki-xbox",
+   "title": "Sudeki",
+   "platform": "xbox",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Climax Group",
+   "desc": "A British-made attempt to give the Xbox a Japanese-style role-playing game.",
+   "pick": {
+    "reason": "Xbox exclusive",
+    "note": "A British-made attempt to give the Xbox a Japanese-style role-playing game.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Sudeki (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-07-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-08-27",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-07-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "top-spin-xbox",
+   "title": "Top Spin",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Sports",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Power and Magic",
+   "desc": "The tennis game that became a showpiece for Xbox Live.",
+   "pick": {
+    "reason": "acclaimed sports game",
+    "note": "The tennis game that became a showpiece for Xbox Live.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Top Spin (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-10-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-11-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-invisible-war-xbox",
+   "title": "Deus Ex: Invisible War",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Eidos Interactive",
+   "developer": "Ion Storm",
+   "desc": "The follow-up to the PC classic, simplified for consoles and argued about ever since.",
+   "pick": {
+    "reason": "divisive sequel",
+    "note": "The follow-up to the PC classic, simplified for consoles and argued about ever since.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Deus Ex - Invisible War (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-12-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-03-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "the-house-of-the-dead-iii-xbox",
+   "title": "The House of the Dead III",
+   "platform": "xbox",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Light-gun shooter",
+   "publisher": "Sega",
+   "developer": "Wow Entertainment",
+   "desc": "The zombie arcade shooter, with The House of the Dead 2 included as an unlockable.",
+   "pick": {
+    "reason": "arcade conversion",
+    "note": "The zombie arcade shooter, with The House of the Dead 2 included as an unlockable.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/The House of the Dead III (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-10-24",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_House_of_the_Dead_III",
+     "sourceType": "press release (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Press release 2002-11-04, \"SEGA Delivers Great Games for All Ages and All Consoles This Holiday Season\"; archived xbox.com product page",
+     "note": "Sega Retro lists the US RRP as $49.95. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-03-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-01-30",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/The_House_of_the_Dead_III",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived sega.jp product page",
+     "note": "Sega Retro lists the JP RRP as ¥6,800. Price is before consumption tax. Taken from their cited source, not checked against the original by us."
+    }
+   ]
+  },
+  {
+   "id": "full-spectrum-warrior-xbox",
+   "title": "Full Spectrum Warrior",
+   "platform": "xbox",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Tactics",
+   "publisher": "THQ",
+   "developer": "Pandemic Studios",
+   "desc": "Based on a US Army training simulator. You command two fire teams and never pull a trigger yourself.",
+   "pick": {
+    "reason": "one of a kind",
+    "note": "Based on a US Army training simulator. You command two fire teams and never pull a trigger yourself.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Full Spectrum Warrior (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-06-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-06-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "phantom-dust-xbox",
+   "title": "Phantom Dust",
+   "platform": "xbox",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Majesco",
+   "developer": "Microsoft Game Studios Japan",
+   "desc": "Arena combat crossed with a collectible card game. Almost unknown at launch, loved later.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Arena combat crossed with a collectible card game. Almost unknown at launch, loved later.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Phantom Dust (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-03-15",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No UK/European release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-09-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "destroy-all-humans-xbox",
+   "title": "Destroy All Humans!",
+   "platform": "xbox",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "THQ",
+   "developer": "Pandemic Studios",
+   "desc": "A 1950s alien-invasion comedy where you are the invader.",
+   "pick": {
+    "reason": "hit",
+    "note": "A 1950s alien-invasion comedy where you are the invader.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Destroy All Humans! (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-06-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-06-24",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "gunvalkyrie-xbox",
+   "title": "Gunvalkyrie",
+   "platform": "xbox",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Third-person shooter",
+   "publisher": "Sega",
+   "developer": "Smilebit",
+   "desc": "A jet-pack shooter with a famously demanding control scheme using both sticks.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A jet-pack shooter with a famously demanding control scheme using both sticks.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Gunvalkyrie (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-03-19",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Gunvalkyrie",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived xbox.com product page",
+     "note": "Sega Retro lists the US RRP as $49.99. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-05-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2002-03-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Gunvalkyrie",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived sega.jp product page",
+     "note": "Sega Retro lists the JP RRP as ¥6,800. Price is before consumption tax. Taken from their cited source, not checked against the original by us."
+    }
+   ]
+  },
+  {
+   "id": "mechassault-2-lone-wolf-xbox",
+   "title": "MechAssault 2: Lone Wolf",
+   "platform": "xbox",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Day 1 Studios",
+   "desc": "Giant robot combat built around Xbox Live.",
+   "pick": {
+    "reason": "hit sequel",
+    "note": "Giant robot combat built around Xbox Live.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/MechAssault 2 - Lone Wolf (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-12-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-02-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-01-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "kingdom-under-fire-the-crusaders-xbox",
+   "title": "Kingdom Under Fire: The Crusaders",
+   "platform": "xbox",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action strategy",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Phantagram",
+   "desc": "Command an army from the middle of the melee. A mix of strategy and hack-and-slash.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Command an army from the middle of the melee. A mix of strategy and hack-and-slash.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Kingdom Under Fire - The Crusaders (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-10-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-10-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "toejam-earl-iii-mission-to-earth-xbox",
+   "title": "ToeJam & Earl III: Mission to Earth",
+   "platform": "xbox",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "ToeJam & Earl Productions / Visual Concepts",
+   "desc": "The funk aliens return in 3D. It began life as a Dreamcast game.",
+   "pick": {
+    "reason": "revival",
+    "note": "The funk aliens return in 3D. It began life as a Dreamcast game.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/ToeJam _ Earl III - Mission to Earth (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-10-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/ToeJam_%26_Earl_III:_Mission_to_Earth",
+     "sourceType": "press release (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Press release 2002-11-04, \"SEGA Delivers Great Games for All Ages and All Consoles This Holiday Season\"; archived xbox.com product page",
+     "note": "Sega Retro lists the US RRP as $49.95. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-03-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons-hit-run-xbox",
+   "title": "The Simpsons: Hit & Run",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Vivendi Universal Games",
+   "developer": "Radical Entertainment",
+   "desc": "Grand Theft Auto in Springfield, and the best-loved Simpsons game.",
+   "pick": {
+    "reason": "huge seller",
+    "note": "Grand Theft Auto in Springfield, and the best-loved Simpsons game.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/The Simpsons - Hit _ Run (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-09-16",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-10-31",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "dead-or-alive-xtreme-beach-volleyball-xbox",
+   "title": "Dead or Alive Xtreme Beach Volleyball",
+   "platform": "xbox",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Sports",
+   "publisher": "Tecmo",
+   "developer": "Team Ninja",
+   "desc": "The fighting series takes a holiday. A volleyball game that got more attention for its swimsuits.",
+   "pick": {
+    "reason": "notorious spin-off",
+    "note": "The fighting series takes a holiday. A volleyball game that got more attention for its swimsuits.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Dead or Alive Xtreme Beach Volleyball (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-01-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-03-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-01-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "lego-star-wars-the-video-game-xbox",
+   "title": "Lego Star Wars: The Video Game",
+   "platform": "xbox",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Eidos Interactive",
+   "developer": "Traveller's Tales",
+   "desc": "The game that began two decades of Lego games.",
+   "pick": {
+    "reason": "series starter",
+    "note": "The game that began two decades of Lego games.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Lego Star Wars - The Video Game (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-04-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-04-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "otogi-2-immortal-warriors-xbox",
+   "title": "Otogi 2: Immortal Warriors",
+   "platform": "xbox",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "FromSoftware",
+   "desc": "FromSoftware's destructible, dreamlike action game, years before Dark Souls.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "FromSoftware's destructible, dreamlike action game, years before Dark Souls.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Otogi 2 - Immortal Warriors (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-10-19",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Otogi_2:_Immortal_Warriors",
+     "sourceType": "press release (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Press release 2004-10-19, \"SEGA SHIPS OTOGI 2: IMMORTAL WARRIORS ON XBOX\"",
+     "note": "Sega Retro lists the US RRP as $39.95. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-02-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-12-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "rallisport-challenge-xbox",
+   "title": "RalliSport Challenge",
+   "platform": "xbox",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Microsoft Game Studios",
+   "developer": "Digital Illusions CE",
+   "desc": "The rally game that showed off the console's graphics in its first months.",
+   "pick": {
+    "reason": "early showpiece",
+    "note": "The rally game that showed off the console's graphics in its first months.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/RalliSport Challenge (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-03-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-03-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "sega-gt-2002-xbox",
+   "title": "Sega GT 2002",
+   "platform": "xbox",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Wow Entertainment",
+   "desc": "Sega's driving simulator, later bundled with the console on a disc shared with Jet Set Radio Future.",
+   "pick": {
+    "reason": "pack-in",
+    "note": "Sega's driving simulator, later bundled with the console on a disc shared with Jet Set Radio Future.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/xbox-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/xbox/Sega GT 2002 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-09-03",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sega_GT_2002",
+     "sourceType": "press release (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Press release 2002-09-03, \"Sega GT 2002 Speeds on to Xbox\"; archived xbox.com product page",
+     "note": "Sega Retro lists the US RRP as $49.99. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-11-08",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sega_GT_2002",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Official Xbox Magazine (UK) issue 13, p.66",
+     "note": "Sega Retro lists the UK RRP as £49.99. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2002-09-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sega_GT_2002",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived sega.jp product page",
+     "note": "Sega Retro lists the JP RRP as ¥6,800. Price is before consumption tax. Taken from their cited source, not checked against the original by us."
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-iv-advance-gba",
+   "title": "Final Fantasy IV Advance",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Nintendo",
+   "developer": "Square Enix / Tose",
+   "desc": "The 1991 role-playing game with a new translation and extra dungeons for the handheld.",
+   "pick": {
+    "reason": "classic reissue",
+    "note": "The 1991 role-playing game with a new translation and extra dungeons for the handheld.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Final Fantasy IV Advance (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-12-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2006-06-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-12-15",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-v-advance-gba",
+   "title": "Final Fantasy V Advance",
+   "platform": "gba",
+   "year": 2006,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Nintendo",
+   "developer": "Square Enix / Tose",
+   "desc": "The job-system Final Fantasy, with four new jobs and a new final dungeon.",
+   "pick": {
+    "reason": "classic reissue",
+    "note": "The job-system Final Fantasy, with four new jobs and a new final dungeon.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Final Fantasy V Advance (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2006-11-06",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2007-04-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2006-10-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "mega-man-zero-2-gba",
+   "title": "Mega Man Zero 2",
+   "platform": "gba",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Capcom",
+   "developer": "Inti Creates",
+   "desc": "Tighter and fairer than the first Zero, and still punishingly hard.",
+   "pick": {
+    "reason": "series favourite",
+    "note": "Tighter and fairer than the first Zero, and still punishingly hard.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Mega Man Zero 2 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-10-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-10-31",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-05-02",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "castlevania-harmony-of-dissonance-gba",
+   "title": "Castlevania: Harmony of Dissonance",
+   "platform": "gba",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Konami",
+   "developer": "Konami",
+   "desc": "The middle Castlevania of three on the handheld, with a brighter look made for the unlit screen.",
+   "pick": {
+    "reason": "series entry",
+    "note": "The middle Castlevania of three on the handheld, with a brighter look made for the unlit screen.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Castlevania - Harmony of Dissonance (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-09-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-10-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-i-ii-dawn-of-souls-gba",
+   "title": "Final Fantasy I & II: Dawn of Souls",
+   "platform": "gba",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Nintendo",
+   "developer": "Square Enix / Tose",
+   "desc": "The first two Final Fantasy games on one cartridge, reworked to be gentler than the originals.",
+   "pick": {
+    "reason": "classic reissue",
+    "note": "The first two Final Fantasy games on one cartridge, reworked to be gentler than the originals.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Final Fantasy I _ II - Dawn of Souls (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-11-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-12-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-07-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "fire-emblem-the-sacred-stones-gba",
+   "title": "Fire Emblem: The Sacred Stones",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Strategy RPG",
+   "publisher": "Nintendo",
+   "developer": "Intelligent Systems",
+   "desc": "The second Fire Emblem released in the West, with a world map and optional battles.",
+   "pick": {
+    "reason": "series favourite",
+    "note": "The second Fire Emblem released in the West, with a world map and optional battles.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Fire Emblem - The Sacred Stones (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-05-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-11-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-10-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "mega-man-battle-network-2-gba",
+   "title": "Mega Man Battle Network 2",
+   "platform": "gba",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Capcom",
+   "developer": "Capcom",
+   "desc": "Often called the high point of the Battle Network series.",
+   "pick": {
+    "reason": "series favourite",
+    "note": "Often called the high point of the Battle Network series.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Mega Man Battle Network 2 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-06-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-10-18",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2001-12-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "mega-man-battle-network-gba",
+   "title": "Mega Man Battle Network",
+   "platform": "gba",
+   "year": 2001,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Capcom",
+   "developer": "Capcom",
+   "desc": "Mega Man reimagined as a card-battling role-playing game set inside the internet.",
+   "pick": {
+    "reason": "series starter",
+    "note": "Mega Man reimagined as a card-battling role-playing game set inside the internet.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Mega Man Battle Network (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2001-10-31",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2001-11-30",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2001-03-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "sonic-advance-3-gba",
+   "title": "Sonic Advance 3",
+   "platform": "gba",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "THQ",
+   "developer": "Dimps / Sonic Team",
+   "desc": "The last of the Sonic Advance trilogy, built around picking a pair of characters.",
+   "pick": {
+    "reason": "series finale",
+    "note": "The last of the Sonic Advance trilogy, built around picking a pair of characters.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Sonic Advance 3 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-06-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_Advance_3",
+     "sourceType": "press release (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Press release 2004-06-07, \"SONIC ADVANCE 3 Now Available for Game Boy Advance\"",
+     "note": "Sega Retro lists the US RRP as $29.99. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-06-18",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_Advance_3",
+     "sourceType": "archived retail page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived Amazon.co.uk product page",
+     "note": "Sega Retro lists the UK RRP as £29.99. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-06-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_Advance_3",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived sega.jp product page",
+     "note": "Sega Retro lists the JP RRP as ¥4,800. Price is before consumption tax. Taken from their cited source, not checked against the original by us."
+    }
+   ]
+  },
+  {
+   "id": "mega-man-zero-gba",
+   "title": "Mega Man Zero",
+   "platform": "gba",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Capcom",
+   "developer": "Inti Creates",
+   "desc": "A darker, faster Mega Man spin-off starring Zero, known for its difficulty.",
+   "pick": {
+    "reason": "series starter",
+    "note": "A darker, faster Mega Man spin-off starring Zero, known for its difficulty.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Mega Man Zero (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-09-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2002-10-31",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2002-04-26",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "donkey-kong-country-2-gba",
+   "title": "Donkey Kong Country 2",
+   "platform": "gba",
+   "year": 2004,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Nintendo",
+   "developer": "Rare",
+   "desc": "The Super Nintendo favourite with Diddy and Dixie, remade for the handheld with extra minigames.",
+   "pick": {
+    "reason": "classic reissue",
+    "note": "The Super Nintendo favourite with Diddy and Dixie, remade for the handheld with extra minigames.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Donkey Kong Country 2 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2004-11-15",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-06-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-07-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "boktai-the-sun-is-in-your-hand-gba",
+   "title": "Boktai: The Sun Is in Your Hand",
+   "platform": "gba",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Konami",
+   "developer": "Konami",
+   "desc": "A vampire hunt produced by Hideo Kojima, with a light sensor in the cartridge so you had to play in real sunlight.",
+   "pick": {
+    "reason": "one of a kind",
+    "note": "A vampire hunt produced by Hideo Kojima, with a light sensor in the cartridge so you had to play in real sunlight.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Boktai - The Sun Is in Your Hand (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-09-16",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-05-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-07-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "sword-of-mana-gba",
+   "title": "Sword of Mana",
+   "platform": "gba",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action RPG",
+   "publisher": "Nintendo",
+   "developer": "Brownie Brown",
+   "desc": "A full remake of the first Mana game, originally sold in America as Final Fantasy Adventure.",
+   "pick": {
+    "reason": "remake",
+    "note": "A full remake of the first Mana game, originally sold in America as Final Fantasy Adventure.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Sword of Mana (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-12-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-03-18",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-08-29",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "harvest-moon-friends-of-mineral-town-gba",
+   "title": "Harvest Moon: Friends of Mineral Town",
+   "platform": "gba",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Simulation",
+   "publisher": "Natsume",
+   "developer": "Marvelous Interactive",
+   "desc": "The farming game many fans still rate as the best in the series.",
+   "pick": {
+    "reason": "fan favourite",
+    "note": "The farming game many fans still rate as the best in the series.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Harvest Moon - Friends of Mineral Town (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-11-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2004-03-26",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2003-04-18",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "warioware-twisted-gba",
+   "title": "WarioWare: Twisted!",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Nintendo",
+   "developer": "Nintendo / Intelligent Systems",
+   "desc": "Microgames played by turning the whole console, thanks to a motion sensor in the cartridge.",
+   "pick": {
+    "reason": "one of a kind",
+    "note": "Microgames played by turning the whole console, thanks to a motion sensor in the cartridge.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/WarioWare - Twisted! (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-05-23",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No UK/European release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-10-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "tactics-ogre-the-knight-of-lodis-gba",
+   "title": "Tactics Ogre: The Knight of Lodis",
+   "platform": "gba",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Strategy RPG",
+   "publisher": "Atlus",
+   "developer": "Quest",
+   "desc": "A side story to the Super Famicom strategy classic, from the studio whose staff went on to Final Fantasy Tactics.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A side story to the Super Famicom strategy classic, from the studio whose staff went on to Final Fantasy Tactics.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Tactics Ogre - The Knight of Lodis (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-05-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No UK/European release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2001-06-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "gunstar-super-heroes-gba",
+   "title": "Gunstar Super Heroes",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Treasure",
+   "desc": "Treasure's follow-up to its Genesis classic, pushing the handheld further than almost anything else.",
+   "pick": {
+    "reason": "late-era showpiece",
+    "note": "Treasure's follow-up to its Genesis classic, pushing the handheld further than almost anything else.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Gunstar Super Heroes (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-10-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-11-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-10-06",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Gunstar_Super_Heroes",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived sega.jp product page",
+     "note": "Sega Retro lists the JP RRP as ¥4,800. Price is before consumption tax. Taken from their cited source, not checked against the original by us."
+    }
+   ]
+  },
+  {
+   "id": "mario-tennis-power-tour-gba",
+   "title": "Mario Tennis: Power Tour",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Sports",
+   "publisher": "Nintendo",
+   "developer": "Camelot",
+   "desc": "Tennis with a role-playing story mode, from the makers of Golden Sun.",
+   "pick": {
+    "reason": "series favourite",
+    "note": "Tennis with a role-playing story mode, from the makers of Golden Sun.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Mario Tennis - Power Tour (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-12-05",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-11-18",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-09-13",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "drill-dozer-gba",
+   "title": "Drill Dozer",
+   "platform": "gba",
+   "year": 2006,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Nintendo",
+   "developer": "Game Freak",
+   "desc": "A platformer from the Pokémon studio with a rumble motor built into the cartridge.",
+   "pick": {
+    "reason": "late cult classic",
+    "note": "A platformer from the Pokémon studio with a rumble motor built into the cartridge.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Drill Dozer (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2006-02-06",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No UK/European release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-09-22",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "ninja-five-o-gba",
+   "title": "Ninja Five-O",
+   "platform": "gba",
+   "year": 2003,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Konami",
+   "developer": "Hudson Soft",
+   "desc": "A ninja with a grappling hook. It sold very few copies and is now one of the dearest games on the system.",
+   "pick": {
+    "reason": "rare cult classic",
+    "note": "A ninja with a grappling hook. It sold very few copies and is now one of the dearest games on the system.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Ninja Five-O (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2003-04-17",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-04-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "chuchu-rocket-gba",
+   "title": "ChuChu Rocket!",
+   "platform": "gba",
+   "year": 2001,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "Sega",
+   "developer": "Sonic Team",
+   "desc": "Sega's frantic mice-and-rockets puzzle game, and one of its first releases on a Nintendo console.",
+   "pick": {
+    "reason": "launch title",
+    "note": "Sega's frantic mice-and-rockets puzzle game, and one of its first releases on a Nintendo console.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/ChuChu Rocket! (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2001-06-11",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2001-12-07",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2001-03-21",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/ChuChu_Rocket!",
+     "sourceType": "archived official page (via Sega Retro)",
+     "source": "Sega Retro release table, citing: archived sega.jp product page",
+     "note": "Sega Retro lists the JP RRP as ¥4,800. Price is before consumption tax. Taken from their cited source, not checked against the original by us."
+    }
+   ]
+  },
+  {
+   "id": "mario-party-advance-gba",
+   "title": "Mario Party Advance",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Party",
+   "publisher": "Nintendo",
+   "developer": "Hudson Soft",
+   "desc": "The party series reworked as a mostly single-player adventure.",
+   "pick": {
+    "reason": "series entry",
+    "note": "The party series reworked as a mostly single-player adventure.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Mario Party Advance (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-03-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2005-06-10",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2005-01-13",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "super-monkey-ball-jr-gba",
+   "title": "Super Monkey Ball Jr.",
+   "platform": "gba",
+   "year": 2002,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "THQ",
+   "developer": "Realism Studios",
+   "desc": "The 3D monkey-rolling game squeezed onto a handheld that was never built for 3D.",
+   "pick": {
+    "reason": "technical showpiece",
+    "note": "The 3D monkey-rolling game squeezed onto a handheld that was never built for 3D.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Super Monkey Ball Jr. (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2002-11-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Super_Monkey_Ball_Jr.",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro issue 172, p.70",
+     "note": "Sega Retro lists the US RRP as $29.99. Taken from their cited source, not checked against the original by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2003-04-04",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    }
+   ]
+  },
+  {
+   "id": "breath-of-fire-gba",
+   "title": "Breath of Fire",
+   "platform": "gba",
+   "year": 2001,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Capcom",
+   "developer": "Capcom",
+   "desc": "Capcom's first role-playing game, brought over from the Super Nintendo.",
+   "pick": {
+    "reason": "classic reissue",
+    "note": "Capcom's first role-playing game, brought over from the Super Nintendo.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Breath of Fire (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2001-12-01",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "2001-12-14",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2001-07-06",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "riviera-the-promised-land-gba",
+   "title": "Riviera: The Promised Land",
+   "platform": "gba",
+   "year": 2005,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Role-playing",
+   "publisher": "Atlus",
+   "developer": "Sting",
+   "desc": "Part role-playing game, part visual novel, with exploration handled through menus.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Part role-playing game, part visual novel, with exploration handled through menus.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/gba-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gba/Riviera - The Promised Land (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "2005-06-28",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price was not located in this research pass."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No UK/European release is listed on Wikipedia for this version (checked 28 Dec 2026)."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "2004-11-25",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period JP price was not located in this research pass."
+    }
+   ]
+  },
+  {
+   "id": "quackshot-starring-donald-duck-mega-drive",
+   "title": "QuackShot Starring Donald Duck",
+   "platform": "genesis",
+   "year": 1991,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Donald Duck as a plunger-firing treasure hunter. One of Sega's best-loved Disney games.",
+   "pick": {
+    "reason": "Disney classic",
+    "note": "Donald Duck as a plunger-firing treasure hunter. One of Sega's best-loved Disney games.",
+    "researched": "2026-12-28",
+    "file": "data/sources/hand-picked/genesis-2026-12-28b.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/QuackShot Starring Donald Duck (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-12-19",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-12",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/QuackShot_Starring_Donald_Duck",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games issue 122, p.50; Sega Power issue 28, p.29",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-12-20",
+     "dateSource": "hand-picked research 2026-12-28",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sega Retro lists ¥4,800 for JP but gives no citation, so not used."
     }
    ]
   }

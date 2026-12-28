@@ -35,7 +35,7 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   await search(page, 'FF7'); ok((await titles(page))[0] === 'Final Fantasy VII', 'FF7 search');
   await search(page, 'Final Fantasy 7'); ok((await titles(page))[0] === 'Final Fantasy VII', 'Final Fantasy 7 search');
   await search(page, 'Pokemon'); ok((await titles(page)).length >= 6, 'Pokemon search');
-  await search(page, 'genesis'); ok((await titles(page)).length === 87, 'Genesis search');
+  await search(page, 'genesis'); ok((await titles(page)).length === 88, 'Genesis search');
   await search(page, 'Tetris'); const tb = await page.locator('#gamesGrid .console-badge').allInnerTexts();
   ok(tb[0].startsWith('NES') && tb[1].startsWith('Game Boy') || tb[1].startsWith('NES') && tb[0].startsWith('Game Boy'), 'Tetris NES and Game Boy distinct');
   await search(page, 'zzqx'); ok(await page.locator('.no-results .reset-btn').count() === 1, 'no-results reset button');

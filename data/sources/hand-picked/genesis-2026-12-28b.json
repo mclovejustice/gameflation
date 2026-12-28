@@ -1,0 +1,52 @@
+[
+ {
+  "title": "QuackShot Starring Donald Duck",
+  "platform": "genesis",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "Disney classic",
+  "whyNote": "Donald Duck as a plunger-firing treasure hunter. One of Sega's best-loved Disney games.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-12-19",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Sega Retro release table checked 2026-12-28: no US price listed."
+   },
+   {
+    "region": "UK",
+    "date": "1991-12",
+    "currency": "GBP",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "magazine scan (via Sega Retro)",
+    "source": "Sega Retro release table, citing: Computer & Video Games issue 122, p.50; Sega Power issue 28, p.29",
+    "url": "https://segaretro.org/QuackShot_Starring_Donald_Duck",
+    "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+   },
+   {
+    "region": "JP",
+    "date": "1991-12-20",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Sega Retro lists ¥4,800 for JP but gives no citation, so not used."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]
