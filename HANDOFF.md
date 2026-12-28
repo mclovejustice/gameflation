@@ -110,3 +110,14 @@ Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for 
 - Box art: 97 of 100 from libretro-thumbnails (PS2 set, some via its symlinks). The three World Soccer Winning Eleven International games have no US cover there and show a title card.
 - Homepage "By console" now has a PS2 tab; the console price-ratio chart knows PS2.
 - Counts: 585 games, 100 PS2.
+
+## GameCube (28 Dec 2026, branch `content/gamecube`)
+
+- New platform `gc` (console `c-28`, slug `gamecube`, art in `art/gc/`): 75 games. Homepage "By console" has a GameCube tab; the console price-ratio chart knows GameCube.
+- **36 best-sellers**: every game on Wikipedia's list of best-selling GameCube games (1 million copies or more, accessed 28 Dec 2026), in sales order. Raw file `data/sources/best-sellers/gc-2026-12-28.json`, imported as best-sellers.
+- **39 hand-picked** (`data/sources/hand-picked/gc-2026-12-28.json`): well-known and well-reviewed games that sold under a million or have no published figure (F-Zero GX, Eternal Darkness, Viewtiful Joe, Tales of Symphonia, Fire Emblem: Path of Radiance...). No sales figure is claimed for these. Each has a one-line note in our own words.
+- Dates: North America, Europe (used for the UK) and Japan from Wikipedia's "List of GameCube games"; Japanese dates for Nintendo's own games from nintendo.co.jp.
+- Prices: **Japan 40 documented** — Nintendo's official suggested retail prices from nintendo.co.jp (`/ngc/before/n2005_b.html` and `/ngc/index.html`), all before consumption tax; bundles (bongos, GBA cable, memory card, microphone) are noted. Third-party Japanese prices are unknown. **US 8 documented** from publisher press releases archived at Nintendo World Report (Mario Kart: Double Dash!!, Mario Party 5, 1080° Avalanche, The Wind Waker, Metroid Prime 2, Ikaruga, Beyond Good & Evil, The Simpsons: Hit & Run). **UK 0.** Everything else is `unknown`; nothing was estimated. A follow-up price pass (same method as the PS2 rounds, `data/sources/price-research/`) is still to do.
+- Box art: all 75 from libretro-thumbnails (GameCube set, USA covers), resized to 480px, 7 MB in total.
+- `tests/run.js`: the "never shows free" check now ignores the developer name "Free Radical Design" (TimeSplitters 2).
+- Counts: 660 games, 75 GameCube. 804 data checks and 66 browser checks pass. Not pushed or deployed yet.

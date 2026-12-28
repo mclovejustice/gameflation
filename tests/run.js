@@ -120,7 +120,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       console.log(`    ${f}: ${hp.length} games, ${rs.length} releases, ${rs.filter((r) => r.amount != null).length} priced, ${c('unknown')} unknown, ${c('not-released')} not released`);
       rs.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
     });
-    t(`hand-picked ${f}: pages never show a missing price as 0 or free`, () => hp.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h.replace(/given away free/gi, '')), g.id); assert(h.includes('Hand-picked for Gameflation'), g.id); }));
+    t(`hand-picked ${f}: pages never show a missing price as 0 or free`, () => hp.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h.replace(/given away free|Free Radical Design/gi, '')), g.id); assert(h.includes('Hand-picked for Gameflation'), g.id); }));
   }
   // Best-seller research files (new platforms): same field-for-field rule, plus rank order and no hand-picked label
   const bsDir = path.join(__dirname, '..', 'data/sources/best-sellers');

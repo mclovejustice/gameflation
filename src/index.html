@@ -1075,6 +1075,7 @@ a.tab{display:block;text-decoration:none}
     <button class="sub-tab" onclick="switchConsole('gb',this)">🎯 GAME BOY</button>
     <button class="sub-tab" onclick="switchConsole('ps1',this)">🔵 PLAYSTATION</button>
     <button class="sub-tab" onclick="switchConsole('ps2',this)">⚫ PS2</button>
+    <button class="sub-tab" onclick="switchConsole('gc',this)">🟣 GAMECUBE</button>
     <span class="sub-tab-coming">MORE SOON...</span>
   </div>
 
@@ -1298,8 +1299,39 @@ a.tab{display:block;text-decoration:none}
     </div>
   </div>
 
-</div>
+  <!-- GameCube sub-panel -->
+  <div id="consolePanel-gc" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="gcSearch" placeholder="SEARCH GAMECUBE..." oninput="filterGC()">
+      <select class="pixel-select" id="gcGenre" onchange="filterGC()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="gcCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('gc','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('gc','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('gc','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('gc','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('gc','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gc/</span>
+    </div>
+    <div class="main">
+      <div id="gcGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">GAMECUBE IN DB: <span>75</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~650</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
 
+</div>
 
 <!-- FUN CHARTS TAB -->
 <div id="chartsTab" class="tab-content">
@@ -1633,6 +1665,7 @@ function switchConsole(console_id,btn){
     else if(console_id==='gb'){initGBFilters();renderGB();}
     else if(console_id==='ps1'){initPS1Filters();renderPS1();}
     else if(console_id==='ps2'){initPS2Filters();renderPS2();}
+    else if(console_id==='gc'){initGCFilters();renderGC();}
   }
   // Push URL state
   if(!_restoringUrl){
@@ -1969,6 +2002,29 @@ function filterPS2(){
   renderPS2();
 }
 
+// ══════════════════════════════════════════
+// GAMECUBE
+// ══════════════════════════════════════════
+let gcFiltered=[...GC_GAMES];
+
+function initGCFilters(){
+  const genres=[...new Set(GC_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('gcGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterGC(){
+  const s=document.getElementById('gcSearch').value.toLowerCase().trim();
+  const g=document.getElementById('gcGenre').value;
+  gcFiltered=GC_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderGC();
+}
+
 
 
 
@@ -2264,7 +2320,7 @@ function gfShowTabContent(smooth){
 
 
 // ── SORT ─────────────────────────────────────────────────────────
-const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year'};
+const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year',gc:'year'};
 
 function sortGames(console_id, method, btn){
   sortState[console_id]=method;
@@ -2280,6 +2336,7 @@ function sortGames(console_id, method, btn){
   else if(console_id==='gb'){gbFiltered.sort(sortFn);renderGB();}
   else if(console_id==='ps1'){ps1Filtered.sort(sortFn);renderPS1();}
   else if(console_id==='ps2'){ps2Filtered.sort(sortFn);renderPS2();}
+  else if(console_id==='gc'){gcFiltered.sort(sortFn);renderGC();}
 }
 
 
