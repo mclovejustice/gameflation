@@ -308,7 +308,7 @@ function gamePage(g) {
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
   <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
   </div></details>
-  ${evidence ? `<h2>Evidence notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
+  ${evidence ? `<h2>Source notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
   ${g.desc || g.story ? `<h2>About the game</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}` : ''}
   ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}
@@ -536,6 +536,18 @@ function hwHeadline(h) {
 const HANDHELDS = HW.filter((h) => h.type === 'handheld').sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 const HYBRIDS = HW.filter((h) => h.hybrid).sort((a, b) => a.year - b.year);
 const addToChildhood = (ids, label) => `<a class="share-btn" href="/what-did-your-childhood-cost/?add=${ids.map(encodeURIComponent).join(',')}">＋ ${label || 'ADD TO MY CHILDHOOD LIST'}</a>`;
+// Year index tiles: the year set large on its decade's colour, that year's two biggest games, and any console launched then.
+const DECADE_TONE = { 198: ['#A31D0E', '#FFD9D2'], 199: ['#0B3F8F', '#7CC4FF'], 200: ['#0E5A1E', '#9BE56B'], 201: ['#5A2A82', '#E0B6FF'] };
+function yearTiles() {
+  const salesNum = (g) => { const m = /([\d.]+)\s*([MK])?/i.exec(g.sales || ''); return m ? parseFloat(m[1]) * (/k/i.test(m[2] || '') ? 0.001 : 1) : 0; };
+  return `<ul class="yt-grid">${YEARS.map((y, i) => {
+    const games = GAMES.filter((g) => g.year === y), t = DECADE_TONE[Math.floor(y / 10)] || ['#3A2A6B', '#FF8A3D'];
+    const top = games.filter((g) => g.art).sort((a, b) => (b.rating || 0) - (a.rating || 0) || salesNum(b) - salesNum(a) || a.title.localeCompare(b.title)).filter((g, k, l) => l.findIndex((x) => x.title === g.title) === k).slice(0, 2);
+    const hw = HW.filter((h) => h.year === y && h.imgCut).sort((a, b) => (a.type === 'handheld') - (b.type === 'handheld'))[0];
+    const n = HW.filter((h) => h.year === y).length;
+    return `<li><a class="yt" href="/years/${y}/" style="--g:${t[0]};--a:${t[1]};--r:${[-3, 2, -1.5, 3][i % 4]}deg"><span class="yt-art" aria-hidden="true">${top.map((g, k) => `<img class="yt-c${k + 1}" src="${esc(encodeURI(g.art))}" alt="" loading="lazy" decoding="async">`).join('')}${hw ? `<img class="yt-hw" src="${esc(hw.img)}" alt="" width="${hw.imgW}" height="${hw.imgH}" loading="lazy" decoding="async">` : ''}</span><b>${y}</b><span class="yt-meta">${games.length} game${games.length === 1 ? '' : 's'}${n ? ` · ${n} console${n === 1 ? '' : 's'}` : ''}</span>${top[0] ? `<span class="yt-top">${esc(top[0].title)}${top[1] ? ', ' + esc(top[1].title) : ''}</span>` : ''}</a></li>`;
+  }).join('')}</ul>`;
+}
 const yearLinks = () => `<ul class="gf-years">${YEARS.map((y) => `<li><a href="/years/${y}/">${y}<small>${GAMES.filter((g) => g.year === y).length}</small></a></li>`).join('')}</ul>`;
 function yearPage(y) {
   const list = GAMES.filter((g) => g.year === y).sort((a, b) => a.title.localeCompare(b.title));
@@ -559,7 +571,7 @@ ${gameCards(list)}
 function yearsIndex() {
   const trail = [['Home', '/'], ['Years', '/years/']];
   return shell({ title: `Video game prices by year, ${YEARS[0]}–${YEARS[YEARS.length - 1]} | Gameflation`, description: `Pick a year from ${YEARS[0]} to ${YEARS[YEARS.length - 1]} and see what that year's games and consoles cost at launch, and in today's money.`, canonical: '/years/',
-    body: `${crumbs(trail)}<h1>Game prices by year</h1><p class="gf-answer">Pick the year you remember. Each page lists that year's games and consoles with launch prices and today's money.</p>${yearLinks()}<p class="gf-note">The small number is how many catalogue games came out that year.</p>`,
+    body: `${crumbs(trail)}<h1>Game prices by year</h1><p class="gf-answer">Pick the year you remember. Each page lists that year's games and consoles with launch prices and today's money.</p>${yearTiles()}`,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
 }
 const TOOL_CARDS = `<ul class="gf-cards"><li><a href="/what-did-your-childhood-cost/"><b>What did your childhood cost?</b><span>Add the consoles and games you had. Get the total in today's money and a receipt to share.</span></a></li><li><a href="/compare/"><b>Compare two</b><span>Any two games or consoles side by side, same country, same target month.</span></a></li><li><a href="/video-game-inflation-calculator/"><b>Inflation calculator</b><span>Type a price and a year. See today's money and hours of work.</span></a></li><li><a href="/years/"><b>Browse by year</b><span>Every game and console in the catalogue, year by year.</span></a></li><li><a href="/handhelds/"><b>Handhelds</b><span>What would your first handheld cost today? Game Boy to Steam Deck.</span></a></li></ul>`;
