@@ -1,0 +1,2002 @@
+[
+ {
+  "title": "Virtua Fighter",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "バーチャファイター",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Fighting",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "The 3D fighter that launched with the Saturn in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-05-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1995-07-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1994-11-22",
+    "currency": "JPY",
+    "amount": 8800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as バーチャファイター at ¥8,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Virtua Fighter 2",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "バーチャファイター２",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Fighting",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "The Saturn's best-selling game in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-11-30",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-01-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1995-12-01",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as バーチャファイター２ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Daytona USA",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "デイトナＵＳＡ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Racing",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Sega's arcade racer, converted for the Saturn's Western launch.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-05-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1995-07-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1995-04-01",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as デイトナＵＳＡ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sega Rally Championship",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "セガラリー・チャンピオンシップ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM3",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "A home version of Sega's arcade rally game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-11-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-01-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1995-12-29",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as セガラリー・チャンピオンシップ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Nights into Dreams",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "NiGHTS into dreams...（ナイツ・イントゥ・ドリームス）",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Action",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Sonic Team's flying game, sold with the Saturn's analogue 3D Control Pad.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-08-20",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-09-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-07-05",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as NiGHTS into dreams...（ナイツ・イントゥ・ドリームス） at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Panzer Dragoon",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "パンツァードラグーン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Team Andromeda",
+  "genre": "Rail shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "A dragon-riding rail shooter and an early Saturn showpiece.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-05-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1995-08-30",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1995-03-10",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as パンツァードラグーン at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Panzer Dragoon II Zwei",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "パンツァードラグーン ツヴァイ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Team Andromeda",
+  "genre": "Rail shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "The prequel to Panzer Dragoon.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-04-17",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-05-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-03-22",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as パンツァードラグーン ツヴァイ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Panzer Dragoon Saga",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ＡＺＥＬ -パンツァードラグーンＲＰＧ-",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Team Andromeda",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "A four-disc role-playing game released in the West in very small numbers; one of the most valuable Saturn games today.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1998-05-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1998-04-17",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1998-01-29",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ＡＺＥＬ -パンツァードラグーンＲＰＧ- at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Virtua Cop",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "バーチャコップ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Light gun shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade light-gun shooter.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-11-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1995-12-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1995-11-24",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as バーチャコップ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Virtua Cop 2",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "バーチャコップ２",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Light gun shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "The sequel to Sega's arcade light-gun shooter.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-11-22",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-11-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-11-22",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as バーチャコップ２ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Guardian Heroes",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ガーディアンヒーローズ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Treasure",
+  "genre": "Beat 'em up",
+  "whyPicked": "collector favourite",
+  "whyNote": "Treasure's side-scrolling brawler with branching story paths.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-04-24",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-06-20",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-01-26",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ガーディアンヒーローズ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Radiant Silvergun",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Treasure / Entertainment Software Publishing",
+  "developer": "Treasure",
+  "genre": "Shoot 'em up",
+  "whyPicked": "collector favourite",
+  "whyNote": "Treasure's shooter, released only in Japan and long one of the most sought-after Saturn imports.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1998-07-23",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Burning Rangers",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "バーニングレンジャー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Action",
+  "whyPicked": "collector favourite",
+  "whyNote": "A late Sonic Team game about futuristic firefighters.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1998-05-28",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1998-06-19",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1998-02-26",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as バーニングレンジャー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Shining Force III",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "シャイニング・フォースⅢ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic! Software Planning / Camelot Software Planning",
+  "genre": "Tactical role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "Only the first of its three scenarios was released outside Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1998-07-31",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1998-06-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-12-11",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as シャイニング・フォースⅢ at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Dragon Force",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ドラゴンフォース",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "J-Force / Sega",
+  "genre": "Strategy",
+  "whyPicked": "collector favourite",
+  "whyNote": "A real-time strategy RPG with battles of up to 100 soldiers a side.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-12-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-08-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-03-29",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ドラゴンフォース at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Saturn Bomberman",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Hudson Soft",
+  "developer": "Hudson Soft",
+  "genre": "Action",
+  "whyPicked": "collector favourite",
+  "whyNote": "A Bomberman that supports up to ten players.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-09-04",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-05-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-07-19",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic R",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ソニックＲ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Traveller's Tales / Sonic Team",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "A Sonic racing game developed with Traveller's Tales.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-11-21",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-12-04",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ソニックＲ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic Jam",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ソニック ジャム",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Compilation",
+  "whyPicked": "cult classic",
+  "whyNote": "A collection of the four main Mega Drive Sonic games.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-08-20",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-08-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-06-20",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ソニック ジャム at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Clockwork Knight",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "クロックワークナイト",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A toy-soldier platformer from the Saturn's first months.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-05-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1995-07-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1994-12-09",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as クロックワークナイト at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Bug!",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "バグ！ ジャンプして、ふんづけちゃって、ぺっちゃんこ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Realtime Associates",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An early 3D platformer made for the Saturn's Western launch period.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1995-09",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1995-12-08",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as バグ！ ジャンプして、ふんづけちゃって、ぺっちゃんこ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Fighters Megamix",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ファイターズメガミックス",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "A crossover fighter mixing Virtua Fighter and Fighting Vipers characters.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-05-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-06-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-12-21",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ファイターズメガミックス at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Fighting Vipers",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ファイティングバイパーズ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "A Sega AM2 fighter with breakable armour and walled arenas.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-10-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-10-31",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-08-30",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ファイティングバイパーズ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Last Bronx",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ラストブロンクス",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM3",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "A weapons-based Sega fighter set in Tokyo.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-10-20",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-10-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-08-01",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ラストブロンクス at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Dead or Alive",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Tecmo",
+  "developer": "Team Ninja",
+  "genre": "Fighting",
+  "whyPicked": "collector favourite",
+  "whyNote": "The first Dead or Alive on a home console; the Saturn version was released in Japan only.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1997-10-09",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "X-Men vs. Street Fighter",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Fighting",
+  "whyPicked": "collector favourite",
+  "whyNote": "A Japan-only Saturn port that needed the 4MB RAM cartridge.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1997-11-27",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Street Fighter Alpha 2",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "Capcom's fighter on Saturn.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-11-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-11-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-09-14",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Tomb Raider",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Eidos Interactive",
+  "developer": "Core Design",
+  "genre": "Action-adventure",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "The first Tomb Raider, which reached the Saturn before the PlayStation in Europe.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-11-14",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-10-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-01-24",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Resident Evil",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Nextech",
+  "genre": "Survival horror",
+  "whyPicked": "cult classic",
+  "whyNote": "The Saturn version of Capcom's survival horror game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-10-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-09-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-07-25",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Grandia",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Entertainment Software Publishing",
+  "developer": "Game Arts",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "Game Arts' role-playing game, which stayed in Japan on Saturn.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1997-12-18",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Albert Odyssey: Legend of Eldean",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sunsoft",
+  "developer": "Sunsoft",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "A role-playing game brought to North America by Working Designs.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-07-23",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1996-08-09",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Magic Knight Rayearth",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "魔法騎士レイアース",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "The last Saturn game released in North America.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1998-12-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1995-08-25",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as 魔法騎士レイアース at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Shining the Holy Ark",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic! Software Planning / Camelot Software Planning",
+  "genre": "Role-playing",
+  "whyPicked": "cult classic",
+  "whyNote": "A first-person dungeon RPG in Sega's Shining series.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-07-14",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-06-19",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-12-20",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Astal",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "輝水晶伝説アスタル",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A hand-drawn 2D platformer from the Saturn's first year.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-09-27",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1995-04-28",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as 輝水晶伝説アスタル at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The Legend of Oasis",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "トア ～精霊王紀伝～",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Ancient",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "The follow-up to the Mega Drive's Beyond Oasis.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-07-31",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-09-19",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-04-26",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as トア ～精霊王紀伝～ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Manx TT Super Bike",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "マンクスＴＴ スーパーバイク",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Tantalus Interactive",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade motorbike racer.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1997-07-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-03-20",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1997-03-14",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as マンクスＴＴ スーパーバイク at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The House of the Dead",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "ザ・ハウス・オブ・ザ・デッド",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Tantalus Interactive",
+  "genre": "Light gun shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade zombie shooter on Saturn.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1998-05-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1998-04-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1998-03-26",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as ザ・ハウス・オブ・ザ・デッド at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Virtual On: Cyber Troopers",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "電脳戦機バーチャロン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM3 / CRI",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A one-on-one giant robot fighter that had its own twin-stick controller.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-11-08",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1997-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-11-29",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as 電脳戦機バーチャロン at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sakura Wars",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "サクラ大戦",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Red Company / Sega CS2 R&D",
+  "genre": "Tactical role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "A Japan-only mix of strategy battles and dating sim that became a major Sega series.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1996-09-27",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as サクラ大戦 at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Christmas Nights",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": "クリスマスナイツ 冬季限定版",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Action",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A seasonal Nights sampler disc that was given away with magazines and Saturn bundles.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-12-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1996-11-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1996-11-22",
+    "currency": "JPY",
+    "amount": 1500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segasaturn/software.html",
+    "note": "Listed by Sega as クリスマスナイツ 冬季限定版 at ¥1,500. Sold in Japan as a limited winter edition."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Policenauts",
+  "platform": "saturn",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Konami",
+  "developer": "Konami",
+  "genre": "Adventure",
+  "whyPicked": "collector favourite",
+  "whyNote": "Hideo Kojima's adventure game, never officially released in English.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1996-09-13",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]

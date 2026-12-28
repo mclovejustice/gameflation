@@ -17,6 +17,7 @@ const GF_LEGACY_BY_ID = {}; GF_GAMES.forEach(g => { GF_LEGACY_BY_ID[g.id] = g; }
 const gfList = key => GF_GAMES.filter(g => g.platform === key);
 const NES_GAMES = gfList('nes'), SNES_GAMES = gfList('snes'), GENESIS_GAMES = gfList('genesis');
 const N64_GAMES = gfList('n64'), GB_GAMES = gfList('gb'), PS1_GAMES = gfList('ps1'), PS2_GAMES = gfList('ps2'), GC_GAMES = gfList('gc');
+const GBA_GAMES = gfList('gba'), XBOX_GAMES = gfList('xbox'), DC_GAMES = gfList('dc'), SATURN_GAMES = gfList('saturn'), SMS_GAMES = gfList('sms');
 const GAMES = GF_DATA.featured.map(id => GF_LEGACY_BY_ID[id]).filter(Boolean);
 const CONSOLES = GF_DATA.hardware;
 const FRANCHISES = GF_DATA.franchises.map(f => Object.assign({}, f, { games: f.games.map(e => ({ t: e.title, y: e.year, usd: e.usd, ref: e.ref })) }));
@@ -117,6 +118,11 @@ function renderGB() { gfRenderLibrary('gb', gbFiltered); }
 function renderPS1() { gfRenderLibrary('ps1', ps1Filtered); }
 function renderPS2() { gfRenderLibrary('ps2', ps2Filtered); }
 function renderGC() { gfRenderLibrary('gc', gcFiltered); }
+function renderGBA() { gfRenderLibrary('gba', gbaFiltered); }
+function renderXBOX() { gfRenderLibrary('xbox', xboxFiltered); }
+function renderDC() { gfRenderLibrary('dc', dcFiltered); }
+function renderSATURN() { gfRenderLibrary('saturn', saturnFiltered); }
+function renderSMS() { gfRenderLibrary('sms', smsFiltered); }
 function openNESModal(g) { openCatalogueModal(g); }
 function openSNESModal(g) { openCatalogueModal(g); }
 function openGenesisModal(g) { openCatalogueModal(g); }
@@ -443,7 +449,7 @@ function initFunCharts() {
   });
 
   // Chart 7: games per console price (only platforms in the catalogue, using its average)
-  const hwMatch = { nes: /^(NES|Nintendo Entertainment System)/, snes: /^(SNES|Super Nintendo)/, genesis: /(Genesis|Mega Drive)/, n64: /(N64|Nintendo 64)/, gb: /^Game Boy$/, ps1: /^PlayStation$/, ps2: /^PlayStation 2$/, gc: /^GameCube$/ };
+  const hwMatch = { nes: /^(NES|Nintendo Entertainment System)/, snes: /^(SNES|Super Nintendo)/, genesis: /(Genesis|Mega Drive)/, n64: /(N64|Nintendo 64)/, gb: /^Game Boy$/, ps1: /^PlayStation$/, ps2: /^PlayStation 2$/, gc: /^GameCube$/, gba: /^Game Boy Advance$/, xbox: /^Xbox$/, dc: /Dreamcast/, saturn: /Saturn/, sms: /Master System/ };
   const ratioData = GF_PLATFORMS.map(p => { const hw = CONSOLES.find(c => hwMatch[p.key].test(c.name)); const avg = gfAvg(rows.filter(r => r.g.platform === p.key).map(r => r.usd)); return hw && hw.origUSD && avg ? { name: p.name, ratio: +(hw.origUSD / avg).toFixed(1), hw: hw.origUSD, avg: avg } : null; }).filter(Boolean).sort((a, b) => b.ratio - a.ratio);
   new Chart(document.getElementById('chart-ratio'), {
     type: 'bar', data: { labels: ratioData.map(d => d.name), datasets: [{ data: ratioData.map(d => d.ratio), backgroundColor: ratioData.map(d => d.ratio > 6 ? '#E24B4A' : d.ratio > 4 ? '#EF9F27' : '#1D9E75'), borderRadius: 3 }] },

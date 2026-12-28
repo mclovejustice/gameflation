@@ -1,0 +1,552 @@
+[
+ {
+  "title": "Advance Wars",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ゲームボーイウォーズアドバンス1+2",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Intelligent Systems",
+  "genre": "Turn-based strategy",
+  "whyPicked": "cult classic",
+  "whyNote": "The first of Nintendo's Wars strategy games to be released outside Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-09-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-01-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-11-25",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax. In Japan the game was only released as part of this two-game compilation, Game Boy Wars Advance 1+2."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Advance Wars 2: Black Hole Rising",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ゲームボーイウォーズアドバンス1+2",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Intelligent Systems",
+  "genre": "Turn-based strategy",
+  "whyPicked": "cult classic",
+  "whyNote": "The follow-up to Advance Wars, with new commanding officers and a longer campaign.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-06-24",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-03-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-11-25",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax. In Japan the game was only released as part of this two-game compilation, Game Boy Wars Advance 1+2."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Fire Emblem",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ファイアーエムブレム 烈火の剣",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Intelligent Systems",
+  "genre": "Tactical role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "The first Fire Emblem released in the West, announced by Nintendo of America at a $34.99 MSRP for November 2003.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-06",
+    "currency": "USD",
+    "amount": 34.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 30 Oct 2003 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9087/nintendo-and-santa-issue-holiday-gift-guide",
+    "note": "The release says Fire Emblem makes its US debut on Nov. 3 at an MSRP of $34.99."
+   },
+   {
+    "region": "UK",
+    "date": "2004-07-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-04-25",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Castlevania: Aria of Sorrow",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Konami",
+  "developer": "KCEK",
+  "genre": "Action-adventure",
+  "whyPicked": "collector favourite",
+  "whyNote": "The third Castlevania on the handheld and widely rated the best of the three.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-05-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-05-09",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-05-08",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Castlevania: Circle of the Moon",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Konami",
+  "developer": "KCEK",
+  "genre": "Action-adventure",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A Castlevania that was available at the Game Boy Advance's launch.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-06-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-06-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-03-21",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Metroid: Zero Mission",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "メトロイド　ゼロミッション",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "A remake of the original NES Metroid, with an extra chapter added after the original ending.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-02-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-04-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-05-27",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Astro Boy: Omega Factor",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Hitmaker",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A side-scrolling action game based on Osamu Tezuka's Astro Boy, developed by Treasure and Hitmaker.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2003",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Final Fantasy VI Advance",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Square Enix (Japan), Nintendo (overseas)",
+  "developer": "TOSE",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "A late Game Boy Advance port of the Super Nintendo role-playing game, with extra content.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2007-02-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2007-07-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2006-11-30",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Tony Hawk's Pro Skater 2",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Activision",
+  "developer": "Vicarious Visions",
+  "genre": "Skateboarding",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A launch-window game that squeezed the console skateboarding hit onto a handheld using an isometric view.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-06-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-06-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Mario Golf: Advance Tour",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "マリオゴルフ ＧＢＡツアー",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Camelot Software Planning",
+  "genre": "Sports (golf)",
+  "whyPicked": "cult classic",
+  "whyNote": "A golf game with a role-playing story mode, by Camelot.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-06-22",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-09-17",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-04-22",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Mother 3",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ＭＯＴＨＥＲ３",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Brownie Brown / HAL Laboratory / Nintendo",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "The third game in the Mother (EarthBound) series, never officially released outside Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2006-04-20",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/index.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]

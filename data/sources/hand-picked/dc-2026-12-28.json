@@ -1,0 +1,2152 @@
+[
+ {
+  "title": "Sonic Adventure",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ソニックアドベンチャー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Sonic's first full 3D adventure and the Dreamcast's best-known game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1998-12-23",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ソニックアドベンチャー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic Adventure 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ソニックアドベンチャー２",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team USA",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The last Sonic game made for a Sega console.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-06-19",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-06-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-06-23",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ソニックアドベンチャー２ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Shenmue",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "シェンムー 一章 横須賀",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Action-adventure",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Yu Suzuki's detective story set in 1980s Yokosuka, one of the most expensive games of its time to make.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-11-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-12-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-12-29",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as シェンムー 一章 横須賀 at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Shenmue II",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "シェンムー Ⅱ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Action-adventure",
+  "whyPicked": "collector favourite",
+  "whyNote": "The sequel was released on Dreamcast in Japan and Europe but not in North America.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "2001-11-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-09-06",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as シェンムー Ⅱ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Crazy Taxi",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "クレイジータクシー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Hitmaker",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade taxi game: grab a fare and get them there as fast as you can.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-02-02",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-02-25",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-01-27",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as クレイジータクシー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Crazy Taxi 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "クレイジータクシー２",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Hitmaker",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "The sequel moves to a New York-style city and lets the taxi jump.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-05-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-07-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-05-31",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as クレイジータクシー２ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Jet Set Radio",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ジェット セット ラジオ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Smilebit",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A cel-shaded game about skating and spraying graffiti, sold as Jet Grind Radio in North America.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-10-31",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-11-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-06-29",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ジェット セット ラジオ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Soulcalibur",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ソウルキャリバー",
+   "EU": null
+  },
+  "publisher": "Namco",
+  "developer": "Namco",
+  "genre": "Fighting",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A weapons-based fighter and North American launch game, often cited as better than its arcade original.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-11-26",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-08-05",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as ソウルキャリバー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Power Stone",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "パワーストーン",
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "Capcom's 3D arena brawler where fighters grab furniture and weapons.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-02-25",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as パワーストーン at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Power Stone 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "パワーストーン２",
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Fighting",
+  "whyPicked": "collector favourite",
+  "whyNote": "The sequel adds four-player battles on moving stages.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-08-23",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-08-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-04-27",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as パワーストーン２ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Marvel vs. Capcom 2: New Age of Heroes",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Fighting",
+  "whyPicked": "collector favourite",
+  "whyNote": "A three-on-three tag fighter with a roster of 56 characters.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-06-27",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-07-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-03-30",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Skies of Arcadia",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "エターナルアルカディア",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Overworks",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "A sky-pirate role-playing game from Sega's Overworks studio.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-11-13",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-04-27",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-10-05",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as エターナルアルカディア at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Phantasy Star Online",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ファンタシースターオンライン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Action role-playing",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An online action RPG, among the first online role-playing games on a console.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-01-30",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-02-15",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-12-21",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ファンタシースターオンライン at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Resident Evil – Code: Veronica",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "バイオハザード",
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom Production Studio 4",
+  "genre": "Survival horror",
+  "whyPicked": "cult classic",
+  "whyNote": "A Resident Evil that came to Dreamcast first.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-03-28",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-05-26",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-02-03",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as バイオハザード at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Virtua Tennis",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "パワースマッシュ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Hitmaker",
+  "genre": "Sports (tennis)",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade tennis game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-07-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-09-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-11-23",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as パワースマッシュ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Virtua Fighter 3tb",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "バーチャファイター３ｔｂ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2 / Genki",
+  "genre": "Fighting",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A launch game for the Dreamcast in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-10-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1998-11-27",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as バーチャファイター３ｔｂ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The House of the Dead 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ザ・ハウス・オブ・ザ・デッド２",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM1 / CRI",
+  "genre": "Light gun shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade zombie shooter, playable with the Dreamcast light gun.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-11-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-03-25",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ザ・ハウス・オブ・ザ・デッド２ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sega Rally 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "セガラリー２",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM Annex / Smilebit",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "A home version of Sega's arcade rally sequel.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-11-30",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-01-28",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as セガラリー２ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Space Channel 5",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "スペースチャンネル５",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM9",
+  "genre": "Rhythm",
+  "whyPicked": "cult classic",
+  "whyNote": "A rhythm game starring space reporter Ulala.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-06-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-10-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-12-16",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as スペースチャンネル５ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Samba de Amigo",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "サンバDEアミーゴ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Rhythm",
+  "whyPicked": "price story",
+  "whyNote": "A rhythm game played with maraca controllers, which were sold separately or in a bundle.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-10-17",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-12-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-04-27",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as サンバDEアミーゴ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "ChuChu Rocket!",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "チューチューロケット！",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Puzzle",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A frantic four-player puzzle game from Sonic Team, and an early online console game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-03-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-06-09",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-11-11",
+    "currency": "JPY",
+    "amount": 2800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as チューチューロケット！ at ¥2,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Seaman",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "シーマン ～禁断のペット～",
+   "EU": null
+  },
+  "publisher": "Vivarium",
+  "developer": "Vivarium / Jellyvision",
+  "genre": "Simulation",
+  "whyPicked": "cult classic",
+  "whyNote": "A virtual pet game in which you talk to a fish with a human face through a microphone.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-08-08",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1999-07-29",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as シーマン ～禁断のペット～ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Rez",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "Ｒｅｚ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "United Game Artists",
+  "genre": "Rail shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "A rail shooter where your shots build the music.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "2002-01-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-11-22",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as Ｒｅｚ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Ikaruga",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Treasure / Entertainment Software Publishing",
+  "developer": "Treasure",
+  "genre": "Shoot 'em up",
+  "whyPicked": "collector favourite",
+  "whyNote": "Treasure's polarity shooter, released on Dreamcast only in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2002-09-05",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Metropolis Street Racer",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Bizarre Creations",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "A city street racer from Bizarre Creations, the forerunner of Project Gotham Racing.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-01-16",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-11-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "NFL 2K",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ＮＦＬ２Ｋ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Visual Concepts",
+  "genre": "Sports (American football)",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Sega's own American football game, a North American launch title.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2000-01-20",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ＮＦＬ２Ｋ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "NBA 2K",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ＮＢＡ２Ｋ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Visual Concepts",
+  "genre": "Sports (basketball)",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "The first game in the NBA 2K basketball series.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-11-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-08-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-03-23",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ＮＢＡ２Ｋ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Quake III Arena",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Raster Productions",
+  "genre": "First-person shooter",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An online console version of id Software's arena shooter.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-10-19",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-12-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Dead or Alive 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Tecmo",
+  "developer": "Team Ninja",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "Team Ninja's fighting game sequel.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-02-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-04-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-09-28",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Grandia II",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "グランディア Ⅱ",
+   "EU": null
+  },
+  "publisher": "Game Arts",
+  "developer": "Game Arts",
+  "genre": "Role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "Game Arts' role-playing sequel.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-12-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-02-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-08-03",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as グランディア Ⅱ at ¥6,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Ecco the Dolphin: Defender of the Future",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ecco THE DOLPHIN",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Appaloosa Interactive",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "A 3D return for Sega's dolphin.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-08-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-06-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-01-25",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ecco THE DOLPHIN at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sega Bass Fishing",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ゲットバス",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "SIMS",
+  "genre": "Fishing",
+  "whyPicked": "cult classic",
+  "whyNote": "An arcade fishing game that could be played with a fishing rod controller.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-10-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-04-01",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ゲットバス at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "18 Wheeler: American Pro Trucker",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "エイティーン・ホイーラー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega AM2",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's arcade truck-driving game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-05-22",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-06-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-10-12",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as エイティーン・ホイーラー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Street Fighter III: 3rd Strike",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ストリートファイターⅢ",
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Fighting",
+  "whyPicked": "collector favourite",
+  "whyNote": "The final version of Street Fighter III.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-10-04",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-12-15",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-06-29",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software_l.html",
+    "note": "Listed by Sega as ストリートファイターⅢ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Garou: Mark of the Wolves",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "SNKJP",
+  "developer": "SNK",
+  "genre": "Fighting",
+  "whyPicked": "collector favourite",
+  "whyNote": "SNK's last Fatal Fury game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-23",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2001-09-27",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Hydro Thunder",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Midway",
+  "developer": "Eurocom",
+  "genre": "Racing",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Midway's powerboat racer, a North American launch game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Ready 2 Rumble Boxing",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "READY 2 RUMBLE BOXING",
+   "EU": null
+  },
+  "publisher": "Midway",
+  "developer": "Midway Studios San Diego",
+  "genre": "Sports (boxing)",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A cartoonish boxing game from Midway, a North American launch game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-01-13",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as READY 2 RUMBLE BOXING at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Tony Hawk's Pro Skater 2",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Activision",
+  "developer": "Treyarch",
+  "genre": "Skateboarding",
+  "whyPicked": "cult classic",
+  "whyNote": "The skateboarding sequel on Dreamcast.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-11-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-12-15",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Toy Commander",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "突撃！ てけてけ！！ トイ・レンジャー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "No Cliché",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "Toy vehicles fight through the rooms of a house.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-11-02",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-01-06",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as 突撃！ てけてけ！！ トイ・レンジャー at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Headhunter",
+  "platform": "dc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Amuze",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "An action-adventure released on Dreamcast in Europe only.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "2001-11-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The Typing of the Dead",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ザ・タイピング・オブ・ザ・デッド",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Wow Entertainment / Smilebit",
+  "genre": "Educational",
+  "whyPicked": "cult classic",
+  "whyNote": "The House of the Dead 2 turned into a typing tutor, played with the Dreamcast keyboard.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-01-23",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2000-03-30",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ザ・タイピング・オブ・ザ・デッド at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Blue Stinger",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "ブルースティンガー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Climax Graphics",
+  "genre": "Action-adventure",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An early Dreamcast action-adventure.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1999-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1999-10-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1999-03-25",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as ブルースティンガー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sega GT",
+  "platform": "dc",
+  "altTitles": {
+   "JP": "SegaGT Homologation Special",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Wow Entertainment / TOSE",
+  "genre": "Sim racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's answer to Gran Turismo.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2000-08-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2000-12-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2000-02-17",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/dreamcast/software.html",
+    "note": "Listed by Sega as SegaGT Homologation Special at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]
