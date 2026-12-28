@@ -247,3 +247,34 @@
 .yt-meta{padding:6px 14px 0;font:700 11px 'Space Mono',monospace;letter-spacing:1.5px;text-transform:uppercase}
 .yt-top{padding:4px 14px 14px;font-size:12.5px;line-height:1.35;color:#F4EEFF;opacity:.9;margin-top:auto}
 @media(max-width:600px){.yt-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.yt{border-width:2px;box-shadow:4px 4px 0 #000}.yt-art{height:118px}.yt-c1{max-height:96px}.yt-c2{max-height:84px}.yt-art .yt-hw{max-height:56px}.yt b{font-size:50px;padding:0 10px}.yt-meta{padding:5px 10px 0;font-size:9.5px;letter-spacing:1px}.yt-top{padding:4px 10px 12px;font-size:11.5px}}
+
+/* Calculator picture */
+.cc{margin:18px 0 26px}
+.cc-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background-color:#FF8A3D;background-image:radial-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.7px);background-size:14px 14px;color:#120B22;border:3px solid #120B22;box-shadow:7px 7px 0 #000;padding:18px 22px}
+.gf-page .cc-top small{color:#120B22}
+.cc-top small{display:block;font:700 11px 'Space Mono',monospace;letter-spacing:1.5px;text-transform:uppercase}
+.cc-top b{font:400 clamp(34px,7vw,56px)/1 'Anton',sans-serif}
+.cc-big b{font-size:clamp(54px,13vw,104px)}
+.cc-arrow{font:400 44px/1 'Anton',sans-serif}
+.gf-page .cc-hw,.cc-hw{margin-left:auto;display:flex;flex-direction:column;align-items:center;gap:4px;max-width:230px;color:#120B22;text-decoration:none;text-align:center}
+.cc-hw img{width:200px;max-width:100%;height:auto;max-height:120px;object-fit:contain;filter:drop-shadow(7px 7px 0 rgba(0,0,0,.5))}
+.cc-hrs{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 0;font:700 12px 'Space Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:var(--text)}
+.cc-hrs span{display:flex;flex-wrap:wrap;gap:3px}.cc-hrs i{width:16px;height:16px;background:#F7C948;border:2px solid #120B22}
+.gf-page .cc-h{margin:26px 0 0;font:400 clamp(24px,4.6vw,34px)/1.05 'Anton',sans-serif;text-transform:uppercase;color:var(--text);border:0;padding:0}
+.cc-chart{list-style:none;display:flex;align-items:flex-end;gap:2px;height:300px;margin:0;padding:70px 6px 26px;background:#2A1C4A;border:3px solid #120B22;box-shadow:7px 7px 0 #000;box-sizing:border-box;margin-top:12px}
+.cc-chart li{position:relative;flex:1;min-width:0;height:var(--h);display:flex}
+.cc-chart i{flex:1;background:#5BC8F5;border:1px solid #120B22;border-bottom:0}
+.cc-chart .cc-now i{background:#FF8A3D}
+.cc-chart li:first-child i{background:#F7C948}
+.cc-chart small{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:5px;font:400 10px 'Space Mono',monospace;color:#CFC2EC;white-space:nowrap}
+.cc-chart b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:5px;font:400 20px/1 'Anton',sans-serif;color:#F4EEFF;white-space:nowrap;z-index:3}
+.cc-chart li:first-child b{left:0;transform:none;color:#F7C948}.cc-chart .cc-now b{left:auto;right:0;transform:none;color:#FF8A3D;font-size:26px}
+.cc-sp{position:absolute;bottom:100%;left:50%;transform:translateX(-50%) rotate(-4deg);margin-bottom:4px;z-index:2;display:block}
+.cc-chart li:nth-child(even) .cc-sp{transform:translateX(-50%) rotate(4deg)}
+.cc-sp img{display:block;height:46px;width:auto;max-width:none;border:2px solid #120B22;box-shadow:3px 3px 0 rgba(0,0,0,.6)}
+.cc-sp:hover img,.cc-sp:focus-visible img{transform:scale(1.25)}
+.cc-shelf{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:14px 0 0;padding:0}
+.cc-shelf a{display:flex;flex-direction:column;gap:6px;height:100%;box-sizing:border-box;background:#120B22;border:3px solid #120B22;box-shadow:5px 5px 0 #000;padding:12px;color:#F4EEFF;text-decoration:none}
+.cc-shelf img{height:130px;width:100%;object-fit:contain}
+.cc-shelf span{font-size:13px;font-weight:600;line-height:1.3}.cc-shelf b{margin-top:auto;font:400 26px/1 'Anton',sans-serif;color:#F7C948}
+@media(max-width:600px){.cc-top{padding:14px 16px}.cc-hw{margin:0 auto}.cc-hw img{width:150px}.cc-chart{height:250px;gap:1px;padding:60px 4px 24px}.cc-chart i{border-width:0 0 0 1px}.cc-sp img{height:34px}.cc-chart b{font-size:16px}.cc-chart .cc-now b{font-size:20px}.cc-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cc-shelf img{height:100px}}

@@ -165,3 +165,11 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 - Nothing is invented and no holder text can ship: blocks with no data are left out, the build throws if a page contains bracketed holder text, and `tests/run.js` checks every franchise page.
 - Homepage Franchises tab cards now show the same three-cover fan (`f.fan`, added to the browser data at build time).
 - Still to do: credited facts from the transcript library (waiting on the YouTube pull), longer per-game stories for games with no editorial text yet.
+
+## 28 Dec 2026 (late): console art, galleries, facts, calculator, Genesis growth
+
+- Console photos: all 75 are local cut-outs in `art/consoles/c-XX.webp` (`imgCut`, `imgW/H`, `imgCredit` in hardware.json). 69 from Wikimedia Commons (licence recorded), 6 maker product shots (`imgCredit.via:false`). Fetched through the user's PC; the cloud session cannot reach Wikimedia.
+- Console/handheld cards use maker colours (`MAKER_TONE`, `hwAttrs` in build.js); consoles page has hero, dearest-launches strip, era sections and a maker filter. Year index uses `yearTiles()`. Fun facts tab redrawn (`FF_LOOK`, `ffVisual` in src/index.html). Calculator shows a picture block (`GF_CALC`, `picture()` in gf-tools.js).
+- Genesis: +35 hand-picked games (`data/sources/hand-picked/genesis-2026-12-28.json`), dates and cited prices from Sega Retro release tables. Sega Retro now sits behind a bot check: it only loads in a real browser (the user's built-in browser pane), not via fetch tools. Uncited prices and one flagged US price (Lightening Force $29.99) were not used. QuackShot left out: no cover found.
+- Data fix: 41 facts removed from 25 games where a game carried another game's facts (e.g. Castlevania: Bloodlines had Streets of Rage 2 facts).
+- "Evidence notes" heading renamed "Source notes".

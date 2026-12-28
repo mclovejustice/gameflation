@@ -576,6 +576,25 @@ function yearsIndex() {
 }
 const TOOL_CARDS = `<ul class="gf-cards"><li><a href="/what-did-your-childhood-cost/"><b>What did your childhood cost?</b><span>Add the consoles and games you had. Get the total in today's money and a receipt to share.</span></a></li><li><a href="/compare/"><b>Compare two</b><span>Any two games or consoles side by side, same country, same target month.</span></a></li><li><a href="/video-game-inflation-calculator/"><b>Inflation calculator</b><span>Type a price and a year. See today's money and hours of work.</span></a></li><li><a href="/years/"><b>Browse by year</b><span>Every game and console in the catalogue, year by year.</span></a></li><li><a href="/handhelds/"><b>Handhelds</b><span>What would your first handheld cost today? Game Boy to Steam Deck.</span></a></li></ul>`;
 const liteData = (() => { const b = browserData(data); return { cpi: b.cpi, wages: b.wages, platforms: [], games: [] }; })();
+// Pictures for the calculator: per year, the biggest game (chart sprite), games with a sourced launch price (the shelf) and the newest console of the day.
+const calcPics = (() => {
+  const top = {}, buy = { USD: {}, GBP: {}, JPY: {} }, hw = {};
+  const sn = (g) => { const m = /([\d.]+)\s*([MK])?/i.exec(g.sales || ''); return m ? parseFloat(m[1]) * (/k/i.test(m[2] || '') ? 0.001 : 1) : 0; };
+  const rank = (a, b) => (b.rating || 0) - (a.rating || 0) || sn(b) - sn(a) || a.title.localeCompare(b.title);
+  for (const g of GAMES.filter((x) => x.art && artOk(x.art)).sort(rank)) {
+    const u = `/games/${g.id}/`;
+    if (!top[g.year]) top[g.year] = { t: g.title, a: g.art, u };
+    for (const c of ['USD', 'GBP', 'JPY']) {
+      const f = GF.priceFacts(g, c);
+      if (f.amount == null || f.status === 'estimated' || !f.year) continue;
+      const l = buy[c][f.year] || (buy[c][f.year] = []);
+      if (l.length < 4 && !l.some((x) => x.t === g.title)) l.push({ t: g.title, a: g.art, u, p: fmt(f.amount, c) });
+    }
+  }
+  const home = HW.filter((h) => h.type !== 'handheld' && h.imgCut).sort((a, b) => a.year - b.year);
+  for (let y = 1977; y <= 2030; y++) { const l = home.filter((h) => h.year <= y); if (l.length) { const h = l[l.length - 1]; hw[y] = { n: h.name, i: h.img, y: h.year, u: hwUrl(h) }; } }
+  return { top, buy, hw };
+})();
 const dataScript = '<script src="/assets/gf-data.js" defer></script><script src="/assets/gf-tools.js" defer></script>';
 const kidScript = '<script src="/assets/gf-data.js" defer></script><script src="/assets/gf-card.js" defer></script><script src="/assets/gf-tools.js" defer></script>';
 function calculatorPage() {
@@ -598,7 +617,7 @@ function calculatorPage() {
 <h2>More to work out</h2>${TOOL_CARDS}`;
   return shell({ title: 'Video game inflation calculator: old game prices in today\'s money | Gameflation', description: `What would a $49.99 game from 1997 cost today? Enter any price and year from ${ys[0]} on for the US, UK or Japan and get today's money and hours of work.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'WebApplication', name: 'Video game inflation calculator', url: SITE + url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }] },
-    scripts: `<script>const GF_DATA=${JSON.stringify(liteData).replace(/</g, '\\u003c')};</script><script src="/assets/gf-core.js"></script><script src="/assets/gf-tools.js"></script>` });
+    scripts: `<script>const GF_DATA=${JSON.stringify(liteData).replace(/</g, '\\u003c')};const GF_CALC=${JSON.stringify(calcPics).replace(/</g, '\\u003c')};</script><script src="/assets/gf-core.js"></script><script src="/assets/gf-tools.js"></script>` });
 }
 // Console match-ups. Only published when both sides have a US launch price and an index for their year.
 const PAIRS = [['c-13', 'c-09', 'snes-vs-mega-drive', 'SNES', 'Mega Drive / Genesis'], ['c-22', 'c-20', 'n64-vs-playstation', 'Nintendo 64', 'PlayStation'], ['c-05', 'c-07', 'nes-vs-master-system', 'NES', 'Master System'],
