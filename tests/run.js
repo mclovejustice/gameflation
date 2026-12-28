@@ -77,7 +77,16 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   // home + games + console hubs + franchises + 4 indexes/methodology + year hubs + years index + 3 tools + match-ups
   // + /handhelds/ + one page per console or handheld without a library hub
   const hwPages = data.hardware.filter((h) => !data.platforms.some((p) => p.console === h.id)).length;
-  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages));
+  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1)); // + 1: retro store
+  t('retro store: every gift has a card, a sponsored link and no price figure', () => {
+    const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), h = fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8');
+    assert.strictEqual((h.match(/<li class="rs-c"/g) || []).length, st.items.length);
+    assert.strictEqual((h.match(/rel="sponsored nofollow noopener"/g) || []).length, st.items.length);
+    assert.strictEqual(new Set(st.items.map((i) => i.id)).size, st.items.length);
+    const cards = h.split('<ul class="rs-grid">').slice(1).map((x) => x.split('</ul>')[0]).join('').replace(/<span class="rs-band">[^<]*<\/span>/g, '');
+    assert(!/[$£]\d/.test(cards.replace(/<[^>]+>/g, ' ')), 'a price figure appears on a card');
+    assert((h.match(/<h1[ >]/g) || []).length === 1 && /FAQPage/.test(h));
+  });
   t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
   t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });
