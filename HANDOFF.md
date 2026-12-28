@@ -155,3 +155,4 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 - IGN pages cannot be opened from Claude's sessions; two IGN-only prices (Ninja Gaiden Black, Jade Empire) are recorded as unknown with a note. ja.wikipedia's Xbox list has no prices.
 - `scripts/apply-price-research.js` is now safe to re-run on a file that was already applied.
 - Coverage after round 2 (US/UK/JP priced of total): GC 38/3/49 of 75, GBA 10/1/31 of 51, Xbox 16/2/2 of 48, Dreamcast 36/36/37 of 43, Saturn 25/26/39 of 40, Master System 9/34/18 of 40.
+- Round 3 (`us-nwr-archive-2026-12-28.json`, branch `prices-nwr-crawl`): the whole Nintendo World Report 2001–2006 news and press-release archive was crawled with Apify's cheerio-scraper (2,749 pages, 445 with a dollar price). Matching game titles against the price sentences gave 13 more US prices. The archive is now exhausted for GC/GBA; what is left needs other sources.
