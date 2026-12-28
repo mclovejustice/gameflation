@@ -303,12 +303,13 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     for (const bad of ['', '1.EUR.1.1.1.1.-.-', '1.USD.0.1.1.1.-.-', '1.USD.5.1.0.0.-.-', '1.USD.5.1.1.1.2001.1990', '1.USD.5.1.1.1.1990.-', '1.USD.<b>.1.1.1.-.-', '2.USD.5.1.1.1.-.-', '1.USD.5.1.300.1.-.-', '1.USD.' + '9'.repeat(70)]) assert.strictEqual(C.parseSummary(bad), null, bad);
   });
   t('facts sit on the game they describe (no fact names another catalogue game without naming its own)', () => {
-    const titles = games.map((g) => g.title).filter((x) => x.length > 6), bad = [];
+    const nm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const titles = [...new Set(games.map((g) => g.title.split(':')[0]))].filter((x) => x.length >= 4).map((o) => [o, nm(o), new RegExp('\\b' + nm(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b')]), bad = [];
     for (const g of games) for (const f of g.facts || []) {
-      const own = g.title.split(':')[0].split(' ').slice(0, 2).join(' ').toLowerCase(), x = f.text.toLowerCase();
-      if (x.includes(own)) continue;
-      const hit = titles.find((o) => o !== g.title && x.includes(o.toLowerCase()) && !g.title.toLowerCase().includes(o.toLowerCase()));
-      if (hit) bad.push(`${g.id} <- ${hit}`);
+      const x = nm(f.text), gt = nm(g.title), own = gt.split(/[ :]/)[0];
+      if (own.length > 2 && x.includes(own)) continue;
+      const hit = titles.find(([, n, re]) => !gt.includes(n) && re.test(x));
+      if (hit) bad.push(`${g.id} <- ${hit[0]}`);
     }
     assert.deepStrictEqual(bad, []);
   });

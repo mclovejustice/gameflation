@@ -1199,7 +1199,12 @@
    "rating": 5,
    "sales": "2M",
    "desc": "Up up down down left right left right B A. The game that made the Konami Code famous.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "💀",
+     "text": "Contra was brutal — until players discovered the Konami Code (up up down down left right left right B A) which granted 30 lives. The code became the most famous cheat in gaming history."
+    }
+   ],
    "art": "/art/nes/Contra (USA).png",
    "releases": [
     {
@@ -1254,16 +1259,7 @@
    "rating": 3,
    "sales": "2M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "💀",
-     "text": "Contra was brutal — until players discovered the Konami Code (up up down down left right left right B A) which granted 30 lives. The code became the most famous cheat in gaming history."
-    },
-    {
-     "icon": "💰",
-     "text": "At $44.99 in 1988, Contra two-player simultaneous mode was a major selling point — families bought it specifically because two people could play at the same time on one console."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Double Dribble (USA).png",
    "releases": [
     {
@@ -11318,10 +11314,6 @@
    "desc": "Bigger, bolder sequel. Interconnected worlds, more moves, unforgettable moments.",
    "facts": [
     {
-     "icon": "🗺️",
-     "text": "Rainbow Road on N64 is 7 kilometres long — the longest Mario Kart track ever made. Without walls, at high speed, falling off is almost certain. It remains the most notorious track in the series."
-    },
-    {
      "icon": "🧩",
      "text": "The worlds of Banjo-Tooie are linked to one another, so something you do in one level can open a path in another."
     }
@@ -14116,16 +14108,7 @@
    "rating": 5,
    "sales": "31.37M",
    "desc": "Gotta catch em all. The phenomenon that swept the world. 151 Pokémon, two versions, one obsession.",
-   "facts": [
-    {
-     "icon": "🟩",
-     "text": "Tetris was bundled with the Game Boy at launch and is the primary reason the Game Boy won the handheld war against the technically superior Atari Lynx and Sega Game Gear."
-    },
-    {
-     "icon": "📦",
-     "text": "Tetris on Game Boy has sold 35 million copies. Nintendo deal to secure the rights triggered an international legal dispute involving the Soviet government."
-    }
-   ],
+   "facts": [],
    "art": "/art/gb/Pokemon---Red-Version--USA--Europe-.png",
    "releases": [
     {
@@ -14237,7 +14220,16 @@
    "rating": 5,
    "sales": "35M",
    "desc": "The game that sold the Game Boy. Bundled in most regions. The greatest puzzle game ever made.",
-   "facts": [],
+   "facts": [
+    {
+     "icon": "🟩",
+     "text": "Tetris was bundled with the Game Boy at launch and is the primary reason the Game Boy won the handheld war against the technically superior Atari Lynx and Sega Game Gear."
+    },
+    {
+     "icon": "📦",
+     "text": "Tetris on Game Boy has sold 35 million copies. Nintendo deal to secure the rights triggered an international legal dispute involving the Soviet government."
+    }
+   ],
    "art": "/art/gb/Tetris--World---Rev-A-.png",
    "releases": [
     {
@@ -35491,13 +35483,17 @@
      "currency": "GBP",
      "date": "2003-11-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom135",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 135 (December 2003), Mario Kart: Double Dash!! review price box",
+     "note": "\"Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35563,13 +35559,17 @@
      "currency": "GBP",
      "date": "2002-10-04",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom122",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 122 (November 2002), TNT Buyer's Guide - Super Mario Sunshine entry",
+     "note": "\"Price £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35631,13 +35631,17 @@
      "currency": "GBP",
      "date": "2003-05-02",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom132",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 132 (September 2003), TNT Buyer's Guide RRP table",
+     "note": "\"The Legend of Zelda: The Wind Waker | 96% | 128 | £39.99\" (Buyer's Guide row; original review was issue 128).",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35703,13 +35707,17 @@
      "currency": "GBP",
      "date": "2002-05-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom116",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 116 (May 2002), Luigi's Mansion review price box, p. 42",
+     "note": "\"Price: £39.99 | Release: 3 May | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35775,13 +35783,17 @@
      "currency": "GBP",
      "date": "2003-03-21",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom127",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 127 (April 2003), Metroid Prime review price box",
+     "note": "\"Price: £39.99 | Release: 21 March | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35847,13 +35859,17 @@
      "currency": "GBP",
      "date": "2004-09-24",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom144",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 144 (September 2004), Animal Crossing review price box",
+     "note": "\"Price: £39.99 | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35901,13 +35917,17 @@
      "currency": "USD",
      "date": "2002-10-21",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-172-january-2003",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 172 (January 2003), Mario Party 4 review price box",
+     "note": "\"Party 4 will bring $49.99\" (OCR of the review's price/format box).",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -35915,13 +35935,17 @@
      "currency": "GBP",
      "date": "2002-11-29",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom123",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 123 (December 2002), Mario Party 4 review price box, p. 64",
+     "note": "\"£39.99 | Release: 29 November | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -35987,13 +36011,17 @@
      "currency": "GBP",
      "date": "2004-05-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom140",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 140 (May 2004), Pokemon Colosseum review price box",
+     "note": "\"Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36055,13 +36083,17 @@
      "currency": "GBP",
      "date": "2003-12-05",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom136",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 136 (January 2004), Mario Party 5 review price box",
+     "note": "\"Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36127,13 +36159,17 @@
      "currency": "GBP",
      "date": "2006-01-27",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom162",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 162 (February 2006), Mario Party 7 review price box",
+     "note": "\"Out: 27 JANUARY | Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36181,13 +36217,17 @@
      "currency": "USD",
      "date": "2004-10-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-power-user-magazine-v4i12",
+     "sourceType": "magazine scan",
+     "source": "Computer Power User, Volume 4 Issue 12 (December 2004), p. 92, Paper Mario: The Thousand-Year Door review price box",
+     "note": "\"$49.99 • ESRB: (E)veryone\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36267,13 +36307,17 @@
      "currency": "GBP",
      "date": "2002-11-22",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom123",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 123 (December 2002), Star Fox Adventures review price box, p. 60",
+     "note": "\"Price: £44.99 | Release: 29 November | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36416,13 +36460,17 @@
      "currency": "GBP",
      "date": "2005-03-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom152",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 152 (May 2005), Mario Party 6 review price box",
+     "note": "\"Out: NOW! | Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36488,13 +36536,17 @@
      "currency": "GBP",
      "date": "2002-06-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom122",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 122 (November 2002), TNT Buyer's Guide - Pikmin entry",
+     "note": "\"Price £39.99\"; the issue 118 first review listed \"Price: TBC\".",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36608,13 +36660,17 @@
      "currency": "USD",
      "date": "2003-06-17",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-177-june-2003",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 177 (June 2003), Sonic Adventure DX: Director's Cut review price box",
+     "note": "\"Developed by Sonic Team | Published by Sega | $39.99 Adventure | Available June\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36622,13 +36678,17 @@
      "currency": "GBP",
      "date": "2003-06-27",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom130",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 130 (July 2003), Sonic Adventure DX: Director's Cut review price box",
+     "note": "\"Price: £39.99 | Release: Out Now | Publisher: Sega\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36680,13 +36740,17 @@
      "currency": "USD",
      "date": "2005-12-05",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-208-january-2006",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 208 (January 2006), Super Mario Strikers review price box",
+     "note": "\"Developer: Next Level Games Publisher: Nintendo $49.99 mAvailable December\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36694,13 +36758,17 @@
      "currency": "GBP",
      "date": "2005-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom160",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 160 (December 2005), Mario Smash Football (UK title) review price box, p. 62",
+     "note": "\"Out: NOVEMBER 18TH | Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36816,13 +36884,17 @@
      "currency": "USD",
      "date": "2005-10-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.rpgamer.com/news/Q4-2005/101405a.html",
+     "sourceType": "contemporary games news article",
+     "source": "RPGamer, \"Pokemon XD Finds Itself With a New Face\" (13 October 2005), News Bulletin",
+     "note": "\"The game launched on October 3 at an MSRP of $49.99 and was rated 'E' for everyone by the ESRB.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -36830,13 +36902,17 @@
      "currency": "GBP",
      "date": "2005-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom160",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 160 (December 2005), Pokemon XD: Gale of Darkness review price box",
+     "note": "\"Out: NOVEMBER 18TH | Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -36899,13 +36975,17 @@
      "currency": "GBP",
      "date": "2004-02-02",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom137",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 137 (March 2004), Sonic Heroes review price box",
+     "note": "\"Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37027,13 +37107,17 @@
      "currency": "USD",
      "date": "2002-04-30",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-166-july-2002",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 166 (July 2002), Resident Evil review price box",
+     "note": "\"Developed and published by Capcom | $49.99 | Available now\". GamePro notes the review was based on the boxed Japanese game and that, according to Capcom, the U.S. version would be unchanged.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37109,13 +37193,17 @@
      "currency": "GBP",
      "date": "2004-02-27",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom138",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 138 (March 2004), Kirby Air Ride review price box",
+     "note": "\"Price: £39.99 | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37232,13 +37320,17 @@
      "currency": "USD",
      "date": "2002-11-12",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "http://the.honoluluadvertiser.com/article/2002/Oct/22/tc/tc02a.html",
+     "sourceType": "contemporary games news article",
+     "source": "The Honolulu Advertiser, \"Mutants and vampires and aliens oh my!\" by Marc Saltzman (22 October 2002)",
+     "note": "\"'Resident Evil 0' Capcom; for GameCube; $49.99; rated 'M' for mature\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37246,13 +37338,17 @@
      "currency": "GBP",
      "date": "2003-03-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom126",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 126 (March 2003), Resident Evil Zero review price box",
+     "note": "\"Price: £44.99 | Release: 7 March | Publisher: Capcom\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37318,13 +37414,17 @@
      "currency": "GBP",
      "date": "2004-06-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom142",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 142 (July 2004), Mario Golf: Toadstool Tour review price box",
+     "note": "\"Price: £39.99 | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37462,13 +37562,17 @@
      "currency": "GBP",
      "date": "2005-02-25",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom150",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 150 (March 2005), Mario Power Tennis review price box, p. 82",
+     "note": "\"OUT | £39.99 | Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37513,13 +37617,17 @@
      "currency": "USD",
      "date": "2001-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-160-january-2002",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 160 (January 2002), Star Wars Rogue Leader: Rogue Squadron II review price box",
+     "note": "\"$49.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37527,13 +37635,17 @@
      "currency": "GBP",
      "date": "2002-05-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom116",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 116 (May 2002), Star Wars Rogue Leader: Rogue Squadron II review price box",
+     "note": "\"Price: £44.99 | Release: 3 May | Publisher: Activision\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37667,13 +37779,17 @@
      "currency": "GBP",
      "date": "2004-11-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/cube-39",
+     "sourceType": "magazine scan",
+     "source": "Cube, issue 39 (December 2004), Metroid Prime 2: Echoes review price box",
+     "note": "\"PRICE: £44.99\" (review; release date shown as 26 NOV '04).",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37732,13 +37848,17 @@
      "currency": "GBP",
      "date": "2003-09-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom134",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 134 (November 2003), TNT Buyer's Guide RRP table",
+     "note": "\"Soul Calibur II | 94% | 133 | £39.99\" (Buyer's Guide row; original review was issue 133).",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37869,13 +37989,17 @@
      "currency": "GBP",
      "date": "2005-09-30",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom158",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 158 (October 2005), Sonic Gems Collection review price box",
+     "note": "\"Out: SEPTEMBER 30TH | Price: £19.99 | Publisher: SEGA\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -37948,13 +38072,17 @@
      "currency": "GBP",
      "date": "2002-11-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom122",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 122 (November 2002), Eternal Darkness: Sanity's Requiem review price box",
+     "note": "\"Price: £39.99 | Release: 1 November | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38023,13 +38151,17 @@
      "currency": "GBP",
      "date": "2003-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom133",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 133 (October 2003), F-Zero GX review price box",
+     "note": "\"Price: £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38091,13 +38223,17 @@
      "currency": "GBP",
      "date": "2003-10-24",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom132",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 132 (September 2003), Viewtiful Joe review price box",
+     "note": "\"Price: £39.99 Publisher: Capcom\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38220,13 +38356,17 @@
      "currency": "USD",
      "date": "2005-10-17",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.rpgamer.com/news/Q4-2005/101705a.html",
+     "sourceType": "contemporary games news article",
+     "source": "RPGamer, \"Fire Emblem Cuts Path to Stores\" (17 October 2005)",
+     "note": "\"Fire Emblem: Path of Radiance has an ESRB rating of T for Teen and a manufacturer's suggested retail price of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38234,13 +38374,17 @@
      "currency": "GBP",
      "date": "2005-11-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom160",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 160 (December 2005), Fire Emblem: Path of Radiance review price box, p. 74",
+     "note": "\"Out: NOW! | Price: £39.99 | Publisher: NINTENDO\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38288,13 +38432,17 @@
      "currency": "USD",
      "date": "2001-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-159-december-2001",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 159 (December 2001), Super Monkey Ball review price box",
+     "note": "\"Developed and published by Sega | $49.95 | Available now\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38444,13 +38592,17 @@
      "currency": "USD",
      "date": "2004-03-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-187-april-2004",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 187 (April 2004), Metal Gear Solid: The Twin Snakes review price box",
+     "note": "\"Developed by KCEJ/Silicon Knights | Published by Konami | $39.99 | Available March\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38458,13 +38610,17 @@
      "currency": "GBP",
      "date": "2004-03-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom138",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 138 (March 2004), Metal Gear Solid: The Twin Snakes review price box",
+     "note": "\"Price: £39.99 | Publisher: Konami\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38526,13 +38682,17 @@
      "currency": "GBP",
      "date": "2003-11-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom134",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 134 (November 2003), Star Wars Rogue Squadron III: Rebel Strike review price box",
+     "note": "\"Price: £39.99 Publisher: Activision\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38601,13 +38761,17 @@
      "currency": "GBP",
      "date": "2002-05-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom133",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 133 (October 2003), TNT Buyer's Guide RRP table",
+     "note": "\"Wave Race Blue Storm | 88% | 116 | £39.99\" (the issue 116 launch review had listed \"Price: TBC\").",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38672,13 +38836,17 @@
      "currency": "GBP",
      "date": "2003-11-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom135",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 135 (December 2003), 1080° Avalanche review price box",
+     "note": "\"Price: £39.99 | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38729,13 +38897,17 @@
      "currency": "USD",
      "date": "2005-02-15",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-199-april-2005",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 199 (April 2005), Star Fox: Assault review price box",
+     "note": "\"Developed by Namco | Published by Nintendo | $49.99 | Available now\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38743,13 +38915,17 @@
      "currency": "GBP",
      "date": "2005-04-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom152",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 152 (May 2005), Star Fox: Assault review price box",
+     "note": "\"Out: APRIL 29TH | Price: £39.99 | Publisher: NINTENDO\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38800,13 +38976,17 @@
      "currency": "USD",
      "date": "2005-03-14",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "http://www.cbsnews.com/news/game-review-dk-jungle-beat/",
+     "sourceType": "contemporary games news article",
+     "source": "CBS News GameCore, \"Game Review: DK Jungle Beat\" by Joey Arak (March 2005)",
+     "note": "CBS News review: \"The game's suggested retail price is $54.99 with the DK Bongos controller, $39.99 without.\" Game-only price used.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38814,13 +38994,17 @@
      "currency": "GBP",
      "date": "2005-02-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom149",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 149 (February 2005), Donkey Kong: Jungle Beat cover review price box",
+     "note": "\"OUT | £39.99 | Nintendo\". UK copies were sold complete with the DK Bongos; NOM issue 152's letters page confirms the game came with them.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -38961,13 +39145,17 @@
      "currency": "GBP",
      "date": "2003-05-23",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom132",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 132 (September 2003), TNT Buyer's Guide RRP table",
+     "note": "\"Skies of Arcadia Legends | 82% | 129 | £39.99\" (original review was issue 129).",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39029,13 +39217,17 @@
      "currency": "GBP",
      "date": "2003-05-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom132",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 132 (September 2003), TNT Buyer's Guide RRP table",
+     "note": "\"Ikaruga | 84% | 128 | £39.99\" (original review was issue 128).",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39083,13 +39275,17 @@
      "currency": "USD",
      "date": "2005-07-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/killer7-splits-into-stores/1100-6128692/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Killer7 splits into stores\" (July 2005)",
+     "note": "\"Killer7 is rated M for Mature and retails for $49.99.\" Article reports the game's availability on both GameCube and PlayStation 2.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39097,13 +39293,17 @@
      "currency": "GBP",
      "date": "2005-07-15",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom156",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 156 (August 2005), Killer7 review price box",
+     "note": "\"Out: NOW! | Price: £39.99 | Publisher: CAPCOM\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39151,13 +39351,17 @@
      "currency": "USD",
      "date": "2004-11-16",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/baten-kaitos-goes-gold/1100-6111783/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Baten Kaitos goes gold\" (28 October 2004)",
+     "note": "\"Rated 'T' for Teen, Baten Kaitos: Eternal Wings and the Lost Ocean will carry an SRP of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39165,13 +39369,17 @@
      "currency": "GBP",
      "date": "2005-04-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom152",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 152 (May 2005), Baten Kaitos: Eternal Wings and the Lost Ocean review price box",
+     "note": "\"Out: NOW! | Price: £39.99 | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39386,13 +39594,17 @@
      "currency": "GBP",
      "date": "2003-06-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom131",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 131 (August 2003), Wario World review price box",
+     "note": "\"Price: £39.99 | Release: Out Now | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39443,13 +39655,17 @@
      "currency": "USD",
      "date": "2004-04-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-188-may-2004",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 188 (May 2004), WarioWare, Inc.: Mega Party Game$ review price box",
+     "note": "\"Developed and published by Nintendo | $29.99 | Available April\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39457,13 +39673,17 @@
      "currency": "GBP",
      "date": "2004-09-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom144",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 144 (September 2004), Wario Ware: Mega Party Game$ review price box",
+     "note": "\"Price: £19.99 | Publisher: Nintendo\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39529,13 +39749,17 @@
      "currency": "GBP",
      "date": "2003-03-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom127",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 127 (April 2003), Phantasy Star Online Episode I & II review price box",
+     "note": "\"Price: £39.99 (Includes first month online) | Release: Out Now | Publisher: Sega\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39601,13 +39825,17 @@
      "currency": "GBP",
      "date": "2002-11-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom123",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 123 (November 2002), TimeSplitters 2 review price box",
+     "note": "\"Price £39.99\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39741,13 +39969,17 @@
      "currency": "GBP",
      "date": "2004-02-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom138",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 138 (March 2004), Beyond Good & Evil review price box",
+     "note": "\"Price: £39.99 | Publisher: Ubisoft\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39809,13 +40041,17 @@
      "currency": "GBP",
      "date": "2003-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom135",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 135 (December 2003), The Simpsons Hit & Run review price box",
+     "note": "\"Price: £39.99 | Publisher: Vivendi Universal\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -39949,13 +40185,17 @@
      "currency": "GBP",
      "date": "2002-07-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom118",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 118 (June 2002), SSX Tricky review price box",
+     "note": "\"Price: £44.99 | Release: 28 May | Publisher: EA\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40021,13 +40261,17 @@
      "currency": "GBP",
      "date": "2003-05-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom129",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 129 (June 2003), Burnout 2: Point of Impact review price box, p. 54",
+     "note": "\"Price: £39.99 | Publisher: Acclaim\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40093,13 +40337,17 @@
      "currency": "GBP",
      "date": "2003-06-06",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom129",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 129 (June 2003), Tom Clancy's Splinter Cell review price box, p. 56",
+     "note": "\"Price: £39.99 | Release: 6 June | Publisher: Ubi Soft\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40147,13 +40395,17 @@
      "currency": "USD",
      "date": "2004-03-16",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-187-april-2004",
+     "sourceType": "magazine scan",
+     "source": "GamePro, issue 187 (April 2004), Harvest Moon: A Wonderful Life review price box",
+     "note": "\"Developed by Natsume | Published by Nintendo | $39.99 | Available March\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -40161,13 +40413,17 @@
      "currency": "GBP",
      "date": "2004-03-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom139",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 139 (April 2004), Harvest Moon: A Wonderful Life review price box",
+     "note": "\"Price: £39.99 | Publisher: Ubisoft\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40215,13 +40471,17 @@
      "currency": "USD",
      "date": "2005-10-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/lego-star-wars-lands-on-gamecube/1100-6136671/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Lego Star Wars lands on GameCube\" (26 October 2005)",
+     "note": "\"Lego Star Wars is rated E for Everyone and retails for $29.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -40229,13 +40489,17 @@
      "currency": "GBP",
      "date": "2005-11-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom159",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 159 (November 2005), Lego Star Wars review price box",
+     "note": "\"Out NOVEMBER | Price: £39.99 | Publisher: EIDOS\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40297,13 +40561,17 @@
      "currency": "GBP",
      "date": "2005-04-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom152",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 152 (May 2005), Viewtiful Joe 2 review price box",
+     "note": "\"Out: APRIL 1ST | Price: £29.99 | Publisher: CAPCOM\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40498,13 +40766,17 @@
      "currency": "USD",
      "date": "2005-09-19",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/battalion-wars-marches-off-to-retail/1100-6133845/",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, \"Battalion Wars marches off to retail\" (September 2005)",
+     "note": "\"Battalion Wars is rated T for Teen and retails for $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -40512,13 +40784,17 @@
      "currency": "GBP",
      "date": "2005-12-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/nom160",
+     "sourceType": "magazine scan",
+     "source": "Nintendo Official Magazine UK, issue 160 (December 2005), Battalion Wars review price box, p. 60",
+     "note": "\"Out: DECEMBER 12TH | Price: £39.99 | Publisher: NINTENDO\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "JP",
@@ -40569,13 +40845,17 @@
      "currency": "USD",
      "date": "2005-10-24",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nsidr.com/archive/dance-dance-revolution-mario-mix-now-available/",
+     "sourceType": "contemporary games news article",
+     "source": "Nintendo Scene / NSIDR, \"Dance Dance Revolution: Mario Mix now available\" (October 2005)",
+     "note": "\"Konami's Dance Dance Revolution: Mario Mix is now available for Nintendo Gamecube. The title is on sale for a suggested retail price of $49.99.\" The game was packaged with the Nintendo GameCube Action Pad, so this is the game-plus-dance-pad price.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/deepseek-gc-batch1-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
