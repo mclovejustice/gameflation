@@ -131,11 +131,24 @@ ${more.length ? `<section class="fx-in"><h2 class="fx-h">More ${esc(f.name)} in 
     const t = theme(f), list = entries(f), priced = list.filter((e) => e.usd != null), first = priced[0];
     const top = Math.max(1, ...priced.map((e) => e.adj || e.usd));
     const strip = priced.length > 1 ? `<span class="fx-strip" aria-hidden="true">${priced.map((e) => `<i style="height:${Math.max(12, Math.round((e.adj || e.usd) / top * 100))}%"></i>`).join('')}</span>` : '';
-    return `<li><a class="fx-card" style="${t.css}" href="/franchises/${f.slug}/"><span class="fx-card-art">${fan(f, list, true)}</span><span class="fx-card-b"><b>${esc(f.name)}</b><small>${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} games</small>${strip}${first ? `<span class="fx-hook"><em>${money(first.usd)}</em> in ${first.year}${first.adj ? ` = <strong>${round(first.adj)}</strong> today` : ''}</span>` : ''}</span></a></li>`;
+    const y0 = list.length ? list[0].year : 0, y1 = list.length ? list[list.length - 1].year : 0;
+    return `<li data-n="${esc(f.name.toLowerCase())}" data-mk="${esc(f.maker)}" data-y="${y0}" data-y1="${y1}" data-g="${f.games.length}" data-a="${first && first.adj ? Math.round(first.adj) : ''}"><a class="fx-card" style="${t.css}" href="/franchises/${f.slug}/"><span class="fx-card-art">${fan(f, list, true)}</span><span class="fx-card-b"><b>${esc(f.name)}</b><small>${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} games</small>${strip}${first ? `<span class="fx-hook"><em>${money(first.usd)}</em> in ${first.year}${first.adj ? ` = <strong>${round(first.adj)}</strong> today` : ''}</span>` : ''}</span></a></li>`;
   }
   function index() {
-    return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/', mainClass: 'gf-main gf-main-wide',
-      body: `<div class="fx-index">${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><p class="gf-answer">${data.franchises.length} series, each with every game's launch price and what it comes to today.</p><ul class="fx-cards">${data.franchises.map(card).join('')}</ul></div>` });
+    const makers = [...new Set(data.franchises.map((f) => f.maker))].sort();
+    const bar = `<form class="gl-bar" id="fxBar" role="search" onsubmit="return false" hidden>
+<label class="gl-f gl-search"><span>Search</span><input type="search" id="fxQ" placeholder="Series name" autocomplete="off"></label>
+<label class="gl-f"><span>Maker</span><select id="fxM"><option value="">All makers</option>${makers.map((m) => `<option value="${esc(m)}">${esc(m)} (${data.franchises.filter((f) => f.maker === m).length})</option>`).join('')}</select></label>
+<label class="gl-f"><span>Sort by</span><select id="fxS"><option value="">Featured</option><option value="az">A to Z</option><option value="old">Oldest series first</option><option value="new">Newest series first</option><option value="most">Most games charted</option><option value="dear">Dearest first game today</option></select></label>
+<p class="gl-count" id="fxCount" aria-live="polite"></p></form>`;
+    const js = `<script>(function(){var bar=document.getElementById('fxBar');if(!bar)return;bar.hidden=false;var ul=document.querySelector('.fx-cards'),li=[].slice.call(ul.children),q=document.getElementById('fxQ'),m=document.getElementById('fxM'),s=document.getElementById('fxS'),c=document.getElementById('fxCount'),none=document.getElementById('fxNone');
+li.forEach(function(e,i){e._i=i;e._n=e.getAttribute('data-n');e._y=+e.getAttribute('data-y');e._g=+e.getAttribute('data-g');e._a=e.getAttribute('data-a')===''?null:+e.getAttribute('data-a')});
+function run(){var t=q.value.trim().toLowerCase(),mv=m.value,n=0;li.forEach(function(e){var ok=(!t||e._n.indexOf(t)>-1)&&(!mv||e.getAttribute('data-mk')===mv);e.hidden=!ok;if(ok)n++});
+var k=s.value,l=li.slice();l.sort(function(a,b){if(k==='az')return a._n<b._n?-1:a._n>b._n?1:0;if(k==='old')return a._y-b._y||a._i-b._i;if(k==='new')return b._y-a._y||a._i-b._i;if(k==='most')return b._g-a._g||a._i-b._i;if(k==='dear'){if(a._a==null&&b._a==null)return a._i-b._i;if(a._a==null)return 1;if(b._a==null)return -1;return b._a-a._a}return a._i-b._i});
+l.forEach(function(e){ul.appendChild(e)});c.textContent=n===li.length?'All '+n+' series':n+' of '+li.length+' series';none.hidden=n>0}
+q.addEventListener('input',run);m.addEventListener('change',run);s.addEventListener('change',run);run()})();</script>`;
+    return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/', mainClass: 'gf-main gf-main-wide', scripts: js,
+      body: `<div class="fx-index">${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><p class="gf-answer">${data.franchises.length} series, each with every game's launch price and what it comes to today.</p>${bar}<ul class="fx-cards">${data.franchises.map(card).join('')}</ul><p class="gl-none" id="fxNone" hidden>No series match. Clear the search or pick another maker.</p></div>` });
   }
   return { page, index, theme, contrast, fanPicks };
 };
