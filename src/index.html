@@ -222,6 +222,11 @@ body.mode-pixel::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;
 .console-art-wrap{width:100%;aspect-ratio:16/9;background:var(--price-bg);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:2px solid var(--border2)}
 .mode-smooth .console-art-wrap{border-bottom:1px solid var(--border)}
 .console-art-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.console-art-wrap.cx{aspect-ratio:4/3;background-color:var(--g,#3A2A6B);background-image:radial-gradient(rgba(255,255,255,.09) 1.5px,transparent 1.7px);background-size:14px 14px;border-bottom:3px solid var(--a,#FF8A3D)}
+.console-art-wrap.cx::before{content:attr(data-y);position:absolute;left:10px;top:-4px;z-index:1;font:400 clamp(72px,22vw,120px)/1 'Anton',sans-serif;color:rgba(255,255,255,.12);pointer-events:none}
+.console-art-wrap.cx::after{content:attr(data-mk);position:absolute;right:10px;bottom:8px;z-index:3;font:700 10px/1 'Space Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;color:#120B22;background:var(--a,#FF8A3D);padding:5px 7px;border:2px solid #120B22;box-shadow:3px 3px 0 #120B22}
+.console-art-wrap.cx img{position:absolute;left:8%;top:9%;z-index:2;width:84%!important;height:82%!important;padding:0!important;object-fit:contain;filter:drop-shadow(7px 7px 0 rgba(0,0,0,.55))}
+.console-art-wrap.cx.ph img{position:relative;left:auto;top:auto;width:auto!important;height:auto!important;max-width:72%;max-height:74%;background:#fff;border:3px solid #120B22;filter:none;box-shadow:6px 6px 0 rgba(0,0,0,.55)}
 .console-icon-big{font-size:64px;line-height:1}
 .mode-smooth .console-icon-big{font-size:72px}
 
@@ -1959,6 +1964,7 @@ function renderConsoles(){
   const countEl=document.getElementById('consoleCount');
   if(countEl) countEl.textContent=filtered.length+' consoles';
 
+  const CX_TONE={Nintendo:['#A31D0E','#FFD9D2'],Sega:['#0B3F8F','#7CC4FF'],Sony:['#27324F','#9DB7FF'],Microsoft:['#0E5A1E','#9BE56B'],Atari:['#6B2E0C','#F2A541'],NEC:['#6A1B4D','#FF9BD2'],SNK:['#5A4A00','#F7C948'],Mattel:['#0E4545','#E8C547'],Coleco:['#12305E','#5BC8F5'],Valve:['#1B2838','#66C0F4'],Bandai:['#7A1230','#FFB3C7']};
   filtered.forEach(c=>{
     const adj2026=applyInflation(c.origUSD,'USD',(c.years&&c.years.USD)||c.year);
     const discStr=c.disc?c.disc:'present';
@@ -1969,7 +1975,7 @@ function renderConsoles(){
     const jpyStr=c.origJPY?`<div class="price-cell"><span class="price-cell-label">JPY ${(c.years&&c.years.JPY)||c.year}</span><span class="price-cell-val">¥${c.origJPY.toLocaleString()}</span></div>`:'';
     const typeBadge=c.type==='handheld'?'🎯 HANDHELD':'🏠 HOME';
     card.innerHTML=`
-      <div class="console-art-wrap">
+      <div class="console-art-wrap cx${c.imgCut===false||c.id==='c-73'?' ph':''}" data-y="${c.year}" data-mk="${GF.esc(c.maker)}" style="--g:${(CX_TONE[c.maker]||['#3A2A6B','#FF8A3D'])[0]};--a:${(CX_TONE[c.maker]||['#3A2A6B','#FF8A3D'])[1]}">
         <img decoding="async" loading="lazy" src="${GF.esc(c.img)}" alt="${GF.esc(c.name)}" width="330" height="330" style="width:100%;height:100%;object-fit:contain;padding:8px" onerror="this.onerror=null;this.src='/art/consoles/fallback/${c.id}.svg'">
       </div>
       <div class="console-info">
