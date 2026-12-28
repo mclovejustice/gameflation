@@ -573,6 +573,13 @@ body.mode-pixel::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;
 .franchise-art{width:120px;height:120px;flex-shrink:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
 @media(min-width:480px){.franchise-art{width:130px;height:130px}}
 .franchise-art img{width:100%;height:100%;object-fit:contain;display:block;padding:8px}
+.franchise-art .fr-fan{position:absolute;inset:8px;display:block}
+.franchise-art .fr-fan img{position:absolute;padding:0;object-fit:cover;aspect-ratio:1;height:auto;border:2px solid #F4EFE6;box-shadow:3px 3px 0 rgba(0,0,0,.7);background:#111}
+.fr-fan3 .fr-fan-1{left:0;top:20%;width:50%;transform:rotate(-8deg)}
+.fr-fan3 .fr-fan-2{right:0;top:14%;width:48%;transform:rotate(7deg)}
+.fr-fan3 .fr-fan-3{left:21%;top:4%;width:58%;z-index:1;box-shadow:3px 3px 0 var(--fa)!important}
+.fr-fan2 .fr-fan-1{left:0;top:16%;width:58%;transform:rotate(-6deg)}
+.fr-fan2 .fr-fan-2{right:0;top:6%;width:58%;transform:rotate(5deg);z-index:1;box-shadow:3px 3px 0 var(--fa)!important}
 .franchise-art-placeholder{font-size:52px;line-height:1;filter:drop-shadow(0 0 8px rgba(0,0,0,0.9))}
 
 /* Header panel beside the art */
@@ -2370,8 +2377,8 @@ function renderFranchiseCards(list){
     card.innerHTML=`
       <div class="franchise-top" role="button" tabindex="0" aria-expanded="false" onclick="gfFrToggle(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();gfFrToggle(this)}">
         <div class="franchise-art" style="background:${fr.color}22">
-          <img decoding="async" loading="lazy" src="${fr.art}" alt="${fr.name}" onerror="this.style.display='none'">
-          <div class="franchise-art-placeholder" id="fp-${fr.name.replace(/[^a-zA-Z0-9]/g,'')}">${fr.emoji}</div>
+          ${(fr.fan&&fr.fan.length>=2)?`<span class="fr-fan fr-fan${fr.fan.length}" style="--fa:${fr.fx.accent}">${(fr.fan.length===3?[fr.fan[0],fr.fan[2],fr.fan[1]]:fr.fan).map((u,i)=>`<img decoding="async" loading="lazy" class="fr-fan-${i+1}" src="${u}" alt="${i?'':fr.name+' box art'}" onerror="this.style.display='none'">`).join('')}</span>`:`<img decoding="async" loading="lazy" src="${fr.art}" alt="${fr.name}" onerror="this.style.display='none'">
+          <div class="franchise-art-placeholder" id="fp-${fr.name.replace(/[^a-zA-Z0-9]/g,'')}">${fr.emoji}</div>`}
         </div>
         <div class="franchise-header">
           <div>

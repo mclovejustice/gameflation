@@ -141,6 +141,10 @@ function noscriptHome() {
 <h2 class="search-meta">Consoles</h2><ul class="noscript-list">${items}<li><a href="/games/">All games A–Z</a></li><li><a href="/franchises/">Franchises</a></li><li><a href="/years/">Games by year</a></li><li><a href="/compare/">Compare consoles</a></li><li><a href="/video-game-inflation-calculator/">Inflation calculator</a></li><li><a href="/what-did-your-childhood-cost/">What did your childhood cost?</a></li><li><a href="/about/methodology/">Methodology</a></li></ul>
 <h2 class="search-meta">Favourites</h2><ul class="noscript-list">${fav}</ul></div></noscript>`;
 }
+// Franchise pages module; also gives each franchise its three-cover preview for the homepage cards
+const FX_CTX = { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT };
+const FX = require('./franchise-pages')(FX_CTX);
+for (const f of data.franchises) { const t = FX.theme(f); f.fan = FX.fanPicks(f); f.fx = { ground: t.ground, accent: t.accent, text: t.text }; }
 const gfDataJs = 'const GF_DATA=' + JSON.stringify(browserData(data)).replace(/</g, '\\u003c') + ';';
 let home = fill(template)
   .replace('/*@@GF_DATA@@*/', () => gfDataJs)
@@ -172,7 +176,7 @@ function labelTables(html, fallback) {
   }
   return out + html.slice(last);
 }
-function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize }) {
+function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass }) {
   body = labelTables(body, title);
   const img = image || SITE + '/art/banner-art.jpg';
   return `<!DOCTYPE html>
@@ -212,7 +216,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <header class="gf-head"><a class="gf-logo" href="/">GAME<span>FLATION</span></a>
 <div class="gf-mode" role="group" aria-label="Text style"><button type="button" class="gf-mode-btn" data-mode="pixel" aria-pressed="true" onclick="gfSetMode('pixel')">8-BIT</button><button type="button" class="gf-mode-btn" data-mode="smooth" aria-pressed="false" onclick="gfSetMode('smooth')">NORMAL</button></div></header>
 ${nav(canonical, section)}
-<main class="gf-main">
+<main class="${mainClass || 'gf-main'}">
 ${body}
 </main>
 <footer class="gf-foot">Prices adjusted with official indices to ${esc(target)} (US: BLS CPI-U · UK: ONS CPI) — <a href="/about/methodology/">methodology and sources</a>. Gameflation is an independent fan site.</footer>
@@ -747,10 +751,11 @@ const gameList = only.length ? only.map((id) => { if (!BY_ID[id]) throw new Erro
 for (const g of gameList) { write(`games/${g.id}/index.html`, gamePage(g)); pages.push(`/games/${g.id}/`); }
 if (!only.length) {
   for (const p of data.platforms) { write(`consoles/${p.slug}/index.html`, consolePage(p)); pages.push(`/consoles/${p.slug}/`); }
-  for (const f of data.franchises) { write(`franchises/${f.slug}/index.html`, franchisePage(f)); pages.push(`/franchises/${f.slug}/`); }
+  Object.assign(FX_CTX, { crumbs, crumbsLd, shell });
+  for (const f of data.franchises) { write(`franchises/${f.slug}/index.html`, FX.page(f)); pages.push(`/franchises/${f.slug}/`); }
   write('games/index.html', indexPage('games')); pages.push('/games/');
   write('consoles/index.html', indexPage('consoles')); pages.push('/consoles/');
-  write('franchises/index.html', indexPage('franchises')); pages.push('/franchises/');
+  write('franchises/index.html', FX.index()); pages.push('/franchises/');
   write('about/methodology/index.html', methodologyPage()); pages.push('/about/methodology/');
   for (const y of YEARS) { write(`years/${y}/index.html`, yearPage(y)); pages.push(`/years/${y}/`); }
   write('years/index.html', yearsIndex()); pages.push('/years/');
@@ -773,7 +778,7 @@ if (!only.length) {
   write('assets/gf-tools.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-tools.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
-write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8'));
+write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);
