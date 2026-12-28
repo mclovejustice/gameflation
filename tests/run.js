@@ -110,6 +110,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
         assert.strictEqual(g.releases.length, s.releases.length, s.title);
         for (const r of s.releases) {
           const m = g.releases.find((x) => x.region === r.region);
+          if (m.priceResearch) { assert.strictEqual(r.status, 'unknown', `${s.title}/${r.region}: price research only fills unknowns`); assert.deepStrictEqual(m.date, r.date); continue; }
           for (const [a, b] of [['date', 'date'], ['currency', 'currency'], ['amount', 'amount'], ['status', 'status'], ['evidence', 'url'], ['sourceType', 'sourceType'], ['source', 'source'], ['note', 'note']]) assert.deepStrictEqual(m[a], r[b], `${s.title}/${r.region}/${b}`);
         }
       }
