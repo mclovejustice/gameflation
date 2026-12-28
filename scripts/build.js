@@ -333,10 +333,29 @@ function priceCellsFor(g, ev) {
   if (!h) return `<td>—</td><td>—</td>${ev ? `<td>${chip('unknown')}</td>` : ''}`;
   return `<td>${fmt(h.amount, h.cur)}</td><td>${h.adjusted ? fmt(h.adjusted.value, h.cur) : '—'}</td>${ev ? `<td>${chip(h.status)}</td>` : ''}`;
 }
-function gameTable(list) {
+// All games page: search, console and decade filters, and sorting. Without JavaScript the full list still shows.
+function gamesFilterBar() {
+  const decades = [...new Set(GAMES.map((g) => Math.floor(g.year / 10) * 10))].sort();
+  return `<form class="gl-bar" id="glBar" role="search" onsubmit="return false" hidden>
+<label class="gl-f gl-search"><span>Search</span><input type="search" id="glQ" placeholder="Game title" autocomplete="off"></label>
+<label class="gl-f"><span>Console</span><select id="glP"><option value="">All consoles</option>${data.platforms.map((p) => `<option value="${p.key}">${esc(p.name)} (${GAMES.filter((g) => g.platform === p.key).length})</option>`).join('')}</select></label>
+<label class="gl-f"><span>Decade</span><select id="glD"><option value="">Any year</option>${decades.map((d) => `<option value="${d}">${d}s</option>`).join('')}</select></label>
+<label class="gl-f"><span>Sort by</span><select id="glS"><option value="az">A to Z</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="dear">Dearest today (US$)</option><option value="cheap">Cheapest today (US$)</option></select></label>
+<p class="gl-count" id="glCount" aria-live="polite"></p></form>`;
+}
+const GAMES_FILTER_JS = `(function(){var bar=document.getElementById('glBar');if(!bar)return;bar.hidden=false;var tb=document.querySelector('.gf-table tbody'),rows=[].slice.call(tb.rows),q=document.getElementById('glQ'),p=document.getElementById('glP'),d=document.getElementById('glD'),s=document.getElementById('glS'),c=document.getElementById('glCount'),none=document.getElementById('glNone'),wrap=document.querySelector('.gf-table-wrap');
+rows.forEach(function(r,i){r._i=i;r._t=r.getAttribute('data-t');r._y=+r.getAttribute('data-y');r._a=r.getAttribute('data-a')===''?null:+r.getAttribute('data-a')});
+function run(){var term=q.value.trim().toLowerCase(),pv=p.value,dv=d.value,n=0;rows.forEach(function(r){var ok=(!term||r._t.indexOf(term)>-1)&&(!pv||r.getAttribute('data-p')===pv)&&(!dv||Math.floor(r._y/10)*10==dv);r.hidden=!ok;if(ok)n++});
+var m=s.value,list=rows.slice();list.sort(function(a,b){if(m==='new')return b._y-a._y||a._i-b._i;if(m==='old')return a._y-b._y||a._i-b._i;if(m==='dear'||m==='cheap'){if(a._a==null&&b._a==null)return a._i-b._i;if(a._a==null)return 1;if(b._a==null)return -1;return m==='dear'?b._a-a._a:a._a-b._a}return a._i-b._i});
+var f=document.createDocumentFragment();list.forEach(function(r){f.appendChild(r)});tb.appendChild(f);c.textContent='Showing '+n+' of '+rows.length+' games';none.hidden=n>0;wrap.hidden=n===0;
+try{var u=new URLSearchParams();if(term)u.set('q',q.value.trim());if(pv)u.set('console',pv);if(dv)u.set('decade',dv);if(m!=='az')u.set('sort',m);history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:''))}catch(e){}}
+window.glReset=function(){q.value='';p.value='';d.value='';s.value='az';run()};
+try{var u=new URLSearchParams(location.search);if(u.get('q'))q.value=u.get('q');if(u.get('console'))p.value=u.get('console');if(u.get('decade'))d.value=u.get('decade');if(u.get('sort'))s.value=u.get('sort')}catch(e){}
+[q,p,d,s].forEach(function(el){el.addEventListener('input',run);el.addEventListener('change',run)});run()})();`;
+function gameTable(list, filterable) {
   const ev = list.some((g) => { const h = headline(g); return !h || h.status !== 'estimated'; });
   return `<div class="gf-table-wrap"><table class="gf-table${ev ? '' : ' tl-fit'}"><thead><tr><th scope="col">Game</th><th scope="col">Year</th><th scope="col">Launch price</th><th scope="col">Today</th>${ev ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${list.map((g) =>
-    `<tr><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
+    `<tr${filterable ? ((u) => ` data-t="${esc(g.title.toLowerCase())}" data-p="${g.platform}" data-y="${g.year}" data-a="${u && u.amount != null && u.adjusted ? Math.round(u.adjusted.value * 100) / 100 : ''}"`)(GF.priceFacts(g, 'USD')) : ''}><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
 }
 // Picture cards: one link per game, cover art (or its title card), launch price and today's money.
 function gameCards(list) {
@@ -399,11 +418,17 @@ function indexPage(kind) {
   if (kind === 'games') {
     const list = [...GAMES].sort((a, b) => a.title.localeCompare(b.title) || a.year - b.year);
     return shell({ title: `All ${GAMES.length} retro games A–Z | Gameflation`, description: `Every game in the Gameflation catalogue, with launch price and today's value.`, canonical: '/games/',
-      body: `${crumbs([['Home', '/'], ['All games', '/games/']])}<h1>All ${GAMES.length} games</h1>${gameTable(list)}` });
+      body: `${crumbs([['Home', '/'], ['All games', '/games/']])}<h1>All ${GAMES.length} games</h1>${gamesFilterBar()}${gameTable(list, true)}<p class="gl-none" id="glNone" hidden>No games match. <button type="button" class="gl-reset" onclick="glReset()">Clear the filters</button></p>`,
+      scripts: `<script>${GAMES_FILTER_JS}</script>` });
   }
   if (kind === 'consoles') {
     return shell({ title: 'Consoles | Gameflation', description: 'Retro game libraries by console, with launch prices adjusted for inflation.', canonical: '/consoles/',
-      body: `${crumbs([['Home', '/'], ['Consoles', '/consoles/']])}<h1>Consoles: launch prices then and now</h1><p class="gf-answer">${HW.filter((h) => h.type !== 'handheld').length} home consoles and ${HANDHELDS.length} handhelds, each with its launch price in today's money. Handhelds have <a href="/handhelds/">their own gallery</a>.</p><h2>Game libraries by console</h2>${hwCards(data.platforms.map((p) => HW_BY[p.console]), false)}<h2>Home consoles</h2>${hwCards(HW.filter((h) => h.type !== 'handheld').sort((a, b) => a.year - b.year || a.name.localeCompare(b.name)), true)}<h2>Handhelds</h2><p><a href="/handhelds/">What would your first handheld cost today?</a> Every handheld from the ${esc(HANDHELDS[0].name)} to the ${esc(HANDHELDS[HANDHELDS.length - 1].name)}, sortable by today's cost and hours of work.</p>${hwCards(['c-11', 'c-14', 'c-31', 'c-32', 'c-42', 'c-47'].map((id) => HW_BY[id]), false)}<p class="gf-actions"><a class="share-btn" href="/handhelds/">ALL ${HANDHELDS.length} HANDHELDS →</a></p>` });
+      body: (() => {
+        const home = HW.filter((h) => h.type !== 'handheld').sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
+        const makers = ['Nintendo', 'Sega', 'Sony', 'Microsoft', 'Atari'].filter((m) => home.some((h) => h.maker === m));
+        return `${crumbs([['Home', '/'], ['Consoles', '/consoles/']])}${hwHero(`${home.length} consoles · ${home[0].year} to today`, `Every console, priced in <span>today's money</span>`, `<p class="gf-answer">${home.length} home consoles and ${HANDHELDS.length} handhelds, each with its launch price in today's money. Handhelds have <a href="/handhelds/">their own gallery</a>.</p>`, ['c-13', 'c-20', 'c-25', 'c-22', 'c-09'])}${hwPodium(home, `The three dearest launches, in today's money`)}<h2>Game libraries by console</h2>${hwCards(data.platforms.map((p) => HW_BY[p.console]), false)}<h2>Home consoles</h2><div class="cx-bar" id="cxBar" role="group" aria-label="Show consoles by maker" hidden><button type="button" aria-pressed="true">All</button>${makers.map((m) => `<button type="button" data-mk="${m}" aria-pressed="false">${m}</button>`).join('')}</div>${HW_ERAS.map(([name, a, b]) => { const l = home.filter((h) => h.year >= a && h.year <= b); return l.length ? `<section class="cx-era"><h3>${name} <small>${l[0].year}–${l[l.length - 1].year}</small></h3>${hwCards(l, true)}</section>` : ''; }).join('')}<h2>Handhelds</h2><p><a href="/handhelds/">What would your first handheld cost today?</a> Every handheld from the ${esc(HANDHELDS[0].name)} to the ${esc(HANDHELDS[HANDHELDS.length - 1].name)}, sortable by today's cost and hours of work.</p>${hwCards(['c-11', 'c-14', 'c-31', 'c-32', 'c-42', 'c-47'].map((id) => HW_BY[id]), false)}<p class="gf-actions"><a class="share-btn" href="/handhelds/">ALL ${HANDHELDS.length} HANDHELDS →</a></p>`;
+      })(),
+      scripts: `<script>${HW_FILTER_JS}</script>` });
   }
   return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/',
     body: `${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><ul class="fr-grid">${data.franchises.map((f) => `<li><a href="/franchises/${f.slug}/">${frArt(f, true)}<b>${esc(f.name)}</b><small>${esc(f.maker)} · ${f.games.length} entries</small></a></li>`).join('')}</ul>` });
@@ -457,8 +482,12 @@ function hwFacts(h, c) {
 }
 // Console photos are hotlinked; every one has a dimensioned local fallback drawn by the build.
 const FALLBACK_DIR = '/art/consoles/fallback/';
+const MAKER_TONE = { Nintendo: ['#A31D0E', '#FFD9D2'], Sega: ['#0B3F8F', '#7CC4FF'], Sony: ['#27324F', '#9DB7FF'], Microsoft: ['#0E5A1E', '#9BE56B'], Atari: ['#6B2E0C', '#F2A541'], NEC: ['#6A1B4D', '#FF9BD2'], SNK: ['#5A4A00', '#F7C948'], Mattel: ['#0E4545', '#E8C547'], Coleco: ['#12305E', '#5BC8F5'], Valve: ['#1B2838', '#66C0F4'], Bandai: ['#7A1230', '#FFB3C7'] };
+// Each maker gets its own card colour; the cut-out photo sits on it.
+function hwTone(h) { const t = MAKER_TONE[h.maker] || ['#3A2A6B', '#FF8A3D']; return `--g:${t[0]};--a:${t[1]}`; }
+const hwAttrs = (h) => ` style="${hwTone(h)}" data-y="${h.year}" data-mk="${esc(h.maker)}"${h.imgCut ? '' : ' data-ph="1"'}`;
 function hwImg(h, { lazy = true, cls = 'hw-img' } = {}) {
-  return `<img class="${cls}" src="${esc(h.img)}" alt="${esc(h.name)}" width="330" height="330" ${lazy ? 'loading="lazy" ' : ''}decoding="async" onerror="this.onerror=null;this.src='${FALLBACK_DIR}${h.id}.svg'">`;
+  return `<img class="${cls}" src="${esc(h.img)}" alt="${esc(h.name)}" width="${h.imgW || 330}" height="${h.imgH || 330}" ${lazy ? 'loading="lazy" ' : ''}decoding="async" onerror="this.onerror=null;this.src='${FALLBACK_DIR}${h.id}.svg'">`;
 }
 function fallbackSvg(h) {
   const words = h.name.toUpperCase().split(' '), lines = [];
@@ -475,6 +504,19 @@ function hwTable(list) {
     return `<tr><th scope="row">${hwName(h)}${h.type === 'handheld' ? ' <small>(handheld)</small>' : ''}</th><td>${f.year}</td><td>${f.amt != null ? fmt(f.amt, 'USD') : f.status === 'not-released' ? 'Not released' : 'Unknown'}</td><td>${f.adj ? fmt(f.adj.value, 'USD') : '—'}</td></tr>`;
   }).join('')}</tbody></table></div>`;
 }
+// Page hero for the console and handheld galleries: headline beside a pile of cut-out machines.
+function hwHero(kicker, h1, lede, ids) {
+  const pile = ids.map((id) => HW_BY[id]).filter((h) => h && h.imgCut);
+  return `<div class="cx-hero"><div class="cx-hero-t"><p class="cx-kicker">${kicker}</p><h1>${h1}</h1>${lede}</div><div class="cx-pile" aria-hidden="true">${pile.map((h, i) => `<img class="cx-p${i + 1}" src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" decoding="async">`).join('')}</div></div>`;
+}
+// The three dearest US launches in today's money, from sourced launch prices only.
+function hwPodium(list, title) {
+  const top = list.map((h) => ({ h, f: hwFacts(h, 'USD') })).filter((x) => x.f.adj).sort((a, b) => b.f.adj.exact - a.f.adj.exact).slice(0, 3);
+  if (top.length < 3) return '';
+  return `<div class="cx-pod"><h2>${title}</h2><ol>${top.map((x, i) => `<li><a href="${hwUrl(x.h)}"><b>${i + 1}</b>${hwImg(x.h)}<span><strong>${esc(x.h.name)}</strong><em>${fmt(x.f.amt, 'USD')} in ${x.f.year} ≈ ${fmt(x.f.adj.value, 'USD')} today</em></span></a></li>`).join('')}</ol></div>`;
+}
+const HW_ERAS = [['The pioneers', 1970, 1989], ['The 16-bit and 32-bit wars', 1990, 1999], ['The DVD generation', 2000, 2009], ['HD and beyond', 2010, 2999]];
+const HW_FILTER_JS = `(function(){var bar=document.getElementById('cxBar');if(!bar)return;bar.hidden=false;bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var mk=b.getAttribute('data-mk');[].forEach.call(bar.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});[].forEach.call(document.querySelectorAll('.cx-era'),function(sec){var n=0;[].forEach.call(sec.querySelectorAll('.hh-card'),function(c){var on=!mk||c.getAttribute('data-mk')===mk;c.hidden=!on;if(on)n++});sec.hidden=!n})})})();`;
 // Picture cards for consoles and handhelds: photo (or its local fallback), US launch price, today's money.
 function hwCards(list, extra) {
   return `<ul class="hh-grid">${list.map((h) => {
@@ -482,7 +524,7 @@ function hwCards(list, extra) {
     const price = f.amt != null ? `<span class="hh-l">${fmt(f.amt, 'USD')} in ${f.year}</span>${f.adj ? `<span class="hh-t">≈ <b>${fmt(f.adj.value, 'USD')}</b> today</span>` : ''}${f.hrs ? `<span class="hh-h">${f.hrs.hours.toFixed(1)} hours of work</span>` : ''}`
       : `<span class="hh-l">${f.status === 'not-released' ? 'Not released in the US' : 'No US price yet'}</span>`;
     const lib = hub ? `<span class="hh-h">Browse ${GAMES.filter((g) => (data.platforms.find((p) => p.console === h.id) || {}).key === g.platform).length} games →</span>` : '';
-    return `<li class="hh-card"><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}${h.type === 'handheld' ? ' · handheld' : h.hybrid ? ' · hybrid' : ''}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${price}${lib}</span></a>${extra ? `<a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a>` : ''}</li>`;
+    return `<li class="hh-card"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}${h.type === 'handheld' ? ' · handheld' : h.hybrid ? ' · hybrid' : ''}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${price}${lib}</span></a>${extra ? `<a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a>` : ''}</li>`;
   }).join('')}</ul>`;
 }
 // The first market (US, then UK, then Japan) with a price and an index: the headline figure.
@@ -581,7 +623,7 @@ ${row('Japan launch price → today', money('JPY'))}
 ${[p.a, p.b].every((h) => /\d/.test(String(h.units || ''))) ? row('Reported lifetime sales', (h) => esc(h.units)) : ''}
 </tbody></table></div>
 <p class="gf-note">Both sides use the same market, the same kind of price (console launch price) and the same target month. Launch bundles differed from console to console and are not adjusted for. Hours of work show “unavailable” where no official wage figure is loaded for that year. Console launch prices are the typical US launch price. <a href="/about/methodology/">Methodology</a>.</p>
-<div class="hw-duo">${[p.a, p.b].map((h) => `<a href="${hwUrl(h)}">${hwImg(h, { lazy: false })}<span>${esc(h.name)}</span></a>`).join('')}</div>
+<div class="hw-duo">${[p.a, p.b].map((h) => `<a href="${hwUrl(h)}"${hwAttrs(h)}>${hwImg(h, { lazy: false })}<span>${esc(h.name)}</span></a>`).join('')}</div>
 <p class="gf-actions"><a class="share-btn" href="/compare/?a=${p.a.id}&amp;b=${p.b.id}&amp;m=USD">COMPARE IN ANOTHER COUNTRY OR AT YOUR OWN PAY</a> ${addToChildhood([p.a.id, p.b.id], 'I HAD ONE OF THESE')}</p>
 ${p.a.type === 'handheld' || p.b.type === 'handheld' ? '<p class="gf-note">Every handheld, from the Microvision to the Steam Deck: <a href="/handhelds/">what would your first handheld cost today?</a></p>' : ''}
 <h2>More match-ups</h2><ul class="gf-links">${PAIRS.filter((x) => x !== p).sort((x, y) => ((y.a.type === p.a.type) - (x.a.type === p.a.type))).map((x) => `<li><a href="/compare/${x.slug}/">${esc(x.na)} vs ${esc(x.nb)}</a></li>`).join('')}</ul>`;
@@ -676,7 +718,7 @@ function hwPage(h) {
   const pairs = pairsFor(h);
   const body = `${crumbs(trail)}
 <article class="hw-page">
-<div class="hw-top"><div class="hw-photo">${hwImg(h, { lazy: false })}</div><div>
+<div class="hw-top"><div class="hw-photo"${hwAttrs(h)}>${hwImg(h, { lazy: false })}</div><div>
 <h1>${esc(h.name)} price: then and now</h1>
 <p class="gf-sub">${esc(h.maker)} · ${hand ? 'Handheld' : h.hybrid ? 'Hybrid console (plays on a TV or in the hand)' : 'Home console'} · ${h.year}${h.disc ? '–' + h.disc : ''}${h.units && /\d/.test(h.units) ? ' · ' + esc(h.units) + ' sold (reported)' : ''}</p>
 ${hwAnswer(h)}
@@ -700,7 +742,7 @@ ${h.imgCredit ? `<p class="img-credit gf-note">Photo: <a href="${esc(h.imgCredit
 // Platform hubs carry their console's price block too (the hub is that console's canonical page).
 function hubHardware(p) {
   const h = HW_BY[p.console];
-  return `<div class="hw-top hw-hub"><div class="hw-photo">${hwImg(h, { lazy: false })}</div><div><h2>The ${esc(h.name)} itself</h2>${hwAnswer(h)}<p class="gf-actions">${addToChildhood([h.id])}${h.type === 'handheld' ? ' <a class="share-btn" href="/handhelds/">ALL HANDHELDS</a>' : ''}</p></div></div>${hwBlock(h, `${esc(h.name)} launch price by country`)}${storyBlock(HISTORY.hardware[h.id])}<h2>${esc(p.fullName)} games</h2>`;
+  return `<div class="hw-top hw-hub"><div class="hw-photo"${hwAttrs(h)}>${hwImg(h, { lazy: false })}</div><div><h2>The ${esc(h.name)} itself</h2>${hwAnswer(h)}<p class="gf-actions">${addToChildhood([h.id])}${h.type === 'handheld' ? ' <a class="share-btn" href="/handhelds/">ALL HANDHELDS</a>' : ''}</p></div></div>${hwBlock(h, `${esc(h.name)} launch price by country`)}${storyBlock(HISTORY.hardware[h.id])}<h2>${esc(p.fullName)} games</h2>`;
 }
 
 // /handhelds/: chronological gallery, sortable by year, today's cost and hours, per market.
@@ -713,7 +755,7 @@ function handheldCard(h) {
   const u = m.USD;
   const line = (x, c) => x.l ? `<span class="hh-l">${x.l} in ${x.y}</span>${x.t ? `<span class="hh-t">≈ <b>${x.t}</b> today</span>` : '<span class="hh-t">No index for that year</span>'}<span class="hh-h">${x.h != null ? x.h.toFixed(1) + ' hours of work' : 'Hours: no wage figure'}</span>`
     : `<span class="hh-l">${x.s === 'not-released' ? 'Not released in the ' + (c === 'USD' ? 'US' : c === 'GBP' ? 'UK' : 'Japan') : 'No ' + (c === 'USD' ? 'US' : c === 'GBP' ? 'UK' : 'Japanese') + ' price yet'}</span>`;
-  return `<li class="hh-card" id="hh-${h.id}" data-id="${h.id}" data-year="${h.year}" data-m="${esc(JSON.stringify(m))}"><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${line(u, 'USD')}</span></a><a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a></li>`;
+  return `<li class="hh-card" id="hh-${h.id}" data-id="${h.id}" data-year="${h.year}" data-m="${esc(JSON.stringify(m))}"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${line(u, 'USD')}</span></a><a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a></li>`;
 }
 function handheldsPage() {
   const url = '/handhelds/', trail = [['Home', '/'], ['Handhelds', url]];
@@ -722,8 +764,10 @@ function handheldsPage() {
   const gb = hwFacts(HW_BY['c-11'], 'USD');
   const hpairs = PAIRS.filter((p) => p.a.type === 'handheld' && p.b.type === 'handheld');
   const body = `${crumbs(trail)}
+<div class="cx-hero"><div class="cx-hero-t"><p class="cx-kicker">${HANDHELDS.length} handhelds · ${HANDHELDS[0].year} to today</p>
 <h1>What would your first handheld cost today?</h1>
-<p class="gf-answer">${HANDHELDS.length} handhelds from ${HANDHELDS[0].year} to ${HANDHELDS[HANDHELDS.length - 1].year}, each with its launch price, today's money and the hours of work it took. The original Game Boy cost <b>${fmt(gb.amt, 'USD')}</b> in ${gb.year}, about <b>${fmt(gb.adj.value, 'USD')}</b> in ${esc(target)} money. In today's money the dearest US launch here is the <b>${esc(dear.h.name)}</b> (${fmt(dear.f.adj.value, 'USD')}) and the cheapest the <b>${esc(cheap.h.name)}</b> (${fmt(cheap.f.adj.value, 'USD')}).</p>
+<p class="gf-answer">${HANDHELDS.length} handhelds from ${HANDHELDS[0].year} to ${HANDHELDS[HANDHELDS.length - 1].year}, each with its launch price, today's money and the hours of work it took. The original Game Boy cost <b>${fmt(gb.amt, 'USD')}</b> in ${gb.year}, about <b>${fmt(gb.adj.value, 'USD')}</b> in ${esc(target)} money. In today's money the dearest US launch here is the <b>${esc(dear.h.name)}</b> (${fmt(dear.f.adj.value, 'USD')}) and the cheapest the <b>${esc(cheap.h.name)}</b> (${fmt(cheap.f.adj.value, 'USD')}).</p></div><div class="cx-pile" aria-hidden="true">${['c-11', 'c-27', 'c-32', 'c-14', 'c-41'].map((id) => HW_BY[id]).filter((h) => h && h.imgCut).map((h, i) => `<img class="cx-p${i + 1}" src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" decoding="async">`).join('')}</div></div>
+${hwPodium(HANDHELDS, `The three dearest handheld launches, in today's money`)}
 <div class="hh-tools" id="hhTools" hidden>
   <div class="hh-seg" role="group" aria-label="Country"><span class="hh-lab">Country</span><button type="button" data-m="USD" aria-pressed="true">US $</button><button type="button" data-m="GBP" aria-pressed="false">UK £</button><button type="button" data-m="JPY" aria-pressed="false">Japan ¥</button></div>
   <div class="hh-seg" role="group" aria-label="Sort by"><span class="hh-lab">Sort</span><button type="button" data-s="year" aria-pressed="true">Year</button><button type="button" data-s="cost" aria-pressed="false">Today's cost</button><button type="button" data-s="hours" aria-pressed="false">Hours of work</button></div>
@@ -732,7 +776,7 @@ function handheldsPage() {
 <ol class="hh-grid" id="hhGrid">${HANDHELDS.map(handheldCard).join('')}</ol>
 <h2>Related hybrids</h2>
 <p>These Switch models play on a TV or in the hand. They are shown for comparison and left out of the handheld rankings above.</p>
-<ul class="hh-grid hh-hybrids">${HYBRIDS.map((h) => { const f = hwFacts(h, 'USD'); return `<li class="hh-card"><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · hybrid</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p"><span class="hh-l">${fmt(f.amt, 'USD')} in ${f.year}</span>${f.adj ? `<span class="hh-t">≈ <b>${fmt(f.adj.value, 'USD')}</b> today</span>` : ''}</span></a></li>`; }).join('')}</ul>
+<ul class="hh-grid hh-hybrids">${HYBRIDS.map((h) => { const f = hwFacts(h, 'USD'); return `<li class="hh-card"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · hybrid</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p"><span class="hh-l">${fmt(f.amt, 'USD')} in ${f.year}</span>${f.adj ? `<span class="hh-t">≈ <b>${fmt(f.adj.value, 'USD')}</b> today</span>` : ''}</span></a></li>`; }).join('')}</ul>
 <h2>Handheld head-to-heads</h2>
 <ul class="gf-links">${hpairs.map((p) => `<li><a href="/compare/${p.slug}/">${esc(p.na)} vs ${esc(p.nb)}</a></li>`).join('')}</ul>
 <details class="gf-details"><summary>Every handheld in one table</summary><div>${hwTable(HANDHELDS)}</div></details>

@@ -76,7 +76,7 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   ok(pf.errs.length === 0, 'franchise no errors: ' + pf.errs.join('; '));
   ok(!/\{\{/.test(await pf.locator('#frModalBg').innerText()), 'franchise facts have no raw tokens');
   await pf.goto(BASE + '/?tab=facts'); await pf.waitForTimeout(400);
-  const factsTxt = await pf.locator('#factsGrid').innerText();
+  const factsTxt = await pf.locator('#factsTab').innerText();
   ok(!/\{\{/.test(factsTxt) && /\$129/.test(factsTxt), 'fun facts computed (NES 1990 $49.99 -> $129)');
   await pf.goto(BASE + '/?tab=explainer'); await pf.waitForTimeout(400);
   ok(/\$156/.test(await pf.locator('#exResult').innerText()) && (await pf.locator('#painList .pain-row').count()) >= 5, 'How it works figures computed');
