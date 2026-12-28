@@ -36273,13 +36273,17 @@
      "currency": "USD",
      "date": "2004-12-06",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/10088/the-mario-party-refuses-to-concede",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 9 Nov 2004, as published by Nintendo World Report",
+     "note": "Press release: \"Mario Party 6, Rated E for Everyone, will sell at an MSRP of $49.99.\" Includes the microphone.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37295,13 +37299,17 @@
      "currency": "USD",
      "date": "2004-11-08",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/10084/nintendo-ships-mario-power-tennis",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Nintendo Ships Mario Power Tennis\", 8 Nov 2004, as published by Nintendo World Report",
+     "note": "Press release: \"sells at an MSRP of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39112,13 +39120,17 @@
      "currency": "USD",
      "date": "2004-05-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/9264/noa-reveals-q2-release-schedule",
+     "sourceType": "press release",
+     "source": "Nintendo World Report, \"NOA Reveals Q2 Release Schedule\", 17 Feb 2004",
+     "note": "Article on Nintendo of America's schedule: \"Nintendo also lists Custom Robo with an MSRP of $39.99, ten bucks lower than the usual software price.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39466,13 +39478,17 @@
      "currency": "USD",
      "date": "2003-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/9151/prince-of-persia-now-for-gamecube",
+     "sourceType": "press release",
+     "source": "Ubisoft press release, 18 Nov 2003, as published by Nintendo World Report",
+     "note": "Press release: \"has a suggested retail price of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39670,13 +39686,17 @@
      "currency": "USD",
      "date": "2001-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/6657/tony-hawk-3-for-launch",
+     "sourceType": "press release",
+     "source": "Activision press release, 29 Oct 2001, as published by Nintendo World Report (also GameSpot, \"Tony Hawk's Pro Skater 3 to make GameCube launch\")",
+     "note": "Press release: \"will be available on retail shelves for the suggested retail price of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39806,13 +39826,17 @@
      "currency": "USD",
      "date": "2003-04-08",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/forums/index.php?topic=2641.0",
+     "sourceType": "press release",
+     "source": "Acclaim press release \"Acclaim Ships Burnout 2: Point of Impact\", 8 Apr 2003, as posted on Nintendo World Report",
+     "note": "Press release gives suggested retail prices of \"$29.99 and $49.99, respectively\" for GameCube and PlayStation 2. The GameCube figure is the lower one as written; readers at the time queried it too.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39874,13 +39898,17 @@
      "currency": "USD",
      "date": "2003-04-08",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/8495/splinter-cell-released-for-gamecube",
+     "sourceType": "press release",
+     "source": "Ubisoft press release \"Splinter Cell Released for GameCube\", 8 Apr 2003, as published by Nintendo World Report",
+     "note": "Press release: \"will have a suggested retail price of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -40500,13 +40528,17 @@
      "currency": "USD",
      "date": "2003-03-19",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/8422/nintendo-of-america-to-distribute-pokemon-e-cards",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 20 Mar 2003, as published by Nintendo World Report",
+     "note": "Press release: Ruby and Sapphire \"are available for an MSRP of $39.95 each.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -43833,13 +43865,17 @@
      "currency": "USD",
      "date": "2004-11-15",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/forums/?topic=10963",
+     "sourceType": "press release",
+     "source": "Electronic Arts press release \"Need For Speed Underground 2 Shipping\", 15 Nov 2004, as posted on Nintendo World Report",
+     "note": "Press release: \"has an MSRP of $49.99 for PlayStation 2, Xbox and Nintendo GameCube.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -43963,13 +43999,17 @@
      "currency": "USD",
      "date": "2005-08-09",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/10713/madden-nfl-06-now-available",
+     "sourceType": "press release",
+     "source": "Electronic Arts press release \"Madden NFL 06 Now Available\", 9 Aug 2005, as published by Nintendo World Report",
+     "note": "Press release: \"has an MSRP of $49.99 for the PlayStation 2 console, Xbox, Nintendo GameCube and PSP.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-press-releases-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
