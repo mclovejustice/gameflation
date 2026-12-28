@@ -36016,13 +36016,17 @@
      "currency": "USD",
      "date": "2005-11-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/10857/nintendo-announces-mario-party-7-bundle",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Nintendo Announces Mario Party 7 Bundle\", 10 Oct 2005, as published by Nintendo World Report",
+     "note": "Press release: the game \"can be purchased separately at an MSRP of $49.99 or as part of a special bundle.\" Includes the microphone.",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37203,13 +37207,17 @@
      "currency": "USD",
      "date": "2003-07-28",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/9425/nintendo-adds-four-to-players-choice-line-up",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Nintendo Adds Four to Player's Choice Line-up\", 16 Mar 2004, as published by Nintendo World Report",
+     "note": "Price-drop release states the original MSRP: \"the MSRPs for both Mario Golf: Toadstool Tour and Wario World will be reduced from $49.99 to $29.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -37750,13 +37758,17 @@
      "currency": "USD",
      "date": "2005-08-16",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/10723/sega-ships-sonic-gems-collection",
+     "sourceType": "press release",
+     "source": "Sega press release \"Sega Ships Sonic Gems Collection\", 16 Aug 2005, as published by Nintendo World Report",
+     "note": "Press release: \"is available at retailers nationwide for an MSRP of $29.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -38766,13 +38778,17 @@
      "currency": "USD",
      "date": "2004-06-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/9441/four-swords-gets-a-date",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 23 Mar 2004 (\"Four Swords Gets a Date\"), as published by Nintendo World Report",
+     "note": "Press release: \"includes one Nintendo GameCube Game Boy Advance cable at an MSRP of $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -39259,13 +39275,17 @@
      "currency": "USD",
      "date": "2003-06-23",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/9425/nintendo-adds-four-to-players-choice-line-up",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Nintendo Adds Four to Player's Choice Line-up\", 16 Mar 2004, as published by Nintendo World Report",
+     "note": "Price-drop release states the original MSRP: \"the MSRPs for both Mario Golf: Toadstool Tour and Wario World will be reduced from $49.99 to $29.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -40524,13 +40544,17 @@
      "currency": "USD",
      "date": "2003-04-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/8571/nba-street-vol-2-ships-soon",
+     "sourceType": "press release",
+     "source": "Electronic Arts press release \"NBA Street Vol. 2 Ships Soon\", 24 Apr 2003, as published by Nintendo World Report",
+     "note": "Press release: \"will be priced at US MSRP $49.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -42083,13 +42107,17 @@
      "currency": "USD",
      "date": "2003-09-08",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/9006/nintendo-quenches-gamers-thirst-for-depth",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 25 Sep 2003, as published by Nintendo World Report",
+     "note": "Press release: \"Final Fantasy Tactics Advance is available now, at an MSRP of $39.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -42220,13 +42248,17 @@
      "currency": "USD",
      "date": "2004-12-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/10173/kingdom-hearts-chain-of-memories-released",
+     "sourceType": "press release",
+     "source": "Square Enix press release \"Kingdom Hearts: Chain of Memories Released\", 7 Dec 2004, as published by Nintendo World Report",
+     "note": "Press release: \"The game carries a suggested retail price of U.S. $34.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -42365,13 +42397,17 @@
      "currency": "USD",
      "date": "2004-10-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/10010/kirbys-new-adventure-now-in-stores",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release \"Kirby's New Adventure Now in Stores\", 18 Oct 2004, as published by Nintendo World Report",
+     "note": "Press release: \"With an MSRP of $34.99, Kirby & The Amazing Mirror is a perfect stocking stuffer.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -42430,13 +42466,17 @@
      "currency": "USD",
      "date": "2003",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8533/yu-gi-oh-worldwide-released",
+     "sourceType": "press release",
+     "source": "Konami press release \"Yu-Gi-Oh! Worldwide Released\", 15 Apr 2003, as published by Nintendo World Report",
+     "note": "Press release: \"is available at an SRP of $34.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -42631,13 +42671,17 @@
      "currency": "USD",
      "date": "2003-08-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/8941/pokemon-fifth-anniversary-game-launch",
+     "sourceType": "press release",
+     "source": "Nintendo of America press release, 29 Aug 2003, as published by Nintendo World Report",
+     "note": "Press release: \"is available now at a suggested price of $34.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -43229,13 +43273,17 @@
      "currency": "USD",
      "date": "2001-11-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/6675/spyro-season-of-ice-is-now-available",
+     "sourceType": "press release",
+     "source": "Universal Interactive press release \"Spyro: Season of Ice is now available\", 1 Nov 2001, as published by Nintendo World Report",
+     "note": "Press release: \"is available at a SRP of $39.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
@@ -44904,13 +44952,17 @@
      "currency": "USD",
      "date": "2003-05-06",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8622/konami-ships-castlevania-aria-of-sorrow",
+     "sourceType": "press release",
+     "source": "Konami press release \"Konami Ships Castlevania: Aria of Sorrow\", 6 May 2003, as published by Nintendo World Report",
+     "note": "Press release: \"is available at an MSRP of $29.99.\"",
+     "priceResearch": {
+      "researched": "2026-12-28",
+      "file": "data/sources/price-research/us-nwr-archive-2026-12-28.json"
+     }
     },
     {
      "region": "UK",
