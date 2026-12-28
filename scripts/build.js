@@ -333,10 +333,29 @@ function priceCellsFor(g, ev) {
   if (!h) return `<td>—</td><td>—</td>${ev ? `<td>${chip('unknown')}</td>` : ''}`;
   return `<td>${fmt(h.amount, h.cur)}</td><td>${h.adjusted ? fmt(h.adjusted.value, h.cur) : '—'}</td>${ev ? `<td>${chip(h.status)}</td>` : ''}`;
 }
-function gameTable(list) {
+// All games page: search, console and decade filters, and sorting. Without JavaScript the full list still shows.
+function gamesFilterBar() {
+  const decades = [...new Set(GAMES.map((g) => Math.floor(g.year / 10) * 10))].sort();
+  return `<form class="gl-bar" id="glBar" role="search" onsubmit="return false" hidden>
+<label class="gl-f gl-search"><span>Search</span><input type="search" id="glQ" placeholder="Game title" autocomplete="off"></label>
+<label class="gl-f"><span>Console</span><select id="glP"><option value="">All consoles</option>${data.platforms.map((p) => `<option value="${p.key}">${esc(p.name)} (${GAMES.filter((g) => g.platform === p.key).length})</option>`).join('')}</select></label>
+<label class="gl-f"><span>Decade</span><select id="glD"><option value="">Any year</option>${decades.map((d) => `<option value="${d}">${d}s</option>`).join('')}</select></label>
+<label class="gl-f"><span>Sort by</span><select id="glS"><option value="az">A to Z</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="dear">Dearest today (US$)</option><option value="cheap">Cheapest today (US$)</option></select></label>
+<p class="gl-count" id="glCount" aria-live="polite"></p></form>`;
+}
+const GAMES_FILTER_JS = `(function(){var bar=document.getElementById('glBar');if(!bar)return;bar.hidden=false;var tb=document.querySelector('.gf-table tbody'),rows=[].slice.call(tb.rows),q=document.getElementById('glQ'),p=document.getElementById('glP'),d=document.getElementById('glD'),s=document.getElementById('glS'),c=document.getElementById('glCount'),none=document.getElementById('glNone'),wrap=document.querySelector('.gf-table-wrap');
+rows.forEach(function(r,i){r._i=i;r._t=r.getAttribute('data-t');r._y=+r.getAttribute('data-y');r._a=r.getAttribute('data-a')===''?null:+r.getAttribute('data-a')});
+function run(){var term=q.value.trim().toLowerCase(),pv=p.value,dv=d.value,n=0;rows.forEach(function(r){var ok=(!term||r._t.indexOf(term)>-1)&&(!pv||r.getAttribute('data-p')===pv)&&(!dv||Math.floor(r._y/10)*10==dv);r.hidden=!ok;if(ok)n++});
+var m=s.value,list=rows.slice();list.sort(function(a,b){if(m==='new')return b._y-a._y||a._i-b._i;if(m==='old')return a._y-b._y||a._i-b._i;if(m==='dear'||m==='cheap'){if(a._a==null&&b._a==null)return a._i-b._i;if(a._a==null)return 1;if(b._a==null)return -1;return m==='dear'?b._a-a._a:a._a-b._a}return a._i-b._i});
+var f=document.createDocumentFragment();list.forEach(function(r){f.appendChild(r)});tb.appendChild(f);c.textContent='Showing '+n+' of '+rows.length+' games';none.hidden=n>0;wrap.hidden=n===0;
+try{var u=new URLSearchParams();if(term)u.set('q',q.value.trim());if(pv)u.set('console',pv);if(dv)u.set('decade',dv);if(m!=='az')u.set('sort',m);history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:''))}catch(e){}}
+window.glReset=function(){q.value='';p.value='';d.value='';s.value='az';run()};
+try{var u=new URLSearchParams(location.search);if(u.get('q'))q.value=u.get('q');if(u.get('console'))p.value=u.get('console');if(u.get('decade'))d.value=u.get('decade');if(u.get('sort'))s.value=u.get('sort')}catch(e){}
+[q,p,d,s].forEach(function(el){el.addEventListener('input',run);el.addEventListener('change',run)});run()})();`;
+function gameTable(list, filterable) {
   const ev = list.some((g) => { const h = headline(g); return !h || h.status !== 'estimated'; });
   return `<div class="gf-table-wrap"><table class="gf-table${ev ? '' : ' tl-fit'}"><thead><tr><th scope="col">Game</th><th scope="col">Year</th><th scope="col">Launch price</th><th scope="col">Today</th>${ev ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${list.map((g) =>
-    `<tr><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
+    `<tr${filterable ? ((u) => ` data-t="${esc(g.title.toLowerCase())}" data-p="${g.platform}" data-y="${g.year}" data-a="${u && u.amount != null && u.adjusted ? Math.round(u.adjusted.value * 100) / 100 : ''}"`)(GF.priceFacts(g, 'USD')) : ''}><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
 }
 // Picture cards: one link per game, cover art (or its title card), launch price and today's money.
 function gameCards(list) {
@@ -399,7 +418,8 @@ function indexPage(kind) {
   if (kind === 'games') {
     const list = [...GAMES].sort((a, b) => a.title.localeCompare(b.title) || a.year - b.year);
     return shell({ title: `All ${GAMES.length} retro games A–Z | Gameflation`, description: `Every game in the Gameflation catalogue, with launch price and today's value.`, canonical: '/games/',
-      body: `${crumbs([['Home', '/'], ['All games', '/games/']])}<h1>All ${GAMES.length} games</h1>${gameTable(list)}` });
+      body: `${crumbs([['Home', '/'], ['All games', '/games/']])}<h1>All ${GAMES.length} games</h1>${gamesFilterBar()}${gameTable(list, true)}<p class="gl-none" id="glNone" hidden>No games match. <button type="button" class="gl-reset" onclick="glReset()">Clear the filters</button></p>`,
+      scripts: `<script>${GAMES_FILTER_JS}</script>` });
   }
   if (kind === 'consoles') {
     return shell({ title: 'Consoles | Gameflation', description: 'Retro game libraries by console, with launch prices adjusted for inflation.', canonical: '/consoles/',

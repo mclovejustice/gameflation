@@ -165,3 +165,14 @@
 .kid-check input{width:20px;height:20px}
 .kid-dlg .share-btn{min-height:44px}
 @media(max-width:520px){.kid-dlg-in{padding:12px}}
+
+/* All games: filter bar */
+.gl-bar{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end;background:var(--card);border:2px solid var(--border);padding:12px;margin:12px 0 14px;position:sticky;top:0;z-index:5}
+.gl-f{display:flex;flex-direction:column;gap:4px;flex:1 1 150px;min-width:0;font-size:12px;color:var(--text3)}
+.gl-search{flex:2 1 220px}
+.gl-f input,.gl-f select{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;background:var(--bg);color:var(--text);border:2px solid var(--border);border-radius:0;width:100%;box-sizing:border-box}
+.gl-f input:focus-visible,.gl-f select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.gl-count{flex:1 1 100%;margin:0;font-size:13px;color:var(--text2)}
+.gl-none{padding:18px;border:2px dashed var(--border);text-align:center}
+.gl-reset{font:inherit;min-height:44px;padding:8px 14px;background:var(--accent);color:#1C1233;border:0;font-weight:700;cursor:pointer}
+@media(max-width:560px){.gl-bar{position:static}}
