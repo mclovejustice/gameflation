@@ -156,3 +156,12 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 - `scripts/apply-price-research.js` is now safe to re-run on a file that was already applied.
 - Coverage after round 2 (US/UK/JP priced of total): GC 38/3/49 of 75, GBA 10/1/31 of 51, Xbox 16/2/2 of 48, Dreamcast 36/36/37 of 43, Saturn 25/26/39 of 40, Master System 9/34/18 of 40.
 - Round 3 (`us-nwr-archive-2026-12-28.json`, branch `prices-nwr-crawl`): the whole Nintendo World Report 2001–2006 news and press-release archive was crawled with Apify's cheerio-scraper (2,749 pages, 445 with a dollar price). Matching game titles against the price sentences gave 13 more US prices. The archive is now exhausted for GC/GBA; what is left needs other sources.
+
+## Franchise pages redesign, 28 Dec 2026 (branch `franchise-pages`)
+
+- `scripts/franchise-pages.js` builds the 31 franchise pages and the `/franchises/` preview cards; `src/css/franchise.css` styles them. Each page is themed from the franchise's own `color`/`color2` (ground, panel, accent derived in code, contrast checked).
+- Page: hero (title, stats, three-cover fan), price chart open on the page (rows on phones so long series never clip, columns on desktop for nine games or fewer), fact panels, then every game by decade with cover, then-and-now price, story (editorial.json, else catalogue desc), catalogue fact and Gaming Historian story where they exist, plus a shelf of other catalogue games from the series.
+- Entries without a `ref` are linked to a catalogue game when title and year agree; a linked game's sourced US price is used over the franchise list's own figure.
+- Nothing is invented and no holder text can ship: blocks with no data are left out, the build throws if a page contains bracketed holder text, and `tests/run.js` checks every franchise page.
+- Homepage Franchises tab cards now show the same three-cover fan (`f.fan`, added to the browser data at build time).
+- Still to do: credited facts from the transcript library (waiting on the YouTube pull), longer per-game stories for games with no editorial text yet.
