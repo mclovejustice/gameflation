@@ -158,7 +158,7 @@ write('assets/site.css', fill(css));
 
 // ---------------------------------------------------------------------------
 // Shared page shell for generated pages
-const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/?tab=charts', 'Fun charts'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'Childhood cost'], ['/about/methodology/', 'Methodology']];
+const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/?tab=charts', 'Fun charts'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'Childhood cost'], ['/about/methodology/', 'Methodology']];
 // The current section is marked, and the bar shows a scroll cue on phones.
 function nav(canonical, section) {
   const here = section || (canonical ? NAV_LINKS.filter(([u]) => u !== '/' && canonical.startsWith(u)).sort((a, b) => b[0].length - a[0].length).map(([u]) => u)[0] : null);
@@ -835,6 +835,7 @@ if (!only.length) {
   for (const y of YEARS) { write(`years/${y}/index.html`, yearPage(y)); pages.push(`/years/${y}/`); }
   write('years/index.html', yearsIndex()); pages.push('/years/');
   write('video-game-inflation-calculator/index.html', calculatorPage()); pages.push('/video-game-inflation-calculator/');
+  write('retro-store/index.html', require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT }).page()); pages.push('/retro-store/');
   write('compare/index.html', comparePage()); pages.push('/compare/');
   for (const p of PAIRS) { write(`compare/${p.slug}/index.html`, pairPage(p)); pages.push(`/compare/${p.slug}/`); }
   write('what-did-your-childhood-cost/index.html', childhoodPage()); pages.push('/what-did-your-childhood-cost/');
