@@ -1524,7 +1524,7 @@
   "origGBP": 249.99,
   "origJPY": 32978,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/xbox_series_s-0d2a7ef7e9ca5d9973db0afd516783569f7b535e8224d6df9ee600c913bafebe-300.jpg",
+  "img": "/art/consoles/c-43.webp",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
   "desc": "Digital-only next-gen at an accessible price. 1440p, 120fps capable. No disc drive and smaller SSD remain limitations.",
   "priceStatus": {
@@ -1537,7 +1537,16 @@
   "aliases": [
    "series s",
    "xbox series s"
-  ]
+  ],
+  "imgW": 560,
+  "imgH": 554,
+  "imgCut": true,
+  "imgCredit": {
+   "author": "Microsoft",
+   "licence": "manufacturer product image",
+   "source": "https://www.xbox.com/en-US/consoles/xbox-series-s",
+   "via": false
+  }
  },
  {
   "id": "c-44",
@@ -1550,7 +1559,7 @@
   "origGBP": 449.99,
   "origJPY": 54978,
   "units": "null",
-  "img": "https://www.inflationstation.net/img/xbox_series_x-d858efbc744a4943168f2e2c4157c2ae48784c76367650a91ade56dbc3630514-300.jpg",
+  "img": "/art/consoles/c-44.webp",
   "wiki": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
   "desc": "The most powerful console ever made at launch. 12 teraflops, 4K/120fps, 1TB NVMe SSD. Matched immediately by PS5.",
   "priceStatus": {
@@ -1564,7 +1573,16 @@
    "series x",
    "xbox series x",
    "xsx"
-  ]
+  ],
+  "imgW": 560,
+  "imgH": 520,
+  "imgCut": true,
+  "imgCredit": {
+   "author": "Microsoft",
+   "licence": "manufacturer product image",
+   "source": "https://www.xbox.com/en-US/consoles/xbox-series-x",
+   "via": false
+  }
  },
  {
   "id": "c-45",
@@ -1627,12 +1645,12 @@
    "ps5 digital edition"
   ],
   "imgCut": true,
-  "imgW": 302,
+  "imgW": 339,
   "imgH": 560,
   "imgCredit": {
-   "author": "Howardcorn33",
-   "licence": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+   "author": "Wfrmsf",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PS5DigitalEdition.png"
   }
  },
  {
@@ -2516,7 +2534,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/ROG_ALLY_-_11.jpg/330px-ROG_ALLY_-_11.jpg",
+  "img": "/art/consoles/c-71.webp",
   "wiki": "https://en.wikipedia.org/wiki/Asus_ROG_Ally",
   "desc": "A Windows handheld gaming PC with a 120 Hz screen. Launched in two models; the price is the cheaper Ryzen Z1 model.",
   "priceStatus": {
@@ -2525,9 +2543,10 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
-   "source": "https://commons.wikimedia.org/wiki/File:ROG_ALLY_-_11.jpg"
+   "author": "Asus",
+   "licence": "manufacturer product image",
+   "source": "https://rog.asus.com/gaming-handhelds/rog-ally/rog-ally-2023/",
+   "via": false
   },
   "priceSource": "https://en.wikipedia.org/wiki/Asus_ROG_Ally",
   "priceChecked": "2026-12-19",
@@ -2537,7 +2556,10 @@
    "ally"
   ],
   "added": "2026-12-19",
-  "priceNote": "The Z1 Extreme model launched first at $699.99; the cheaper Z1 model was $599.99."
+  "priceNote": "The Z1 Extreme model launched first at $699.99; the cheaper Z1 model was $599.99.",
+  "imgW": 560,
+  "imgH": 235,
+  "imgCut": true
  },
  {
   "id": "c-72",
@@ -2550,7 +2572,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Lenovo_Legion_Go.jpg/330px-Lenovo_Legion_Go.jpg",
+  "img": "/art/consoles/c-72.webp",
   "wiki": "https://en.wikipedia.org/wiki/Legion_Go",
   "desc": "A Windows handheld with an 8.8-inch screen and detachable controllers that borrow from the Switch. Price is the cheapest model at launch.",
   "priceStatus": {
@@ -2559,9 +2581,10 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
-   "source": "https://commons.wikimedia.org/wiki/File:Lenovo_Legion_Go.jpg"
+   "author": "Lenovo",
+   "licence": "manufacturer product image",
+   "source": "https://www.lenovo.com/us/en/p/handheld/legion-go/len106g0001",
+   "via": false
   },
   "priceSource": "https://en.wikipedia.org/wiki/Legion_Go",
   "priceChecked": "2026-12-19",
@@ -2569,7 +2592,10 @@
    "legion go",
    "lenovo legion go"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgW": 513,
+  "imgH": 344,
+  "imgCut": true
  },
  {
   "id": "c-73",
@@ -2582,7 +2608,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/PlayStation_Portal.jpg/330px-PlayStation_Portal.jpg",
+  "img": "/art/consoles/c-73.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_Portal",
   "desc": "A remote player that streams games from a PS5 over Wi-Fi. It cannot run games on its own.",
   "priceStatus": {
@@ -2591,9 +2617,10 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
-   "source": "https://commons.wikimedia.org/wiki/File:PlayStation_Portal.jpg"
+   "author": "Sony Interactive Entertainment",
+   "licence": "manufacturer product image",
+   "source": "https://www.playstation.com/en-us/accessories/playstation-portal-remote-player/",
+   "via": false
   },
   "priceSource": "https://en.wikipedia.org/wiki/PlayStation_Portal",
   "priceChecked": "2026-12-19",
@@ -2602,7 +2629,9 @@
    "playstation portal",
    "portal"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgW": 560,
+  "imgH": 271
  },
  {
   "id": "c-74",
@@ -2615,7 +2644,7 @@
   "origGBP": null,
   "origJPY": null,
   "units": "null",
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Analogue_pocket.png/330px-Analogue_pocket.png",
+  "img": "/art/consoles/c-74.webp",
   "wiki": "https://en.wikipedia.org/wiki/Analogue_Pocket",
   "desc": "A premium FPGA handheld that plays original Game Boy, Game Boy Color and Game Boy Advance cartridges on a very sharp screen.",
   "priceStatus": {
@@ -2624,9 +2653,10 @@
    "JPY": "unknown"
   },
   "imgCredit": {
-   "author": "Wikimedia Commons contributor",
-   "licence": "licence as shown on the file page",
-   "source": "https://commons.wikimedia.org/wiki/File:Analogue_pocket.png"
+   "author": "Analogue",
+   "licence": "manufacturer product image",
+   "source": "https://www.analogue.co/pocket",
+   "via": false
   },
   "priceSource": "https://en.wikipedia.org/wiki/Analogue_Pocket",
   "priceChecked": "2026-12-19",
@@ -2634,7 +2664,10 @@
    "analogue pocket",
    "analog pocket"
   ],
-  "added": "2026-12-19"
+  "added": "2026-12-19",
+  "imgW": 376,
+  "imgH": 560,
+  "imgCut": true
  },
  {
   "id": "c-75",
