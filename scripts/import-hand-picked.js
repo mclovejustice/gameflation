@@ -12,7 +12,7 @@ const BEST = mode === 'best-sellers';
 const src = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
 const catPath = path.join(ROOT, 'data/catalogue.json');
 const cat = JSON.parse(fs.readFileSync(catPath, 'utf8'));
-const SUFFIX = { nes: 'nes', snes: 'snes', genesis: 'mega-drive', n64: 'n64', gb: 'game-boy', ps1: 'ps1', ps2: 'ps2' };
+const SUFFIX = { nes: 'nes', snes: 'snes', genesis: 'mega-drive', n64: 'n64', gb: 'game-boy', ps1: 'ps1', ps2: 'ps2', gc: 'gamecube', gba: 'gba', xbox: 'xbox', dc: 'dreamcast', saturn: 'saturn', sms: 'master-system' };
 const REGION = { US: 'North America', UK: 'United Kingdom', JP: 'Japan' };
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const slug = (s) => norm(s.replace(/['’]/g, '')).replace(/ /g, '-');

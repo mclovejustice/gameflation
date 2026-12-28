@@ -1,0 +1,1031 @@
+[
+ {
+  "rank": 1,
+  "title": "Halo 2",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Microsoft Game Studios",
+  "developer": "Bungie",
+  "genre": "First-person shooter",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-11-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-11-11",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 8.46,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 2,
+  "title": "Halo: Combat Evolved",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Microsoft Game Studios",
+  "developer": "Bungie",
+  "genre": "First-person shooter",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-15",
+    "currency": "USD",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Microsoft press release, 8 Apr 2002",
+    "url": "https://news.microsoft.com/source/2002/04/08/halo-combat-evolved-for-xbox-tops-1-million-mark-in-record-time/",
+    "note": "Microsoft's release gives an estimated retail price of $49.99, quoted five months after launch."
+   },
+   {
+    "region": "UK",
+    "date": "2002-03-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-04-25",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 6.0,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 3,
+  "title": "Fable",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Microsoft Game Studios",
+  "developer": "Big Blue Box Studios",
+  "genre": "Action role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-09-14",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-10-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-03-17",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 3.0,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 4,
+  "title": "Grand Theft Auto: Double Pack",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Rockstar Games",
+  "developer": "Rockstar Vienna",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-04",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-01-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-07-29",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 2.49,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 5,
+  "title": "Tom Clancy's Splinter Cell",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Ubi Soft",
+  "developer": "Ubi Soft Montreal",
+  "genre": "Stealth",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-11-29",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-11-27",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 2.4,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 6,
+  "title": "Dead or Alive 3",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Tecmo",
+  "developer": "Team Ninja",
+  "genre": "Fighting",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-03-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-02-22",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 2.0,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 7,
+  "title": "Star Wars: Knights of the Old Republic",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "LucasArts",
+  "developer": "BioWare",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-07-16",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-09-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.58,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 8,
+  "title": "Counter-Strike",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Microsoft Game Studios",
+  "developer": "Ritual Entertainment / Turtle Rock Studios",
+  "genre": "First-person shooter",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-12-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-03-25",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.5,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 9,
+  "title": "Ninja Gaiden",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Tecmo",
+  "developer": "Team Ninja",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-03-02",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-05-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-03-11",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.5,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 10,
+  "title": "Grand Theft Auto: San Andreas",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Rockstar Games",
+  "developer": "Rockstar North",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-06-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-06-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.46,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 11,
+  "title": "Need for Speed: Underground 2",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "EA Games",
+  "developer": "EA Black Box",
+  "genre": "Racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-11-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-19",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.44,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 12,
+  "title": "Madden NFL 2005",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "EA Sports",
+  "developer": "EA Tiburon",
+  "genre": "Sports",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-08-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-09-17",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.42,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 13,
+  "title": "Madden NFL 06",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "EA Sports",
+  "developer": "EA Tiburon",
+  "genre": "Sports",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-08-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-09-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.41,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 14,
+  "title": "Call of Duty 2: Big Red One",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Activision",
+  "developer": "Treyarch",
+  "genre": "First-person shooter",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-11-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-11-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.39,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 15,
+  "title": "ESPN NFL 2K5",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Visual Concepts",
+  "genre": "Sports",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-07-20",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-02-04",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.38,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 16,
+  "title": "The Elder Scrolls III: Morrowind",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Bethesda Softworks",
+  "developer": "Bethesda Game Studios",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-06-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-11-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.36,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 17,
+  "title": "Star Wars: Battlefront",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "LucasArts",
+  "developer": "Pandemic Studios",
+  "genre": "Third-person shooter",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-09-21",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-09-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-10-07",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.22,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 18,
+  "title": "Project Gotham Racing",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Microsoft Game Studios",
+  "developer": "Bizarre Creations",
+  "genre": "Racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-03-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-02-22",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.2,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 19,
+  "title": "Star Wars: Battlefront II",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "LucasArts",
+  "developer": "Pandemic Studios",
+  "genre": "Action",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-11-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-10-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.17,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 20,
+  "title": "Tom Clancy's Ghost Recon",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Ubi Soft",
+  "developer": "Red Storm Entertainment",
+  "genre": "Tactical shooter",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-12-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-09-25",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.13,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ },
+ {
+  "rank": 21,
+  "title": "Need for Speed: Underground",
+  "platform": "xbox",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "EA Games",
+  "developer": "EA Black Box",
+  "genre": "Racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-17",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-11-21",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.1,
+  "salesSource": "Wikipedia, List of best-selling Xbox games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_games"
+ }
+]

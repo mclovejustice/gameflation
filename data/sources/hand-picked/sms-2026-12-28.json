@@ -1,0 +1,2002 @@
+[
+ {
+  "title": "Alex Kidd in Miracle World",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "アレックスキッドのミラクルワールド",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Sega's mascot platformer before Sonic, built into many Master System II consoles.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1986-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1986-11-01",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as アレックスキッドのミラクルワールド at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Alex Kidd in Shinobi World",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Alex Kidd's last Master System game, a parody of Shinobi.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1990",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1990",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Phantasy Star",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "ファンタシースター",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Role-playing",
+  "whyPicked": "price story",
+  "whyNote": "Sega's first big role-playing game, on a four-megabit cartridge with battery save; it sold in Japan for ¥6,000, more than a typical Mark III game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-12-20",
+    "currency": "JPY",
+    "amount": 6000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as ファンタシースター at ¥6,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Wonder Boy",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "スーパーワンダーボーイ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The first Wonder Boy, converted from the arcade.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1987-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-03-22",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as スーパーワンダーボーイ at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Wonder Boy in Monster Land",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "スーパーワンダーボーイ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action role-playing",
+  "whyPicked": "cult classic",
+  "whyNote": "The second Wonder Boy, adding shops, gold and equipment.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-08",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-01-31",
+    "currency": "JPY",
+    "amount": 5500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as スーパーワンダーボーイ at ¥5,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Wonder Boy III: The Dragon's Trap",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Westone",
+  "genre": "Action-adventure",
+  "whyPicked": "collector favourite",
+  "whyNote": "An open, explorable adventure often named among the best Master System games.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1989-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic the Hedgehog",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Ancient",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An 8-bit Sonic with its own levels, built into later Master System II consoles in Europe.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1991-11-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic the Hedgehog 2",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega / Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The 8-bit sequel, which was released before the Mega Drive game of the same name.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1992-11-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic Chaos",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "An 8-bit Sonic in which Tails is playable.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1993-11-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Shinobi",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "ＳＨＩＮＯＢＩ 忍",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A conversion of Sega's arcade ninja game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-06-19",
+    "currency": "JPY",
+    "amount": 5500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as ＳＨＩＮＯＢＩ 忍 at ¥5,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Golden Axe",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Beat 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "An 8-bit conversion of Sega's fantasy brawler.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1990",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1990",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Golden Axe Warrior",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action-adventure",
+  "whyPicked": "collector favourite",
+  "whyNote": "A top-down adventure in the style of The Legend of Zelda.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-04",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1991-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Out Run",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "アウトラン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Racing",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A conversion of Sega's arcade driving game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1987-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-06-30",
+    "currency": "JPY",
+    "amount": 5500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as アウトラン at ¥5,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Space Harrier",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Rail shooter",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A conversion of Sega's arcade shooter.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1987-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1986-12-21",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "After Burner",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "アフターバーナー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Flight action",
+  "whyPicked": "cult classic",
+  "whyNote": "A conversion of Sega's arcade jet fighter game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-12-12",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as アフターバーナー at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Hang-On",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "ハングオン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Racing",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A motorbike racer that came built into or packed in with early consoles.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1986-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1985-10-20",
+    "currency": "JPY",
+    "amount": 4300,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/segamark3/software.html",
+    "note": "Listed by Sega as ハングオン at ¥4,300."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Fantasy Zone",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "ファンタジーゾーン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Shoot 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "A colourful shooter starring the ship Opa-Opa.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1986-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1986-06-15",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as ファンタジーゾーン at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Fantasy Zone II: The Tears of Opa-Opa",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Shoot 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "The sequel to Fantasy Zone, made for the Master System first.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1987-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-10-17",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Zillion",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "赤い光弾ジリオン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "A maze adventure based on the anime Zillion.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1987-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-05-24",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as 赤い光弾ジリオン at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Psycho Fox",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Vic Tokai",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A platformer in which you switch between four animals.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1990-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "R-Type",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "Ｒ－ＴＹＰＥ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Compile",
+  "genre": "Shoot 'em up",
+  "whyPicked": "collector favourite",
+  "whyNote": "A conversion of Irem's arcade shooter.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-10-01",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as Ｒ－ＴＹＰＥ at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Castle of Illusion Starring Mickey Mouse",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "An 8-bit Mickey Mouse platformer with its own level designs.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-02",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1991-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Land of Illusion Starring Mickey Mouse",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A Mickey Mouse sequel made for 8-bit systems.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1993-04",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Asterix",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A platformer based on the French comic, popular in Europe.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1992-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Master of Darkness",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "SIMS",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A Victorian horror action game in the style of Castlevania.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1992",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Ys: The Vanished Omens",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "イース",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action role-playing",
+  "whyPicked": "cult classic",
+  "whyNote": "A conversion of Falcom's action RPG.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1989-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-10-15",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as イース at ¥5,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Double Dragon",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "ダブルドラゴン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega / Arc System Works",
+  "genre": "Beat 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "The arcade brawler, with two-player co-operative play.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-10-01",
+    "currency": "JPY",
+    "amount": 5500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as ダブルドラゴン at ¥5,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Rastan",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Taito",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A conversion of Taito's barbarian action game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1989-04",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Kenseiden",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "剣聖伝",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A samurai action game set in old Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-06-02",
+    "currency": "JPY",
+    "amount": 5500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as 剣聖伝 at ¥5,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Black Belt",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "北斗の拳",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Beat 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "A martial-arts brawler that was a Fist of the North Star game in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1986-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1986-07-20",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as 北斗の拳 at ¥5,000. The Japanese release is a Fist of the North Star (Hokuto no Ken) game; Black Belt is the reworked Western version."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "California Games",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Sports",
+  "whyPicked": "cult classic",
+  "whyNote": "Skateboarding, surfing and four other events.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1989-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Operation Wolf",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Taito",
+  "genre": "Light gun shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "Taito's arcade shooter, playable with the Light Phaser.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1990",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Streets of Rage",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Beat 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "A late 8-bit version of Sega's brawler, released in Europe and Brazil.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1993-06-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Prince of Persia",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Domark",
+  "developer": "The Kremlin",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A conversion of Jordan Mechner's platformer.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1992-10-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Micro Machines",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Codemasters",
+  "developer": "Codemasters",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Codemasters' miniature car racer.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1994-03-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The Ninja",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "忍者",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "An early top-down ninja action game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1986-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1987-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1986-11-08",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as 忍者 at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Bubble Bobble",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Taito",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A conversion of Taito's arcade game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1991-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-07-02",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Penguin Land",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "どきどきペンギンランド 宇宙大冒険",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Puzzle",
+  "whyPicked": "cult classic",
+  "whyNote": "A puzzle game with a level editor and battery save.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1988-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1988-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1987-08-18",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as どきどきペンギンランド 宇宙大冒険 at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Cyborg Hunter",
+  "platform": "sms",
+  "altTitles": {
+   "JP": "超音戦士ボーグマン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "A side-scrolling action game.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1989-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "1989-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "1988-12-01",
+    "currency": "JPY",
+    "amount": 5000,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/mastersystem/software.html",
+    "note": "Listed by Sega as 超音戦士ボーグマン at ¥5,000."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Mortal Kombat",
+  "platform": "sms",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Arena Entertainment",
+  "developer": "Probe Software",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "An 8-bit version of the arcade fighter.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1993-09-13",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]

@@ -110,3 +110,35 @@ Brief: "Gameflation — Claude implementation prompt" (Drive). Daniel asked for 
 - Box art: 97 of 100 from libretro-thumbnails (PS2 set, some via its symlinks). The three World Soccer Winning Eleven International games have no US cover there and show a title card.
 - Homepage "By console" now has a PS2 tab; the console price-ratio chart knows PS2.
 - Counts: 585 games, 100 PS2.
+
+## GameCube (28 Dec 2026, branch `content/gamecube`)
+
+- New platform `gc` (console `c-28`, slug `gamecube`, art in `art/gc/`): 75 games. Homepage "By console" has a GameCube tab; the console price-ratio chart knows GameCube.
+- **36 best-sellers**: every game on Wikipedia's list of best-selling GameCube games (1 million copies or more, accessed 28 Dec 2026), in sales order. Raw file `data/sources/best-sellers/gc-2026-12-28.json`, imported as best-sellers.
+- **39 hand-picked** (`data/sources/hand-picked/gc-2026-12-28.json`): well-known and well-reviewed games that sold under a million or have no published figure (F-Zero GX, Eternal Darkness, Viewtiful Joe, Tales of Symphonia, Fire Emblem: Path of Radiance...). No sales figure is claimed for these. Each has a one-line note in our own words.
+- Dates: North America, Europe (used for the UK) and Japan from Wikipedia's "List of GameCube games"; Japanese dates for Nintendo's own games from nintendo.co.jp.
+- Prices: **Japan 40 documented** — Nintendo's official suggested retail prices from nintendo.co.jp (`/ngc/before/n2005_b.html` and `/ngc/index.html`), all before consumption tax; bundles (bongos, GBA cable, memory card, microphone) are noted. Third-party Japanese prices are unknown. **US 8 documented** from publisher press releases archived at Nintendo World Report (Mario Kart: Double Dash!!, Mario Party 5, 1080° Avalanche, The Wind Waker, Metroid Prime 2, Ikaruga, Beyond Good & Evil, The Simpsons: Hit & Run). **UK 0.** Everything else is `unknown`; nothing was estimated. A follow-up price pass (same method as the PS2 rounds, `data/sources/price-research/`) is still to do.
+- Box art: all 75 from libretro-thumbnails (GameCube set, USA covers), resized to 480px, 7 MB in total.
+- `tests/run.js`: the "never shows free" check now ignores the developer name "Free Radical Design" (TimeSplitters 2).
+- Counts: 660 games, 75 GameCube. 804 data checks and 66 browser checks passed at this point.
+
+## Five more consoles (28 Dec 2026, same branch `content/gamecube`)
+
+Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way as GameCube. 222 games; catalogue is now 882 games on 13 platforms.
+
+| Platform (key) | Games | How chosen | Japan prices | US prices |
+| --- | --- | --- | --- | --- |
+| Game Boy Advance (`gba`) | 51 | 40 best-sellers (Wikipedia list, 1M+; Ruby/Sapphire and FireRed/LeafGreen are one entry each) + 11 hand-picked | 29 from nintendo.co.jp | 4 (Nintendo press releases) |
+| Xbox (`xbox`) | 48 | 21 best-sellers (Wikipedia list) + 27 hand-picked | 0 | 2 (Microsoft press releases) |
+| Dreamcast (`dc`) | 43 | all hand-picked (no reliable per-game sales list) | 34 from Sega | 0 |
+| Saturn (`saturn`) | 40 | all hand-picked | 29 from Sega | 0 |
+| Master System (`sms`) | 40 | all hand-picked | 18 from Sega | 0 |
+
+- Dates come from Wikipedia's per-console game lists (accessed 28 Dec 2026); the PAL date is used for the UK. Some Master System and Saturn dates are month- or year-only.
+- Japanese prices: Nintendo's Game Boy Advance software pages (`nintendo.co.jp/n08/`, before tax) and Sega's own Sega Hard Encyclopedia software lists (`sega.jp/history/hard/...`). Each was matched to the game by Japanese release date and title; where the list had no clear match the price is left unknown. Japanese Master System prices are the Mark III / Master System releases (Black Belt's is the Hokuto no Ken original).
+- **No UK price was found for any of the five consoles, and almost no US prices.** Nothing was estimated. This is the biggest gap: 13 documented US/UK prices across 297 GameCube-and-later games. Needs the same follow-up price rounds PS2 had.
+- Hand-picked notes are our own one-line descriptions; no sales figures are claimed for hand-picked games.
+- Box art: libretro-thumbnails, 480px. No cover found for GTA: Double Pack (Xbox) and Mega Man Battle Network 4 (GBA); they show a title card.
+- Homepage "By console" now has 13 tabs.
+- Halo: Combat Evolved's $49.99 comes from an April 2002 release, so it carries `observed: 2002-04-08`.
+- 1,078 data checks and 66 browser checks pass; every new tab, hub and a sample of game pages checked at 390px.

@@ -1075,6 +1075,12 @@ a.tab{display:block;text-decoration:none}
     <button class="sub-tab" onclick="switchConsole('gb',this)">🎯 GAME BOY</button>
     <button class="sub-tab" onclick="switchConsole('ps1',this)">🔵 PLAYSTATION</button>
     <button class="sub-tab" onclick="switchConsole('ps2',this)">⚫ PS2</button>
+    <button class="sub-tab" onclick="switchConsole('gc',this)">🟪 GAMECUBE</button>
+    <button class="sub-tab" onclick="switchConsole('gba',this)">🟣 GBA</button>
+    <button class="sub-tab" onclick="switchConsole('xbox',this)">🟢 XBOX</button>
+    <button class="sub-tab" onclick="switchConsole('dc',this)">🌀 DREAMCAST</button>
+    <button class="sub-tab" onclick="switchConsole('saturn',this)">🪐 SATURN</button>
+    <button class="sub-tab" onclick="switchConsole('sms',this)">🔴 MASTER SYSTEM</button>
     <span class="sub-tab-coming">MORE SOON...</span>
   </div>
 
@@ -1298,8 +1304,199 @@ a.tab{display:block;text-decoration:none}
     </div>
   </div>
 
-</div>
+  <!-- GameCube sub-panel -->
+  <div id="consolePanel-gc" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="gcSearch" placeholder="SEARCH GAMECUBE..." oninput="filterGC()">
+      <select class="pixel-select" id="gcGenre" onchange="filterGC()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="gcCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('gc','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('gc','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('gc','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('gc','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('gc','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gc/</span>
+    </div>
+    <div class="main">
+      <div id="gcGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">GAMECUBE IN DB: <span>75</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~650</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
 
+
+  <!-- Game Boy Advance sub-panel -->
+  <div id="consolePanel-gba" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="gbaSearch" placeholder="SEARCH GAME BOY ADVANCE..." oninput="filterGBA()">
+      <select class="pixel-select" id="gbaGenre" onchange="filterGBA()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="gbaCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('gba','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('gba','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('gba','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('gba','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('gba','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gba/</span>
+    </div>
+    <div class="main">
+      <div id="gbaGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">GAME BOY ADVANCE IN DB: <span>51</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~1,500</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+  <!-- Xbox sub-panel -->
+  <div id="consolePanel-xbox" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="xboxSearch" placeholder="SEARCH XBOX..." oninput="filterXBOX()">
+      <select class="pixel-select" id="xboxGenre" onchange="filterXBOX()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="xboxCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('xbox','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('xbox','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('xbox','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('xbox','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('xbox','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/xbox/</span>
+    </div>
+    <div class="main">
+      <div id="xboxGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">XBOX IN DB: <span>48</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~1,000</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+  <!-- Dreamcast sub-panel -->
+  <div id="consolePanel-dc" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="dcSearch" placeholder="SEARCH DREAMCAST..." oninput="filterDC()">
+      <select class="pixel-select" id="dcGenre" onchange="filterDC()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="dcCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('dc','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('dc','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('dc','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('dc','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('dc','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/dc/</span>
+    </div>
+    <div class="main">
+      <div id="dcGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">DREAMCAST IN DB: <span>43</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~620</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+  <!-- Saturn sub-panel -->
+  <div id="consolePanel-saturn" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="saturnSearch" placeholder="SEARCH SATURN..." oninput="filterSATURN()">
+      <select class="pixel-select" id="saturnGenre" onchange="filterSATURN()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="saturnCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('saturn','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('saturn','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('saturn','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('saturn','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('saturn','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/saturn/</span>
+    </div>
+    <div class="main">
+      <div id="saturnGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">SATURN IN DB: <span>40</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~1,100</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+
+  <!-- Master System sub-panel -->
+  <div id="consolePanel-sms" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="smsSearch" placeholder="SEARCH MASTER SYSTEM..." oninput="filterSMS()">
+      <select class="pixel-select" id="smsGenre" onchange="filterSMS()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="smsCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('sms','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('sms','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('sms','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('sms','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('sms','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/sms/</span>
+    </div>
+    <div class="main">
+      <div id="smsGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">MASTER SYSTEM IN DB: <span>40</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~320</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
+  </div>
+</div>
 
 <!-- FUN CHARTS TAB -->
 <div id="chartsTab" class="tab-content">
@@ -1633,6 +1830,12 @@ function switchConsole(console_id,btn){
     else if(console_id==='gb'){initGBFilters();renderGB();}
     else if(console_id==='ps1'){initPS1Filters();renderPS1();}
     else if(console_id==='ps2'){initPS2Filters();renderPS2();}
+    else if(console_id==='gc'){initGCFilters();renderGC();}
+    else if(console_id==='gba'){initGBAFilters();renderGBA();}
+    else if(console_id==='xbox'){initXBOXFilters();renderXBOX();}
+    else if(console_id==='dc'){initDCFilters();renderDC();}
+    else if(console_id==='saturn'){initSATURNFilters();renderSATURN();}
+    else if(console_id==='sms'){initSMSFilters();renderSMS();}
   }
   // Push URL state
   if(!_restoringUrl){
@@ -1969,6 +2172,144 @@ function filterPS2(){
   renderPS2();
 }
 
+// ══════════════════════════════════════════
+// GAMECUBE
+// ══════════════════════════════════════════
+let gcFiltered=[...GC_GAMES];
+
+function initGCFilters(){
+  const genres=[...new Set(GC_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('gcGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterGC(){
+  const s=document.getElementById('gcSearch').value.toLowerCase().trim();
+  const g=document.getElementById('gcGenre').value;
+  gcFiltered=GC_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderGC();
+}
+
+// ══════════════════════════════════════════
+// GAME BOY ADVANCE
+// ══════════════════════════════════════════
+let gbaFiltered=[...GBA_GAMES];
+
+function initGBAFilters(){
+  const genres=[...new Set(GBA_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('gbaGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterGBA(){
+  const s=document.getElementById('gbaSearch').value.toLowerCase().trim();
+  const g=document.getElementById('gbaGenre').value;
+  gbaFiltered=GBA_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderGBA();
+}
+
+// ══════════════════════════════════════════
+// XBOX
+// ══════════════════════════════════════════
+let xboxFiltered=[...XBOX_GAMES];
+
+function initXBOXFilters(){
+  const genres=[...new Set(XBOX_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('xboxGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterXBOX(){
+  const s=document.getElementById('xboxSearch').value.toLowerCase().trim();
+  const g=document.getElementById('xboxGenre').value;
+  xboxFiltered=XBOX_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderXBOX();
+}
+
+// ══════════════════════════════════════════
+// DREAMCAST
+// ══════════════════════════════════════════
+let dcFiltered=[...DC_GAMES];
+
+function initDCFilters(){
+  const genres=[...new Set(DC_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('dcGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterDC(){
+  const s=document.getElementById('dcSearch').value.toLowerCase().trim();
+  const g=document.getElementById('dcGenre').value;
+  dcFiltered=DC_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderDC();
+}
+
+// ══════════════════════════════════════════
+// SATURN
+// ══════════════════════════════════════════
+let saturnFiltered=[...SATURN_GAMES];
+
+function initSATURNFilters(){
+  const genres=[...new Set(SATURN_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('saturnGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterSATURN(){
+  const s=document.getElementById('saturnSearch').value.toLowerCase().trim();
+  const g=document.getElementById('saturnGenre').value;
+  saturnFiltered=SATURN_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderSATURN();
+}
+
+// ══════════════════════════════════════════
+// MASTER SYSTEM
+// ══════════════════════════════════════════
+let smsFiltered=[...SMS_GAMES];
+
+function initSMSFilters(){
+  const genres=[...new Set(SMS_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('smsGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterSMS(){
+  const s=document.getElementById('smsSearch').value.toLowerCase().trim();
+  const g=document.getElementById('smsGenre').value;
+  smsFiltered=SMS_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderSMS();
+}
+
 
 
 
@@ -2264,7 +2605,7 @@ function gfShowTabContent(smooth){
 
 
 // ── SORT ─────────────────────────────────────────────────────────
-const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year'};
+const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year',gc:'year',gba:'year',xbox:'year',dc:'year',saturn:'year',sms:'year'};
 
 function sortGames(console_id, method, btn){
   sortState[console_id]=method;
@@ -2280,6 +2621,12 @@ function sortGames(console_id, method, btn){
   else if(console_id==='gb'){gbFiltered.sort(sortFn);renderGB();}
   else if(console_id==='ps1'){ps1Filtered.sort(sortFn);renderPS1();}
   else if(console_id==='ps2'){ps2Filtered.sort(sortFn);renderPS2();}
+  else if(console_id==='gc'){gcFiltered.sort(sortFn);renderGC();}
+  else if(console_id==='gba'){gbaFiltered.sort(sortFn);renderGBA();}
+  else if(console_id==='xbox'){xboxFiltered.sort(sortFn);renderXBOX();}
+  else if(console_id==='dc'){dcFiltered.sort(sortFn);renderDC();}
+  else if(console_id==='saturn'){saturnFiltered.sort(sortFn);renderSATURN();}
+  else if(console_id==='sms'){smsFiltered.sort(sortFn);renderSMS();}
 }
 
 

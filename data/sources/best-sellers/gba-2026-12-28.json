@@ -1,0 +1,1962 @@
+[
+ {
+  "rank": 1,
+  "title": "Pokémon Ruby and Sapphire",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ポケットモンスター　ルビー",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Game Freak",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-03-19",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-07-25",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-11-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax. Price for each version."
+   }
+  ],
+  "reportedSales": 16.22,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 2,
+  "title": "Pokémon FireRed and LeafGreen",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ポケットモンスター　ファイアレッド",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Game Freak",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-09-07",
+    "currency": "USD",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 29 Jul 2004 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9762/nintendo-reveals-pokemon-fireleaf-pre-order-bonus",
+    "note": "Each version sold at an MSRP of $39.99 with the Game Boy Advance Wireless Adapter in the box."
+   },
+   {
+    "region": "UK",
+    "date": "2004-10-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-01-29",
+    "currency": "JPY",
+    "amount": 3619,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥3,619, before consumption tax. Price for each version."
+   }
+  ],
+  "reportedSales": 12.0,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 3,
+  "title": "Pokémon Emerald",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ポケットモンスターエメラルド",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Game Freak / Creatures Inc.",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-04-25",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-10-21",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-09-16",
+    "currency": "JPY",
+    "amount": 3619,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥3,619, before consumption tax."
+   }
+  ],
+  "reportedSales": 6.8,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 4,
+  "title": "Mario Kart: Super Circuit",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "マリオカートアドバンス",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Intelligent Systems",
+  "genre": "Kart racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-08-26",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-09-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-07-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 5.91,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 5,
+  "title": "Super Mario World: Super Mario Advance 2",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "スーパーマリオアドバンス２",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-02-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-04-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-12-14",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 5.69,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 6,
+  "title": "Super Mario Advance",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "スーパーマリオアドバンス",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-06-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-06-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-03-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 5.57,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 7,
+  "title": "Super Mario Advance 4: Super Mario Bros. 3",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "スーパーマリオアドバンス4",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-10-21",
+    "currency": "USD",
+    "amount": 34.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 30 Oct 2003 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9087/nintendo-and-santa-issue-holiday-gift-guide",
+    "note": "The release lists the game as available now at an MSRP of $34.99."
+   },
+   {
+    "region": "UK",
+    "date": "2003-10-17",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-07-11",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 5.43,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 8,
+  "title": "Namco Museum",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Namco",
+  "developer": "Mass Media",
+  "genre": "Compilation",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-06-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-12-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-12-07",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 2.96,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 9,
+  "title": "Pac-Man Collection",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Namco",
+  "developer": "Mass Media",
+  "genre": "Compilation",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-07-21",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-12-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-01-11",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 2.94,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 10,
+  "title": "Yoshi's Island: Super Mario Advance 3",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "スーパーマリオアドバンス３",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-09-24",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-10-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-09-20",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.83,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 11,
+  "title": "The Legend of Zelda: A Link to the Past and Four Swords",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ゼルダの伝説 神々のトライフォース＆４つの剣",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-12-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-03-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-03-14",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.82,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 12,
+  "title": "Pokémon Mystery Dungeon: Red Rescue Team",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ポケモン不思議のダンジョン 赤の救助隊",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Chunsoft",
+  "genre": "Roguelike",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2006-09-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2006-11-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-11-17",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/index.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.36,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 13,
+  "title": "Classic NES Series: Super Mario Bros.",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-06-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-07-09",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-02-14",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 2.27,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 14,
+  "title": "Wario Land 4",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ワリオランドアドバンス",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo R&D1",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-11-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-08-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.2,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 15,
+  "title": "Mario & Luigi: Superstar Saga",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "マリオ＆ルイージＲＰＧ",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "AlphaDream",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-17",
+    "currency": "USD",
+    "amount": 34.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 30 Oct 2003 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9087/nintendo-and-santa-issue-holiday-gift-guide",
+    "note": "The release says the game will be available Nov. 17 at an MSRP of $34.99."
+   },
+   {
+    "region": "UK",
+    "date": "2003-11-21",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-11-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.15,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 16,
+  "title": "Kirby: Nightmare in Dream Land",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "星のカービィ 夢の泉デラックス",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "HAL Laboratory",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-12-02",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-09-26",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-10-25",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.1,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 17,
+  "title": "Finding Nemo",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "THQ",
+  "developer": "Vicarious Visions",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-05-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-09-26",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.84,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 18,
+  "title": "Donkey Kong Country",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "スーパードンキーコング",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Rare",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-06-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-06-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-12-12",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.82,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 19,
+  "title": "The Legend of Zelda: The Minish Cap",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ゼルダの伝説 ふしぎのぼうし",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Capcom",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-01-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-11-04",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.76,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 20,
+  "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Konami",
+  "developer": "Konami Computer Entertainment Japan",
+  "genre": "Card battle",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "2001",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.71,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 21,
+  "title": "Frogger's Adventures: Temple of the Frog",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Konami",
+  "developer": "Konami Software Shanghai",
+  "genre": "Action",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.7,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 22,
+  "title": "Golden Sun",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "黄金の太陽　開かれし封印",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Camelot Software Planning",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-02-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-08-01",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.65,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 23,
+  "title": "Final Fantasy Tactics Advance",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Square Enix (Japan), Nintendo (overseas)",
+  "developer": "Square",
+  "genre": "Tactical role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-09-08",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-10-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-02-14",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.62,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 24,
+  "title": "Metroid Fusion",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "メトロイドフュージョン",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-17",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-11-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-02-14",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.6,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 25,
+  "title": "Kingdom Hearts: Chain of Memories",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Square Enix",
+  "developer": "Jupiter",
+  "genre": "Action role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-12-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-05-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-11-11",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.54,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 26,
+  "title": "Sonic Advance",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega / THQ",
+  "developer": "Sonic Team",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-02-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-03-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-12-20",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.51,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 27,
+  "title": "Kirby & the Amazing Mirror",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "星のカービィ　鏡の大迷宮",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Flagship / Dimps / HAL Laboratory / Arika",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-10-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-07-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-04-15",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.47,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 28,
+  "title": "Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Konami",
+  "developer": "KCEJ",
+  "genre": "Card battle",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.46,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 29,
+  "title": "Dragon Ball Z: The Legacy of Goku",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Infogrames",
+  "developer": "Webfoot",
+  "genre": "Action role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.4,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 30,
+  "title": "Mario vs. Donkey Kong",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "マリオvs.ドンキーコング",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo Software Technology",
+  "genre": "Puzzle platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-05-24",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-19",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-06-10",
+    "currency": "JPY",
+    "amount": 4571,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,571, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.37,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 31,
+  "title": "Pokémon Pinball: Ruby & Sapphire",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "ポケモンピンボール　ルビー＆サファイア",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Jupiter",
+  "genre": "Pinball",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-08-26",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-11-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-08-01",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.37,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 32,
+  "title": "The Incredibles",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "THQ",
+  "developer": "Helixe",
+  "genre": "Action",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-11-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.37,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 33,
+  "title": "Mega Man Battle Network 4: Red Sun and Blue Moon",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-06-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-09-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-12-12",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.35,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 34,
+  "title": "Harry Potter and the Chamber of Secrets",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "EA Games",
+  "developer": "Eurocom",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-15",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-11-15",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.2,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 35,
+  "title": "Disney Princess",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Disney Interactive, THQ",
+  "developer": "Art",
+  "genre": "Action",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.17,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 36,
+  "title": "Golden Sun: The Lost Age",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "黄金の太陽　失われし時代",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Camelot Software Planning",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-04-14",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-09-19",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-06-28",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.12,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 37,
+  "title": "WarioWare, Inc.: Mega Microgames!",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "メイド　イン　ワリオ",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo R&D1",
+  "genre": "Party",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-05-26",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-05-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-03-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.1,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 38,
+  "title": "F-Zero: Maximum Velocity",
+  "platform": "gba",
+  "altTitles": {
+   "JP": "F-ZERO FOR GAMEBOY ADVANCE",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "NDcube",
+  "genre": "Racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-06-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-06-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-03-21",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., Game Boy Advance software list",
+    "url": "https://www.nintendo.co.jp/n08/before/n2005_b01.html",
+    "note": "Nintendo's suggested retail price of ¥4,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.05,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 39,
+  "title": "Sonic Advance 2",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega / THQ",
+  "developer": "Sonic Team / Dimps",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-03-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-03-28",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-12-19",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.02,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ },
+ {
+  "rank": 40,
+  "title": "Spyro: Season of Ice",
+  "platform": "gba",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Universal Interactive Studios",
+  "developer": "Digital Eclipse",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2001-11-16",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": 1.0,
+  "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games"
+ }
+]

@@ -1,0 +1,1766 @@
+[
+ {
+  "rank": 1,
+  "title": "Super Smash Bros. Melee",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "大乱闘スマッシュブラザーズDX",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "HAL Laboratory",
+  "genre": "Fighting",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-12-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-05-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-11-21",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 7.41,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 2,
+  "title": "Mario Kart: Double Dash!!",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオカート ダブルダッシュ!!",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Kart racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-17",
+    "currency": "USD",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 4 Nov 2003 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9099/gamecube-sales-surge",
+    "note": "The release says the game will be available Nov. 17 at an MSRP of $49.99."
+   },
+   {
+    "region": "UK",
+    "date": "2003-11-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-11-07",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 6.88,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 3,
+  "title": "Super Mario Sunshine",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "スーパーマリオサンシャイン",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "3D platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-08-26",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-10-04",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-07-19",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 5.91,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 4,
+  "title": "The Legend of Zelda: The Wind Waker",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ゼルダの伝説 風のタクト",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-03-24",
+    "currency": "USD",
+    "amount": 49.95,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 12 Mar 2003 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/8382/wind-waker-most-pre-ordered-game-in-history",
+    "note": "Suggested retail price of $49.95, quoted two weeks before launch for pre-orders that came with the Ocarina of Time bonus disc."
+   },
+   {
+    "region": "UK",
+    "date": "2003-05-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-12-13",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 4.43,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 5,
+  "title": "Luigi's Mansion",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ルイージマンション",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-05-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-09-14",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 3.33,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 6,
+  "title": "Metroid Prime",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "メトロイドプライム",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Retro Studios",
+  "genre": "First-person adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-03-21",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-02-28",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.84,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 7,
+  "title": "Animal Crossing",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "どうぶつの森+",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Life simulation",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-09-16",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-09-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-12-14",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax. Sold in Japan as Dōbutsu no Mori+ with a Memory Card 59 in the box."
+   }
+  ],
+  "reportedSales": 2.7,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 8,
+  "title": "Mario Party 4",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオパーティ4",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Hudson Soft",
+  "genre": "Party",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-10-21",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-11-29",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-11-08",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.46,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 9,
+  "title": "Pokémon Colosseum",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ポケモンコロシアム",
+   "EU": null
+  },
+  "publisher": "Nintendo / The Pokémon Company",
+  "developer": "Genius Sonority",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-03-22",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-05-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-11-21",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.41,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 10,
+  "title": "Mario Party 5",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオパーティ5",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Hudson Soft",
+  "genre": "Party",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-11-11",
+    "currency": "USD",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 4 Nov 2003 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9099/gamecube-sales-surge",
+    "note": "The release says Mario Party 5 launches Nov. 11 at an MSRP of $49.99."
+   },
+   {
+    "region": "UK",
+    "date": "2003-12-05",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-11-28",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 2.17,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 11,
+  "title": "Mario Party 7",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオパーティ7",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Hudson Soft",
+  "genre": "Party",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-11-07",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2006-01-27",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-11-10",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax. Microphone included in the box."
+   }
+  ],
+  "reportedSales": 2.08,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 12,
+  "title": "Paper Mario: The Thousand-Year Door",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ペーパーマリオRPG",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Intelligent Systems",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-10-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-07-22",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.91,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 13,
+  "title": "Star Fox Adventures",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "スターフォックスアドベンチャー",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Rare",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-09-23",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-11-22",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-09-27",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.82,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 14,
+  "title": "Sonic Adventure 2: Battle",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team USA",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-02-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-05-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-12-20",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.73,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 15,
+  "title": "Mario Party 6",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオパーティ6",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Hudson Soft",
+  "genre": "Party",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-12-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-03-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-11-18",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.63,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 16,
+  "title": "Pikmin",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ピクミン",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Real-time strategy",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-12-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-06-14",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2001-10-26",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.6,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 17,
+  "title": "Resident Evil 4",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom Production Studio 4",
+  "genre": "Survival horror",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-01-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-03-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-01-27",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.6,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 18,
+  "title": "Sonic Adventure DX: Director's Cut",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-06-17",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-06-27",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-06-19",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.6,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 19,
+  "title": "Super Mario Strikers",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "スーパーマリオストライカーズ",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Next Level Games",
+  "genre": "Sports (football)",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-12-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-11-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2006-01-19",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (current titles page)",
+    "url": "https://www.nintendo.co.jp/ngc/index.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.6,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 20,
+  "title": "The Legend of Zelda: Twilight Princess",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ゼルダの伝説 トワイライトプリンセス",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Action-adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2006-12-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2006-12-15",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2006-12-02",
+    "currency": "JPY",
+    "amount": 6476,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (current titles page)",
+    "url": "https://www.nintendo.co.jp/ngc/index.html",
+    "note": "Nintendo's suggested retail price of ¥6,476, before consumption tax. In Japan the GameCube version was sold only through Nintendo's online store; the price excludes tax and postage."
+   }
+  ],
+  "reportedSales": 1.43,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 21,
+  "title": "Pokémon XD: Gale of Darkness",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ポケモンXD 闇の旋風ダーク・ルギア",
+   "EU": null
+  },
+  "publisher": "Nintendo / The Pokémon Company",
+  "developer": "Genius Sonority",
+  "genre": "Role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-10-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-11-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-08-04",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.42,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 22,
+  "title": "Sonic Heroes",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team USA",
+  "genre": "Platformer",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-01-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-02-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-12-30",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.42,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 23,
+  "title": "Sonic Mega Collection",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Compilation",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-03-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-12-19",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.37,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 24,
+  "title": "Resident Evil",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom Production Studio 4",
+  "genre": "Survival horror",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-04-30",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-09-13",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-03-22",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.35,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 25,
+  "title": "Kirby Air Ride",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "カービィのエアライド",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "HAL Laboratory",
+  "genre": "Racing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-10-13",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-02-27",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-07-11",
+    "currency": "JPY",
+    "amount": 5800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.35,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 26,
+  "title": "Final Fantasy Crystal Chronicles",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ファイナルファンタジー・クリスタルクロニクル",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "The Game Designers Studio#Publishingandsubsidiaries",
+  "genre": "Action role-playing",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-02-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-03-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-08-08",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax. GBA cable included in the box."
+   }
+  ],
+  "reportedSales": 1.3,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 27,
+  "title": "Resident Evil Zero",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Capcom",
+  "developer": "Capcom Production Studio 3 / Tose",
+  "genre": "Survival horror",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2002-11-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-03-07",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-11-21",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.25,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 28,
+  "title": "Mario Golf: Toadstool Tour",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオゴルフ ファミリーツアー",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Camelot Software Planning",
+  "genre": "Sports (golf)",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-07-28",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-06-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-09-05",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.22,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 29,
+  "title": "Donkey Konga",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ドンキーコンガ",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Namco",
+  "genre": "Rhythm",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-09-27",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-10-15",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-12-12",
+    "currency": "JPY",
+    "amount": 6800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,800, before consumption tax. Sold with the DK Bongos (Taru Konga) controller in the box."
+   }
+  ],
+  "reportedSales": 1.18,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 30,
+  "title": "Mario Power Tennis",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "マリオテニスGC",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Camelot Software Planning",
+  "genre": "Sports (tennis)",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-11-08",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-02-25",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-10-28",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.16,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 31,
+  "title": "Star Wars Rogue Squadron II: Rogue Leader",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "LucasArts",
+  "developer": "Factor 5 / LucasArts",
+  "genre": "Flight action",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2001-11-18",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2002-05-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2002-03-22",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.13,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 32,
+  "title": "Pikmin 2",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "ピクミン2",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Nintendo EAD",
+  "genre": "Real-time strategy",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-08-30",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2004-10-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2004-04-29",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.12,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 33,
+  "title": "Metroid Prime 2: Echoes",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "メトロイドプライム2 ダークエコーズ",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Retro Studios",
+  "genre": "First-person adventure",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2004-11-15",
+    "currency": "USD",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "official publisher press release",
+    "source": "Nintendo of America press release, 8 Oct 2004 (Nintendo World Report archive)",
+    "url": "https://www.nintendoworldreport.com/pr/9988/metroid-pre-order-bonus",
+    "note": "The release says Metroid Prime 2 Echoes will sell at an MSRP of $49.99."
+   },
+   {
+    "region": "UK",
+    "date": "2004-11-26",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-05-26",
+    "currency": "JPY",
+    "amount": 6476,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥6,476, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.1,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 34,
+  "title": "Soulcalibur II",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Namco",
+  "developer": "Project Soul",
+  "genre": "Fighting",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2003-08-26",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2003-09-26",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2003-03-27",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.09,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 35,
+  "title": "Mario Superstar Baseball",
+  "platform": "gc",
+  "altTitles": {
+   "JP": "スーパーマリオスタジアム ミラクルベースボール",
+   "EU": null
+  },
+  "publisher": "Nintendo",
+  "developer": "Namco / Now Production",
+  "genre": "Sports (baseball)",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-08-29",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-11-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-07-21",
+    "currency": "JPY",
+    "amount": 5524,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Nintendo Co., Ltd., GameCube software list (titles released up to December 2005)",
+    "url": "https://www.nintendo.co.jp/ngc/before/n2005_b.html",
+    "note": "Nintendo's suggested retail price of ¥5,524, before consumption tax."
+   }
+  ],
+  "reportedSales": 1.05,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ },
+ {
+  "rank": 36,
+  "title": "Sonic Gems Collection",
+  "platform": "gc",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic Team",
+  "genre": "Compilation",
+  "releases": [
+   {
+    "region": "US",
+    "date": "2005-08-16",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price was not located in this research pass."
+   },
+   {
+    "region": "UK",
+    "date": "2005-09-30",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+   },
+   {
+    "region": "JP",
+    "date": "2005-08-11",
+    "currency": "JPY",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A Japanese launch price was not located in this research pass."
+   }
+  ],
+  "reportedSales": 1.0,
+  "salesSource": "Wikipedia, List of best-selling GameCube video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_GameCube_video_games"
+ }
+]
