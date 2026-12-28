@@ -1,5 +1,5 @@
 {
- "_about": "Retro store gift list. url is the affiliate link once there is one; until then the page links to an Amazon search for `search`. band: a under $25, b $25-60, c $60-150, d $150+ (guide only, from published gift guides and maker prices, Dec 2026). type, franchise and console drive the page filters; leave franchise or console null when a gift is not tied to one.",
+ "_about": "Retro store gift list. url is the affiliate link once there is one; until then the page links to an Amazon search for `search`. band: a under $25, b $25-60, c $60-150, d $150+ (guide only, from published gift guides and maker prices, Dec 2026). type, franchise and console drive the page filters; leave franchise or console null when a gift is not tied to one. shop is amazon or etsy; without a url the page links to that shop's search for `search`.",
  "bands": {
   "a": "Under $25",
   "b": "$25–60",
@@ -20,7 +20,8 @@
    "url": null,
    "type": "Drinkware",
    "franchise": null,
-   "console": "NES"
+   "console": "NES",
+   "shop": "amazon"
   },
   {
    "id": "ghost-light",
@@ -35,7 +36,8 @@
    "url": null,
    "type": "Lights",
    "franchise": "Pac-Man",
-   "console": "Arcade"
+   "console": "Arcade",
+   "shop": "amazon"
   },
   {
    "id": "game-boy-light",
@@ -50,7 +52,8 @@
    "url": null,
    "type": "Lights",
    "franchise": null,
-   "console": "Game Boy"
+   "console": "Game Boy",
+   "shop": "amazon"
   },
   {
    "id": "tamagotchi",
@@ -65,7 +68,8 @@
    "url": null,
    "type": "Toys and games",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "warp-pipe-mug",
@@ -80,7 +84,8 @@
    "url": null,
    "type": "Drinkware",
    "franchise": "Super Mario",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "oregon-trail",
@@ -95,7 +100,8 @@
    "url": null,
    "type": "Toys and games",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "simon",
@@ -110,7 +116,8 @@
    "url": null,
    "type": "Toys and games",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "ocarina",
@@ -125,7 +132,8 @@
    "url": null,
    "type": "Replicas",
    "franchise": "Zelda",
-   "console": "Nintendo 64"
+   "console": "Nintendo 64",
+   "shop": "amazon"
   },
   {
    "id": "patent-prints",
@@ -140,7 +148,8 @@
    "url": null,
    "type": "Wall art",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "ps2-hdmi",
@@ -155,7 +164,8 @@
    "url": null,
    "type": "Controllers and add-ons",
    "franchise": null,
-   "console": "PlayStation"
+   "console": "PlayStation",
+   "shop": "amazon"
   },
   {
    "id": "retro-receiver",
@@ -170,7 +180,8 @@
    "url": null,
    "type": "Controllers and add-ons",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "tetris-light",
@@ -185,7 +196,8 @@
    "url": null,
    "type": "Lights",
    "franchise": "Tetris",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "gb-alarm",
@@ -200,7 +212,8 @@
    "url": null,
    "type": "Clocks and watches",
    "franchise": "Super Mario",
-   "console": "Game Boy"
+   "console": "Game Boy",
+   "shop": "amazon"
   },
   {
    "id": "question-lamp",
@@ -215,7 +228,8 @@
    "url": null,
    "type": "Lights",
    "franchise": "Super Mario",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "piranha-light",
@@ -230,7 +244,8 @@
    "url": null,
    "type": "Lights",
    "franchise": "Super Mario",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "triforce-light",
@@ -245,7 +260,8 @@
    "url": null,
    "type": "Lights",
    "franchise": "Zelda",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "retro-keyboard",
@@ -260,7 +276,8 @@
    "url": null,
    "type": "Controllers and add-ons",
    "franchise": null,
-   "console": "NES"
+   "console": "NES",
+   "shop": "amazon"
   },
   {
    "id": "pixel-frames",
@@ -275,7 +292,8 @@
    "url": null,
    "type": "Wall art",
    "franchise": null,
-   "console": "Genesis"
+   "console": "Genesis",
+   "shop": "amazon"
   },
   {
    "id": "gb-watch",
@@ -290,7 +308,8 @@
    "url": null,
    "type": "Clocks and watches",
    "franchise": null,
-   "console": "Game Boy"
+   "console": "Game Boy",
+   "shop": "amazon"
   },
   {
    "id": "sn30",
@@ -305,7 +324,8 @@
    "url": null,
    "type": "Controllers and add-ons",
    "franchise": null,
-   "console": "Super Nintendo"
+   "console": "Super Nintendo",
+   "shop": "amazon"
   },
   {
    "id": "atari-2600-plus",
@@ -320,7 +340,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": null,
-   "console": "Atari"
+   "console": "Atari",
+   "shop": "amazon"
   },
   {
    "id": "super-pocket",
@@ -335,7 +356,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": null,
-   "console": "Arcade"
+   "console": "Arcade",
+   "shop": "amazon"
   },
   {
    "id": "micro-player",
@@ -350,7 +372,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": "Pac-Man",
-   "console": "Arcade"
+   "console": "Arcade",
+   "shop": "amazon"
   },
   {
    "id": "game-and-watch",
@@ -365,7 +388,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": "Super Mario",
-   "console": "Game & Watch"
+   "console": "Game & Watch",
+   "shop": "amazon"
   },
   {
    "id": "neogeo-mini",
@@ -380,7 +404,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": null,
-   "console": "Neo Geo"
+   "console": "Neo Geo",
+   "shop": "amazon"
   },
   {
    "id": "c64-mini",
@@ -395,7 +420,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": null,
-   "console": "Commodore 64"
+   "console": "Commodore 64",
+   "shop": "amazon"
   },
   {
    "id": "tiny-arcade-atari",
@@ -410,7 +436,8 @@
    "url": null,
    "type": "Mini consoles",
    "franchise": null,
-   "console": "Atari"
+   "console": "Atari",
+   "shop": "amazon"
   },
   {
    "id": "game-console-book",
@@ -425,7 +452,8 @@
    "url": null,
    "type": "Books",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "console-wars",
@@ -440,7 +468,8 @@
    "url": null,
    "type": "Books",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "ultimate-history",
@@ -455,7 +484,8 @@
    "url": null,
    "type": "Books",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "gb-box-art",
@@ -470,7 +500,8 @@
    "url": null,
    "type": "Books",
    "franchise": null,
-   "console": "Game Boy"
+   "console": "Game Boy",
+   "shop": "amazon"
   },
   {
    "id": "hyrule-historia",
@@ -485,7 +516,8 @@
    "url": null,
    "type": "Books",
    "franchise": "Zelda",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "masters-of-doom",
@@ -500,7 +532,8 @@
    "url": null,
    "type": "Books",
    "franchise": "Doom",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "blood-sweat-pixels",
@@ -515,7 +548,8 @@
    "url": null,
    "type": "Books",
    "franchise": null,
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "master-sword",
@@ -530,7 +564,8 @@
    "url": null,
    "type": "Replicas",
    "franchise": "Zelda",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "zelda-monopoly",
@@ -545,7 +580,8 @@
    "url": null,
    "type": "Toys and games",
    "franchise": "Zelda",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "mario-chess",
@@ -560,7 +596,8 @@
    "url": null,
    "type": "Toys and games",
    "franchise": "Super Mario",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "lego-game-boy",
@@ -575,7 +612,8 @@
    "url": null,
    "type": "LEGO",
    "franchise": null,
-   "console": "Game Boy"
+   "console": "Game Boy",
+   "shop": "amazon"
   },
   {
    "id": "lego-pac-man",
@@ -590,7 +628,8 @@
    "url": null,
    "type": "LEGO",
    "franchise": "Pac-Man",
-   "console": "Arcade"
+   "console": "Arcade",
+   "shop": "amazon"
   },
   {
    "id": "lego-deku-tree",
@@ -605,7 +644,8 @@
    "url": null,
    "type": "LEGO",
    "franchise": "Zelda",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "ps-icons-light",
@@ -620,7 +660,8 @@
    "url": null,
    "type": "Lights",
    "franchise": null,
-   "console": "PlayStation"
+   "console": "PlayStation",
+   "shop": "amazon"
   },
   {
    "id": "sonic-encyclopedia",
@@ -635,7 +676,8 @@
    "url": null,
    "type": "Books",
    "franchise": "Sonic",
-   "console": "Genesis"
+   "console": "Genesis",
+   "shop": "amazon"
   },
   {
    "id": "mario-encyclopedia",
@@ -650,7 +692,8 @@
    "url": null,
    "type": "Books",
    "franchise": "Super Mario",
-   "console": null
+   "console": null,
+   "shop": "amazon"
   },
   {
    "id": "mega-drive-works",
@@ -665,7 +708,8 @@
    "url": null,
    "type": "Books",
    "franchise": null,
-   "console": "Genesis"
+   "console": "Genesis",
+   "shop": "amazon"
   },
   {
    "id": "poke-ball",
@@ -680,7 +724,136 @@
    "url": null,
    "type": "Replicas",
    "franchise": "Pokémon",
-   "console": null
+   "console": null,
+   "shop": "amazon"
+  },
+  {
+   "id": "etsy-timeline-poster",
+   "name": "History of video game systems poster",
+   "maker": "Etsy makers",
+   "why": "A timeline of every major console on one print. Framed, it carries a whole game room wall.",
+   "band": "b",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "frame",
+   "search": "history of video game systems poster",
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-teardown-art",
+   "name": "Framed Game Boy teardown art",
+   "maker": "Etsy makers",
+   "why": "A real handheld taken apart, labelled and mounted behind glass. The grown-up way to hang a console on the wall.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "frame",
+   "search": "framed disassembled Game Boy art",
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": "Game Boy",
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-led-sign",
+   "name": "Personalised gamer LED sign",
+   "maker": "Etsy makers",
+   "why": "Their gamertag or name in lights. Made to order, so allow time for delivery.",
+   "band": "b",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "lamp",
+   "search": "personalized gamer LED sign",
+   "url": null,
+   "type": "Lights",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-valet-tray",
+   "name": "Console-shaped desk tray",
+   "maker": "Etsy makers",
+   "why": "A wooden catch-all shaped like a handheld, for keys, coins and controllers.",
+   "band": "b",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "hand",
+   "search": "gamer valet tray wooden handheld console",
+   "url": null,
+   "type": "Desk and storage",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-patent-prints",
+   "name": "Console patent prints",
+   "maker": "Etsy makers",
+   "why": "Blueprint-style prints of classic consoles and controllers, sold singly or as sets.",
+   "band": "a",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "frame",
+   "search": "retro console patent print",
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-cart-stand",
+   "name": "Cartridge display stands",
+   "maker": "Etsy makers",
+   "why": "Stands and wall frames that show off loose NES, SNES, N64 or Game Boy cartridges. The gift for a collector with a drawer full.",
+   "band": "a",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "cart",
+   "search": "game cartridge display stand",
+   "url": null,
+   "type": "Desk and storage",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-pixel-art",
+   "name": "Framed pixel art and shadow boxes",
+   "maker": "Etsy makers",
+   "why": "Sprites and scenes from the 8-bit and 16-bit years, framed for a shelf or wall.",
+   "band": "b",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "frame",
+   "search": "pixel art video game framed shadow box",
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-coasters",
+   "name": "Engraved gamer coasters",
+   "maker": "Etsy makers",
+   "why": "Wooden coasters engraved with controllers and consoles. Many sellers will add a name.",
+   "band": "a",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "cart",
+   "search": "engraved video game coasters wood",
+   "url": null,
+   "type": "Drinkware",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
   }
  ]
 }
