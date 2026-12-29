@@ -85,10 +85,11 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert.strictEqual((h.match(/rel="(sponsored )?nofollow noopener"/g) || []).length, st.items.length);
     // no tracking ID is configured until the owner supplies one, and then no link may carry any other
     const tags = [...h.matchAll(/[?&]tag=([^"&]+)/g)].map((m) => m[1]);
-    if (!aff.amazonTag) { assert.strictEqual(tags.length, 0, 'a tracking ID appears with none configured'); assert(!/Amazon Associate/.test(h), 'claims Associates membership with no tracking ID'); }
-    else assert(tags.every((x) => x === encodeURIComponent(aff.amazonTag)));
+    const usTag = ((aff.amazon || {}).US || {}).tag, ukTag = ((aff.amazon || {}).UK || {}).tag;
+    if (!usTag && !ukTag) { assert.strictEqual(tags.length, 0, 'a tracking ID appears with none configured'); assert(!/Amazon Associate/.test(h), 'claims Associates membership with no tracking ID'); }
+    else assert(tags.every((x) => [usTag, ukTag].filter(Boolean).map(encodeURIComponent).includes(x)));
     const orig = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store-original-ids.json'), 'utf8')), ids = new Set(st.items.map((i) => i.id));
-    assert.strictEqual(orig.length, 53); orig.forEach((id) => assert(ids.has(id), 'original gift removed: ' + id));
+    assert.strictEqual(orig.length, 52); // Simon removed on the owner's say-so, 29 Dec orig.forEach((id) => assert(ids.has(id), 'original gift removed: ' + id));
     const asins = st.items.map((i) => i.asin).filter(Boolean), urls = st.items.map((i) => i.url).filter(Boolean), names = st.items.map((i) => i.name.toLowerCase());
     assert.strictEqual(new Set(asins).size, asins.length, 'duplicate ASIN'); assert.strictEqual(new Set(urls).size, urls.length, 'duplicate url'); assert.strictEqual(new Set(names).size, names.length, 'duplicate gift name');
     const links = [...h.matchAll(/<li class="rs-c"[^>]*><a href="([^"]+)"/g)].map((m) => m[1]);
@@ -103,7 +104,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('gift picks: two or three relevant gifts, never an empty section, and the homepage links to the store', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), by = Object.fromEntries(st.items.map((i) => [i.id, i]));
     const read = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
-    const picks = (h) => { const m = h.match(/<section class="rs-rec"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)" data-w="rec"/g)].map((x) => by[x[1]]) : null; };
+    const picks = (h) => { const m = h.match(/<section class="rs-rec"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)"[^>]*data-w="rec"/g)].map((x) => by[x[1]]) : null; };
     let withPicks = 0;
     for (const g of games) { const h = read('games/' + g.id), p = picks(h); assert.strictEqual((h.match(/class="rs-rec"/g) || []).length, p ? 1 : 0); if (!p) continue; withPicks++; assert(p.length >= 2 && p.length <= 3 && p.every(Boolean) && new Set(p).size === p.length, g.id); assert(h.indexOf('class="rs-rec"') > h.indexOf('class="gf-answer"'), g.id + ': gifts sit above the price answer'); }
     assert(withPicks > 300, 'only ' + withPicks + ' game pages carry gift picks');

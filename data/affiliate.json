@@ -1,6 +1,14 @@
 {
- "_about": "One place for affiliate tracking. Leave a value as null until the programme has approved the site. amazonTag is the Associates tracking ID (for example yourname-20); it is added to every Amazon link built from an ASIN or a search. etsyLinkTemplate is the deep-link pattern from Etsy's affiliate network with {url} where the encoded Etsy address goes. A per-item url in store.json always wins and is never rewritten.",
- "amazonTag": null,
- "amazonDomain": "www.amazon.com",
+ "_about": "One place for affiliate tracking. Leave a value as null until the programme has approved the site. Amazon runs a separate Associates account per country, so each country has its own tracking ID here. US is the default for every link. A visitor who has picked pounds on the site is sent to the UK shop with the UK ID, but only once amazon.UK.tag is filled in. etsyLinkTemplate is the deep-link pattern from Etsy's affiliate network with {url} where the encoded Etsy address goes. A per-item url in store.json always wins and is never rewritten.",
+ "amazon": {
+  "US": {
+   "domain": "www.amazon.com",
+   "tag": "gameflation-20"
+  },
+  "UK": {
+   "domain": "www.amazon.co.uk",
+   "tag": null
+  }
+ },
  "etsyLinkTemplate": null
 }
