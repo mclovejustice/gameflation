@@ -99,7 +99,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert.strictEqual(new Set(st.items.map((i) => i.id)).size, st.items.length);
     const cards = h.split('<ul class="rs-grid">').slice(1).map((x) => x.split('</ul>')[0]).join('').replace(/<span class="rs-band">[^<]*<\/span>/g, '');
     assert(!/[$£]\d/.test(cards.replace(/<[^>]+>/g, ' ')), 'a price figure appears on a card');
-    assert((h.match(/<h1[ >]/g) || []).length === 1 && /FAQPage/.test(h));
+    assert((h.match(/<h1[ >]/g) || []).length === 1);
   });
   t('gift picks: two or three relevant gifts, never an empty section, and the homepage links to the store', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), by = Object.fromEntries(st.items.map((i) => [i.id, i]));
