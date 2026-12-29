@@ -17,8 +17,8 @@
   var storageOk = (function () { try { localStorage.setItem('gfTest', '1'); localStorage.removeItem('gfTest'); return true; } catch (e) { return false; } })();
   function load(k) { if (!storageOk) return null; try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function save(k, v) { if (!storageOk) return false; try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
-  function market() { var m = load('gfMarket'); return CUR[m] ? m : null; }
-  function rememberMarket(c) { save('gfMarket', c); }
+  function market() { var m = GF.readMarket(); return CUR[m] ? m : null; }
+  function rememberMarket(c) { GF.writeMarket(c); }
 
   function chip(st) { if (st === 'estimated') return ''; var s = GF.STATUS[st] || GF.STATUS.unknown; return '<span class="ev-chip ev-' + st + '" title="' + esc(s.help) + '">' + s.short + '</span>'; }
   function hrs(h) { return h ? h.hours.toFixed(1) + 'h' : 'unavailable'; }

@@ -1,0 +1,885 @@
+game id,title,platform,region,date before,date after,evidence URL
+super-mario-bros-nes,Super Mario Bros.,nes,US,1985,1985-10,https://en.wikipedia.org/wiki/Super_Mario_Bros.
+super-mario-bros-nes,Super Mario Bros.,nes,UK,1985,1987-05-15,https://en.wikipedia.org/wiki/Super_Mario_Bros.
+super-mario-bros-nes,Super Mario Bros.,nes,JP,1985,1985-09-13,https://en.wikipedia.org/wiki/Super_Mario_Bros.
+duck-hunt-nes,Duck Hunt,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Duck_Hunt
+duck-hunt-nes,Duck Hunt,nes,UK,1985,1987-08-15,https://en.wikipedia.org/wiki/Duck_Hunt
+duck-hunt-nes,Duck Hunt,nes,JP,1985,1984-04-21,https://en.wikipedia.org/wiki/Duck_Hunt
+super-mario-bros-3-nes,Super Mario Bros. 3,nes,US,1990,1990-02-12,https://en.wikipedia.org/wiki/Super_Mario_Bros._3
+super-mario-bros-3-nes,Super Mario Bros. 3,nes,UK,1990,1991-08-29,https://en.wikipedia.org/wiki/Super_Mario_Bros._3
+super-mario-bros-3-nes,Super Mario Bros. 3,nes,JP,1990,1988-10-23,https://en.wikipedia.org/wiki/Super_Mario_Bros._3
+tetris-nes,Tetris,nes,US,1989,1989-11,https://en.wikipedia.org/wiki/Tetris_%28NES_video_game%29
+tetris-nes,Tetris,nes,UK,1989,1990-02-23,https://en.wikipedia.org/wiki/Tetris_%28NES_video_game%29
+super-mario-bros-2-nes,Super Mario Bros. 2,nes,US,1988,1988-10-09,https://en.wikipedia.org/wiki/Super_Mario_Bros._2
+super-mario-bros-2-nes,Super Mario Bros. 2,nes,UK,1988,1989-04-28,https://en.wikipedia.org/wiki/Super_Mario_Bros._2
+dr-mario-nes,Dr. Mario,nes,US,1990,1990-10,https://en.wikipedia.org/wiki/Dr._Mario
+dr-mario-nes,Dr. Mario,nes,UK,1990,1991-06-27,https://en.wikipedia.org/wiki/Dr._Mario
+dr-mario-nes,Dr. Mario,nes,JP,1990,1990-07-27,https://en.wikipedia.org/wiki/Dr._Mario
+zelda-ii-the-adventure-of-link-nes,Zelda II: The Adventure of Link,nes,US,1988,1988-12-01,https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link
+zelda-ii-the-adventure-of-link-nes,Zelda II: The Adventure of Link,nes,UK,1988,1988-09-26,https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link
+zelda-ii-the-adventure-of-link-nes,Zelda II: The Adventure of Link,nes,JP,1988,1987-01-14,https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link
+excitebike-nes,Excitebike,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Excitebike
+excitebike-nes,Excitebike,nes,JP,1985,1984-11-30,https://en.wikipedia.org/wiki/Excitebike
+golf-nes,Golf,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Golf_%281984_video_game%29
+golf-nes,Golf,nes,JP,1985,1984-05-01,https://en.wikipedia.org/wiki/Golf_%281984_video_game%29
+kung-fu-nes,Kung Fu,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Kung-Fu_Master_%28video_game%29
+kung-fu-nes,Kung Fu,nes,UK,1985,1987,https://en.wikipedia.org/wiki/Kung-Fu_Master_%28video_game%29
+kung-fu-nes,Kung Fu,nes,JP,1985,1985-06-21,https://en.wikipedia.org/wiki/Kung-Fu_Master_%28video_game%29
+metroid-nes,Metroid,nes,US,1987,1987-08,https://en.wikipedia.org/wiki/Metroid_%28video_game%29
+metroid-nes,Metroid,nes,UK,1987,1988-01,https://en.wikipedia.org/wiki/Metroid_%28video_game%29
+metroid-nes,Metroid,nes,JP,1987,1986-08-06,https://en.wikipedia.org/wiki/Metroid_%28video_game%29
+ice-hockey-nes,Ice Hockey,nes,US,1988,1988-03,https://en.wikipedia.org/wiki/Ice_Hockey_%281988_video_game%29
+ice-hockey-nes,Ice Hockey,nes,UK,1988,1988-04-15,https://en.wikipedia.org/wiki/Ice_Hockey_%281988_video_game%29
+ice-hockey-nes,Ice Hockey,nes,JP,1988,1988-01-21,https://en.wikipedia.org/wiki/Ice_Hockey_%281988_video_game%29
+pro-wrestling-nes,Pro Wrestling,nes,US,1987,1987-03,https://en.wikipedia.org/wiki/Pro_Wrestling_%28NES_video_game%29
+pro-wrestling-nes,Pro Wrestling,nes,UK,1987,1987-09-15,https://en.wikipedia.org/wiki/Pro_Wrestling_%28NES_video_game%29
+pro-wrestling-nes,Pro Wrestling,nes,JP,1987,1986-10-21,https://en.wikipedia.org/wiki/Pro_Wrestling_%28NES_video_game%29
+tennis-nes,Tennis,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Tennis_%281984_video_game%29
+tennis-nes,Tennis,nes,JP,1985,1984-01-14,https://en.wikipedia.org/wiki/Tennis_%281984_video_game%29
+volleyball-nes,Volleyball,nes,US,1987,1987-03,https://en.wikipedia.org/wiki/Volleyball_%28video_game%29
+volleyball-nes,Volleyball,nes,UK,1987,1987-11-15,https://en.wikipedia.org/wiki/Volleyball_%28video_game%29
+volleyball-nes,Volleyball,nes,JP,1987,1986-07-21,https://en.wikipedia.org/wiki/Volleyball_%28video_game%29
+r-c-pro-am-nes,R.C. Pro-Am,nes,US,1988,1988-02,https://en.wikipedia.org/wiki/R.C._Pro-Am
+r-c-pro-am-nes,R.C. Pro-Am,nes,UK,1988,1988-04-15,https://en.wikipedia.org/wiki/R.C._Pro-Am
+contra-nes,Contra,nes,US,1988,1988-02-12,https://en.wikipedia.org/wiki/Contra_%28video_game%29
+contra-nes,Contra,nes,UK,1988,1990-11,https://en.wikipedia.org/wiki/Contra_%28video_game%29
+contra-nes,Contra,nes,JP,1988,1988-02-09,https://en.wikipedia.org/wiki/Contra_%28video_game%29
+double-dribble-nes,Double Dribble,nes,US,1987,1987-09,https://en.wikipedia.org/wiki/Double_Dribble_%28video_game%29
+double-dribble-nes,Double Dribble,nes,UK,1987,1988,https://en.wikipedia.org/wiki/Double_Dribble_%28video_game%29
+double-dribble-nes,Double Dribble,nes,JP,1987,1987-07-24,https://en.wikipedia.org/wiki/Double_Dribble_%28video_game%29
+top-gun-nes,Top Gun,nes,US,1987,1987-11,https://en.wikipedia.org/wiki/Top_Gun_%281987_video_game%29
+top-gun-nes,Top Gun,nes,UK,1987,1988,https://en.wikipedia.org/wiki/Top_Gun_%281987_video_game%29
+top-gun-nes,Top Gun,nes,JP,1987,1987-12-11,https://en.wikipedia.org/wiki/Top_Gun_%281987_video_game%29
+soccer-nes,Soccer,nes,US,1987,1987-03,https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29
+soccer-nes,Soccer,nes,UK,1987,1987-01,https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29
+soccer-nes,Soccer,nes,JP,1987,1985-04-09,https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29
+rad-racer-nes,Rad Racer,nes,US,1987,1987-10,https://en.wikipedia.org/wiki/Rad_Racer
+rad-racer-nes,Rad Racer,nes,UK,1987,1988-01-15,https://en.wikipedia.org/wiki/Rad_Racer
+rad-racer-nes,Rad Racer,nes,JP,1987,1987-08-07,https://en.wikipedia.org/wiki/Rad_Racer
+kid-icarus-nes,Kid Icarus,nes,US,1987,1987-07,https://en.wikipedia.org/wiki/Kid_Icarus
+kid-icarus-nes,Kid Icarus,nes,UK,1987,1987-02-15,https://en.wikipedia.org/wiki/Kid_Icarus
+kid-icarus-nes,Kid Icarus,nes,JP,1987,1986-12-19,https://en.wikipedia.org/wiki/Kid_Icarus
+kirbys-adventure-nes,Kirby's Adventure,nes,US,1993,1993-05,https://en.wikipedia.org/wiki/Kirby%27s_Adventure
+kirbys-adventure-nes,Kirby's Adventure,nes,UK,1993,1993-09-12,https://en.wikipedia.org/wiki/Kirby%27s_Adventure
+kirbys-adventure-nes,Kirby's Adventure,nes,JP,1993,1993-03-23,https://en.wikipedia.org/wiki/Kirby%27s_Adventure
+ducktales-nes,DuckTales,nes,US,1989,1989-10,https://en.wikipedia.org/wiki/DuckTales_%28video_game%29
+ducktales-nes,DuckTales,nes,UK,1989,1990-12-14,https://en.wikipedia.org/wiki/DuckTales_%28video_game%29
+ducktales-nes,DuckTales,nes,JP,1989,1990-01-26,https://en.wikipedia.org/wiki/DuckTales_%28video_game%29
+ghosts-n-goblins-nes,Ghosts 'n Goblins,nes,US,1986,1986-11,https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_%28video_game%29
+ghosts-n-goblins-nes,Ghosts 'n Goblins,nes,UK,1986,1989-03-23,https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_%28video_game%29
+ghosts-n-goblins-nes,Ghosts 'n Goblins,nes,JP,1986,1986-06-13,https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_%28video_game%29
+bases-loaded-nes,Bases Loaded,nes,US,1988,1988-07,https://en.wikipedia.org/wiki/Bases_Loaded_%28video_game%29
+bases-loaded-nes,Bases Loaded,nes,JP,1988,1987-06-26,https://en.wikipedia.org/wiki/Bases_Loaded_%28video_game%29
+tecmo-bowl-nes,Tecmo Bowl,nes,US,1989,1989-02,https://en.wikipedia.org/wiki/Tecmo_Bowl
+tecmo-bowl-nes,Tecmo Bowl,nes,JP,1989,1990-11-30,https://en.wikipedia.org/wiki/Tecmo_Bowl
+mega-man-2-nes,Mega Man 2,nes,US,1989,1989-06,https://en.wikipedia.org/wiki/Mega_Man_2
+mega-man-2-nes,Mega Man 2,nes,UK,1989,1991-01,https://en.wikipedia.org/wiki/Mega_Man_2
+mega-man-2-nes,Mega Man 2,nes,JP,1989,1988-12-24,https://en.wikipedia.org/wiki/Mega_Man_2
+lode-runner-nes,Lode Runner,nes,US,1987,1987-09,https://en.wikipedia.org/wiki/Lode_Runner
+lode-runner-nes,Lode Runner,nes,JP,1987,1984-07-20,https://en.wikipedia.org/wiki/Lode_Runner
+xevious-nes,Xevious,nes,US,1988,1988-09,https://en.wikipedia.org/wiki/Xevious
+ice-climber-nes,Ice Climber,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Ice_Climber
+ice-climber-nes,Ice Climber,nes,JP,1985,1985-01-30,https://en.wikipedia.org/wiki/Ice_Climber
+nintendo-world-cup-nes,Nintendo World Cup,nes,US,1991,1990-12,https://en.wikipedia.org/wiki/Nintendo_World_Cup
+nintendo-world-cup-nes,Nintendo World Cup,nes,UK,1991,1991-06-27,https://en.wikipedia.org/wiki/Nintendo_World_Cup
+nintendo-world-cup-nes,Nintendo World Cup,nes,JP,1991,1990-05-18,https://en.wikipedia.org/wiki/Nintendo_World_Cup
+final-fantasy-nes,Final Fantasy,nes,US,1990,1990-07,https://en.wikipedia.org/wiki/Final_Fantasy_%28video_game%29
+final-fantasy-nes,Final Fantasy,nes,JP,1990,1987-12-18,https://en.wikipedia.org/wiki/Final_Fantasy_%28video_game%29
+hogans-alley-nes,Hogan's Alley,nes,US,1985,1985-10-18,https://en.wikipedia.org/wiki/Hogan%27s_Alley_%28video_game%29
+hogans-alley-nes,Hogan's Alley,nes,UK,1985,1987-12-15,https://en.wikipedia.org/wiki/Hogan%27s_Alley_%28video_game%29
+hogans-alley-nes,Hogan's Alley,nes,JP,1985,1984-06-12,https://en.wikipedia.org/wiki/Hogan%27s_Alley_%28video_game%29
+tecmo-super-bowl-nes,Tecmo Super Bowl,nes,US,1991,1991-12,https://en.wikipedia.org/wiki/Tecmo_Super_Bowl
+tecmo-super-bowl-nes,Tecmo Super Bowl,nes,JP,1991,1991-12-13,https://en.wikipedia.org/wiki/Tecmo_Super_Bowl
+commando-nes,Commando,nes,US,1986,1986-11,https://en.wikipedia.org/wiki/Commando_%28video_game%29
+commando-nes,Commando,nes,JP,1986,1986-09-27,https://en.wikipedia.org/wiki/Commando_%28video_game%29
+donkey-kong-jr-nes,Donkey Kong Jr.,nes,US,1986,1986-06,https://en.wikipedia.org/wiki/Donkey_Kong_Jr.
+donkey-kong-jr-nes,Donkey Kong Jr.,nes,UK,1986,1987-06-15,https://en.wikipedia.org/wiki/Donkey_Kong_Jr.
+donkey-kong-jr-nes,Donkey Kong Jr.,nes,JP,1986,1983-07-15,https://en.wikipedia.org/wiki/Donkey_Kong_Jr.
+popeye-nes,Popeye,nes,US,1986,1986-06,https://en.wikipedia.org/wiki/Popeye_%28video_game%29
+popeye-nes,Popeye,nes,UK,1986,1987,https://en.wikipedia.org/wiki/Popeye_%28video_game%29
+popeye-nes,Popeye,nes,JP,1986,1983-07-15,https://en.wikipedia.org/wiki/Popeye_%28video_game%29
+mega-man-3-nes,Mega Man 3,nes,US,1990,1990-11,https://en.wikipedia.org/wiki/Mega_Man_3
+mega-man-3-nes,Mega Man 3,nes,UK,1990,1992-06-23,https://en.wikipedia.org/wiki/Mega_Man_3
+mega-man-3-nes,Mega Man 3,nes,JP,1990,1990-09-28,https://en.wikipedia.org/wiki/Mega_Man_3
+adventure-island-nes,Adventure Island,nes,US,1988,1988-09,https://en.wikipedia.org/wiki/Adventure_Island_%28video_game%29
+adventure-island-nes,Adventure Island,nes,UK,1988,1992,https://en.wikipedia.org/wiki/Adventure_Island_%28video_game%29
+adventure-island-nes,Adventure Island,nes,JP,1988,1986-09-12,https://en.wikipedia.org/wiki/Adventure_Island_%28video_game%29
+wwf-wrestlemania-nes,WWF WrestleMania,nes,US,1989,1989-02,https://en.wikipedia.org/wiki/WWF_WrestleMania_%281989_video_game%29
+1942-nes,1942,nes,US,1986,1986-11,https://en.wikipedia.org/wiki/1942_%28video_game%29
+1942-nes,1942,nes,JP,1986,1985-12-11,https://en.wikipedia.org/wiki/1942_%28video_game%29
+gradius-nes,Gradius,nes,US,1986,1986-12,https://en.wikipedia.org/wiki/Gradius_%28video_game%29
+gradius-nes,Gradius,nes,UK,1986,1988-11-30,https://en.wikipedia.org/wiki/Gradius_%28video_game%29
+gradius-nes,Gradius,nes,JP,1986,1986-04-25,https://en.wikipedia.org/wiki/Gradius_%28video_game%29
+castlevania-nes,Castlevania,nes,US,1987,1987-04-30,https://en.wikipedia.org/wiki/Castlevania_%281986_video_game%29
+castlevania-nes,Castlevania,nes,UK,1987,1988-11,https://en.wikipedia.org/wiki/Castlevania_%281986_video_game%29
+castlevania-nes,Castlevania,nes,JP,1987,1986-09-26,https://en.wikipedia.org/wiki/Castlevania_%281986_video_game%29
+festers-quest-nes,Fester's Quest,nes,US,1989,1989-09,https://en.wikipedia.org/wiki/Fester%27s_Quest
+festers-quest-nes,Fester's Quest,nes,UK,1989,1990-09-14,https://en.wikipedia.org/wiki/Fester%27s_Quest
+nes-open-tournament-golf-nes,NES Open Tournament Golf,nes,US,1991,1991-09-29,https://en.wikipedia.org/wiki/NES_Open_Tournament_Golf
+nes-open-tournament-golf-nes,NES Open Tournament Golf,nes,UK,1991,1992-06-18,https://en.wikipedia.org/wiki/NES_Open_Tournament_Golf
+nes-open-tournament-golf-nes,NES Open Tournament Golf,nes,JP,1991,1991-09-20,https://en.wikipedia.org/wiki/NES_Open_Tournament_Golf
+blades-of-steel-nes,Blades of Steel,nes,US,1988,1988-12,https://en.wikipedia.org/wiki/Blades_of_Steel
+blades-of-steel-nes,Blades of Steel,nes,UK,1988,1990-11-23,https://en.wikipedia.org/wiki/Blades_of_Steel
+blades-of-steel-nes,Blades of Steel,nes,JP,1988,1988-07-22,https://en.wikipedia.org/wiki/Blades_of_Steel
+skate-or-die-nes,Skate or Die,nes,US,1988,1988-12,https://en.wikipedia.org/wiki/Skate_or_Die%21
+skate-or-die-nes,Skate or Die,nes,UK,1988,1990,https://en.wikipedia.org/wiki/Skate_or_Die%21
+castlevania-ii-simons-quest-nes,Castlevania II: Simon's Quest,nes,US,1988,1988-11-24,https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest
+castlevania-ii-simons-quest-nes,Castlevania II: Simon's Quest,nes,UK,1988,1990-02,https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest
+castlevania-ii-simons-quest-nes,Castlevania II: Simon's Quest,nes,JP,1988,1987-08-28,https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest
+metal-gear-nes,Metal Gear,nes,US,1988,1988-06,https://en.wikipedia.org/wiki/Metal_Gear_%28video_game%29
+metal-gear-nes,Metal Gear,nes,UK,1988,1989,https://en.wikipedia.org/wiki/Metal_Gear_%28video_game%29
+metal-gear-nes,Metal Gear,nes,JP,1988,1987-12-22,https://en.wikipedia.org/wiki/Metal_Gear_%28video_game%29
+mike-tysons-punch-out-nes,Mike Tyson's Punch-Out!!,nes,US,1987,1987-10,https://en.wikipedia.org/wiki/Punch-Out%21%21_%281987_video_game%29
+mike-tysons-punch-out-nes,Mike Tyson's Punch-Out!!,nes,UK,1987,1987-12-15,https://en.wikipedia.org/wiki/Punch-Out%21%21_%281987_video_game%29
+mike-tysons-punch-out-nes,Mike Tyson's Punch-Out!!,nes,JP,1987,1987-11-21,https://en.wikipedia.org/wiki/Punch-Out%21%21_%281987_video_game%29
+actraiser-snes,Actraiser,snes,US,1991,1991-11,https://en.wikipedia.org/wiki/ActRaiser
+actraiser-snes,Actraiser,snes,UK,1991,1993-03-18,https://en.wikipedia.org/wiki/ActRaiser
+actraiser-snes,Actraiser,snes,JP,1991,1990-12-16,https://en.wikipedia.org/wiki/ActRaiser
+batman-returns-snes,Batman Returns,snes,US,1993,1993-04,https://en.wikipedia.org/wiki/Batman_Returns_%28SNES_video_game%29
+batman-returns-snes,Batman Returns,snes,UK,1993,1993-05-07,https://en.wikipedia.org/wiki/Batman_Returns_%28SNES_video_game%29
+batman-returns-snes,Batman Returns,snes,JP,1993,1993-02-26,https://en.wikipedia.org/wiki/Batman_Returns_%28SNES_video_game%29
+breath-of-fire-snes,Breath of Fire,snes,US,1994,1994-08-10,https://en.wikipedia.org/wiki/Breath_of_Fire_%28video_game%29
+breath-of-fire-snes,Breath of Fire,snes,JP,1994,1993-04-03,https://en.wikipedia.org/wiki/Breath_of_Fire_%28video_game%29
+breath-of-fire-ii-snes,Breath of Fire II,snes,US,1995,1995-12-10,https://en.wikipedia.org/wiki/Breath_of_Fire_II
+breath-of-fire-ii-snes,Breath of Fire II,snes,UK,1995,1996-04-25,https://en.wikipedia.org/wiki/Breath_of_Fire_II
+breath-of-fire-ii-snes,Breath of Fire II,snes,JP,1995,1994-12-02,https://en.wikipedia.org/wiki/Breath_of_Fire_II
+castlevania-dracula-x-snes,Castlevania: Dracula X,snes,US,1995,1995-09,https://en.wikipedia.org/wiki/Castlevania%3A_Dracula_X
+castlevania-dracula-x-snes,Castlevania: Dracula X,snes,UK,1995,1996-02-22,https://en.wikipedia.org/wiki/Castlevania%3A_Dracula_X
+castlevania-dracula-x-snes,Castlevania: Dracula X,snes,JP,1995,1995-07-21,https://en.wikipedia.org/wiki/Castlevania%3A_Dracula_X
+contra-iii-the-alien-wars-snes,Contra III: The Alien Wars,snes,US,1992,1992-03-26,https://en.wikipedia.org/wiki/Contra_III%3A_The_Alien_Wars
+contra-iii-the-alien-wars-snes,Contra III: The Alien Wars,snes,UK,1992,1992-09-12,https://en.wikipedia.org/wiki/Contra_III%3A_The_Alien_Wars
+contra-iii-the-alien-wars-snes,Contra III: The Alien Wars,snes,JP,1992,1992-02-28,https://en.wikipedia.org/wiki/Contra_III%3A_The_Alien_Wars
+demons-crest-snes,Demon's Crest,snes,US,1994,1994-11,https://en.wikipedia.org/wiki/Demon%27s_Crest
+demons-crest-snes,Demon's Crest,snes,UK,1994,1995-03-01,https://en.wikipedia.org/wiki/Demon%27s_Crest
+demons-crest-snes,Demon's Crest,snes,JP,1994,1994-10-21,https://en.wikipedia.org/wiki/Demon%27s_Crest
+donkey-kong-country-snes,Donkey Kong Country,snes,US,1994,1994-11-21,https://en.wikipedia.org/wiki/Donkey_Kong_Country
+donkey-kong-country-snes,Donkey Kong Country,snes,UK,1994,1994-11-18,https://en.wikipedia.org/wiki/Donkey_Kong_Country
+donkey-kong-country-snes,Donkey Kong Country,snes,JP,1994,1994-11-26,https://en.wikipedia.org/wiki/Donkey_Kong_Country
+donkey-kong-country-2-snes,Donkey Kong Country 2,snes,US,1995,1995-12-04,https://en.wikipedia.org/wiki/Donkey_Kong_Country_2
+donkey-kong-country-2-snes,Donkey Kong Country 2,snes,UK,1995,1995-12-14,https://en.wikipedia.org/wiki/Donkey_Kong_Country_2
+donkey-kong-country-2-snes,Donkey Kong Country 2,snes,JP,1995,1995-11-21,https://en.wikipedia.org/wiki/Donkey_Kong_Country_2
+donkey-kong-country-3-snes,Donkey Kong Country 3,snes,US,1996,1996-11-18,https://en.wikipedia.org/wiki/Donkey_Kong_Country_3
+donkey-kong-country-3-snes,Donkey Kong Country 3,snes,UK,1996,1996-12-19,https://en.wikipedia.org/wiki/Donkey_Kong_Country_3
+donkey-kong-country-3-snes,Donkey Kong Country 3,snes,JP,1996,1996-11-23,https://en.wikipedia.org/wiki/Donkey_Kong_Country_3
+dragon-quest-v-snes,Dragon Quest V,snes,JP,1992,1992-09-27,https://en.wikipedia.org/wiki/Dragon_Quest_V
+earthbound-snes,Earthbound,snes,US,1995,1995-06-05,https://en.wikipedia.org/wiki/EarthBound
+earthbound-snes,Earthbound,snes,JP,1995,1994-08-27,https://en.wikipedia.org/wiki/EarthBound
+earthworm-jim-2-snes,Earthworm Jim 2,snes,US,1995,1995-11-15,https://en.wikipedia.org/wiki/Earthworm_Jim_2
+earthworm-jim-2-snes,Earthworm Jim 2,snes,UK,1995,1996-01-25,https://en.wikipedia.org/wiki/Earthworm_Jim_2
+earthworm-jim-snes,Earthworm Jim,snes,US,1994,1994-10,https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29
+earthworm-jim-snes,Earthworm Jim,snes,UK,1994,1994-12-16,https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29
+f-zero-snes,F-Zero,snes,US,1990,1991,https://en.wikipedia.org/wiki/F-Zero_%28video_game%29
+f-zero-snes,F-Zero,snes,UK,1990,1992,https://en.wikipedia.org/wiki/F-Zero_%28video_game%29
+f-zero-snes,F-Zero,snes,JP,1990,1990-11-21,https://en.wikipedia.org/wiki/F-Zero_%28video_game%29
+final-fantasy-vi-snes,Final Fantasy VI,snes,US,1994,1994-10-11,https://en.wikipedia.org/wiki/Final_Fantasy_VI
+final-fantasy-vi-snes,Final Fantasy VI,snes,JP,1994,1994-04-02,https://en.wikipedia.org/wiki/Final_Fantasy_VI
+final-fight-snes,Final Fight,snes,US,1991,1991-11-10,https://en.wikipedia.org/wiki/Final_Fight_%28video_game%29
+final-fight-snes,Final Fight,snes,UK,1991,1992-12-10,https://en.wikipedia.org/wiki/Final_Fight_%28video_game%29
+final-fight-snes,Final Fight,snes,JP,1991,1990-12-21,https://en.wikipedia.org/wiki/Final_Fight_%28video_game%29
+final-fight-2-snes,Final Fight 2,snes,US,1993,1993-08-15,https://en.wikipedia.org/wiki/Final_Fight_2
+final-fight-2-snes,Final Fight 2,snes,UK,1993,1993-12,https://en.wikipedia.org/wiki/Final_Fight_2
+final-fight-2-snes,Final Fight 2,snes,JP,1993,1993-05-22,https://en.wikipedia.org/wiki/Final_Fight_2
+final-fight-3-snes,Final Fight 3,snes,US,1995,1996-01,https://en.wikipedia.org/wiki/Final_Fight_3
+final-fight-3-snes,Final Fight 3,snes,UK,1995,1996-03-13,https://en.wikipedia.org/wiki/Final_Fight_3
+final-fight-3-snes,Final Fight 3,snes,JP,1995,1995-12-22,https://en.wikipedia.org/wiki/Final_Fight_3
+gradius-iii-snes,Gradius III,snes,US,1990,1991-08-23,https://en.wikipedia.org/wiki/Gradius_III
+gradius-iii-snes,Gradius III,snes,JP,1990,1990-12-21,https://en.wikipedia.org/wiki/Gradius_III
+illusion-of-gaia-snes,Illusion of Gaia,snes,US,1994,1994-09-26,https://en.wikipedia.org/wiki/Illusion_of_Gaia
+illusion-of-gaia-snes,Illusion of Gaia,snes,UK,1994,1995-06-21,https://en.wikipedia.org/wiki/Illusion_of_Gaia
+illusion-of-gaia-snes,Illusion of Gaia,snes,JP,1994,1993-11-27,https://en.wikipedia.org/wiki/Illusion_of_Gaia
+ken-griffey-jr-presents-major-league-baseball-snes,Ken Griffey Jr. Presents Major League Baseball,snes,US,1994,1994-03,https://en.wikipedia.org/wiki/Ken_Griffey_Jr._Presents_Major_League_Baseball
+killer-instinct-snes,Killer Instinct,snes,US,1995,1995-08-30,https://en.wikipedia.org/wiki/Killer_Instinct_%281994_video_game%29
+killer-instinct-snes,Killer Instinct,snes,UK,1995,1995-09-21,https://en.wikipedia.org/wiki/Killer_Instinct_%281994_video_game%29
+kirby-super-star-snes,Kirby Super Star,snes,US,1996,1996-09-20,https://en.wikipedia.org/wiki/Kirby_Super_Star
+kirby-super-star-snes,Kirby Super Star,snes,UK,1996,1997-01-23,https://en.wikipedia.org/wiki/Kirby_Super_Star
+kirby-super-star-snes,Kirby Super Star,snes,JP,1996,1996-03-21,https://en.wikipedia.org/wiki/Kirby_Super_Star
+kirbys-dream-land-3-snes,Kirby's Dream Land 3,snes,US,1997,1997-11-17,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_3
+kirbys-dream-land-3-snes,Kirby's Dream Land 3,snes,JP,1997,1998-03-27,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_3
+a-link-to-the-past-snes,A Link to the Past,snes,US,1991,1992-04-13,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past
+a-link-to-the-past-snes,A Link to the Past,snes,UK,1991,1992-09-24,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past
+a-link-to-the-past-snes,A Link to the Past,snes,JP,1991,1991-11-21,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past
+lemmings-snes,Lemmings,snes,US,1992,1992-03,https://en.wikipedia.org/wiki/Lemmings_%28video_game%29
+lemmings-snes,Lemmings,snes,UK,1992,1992-08,https://en.wikipedia.org/wiki/Lemmings_%28video_game%29
+lemmings-snes,Lemmings,snes,JP,1992,1991-12,https://en.wikipedia.org/wiki/Lemmings_%28video_game%29
+the-lion-king-snes,The Lion King,snes,US,1994,1994-11-09,https://en.wikipedia.org/wiki/The_Lion_King_%28video_game%29
+the-lion-king-snes,The Lion King,snes,UK,1994,1994-11-11,https://en.wikipedia.org/wiki/The_Lion_King_%28video_game%29
+the-lost-vikings-snes,The Lost Vikings,snes,US,1993,1993-04,https://en.wikipedia.org/wiki/The_Lost_Vikings
+the-lost-vikings-snes,The Lost Vikings,snes,UK,1993,1993-10-28,https://en.wikipedia.org/wiki/The_Lost_Vikings
+madden-nfl-94-snes,Madden NFL 94,snes,US,1993,1993-11-19,https://en.wikipedia.org/wiki/Madden_NFL_%2794
+madden-nfl-94-snes,Madden NFL 94,snes,UK,1993,1994,https://en.wikipedia.org/wiki/Madden_NFL_%2794
+madden-nfl-94-snes,Madden NFL 94,snes,JP,1993,1993-12-24,https://en.wikipedia.org/wiki/Madden_NFL_%2794
+mario-paint-snes,Mario Paint,snes,US,1992,1992-08-17,https://en.wikipedia.org/wiki/Mario_Paint
+mario-paint-snes,Mario Paint,snes,UK,1992,1992-12-10,https://en.wikipedia.org/wiki/Mario_Paint
+mario-paint-snes,Mario Paint,snes,JP,1992,1992-07-14,https://en.wikipedia.org/wiki/Mario_Paint
+mega-man-x-snes,Mega Man X,snes,US,1993,1994-01,https://en.wikipedia.org/wiki/Mega_Man_X_%28video_game%29
+mega-man-x-snes,Mega Man X,snes,UK,1993,1994-05-01,https://en.wikipedia.org/wiki/Mega_Man_X_%28video_game%29
+mega-man-x-snes,Mega Man X,snes,JP,1993,1993-12-17,https://en.wikipedia.org/wiki/Mega_Man_X_%28video_game%29
+mega-man-x2-snes,Mega Man X2,snes,US,1994,1995-01,https://en.wikipedia.org/wiki/Mega_Man_X2
+mega-man-x2-snes,Mega Man X2,snes,UK,1994,1995-11-18,https://en.wikipedia.org/wiki/Mega_Man_X2
+mega-man-x2-snes,Mega Man X2,snes,JP,1994,1994-12-16,https://en.wikipedia.org/wiki/Mega_Man_X2
+mega-man-x3-snes,Mega Man X3,snes,US,1995,1996-01,https://en.wikipedia.org/wiki/Mega_Man_X3
+mega-man-x3-snes,Mega Man X3,snes,UK,1995,1996-05-15,https://en.wikipedia.org/wiki/Mega_Man_X3
+mega-man-x3-snes,Mega Man X3,snes,JP,1995,1995-12-01,https://en.wikipedia.org/wiki/Mega_Man_X3
+mortal-kombat-3-snes,Mortal Kombat 3,snes,US,1995,1995-10-13,https://en.wikipedia.org/wiki/Mortal_Kombat_3
+mortal-kombat-3-snes,Mortal Kombat 3,snes,UK,1995,1995-10-20,https://en.wikipedia.org/wiki/Mortal_Kombat_3
+nhl-94-snes,NHL 94,snes,US,1993,1993-11,https://en.wikipedia.org/wiki/NHL_%2794
+nhl-94-snes,NHL 94,snes,UK,1993,1994-03-31,https://en.wikipedia.org/wiki/NHL_%2794
+nhl-94-snes,NHL 94,snes,JP,1993,1994-04-08,https://en.wikipedia.org/wiki/NHL_%2794
+pilotwings-snes,Pilotwings,snes,US,1990,1991-08-23,https://en.wikipedia.org/wiki/Pilotwings_%28video_game%29
+pilotwings-snes,Pilotwings,snes,UK,1990,1992,https://en.wikipedia.org/wiki/Pilotwings_%28video_game%29
+pilotwings-snes,Pilotwings,snes,JP,1990,1990-12-21,https://en.wikipedia.org/wiki/Pilotwings_%28video_game%29
+plok-snes,Plok,snes,US,1993,1993-09,https://en.wikipedia.org/wiki/Plok%21
+plok-snes,Plok,snes,UK,1993,1993-12-01,https://en.wikipedia.org/wiki/Plok%21
+plok-snes,Plok,snes,JP,1993,1993-12-10,https://en.wikipedia.org/wiki/Plok%21
+pocky-and-rocky-2-snes,Pocky & Rocky 2,snes,US,1994,1994-11,https://en.wikipedia.org/wiki/Pocky_%26_Rocky_2
+pocky-and-rocky-2-snes,Pocky & Rocky 2,snes,UK,1994,1995-04,https://en.wikipedia.org/wiki/Pocky_%26_Rocky_2
+pocky-and-rocky-2-snes,Pocky & Rocky 2,snes,JP,1994,1994-06-17,https://en.wikipedia.org/wiki/Pocky_%26_Rocky_2
+pocky-and-rocky-snes,Pocky & Rocky,snes,US,1993,1993-06,https://en.wikipedia.org/wiki/Pocky_%26_Rocky_%28video_game%29
+pocky-and-rocky-snes,Pocky & Rocky,snes,UK,1993,1993-08,https://en.wikipedia.org/wiki/Pocky_%26_Rocky_%28video_game%29
+pocky-and-rocky-snes,Pocky & Rocky,snes,JP,1993,1992-12-22,https://en.wikipedia.org/wiki/Pocky_%26_Rocky_%28video_game%29
+rock-n-roll-racing-snes,Rock n Roll Racing,snes,US,1993,1993-06-04,https://en.wikipedia.org/wiki/Rock_n%27_Roll_Racing
+rock-n-roll-racing-snes,Rock n Roll Racing,snes,UK,1993,1994-03-31,https://en.wikipedia.org/wiki/Rock_n%27_Roll_Racing
+romancing-saga-snes,Romancing SaGa,snes,JP,1992,1992-01-28,https://en.wikipedia.org/wiki/Romancing_SaGa
+secret-of-evermore-snes,Secret of Evermore,snes,US,1995,1995-10-17,https://en.wikipedia.org/wiki/Secret_of_Evermore
+secret-of-evermore-snes,Secret of Evermore,snes,UK,1995,1996-03-13,https://en.wikipedia.org/wiki/Secret_of_Evermore
+secret-of-mana-snes,Secret of Mana,snes,US,1993,1993-10,https://en.wikipedia.org/wiki/Secret_of_Mana
+secret-of-mana-snes,Secret of Mana,snes,UK,1993,1994-11-25,https://en.wikipedia.org/wiki/Secret_of_Mana
+secret-of-mana-snes,Secret of Mana,snes,JP,1993,1993-08-06,https://en.wikipedia.org/wiki/Secret_of_Mana
+simcity-snes,SimCity,snes,US,1991,1991-08-23,https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29
+simcity-snes,SimCity,snes,UK,1991,1992-09-24,https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29
+simcity-snes,SimCity,snes,JP,1991,1991-04-26,https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29
+soul-blazer-snes,Soul Blazer,snes,US,1992,1992-11-27,https://en.wikipedia.org/wiki/Soul_Blazer
+soul-blazer-snes,Soul Blazer,snes,UK,1992,1994-01-27,https://en.wikipedia.org/wiki/Soul_Blazer
+soul-blazer-snes,Soul Blazer,snes,JP,1992,1992-01-31,https://en.wikipedia.org/wiki/Soul_Blazer
+star-fox-snes,Star Fox,snes,US,1993,1993-03-23,https://en.wikipedia.org/wiki/Star_Fox_%281993_video_game%29
+star-fox-snes,Star Fox,snes,UK,1993,1993-06-05,https://en.wikipedia.org/wiki/Star_Fox_%281993_video_game%29
+star-fox-snes,Star Fox,snes,JP,1993,1993-02-21,https://en.wikipedia.org/wiki/Star_Fox_%281993_video_game%29
+street-fighter-ii-turbo-snes,Street Fighter II Turbo,snes,US,1992,1993-08-01,https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo
+street-fighter-ii-turbo-snes,Street Fighter II Turbo,snes,UK,1992,1993-11-05,https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo
+street-fighter-ii-turbo-snes,Street Fighter II Turbo,snes,JP,1992,1993-07-10,https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo
+sunset-riders-snes,Sunset Riders,snes,US,1992,1993-10,https://en.wikipedia.org/wiki/Sunset_Riders
+sunset-riders-snes,Sunset Riders,snes,UK,1992,1993-11-26,https://en.wikipedia.org/wiki/Sunset_Riders
+super-bomberman-2-snes,Super Bomberman 2,snes,US,1994,1994-09,https://en.wikipedia.org/wiki/Super_Bomberman_2
+super-bomberman-2-snes,Super Bomberman 2,snes,UK,1994,1994-11,https://en.wikipedia.org/wiki/Super_Bomberman_2
+super-bomberman-2-snes,Super Bomberman 2,snes,JP,1994,1994-04-28,https://en.wikipedia.org/wiki/Super_Bomberman_2
+super-bomberman-snes,Super Bomberman,snes,US,1993,1993-09,https://en.wikipedia.org/wiki/Super_Bomberman
+super-bomberman-snes,Super Bomberman,snes,UK,1993,1993-11-20,https://en.wikipedia.org/wiki/Super_Bomberman
+super-bomberman-snes,Super Bomberman,snes,JP,1993,1993-04-28,https://en.wikipedia.org/wiki/Super_Bomberman
+super-castlevania-iv-snes,Super Castlevania IV,snes,US,1991,1991-12,https://en.wikipedia.org/wiki/Super_Castlevania_IV
+super-castlevania-iv-snes,Super Castlevania IV,snes,UK,1991,1992-11-23,https://en.wikipedia.org/wiki/Super_Castlevania_IV
+super-castlevania-iv-snes,Super Castlevania IV,snes,JP,1991,1991-10-31,https://en.wikipedia.org/wiki/Super_Castlevania_IV
+super-ghouls-n-ghosts-snes,Super Ghouls 'n Ghosts,snes,US,1991,1991-11-28,https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts
+super-ghouls-n-ghosts-snes,Super Ghouls 'n Ghosts,snes,UK,1991,1992-12-10,https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts
+super-ghouls-n-ghosts-snes,Super Ghouls 'n Ghosts,snes,JP,1991,1991-10-04,https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts
+super-mario-all-stars-snes,Super Mario All-Stars,snes,US,1993,1993-08-11,https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+super-mario-all-stars-snes,Super Mario All-Stars,snes,UK,1993,1993-09-24,https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+super-mario-all-stars-snes,Super Mario All-Stars,snes,JP,1993,1993-07-14,https://en.wikipedia.org/wiki/Super_Mario_All-Stars
+super-mario-kart-snes,Super Mario Kart,snes,US,1992,1992-09-01,https://en.wikipedia.org/wiki/Super_Mario_Kart
+super-mario-kart-snes,Super Mario Kart,snes,UK,1992,1993-01-21,https://en.wikipedia.org/wiki/Super_Mario_Kart
+super-mario-kart-snes,Super Mario Kart,snes,JP,1992,1992-08-27,https://en.wikipedia.org/wiki/Super_Mario_Kart
+super-mario-rpg-snes,Super Mario RPG,snes,US,1996,1996-05-13,https://en.wikipedia.org/wiki/Super_Mario_RPG
+super-mario-rpg-snes,Super Mario RPG,snes,JP,1996,1996-03-09,https://en.wikipedia.org/wiki/Super_Mario_RPG
+super-mario-world-snes,Super Mario World,snes,US,1990,1991-08-23,https://en.wikipedia.org/wiki/Super_Mario_World
+super-mario-world-snes,Super Mario World,snes,UK,1990,1992-04-11,https://en.wikipedia.org/wiki/Super_Mario_World
+super-mario-world-snes,Super Mario World,snes,JP,1990,1990-11-21,https://en.wikipedia.org/wiki/Super_Mario_World
+super-mario-world-2-yoshis-island-snes,Super Mario World 2: Yoshi's Island,snes,US,1995,1995-10-04,https://en.wikipedia.org/wiki/Yoshi%27s_Island
+super-mario-world-2-yoshis-island-snes,Super Mario World 2: Yoshi's Island,snes,UK,1995,1995-10-05,https://en.wikipedia.org/wiki/Yoshi%27s_Island
+super-mario-world-2-yoshis-island-snes,Super Mario World 2: Yoshi's Island,snes,JP,1995,1995-08-05,https://en.wikipedia.org/wiki/Yoshi%27s_Island
+super-metroid-snes,Super Metroid,snes,US,1994,1994-04-18,https://en.wikipedia.org/wiki/Super_Metroid
+super-metroid-snes,Super Metroid,snes,UK,1994,1994-07-22,https://en.wikipedia.org/wiki/Super_Metroid
+super-metroid-snes,Super Metroid,snes,JP,1994,1994-03-19,https://en.wikipedia.org/wiki/Super_Metroid
+super-punch-out-snes,Super Punch-Out!!,snes,US,1994,1994-10-24,https://en.wikipedia.org/wiki/Super_Punch-Out%21%21
+super-punch-out-snes,Super Punch-Out!!,snes,UK,1994,1995-02-10,https://en.wikipedia.org/wiki/Super_Punch-Out%21%21
+super-r-type-snes,Super R-Type,snes,US,1991,1991-09,https://en.wikipedia.org/wiki/Super_R-Type
+super-r-type-snes,Super R-Type,snes,UK,1991,1992-06-04,https://en.wikipedia.org/wiki/Super_R-Type
+super-r-type-snes,Super R-Type,snes,JP,1991,1991-07-13,https://en.wikipedia.org/wiki/Super_R-Type
+super-star-wars-snes,Super Star Wars,snes,US,1992,1992-11,https://en.wikipedia.org/wiki/Super_Star_Wars
+super-star-wars-snes,Super Star Wars,snes,UK,1992,1993-04-02,https://en.wikipedia.org/wiki/Super_Star_Wars
+super-street-fighter-ii-snes,Super Street Fighter II,snes,US,1993,1994-07-07,https://en.wikipedia.org/wiki/Super_Street_Fighter_II
+super-street-fighter-ii-snes,Super Street Fighter II,snes,UK,1993,1994-12-02,https://en.wikipedia.org/wiki/Super_Street_Fighter_II
+super-street-fighter-ii-snes,Super Street Fighter II,snes,JP,1993,1994-06-25,https://en.wikipedia.org/wiki/Super_Street_Fighter_II
+tmnt-iv-turtles-in-time-snes,TMNT IV: Turtles in Time,snes,US,1992,1992-08,https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time
+tmnt-iv-turtles-in-time-snes,TMNT IV: Turtles in Time,snes,UK,1992,1992-11-19,https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time
+tmnt-iv-turtles-in-time-snes,TMNT IV: Turtles in Time,snes,JP,1992,1992-07-24,https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time
+tetris-and-dr-mario-snes,Tetris & Dr. Mario,snes,US,1994,1994-12,https://en.wikipedia.org/wiki/Tetris_%26_Dr._Mario
+tetris-and-dr-mario-snes,Tetris & Dr. Mario,snes,UK,1994,1995-07-25,https://en.wikipedia.org/wiki/Tetris_%26_Dr._Mario
+tetris-attack-snes,Tetris Attack,snes,US,1996,1996-08,https://en.wikipedia.org/wiki/Tetris_Attack
+tetris-attack-snes,Tetris Attack,snes,UK,1996,1996-11-28,https://en.wikipedia.org/wiki/Tetris_Attack
+tetris-attack-snes,Tetris Attack,snes,JP,1996,1995-10-27,https://en.wikipedia.org/wiki/Tetris_Attack
+top-gear-snes,Top Gear,snes,US,1992,1992-04-16,https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29
+top-gear-snes,Top Gear,snes,UK,1992,1992-11-19,https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29
+top-gear-snes,Top Gear,snes,JP,1992,1992-03-27,https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29
+top-gear-2-snes,Top Gear 2,snes,US,1993,1993-09,https://en.wikipedia.org/wiki/Top_Gear_2
+top-gear-2-snes,Top Gear 2,snes,JP,1993,1993-12-22,https://en.wikipedia.org/wiki/Top_Gear_2
+un-squadron-snes,UN Squadron,snes,US,1991,1991-09,https://en.wikipedia.org/wiki/U.N._Squadron
+un-squadron-snes,UN Squadron,snes,UK,1991,1992-12,https://en.wikipedia.org/wiki/U.N._Squadron
+un-squadron-snes,UN Squadron,snes,JP,1991,1991-07-26,https://en.wikipedia.org/wiki/U.N._Squadron
+aero-the-acro-bat-mega-drive,Aero the Acro-Bat,genesis,US,1993,1993-10,https://en.wikipedia.org/wiki/Aero_the_Acro-Bat
+aero-the-acro-bat-mega-drive,Aero the Acro-Bat,genesis,UK,1993,1995-03-10,https://en.wikipedia.org/wiki/Aero_the_Acro-Bat
+disneys-aladdin-mega-drive,Disney's Aladdin,genesis,US,1993,1993-10-19,https://en.wikipedia.org/wiki/Disney%27s_Aladdin_%28Genesis_video_game%29
+disneys-aladdin-mega-drive,Disney's Aladdin,genesis,UK,1993,1993-10-22,https://en.wikipedia.org/wiki/Disney%27s_Aladdin_%28Genesis_video_game%29
+altered-beast-mega-drive,Altered Beast,genesis,US,1989,1989-08,https://en.wikipedia.org/wiki/Altered_Beast
+altered-beast-mega-drive,Altered Beast,genesis,UK,1989,1990-09,https://en.wikipedia.org/wiki/Altered_Beast
+altered-beast-mega-drive,Altered Beast,genesis,JP,1989,1988-11-27,https://en.wikipedia.org/wiki/Altered_Beast
+batman-forever-mega-drive,Batman Forever,genesis,JP,1995,1995-10-27,https://en.wikipedia.org/wiki/Batman_Forever_%28video_game%29
+castle-of-illusion-mega-drive,Castle of Illusion,genesis,US,1990,1990-12,https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse
+castle-of-illusion-mega-drive,Castle of Illusion,genesis,UK,1990,1991-03,https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse
+castle-of-illusion-mega-drive,Castle of Illusion,genesis,JP,1990,1990-11-21,https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse
+castlevania-bloodlines-mega-drive,Castlevania: Bloodlines,genesis,US,1994,1994-03-17,https://en.wikipedia.org/wiki/Castlevania%3A_Bloodlines
+castlevania-bloodlines-mega-drive,Castlevania: Bloodlines,genesis,UK,1994,1994-03-20,https://en.wikipedia.org/wiki/Castlevania%3A_Bloodlines
+castlevania-bloodlines-mega-drive,Castlevania: Bloodlines,genesis,JP,1994,1994-03-18,https://en.wikipedia.org/wiki/Castlevania%3A_Bloodlines
+comix-zone-mega-drive,Comix Zone,genesis,US,1995,1995-07,https://en.wikipedia.org/wiki/Comix_Zone
+comix-zone-mega-drive,Comix Zone,genesis,UK,1995,1995-10-06,https://en.wikipedia.org/wiki/Comix_Zone
+comix-zone-mega-drive,Comix Zone,genesis,JP,1995,1995-09-01,https://en.wikipedia.org/wiki/Comix_Zone
+contra-hard-corps-mega-drive,Contra: Hard Corps,genesis,US,1994,1994-09-14,https://en.wikipedia.org/wiki/Contra%3A_Hard_Corps
+contra-hard-corps-mega-drive,Contra: Hard Corps,genesis,UK,1994,1994-10-11,https://en.wikipedia.org/wiki/Contra%3A_Hard_Corps
+contra-hard-corps-mega-drive,Contra: Hard Corps,genesis,JP,1994,1994-09-15,https://en.wikipedia.org/wiki/Contra%3A_Hard_Corps
+earthworm-jim-mega-drive,Earthworm Jim,genesis,US,1994,1994-10,https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29
+earthworm-jim-mega-drive,Earthworm Jim,genesis,UK,1994,1994-11,https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29
+eternal-champions-mega-drive,Eternal Champions,genesis,US,1993,1993-12,https://en.wikipedia.org/wiki/Eternal_Champions
+eternal-champions-mega-drive,Eternal Champions,genesis,UK,1993,1994-01-28,https://en.wikipedia.org/wiki/Eternal_Champions
+eternal-champions-mega-drive,Eternal Champions,genesis,JP,1993,1994-02-18,https://en.wikipedia.org/wiki/Eternal_Champions
+ghouls-n-ghosts-mega-drive,Ghouls 'n Ghosts,genesis,US,1989,1989-10,https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts
+ghouls-n-ghosts-mega-drive,Ghouls 'n Ghosts,genesis,UK,1989,1990-11,https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts
+ghouls-n-ghosts-mega-drive,Ghouls 'n Ghosts,genesis,JP,1989,1989-08-03,https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts
+golden-axe-mega-drive,Golden Axe,genesis,US,1989,1990-01,https://en.wikipedia.org/wiki/Golden_Axe_%28video_game%29
+golden-axe-mega-drive,Golden Axe,genesis,UK,1989,1990-11,https://en.wikipedia.org/wiki/Golden_Axe_%28video_game%29
+golden-axe-mega-drive,Golden Axe,genesis,JP,1989,1989-12-23,https://en.wikipedia.org/wiki/Golden_Axe_%28video_game%29
+golden-axe-ii-mega-drive,Golden Axe II,genesis,US,1991,1992-01,https://en.wikipedia.org/wiki/Golden_Axe_II
+golden-axe-ii-mega-drive,Golden Axe II,genesis,UK,1991,1992,https://en.wikipedia.org/wiki/Golden_Axe_II
+golden-axe-ii-mega-drive,Golden Axe II,genesis,JP,1991,1991-12-27,https://en.wikipedia.org/wiki/Golden_Axe_II
+golden-axe-iii-mega-drive,Golden Axe III,genesis,US,1993,1995,https://en.wikipedia.org/wiki/Golden_Axe_III
+golden-axe-iii-mega-drive,Golden Axe III,genesis,JP,1993,1993-06-25,https://en.wikipedia.org/wiki/Golden_Axe_III
+gunstar-heroes-mega-drive,Gunstar Heroes,genesis,US,1993,1993-09,https://en.wikipedia.org/wiki/Gunstar_Heroes
+gunstar-heroes-mega-drive,Gunstar Heroes,genesis,UK,1993,1993-09,https://en.wikipedia.org/wiki/Gunstar_Heroes
+gunstar-heroes-mega-drive,Gunstar Heroes,genesis,JP,1993,1993-09-10,https://en.wikipedia.org/wiki/Gunstar_Heroes
+jurassic-park-mega-drive,Jurassic Park,genesis,US,1993,1993-08-10,https://en.wikipedia.org/wiki/Jurassic_Park_%28Genesis_video_game%29
+jurassic-park-mega-drive,Jurassic Park,genesis,UK,1993,1993-09-10,https://en.wikipedia.org/wiki/Jurassic_Park_%28Genesis_video_game%29
+kid-chameleon-mega-drive,Kid Chameleon,genesis,US,1992,1992-03,https://en.wikipedia.org/wiki/Kid_Chameleon
+kid-chameleon-mega-drive,Kid Chameleon,genesis,UK,1992,1992-05,https://en.wikipedia.org/wiki/Kid_Chameleon
+kid-chameleon-mega-drive,Kid Chameleon,genesis,JP,1992,1992-05-29,https://en.wikipedia.org/wiki/Kid_Chameleon
+madden-nfl-94-mega-drive,Madden NFL 94,genesis,US,1993,1993-11-19,https://en.wikipedia.org/wiki/Madden_NFL_%2794
+madden-nfl-94-mega-drive,Madden NFL 94,genesis,UK,1993,1993-11,https://en.wikipedia.org/wiki/Madden_NFL_%2794
+madden-nfl-94-mega-drive,Madden NFL 94,genesis,JP,1993,1994-02-18,https://en.wikipedia.org/wiki/Madden_NFL_%2794
+mega-man-the-wily-wars-mega-drive,Mega Man: The Wily Wars,genesis,US,1994,1994-12,https://en.wikipedia.org/wiki/Mega_Man%3A_The_Wily_Wars
+mega-man-the-wily-wars-mega-drive,Mega Man: The Wily Wars,genesis,UK,1994,1995-04,https://en.wikipedia.org/wiki/Mega_Man%3A_The_Wily_Wars
+mega-man-the-wily-wars-mega-drive,Mega Man: The Wily Wars,genesis,JP,1994,1994-10-21,https://en.wikipedia.org/wiki/Mega_Man%3A_The_Wily_Wars
+mega-turrican-mega-drive,Mega Turrican,genesis,US,1994,1994-03,https://en.wikipedia.org/wiki/Mega_Turrican
+mega-turrican-mega-drive,Mega Turrican,genesis,UK,1994,1994-11,https://en.wikipedia.org/wiki/Mega_Turrican
+mortal-kombat-3-mega-drive,Mortal Kombat 3,genesis,US,1995,1995-10-13,https://en.wikipedia.org/wiki/Mortal_Kombat_3
+mortal-kombat-3-mega-drive,Mortal Kombat 3,genesis,UK,1995,1995-10-20,https://en.wikipedia.org/wiki/Mortal_Kombat_3
+ultimate-mortal-kombat-3-mega-drive,Ultimate Mortal Kombat 3,genesis,US,1996,1996-10-11,https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3
+ultimate-mortal-kombat-3-mega-drive,Ultimate Mortal Kombat 3,genesis,UK,1996,1996-12,https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3
+musha-mega-drive,MUSHA,genesis,US,1990,1991-02,https://en.wikipedia.org/wiki/MUSHA
+musha-mega-drive,MUSHA,genesis,JP,1990,1990-12-21,https://en.wikipedia.org/wiki/MUSHA
+nhl-94-mega-drive,NHL 94,genesis,US,1993,1993-09,https://en.wikipedia.org/wiki/NHL_%2794
+nhl-94-mega-drive,NHL 94,genesis,UK,1993,1993-10,https://en.wikipedia.org/wiki/NHL_%2794
+phantasy-star-ii-mega-drive,Phantasy Star II,genesis,US,1990,1990-03,https://en.wikipedia.org/wiki/Phantasy_Star_II
+phantasy-star-ii-mega-drive,Phantasy Star II,genesis,JP,1990,1989-03-21,https://en.wikipedia.org/wiki/Phantasy_Star_II
+phantasy-star-iii-mega-drive,Phantasy Star III,genesis,US,1991,1991-06,https://en.wikipedia.org/wiki/Phantasy_Star_III
+phantasy-star-iii-mega-drive,Phantasy Star III,genesis,UK,1991,1991-10,https://en.wikipedia.org/wiki/Phantasy_Star_III
+phantasy-star-iii-mega-drive,Phantasy Star III,genesis,JP,1991,1990-04-21,https://en.wikipedia.org/wiki/Phantasy_Star_III
+ristar-mega-drive,Ristar,genesis,US,1995,1995-02,https://en.wikipedia.org/wiki/Ristar
+rocket-knight-adventures-mega-drive,Rocket Knight Adventures,genesis,US,1993,1993-08,https://en.wikipedia.org/wiki/Rocket_Knight_Adventures
+rocket-knight-adventures-mega-drive,Rocket Knight Adventures,genesis,UK,1993,1993-09,https://en.wikipedia.org/wiki/Rocket_Knight_Adventures
+rocket-knight-adventures-mega-drive,Rocket Knight Adventures,genesis,JP,1993,1993-08-06,https://en.wikipedia.org/wiki/Rocket_Knight_Adventures
+shinobi-iii-mega-drive,Shinobi III,genesis,US,1993,1993-09,https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master
+shinobi-iii-mega-drive,Shinobi III,genesis,UK,1993,1993-09,https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master
+shinobi-iii-mega-drive,Shinobi III,genesis,JP,1993,1993-07-23,https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master
+sonic-and-knuckles-mega-drive,Sonic & Knuckles,genesis,US,1994,1994-10-18,https://en.wikipedia.org/wiki/Sonic_%26_Knuckles
+sonic-and-knuckles-mega-drive,Sonic & Knuckles,genesis,UK,1994,1994-10-18,https://en.wikipedia.org/wiki/Sonic_%26_Knuckles
+sonic-and-knuckles-mega-drive,Sonic & Knuckles,genesis,JP,1994,1994-10-18,https://en.wikipedia.org/wiki/Sonic_%26_Knuckles
+sonic-3d-blast-mega-drive,Sonic 3D Blast,genesis,US,1996,1996-11-07,https://en.wikipedia.org/wiki/Sonic_3D_Blast
+sonic-3d-blast-mega-drive,Sonic 3D Blast,genesis,UK,1996,1996-11-14,https://en.wikipedia.org/wiki/Sonic_3D_Blast
+sonic-spinball-mega-drive,Sonic Spinball,genesis,US,1993,1993-11-23,https://en.wikipedia.org/wiki/Sonic_Spinball
+sonic-spinball-mega-drive,Sonic Spinball,genesis,UK,1993,1993-11-23,https://en.wikipedia.org/wiki/Sonic_Spinball
+sonic-spinball-mega-drive,Sonic Spinball,genesis,JP,1993,1993-12-10,https://en.wikipedia.org/wiki/Sonic_Spinball
+sonic-the-hedgehog-2-mega-drive,Sonic the Hedgehog 2,genesis,JP,1992,1992-11-21,https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2
+sonic-the-hedgehog-3-mega-drive,Sonic the Hedgehog 3,genesis,US,1994,1994-02-02,https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3
+sonic-the-hedgehog-3-mega-drive,Sonic the Hedgehog 3,genesis,UK,1994,1994-02-24,https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3
+sonic-the-hedgehog-3-mega-drive,Sonic the Hedgehog 3,genesis,JP,1994,1994-05-27,https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3
+street-fighter-ii-special-champion-edition-mega-drive,Street Fighter II: Special Champion Edition,genesis,US,1992,1993-09,https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition
+street-fighter-ii-special-champion-edition-mega-drive,Street Fighter II: Special Champion Edition,genesis,UK,1992,1993-10-29,https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition
+street-fighter-ii-special-champion-edition-mega-drive,Street Fighter II: Special Champion Edition,genesis,JP,1992,1993-09-28,https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition
+streets-of-rage-mega-drive,Streets of Rage,genesis,UK,1991,1991-09,https://en.wikipedia.org/wiki/Streets_of_Rage_%28video_game%29
+streets-of-rage-mega-drive,Streets of Rage,genesis,JP,1991,1991-08-02,https://en.wikipedia.org/wiki/Streets_of_Rage_%28video_game%29
+streets-of-rage-2-mega-drive,Streets of Rage 2,genesis,UK,1992,1993-01-22,https://en.wikipedia.org/wiki/Streets_of_Rage_2
+streets-of-rage-2-mega-drive,Streets of Rage 2,genesis,JP,1992,1993-01-14,https://en.wikipedia.org/wiki/Streets_of_Rage_2
+streets-of-rage-3-mega-drive,Streets of Rage 3,genesis,UK,1994,1994-07-22,https://en.wikipedia.org/wiki/Streets_of_Rage_3
+streets-of-rage-3-mega-drive,Streets of Rage 3,genesis,JP,1994,1994-03-18,https://en.wikipedia.org/wiki/Streets_of_Rage_3
+thunder-force-iii-mega-drive,Thunder Force III,genesis,US,1990,1990-10,https://en.wikipedia.org/wiki/Thunder_Force_III
+thunder-force-iii-mega-drive,Thunder Force III,genesis,JP,1990,1990-06-08,https://en.wikipedia.org/wiki/Thunder_Force_III
+tiny-toon-adventures-busters-hidden-treasure-mega-drive,Tiny Toon Adventures: Buster's Hidden Treasure,genesis,US,1993,1993-03,https://en.wikipedia.org/wiki/Tiny_Toon_Adventures%3A_Buster%27s_Hidden_Treasure
+tiny-toon-adventures-busters-hidden-treasure-mega-drive,Tiny Toon Adventures: Buster's Hidden Treasure,genesis,UK,1993,1993-05,https://en.wikipedia.org/wiki/Tiny_Toon_Adventures%3A_Buster%27s_Hidden_Treasure
+toejam-and-earl-mega-drive,ToeJam & Earl,genesis,US,1991,1991-10,https://en.wikipedia.org/wiki/ToeJam_%26_Earl
+toejam-and-earl-mega-drive,ToeJam & Earl,genesis,UK,1991,1991-11-18,https://en.wikipedia.org/wiki/ToeJam_%26_Earl
+toejam-and-earl-mega-drive,ToeJam & Earl,genesis,JP,1991,1992-03-13,https://en.wikipedia.org/wiki/ToeJam_%26_Earl
+vectorman-mega-drive,Vectorman,genesis,US,1995,1995-10-24,https://en.wikipedia.org/wiki/Vectorman
+vectorman-mega-drive,Vectorman,genesis,UK,1995,1995-11,https://en.wikipedia.org/wiki/Vectorman
+world-of-illusion-mega-drive,World of Illusion,genesis,US,1992,1993-03,https://en.wikipedia.org/wiki/World_of_Illusion
+world-of-illusion-mega-drive,World of Illusion,genesis,UK,1992,1992-12,https://en.wikipedia.org/wiki/World_of_Illusion
+world-of-illusion-mega-drive,World of Illusion,genesis,JP,1992,1992-12-18,https://en.wikipedia.org/wiki/World_of_Illusion
+1080-snowboarding-n64,1080° Snowboarding,n64,US,1998,1998-04-01,https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding
+1080-snowboarding-n64,1080° Snowboarding,n64,UK,1998,1998-10-09,https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding
+1080-snowboarding-n64,1080° Snowboarding,n64,JP,1998,1998-02-28,https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding
+banjo-kazooie-n64,Banjo-Kazooie,n64,US,1998,1998-06-29,https://en.wikipedia.org/wiki/Banjo-Kazooie_%28video_game%29
+banjo-kazooie-n64,Banjo-Kazooie,n64,UK,1998,1998-07-17,https://en.wikipedia.org/wiki/Banjo-Kazooie_%28video_game%29
+banjo-kazooie-n64,Banjo-Kazooie,n64,JP,1998,1998-12-06,https://en.wikipedia.org/wiki/Banjo-Kazooie_%28video_game%29
+banjo-tooie-n64,Banjo-Tooie,n64,US,2000,2000-11-20,https://en.wikipedia.org/wiki/Banjo-Tooie
+banjo-tooie-n64,Banjo-Tooie,n64,UK,2000,2001-04-12,https://en.wikipedia.org/wiki/Banjo-Tooie
+banjo-tooie-n64,Banjo-Tooie,n64,JP,2000,2000-11-27,https://en.wikipedia.org/wiki/Banjo-Tooie
+bomberman-hero-n64,Bomberman Hero,n64,US,1998,1998-08-31,https://en.wikipedia.org/wiki/Bomberman_Hero
+bomberman-hero-n64,Bomberman Hero,n64,UK,1998,1998-10-23,https://en.wikipedia.org/wiki/Bomberman_Hero
+bomberman-hero-n64,Bomberman Hero,n64,JP,1998,1998-04-30,https://en.wikipedia.org/wiki/Bomberman_Hero
+cruisn-usa-n64,Cruis'n USA,n64,US,1996,1996-12-02,https://en.wikipedia.org/wiki/Cruis%27n_USA
+cruisn-usa-n64,Cruis'n USA,n64,UK,1996,1998-02,https://en.wikipedia.org/wiki/Cruis%27n_USA
+diddy-kong-racing-n64,Diddy Kong Racing,n64,US,1997,1997-11-24,https://en.wikipedia.org/wiki/Diddy_Kong_Racing
+diddy-kong-racing-n64,Diddy Kong Racing,n64,UK,1997,1997-11-21,https://en.wikipedia.org/wiki/Diddy_Kong_Racing
+diddy-kong-racing-n64,Diddy Kong Racing,n64,JP,1997,1997-11-21,https://en.wikipedia.org/wiki/Diddy_Kong_Racing
+donkey-kong-64-n64,Donkey Kong 64,n64,US,1999,1999-11-22,https://en.wikipedia.org/wiki/Donkey_Kong_64
+donkey-kong-64-n64,Donkey Kong 64,n64,UK,1999,1999-12-06,https://en.wikipedia.org/wiki/Donkey_Kong_64
+donkey-kong-64-n64,Donkey Kong 64,n64,JP,1999,1999-12-10,https://en.wikipedia.org/wiki/Donkey_Kong_64
+excitebike-64-n64,Excitebike 64,n64,US,2000,2000-05-02,https://en.wikipedia.org/wiki/Excitebike_64
+excitebike-64-n64,Excitebike 64,n64,UK,2000,2001-06-08,https://en.wikipedia.org/wiki/Excitebike_64
+excitebike-64-n64,Excitebike 64,n64,JP,2000,2000-06-23,https://en.wikipedia.org/wiki/Excitebike_64
+f-1-world-grand-prix-n64,F-1 World Grand Prix,n64,US,1998,1998-07-27,https://en.wikipedia.org/wiki/F-1_World_Grand_Prix
+f-1-world-grand-prix-n64,F-1 World Grand Prix,n64,UK,1998,1998-09-14,https://en.wikipedia.org/wiki/F-1_World_Grand_Prix
+f-1-world-grand-prix-n64,F-1 World Grand Prix,n64,JP,1998,1998-12-18,https://en.wikipedia.org/wiki/F-1_World_Grand_Prix
+f-zero-x-n64,F-Zero X,n64,US,1998,1998-10-27,https://en.wikipedia.org/wiki/F-Zero_X
+f-zero-x-n64,F-Zero X,n64,UK,1998,1998-11-06,https://en.wikipedia.org/wiki/F-Zero_X
+f-zero-x-n64,F-Zero X,n64,JP,1998,1998-07-14,https://en.wikipedia.org/wiki/F-Zero_X
+hey-you-pikachu-n64,"Hey You, Pikachu!",n64,US,1998,2000-11-06,https://en.wikipedia.org/wiki/Hey_You%2C_Pikachu%21
+hey-you-pikachu-n64,"Hey You, Pikachu!",n64,JP,1998,1998-12-12,https://en.wikipedia.org/wiki/Hey_You%2C_Pikachu%21
+international-superstar-soccer-64-n64,International Superstar Soccer 64,n64,US,1997,1997-08-22,https://en.wikipedia.org/wiki/International_Superstar_Soccer_64
+international-superstar-soccer-64-n64,International Superstar Soccer 64,n64,UK,1997,1997-06-01,https://en.wikipedia.org/wiki/International_Superstar_Soccer_64
+international-superstar-soccer-64-n64,International Superstar Soccer 64,n64,JP,1997,1996-12-20,https://en.wikipedia.org/wiki/International_Superstar_Soccer_64
+jet-force-gemini-n64,Jet Force Gemini,n64,US,1999,1999-10-11,https://en.wikipedia.org/wiki/Jet_Force_Gemini
+jet-force-gemini-n64,Jet Force Gemini,n64,UK,1999,1999-10-29,https://en.wikipedia.org/wiki/Jet_Force_Gemini
+kirby-64-the-crystal-shards-n64,Kirby 64: The Crystal Shards,n64,US,2000,2000-06-26,https://en.wikipedia.org/wiki/Kirby_64%3A_The_Crystal_Shards
+kirby-64-the-crystal-shards-n64,Kirby 64: The Crystal Shards,n64,UK,2000,2001-06-22,https://en.wikipedia.org/wiki/Kirby_64%3A_The_Crystal_Shards
+kirby-64-the-crystal-shards-n64,Kirby 64: The Crystal Shards,n64,JP,2000,2000-03-24,https://en.wikipedia.org/wiki/Kirby_64%3A_The_Crystal_Shards
+kobe-bryants-nba-courtside-n64,Kobe Bryant's NBA Courtside,n64,US,1998,1998-04-27,https://en.wikipedia.org/wiki/Kobe_Bryant_in_NBA_Courtside
+kobe-bryants-nba-courtside-n64,Kobe Bryant's NBA Courtside,n64,UK,1998,1998-06-10,https://en.wikipedia.org/wiki/Kobe_Bryant_in_NBA_Courtside
+the-legend-of-zelda-majoras-mask-n64,The Legend of Zelda: Majora's Mask,n64,US,2000,2000-10-26,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask
+the-legend-of-zelda-majoras-mask-n64,The Legend of Zelda: Majora's Mask,n64,UK,2000,2000-11-17,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask
+the-legend-of-zelda-majoras-mask-n64,The Legend of Zelda: Majora's Mask,n64,JP,2000,2000-04-27,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask
+mario-golf-n64,Mario Golf,n64,US,1999,1999-07-26,https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29
+mario-golf-n64,Mario Golf,n64,UK,1999,1999-09-14,https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29
+mario-golf-n64,Mario Golf,n64,JP,1999,1999-06-11,https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29
+mario-kart-64-n64,Mario Kart 64,n64,US,1996,1997-02-10,https://en.wikipedia.org/wiki/Mario_Kart_64
+mario-kart-64-n64,Mario Kart 64,n64,UK,1996,1997-06-24,https://en.wikipedia.org/wiki/Mario_Kart_64
+mario-kart-64-n64,Mario Kart 64,n64,JP,1996,1996-12-14,https://en.wikipedia.org/wiki/Mario_Kart_64
+mario-party-n64,Mario Party,n64,US,1998,1999-02-08,https://en.wikipedia.org/wiki/Mario_Party_%28video_game%29
+mario-party-n64,Mario Party,n64,UK,1998,1999-03-09,https://en.wikipedia.org/wiki/Mario_Party_%28video_game%29
+mario-party-n64,Mario Party,n64,JP,1998,1998-12-18,https://en.wikipedia.org/wiki/Mario_Party_%28video_game%29
+mario-party-2-n64,Mario Party 2,n64,US,1999,2000-01-24,https://en.wikipedia.org/wiki/Mario_Party_2
+mario-party-2-n64,Mario Party 2,n64,UK,1999,2000-10-13,https://en.wikipedia.org/wiki/Mario_Party_2
+mario-party-2-n64,Mario Party 2,n64,JP,1999,1999-12-17,https://en.wikipedia.org/wiki/Mario_Party_2
+mario-party-3-n64,Mario Party 3,n64,US,2000,2001-05-07,https://en.wikipedia.org/wiki/Mario_Party_3
+mario-party-3-n64,Mario Party 3,n64,UK,2000,2001-11-16,https://en.wikipedia.org/wiki/Mario_Party_3
+mario-party-3-n64,Mario Party 3,n64,JP,2000,2000-12-07,https://en.wikipedia.org/wiki/Mario_Party_3
+mario-tennis-n64,Mario Tennis,n64,US,2000,2000-08-28,https://en.wikipedia.org/wiki/Mario_Tennis
+mario-tennis-n64,Mario Tennis,n64,UK,2000,2000-11-03,https://en.wikipedia.org/wiki/Mario_Tennis
+mario-tennis-n64,Mario Tennis,n64,JP,2000,2000-07-21,https://en.wikipedia.org/wiki/Mario_Tennis
+mission-impossible-n64,Mission: Impossible,n64,US,1998,1998-07-16,https://en.wikipedia.org/wiki/Mission%3A_Impossible_%281998_video_game%29
+mission-impossible-n64,Mission: Impossible,n64,UK,1998,1998-09-25,https://en.wikipedia.org/wiki/Mission%3A_Impossible_%281998_video_game%29
+paper-mario-n64,Paper Mario,n64,US,2000,2001-02-05,https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29
+paper-mario-n64,Paper Mario,n64,UK,2000,2001-10-05,https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29
+paper-mario-n64,Paper Mario,n64,JP,2000,2000-08-11,https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29
+pilotwings-64-n64,Pilotwings 64,n64,US,1996,1996-09-29,https://en.wikipedia.org/wiki/Pilotwings_64
+pilotwings-64-n64,Pilotwings 64,n64,UK,1996,1997-03-01,https://en.wikipedia.org/wiki/Pilotwings_64
+pilotwings-64-n64,Pilotwings 64,n64,JP,1996,1996-06-23,https://en.wikipedia.org/wiki/Pilotwings_64
+pokemon-stadium-n64,Pokémon Stadium,n64,US,1999,2000-03-06,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium
+pokemon-stadium-n64,Pokémon Stadium,n64,UK,1999,2000-04-07,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium
+pokemon-stadium-n64,Pokémon Stadium,n64,JP,1999,1999-04-30,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium
+pokemon-stadium-2-n64,Pokémon Stadium 2,n64,US,2000,2001-03-26,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium_2
+pokemon-stadium-2-n64,Pokémon Stadium 2,n64,UK,2000,2001-10-10,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium_2
+pokemon-stadium-2-n64,Pokémon Stadium 2,n64,JP,2000,2000-12-14,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium_2
+snowboard-kids-n64,Snowboard Kids,n64,US,1997,1998-03-13,https://en.wikipedia.org/wiki/Snowboard_Kids
+snowboard-kids-n64,Snowboard Kids,n64,UK,1997,1998-03-16,https://en.wikipedia.org/wiki/Snowboard_Kids
+snowboard-kids-n64,Snowboard Kids,n64,JP,1997,1997-12-12,https://en.wikipedia.org/wiki/Snowboard_Kids
+south-park-n64,South Park,n64,US,1998,1998-12-21,https://en.wikipedia.org/wiki/South_Park_%28video_game%29
+south-park-n64,South Park,n64,UK,1998,1999-05-03,https://en.wikipedia.org/wiki/South_Park_%28video_game%29
+south-park-rally-n64,South Park Rally,n64,US,1999,2000-02-28,https://en.wikipedia.org/wiki/South_Park_Rally
+south-park-rally-n64,South Park Rally,n64,UK,1999,2000-03-03,https://en.wikipedia.org/wiki/South_Park_Rally
+star-fox-64-n64,Star Fox 64,n64,US,1997,1997-06-23,https://en.wikipedia.org/wiki/Star_Fox_64
+star-fox-64-n64,Star Fox 64,n64,UK,1997,1997-10-20,https://en.wikipedia.org/wiki/Star_Fox_64
+star-fox-64-n64,Star Fox 64,n64,JP,1997,1997-04-27,https://en.wikipedia.org/wiki/Star_Fox_64
+star-wars-shadows-of-the-empire-n64,Star Wars: Shadows of the Empire,n64,US,1996,1996-12-02,https://en.wikipedia.org/wiki/Star_Wars%3A_Shadows_of_the_Empire_%28video_game%29
+star-wars-shadows-of-the-empire-n64,Star Wars: Shadows of the Empire,n64,UK,1996,1997-03-01,https://en.wikipedia.org/wiki/Star_Wars%3A_Shadows_of_the_Empire_%28video_game%29
+star-wars-episode-i-racer-n64,Star Wars Episode I: Racer,n64,US,1999,1999-05-18,https://en.wikipedia.org/wiki/Star_Wars_Episode_I%3A_Racer
+star-wars-episode-i-racer-n64,Star Wars Episode I: Racer,n64,UK,1999,1999-06-04,https://en.wikipedia.org/wiki/Star_Wars_Episode_I%3A_Racer
+star-wars-episode-i-racer-n64,Star Wars Episode I: Racer,n64,JP,1999,1999-07-21,https://en.wikipedia.org/wiki/Star_Wars_Episode_I%3A_Racer
+super-mario-64-n64,Super Mario 64,n64,US,1996,1996-09-29,https://en.wikipedia.org/wiki/Super_Mario_64
+super-mario-64-n64,Super Mario 64,n64,UK,1996,1997-03-01,https://en.wikipedia.org/wiki/Super_Mario_64
+super-mario-64-n64,Super Mario 64,n64,JP,1996,1996-06-23,https://en.wikipedia.org/wiki/Super_Mario_64
+super-smash-bros-n64,Super Smash Bros.,n64,US,1999,1999-04-26,https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29
+super-smash-bros-n64,Super Smash Bros.,n64,UK,1999,1999-11-19,https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29
+super-smash-bros-n64,Super Smash Bros.,n64,JP,1999,1999-01-21,https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29
+tony-hawks-pro-skater-n64,Tony Hawk's Pro Skater,n64,US,1999,2000-03-15,https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater
+tony-hawks-pro-skater-n64,Tony Hawk's Pro Skater,n64,UK,1999,2000-03-24,https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater
+turok-2-seeds-of-evil-n64,Turok 2: Seeds of Evil,n64,US,1998,1998-12-10,https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil
+turok-2-seeds-of-evil-n64,Turok 2: Seeds of Evil,n64,UK,1998,1998-12-18,https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil
+waialae-country-club-true-golf-classics-n64,Waialae Country Club: True Golf Classics,n64,US,1997,1998-07-27,https://en.wikipedia.org/wiki/Waialae_Country_Club%3A_True_Golf_Classics
+waialae-country-club-true-golf-classics-n64,Waialae Country Club: True Golf Classics,n64,UK,1997,1998-08-24,https://en.wikipedia.org/wiki/Waialae_Country_Club%3A_True_Golf_Classics
+wave-race-64-n64,Wave Race 64,n64,US,1996,1996-11-04,https://en.wikipedia.org/wiki/Wave_Race_64
+wave-race-64-n64,Wave Race 64,n64,UK,1996,1997-04-29,https://en.wikipedia.org/wiki/Wave_Race_64
+wave-race-64-n64,Wave Race 64,n64,JP,1996,1996-09-27,https://en.wikipedia.org/wiki/Wave_Race_64
+wcw-nitro-n64,WCW Nitro,n64,US,1998,1999-02-09,https://en.wikipedia.org/wiki/WCW_Nitro_%28video_game%29
+wcw-nwo-revenge-n64,WCW/nWo Revenge,n64,US,1998,1998-10-26,https://en.wikipedia.org/wiki/WCW/nWo_Revenge
+wcw-nwo-revenge-n64,WCW/nWo Revenge,n64,UK,1998,1998-11-30,https://en.wikipedia.org/wiki/WCW/nWo_Revenge
+wwf-no-mercy-n64,WWF No Mercy,n64,US,2000,2000-11-14,https://en.wikipedia.org/wiki/WWF_No_Mercy_%28video_game%29
+wwf-no-mercy-n64,WWF No Mercy,n64,UK,2000,2000-12-15,https://en.wikipedia.org/wiki/WWF_No_Mercy_%28video_game%29
+wwf-wrestlemania-2000-n64,WWF WrestleMania 2000,n64,US,1999,1999-11-18,https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_%28video_game%29
+wwf-wrestlemania-2000-n64,WWF WrestleMania 2000,n64,UK,1999,1999-12-10,https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_%28video_game%29
+wwf-wrestlemania-2000-n64,WWF WrestleMania 2000,n64,JP,1999,2000-09-15,https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_%28video_game%29
+yoshis-story-n64,Yoshi's Story,n64,US,1997,1998-03-10,https://en.wikipedia.org/wiki/Yoshi%27s_Story
+yoshis-story-n64,Yoshi's Story,n64,UK,1997,1998-05-10,https://en.wikipedia.org/wiki/Yoshi%27s_Story
+yoshis-story-n64,Yoshi's Story,n64,JP,1997,1997-12-21,https://en.wikipedia.org/wiki/Yoshi%27s_Story
+pokemon-red-and-blue-game-boy,Pokémon Red & Blue,gb,US,1998,1998-09-28,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow
+pokemon-red-and-blue-game-boy,Pokémon Red & Blue,gb,UK,1998,1999-10-05,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow
+pokemon-yellow-game-boy,Pokémon Yellow,gb,US,1998,1999-10-18,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow
+pokemon-yellow-game-boy,Pokémon Yellow,gb,UK,1998,2000-06-16,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow
+pokemon-yellow-game-boy,Pokémon Yellow,gb,JP,1998,1998-09-12,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow
+tetris-game-boy,Tetris,gb,US,1989,1989-07-31,https://en.wikipedia.org/wiki/Tetris_%28Game_Boy_video_game%29
+tetris-game-boy,Tetris,gb,UK,1989,1990-09-28,https://en.wikipedia.org/wiki/Tetris_%28Game_Boy_video_game%29
+tetris-game-boy,Tetris,gb,JP,1989,1989-06-14,https://en.wikipedia.org/wiki/Tetris_%28Game_Boy_video_game%29
+pokemon-gold-and-silver-game-boy,Pokémon Gold & Silver,gb,US,2000,2000-10-15,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver
+pokemon-gold-and-silver-game-boy,Pokémon Gold & Silver,gb,UK,2000,2001-04-06,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver
+pokemon-gold-and-silver-game-boy,Pokémon Gold & Silver,gb,JP,2000,1999-11-21,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver
+pokemon-crystal-game-boy,Pokémon Crystal,gb,US,2000,2001-07-30,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal
+pokemon-crystal-game-boy,Pokémon Crystal,gb,UK,2000,2001-11-02,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal
+pokemon-crystal-game-boy,Pokémon Crystal,gb,JP,2000,2000-12-14,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal
+super-mario-land-game-boy,Super Mario Land,gb,US,1989,1989-07-31,https://en.wikipedia.org/wiki/Super_Mario_Land
+super-mario-land-game-boy,Super Mario Land,gb,UK,1989,1990-09,https://en.wikipedia.org/wiki/Super_Mario_Land
+super-mario-land-game-boy,Super Mario Land,gb,JP,1989,1989-04-21,https://en.wikipedia.org/wiki/Super_Mario_Land
+super-mario-land-2-6-golden-coins-game-boy,Super Mario Land 2: 6 Golden Coins,gb,US,1992,1992-11-02,https://en.wikipedia.org/wiki/Super_Mario_Land_2%3A_6_Golden_Coins
+super-mario-land-2-6-golden-coins-game-boy,Super Mario Land 2: 6 Golden Coins,gb,UK,1992,1992-11-28,https://en.wikipedia.org/wiki/Super_Mario_Land_2%3A_6_Golden_Coins
+super-mario-land-2-6-golden-coins-game-boy,Super Mario Land 2: 6 Golden Coins,gb,JP,1992,1992-10-21,https://en.wikipedia.org/wiki/Super_Mario_Land_2%3A_6_Golden_Coins
+dr-mario-game-boy,Dr. Mario,gb,US,1990,1990-10,https://en.wikipedia.org/wiki/Dr._Mario
+dr-mario-game-boy,Dr. Mario,gb,UK,1990,1991-04-30,https://en.wikipedia.org/wiki/Dr._Mario
+dr-mario-game-boy,Dr. Mario,gb,JP,1990,1990-07-27,https://en.wikipedia.org/wiki/Dr._Mario
+pokemon-pinball-game-boy,Pokémon Pinball,gb,US,1999,1999-06-28,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball
+pokemon-pinball-game-boy,Pokémon Pinball,gb,UK,1999,2000-10-06,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball
+pokemon-pinball-game-boy,Pokémon Pinball,gb,JP,1999,1999-04-14,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball
+wario-land-super-mario-land-3-game-boy,Wario Land: Super Mario Land 3,gb,US,1994,1994-03-13,https://en.wikipedia.org/wiki/Wario_Land%3A_Super_Mario_Land_3
+wario-land-super-mario-land-3-game-boy,Wario Land: Super Mario Land 3,gb,UK,1994,1994-04-28,https://en.wikipedia.org/wiki/Wario_Land%3A_Super_Mario_Land_3
+wario-land-super-mario-land-3-game-boy,Wario Land: Super Mario Land 3,gb,JP,1994,1994-01-21,https://en.wikipedia.org/wiki/Wario_Land%3A_Super_Mario_Land_3
+kirbys-dream-land-game-boy,Kirby's Dream Land,gb,US,1992,1992-08,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land
+kirbys-dream-land-game-boy,Kirby's Dream Land,gb,UK,1992,1992-12,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land
+kirbys-dream-land-game-boy,Kirby's Dream Land,gb,JP,1992,1992-04-27,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land
+donkey-kong-land-game-boy,Donkey Kong Land,gb,US,1995,1995-06-26,https://en.wikipedia.org/wiki/Donkey_Kong_Land
+donkey-kong-land-game-boy,Donkey Kong Land,gb,UK,1995,1995-08-24,https://en.wikipedia.org/wiki/Donkey_Kong_Land
+donkey-kong-land-game-boy,Donkey Kong Land,gb,JP,1995,1995-07-27,https://en.wikipedia.org/wiki/Donkey_Kong_Land
+the-legend-of-zelda-links-awakening-game-boy,The Legend of Zelda: Link's Awakening,gb,US,1993,1993-08-06,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link%27s_Awakening
+the-legend-of-zelda-links-awakening-game-boy,The Legend of Zelda: Link's Awakening,gb,UK,1993,1993-12-01,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link%27s_Awakening
+the-legend-of-zelda-links-awakening-game-boy,The Legend of Zelda: Link's Awakening,gb,JP,1993,1993-06-06,https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link%27s_Awakening
+f-1-race-game-boy,F-1 Race,gb,US,1990,1991-02-03,https://en.wikipedia.org/wiki/F1_Race
+f-1-race-game-boy,F-1 Race,gb,UK,1990,1991-10-10,https://en.wikipedia.org/wiki/F1_Race
+f-1-race-game-boy,F-1 Race,gb,JP,1990,1990-11-09,https://en.wikipedia.org/wiki/F1_Race
+mario-and-yoshi-game-boy,Mario & Yoshi,gb,US,1992,1992-07-10,https://en.wikipedia.org/wiki/Yoshi_%28video_game%29
+mario-and-yoshi-game-boy,Mario & Yoshi,gb,UK,1992,1992-12-17,https://en.wikipedia.org/wiki/Yoshi_%28video_game%29
+mario-and-yoshi-game-boy,Mario & Yoshi,gb,JP,1992,1991-12-14,https://en.wikipedia.org/wiki/Yoshi_%28video_game%29
+kirbys-dream-land-2-game-boy,Kirby's Dream Land 2,gb,US,1995,1995-05-01,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_2
+kirbys-dream-land-2-game-boy,Kirby's Dream Land 2,gb,UK,1995,1995-07-31,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_2
+kirbys-dream-land-2-game-boy,Kirby's Dream Land 2,gb,JP,1995,1995-03-21,https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_2
+donkey-kong-land-2-game-boy,Donkey Kong Land 2,gb,US,1996,1996-09-23,https://en.wikipedia.org/wiki/Donkey_Kong_Land_2
+donkey-kong-land-2-game-boy,Donkey Kong Land 2,gb,UK,1996,1996-11-28,https://en.wikipedia.org/wiki/Donkey_Kong_Land_2
+donkey-kong-land-2-game-boy,Donkey Kong Land 2,gb,JP,1996,1996-11-23,https://en.wikipedia.org/wiki/Donkey_Kong_Land_2
+wario-land-3-game-boy,Wario Land 3,gb,US,2000,2000-05-30,https://en.wikipedia.org/wiki/Wario_Land_3
+wario-land-3-game-boy,Wario Land 3,gb,UK,2000,2000-04-14,https://en.wikipedia.org/wiki/Wario_Land_3
+wario-land-3-game-boy,Wario Land 3,gb,JP,2000,2000-03-21,https://en.wikipedia.org/wiki/Wario_Land_3
+kirbys-pinball-land-game-boy,Kirby's Pinball Land,gb,US,1993,1993-11-30,https://en.wikipedia.org/wiki/Kirby%27s_Pinball_Land
+kirbys-pinball-land-game-boy,Kirby's Pinball Land,gb,UK,1993,1993-12-01,https://en.wikipedia.org/wiki/Kirby%27s_Pinball_Land
+kirbys-pinball-land-game-boy,Kirby's Pinball Land,gb,JP,1993,1993-11-27,https://en.wikipedia.org/wiki/Kirby%27s_Pinball_Land
+alleyway-game-boy,Alleyway,gb,US,1989,1989-08-01,https://en.wikipedia.org/wiki/Alleyway_%28video_game%29
+alleyway-game-boy,Alleyway,gb,UK,1989,1990-09-28,https://en.wikipedia.org/wiki/Alleyway_%28video_game%29
+alleyway-game-boy,Alleyway,gb,JP,1989,1989-04-21,https://en.wikipedia.org/wiki/Alleyway_%28video_game%29
+metroid-ii-return-of-samus-game-boy,Metroid II: Return of Samus,gb,US,1991,1991-11,https://en.wikipedia.org/wiki/Metroid_II%3A_Return_of_Samus
+metroid-ii-return-of-samus-game-boy,Metroid II: Return of Samus,gb,UK,1991,1992,https://en.wikipedia.org/wiki/Metroid_II%3A_Return_of_Samus
+metroid-ii-return-of-samus-game-boy,Metroid II: Return of Samus,gb,JP,1991,1992-01-21,https://en.wikipedia.org/wiki/Metroid_II%3A_Return_of_Samus
+yoshis-cookie-game-boy,Yoshi's Cookie,gb,US,1993,1993-04,https://en.wikipedia.org/wiki/Yoshi%27s_Cookie
+yoshis-cookie-game-boy,Yoshi's Cookie,gb,UK,1993,1994-04-28,https://en.wikipedia.org/wiki/Yoshi%27s_Cookie
+yoshis-cookie-game-boy,Yoshi's Cookie,gb,JP,1993,1992-11-21,https://en.wikipedia.org/wiki/Yoshi%27s_Cookie
+wario-land-ii-game-boy,Wario Land II,gb,US,1998,1998-03-09,https://en.wikipedia.org/wiki/Wario_Land_II
+wario-land-ii-game-boy,Wario Land II,gb,UK,1998,1998-03-26,https://en.wikipedia.org/wiki/Wario_Land_II
+ducktales-game-boy,DuckTales,gb,US,1990,1990-11,https://en.wikipedia.org/wiki/DuckTales_%28video_game%29
+ducktales-game-boy,DuckTales,gb,UK,1990,1991,https://en.wikipedia.org/wiki/DuckTales_%28video_game%29
+ducktales-game-boy,DuckTales,gb,JP,1990,1990-09-21,https://en.wikipedia.org/wiki/DuckTales_%28video_game%29
+the-final-fantasy-legend-game-boy,The Final Fantasy Legend,gb,US,1989,1990-09-30,https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend
+the-final-fantasy-legend-game-boy,The Final Fantasy Legend,gb,JP,1989,1989-12-15,https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend
+tetris-2-game-boy,Tetris 2,gb,US,1993,1993-12,https://en.wikipedia.org/wiki/Tetris_2_%281993_video_game%29
+tetris-2-game-boy,Tetris 2,gb,UK,1993,1994-10-27,https://en.wikipedia.org/wiki/Tetris_2_%281993_video_game%29
+tetris-2-game-boy,Tetris 2,gb,JP,1993,1994-06-14,https://en.wikipedia.org/wiki/Tetris_2_%281993_video_game%29
+game-and-watch-gallery-game-boy,Game & Watch Gallery,gb,US,1997,1997-05,https://en.wikipedia.org/wiki/Game_%26_Watch_Gallery
+game-and-watch-gallery-game-boy,Game & Watch Gallery,gb,UK,1997,1997-08-28,https://en.wikipedia.org/wiki/Game_%26_Watch_Gallery
+game-and-watch-gallery-game-boy,Game & Watch Gallery,gb,JP,1997,1997-02-01,https://en.wikipedia.org/wiki/Game_%26_Watch_Gallery
+solar-striker-game-boy,Solar Striker,gb,US,1989,1990-02-02,https://en.wikipedia.org/wiki/Solar_Striker
+solar-striker-game-boy,Solar Striker,gb,UK,1989,1990-09-28,https://en.wikipedia.org/wiki/Solar_Striker
+solar-striker-game-boy,Solar Striker,gb,JP,1989,1990-01-26,https://en.wikipedia.org/wiki/Solar_Striker
+qix-game-boy,Qix,gb,US,1990,1990-05,https://en.wikipedia.org/wiki/Qix
+qix-game-boy,Qix,gb,UK,1990,1990-09-28,https://en.wikipedia.org/wiki/Qix
+qix-game-boy,Qix,gb,JP,1990,1990-04-13,https://en.wikipedia.org/wiki/Qix
+super-r-c-pro-am-game-boy,Super R.C. Pro-Am,gb,US,1992,1991-06,https://en.wikipedia.org/wiki/Super_R.C._Pro-Am
+super-r-c-pro-am-game-boy,Super R.C. Pro-Am,gb,UK,1992,1992-04-23,https://en.wikipedia.org/wiki/Super_R.C._Pro-Am
+donkey-kong-land-iii-game-boy,Donkey Kong Land III,gb,US,1997,1997-10-27,https://en.wikipedia.org/wiki/Donkey_Kong_Land_III
+donkey-kong-land-iii-game-boy,Donkey Kong Land III,gb,UK,1997,1997-10-30,https://en.wikipedia.org/wiki/Donkey_Kong_Land_III
+the-bugs-bunny-crazy-castle-game-boy,The Bugs Bunny Crazy Castle,gb,US,1990,1990-03,https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle
+the-bugs-bunny-crazy-castle-game-boy,The Bugs Bunny Crazy Castle,gb,JP,1990,1989-09-05,https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle
+the-bugs-bunny-crazy-castle-2-game-boy,The Bugs Bunny Crazy Castle 2,gb,US,1991,1991-09,https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle_2
+the-bugs-bunny-crazy-castle-2-game-boy,The Bugs Bunny Crazy Castle 2,gb,UK,1991,1992,https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle_2
+the-bugs-bunny-crazy-castle-2-game-boy,The Bugs Bunny Crazy Castle 2,gb,JP,1991,1991-04-26,https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle_2
+mickeys-dangerous-chase-game-boy,Mickey's Dangerous Chase,gb,US,1991,1991-05,https://en.wikipedia.org/wiki/Mickey%27s_Dangerous_Chase
+mickeys-dangerous-chase-game-boy,Mickey's Dangerous Chase,gb,UK,1991,1992,https://en.wikipedia.org/wiki/Mickey%27s_Dangerous_Chase
+mickeys-dangerous-chase-game-boy,Mickey's Dangerous Chase,gb,JP,1991,1992-12-18,https://en.wikipedia.org/wiki/Mickey%27s_Dangerous_Chase
+the-little-mermaid-game-boy,The Little Mermaid,gb,US,1991,1991-07,https://en.wikipedia.org/wiki/The_Little_Mermaid_%28video_game%29
+the-little-mermaid-game-boy,The Little Mermaid,gb,JP,1991,1991-07-19,https://en.wikipedia.org/wiki/The_Little_Mermaid_%28video_game%29
+ducktales-2-game-boy,DuckTales 2,gb,US,1993,1993-11,https://en.wikipedia.org/wiki/DuckTales_2
+ducktales-2-game-boy,DuckTales 2,gb,JP,1993,1993-12-03,https://en.wikipedia.org/wiki/DuckTales_2
+mega-man-dr-wilys-revenge-game-boy,Mega Man: Dr. Wily's Revenge,gb,US,1991,1991-12,https://en.wikipedia.org/wiki/Mega_Man%3A_Dr._Wily%27s_Revenge
+mega-man-dr-wilys-revenge-game-boy,Mega Man: Dr. Wily's Revenge,gb,UK,1991,1992,https://en.wikipedia.org/wiki/Mega_Man%3A_Dr._Wily%27s_Revenge
+mega-man-dr-wilys-revenge-game-boy,Mega Man: Dr. Wily's Revenge,gb,JP,1991,1991-07-26,https://en.wikipedia.org/wiki/Mega_Man%3A_Dr._Wily%27s_Revenge
+mega-man-ii-game-boy,Mega Man II,gb,US,1992,1992-02,https://en.wikipedia.org/wiki/Mega_Man_II_%281991_video_game%29
+mega-man-ii-game-boy,Mega Man II,gb,JP,1992,1991-12-20,https://en.wikipedia.org/wiki/Mega_Man_II_%281991_video_game%29
+street-fighter-ii-game-boy,Street Fighter II,gb,US,1995,1995-09,https://en.wikipedia.org/wiki/Street_Fighter_II
+street-fighter-ii-game-boy,Street Fighter II,gb,JP,1995,1995-08-11,https://en.wikipedia.org/wiki/Street_Fighter_II
+wave-race-game-boy,Wave Race,gb,US,1992,1992-07,https://en.wikipedia.org/wiki/Wave_Race
+wave-race-game-boy,Wave Race,gb,UK,1992,1997-06-24,https://en.wikipedia.org/wiki/Wave_Race
+gran-turismo-ps1,Gran Turismo,ps1,US,1997,1998-05-12,https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29
+gran-turismo-ps1,Gran Turismo,ps1,UK,1997,1998-05-08,https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29
+gran-turismo-ps1,Gran Turismo,ps1,JP,1997,1997-12-23,https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29
+final-fantasy-vii-ps1,Final Fantasy VII,ps1,US,1997,1997-09-07,https://en.wikipedia.org/wiki/Final_Fantasy_VII
+final-fantasy-vii-ps1,Final Fantasy VII,ps1,UK,1997,1997-11-17,https://en.wikipedia.org/wiki/Final_Fantasy_VII
+final-fantasy-vii-ps1,Final Fantasy VII,ps1,JP,1997,1997-01-31,https://en.wikipedia.org/wiki/Final_Fantasy_VII
+gran-turismo-2-ps1,Gran Turismo 2,ps1,US,1999,1999-12-16,https://en.wikipedia.org/wiki/Gran_Turismo_2
+gran-turismo-2-ps1,Gran Turismo 2,ps1,UK,1999,2000-01-28,https://en.wikipedia.org/wiki/Gran_Turismo_2
+gran-turismo-2-ps1,Gran Turismo 2,ps1,JP,1999,1999-12-11,https://en.wikipedia.org/wiki/Gran_Turismo_2
+final-fantasy-viii-ps1,Final Fantasy VIII,ps1,US,1999,1999-09-09,https://en.wikipedia.org/wiki/Final_Fantasy_VIII
+final-fantasy-viii-ps1,Final Fantasy VIII,ps1,UK,1999,1999-10-27,https://en.wikipedia.org/wiki/Final_Fantasy_VIII
+final-fantasy-viii-ps1,Final Fantasy VIII,ps1,JP,1999,1999-02-11,https://en.wikipedia.org/wiki/Final_Fantasy_VIII
+tekken-3-ps1,Tekken 3,ps1,US,1998,1998-05-01,https://en.wikipedia.org/wiki/Tekken_3
+tekken-3-ps1,Tekken 3,ps1,UK,1998,1998-09-12,https://en.wikipedia.org/wiki/Tekken_3
+tekken-3-ps1,Tekken 3,ps1,JP,1998,1998-03-26,https://en.wikipedia.org/wiki/Tekken_3
+crash-bandicoot-2-cortex-strikes-back-ps1,Crash Bandicoot 2: Cortex Strikes Back,ps1,US,1997,1997-11-06,https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back
+crash-bandicoot-2-cortex-strikes-back-ps1,Crash Bandicoot 2: Cortex Strikes Back,ps1,UK,1997,1997-12-05,https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back
+crash-bandicoot-warped-ps1,Crash Bandicoot: Warped,ps1,US,1998,1998-11-03,https://en.wikipedia.org/wiki/Crash_Bandicoot%3A_Warped
+crash-bandicoot-warped-ps1,Crash Bandicoot: Warped,ps1,UK,1998,1998-12-11,https://en.wikipedia.org/wiki/Crash_Bandicoot%3A_Warped
+metal-gear-solid-ps1,Metal Gear Solid,ps1,US,1998,1998-10-20,https://en.wikipedia.org/wiki/Metal_Gear_Solid_%28video_game%29
+metal-gear-solid-ps1,Metal Gear Solid,ps1,UK,1998,1999-02-22,https://en.wikipedia.org/wiki/Metal_Gear_Solid_%28video_game%29
+metal-gear-solid-ps1,Metal Gear Solid,ps1,JP,1998,1998-09-03,https://en.wikipedia.org/wiki/Metal_Gear_Solid_%28video_game%29
+driver-ps1,Driver,ps1,US,1999,1999-07-08,https://en.wikipedia.org/wiki/Driver_%28video_game%29
+driver-ps1,Driver,ps1,UK,1999,1999-06-25,https://en.wikipedia.org/wiki/Driver_%28video_game%29
+resident-evil-2-ps1,Resident Evil 2,ps1,US,1998,1998-01-21,https://en.wikipedia.org/wiki/Resident_Evil_2
+resident-evil-2-ps1,Resident Evil 2,ps1,UK,1998,1998-04-29,https://en.wikipedia.org/wiki/Resident_Evil_2
+resident-evil-2-ps1,Resident Evil 2,ps1,JP,1998,1998-01-29,https://en.wikipedia.org/wiki/Resident_Evil_2
+tekken-2-ps1,Tekken 2,ps1,US,1996,1996-08-27,https://en.wikipedia.org/wiki/Tekken_2
+tekken-2-ps1,Tekken 2,ps1,UK,1996,1996-10-02,https://en.wikipedia.org/wiki/Tekken_2
+tekken-2-ps1,Tekken 2,ps1,JP,1996,1996-03-29,https://en.wikipedia.org/wiki/Tekken_2
+final-fantasy-ix-ps1,Final Fantasy IX,ps1,US,2000,2000-11-14,https://en.wikipedia.org/wiki/Final_Fantasy_IX
+final-fantasy-ix-ps1,Final Fantasy IX,ps1,UK,2000,2001-02-16,https://en.wikipedia.org/wiki/Final_Fantasy_IX
+final-fantasy-ix-ps1,Final Fantasy IX,ps1,JP,2000,2000-07-07,https://en.wikipedia.org/wiki/Final_Fantasy_IX
+tomb-raider-ii-ps1,Tomb Raider II,ps1,US,1997,1997-11-21,https://en.wikipedia.org/wiki/Tomb_Raider_II
+tomb-raider-ii-ps1,Tomb Raider II,ps1,UK,1997,1997-11-21,https://en.wikipedia.org/wiki/Tomb_Raider_II
+spyro-the-dragon-ps1,Spyro the Dragon,ps1,US,1998,1998-09-09,https://en.wikipedia.org/wiki/Spyro_the_Dragon
+spyro-the-dragon-ps1,Spyro the Dragon,ps1,UK,1998,1998-10-23,https://en.wikipedia.org/wiki/Spyro_the_Dragon
+crash-team-racing-ps1,Crash Team Racing,ps1,US,1999,1999-10-19,https://en.wikipedia.org/wiki/Crash_Team_Racing
+crash-team-racing-ps1,Crash Team Racing,ps1,UK,1999,1999-12,https://en.wikipedia.org/wiki/Crash_Team_Racing
+dragon-quest-vii-ps1,Dragon Quest VII,ps1,US,2000,2001-11-01,https://en.wikipedia.org/wiki/Dragon_Quest_VII
+dragon-quest-vii-ps1,Dragon Quest VII,ps1,JP,2000,2000-08-26,https://en.wikipedia.org/wiki/Dragon_Quest_VII
+rayman-ps1,Rayman,ps1,US,1995,1995-09-07,https://en.wikipedia.org/wiki/Rayman_%28video_game%29
+rayman-ps1,Rayman,ps1,UK,1995,1995-09,https://en.wikipedia.org/wiki/Rayman_%28video_game%29
+tony-hawks-pro-skater-ps1,Tony Hawk's Pro Skater,ps1,US,1999,1999-09-29,https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater
+tony-hawks-pro-skater-ps1,Tony Hawk's Pro Skater,ps1,UK,1999,1999-10-18,https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater
+resident-evil-3-nemesis-ps1,Resident Evil 3: Nemesis,ps1,US,1999,1999-11-11,https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis
+resident-evil-3-nemesis-ps1,Resident Evil 3: Nemesis,ps1,UK,1999,2000-02-21,https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis
+resident-evil-3-nemesis-ps1,Resident Evil 3: Nemesis,ps1,JP,1999,1999-09-22,https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis
+spyro-2-riptos-rage-ps1,Spyro 2: Ripto's Rage,ps1,US,1999,1999-11-02,https://en.wikipedia.org/wiki/Spyro_2%3A_Ripto%27s_Rage%21
+spyro-2-riptos-rage-ps1,Spyro 2: Ripto's Rage,ps1,UK,1999,1999-11-05,https://en.wikipedia.org/wiki/Spyro_2%3A_Ripto%27s_Rage%21
+frogger-ps1,Frogger,ps1,US,1997,1997-10-31,https://en.wikipedia.org/wiki/Frogger_%281997_video_game%29
+frogger-ps1,Frogger,ps1,UK,1997,1997-11,https://en.wikipedia.org/wiki/Frogger_%281997_video_game%29
+spyro-year-of-the-dragon-ps1,Spyro: Year of the Dragon,ps1,US,2000,2000-10-10,https://en.wikipedia.org/wiki/Spyro%3A_Year_of_the_Dragon
+spyro-year-of-the-dragon-ps1,Spyro: Year of the Dragon,ps1,UK,2000,2000-11-10,https://en.wikipedia.org/wiki/Spyro%3A_Year_of_the_Dragon
+tony-hawks-pro-skater-2-ps1,Tony Hawk's Pro Skater 2,ps1,US,2000,2000-09-19,https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2
+tony-hawks-pro-skater-2-ps1,Tony Hawk's Pro Skater 2,ps1,UK,2000,2000-09-29,https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2
+driver-2-ps1,Driver 2,ps1,US,2000,2000-11-14,https://en.wikipedia.org/wiki/Driver_2
+driver-2-ps1,Driver 2,ps1,UK,2000,2000-11-17,https://en.wikipedia.org/wiki/Driver_2
+yu-gi-oh-forbidden-memories-ps1,Yu-Gi-Oh! Forbidden Memories,ps1,US,1999,2002-03-19,https://en.wikipedia.org/wiki/Yu-Gi-Oh%21_Forbidden_Memories
+yu-gi-oh-forbidden-memories-ps1,Yu-Gi-Oh! Forbidden Memories,ps1,UK,1999,2003-03-07,https://en.wikipedia.org/wiki/Yu-Gi-Oh%21_Forbidden_Memories
+yu-gi-oh-forbidden-memories-ps1,Yu-Gi-Oh! Forbidden Memories,ps1,JP,1999,1999-12-09,https://en.wikipedia.org/wiki/Yu-Gi-Oh%21_Forbidden_Memories
+dino-crisis-ps1,Dino Crisis,ps1,US,1999,1999-09-23,https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29
+dino-crisis-ps1,Dino Crisis,ps1,UK,1999,1999-10-29,https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29
+dino-crisis-ps1,Dino Crisis,ps1,JP,1999,1999-07-01,https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29
+namco-museum-vol-3-ps1,Namco Museum Vol. 3,ps1,JP,1996,1996-06-21,https://en.wikipedia.org/wiki/Namco_Museum_Vol._3
+final-fantasy-tactics-ps1,Final Fantasy Tactics,ps1,US,1997,1998-01-28,https://en.wikipedia.org/wiki/Final_Fantasy_Tactics
+final-fantasy-tactics-ps1,Final Fantasy Tactics,ps1,JP,1997,1997-06-20,https://en.wikipedia.org/wiki/Final_Fantasy_Tactics
+air-combat-ps1,Air Combat,ps1,US,1995,1995-09-09,https://en.wikipedia.org/wiki/Air_Combat
+air-combat-ps1,Air Combat,ps1,UK,1995,1995-10-13,https://en.wikipedia.org/wiki/Air_Combat
+air-combat-ps1,Air Combat,ps1,JP,1995,1995-06-30,https://en.wikipedia.org/wiki/Air_Combat
+wwf-war-zone-ps1,WWF War Zone,ps1,US,1998,1998-07-24,https://en.wikipedia.org/wiki/WWF_War_Zone
+wwf-war-zone-ps1,WWF War Zone,ps1,UK,1998,1998-08-28,https://en.wikipedia.org/wiki/WWF_War_Zone
+mortal-kombat-trilogy-ps1,Mortal Kombat Trilogy,ps1,US,1996,1996-10-11,https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy
+mortal-kombat-trilogy-ps1,Mortal Kombat Trilogy,ps1,UK,1996,1996-12-09,https://en.wikipedia.org/wiki/Mortal_Kombat_Trilogy
+silent-hill-ps1,Silent Hill,ps1,US,1999,1999-02-23,https://en.wikipedia.org/wiki/Silent_Hill_%28video_game%29
+silent-hill-ps1,Silent Hill,ps1,UK,1999,1999-07-16,https://en.wikipedia.org/wiki/Silent_Hill_%28video_game%29
+silent-hill-ps1,Silent Hill,ps1,JP,1999,1999-03-04,https://en.wikipedia.org/wiki/Silent_Hill_%28video_game%29
+frogger-2-swampys-revenge-ps1,Frogger 2: Swampy's Revenge,ps1,US,2000,2000-09-21,https://en.wikipedia.org/wiki/Frogger_2%3A_Swampy%27s_Revenge
+frogger-2-swampys-revenge-ps1,Frogger 2: Swampy's Revenge,ps1,UK,2000,2000-10-13,https://en.wikipedia.org/wiki/Frogger_2%3A_Swampy%27s_Revenge
+parasite-eve-ps1,Parasite Eve,ps1,US,1998,1998-09-10,https://en.wikipedia.org/wiki/Parasite_Eve_%28video_game%29
+parasite-eve-ps1,Parasite Eve,ps1,JP,1998,1998-03-29,https://en.wikipedia.org/wiki/Parasite_Eve_%28video_game%29
+wwf-smackdown-ps1,WWF SmackDown!,ps1,US,2000,2000-03-02,https://en.wikipedia.org/wiki/WWF_SmackDown%21_%28video_game%29
+wwf-smackdown-ps1,WWF SmackDown!,ps1,UK,2000,2000-04-14,https://en.wikipedia.org/wiki/WWF_SmackDown%21_%28video_game%29
+wwf-smackdown-ps1,WWF SmackDown!,ps1,JP,2000,2000-08-03,https://en.wikipedia.org/wiki/WWF_SmackDown%21_%28video_game%29
+wwf-smackdown-2-know-your-role-ps1,WWF SmackDown! 2: Know Your Role,ps1,US,2000,2000-11-20,https://en.wikipedia.org/wiki/WWF_SmackDown%21_2%3A_Know_Your_Role
+wwf-smackdown-2-know-your-role-ps1,WWF SmackDown! 2: Know Your Role,ps1,UK,2000,2000-12-01,https://en.wikipedia.org/wiki/WWF_SmackDown%21_2%3A_Know_Your_Role
+wwf-smackdown-2-know-your-role-ps1,WWF SmackDown! 2: Know Your Role,ps1,JP,2000,2001-01-25,https://en.wikipedia.org/wiki/WWF_SmackDown%21_2%3A_Know_Your_Role
+crash-bash-ps1,Crash Bash,ps1,US,2000,2000-11-08,https://en.wikipedia.org/wiki/Crash_Bash
+crash-bash-ps1,Crash Bash,ps1,UK,2000,2000-11-29,https://en.wikipedia.org/wiki/Crash_Bash
+namco-museum-vol-1-ps1,Namco Museum Vol. 1,ps1,US,1995,1996-07-31,https://en.wikipedia.org/wiki/Namco_Museum_Vol._1
+namco-museum-vol-1-ps1,Namco Museum Vol. 1,ps1,UK,1995,1996-08-17,https://en.wikipedia.org/wiki/Namco_Museum_Vol._1
+namco-museum-vol-1-ps1,Namco Museum Vol. 1,ps1,JP,1995,1995-11-22,https://en.wikipedia.org/wiki/Namco_Museum_Vol._1
+tetris-plus-ps1,Tetris Plus,ps1,US,1996,1996-10-18,https://en.wikipedia.org/wiki/Tetris_Plus
+tetris-plus-ps1,Tetris Plus,ps1,UK,1996,1997-10,https://en.wikipedia.org/wiki/Tetris_Plus
+tetris-plus-ps1,Tetris Plus,ps1,JP,1996,1996-09-06,https://en.wikipedia.org/wiki/Tetris_Plus
+syphon-filter-ps1,Syphon Filter,ps1,US,1999,1999-02-16,https://en.wikipedia.org/wiki/Syphon_Filter_%28video_game%29
+syphon-filter-ps1,Syphon Filter,ps1,UK,1999,1999-07-09,https://en.wikipedia.org/wiki/Syphon_Filter_%28video_game%29
+twisted-metal-2-ps1,Twisted Metal 2,ps1,US,1996,1996-11-08,https://en.wikipedia.org/wiki/Twisted_Metal_2
+twisted-metal-2-ps1,Twisted Metal 2,ps1,UK,1996,1997-02,https://en.wikipedia.org/wiki/Twisted_Metal_2
+tekken-ps1,Tekken,ps1,US,1995,1995-11-08,https://en.wikipedia.org/wiki/Tekken_%28video_game%29
+tekken-ps1,Tekken,ps1,UK,1995,1995-11-07,https://en.wikipedia.org/wiki/Tekken_%28video_game%29
+tekken-ps1,Tekken,ps1,JP,1995,1995-03-31,https://en.wikipedia.org/wiki/Tekken_%28video_game%29
+formula-1-ps1,Formula 1,ps1,US,1996,1996-10-22,https://en.wikipedia.org/wiki/Formula_1_%28video_game%29
+formula-1-ps1,Formula 1,ps1,UK,1996,1996-09-13,https://en.wikipedia.org/wiki/Formula_1_%28video_game%29
+need-for-speed-iii-hot-pursuit-ps1,Need for Speed III: Hot Pursuit,ps1,US,1998,1998-03-25,https://en.wikipedia.org/wiki/Need_for_Speed_III%3A_Hot_Pursuit
+need-for-speed-iii-hot-pursuit-ps1,Need for Speed III: Hot Pursuit,ps1,UK,1998,1998-04-03,https://en.wikipedia.org/wiki/Need_for_Speed_III%3A_Hot_Pursuit
+parappa-the-rapper-ps1,PaRappa the Rapper,ps1,US,1996,1997-11-17,https://en.wikipedia.org/wiki/PaRappa_the_Rapper
+parappa-the-rapper-ps1,PaRappa the Rapper,ps1,UK,1996,1997-09-26,https://en.wikipedia.org/wiki/PaRappa_the_Rapper
+parappa-the-rapper-ps1,PaRappa the Rapper,ps1,JP,1996,1996-12-06,https://en.wikipedia.org/wiki/PaRappa_the_Rapper
+everybodys-golf-2-ps1,Everybody's Golf 2,ps1,US,1999,2000-03-07,https://en.wikipedia.org/wiki/Everybody%27s_Golf_2
+everybodys-golf-2-ps1,Everybody's Golf 2,ps1,UK,1999,2000-04-19,https://en.wikipedia.org/wiki/Everybody%27s_Golf_2
+everybodys-golf-2-ps1,Everybody's Golf 2,ps1,JP,1999,1999-07-29,https://en.wikipedia.org/wiki/Everybody%27s_Golf_2
+arc-the-lad-ps1,Arc the Lad,ps1,JP,1995,1995-06-30,https://en.wikipedia.org/wiki/Arc_the_Lad_%28video_game%29
+madden-nfl-99-ps1,Madden NFL 99,ps1,US,1998,1998-08-25,https://en.wikipedia.org/wiki/Madden_NFL_99
+a-bugs-life-ps1,A Bug's Life,ps1,US,1998,1998-11-24,https://en.wikipedia.org/wiki/A_Bug%27s_Life_%28video_game%29
+a-bugs-life-ps1,A Bug's Life,ps1,UK,1998,1999-02,https://en.wikipedia.org/wiki/A_Bug%27s_Life_%28video_game%29
+legacy-of-kain-soul-reaver-ps1,Legacy of Kain: Soul Reaver,ps1,US,1999,1999-08-16,https://en.wikipedia.org/wiki/Legacy_of_Kain%3A_Soul_Reaver
+legacy-of-kain-soul-reaver-ps1,Legacy of Kain: Soul Reaver,ps1,UK,1999,1999-09-03,https://en.wikipedia.org/wiki/Legacy_of_Kain%3A_Soul_Reaver
+madden-nfl-2000-ps1,Madden NFL 2000,ps1,US,1999,1999-08-17,https://en.wikipedia.org/wiki/Madden_NFL_2000
+nfl-gameday-98-ps1,NFL GameDay 98,ps1,US,1997,1997-09,https://en.wikipedia.org/wiki/NFL_GameDay_98
+ridge-racer-ps1,Ridge Racer,ps1,US,1994,1995-09-09,https://en.wikipedia.org/wiki/Ridge_Racer_%281993_video_game%29
+ridge-racer-ps1,Ridge Racer,ps1,UK,1994,1995-09-29,https://en.wikipedia.org/wiki/Ridge_Racer_%281993_video_game%29
+ridge-racer-ps1,Ridge Racer,ps1,JP,1994,1994-12-03,https://en.wikipedia.org/wiki/Ridge_Racer_%281993_video_game%29
+rugrats-search-for-reptar-ps1,Rugrats: Search for Reptar,ps1,UK,1998,1998-11,https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar
+cool-boarders-3-ps1,Cool Boarders 3,ps1,US,1998,1998-10-27,https://en.wikipedia.org/wiki/Cool_Boarders_3
+cool-boarders-3-ps1,Cool Boarders 3,ps1,UK,1998,1998-12-04,https://en.wikipedia.org/wiki/Cool_Boarders_3
+cool-boarders-3-ps1,Cool Boarders 3,ps1,JP,1998,1998-11-26,https://en.wikipedia.org/wiki/Cool_Boarders_3
+syphon-filter-2-ps1,Syphon Filter 2,ps1,US,2000,2000-03-14,https://en.wikipedia.org/wiki/Syphon_Filter_2
+syphon-filter-2-ps1,Syphon Filter 2,ps1,UK,2000,2000-07-20,https://en.wikipedia.org/wiki/Syphon_Filter_2
+need-for-speed-high-stakes-ps1,Need for Speed: High Stakes,ps1,US,1999,1999-03-24,https://en.wikipedia.org/wiki/Need_for_Speed%3A_High_Stakes
+need-for-speed-high-stakes-ps1,Need for Speed: High Stakes,ps1,UK,1999,1999-04-02,https://en.wikipedia.org/wiki/Need_for_Speed%3A_High_Stakes
+the-legend-of-dragoon-ps1,The Legend of Dragoon,ps1,US,1999,2000-06-13,https://en.wikipedia.org/wiki/The_Legend_of_Dragoon
+the-legend-of-dragoon-ps1,The Legend of Dragoon,ps1,UK,1999,2001-01-19,https://en.wikipedia.org/wiki/The_Legend_of_Dragoon
+the-legend-of-dragoon-ps1,The Legend of Dragoon,ps1,JP,1999,1999-12-02,https://en.wikipedia.org/wiki/The_Legend_of_Dragoon
+pac-man-world-ps1,Pac-Man World,ps1,US,1999,1999-10-15,https://en.wikipedia.org/wiki/Pac-Man_World
+pac-man-world-ps1,Pac-Man World,ps1,UK,1999,1999-11-19,https://en.wikipedia.org/wiki/Pac-Man_World
+pac-man-world-ps1,Pac-Man World,ps1,JP,1999,1999-11-02,https://en.wikipedia.org/wiki/Pac-Man_World
+jet-moto-2-ps1,Jet Moto 2,ps1,US,1997,1997-11-11,https://en.wikipedia.org/wiki/Jet_Moto_2
+jet-moto-2-ps1,Jet Moto 2,ps1,UK,1997,1998-04,https://en.wikipedia.org/wiki/Jet_Moto_2
+wcw-nitro-ps1,WCW Nitro,ps1,US,1998,1998-01-15,https://en.wikipedia.org/wiki/WCW_Nitro_%28video_game%29
+wcw-nitro-ps1,WCW Nitro,ps1,UK,1998,1998-06,https://en.wikipedia.org/wiki/WCW_Nitro_%28video_game%29
+twisted-metal-iii-ps1,Twisted Metal III,ps1,US,1998,1998-11-10,https://en.wikipedia.org/wiki/Twisted_Metal_III
+battle-arena-toshinden-ps1,Battle Arena Toshinden,ps1,US,1994,1995-09-09,https://en.wikipedia.org/wiki/Battle_Arena_Toshinden_%28video_game%29
+battle-arena-toshinden-ps1,Battle Arena Toshinden,ps1,UK,1994,1995-09-29,https://en.wikipedia.org/wiki/Battle_Arena_Toshinden_%28video_game%29
+battle-arena-toshinden-ps1,Battle Arena Toshinden,ps1,JP,1994,1995-01-01,https://en.wikipedia.org/wiki/Battle_Arena_Toshinden_%28video_game%29
+jet-moto-ps1,Jet Moto,ps1,US,1996,1996-11-08,https://en.wikipedia.org/wiki/Jet_Moto_%28video_game%29
+jet-moto-ps1,Jet Moto,ps1,UK,1996,1997-02,https://en.wikipedia.org/wiki/Jet_Moto_%28video_game%29
+jet-moto-ps1,Jet Moto,ps1,JP,1996,1997-08-07,https://en.wikipedia.org/wiki/Jet_Moto_%28video_game%29
+spec-ops-stealth-patrol-ps1,Spec Ops: Stealth Patrol,ps1,US,2000,2000-05-30,https://en.wikipedia.org/wiki/Spec_Ops%3A_Stealth_Patrol
+spec-ops-stealth-patrol-ps1,Spec Ops: Stealth Patrol,ps1,UK,2000,2000-07-25,https://en.wikipedia.org/wiki/Spec_Ops%3A_Stealth_Patrol
+madden-nfl-98-ps1,Madden NFL 98,ps1,US,1997,1997-08-26,https://en.wikipedia.org/wiki/Madden_NFL_98
+madden-nfl-98-ps1,Madden NFL 98,ps1,UK,1997,1997-09-12,https://en.wikipedia.org/wiki/Madden_NFL_98
+dragon-quest-iv-ps1,Dragon Quest IV,ps1,JP,2001,2001-11-22,https://en.wikipedia.org/wiki/Dragon_Quest_IV
+tenchu-stealth-assassins-ps1,Tenchu: Stealth Assassins,ps1,US,1998,1998-09-14,https://en.wikipedia.org/wiki/Tenchu%3A_Stealth_Assassins
+tenchu-stealth-assassins-ps1,Tenchu: Stealth Assassins,ps1,UK,1998,1998-10-30,https://en.wikipedia.org/wiki/Tenchu%3A_Stealth_Assassins
+tenchu-stealth-assassins-ps1,Tenchu: Stealth Assassins,ps1,JP,1998,1998-02-26,https://en.wikipedia.org/wiki/Tenchu%3A_Stealth_Assassins
+saga-frontier-ps1,SaGa Frontier,ps1,US,1997,1998-03-24,https://en.wikipedia.org/wiki/SaGa_Frontier
+saga-frontier-ps1,SaGa Frontier,ps1,JP,1997,1997-07-11,https://en.wikipedia.org/wiki/SaGa_Frontier
+cool-boarders-2-ps1,Cool Boarders 2,ps1,US,1997,1997-11-11,https://en.wikipedia.org/wiki/Cool_Boarders_2
+cool-boarders-2-ps1,Cool Boarders 2,ps1,UK,1997,1998-02-01,https://en.wikipedia.org/wiki/Cool_Boarders_2
+cool-boarders-2-ps1,Cool Boarders 2,ps1,JP,1997,1997-08-28,https://en.wikipedia.org/wiki/Cool_Boarders_2
+xenogears-ps1,Xenogears,ps1,US,1998,1998-10-20,https://en.wikipedia.org/wiki/Xenogears
+xenogears-ps1,Xenogears,ps1,JP,1998,1998-02-11,https://en.wikipedia.org/wiki/Xenogears
+dino-crisis-2-ps1,Dino Crisis 2,ps1,US,2000,2000-09-20,https://en.wikipedia.org/wiki/Dino_Crisis_2
+dino-crisis-2-ps1,Dino Crisis 2,ps1,UK,2000,2000-11-24,https://en.wikipedia.org/wiki/Dino_Crisis_2
+dino-crisis-2-ps1,Dino Crisis 2,ps1,JP,2000,2000-09-13,https://en.wikipedia.org/wiki/Dino_Crisis_2
+arc-the-lad-ii-ps1,Arc the Lad II,ps1,JP,1996,1996-11-01,https://en.wikipedia.org/wiki/Arc_the_Lad_II
+chocobos-mysterious-dungeon-ps1,Chocobo's Mysterious Dungeon,ps1,JP,1997,1997-12-23,https://en.wikipedia.org/wiki/Chocobo%27s_Mysterious_Dungeon
+ace-combat-3-electrosphere-ps1,Ace Combat 3: Electrosphere,ps1,US,1999,2000-03-07,https://en.wikipedia.org/wiki/Ace_Combat_3%3A_Electrosphere
+ace-combat-3-electrosphere-ps1,Ace Combat 3: Electrosphere,ps1,UK,1999,2000-01-21,https://en.wikipedia.org/wiki/Ace_Combat_3%3A_Electrosphere
+ace-combat-3-electrosphere-ps1,Ace Combat 3: Electrosphere,ps1,JP,1999,1999-05-27,https://en.wikipedia.org/wiki/Ace_Combat_3%3A_Electrosphere
+nascar-98-ps1,NASCAR 98,ps1,US,1997,1997-09-24,https://en.wikipedia.org/wiki/NASCAR_98
+nascar-98-ps1,NASCAR 98,ps1,UK,1997,1997-11,https://en.wikipedia.org/wiki/NASCAR_98
+nba-live-98-ps1,NBA Live 98,ps1,US,1997,1997-11-12,https://en.wikipedia.org/wiki/NBA_Live_98
+nba-live-98-ps1,NBA Live 98,ps1,UK,1997,1997-12,https://en.wikipedia.org/wiki/NBA_Live_98
+devil-dice-ps1,Devil Dice,ps1,US,1998,1998-09-24,https://en.wikipedia.org/wiki/Devil_Dice
+devil-dice-ps1,Devil Dice,ps1,UK,1998,1999-01-15,https://en.wikipedia.org/wiki/Devil_Dice
+devil-dice-ps1,Devil Dice,ps1,JP,1998,1998-06-18,https://en.wikipedia.org/wiki/Devil_Dice
+nascar-99-ps1,NASCAR 99,ps1,US,1998,1998-09-22,https://en.wikipedia.org/wiki/NASCAR_99
+nascar-99-ps1,NASCAR 99,ps1,UK,1998,1998-10-23,https://en.wikipedia.org/wiki/NASCAR_99
+tales-of-destiny-ps1,Tales of Destiny,ps1,US,1997,1998-09-30,https://en.wikipedia.org/wiki/Tales_of_Destiny
+tales-of-destiny-ps1,Tales of Destiny,ps1,JP,1997,1997-12-23,https://en.wikipedia.org/wiki/Tales_of_Destiny
+nfl-gameday-99-ps1,NFL GameDay 99,ps1,US,1998,1998-08-25,https://en.wikipedia.org/wiki/NFL_GameDay_99
+i-q-intelligent-qube-ps1,I.Q.: Intelligent Qube,ps1,US,1997,1997-11-17,https://en.wikipedia.org/wiki/I.Q.%3A_Intelligent_Qube
+i-q-intelligent-qube-ps1,I.Q.: Intelligent Qube,ps1,UK,1997,1997-10,https://en.wikipedia.org/wiki/I.Q.%3A_Intelligent_Qube
+i-q-intelligent-qube-ps1,I.Q.: Intelligent Qube,ps1,JP,1997,1997-01-31,https://en.wikipedia.org/wiki/I.Q.%3A_Intelligent_Qube
+beatmania-ps1,beatmania,ps1,UK,1998,2000-06,https://en.wikipedia.org/wiki/Beatmania_%28European_video_game%29
+star-ocean-the-second-story-ps1,Star Ocean: The Second Story,ps1,US,1998,1999-06-08,https://en.wikipedia.org/wiki/Star_Ocean%3A_The_Second_Story
+star-ocean-the-second-story-ps1,Star Ocean: The Second Story,ps1,UK,1998,2000-04-12,https://en.wikipedia.org/wiki/Star_Ocean%3A_The_Second_Story
+star-ocean-the-second-story-ps1,Star Ocean: The Second Story,ps1,JP,1998,1998-07-30,https://en.wikipedia.org/wiki/Star_Ocean%3A_The_Second_Story
+ace-combat-2-ps1,Ace Combat 2,ps1,US,1997,1997-08-21,https://en.wikipedia.org/wiki/Ace_Combat_2
+ace-combat-2-ps1,Ace Combat 2,ps1,UK,1997,1997-10-24,https://en.wikipedia.org/wiki/Ace_Combat_2
+ace-combat-2-ps1,Ace Combat 2,ps1,JP,1997,1997-05-30,https://en.wikipedia.org/wiki/Ace_Combat_2
+2xtreme-ps1,2Xtreme,ps1,US,1996,1996-11-08,https://en.wikipedia.org/wiki/2Xtreme
+2xtreme-ps1,2Xtreme,ps1,UK,1996,1997-03-06,https://en.wikipedia.org/wiki/2Xtreme
+parasite-eve-ii-ps1,Parasite Eve II,ps1,US,1999,2000-09-12,https://en.wikipedia.org/wiki/Parasite_Eve_II
+parasite-eve-ii-ps1,Parasite Eve II,ps1,UK,1999,2000-08-25,https://en.wikipedia.org/wiki/Parasite_Eve_II
+parasite-eve-ii-ps1,Parasite Eve II,ps1,JP,1999,1999-12-16,https://en.wikipedia.org/wiki/Parasite_Eve_II
+twisted-metal-ps1,Twisted Metal,ps1,US,1995,1995-11-10,https://en.wikipedia.org/wiki/Twisted_Metal_%281995_video_game%29
+twisted-metal-ps1,Twisted Metal,ps1,UK,1995,1996-01-16,https://en.wikipedia.org/wiki/Twisted_Metal_%281995_video_game%29
+twisted-metal-ps1,Twisted Metal,ps1,JP,1995,1996-11-15,https://en.wikipedia.org/wiki/Twisted_Metal_%281995_video_game%29
+test-drive-5-ps1,Test Drive 5,ps1,US,1998,1998-10-07,https://en.wikipedia.org/wiki/Test_Drive_5
+test-drive-5-ps1,Test Drive 5,ps1,UK,1998,1998-11-06,https://en.wikipedia.org/wiki/Test_Drive_5
+twisted-metal-4-ps1,Twisted Metal 4,ps1,US,1999,1999-11-16,https://en.wikipedia.org/wiki/Twisted_Metal_4
+r4-ridge-racer-type-4-ps1,R4: Ridge Racer Type 4,ps1,US,1998,1999-05-04,https://en.wikipedia.org/wiki/R4%3A_Ridge_Racer_Type_4
+r4-ridge-racer-type-4-ps1,R4: Ridge Racer Type 4,ps1,UK,1998,1999-04-16,https://en.wikipedia.org/wiki/R4%3A_Ridge_Racer_Type_4
+r4-ridge-racer-type-4-ps1,R4: Ridge Racer Type 4,ps1,JP,1998,1998-12-03,https://en.wikipedia.org/wiki/R4%3A_Ridge_Racer_Type_4
+densha-de-go-ps1,Densha de Go!,ps1,JP,1997,1997-03,https://en.wikipedia.org/wiki/Densha_de_Go%21_%28video_game%29
+fighting-force-ps1,Fighting Force,ps1,US,1997,1997-11-05,https://en.wikipedia.org/wiki/Fighting_Force
+fighting-force-ps1,Fighting Force,ps1,UK,1997,1997-11,https://en.wikipedia.org/wiki/Fighting_Force
+colin-mcrae-rally-ps1,Colin McRae Rally,ps1,US,1998,2000-02-16,https://en.wikipedia.org/wiki/Colin_McRae_Rally_%281998_video_game%29
+colin-mcrae-rally-ps1,Colin McRae Rally,ps1,UK,1998,1998-07-15,https://en.wikipedia.org/wiki/Colin_McRae_Rally_%281998_video_game%29
+street-fighter-alpha-3-ps1,Street Fighter Alpha 3,ps1,US,1998,1999-05-05,https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3
+street-fighter-alpha-3-ps1,Street Fighter Alpha 3,ps1,UK,1998,1999-06-25,https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3
+street-fighter-alpha-3-ps1,Street Fighter Alpha 3,ps1,JP,1998,1998-12-23,https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3
+wcw-nwo-thunder-ps1,WCW/nWo Thunder,ps1,US,1998,1999-01-12,https://en.wikipedia.org/wiki/WCW/nWo_Thunder
+wcw-nwo-thunder-ps1,WCW/nWo Thunder,ps1,UK,1998,1999-02-12,https://en.wikipedia.org/wiki/WCW/nWo_Thunder
+nba-live-2000-ps1,NBA Live 2000,ps1,US,1999,1999-11-16,https://en.wikipedia.org/wiki/NBA_Live_2000
+castlevania-symphony-of-the-night-ps1,Castlevania: Symphony of the Night,ps1,US,1997,1997-10-03,https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night
+castlevania-symphony-of-the-night-ps1,Castlevania: Symphony of the Night,ps1,UK,1997,1997-11-01,https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night
+castlevania-symphony-of-the-night-ps1,Castlevania: Symphony of the Night,ps1,JP,1997,1997-03-20,https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night
+harry-potter-and-the-chamber-of-secrets-ps1,Harry Potter and the Chamber of Secrets,ps1,US,2002,2002-11-15,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_%28video_game%29
+harry-potter-and-the-chamber-of-secrets-ps1,Harry Potter and the Chamber of Secrets,ps1,UK,2002,2002-11-15,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_%28video_game%29
+harry-potter-and-the-chamber-of-secrets-ps1,Harry Potter and the Chamber of Secrets,ps1,JP,2002,2002-11-15,https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_%28video_game%29
+medievil-ps1,Medievil,ps1,US,1998,1998-10-21,https://en.wikipedia.org/wiki/MediEvil
+oddworld-abes-exoddus-ps1,Oddworld: Abe's Exoddus,ps1,US,1998,1998-11-25,https://en.wikipedia.org/wiki/Oddworld%3A_Abe%27s_Exoddus
+oddworld-abes-exoddus-ps1,Oddworld: Abe's Exoddus,ps1,UK,1998,1998-11-27,https://en.wikipedia.org/wiki/Oddworld%3A_Abe%27s_Exoddus
+tomb-raider-ps1,Tomb Raider,ps1,US,1996,1996-11-14,https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29
+tomb-raider-ps1,Tomb Raider,ps1,UK,1996,1996-11-22,https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29
+tomb-raider-iii-ps1,Tomb Raider III,ps1,US,1998,1998-11-24,https://en.wikipedia.org/wiki/Tomb_Raider_III
+tomb-raider-iii-ps1,Tomb Raider III,ps1,UK,1998,1998-11-20,https://en.wikipedia.org/wiki/Tomb_Raider_III
+tomb-raider-chronicles-ps1,Tomb Raider: Chronicles,ps1,US,2000,2000-11-26,https://en.wikipedia.org/wiki/Tomb_Raider%3A_Chronicles
+tomb-raider-chronicles-ps1,Tomb Raider: Chronicles,ps1,UK,2000,2000-11-17,https://en.wikipedia.org/wiki/Tomb_Raider%3A_Chronicles
+vagrant-story-ps1,Vagrant Story,ps1,US,2000,2000-05-16,https://en.wikipedia.org/wiki/Vagrant_Story
+vagrant-story-ps1,Vagrant Story,ps1,UK,2000,2000-06-21,https://en.wikipedia.org/wiki/Vagrant_Story
+vagrant-story-ps1,Vagrant Story,ps1,JP,2000,2000-02-10,https://en.wikipedia.org/wiki/Vagrant_Story
+wipeout-ps1,Wipeout,ps1,US,1995,1995-11-21,https://en.wikipedia.org/wiki/Wipeout_%28video_game%29
+wipeout-ps1,Wipeout,ps1,UK,1995,1995-09-29,https://en.wikipedia.org/wiki/Wipeout_%28video_game%29

@@ -329,13 +329,22 @@ function getSortFn(method) {
   return () => 0;
 }
 function doCalc() {
-  const amt = parseFloat(document.getElementById('calcAmt').value) || 0;
   const year = parseInt(document.getElementById('calcYear').value, 10);
   const cur = document.getElementById('calcCur').value;
-  const r = GF.adjust(amt, cur, year);
   const sym = GF.SYMBOL[cur];
   const lbl = document.getElementById('calcResLbl');
   if (lbl) lbl.textContent = (GF_DATA.cpi[cur].target.period + ' EQUIVALENT').toUpperCase();
+  const inp = document.getElementById('calcAmt'), parsed = GF.parseMoney(inp.value, cur);
+  const bad = parsed.blank ? 'Type a price to see what it comes to today.' : parsed.ok === false ? parsed.error : !(parsed.value > 0) ? 'Type a price above zero.' : '';
+  inp.setAttribute('aria-invalid', bad && !parsed.blank ? 'true' : 'false');
+  if (bad) {
+    document.getElementById('calcRes').textContent = '—';
+    document.getElementById('calcMul').textContent = '—';
+    document.getElementById('calcCtx').textContent = bad;
+    return;
+  }
+  const amt = parsed.value;
+  const r = GF.adjust(amt, cur, year);
   if (!r) {
     document.getElementById('calcRes').textContent = '—';
     document.getElementById('calcMul').textContent = '—';
