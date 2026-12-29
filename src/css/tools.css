@@ -341,3 +341,5 @@
 .hmb-say{margin:8px 0 16px;color:#E4DAF7;font-size:15px}
 .hmb .gf-note{margin:14px 0 0}
 @media(max-width:600px){.hmb{margin-left:-4px;margin-right:-4px;box-shadow:5px 5px 0 #000}.hmb-top,.hmb-f,.hmb-out{padding-left:14px;padding-right:14px}.hmb-o span{padding:10px 12px;font-size:14px}.hmb-out .rs-grid{grid-template-columns:1fr 1fr;gap:10px}}
+/* Store keyword search */
+.rs-bar .rs-qf{flex:1 1 220px;min-width:180px}
