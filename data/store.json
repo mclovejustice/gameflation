@@ -17740,6 +17740,29 @@
     "teen",
     "adult"
    ]
+  },
+  {
+   "id": "jazwares-master-chief-mkv-helmet",
+   "name": "Master Chief Mark V deluxe helmet",
+   "maker": "Jazwares",
+   "why": "A wearable, one-size-fits-most Master Chief helmet based on his MJOLNIR armour, with a stand so it can sit on a shelf between missions. A GameStop exclusive.",
+   "band": "c",
+   "section": "collect",
+   "fan": "any",
+   "glyph": "shield",
+   "search": "Jazwares Halo Master Chief deluxe helmet",
+   "url": "https://www.gamestop.com/collectibles/replicas/products/jazwares-halo-master-chief-mkv-deluxe-feature-roleplay-helmet-replica-gamestop-exclusive/20030158.html",
+   "type": "Replicas",
+   "franchise": "Halo",
+   "console": null,
+   "shop": "amazon",
+   "source": "https://www.gamestop.com",
+   "img": "https://media.gamestop.com/i/gamestop/20030158?w=600",
+   "imgSource": "GameStop product page",
+   "age": [
+    "teen",
+    "adult"
+   ]
   }
  ]
 }
