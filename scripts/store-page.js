@@ -5,6 +5,7 @@ const path = require('path');
 module.exports = function makeStore(ctx) {
   const { esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT } = ctx;
   const FR_SLUGS = ctx.FR_SLUGS || [];
+  const FR_COLORS = { 'pac-man': ['#0a0a3a', '#f7c948'], splatoon: ['#2a0a4a', '#f02d7d'], 'animal-crossing': ['#0f3d2a', '#7ed957'], 'monster-hunter': ['#2a1400', '#f7a23a'], 'teenage-mutant-ninja-turtles': ['#0a2a0a', '#3abf3a'], ...(ctx.FR_COLORS || {}) };
   const store = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/store.json'), 'utf8'));
   const S = '#120B22';
   const svg = (vb, inner) => `<svg viewBox="${vb}" aria-hidden="true" focusable="false">${inner}</svg>`;
@@ -83,7 +84,7 @@ module.exports = function makeStore(ctx) {
     const fr = list(it.franchise), t = it.type, cheap = it.band === 'a' || it.band === 'b', txt = it.name + ' ' + it.maker;
     if (fr.some((f) => MATURE.includes(f)) || it.band === 'd' || t === 'Replicas') return ['adult'];
     const school = /backpack|rucksack|lunch|bento|pencil|school|water bottle|puppet|sticker|colou?ring|pyjama|pajama|slipper|headband|bedding/i.test(it.name + ' ' + (it.search || ''));
-    const kid = it.shop !== 'etsy' && (t === 'Plush' || school || (['Toys and games', 'Lights', 'Ornaments'].includes(t) && it.band !== 'c')
+    const kid = it.shop !== 'etsy' && (t === 'Plush' || school || /amiibo/i.test(it.name) || (['Toys and games', 'Lights', 'Ornaments'].includes(t) && it.band !== 'c')
       || (t === 'LEGO' && fr.some((f) => ['Pokémon', 'Sonic', 'Super Mario'].includes(f)))
       || (t === 'Statues and figures' && cheap && /Funko|Jakks|amiibo|Jada|Nendoroid/i.test(txt) && fr.some((f) => KID_FR.includes(f)))
       || (['Handhelds', 'Mini consoles'].includes(t) && cheap && /My Arcade|Super Impulse|Tiny Arcade|Game & Watch/i.test(txt))
@@ -249,7 +250,8 @@ ${colNav()}
         low.length ? [`What ${f} gifts are under $25?`, `${low.length} of the ${n} sit in our under $25 budget band, including ${names(low, 5)}. Bands are a guide, so check the listing for the price on the day.`] : null,
         kids.length ? [`Which ${f} gifts suit kids?`, `${kids.length} are marked as suitable for under-12s in our own age guide, including ${names(kids, 5)}. It is our judgement, not the maker's age rating.`] : null,
         [`Where do the ${f} gift links go?`, `Each button names the shop it opens: ${shops.join(', ')}. Handmade pieces link to Etsy search results because many makers sell their own version.`]].filter(Boolean);
-      const body = `${crumbs(trail)}
+      const col = FR_COLORS[frSlug] || ['#2A1C4A', '#F7C948'], th = ctx.theme ? ctx.theme({ color: col[0], color2: col[1] }) : { css: '' };
+      const body = `<div class="fx rs-cpage" style="${th.css}"><div class="fx-in">${crumbs(trail)}
 <header class="cx-hero rs-chero"><p class="cx-kicker">Gift guide · ${n} ideas</p><h1>${esc(f)} gifts <span>${kids.length ? 'for fans of every age' : 'for grown-up fans'}</span></h1></header>
 ${art.length ? `<div class="rs-cart" aria-hidden="true">${art.map((g) => `<img src="${esc(g.art)}" alt="" loading="lazy" decoding="async" width="150" height="150">`).join('')}</div>` : ''}
 <p class="gf-answer">${esc(COL_INTRO[f] || `${n} gift ideas for ${f} fans, from small extras to shelf centrepieces.`)} There are ${n} ${esc(f)} gift ideas here${low.length ? `, ${low.length} of them in the under $25 band` : ''}${kids.length ? ` and ${kids.length} that suit kids` : ''}.</p>
@@ -258,12 +260,12 @@ ${types.map((t) => `<section class="cx-era rs-sec"><h2 class="rs-h" id="t-${slug
 <section class="rs-faq"><h2 class="rs-h">${esc(f)} gift questions</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
 <p class="rs-more"><a href="/retro-store/">All ${store.items.length} gamer gifts</a>${FR_SLUGS.includes(frSlug) ? ` · <a href="/franchises/${frSlug}/">${esc(f)} game prices through the years</a>` : ''}</p>
 <nav class="rs-byfr" aria-label="More gift guides"><h2 class="rs-h">More gifts by franchise</h2><ul class="rs-byfr-l">${all.filter((o) => o.f !== f).map((o) => `<li><a href="${o.url}"><b>${esc(o.f)} gifts</b><span>${o.items.length} ideas</span></a></li>`).join('')}</ul></nav>
-<p class="gf-note">The budget labels are a guide: prices move, so check the listing. Each button names the shop it opens, in a new tab. Box art belongs to its publishers and is shown to identify the series.${US.tag || UK.tag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}${anyPaid ? ' Gameflation may earn a commission on some purchases, at no cost to you.' : ''}</p>`;
+<p class="gf-note">The budget labels are a guide: prices move, so check the listing. Each button names the shop it opens, in a new tab. Box art belongs to its publishers and is shown to identify the series.${US.tag || UK.tag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}${anyPaid ? ' Gameflation may earn a commission on some purchases, at no cost to you.' : ''}</p></div></div>`;
       const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail),
         { '@type': 'CollectionPage', name: `${f} gifts`, url: SITE + c.url, description: COL_INTRO[f] || `${n} gift ideas for ${f} fans.`, isPartOf: { '@type': 'WebSite', name: 'Gameflation', url: SITE + '/' } },
         { '@type': 'ItemList', name: `${f} gift ideas`, numberOfItems: n, itemListElement: c.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, ...(it.img ? { image: it.img.startsWith('/') ? SITE + it.img : it.img } : {}) })) },
         { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] };
-      return { url: c.url, name: `${f} gifts`, n, html: shell({ title: `${f} gifts: ${n} gift ideas for ${f} fans | Gameflation`, description: `${n} ${f} gift ideas sorted by type and budget: ${types.slice(0, 5).map((t) => TYPE_H[t] || t.toLowerCase()).join(', ')}. Hand-picked, with photos, from Amazon, Etsy and official shops.`.slice(0, 300), canonical: c.url, body, jsonld: ld, scripts: `<script src="/assets/gf-store.js" defer></script>${TRACK}${UKJS}` }) };
+      return { url: c.url, name: `${f} gifts`, n, html: shell({ title: `${f} gifts: ${n} gift ideas for ${f} fans | Gameflation`, description: `${n} ${f} gift ideas sorted by type and budget: ${types.slice(0, 5).map((t) => TYPE_H[t] || t.toLowerCase()).join(', ')}. Hand-picked, with photos, from Amazon, Etsy and official shops.`.slice(0, 300), canonical: c.url, body, mainClass: 'gf-main gf-main-wide', jsonld: ld, scripts: `<script src="/assets/gf-store.js" defer></script>${TRACK}${UKJS}` }) };
     });
   }
   return { page, wishlist, collections, count: store.items.length, recs, link, dest, ageOf, items: store.items, promo };

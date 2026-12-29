@@ -466,7 +466,7 @@ function notFoundPage() {
 const slugify = (s) => GF.norm(s).replace(/ /g, '-');
 const HW = data.hardware;
 const HW_BY = Object.fromEntries(HW.map((h) => [h.id, h]));
-const STORE = require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT, FR_SLUGS: data.franchises.map((f) => f.slug) });
+const STORE = require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT, FR_SLUGS: data.franchises.map((f) => f.slug), FR_COLORS: Object.fromEntries(data.franchises.map((f) => [f.slug, [f.color, f.color2]])), theme: FX.theme });
 const HUB = Object.fromEntries(data.platforms.map((p) => [p.console, p.slug]));
 const hwUrl = (h) => GF.hwUrl(h);
 const hwName = (h) => `<a href="${hwUrl(h)}">${esc(h.name)}</a>`;
