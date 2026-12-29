@@ -101,6 +101,50 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert(!/[$£]\d/.test(cards.replace(/<[^>]+>/g, ' ')), 'a price figure appears on a card');
     assert((h.match(/<h1[ >]/g) || []).length === 1);
   });
+  t('store: every button names the shop it really opens, and no Amazon tracking ID is on another shop', () => {
+    const h = fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8'), bad = [];
+    for (const m of h.matchAll(/<li class="rs-c"[^>]*data-shop="([^"]+)"[^>]*data-kind="([^"]+)"[^>]*>.*?<a href="([^"]+)"[^>]*data-gid="([^"]+)".*?<span class="rs-btn">([^<]+)</g)) {
+      const [, shop, kind, href, id, label] = m, host = new URL(href.replace(/&amp;/g, '&')).hostname, amazon = /(^|\.)amazon\./.test(host);
+      if ((shop === 'amazon') !== amazon) bad.push(id + ': labelled ' + shop + ' but goes to ' + host);
+      if (!amazon && /[?&]tag=/.test(href)) bad.push(id + ': Amazon tag on ' + host);
+      if (/Amazon/.test(label) !== amazon) bad.push(id + ': button says "' + label.trim() + '" for ' + host);
+      if ((kind === 'direct') !== /^View /.test(label.trim())) bad.push(id + ': ' + kind + ' link with button "' + label.trim() + '"');
+      if (amazon && (kind === 'direct') !== /\/dp\/[A-Z0-9]{10}/.test(href)) bad.push(id + ': kind ' + kind + ' does not match ' + href);
+    }
+    assert.deepStrictEqual(bad, []);
+    assert(!/See it on/.test(h), 'an old "See it on" button is still on the page');
+  });
+  t('store: no section heading promises a price its cards do not have, and every gift has a valid age guide', () => {
+    const h = fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8');
+    for (const sec of h.split('<section class="cx-era rs-sec">').slice(1)) {
+      const head = (sec.match(/<h2 class="rs-h">([^<]+)</) || [])[1] || '', m = head.match(/under \$(\d+)/i);
+      if (m) assert(!/data-band="[bcd]"/.test(sec.split('</section>')[0]), 'section "' + head + '" holds gifts from a higher budget band');
+    }
+    const ages = [...h.matchAll(/data-age="([^"]*)"/g)].map((m) => m[1]);
+    assert(ages.length > 300 && ages.every((a) => a && a.split('|').every((x) => ['kids', 'teen', 'adult'].includes(x))), 'a gift has no age guide');
+    assert(ages.some((a) => a.includes('kids')) && /id="rsAge"/.test(h), 'the age filter is missing');
+  });
+  t('store search: spelling, accents, plurals and console names all find the same gifts', () => {
+    const S = require('../src/js/gf-store.js'), st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), arr = (v) => (v == null ? [] : [].concat(v));
+    const docs = st.items.map((it) => ({ id: it.id, name: S.tokens(it.name + ' ' + it.maker), tok: S.tokens([it.name, it.maker, it.why, it.search, it.type, arr(it.franchise).join(' '), arr(it.console).join(' ')].join(' ')), fr: arr(it.franchise) }));
+    const find = (q) => { const pq = S.parseQuery(q); return docs.filter((d) => S.score(d, pq) > 0).map((d) => d.id).sort(); };
+    for (const [p, q] of [['pokemon', 'Pokémon'], ['pokeball', 'Poké Ball'], ['gameboy', 'Game Boy'], ['playstation', 'PlayStation'], ['megadrive', 'Mega Drive'], ['genesis', 'mega drive'], ['n64', 'Nintendo 64'], ['snes', 'Super Nintendo'], ['mug', 'mugs'], ['heat changing mug', 'heat-change mug']]) {
+      const a = find(p), b = find(q); assert(a.length > 0, 'nothing found for ' + p); assert.deepStrictEqual(a, b, p + ' and ' + q + ' return different gifts');
+    }
+    assert(find('pokemon').length >= 30 && find('pokemon mug').length >= 1 && find('zzzqq').length === 0);
+    const pq = S.parseQuery('Pokémon gifts under $25 for kids'); assert.deepStrictEqual(pq.bands, ['a']); assert.strictEqual(pq.age, 'kids'); assert.deepStrictEqual(pq.words.map((w) => w.w), ['pokemon']);
+    assert.strictEqual(S.parseQuery('pikachu').chars[0].fr, 'Pokémon'); assert.strictEqual(S.parseQuery('mario stocking fillers').stocking, true);
+  });
+  t('wishlist page: built, not indexed, carries every gift with its real shop link and no personal data in the share format', () => {
+    const h = fs.readFileSync(path.join(DIST, 'retro-store', 'wishlist', 'index.html'), 'utf8'), st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8'));
+    assert(/<meta name="robots" content="noindex/.test(h), 'the wishlist page can be indexed');
+    const d = JSON.parse(h.match(/window\.GF_WL=(\{.*?\});<\/script>/s)[1]);
+    assert.strictEqual(Object.keys(d.gifts).length, st.items.length);
+    for (const [id, g] of Object.entries(d.gifts)) { assert(/^[a-z0-9-]{1,80}$/.test(id), 'gift id is not link-safe: ' + id); assert(/^https:\/\//.test(g.h) && g.n && g.l, 'wishlist entry incomplete: ' + id); assert(/Amazon/.test(g.l) === /(^|\.)amazon\./.test(new URL(g.h).hostname), 'wishlist label does not match shop: ' + id); }
+    assert(Object.keys(d.art).length >= 10 && Object.values(d.art).every((l) => l.every((a) => fs.existsSync(path.join(__dirname, '..', decodeURI(a.src))))), 'wishlist cover art is missing');
+    assert(!locs.includes('https://gameflation.com/retro-store/wishlist/'), 'the wishlist page is in the sitemap');
+    const js = fs.readFileSync(path.join(DIST, 'assets', 'gf-wishlist.js'), 'utf8'); assert(/#w=/.test(js) && !/tag=/.test(js), 'the share link format changed or carries tracking');
+  });
   t('gift picks: two or three relevant gifts, never an empty section, and the homepage links to the store', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), by = Object.fromEntries(st.items.map((i) => [i.id, i]));
     const read = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
