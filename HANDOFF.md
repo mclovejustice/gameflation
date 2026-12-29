@@ -186,3 +186,8 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 - Still no cover: GTA Double Pack (Xbox) and Winning Eleven 6/7/8 International (PS2).
 - Facts: Tetris facts moved off Pokémon Red & Blue onto Tetris (Game Boy); Contra fact moved off Double Dribble (its price line dropped); Rainbow Road line removed from Banjo-Tooie. The facts test now also catches short titles.
 - DeepSeek batch 1 (100 GameCube rows): 72 applied via `data/sources/price-research/deepseek-gc-batch1-2026-12-28.json` after reading each source (archive.org scan text or the article). 23 held: 7 archive.org links that do not exist, 9 where the price is not beside the game in the scan text, 7 pages that could not be opened or give "around" figures. Donkey Kong Jungle Beat US entered as $39.99 game-only (source gives $54.99 with bongos).
+
+## 29 Dec 2026: no game without a cover
+- All 975 catalogue games now have box art. Last four added from TheGamesDB (US fronts): Winning Eleven 6/7/8 International (PS2), GTA Double Pack (Xbox).
+- `art()` in `scripts/build.js` now throws if a game has no cover file, so the site cannot build with a bare card. New data test checks every game and every franchise entry has a cover and that no built page carries a year tile or "no box art yet".
+- Also on this branch (`back-to-top`, not merged): back-to-top button, styled console art on the home Consoles tab + four cut-out fixes, Franchises index search/filter/sort, collapsible Source notes.

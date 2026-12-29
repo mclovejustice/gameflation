@@ -245,8 +245,8 @@ function titleCard(g, big) {
   return `<div class="title-card${big ? ' big' : ''}" role="img" aria-label="${esc(g.title)} — ${esc(p.name)} ${g.year} (no box art yet)"><div class="title-card-sys">${esc(p.name)}</div><div class="title-card-name">${esc(g.title)}</div><div class="title-card-year">${g.year}</div></div>`;
 }
 function art(g, big) {
-  if (!g.art || !artOk(g.art)) return titleCard(g, big);
-  return `${titleCard(g, big)}<img src="${esc(g.art)}" alt="${esc(g.title)} box art (${esc(PLAT[g.platform].name)})" class="box-art-img" width="480" height="480" ${big ? '' : 'loading="lazy" '}decoding="async" onload="this.previousElementSibling&&this.previousElementSibling.remove()" onerror="this.remove()">`;
+  if (!g.art || !artOk(g.art)) throw new Error('No cover for ' + g.id + ': every game needs box art (art field + file) before the site will build');
+  return `${titleCard(g, big).replace(/ role="img" aria-label="[^"]*"/, ' aria-hidden="true"')}<img src="${esc(g.art)}" alt="${esc(g.title)} box art (${esc(PLAT[g.platform].name)})" class="box-art-img" width="480" height="480" ${big ? '' : 'loading="lazy" '}decoding="async" onload="this.previousElementSibling&&this.previousElementSibling.remove()" onerror="this.remove()">`;
 }
 const artCache = {};
 function artOk(u) { if (!(u in artCache)) artCache[u] = fs.existsSync(path.join(ROOT, decodeURI(u))); return artCache[u]; }
