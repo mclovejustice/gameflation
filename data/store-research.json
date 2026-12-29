@@ -57,6 +57,10 @@
   {
    "date": "2026-12-29",
    "what": "Product-first pass for Funko Pops and amiibo using live store listings (Sonic, Pokémon, Street Fighter, Mega Man, Metal Gear, Halo, Pac-Man, Zelda, Kirby, Metroid). Store exclusives and second-hand listings left out. Not yet searched: Mario, Donkey Kong, Crash, Resident Evil, Final Fantasy, Castlevania, Tomb Raider, Doom, Fallout Funkos; Mario, Donkey Kong, Pokémon amiibo."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Figures pass from live store listings: Jada Street Fighter line, NECA TMNT arcade sets, Bring Arts Cloud, Dark Horse and Weta Lara Croft, Youtooz Crash, McFarlane Doom, figma Samus, Jada Mega Man, Jakks Mario. Marketplace-only listings (Temu, AliExpress, eBay) were used to confirm a product exists, never for its price band. Found nothing suitable in stock for Castlevania or Mortal Kombat figures."
   }
  ]
 }
