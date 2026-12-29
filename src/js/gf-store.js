@@ -6,7 +6,7 @@
   var PHRASES = [[/\bgame ?boys?\b/g, 'gameboy'], [/\bplay ?stations?\b/g, 'playstation'], [/\b(mega ?drive|megadrive|sega genesis|genesis)\b/g, 'megadrive'],
     [/\b(nintendo ?64|n ?64)\b/g, 'n64'], [/\b(super nintendo|super nes|super famicom|snes)\b/g, 'snes'], [/\bpoke ?balls?\b/g, 'pokeball'], [/\bpac ?man\b/g, 'pacman'],
     [/\bgame ?cube\b/g, 'gamecube'], [/\bdream ?cast\b/g, 'dreamcast'], [/\bx ?box\b/g, 'xbox'], [/\bstreet ?fighter\b/g, 'streetfighter'], [/\bmega ?man\b/g, 'megaman'],
-    [/\bt ?shirts?\b/g, 'tshirt'], [/\bheat[ -]?chang\w*\b/g, 'heatchange'], [/\bpokemon\b/g, 'pokemon'], [/\bpokmon|pokeman|pokemans\b/g, 'pokemon'], [/\bzelda'?s\b/g, 'zelda'], [/\bnintnedo|nintedo\b/g, 'nintendo']];
+    [/\bt ?shirts?\b/g, 'tshirt'], [/\bheat[ -]?chang\w*\b/g, 'heatchange'], [/\bpokemon\b/g, 'pokemon'], [/\bpokmon|pokeman|pokemans\b/g, 'pokemon'], [/\bzelda'?s\b/g, 'zelda'], [/\bnintnedo|nintedo\b/g, 'nintendo'], [/\b(amiibos?|amibos?|ammibos?|amiboos?|amiibo'?s|ameebos?|amibbos?|amiibio|amiobo|amibio|amiiboo)\b/g, 'amiibo'], [/\b(fun[ck]os? ?pops?|pop vinyls?|fun[ck]os?)\b/g, 'funko']];
   var STOP = {};
   'a an the for of and with to on in my some something someone anyone who has have is are that this it i me we you get buy want need really idea ideas gift gifts present presents stuff thing things best good great cool nice gamer gamers gaming'.split(' ').forEach(function (w) { STOP[w] = 1; });
   var PEOPLE = {};
@@ -56,7 +56,28 @@
     }
     return total || 1;
   }
-  var core = { norm: norm, tokens: tokens, parseQuery: parseQuery, score: score, bandsUpTo: bandsUpTo, CHARS: CHARS };
+  // Spelling help. A typed word that matches nothing in the catalogue is swapped for the closest catalogue word: one slip for words of 4+ letters, two for 8+.
+  function dist(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return 9;
+    var prev = [], i, j; for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) { var cur = [i], low = i;
+      for (j = 1; j <= b.length; j++) { var v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1); cur[j] = v; if (v < low) low = v; }
+      if (low > max) return 9; var prev2 = prev; prev = cur; }
+    return prev[b.length];
+  }
+  function respell(pq, vocab) {
+    pq.fixed = [];
+    pq.words.forEach(function (w) {
+      if (w.w.length < 4 || vocab[w.w]) return;
+      for (var k in vocab) if (k.indexOf(w.w) === 0) return;
+      for (var a = 0; a < w.alt.length; a++) if (vocab[w.alt[a]]) return;
+      var max = w.w.length >= 8 ? 2 : 1, best = null, bd = 9, bn = 0;
+      for (var v in vocab) { if (v.length < 4) continue; var d = dist(w.w, v, max); if (d < bd || (d === bd && vocab[v] > bn)) { bd = d; best = v; bn = vocab[v]; } }
+      if (best && bd <= max) { pq.fixed.push([w.w, best]); w.w = best; w.alt = (SYN[best] || []).slice(); if (CHARS[best]) pq.chars.push({ w: best, fr: CHARS[best] }); }
+    });
+    return pq;
+  }
+  var core = { norm: norm, tokens: tokens, parseQuery: parseQuery, score: score, bandsUpTo: bandsUpTo, CHARS: CHARS, respell: respell, dist: dist };
   if (typeof module !== 'undefined' && module.exports) { module.exports = core; return; }
   root.GFStore = core;
   var doc = root.document; if (!doc) return;
@@ -111,6 +132,8 @@
     return { el: el, i: i, id: a.getAttribute('data-gid'), name: tokens(name + ' ' + $('.rs-t small', el).textContent), label: name, band: g('band'), type: g('type'), fr: g('fr') ? g('fr').split('|') : [], con: g('con') ? g('con').split('|') : [], shop: g('shop'), age: g('age').split('|'), size: g('size'), stocking: g('for') === 'stocking',
       tok: tokens(el.textContent + ' ' + g('k') + ' ' + g('type') + ' ' + g('fr').replace(/\|/g, ' ') + ' ' + g('con').replace(/\|/g, ' ') + ' ' + g('shop')) };
   });
+  var VOCAB = {}; cards.forEach(function (c) { c.tok.forEach(function (t) { VOCAB[t] = (VOCAB[t] || 0) + 1; }); });
+  function parse(q) { return respell(parseQuery(q), VOCAB); }
   var F = { band: $('#rsBand'), type: $('#rsType'), fr: $('#rsFr'), con: $('#rsCon'), shop: $('#rsShop'), age: $('#rsAge') }, Q = $('#rsQ'), SORT = $('#rsSort');
   var cnt = $('#rsCount'), none = $('#rsNone'), flat = $('#rsFlat'), secs = $$('.rs-sec'), chips = $('#rsChips');
   var BAND = { a: 0, b: 1, c: 2, d: 3 };
@@ -126,7 +149,7 @@
     return true;
   }
   function find() {
-    var pq = parseQuery(Q.value), main = [], alt = [], frs = pq.chars.map(function (c) { return c.fr; });
+    var pq = parse(Q.value), main = [], alt = [], frs = pq.chars.map(function (c) { return c.fr; });
     cards.forEach(function (c) {
       if (!passes(c, pq)) return;
       var s = pq.words.length ? score(c, pq) : 1;
@@ -238,7 +261,7 @@
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function answers() {
     var typed = ($('#hmbFC').value || '').trim(), own = parseFloat($('#hmbBC').value);
-    return { budget: own > 0 ? own : +val('hmbB') || 100, mode: val('hmbM') || 'few', size: val('hmbS') || 'any', who: val('hmbW') || '', frs: $$('input[name="hmbFr"]:checked', box).map(function (i) { return i.value; }), typed: typed, pq: parseQuery(typed) };
+    return { budget: own > 0 ? own : +val('hmbB') || 100, mode: val('hmbM') || 'few', size: val('hmbS') || 'any', who: val('hmbW') || '', frs: $$('input[name="hmbFr"]:checked', box).map(function (i) { return i.value; }), typed: typed, pq: parse(typed) };
   }
   var WHO = { collector: ['Statues and figures', 'Collector accessories', 'Replicas', 'Books'], nostalgic: ['Mini consoles', 'Handhelds', 'Books', 'Arcade cabinets'], practical: ['Drinkware', 'Clothing and bags', 'Homeware', 'Controllers and add-ons', 'Clocks and watches', 'Desk and storage'], room: ['Lights', 'Wall art', 'Arcade cabinets', 'Homeware', 'Desk and storage', 'LEGO'], silly: ['Toys and games', 'Plush', 'Ornaments', 'Drinkware'], everything: ['Books', 'Wall art', 'LEGO', 'Music'], casual: ['Drinkware', 'Plush', 'Toys and games', 'Lights'], hardcore: ['Controllers and add-ons', 'Handhelds', 'Collector accessories', 'Statues and figures'] };
   function candidates(a) {

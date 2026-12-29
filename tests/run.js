@@ -132,6 +132,12 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       const a = find(p), b = find(q); assert(a.length > 0, 'nothing found for ' + p); assert.deepStrictEqual(a, b, p + ' and ' + q + ' return different gifts');
     }
     assert(find('pokemon').length >= 30 && find('pokemon mug').length >= 1 && find('zzzqq').length === 0);
+    const vocab = {}; docs.forEach((d) => d.tok.forEach((t) => { vocab[t] = (vocab[t] || 0) + 1; }));
+    const fuzzy = (q) => { const pq = S.respell(S.parseQuery(q), vocab); return docs.filter((d) => S.score(d, pq) > 0).length; };
+    for (const [bad, good] of [['amibo', 'amiibo'], ['ammibos', 'amiibo'], ['amiboo', 'amiibo'], ['funco pop', 'funko'], ['pikachoo', 'pikachu'], ['zleda', 'zelda'], ['castelvania', 'castlevania'], ['metriod', 'metroid'], ['kirbey', 'kirby']]) {
+      assert(fuzzy(good) > 0, 'nothing for ' + good); assert.strictEqual(fuzzy(bad), fuzzy(good), 'misspelling "' + bad + '" does not find what "' + good + '" finds');
+    }
+    assert(fuzzy('amiibo') >= 200, 'the amiibo range is missing'); assert.strictEqual(fuzzy('zzzqq'), 0);
     const pq = S.parseQuery('Pokémon gifts under $25 for kids'); assert.deepStrictEqual(pq.bands, ['a']); assert.strictEqual(pq.age, 'kids'); assert.deepStrictEqual(pq.words.map((w) => w.w), ['pokemon']);
     assert.strictEqual(S.parseQuery('pikachu').chars[0].fr, 'Pokémon'); assert.strictEqual(S.parseQuery('mario stocking fillers').stocking, true);
   });
