@@ -52,19 +52,23 @@ module.exports = function makeStore(ctx) {
   const aff = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/affiliate.json'), 'utf8'));
   const list = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
   // Destination: a hand-set url wins; then a verified ASIN; otherwise a search for the product. The tracking ID comes from data/affiliate.json only.
-  function link(it, cfg) {
+  function link(it, cfg, country) {
     const a = cfg || aff;
     if (it.url) return it.url;
     if (it.shop === 'etsy') { const u = `https://www.etsy.com/search?q=${encodeURIComponent(it.search)}`; return a.etsyLinkTemplate ? a.etsyLinkTemplate.replace('{url}', encodeURIComponent(u)) : u; }
-    const host = a.amazonDomain || 'www.amazon.com', tag = a.amazonTag ? encodeURIComponent(a.amazonTag) : '';
+    const m = (a.amazon || {})[country || 'US'] || {}, host = m.domain || 'www.amazon.com', tag = m.tag ? encodeURIComponent(m.tag) : '';
+    if (country === 'UK') return `https://${host}/s?k=${encodeURIComponent(it.search)}${tag ? '&tag=' + tag : ''}`; // product codes differ by country, so the UK link is always a search
     return it.asin ? `https://${host}/dp/${encodeURIComponent(it.asin)}${tag ? '?tag=' + tag : ''}` : `https://${host}/s?k=${encodeURIComponent(it.search)}${tag ? '&tag=' + tag : ''}`;
   }
-  const paid = (it) => !!(it.url || (it.shop === 'etsy' ? aff.etsyLinkTemplate : aff.amazonTag));
+  const US = (aff.amazon || {}).US || {}, UK = (aff.amazon || {}).UK || {};
+  const paid = (it) => !!(it.url || (it.shop === 'etsy' ? aff.etsyLinkTemplate : US.tag));
   const anyPaid = store.items.some(paid);
   function card(it, where, pos) {
     const t = it.section === 'books' ? BOOK : it.shop === 'etsy' ? ['#7A3A0C', '#FFB47A'] : TONE[it.fan] || TONE.any;
-    return `<li class="rs-c" data-band="${it.band}" data-type="${esc(it.type)}" data-fr="${esc(list(it.franchise).join('|'))}" data-con="${esc(list(it.console).join('|'))}" data-shop="${it.shop}" data-for="${it.stocking ? 'stocking' : ''}" style="--g:${t[0]};--a:${t[1]}"><a href="${esc(link(it))}" rel="${paid(it) ? 'sponsored ' : ''}nofollow noopener" target="_blank" data-gid="${esc(it.id)}" data-w="${where || 'store'}"${pos ? ` data-pos="${pos}"` : ''}><span class="rs-v"><span class="rs-band">${esc(store.bands[it.band])}</span>${GLYPH[it.glyph] || GLYPH.cart}</span><span class="rs-t"><small>${esc(it.maker)}</small><b>${esc(it.name)}</b><span class="rs-w">${esc(it.why)}</span><span class="rs-btn">See it on ${SHOP[it.shop]} <span aria-hidden="true">→</span></span></span></a></li>`;
+    return `<li class="rs-c" data-band="${it.band}" data-type="${esc(it.type)}" data-fr="${esc(list(it.franchise).join('|'))}" data-con="${esc(list(it.console).join('|'))}" data-shop="${it.shop}" data-for="${it.stocking ? 'stocking' : ''}" style="--g:${t[0]};--a:${t[1]}"><a href="${esc(link(it))}" rel="${paid(it) ? 'sponsored ' : ''}nofollow noopener" target="_blank" data-gid="${esc(it.id)}"${UK.tag && it.shop === 'amazon' && !it.url ? ` data-uk="${esc(link(it, null, 'UK'))}"` : ''} data-w="${where || 'store'}"${pos ? ` data-pos="${pos}"` : ''}><span class="rs-v"><span class="rs-band">${esc(store.bands[it.band])}</span>${GLYPH[it.glyph] || GLYPH.cart}</span><span class="rs-t"><small>${esc(it.maker)}</small><b>${esc(it.name)}</b><span class="rs-w">${esc(it.why)}</span><span class="rs-btn">See it on ${SHOP[it.shop]} <span aria-hidden="true">→</span></span></span></a></li>`;
   }
+  // Visitors who chose pounds on the site get the UK shop. Runs only when a UK tracking ID is configured.
+  const UKJS = UK.tag ? `<script>(function(){try{var m=localStorage.getItem('gfMarket')||'';if(m.replace(/"/g,'')!=='GBP')return;[].forEach.call(document.querySelectorAll('a[data-uk]'),function(a){a.href=a.getAttribute('data-uk')})}catch(e){}})();</script>` : '';
   // Outbound click event for the site's existing analytics. Product facts only, nothing about the visitor, and it never delays the link.
   const TRACK = `<script>document.addEventListener('click',function(e){try{var a=e.target.closest&&e.target.closest('a[data-gid]');if(!a||typeof gtag!=='function')return;var c=a.parentNode;gtag('event','store_click',{product_id:a.getAttribute('data-gid'),retailer:c.getAttribute('data-shop'),product_type:c.getAttribute('data-type'),franchise:c.getAttribute('data-fr'),console:c.getAttribute('data-con'),budget_band:c.getAttribute('data-band'),placement:a.getAttribute('data-w'),position:a.getAttribute('data-pos')||'',page_path:location.pathname,transport_type:'beacon'})}catch(x){}});</script>`;
   // Contextual picks for a game, console or franchise page: exact game, then franchise, then console, then maker. Never padded with unrelated gifts.
@@ -98,7 +102,7 @@ module.exports = function makeStore(ctx) {
     const [head, more, n] = top <= 2 && f ? [`Gifts for ${f} fans`, `/retro-store/?fr=${encodeURIComponent(f)}`, store.items.filter((x) => list(x.franchise).includes(f)).length]
       : top === 3 ? [`For the ${con} collector`, `/retro-store/?con=${encodeURIComponent(con)}`, store.items.filter((x) => list(x.console).includes(con)).length]
       : [`Something for the ${FAN_NAME[fan]} fan`, '/retro-store/', store.items.length];
-    return `<section class="rs-rec" aria-label="Gift ideas"><h2>${esc(head)}</h2><ul class="rs-grid">${picks.map((it, i) => card(it, 'rec', i + 1)).join('')}</ul><p class="rs-more"><a href="${more}">${more === '/retro-store/' ? `Browse all ${n} gifts in the retro store` : `See all ${n} in the retro store`} →</a></p>${anyPaid ? '<p class="gf-note">Gameflation may earn a commission on some purchases, at no cost to you.</p>' : ''}</section>${TRACK}`;
+    return `<section class="rs-rec" aria-label="Gift ideas"><h2>${esc(head)}</h2><ul class="rs-grid">${picks.map((it, i) => card(it, 'rec', i + 1)).join('')}</ul><p class="rs-more"><a href="${more}">${more === '/retro-store/' ? `Browse all ${n} gifts in the retro store` : `See all ${n} in the retro store`} →</a></p>${anyPaid ? '<p class="gf-note">Gameflation may earn a commission on some purchases, at no cost to you.</p>' : ''}</section>${TRACK}${UKJS}`;
   }
   function page() {
     const url = '/retro-store/', trail = [['Home', '/'], ['Retro store', url]];
@@ -124,12 +128,12 @@ module.exports = function makeStore(ctx) {
 ${SECTIONS.map(([key, h, sub]) => { const l = store.items.filter((x) => x.section === key); return `<section class="cx-era rs-sec"><h2 class="rs-h">${h}</h2><p class="rs-sub">${sub}</p><ul class="rs-grid">${l.map((it) => card(it)).join('')}</ul></section>`; }).join('')}
 <h2>Gamer gift questions</h2>
 ${FAQ.map(([q, a]) => `<details class="gf-details"><summary>${esc(q)}</summary><div><p>${esc(a)}</p></div></details>`).join('')}
-<p class="gf-note">The budget labels are a guide: prices move, so check the listing. Links open Amazon or Etsy in a new tab.${aff.amazonTag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}${anyPaid ? ' Gameflation may earn a commission on some purchases, at no cost to you.' : ''}</p>`;
+<p class="gf-note">The budget labels are a guide: prices move, so check the listing. Links open Amazon or Etsy in a new tab.${US.tag || UK.tag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}${anyPaid ? ' Gameflation may earn a commission on some purchases, at no cost to you.' : ''}</p>`;
     const js = `(function(){var bar=document.getElementById('rsBar');if(!bar)return;bar.hidden=false;var cnt=document.getElementById('rsCount'),none=document.getElementById('rsNone'),F={band:document.getElementById('rsBand'),type:document.getElementById('rsType'),fr:document.getElementById('rsFr'),con:document.getElementById('rsCon'),shop:document.getElementById('rsShop'),for:document.getElementById('rsFor')},total=document.querySelectorAll('.rs-c').length;function run(push){var n=0,any=false,q=new URLSearchParams();for(var k in F){if(F[k].value){any=true;q.set(k,F[k].value)}}[].forEach.call(document.querySelectorAll('.rs-sec'),function(s){var m=0;[].forEach.call(s.querySelectorAll('.rs-c'),function(c){var on=true;for(var k in F){if(F[k].value&&c.getAttribute('data-'+k).split('|').indexOf(F[k].value)<0)on=false}c.hidden=!on;if(on)m++});s.hidden=!m;n+=m});cnt.hidden=!any;cnt.textContent='Showing '+n+' of '+total+' gifts';none.hidden=n>0;if(push){try{history.replaceState(null,'',location.pathname+(any?'?'+q.toString():''))}catch(e){}}}for(var k in F)F[k].addEventListener('change',function(){run(true)});document.getElementById('rsReset').addEventListener('click',function(){for(var k in F)F[k].value='';run(true)});var q=new URLSearchParams(location.search);for(var k in F){var v=q.get(k);if(v&&[].some.call(F[k].options,function(o){return o.value===v}))F[k].value=v}run(false)})();`;
     const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail),
       { '@type': 'ItemList', name: 'Retro gamer gifts', numberOfItems: store.items.length, itemListElement: store.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name })) },
       { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] };
-    return shell({ title: `Retro gamer gifts: ${store.items.length} gift ideas for gamers | Gameflation`, description: `${store.items.length} hand-picked retro gamer gifts and gamer gift ideas, sorted by budget: cartridge coasters, desk lights, mini consoles, books, a Master Sword and LEGO sets.`, canonical: url, body, jsonld: ld, scripts: `<script>${js}</script>${TRACK}` });
+    return shell({ title: `Retro gamer gifts: ${store.items.length} gift ideas for gamers | Gameflation`, description: `${store.items.length} hand-picked retro gamer gifts and gamer gift ideas, sorted by budget: cartridge coasters, desk lights, mini consoles, books, a Master Sword and LEGO sets.`, canonical: url, body, jsonld: ld, scripts: `<script>${js}</script>${TRACK}${UKJS}` });
   }
   return { page, count: store.items.length, recs, link, items: store.items };
 };

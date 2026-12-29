@@ -110,23 +110,6 @@
    "stocking": true
   },
   {
-   "id": "simon",
-   "name": "Simon",
-   "maker": "Hasbro",
-   "why": "The 1978 light-and-sound memory game, still as tense as ever.",
-   "band": "a",
-   "section": "small",
-   "fan": "any",
-   "glyph": "simon",
-   "search": "Simon electronic memory game Hasbro",
-   "url": null,
-   "type": "Toys and games",
-   "franchise": null,
-   "console": null,
-   "shop": "amazon",
-   "stocking": true
-  },
-  {
    "id": "ocarina",
    "name": "Ocarina with Zelda songbook",
    "maker": "Ohuhu",
