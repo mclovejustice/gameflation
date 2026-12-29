@@ -1,0 +1,4727 @@
+[
+ {
+  "id": "earthbound-snes",
+  "title": "Earthbound",
+  "platform": "snes",
+  "platformName": "Super Nintendo",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1995"
+ },
+ {
+  "id": "ken-griffey-jr-presents-major-league-baseball-snes",
+  "title": "Ken Griffey Jr. Presents Major League Baseball",
+  "platform": "snes",
+  "platformName": "Super Nintendo",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1994"
+ },
+ {
+  "id": "ogre-battle-snes",
+  "title": "Ogre Battle",
+  "platform": "snes",
+  "platformName": "Super Nintendo",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1995"
+ },
+ {
+  "id": "star-fox-2-snes",
+  "title": "Star Fox 2",
+  "platform": "snes",
+  "platformName": "Super Nintendo",
+  "region": "US",
+  "currency": "USD",
+  "date": "1995"
+ },
+ {
+  "id": "star-fox-2-snes",
+  "title": "Star Fox 2",
+  "platform": "snes",
+  "platformName": "Super Nintendo",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1995"
+ },
+ {
+  "id": "super-mario-rpg-snes",
+  "title": "Super Mario RPG",
+  "platform": "snes",
+  "platformName": "Super Nintendo",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1996"
+ },
+ {
+  "id": "musha-mega-drive",
+  "title": "MUSHA",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1990"
+ },
+ {
+  "id": "phantasy-star-ii-mega-drive",
+  "title": "Phantasy Star II",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1990"
+ },
+ {
+  "id": "phantasy-star-iii-mega-drive",
+  "title": "Phantasy Star III",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1991-10"
+ },
+ {
+  "id": "phantasy-star-iv-mega-drive",
+  "title": "Phantasy Star IV",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1995-02"
+ },
+ {
+  "id": "dragon-quest-vii-ps1",
+  "title": "Dragon Quest VII",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000"
+ },
+ {
+  "id": "madden-nfl-99-ps1",
+  "title": "Madden NFL 99",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1998"
+ },
+ {
+  "id": "madden-nfl-2000-ps1",
+  "title": "Madden NFL 2000",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999"
+ },
+ {
+  "id": "nfl-gameday-98-ps1",
+  "title": "NFL GameDay 98",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1997"
+ },
+ {
+  "id": "madden-nfl-98-ps1",
+  "title": "Madden NFL 98",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1997-09-12"
+ },
+ {
+  "id": "nascar-98-ps1",
+  "title": "NASCAR 98",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1997-11"
+ },
+ {
+  "id": "nba-live-98-ps1",
+  "title": "NBA Live 98",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1997-12"
+ },
+ {
+  "id": "nascar-99-ps1",
+  "title": "NASCAR 99",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1998-10-23"
+ },
+ {
+  "id": "nfl-gameday-99-ps1",
+  "title": "NFL GameDay 99",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1998"
+ },
+ {
+  "id": "beatmania-ps1",
+  "title": "beatmania",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000-06"
+ },
+ {
+  "id": "dance-dance-revolution-2nd-remix-ps1",
+  "title": "Dance Dance Revolution 2nd ReMix",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999"
+ },
+ {
+  "id": "nfl-gameday-ps1",
+  "title": "NFL GameDay",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1995"
+ },
+ {
+  "id": "simple-1500-series-vol-1-the-mahjong-ps1",
+  "title": "Simple 1500 Series Vol. 1: The Mahjong",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999"
+ },
+ {
+  "id": "nba-live-2000-ps1",
+  "title": "NBA Live 2000",
+  "platform": "ps1",
+  "platformName": "PlayStation",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999"
+ },
+ {
+  "id": "mega-man-nes",
+  "title": "Mega Man",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1989-12-13"
+ },
+ {
+  "id": "blaster-master-nes",
+  "title": "Blaster Master",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-11"
+ },
+ {
+  "id": "blaster-master-nes",
+  "title": "Blaster Master",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992-03"
+ },
+ {
+  "id": "faxanadu-nes",
+  "title": "Faxanadu",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1990-12"
+ },
+ {
+  "id": "shadowgate-nes",
+  "title": "Shadowgate",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1991-05-30"
+ },
+ {
+  "id": "ninja-gaiden-ii-the-dark-sword-of-chaos-nes",
+  "title": "Ninja Gaiden II: The Dark Sword of Chaos",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1994-10-27"
+ },
+ {
+  "id": "castlevania-iii-draculas-curse-nes",
+  "title": "Castlevania III: Dracula's Curse",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992-05"
+ },
+ {
+  "id": "river-city-ransom-nes",
+  "title": "River City Ransom",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1991"
+ },
+ {
+  "id": "little-nemo-the-dream-master-nes",
+  "title": "Little Nemo: The Dream Master",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1990-09"
+ },
+ {
+  "id": "startropics-nes",
+  "title": "StarTropics",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992-08-20"
+ },
+ {
+  "id": "shadow-of-the-ninja-nes",
+  "title": "Shadow of the Ninja",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1991-07-25"
+ },
+ {
+  "id": "mega-man-4-nes",
+  "title": "Mega Man 4",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993-08"
+ },
+ {
+  "id": "felix-the-cat-nes",
+  "title": "Felix the Cat",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992"
+ },
+ {
+  "id": "little-samson-nes",
+  "title": "Little Samson",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1992-11"
+ },
+ {
+  "id": "little-samson-nes",
+  "title": "Little Samson",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993-03-13"
+ },
+ {
+  "id": "ducktales-2-nes",
+  "title": "DuckTales 2",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1993-06"
+ },
+ {
+  "id": "ducktales-2-nes",
+  "title": "DuckTales 2",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993-11-08"
+ },
+ {
+  "id": "panic-restaurant-nes",
+  "title": "Panic Restaurant",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1992-10"
+ },
+ {
+  "id": "panic-restaurant-nes",
+  "title": "Panic Restaurant",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1994-05-26"
+ },
+ {
+  "id": "dragon-warrior-nes",
+  "title": "Dragon Warrior",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1989-08"
+ },
+ {
+  "id": "mega-man-6-nes",
+  "title": "Mega Man 6",
+  "platform": "nes",
+  "platformName": "NES",
+  "region": "US",
+  "currency": "USD",
+  "date": "1994-03"
+ },
+ {
+  "id": "final-fantasy-legend-iii-game-boy",
+  "title": "Final Fantasy Legend III",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1993-08"
+ },
+ {
+  "id": "final-fantasy-adventure-game-boy",
+  "title": "Final Fantasy Adventure",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993-06-17"
+ },
+ {
+  "id": "castlevania-ii-belmonts-revenge-game-boy",
+  "title": "Castlevania II: Belmont's Revenge",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1991-08"
+ },
+ {
+  "id": "ninja-gaiden-shadow-game-boy",
+  "title": "Ninja Gaiden Shadow",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1991-12"
+ },
+ {
+  "id": "bionic-commando-game-boy",
+  "title": "Bionic Commando",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1992-09-19"
+ },
+ {
+  "id": "bionic-commando-game-boy",
+  "title": "Bionic Commando",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992"
+ },
+ {
+  "id": "mega-man-iii-game-boy",
+  "title": "Mega Man III",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1992-12"
+ },
+ {
+  "id": "mega-man-iii-game-boy",
+  "title": "Mega Man III",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993"
+ },
+ {
+  "id": "mega-man-iv-game-boy",
+  "title": "Mega Man IV",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1993-12"
+ },
+ {
+  "id": "mega-man-iv-game-boy",
+  "title": "Mega Man IV",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993"
+ },
+ {
+  "id": "mega-man-v-game-boy",
+  "title": "Mega Man V",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1994-09"
+ },
+ {
+  "id": "mega-man-v-game-boy",
+  "title": "Mega Man V",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1994"
+ },
+ {
+  "id": "kirbys-block-ball-game-boy",
+  "title": "Kirby's Block Ball",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-05"
+ },
+ {
+  "id": "kirbys-block-ball-game-boy",
+  "title": "Kirby's Block Ball",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1995"
+ },
+ {
+  "id": "mole-mania-game-boy",
+  "title": "Mole Mania",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1997-02"
+ },
+ {
+  "id": "mole-mania-game-boy",
+  "title": "Mole Mania",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1997-05"
+ },
+ {
+  "id": "the-legend-of-zelda-links-awakening-dx-game-boy",
+  "title": "The Legend of Zelda: Link's Awakening DX",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999-01"
+ },
+ {
+  "id": "metal-gear-solid-game-boy",
+  "title": "Metal Gear Solid",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "2000-05-02"
+ },
+ {
+  "id": "metal-gear-solid-game-boy",
+  "title": "Metal Gear Solid",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000-05-05"
+ },
+ {
+  "id": "resident-evil-gaiden-game-boy",
+  "title": "Resident Evil Gaiden",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-06-04"
+ },
+ {
+  "id": "resident-evil-gaiden-game-boy",
+  "title": "Resident Evil Gaiden",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-12-14"
+ },
+ {
+  "id": "lufia-the-legend-returns-game-boy",
+  "title": "Lufia: The Legend Returns",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-09-20"
+ },
+ {
+  "id": "lufia-the-legend-returns-game-boy",
+  "title": "Lufia: The Legend Returns",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-10-23"
+ },
+ {
+  "id": "dragon-warrior-iii-game-boy",
+  "title": "Dragon Warrior III",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-07-17"
+ },
+ {
+  "id": "pokemon-trading-card-game-game-boy",
+  "title": "Pokémon Trading Card Game",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "2000-04-10"
+ },
+ {
+  "id": "pokemon-trading-card-game-game-boy",
+  "title": "Pokémon Trading Card Game",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000-12-15"
+ },
+ {
+  "id": "survival-kids-game-boy",
+  "title": "Survival Kids",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1999-11-23"
+ },
+ {
+  "id": "survival-kids-game-boy",
+  "title": "Survival Kids",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999-12-10"
+ },
+ {
+  "id": "harvest-moon-gb-game-boy",
+  "title": "Harvest Moon GB",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1998-08-12"
+ },
+ {
+  "id": "harvest-moon-gb-game-boy",
+  "title": "Harvest Moon GB",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1998-08-21"
+ },
+ {
+  "id": "bomberman-quest-game-boy",
+  "title": "Bomberman Quest",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "1999-11"
+ },
+ {
+  "id": "bomberman-quest-game-boy",
+  "title": "Bomberman Quest",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1999"
+ },
+ {
+  "id": "kirby-tilt-n-tumble-game-boy",
+  "title": "Kirby Tilt 'n' Tumble",
+  "platform": "gb",
+  "platformName": "Game Boy",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-04-09"
+ },
+ {
+  "id": "kingdom-hearts-ps2",
+  "title": "Kingdom Hearts",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-15"
+ },
+ {
+  "id": "dragon-quest-viii-journey-of-the-cursed-king-ps2",
+  "title": "Dragon Quest VIII: Journey of the Cursed King",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-04-13"
+ },
+ {
+  "id": "god-of-war-ps2",
+  "title": "God of War",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-07-08"
+ },
+ {
+  "id": "madden-nfl-2005-ps2",
+  "title": "Madden NFL 2005",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-17"
+ },
+ {
+  "id": "tekken-4-ps2",
+  "title": "Tekken 4",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-09-23"
+ },
+ {
+  "id": "tekken-4-ps2",
+  "title": "Tekken 4",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-09-13"
+ },
+ {
+  "id": "tekken-tag-tournament-ps2",
+  "title": "Tekken Tag Tournament",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2000-10-26"
+ },
+ {
+  "id": "tekken-tag-tournament-ps2",
+  "title": "Tekken Tag Tournament",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000-11-24"
+ },
+ {
+  "id": "god-of-war-ii-ps2",
+  "title": "God of War II",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2007-04-27"
+ },
+ {
+  "id": "metal-gear-solid-3-snake-eater-ps2",
+  "title": "Metal Gear Solid 3: Snake Eater",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-03-04"
+ },
+ {
+  "id": "jak-and-daxter-the-precursor-legacy-ps2",
+  "title": "Jak and Daxter: The Precursor Legacy",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-12-04"
+ },
+ {
+  "id": "eyetoy-play-ps2",
+  "title": "EyeToy: Play",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-07-04"
+ },
+ {
+  "id": "madden-nfl-2004-ps2",
+  "title": "Madden NFL 2004",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-09-12"
+ },
+ {
+  "id": "madden-nfl-06-ps2",
+  "title": "Madden NFL 06",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-09-16"
+ },
+ {
+  "id": "ratchet-clank-ps2",
+  "title": "Ratchet & Clank",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-06"
+ },
+ {
+  "id": "ratchet-clank-ps2",
+  "title": "Ratchet & Clank",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-08"
+ },
+ {
+  "id": "need-for-speed-underground-ps2",
+  "title": "Need for Speed: Underground",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-21"
+ },
+ {
+  "id": "star-wars-battlefront-ps2",
+  "title": "Star Wars: Battlefront",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-09-21"
+ },
+ {
+  "id": "star-wars-battlefront-ps2",
+  "title": "Star Wars: Battlefront",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-24"
+ },
+ {
+  "id": "star-wars-battlefront-ii-ps2",
+  "title": "Star Wars: Battlefront II",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-28"
+ },
+ {
+  "id": "medal-of-honor-frontline-ps2",
+  "title": "Medal of Honor: Frontline",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-06-07"
+ },
+ {
+  "id": "lego-star-wars-the-video-game-ps2",
+  "title": "Lego Star Wars: The Video Game",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-04-22"
+ },
+ {
+  "id": "guitar-hero-ii-ps2",
+  "title": "Guitar Hero II",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-11-07"
+ },
+ {
+  "id": "guitar-hero-ii-ps2",
+  "title": "Guitar Hero II",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-11-24"
+ },
+ {
+  "id": "world-soccer-winning-eleven-7-international-ps2",
+  "title": "World Soccer: Winning Eleven 7 International",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-17"
+ },
+ {
+  "id": "star-wars-episode-iii-revenge-of-the-sith-ps2",
+  "title": "Star Wars: Episode III – Revenge of the Sith",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-05-06"
+ },
+ {
+  "id": "guitar-hero-iii-legends-of-rock-ps2",
+  "title": "Guitar Hero III: Legends of Rock",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2007-10-28"
+ },
+ {
+  "id": "guitar-hero-iii-legends-of-rock-ps2",
+  "title": "Guitar Hero III: Legends of Rock",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2007-11-23"
+ },
+ {
+  "id": "ratchet-clank-up-your-arsenal-ps2",
+  "title": "Ratchet & Clank: Up Your Arsenal",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-11-02"
+ },
+ {
+  "id": "ratchet-clank-up-your-arsenal-ps2",
+  "title": "Ratchet & Clank: Up Your Arsenal",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-12"
+ },
+ {
+  "id": "madden-nfl-2003-ps2",
+  "title": "Madden NFL 2003",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-09-27"
+ },
+ {
+  "id": "world-soccer-winning-eleven-8-international-ps2",
+  "title": "World Soccer: Winning Eleven 8 International",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-15"
+ },
+ {
+  "id": "the-getaway-ps2",
+  "title": "The Getaway",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-01-19"
+ },
+ {
+  "id": "ratchet-clank-going-commando-ps2",
+  "title": "Ratchet & Clank: Going Commando",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-11"
+ },
+ {
+  "id": "sonic-heroes-ps2",
+  "title": "Sonic Heroes",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-02-02"
+ },
+ {
+  "id": "wwe-smackdown-vs-raw-2006-ps2",
+  "title": "WWE SmackDown! vs. Raw 2006",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-11-14"
+ },
+ {
+  "id": "wwe-smackdown-vs-raw-2006-ps2",
+  "title": "WWE SmackDown! vs. Raw 2006",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-11"
+ },
+ {
+  "id": "pro-evolution-soccer-2008-ps2",
+  "title": "Pro Evolution Soccer 2008",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2007-10-26"
+ },
+ {
+  "id": "world-soccer-winning-eleven-6-international-ps2",
+  "title": "World Soccer: Winning Eleven 6 International",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-10-25"
+ },
+ {
+  "id": "spider-man-ps2",
+  "title": "Spider-Man",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-04-16"
+ },
+ {
+  "id": "spider-man-ps2",
+  "title": "Spider-Man",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-06-07"
+ },
+ {
+  "id": "madden-nfl-07-ps2",
+  "title": "Madden NFL 07",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-08-25"
+ },
+ {
+  "id": "socom-u-s-navy-seals-ps2",
+  "title": "SOCOM U.S. Navy SEALs",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-08-27"
+ },
+ {
+  "id": "socom-u-s-navy-seals-ps2",
+  "title": "SOCOM U.S. Navy SEALs",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-06-13"
+ },
+ {
+  "id": "crash-bandicoot-the-wrath-of-cortex-ps2",
+  "title": "Crash Bandicoot: The Wrath of Cortex",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-10-30"
+ },
+ {
+  "id": "crash-bandicoot-the-wrath-of-cortex-ps2",
+  "title": "Crash Bandicoot: The Wrath of Cortex",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-11-23"
+ },
+ {
+  "id": "ace-combat-04-shattered-skies-ps2",
+  "title": "Ace Combat 04: Shattered Skies",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-10-23"
+ },
+ {
+  "id": "ace-combat-04-shattered-skies-ps2",
+  "title": "Ace Combat 04: Shattered Skies",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-02-08"
+ },
+ {
+  "id": "dragon-ball-z-budokai-ps2",
+  "title": "Dragon Ball Z: Budokai",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-29"
+ },
+ {
+  "id": "need-for-speed-most-wanted-ps2",
+  "title": "Need for Speed: Most Wanted",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-25"
+ },
+ {
+  "id": "medal-of-honor-rising-sun-ps2",
+  "title": "Medal of Honor: Rising Sun",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-28"
+ },
+ {
+  "id": "the-lord-of-the-rings-the-two-towers-ps2",
+  "title": "The Lord of the Rings: The Two Towers",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-08"
+ },
+ {
+  "id": "driver-3-ps2",
+  "title": "Driver 3",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-06-22"
+ },
+ {
+  "id": "dynasty-warriors-4-ps2",
+  "title": "Dynasty Warriors 4",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-06-27"
+ },
+ {
+  "id": "tony-hawks-underground-ps2",
+  "title": "Tony Hawk's Underground",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-21"
+ },
+ {
+  "id": "devil-may-cry-3-dantes-awakening-ps2",
+  "title": "Devil May Cry 3: Dante's Awakening",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-03-25"
+ },
+ {
+  "id": "madden-nfl-2002-ps2",
+  "title": "Madden NFL 2002",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-10-12"
+ },
+ {
+  "id": "resident-evil-4-ps2",
+  "title": "Resident Evil 4",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-04"
+ },
+ {
+  "id": "dynasty-warriors-3-ps2",
+  "title": "Dynasty Warriors 3",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-26"
+ },
+ {
+  "id": "dynasty-warriors-3-ps2",
+  "title": "Dynasty Warriors 3",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-22"
+ },
+ {
+  "id": "the-simpsons-road-rage-ps2",
+  "title": "The Simpsons: Road Rage",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-19"
+ },
+ {
+  "id": "the-simpsons-road-rage-ps2",
+  "title": "The Simpsons: Road Rage",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-11-30"
+ },
+ {
+  "id": "socom-ii-u-s-navy-seals-ps2",
+  "title": "SOCOM II U.S. Navy SEALs",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-04"
+ },
+ {
+  "id": "socom-ii-u-s-navy-seals-ps2",
+  "title": "SOCOM II U.S. Navy SEALs",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-03-05"
+ },
+ {
+  "id": "devil-may-cry-ps2",
+  "title": "Devil May Cry",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-10-17"
+ },
+ {
+  "id": "devil-may-cry-ps2",
+  "title": "Devil May Cry",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-12-07"
+ },
+ {
+  "id": "hot-shots-golf-3-ps2",
+  "title": "Hot Shots Golf 3",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-03-12"
+ },
+ {
+  "id": "max-payne-ps2",
+  "title": "Max Payne",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-12-11"
+ },
+ {
+  "id": "max-payne-ps2",
+  "title": "Max Payne",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-01-11"
+ },
+ {
+  "id": "need-for-speed-underground-2-ps2",
+  "title": "Need for Speed: Underground 2",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-19"
+ },
+ {
+  "id": "onimusha-2-samurais-destiny-ps2",
+  "title": "Onimusha 2: Samurai's Destiny",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-08-27"
+ },
+ {
+  "id": "onimusha-2-samurais-destiny-ps2",
+  "title": "Onimusha 2: Samurai's Destiny",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-10-04"
+ },
+ {
+  "id": "dragon-ball-z-budokai-2-ps2",
+  "title": "Dragon Ball Z: Budokai 2",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-14"
+ },
+ {
+  "id": "true-crime-streets-of-la-ps2",
+  "title": "True Crime: Streets of LA",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-04"
+ },
+ {
+  "id": "true-crime-streets-of-la-ps2",
+  "title": "True Crime: Streets of LA",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-07"
+ },
+ {
+  "id": "007-agent-under-fire-ps2",
+  "title": "007: Agent Under Fire",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-13"
+ },
+ {
+  "id": "007-agent-under-fire-ps2",
+  "title": "007: Agent Under Fire",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-11-30"
+ },
+ {
+  "id": "onimusha-warlords-ps2",
+  "title": "Onimusha: Warlords",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-03-14"
+ },
+ {
+  "id": "onimusha-warlords-ps2",
+  "title": "Onimusha: Warlords",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-07-06"
+ },
+ {
+  "id": "dragon-ball-z-budokai-tenkaichi-ps2",
+  "title": "Dragon Ball Z: Budokai Tenkaichi",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-21"
+ },
+ {
+  "id": "espn-nfl-2k5-ps2",
+  "title": "ESPN NFL 2K5",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-04"
+ },
+ {
+  "id": "world-soccer-winning-eleven-9-ps2",
+  "title": "World Soccer: Winning Eleven 9",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-21"
+ },
+ {
+  "id": "wwe-smackdown-vs-raw-ps2",
+  "title": "WWE SmackDown! vs. Raw",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-12"
+ },
+ {
+  "id": "atv-offroad-fury-ps2",
+  "title": "ATV Offroad Fury",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-02-06"
+ },
+ {
+  "id": "nba-live-2005-ps2",
+  "title": "NBA Live 2005",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-29"
+ },
+ {
+  "id": "midnight-club-street-racing-ps2",
+  "title": "Midnight Club: Street Racing",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2000-10-26"
+ },
+ {
+  "id": "midnight-club-street-racing-ps2",
+  "title": "Midnight Club: Street Racing",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-02-08"
+ },
+ {
+  "id": "spider-man-2-ps2",
+  "title": "Spider-Man 2",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-09-01"
+ },
+ {
+  "id": "madden-nfl-08-ps2",
+  "title": "Madden NFL 08",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2007-08-24"
+ },
+ {
+  "id": "winning-eleven-pro-evolution-soccer-2007-ps2",
+  "title": "Winning Eleven: Pro Evolution Soccer 2007",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2007-02-06"
+ },
+ {
+  "id": "winning-eleven-pro-evolution-soccer-2007-ps2",
+  "title": "Winning Eleven: Pro Evolution Soccer 2007",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-10-27"
+ },
+ {
+  "id": "hot-shots-golf-fore-ps2",
+  "title": "Hot Shots Golf Fore!",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-09-23"
+ },
+ {
+  "id": "dragon-ball-z-budokai-3-ps2",
+  "title": "Dragon Ball Z: Budokai 3",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-12-03"
+ },
+ {
+  "id": "007-nightfire-ps2",
+  "title": "007: Nightfire",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-29"
+ },
+ {
+  "id": "ace-combat-5-the-unsung-war-ps2",
+  "title": "Ace Combat 5: The Unsung War",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-18"
+ },
+ {
+  "id": "namco-museum-ps2",
+  "title": "Namco Museum",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-12-04"
+ },
+ {
+  "id": "atv-offroad-fury-2-ps2",
+  "title": "ATV Offroad Fury 2",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-12"
+ },
+ {
+  "id": "atv-offroad-fury-2-ps2",
+  "title": "ATV Offroad Fury 2",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-03"
+ },
+ {
+  "id": "sonic-mega-collection-plus-ps2",
+  "title": "Sonic Mega Collection Plus",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-04"
+ },
+ {
+  "id": "wwe-smackdown-shut-your-mouth-ps2",
+  "title": "WWE SmackDown! Shut Your Mouth",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-13"
+ },
+ {
+  "id": "call-of-duty-finest-hour-ps2",
+  "title": "Call of Duty: Finest Hour",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-12-03"
+ },
+ {
+  "id": "nba-street-ps2",
+  "title": "NBA Street",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-19"
+ },
+ {
+  "id": "nba-street-ps2",
+  "title": "NBA Street",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-07-05"
+ },
+ {
+  "id": "devil-may-cry-2-ps2",
+  "title": "Devil May Cry 2",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-01-28"
+ },
+ {
+  "id": "mortal-kombat-deadly-alliance-ps2",
+  "title": "Mortal Kombat: Deadly Alliance",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-22"
+ },
+ {
+  "id": "yakuza-ps2",
+  "title": "Yakuza",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-09-15"
+ },
+ {
+  "id": "virtua-fighter-4-ps2",
+  "title": "Virtua Fighter 4",
+  "platform": "ps2",
+  "platformName": "PlayStation 2",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-03-17"
+ },
+ {
+  "id": "super-smash-bros-melee-gamecube",
+  "title": "Super Smash Bros. Melee",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-05-24"
+ },
+ {
+  "id": "paper-mario-the-thousand-year-door-gamecube",
+  "title": "Paper Mario: The Thousand-Year Door",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-12"
+ },
+ {
+  "id": "resident-evil-4-gamecube",
+  "title": "Resident Evil 4",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-03-18"
+ },
+ {
+  "id": "the-legend-of-zelda-twilight-princess-gamecube",
+  "title": "The Legend of Zelda: Twilight Princess",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-12-11"
+ },
+ {
+  "id": "the-legend-of-zelda-twilight-princess-gamecube",
+  "title": "The Legend of Zelda: Twilight Princess",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-12-15"
+ },
+ {
+  "id": "sonic-mega-collection-gamecube",
+  "title": "Sonic Mega Collection",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-07"
+ },
+ {
+  "id": "resident-evil-gamecube",
+  "title": "Resident Evil",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-09-13"
+ },
+ {
+  "id": "kirby-air-ride-gamecube",
+  "title": "Kirby Air Ride",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-13"
+ },
+ {
+  "id": "final-fantasy-crystal-chronicles-gamecube",
+  "title": "Final Fantasy Crystal Chronicles",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-03-12"
+ },
+ {
+  "id": "donkey-konga-gamecube",
+  "title": "Donkey Konga",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-15"
+ },
+ {
+  "id": "pikmin-2-gamecube",
+  "title": "Pikmin 2",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-08"
+ },
+ {
+  "id": "soulcalibur-ii-gamecube",
+  "title": "Soulcalibur II",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-08-26"
+ },
+ {
+  "id": "mario-superstar-baseball-gamecube",
+  "title": "Mario Superstar Baseball",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-08-29"
+ },
+ {
+  "id": "mario-superstar-baseball-gamecube",
+  "title": "Mario Superstar Baseball",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-11"
+ },
+ {
+  "id": "viewtiful-joe-gamecube",
+  "title": "Viewtiful Joe",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-07"
+ },
+ {
+  "id": "tales-of-symphonia-gamecube",
+  "title": "Tales of Symphonia",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-19"
+ },
+ {
+  "id": "star-wars-rogue-squadron-iii-rebel-strike-gamecube",
+  "title": "Star Wars Rogue Squadron III: Rebel Strike",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-21"
+ },
+ {
+  "id": "the-legend-of-zelda-four-swords-adventures-gamecube",
+  "title": "The Legend of Zelda: Four Swords Adventures",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-01-07"
+ },
+ {
+  "id": "chibi-robo-gamecube",
+  "title": "Chibi-Robo!",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-02-08"
+ },
+ {
+  "id": "chibi-robo-gamecube",
+  "title": "Chibi-Robo!",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-05-26"
+ },
+ {
+  "id": "timesplitters-2-gamecube",
+  "title": "TimeSplitters 2",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-10-15"
+ },
+ {
+  "id": "prince-of-persia-the-sands-of-time-gamecube",
+  "title": "Prince of Persia: The Sands of Time",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-02-20"
+ },
+ {
+  "id": "tony-hawks-pro-skater-3-gamecube",
+  "title": "Tony Hawk's Pro Skater 3",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-05-03"
+ },
+ {
+  "id": "ssx-tricky-gamecube",
+  "title": "SSX Tricky",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-27"
+ },
+ {
+  "id": "viewtiful-joe-2-gamecube",
+  "title": "Viewtiful Joe 2",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-11-18"
+ },
+ {
+  "id": "billy-hatcher-and-the-giant-egg-gamecube",
+  "title": "Billy Hatcher and the Giant Egg",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-31"
+ },
+ {
+  "id": "spider-man-2-gamecube",
+  "title": "Spider-Man 2",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-06-29"
+ },
+ {
+  "id": "spider-man-2-gamecube",
+  "title": "Spider-Man 2",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-07-09"
+ },
+ {
+  "id": "dance-dance-revolution-mario-mix-gamecube",
+  "title": "Dance Dance Revolution: Mario Mix",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-28"
+ },
+ {
+  "id": "nba-street-vol-2-gamecube",
+  "title": "NBA Street Vol. 2",
+  "platform": "gc",
+  "platformName": "GameCube",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-05-02"
+ },
+ {
+  "id": "pokemon-ruby-and-sapphire-gba",
+  "title": "Pokémon Ruby and Sapphire",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-07-25"
+ },
+ {
+  "id": "pokemon-firered-and-leafgreen-gba",
+  "title": "Pokémon FireRed and LeafGreen",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-01"
+ },
+ {
+  "id": "pokemon-emerald-gba",
+  "title": "Pokémon Emerald",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-04-25"
+ },
+ {
+  "id": "pokemon-emerald-gba",
+  "title": "Pokémon Emerald",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-21"
+ },
+ {
+  "id": "mario-kart-super-circuit-gba",
+  "title": "Mario Kart: Super Circuit",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-08-26"
+ },
+ {
+  "id": "mario-kart-super-circuit-gba",
+  "title": "Mario Kart: Super Circuit",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-09-14"
+ },
+ {
+  "id": "super-mario-world-super-mario-advance-2-gba",
+  "title": "Super Mario World: Super Mario Advance 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-04-14"
+ },
+ {
+  "id": "super-mario-advance-gba",
+  "title": "Super Mario Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-11"
+ },
+ {
+  "id": "super-mario-advance-gba",
+  "title": "Super Mario Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-06-22"
+ },
+ {
+  "id": "super-mario-advance-4-super-mario-bros-3-gba",
+  "title": "Super Mario Advance 4: Super Mario Bros. 3",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-17"
+ },
+ {
+  "id": "namco-museum-gba",
+  "title": "Namco Museum",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-10"
+ },
+ {
+  "id": "namco-museum-gba",
+  "title": "Namco Museum",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-12-07"
+ },
+ {
+  "id": "pac-man-collection-gba",
+  "title": "Pac-Man Collection",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-07-21"
+ },
+ {
+  "id": "pac-man-collection-gba",
+  "title": "Pac-Man Collection",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-12-07"
+ },
+ {
+  "id": "yoshis-island-super-mario-advance-3-gba",
+  "title": "Yoshi's Island: Super Mario Advance 3",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-10-11"
+ },
+ {
+  "id": "the-legend-of-zelda-a-link-to-the-past-and-four-swords-gba",
+  "title": "The Legend of Zelda: A Link to the Past and Four Swords",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-12-03"
+ },
+ {
+  "id": "the-legend-of-zelda-a-link-to-the-past-and-four-swords-gba",
+  "title": "The Legend of Zelda: A Link to the Past and Four Swords",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-28"
+ },
+ {
+  "id": "pokemon-mystery-dungeon-red-rescue-team-gba",
+  "title": "Pokémon Mystery Dungeon: Red Rescue Team",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-09-18"
+ },
+ {
+  "id": "pokemon-mystery-dungeon-red-rescue-team-gba",
+  "title": "Pokémon Mystery Dungeon: Red Rescue Team",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-11-10"
+ },
+ {
+  "id": "classic-nes-series-super-mario-bros-gba",
+  "title": "Classic NES Series: Super Mario Bros.",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-07-09"
+ },
+ {
+  "id": "wario-land-4-gba",
+  "title": "Wario Land 4",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-18"
+ },
+ {
+  "id": "wario-land-4-gba",
+  "title": "Wario Land 4",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-11-16"
+ },
+ {
+  "id": "mario-luigi-superstar-saga-gba",
+  "title": "Mario & Luigi: Superstar Saga",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-21"
+ },
+ {
+  "id": "kirby-nightmare-in-dream-land-gba",
+  "title": "Kirby: Nightmare in Dream Land",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-12-02"
+ },
+ {
+  "id": "kirby-nightmare-in-dream-land-gba",
+  "title": "Kirby: Nightmare in Dream Land",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-09-26"
+ },
+ {
+  "id": "finding-nemo-gba",
+  "title": "Finding Nemo",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-05-09"
+ },
+ {
+  "id": "finding-nemo-gba",
+  "title": "Finding Nemo",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-09-26"
+ },
+ {
+  "id": "donkey-kong-country-gba",
+  "title": "Donkey Kong Country",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-06-09"
+ },
+ {
+  "id": "donkey-kong-country-gba",
+  "title": "Donkey Kong Country",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-06-06"
+ },
+ {
+  "id": "the-legend-of-zelda-the-minish-cap-gba",
+  "title": "The Legend of Zelda: The Minish Cap",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-01-10"
+ },
+ {
+  "id": "the-legend-of-zelda-the-minish-cap-gba",
+  "title": "The Legend of Zelda: The Minish Cap",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-12"
+ },
+ {
+  "id": "yu-gi-oh-the-eternal-duelist-soul-gba",
+  "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002"
+ },
+ {
+  "id": "froggers-adventures-temple-of-the-frog-gba",
+  "title": "Frogger's Adventures: Temple of the Frog",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001"
+ },
+ {
+  "id": "golden-sun-gba",
+  "title": "Golden Sun",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-11"
+ },
+ {
+  "id": "golden-sun-gba",
+  "title": "Golden Sun",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-02-22"
+ },
+ {
+  "id": "final-fantasy-tactics-advance-gba",
+  "title": "Final Fantasy Tactics Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-24"
+ },
+ {
+  "id": "metroid-fusion-gba",
+  "title": "Metroid Fusion",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-22"
+ },
+ {
+  "id": "kingdom-hearts-chain-of-memories-gba",
+  "title": "Kingdom Hearts: Chain of Memories",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-05-06"
+ },
+ {
+  "id": "kirby-the-amazing-mirror-gba",
+  "title": "Kirby & the Amazing Mirror",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-07-02"
+ },
+ {
+  "id": "dragon-ball-z-the-legacy-of-goku-gba",
+  "title": "Dragon Ball Z: The Legacy of Goku",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002"
+ },
+ {
+  "id": "mario-vs-donkey-kong-gba",
+  "title": "Mario vs. Donkey Kong",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-05-24"
+ },
+ {
+  "id": "mario-vs-donkey-kong-gba",
+  "title": "Mario vs. Donkey Kong",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-19"
+ },
+ {
+  "id": "pokemon-pinball-ruby-sapphire-gba",
+  "title": "Pokémon Pinball: Ruby & Sapphire",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-14"
+ },
+ {
+  "id": "the-incredibles-gba",
+  "title": "The Incredibles",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-11-01"
+ },
+ {
+  "id": "the-incredibles-gba",
+  "title": "The Incredibles",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-05"
+ },
+ {
+  "id": "mega-man-battle-network-4-red-sun-and-blue-moon-gba",
+  "title": "Mega Man Battle Network 4: Red Sun and Blue Moon",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-06-29"
+ },
+ {
+  "id": "mega-man-battle-network-4-red-sun-and-blue-moon-gba",
+  "title": "Mega Man Battle Network 4: Red Sun and Blue Moon",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-03"
+ },
+ {
+  "id": "harry-potter-and-the-chamber-of-secrets-gba",
+  "title": "Harry Potter and the Chamber of Secrets",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-15"
+ },
+ {
+  "id": "harry-potter-and-the-chamber-of-secrets-gba",
+  "title": "Harry Potter and the Chamber of Secrets",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-15"
+ },
+ {
+  "id": "disney-princess-gba",
+  "title": "Disney Princess",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003"
+ },
+ {
+  "id": "golden-sun-the-lost-age-gba",
+  "title": "Golden Sun: The Lost Age",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-04-14"
+ },
+ {
+  "id": "golden-sun-the-lost-age-gba",
+  "title": "Golden Sun: The Lost Age",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-09-19"
+ },
+ {
+  "id": "warioware-inc-mega-microgames-gba",
+  "title": "WarioWare, Inc.: Mega Microgames!",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-05-26"
+ },
+ {
+  "id": "warioware-inc-mega-microgames-gba",
+  "title": "WarioWare, Inc.: Mega Microgames!",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-05-23"
+ },
+ {
+  "id": "f-zero-maximum-velocity-gba",
+  "title": "F-Zero: Maximum Velocity",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-11"
+ },
+ {
+  "id": "f-zero-maximum-velocity-gba",
+  "title": "F-Zero: Maximum Velocity",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-06-22"
+ },
+ {
+  "id": "sonic-advance-2-gba",
+  "title": "Sonic Advance 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-03-09"
+ },
+ {
+  "id": "sonic-advance-2-gba",
+  "title": "Sonic Advance 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-28"
+ },
+ {
+  "id": "spyro-season-of-ice-gba",
+  "title": "Spyro: Season of Ice",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-11-16"
+ },
+ {
+  "id": "halo-2-xbox",
+  "title": "Halo 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-11"
+ },
+ {
+  "id": "halo-combat-evolved-xbox",
+  "title": "Halo: Combat Evolved",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "fable-xbox",
+  "title": "Fable",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-08"
+ },
+ {
+  "id": "grand-theft-auto-double-pack-xbox",
+  "title": "Grand Theft Auto: Double Pack",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-04"
+ },
+ {
+  "id": "grand-theft-auto-double-pack-xbox",
+  "title": "Grand Theft Auto: Double Pack",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-01-02"
+ },
+ {
+  "id": "tom-clancys-splinter-cell-xbox",
+  "title": "Tom Clancy's Splinter Cell",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-18"
+ },
+ {
+  "id": "tom-clancys-splinter-cell-xbox",
+  "title": "Tom Clancy's Splinter Cell",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-29"
+ },
+ {
+  "id": "dead-or-alive-3-xbox",
+  "title": "Dead or Alive 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-15"
+ },
+ {
+  "id": "dead-or-alive-3-xbox",
+  "title": "Dead or Alive 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "star-wars-knights-of-the-old-republic-xbox",
+  "title": "Star Wars: Knights of the Old Republic",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-07-16"
+ },
+ {
+  "id": "star-wars-knights-of-the-old-republic-xbox",
+  "title": "Star Wars: Knights of the Old Republic",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-09-12"
+ },
+ {
+  "id": "counter-strike-xbox",
+  "title": "Counter-Strike",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-18"
+ },
+ {
+  "id": "counter-strike-xbox",
+  "title": "Counter-Strike",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-12-05"
+ },
+ {
+  "id": "ninja-gaiden-xbox",
+  "title": "Ninja Gaiden",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-05-14"
+ },
+ {
+  "id": "grand-theft-auto-san-andreas-xbox",
+  "title": "Grand Theft Auto: San Andreas",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-06-07"
+ },
+ {
+  "id": "grand-theft-auto-san-andreas-xbox",
+  "title": "Grand Theft Auto: San Andreas",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-06-10"
+ },
+ {
+  "id": "need-for-speed-underground-2-xbox",
+  "title": "Need for Speed: Underground 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-11-19"
+ },
+ {
+  "id": "madden-nfl-2005-xbox",
+  "title": "Madden NFL 2005",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-08-10"
+ },
+ {
+  "id": "madden-nfl-2005-xbox",
+  "title": "Madden NFL 2005",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-17"
+ },
+ {
+  "id": "madden-nfl-06-xbox",
+  "title": "Madden NFL 06",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-09-16"
+ },
+ {
+  "id": "call-of-duty-2-big-red-one-xbox",
+  "title": "Call of Duty 2: Big Red One",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-18"
+ },
+ {
+  "id": "espn-nfl-2k5-xbox",
+  "title": "ESPN NFL 2K5",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-04"
+ },
+ {
+  "id": "the-elder-scrolls-iii-morrowind-xbox",
+  "title": "The Elder Scrolls III: Morrowind",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-06-06"
+ },
+ {
+  "id": "the-elder-scrolls-iii-morrowind-xbox",
+  "title": "The Elder Scrolls III: Morrowind",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-22"
+ },
+ {
+  "id": "star-wars-battlefront-xbox",
+  "title": "Star Wars: Battlefront",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-09-21"
+ },
+ {
+  "id": "star-wars-battlefront-xbox",
+  "title": "Star Wars: Battlefront",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-24"
+ },
+ {
+  "id": "project-gotham-racing-xbox",
+  "title": "Project Gotham Racing",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-15"
+ },
+ {
+  "id": "project-gotham-racing-xbox",
+  "title": "Project Gotham Racing",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "star-wars-battlefront-ii-xbox",
+  "title": "Star Wars: Battlefront II",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-11-01"
+ },
+ {
+  "id": "star-wars-battlefront-ii-xbox",
+  "title": "Star Wars: Battlefront II",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-28"
+ },
+ {
+  "id": "tom-clancys-ghost-recon-xbox",
+  "title": "Tom Clancy's Ghost Recon",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-12"
+ },
+ {
+  "id": "tom-clancys-ghost-recon-xbox",
+  "title": "Tom Clancy's Ghost Recon",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-12-06"
+ },
+ {
+  "id": "need-for-speed-underground-xbox",
+  "title": "Need for Speed: Underground",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-17"
+ },
+ {
+  "id": "need-for-speed-underground-xbox",
+  "title": "Need for Speed: Underground",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-21"
+ },
+ {
+  "id": "advance-wars-gba",
+  "title": "Advance Wars",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-09-10"
+ },
+ {
+  "id": "advance-wars-gba",
+  "title": "Advance Wars",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-01-11"
+ },
+ {
+  "id": "advance-wars-2-black-hole-rising-gba",
+  "title": "Advance Wars 2: Black Hole Rising",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-06-24"
+ },
+ {
+  "id": "advance-wars-2-black-hole-rising-gba",
+  "title": "Advance Wars 2: Black Hole Rising",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-10"
+ },
+ {
+  "id": "fire-emblem-gba",
+  "title": "Fire Emblem",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-07-16"
+ },
+ {
+  "id": "castlevania-aria-of-sorrow-gba",
+  "title": "Castlevania: Aria of Sorrow",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-05-09"
+ },
+ {
+  "id": "castlevania-circle-of-the-moon-gba",
+  "title": "Castlevania: Circle of the Moon",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-11"
+ },
+ {
+  "id": "castlevania-circle-of-the-moon-gba",
+  "title": "Castlevania: Circle of the Moon",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-06-22"
+ },
+ {
+  "id": "metroid-zero-mission-gba",
+  "title": "Metroid: Zero Mission",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-02-09"
+ },
+ {
+  "id": "metroid-zero-mission-gba",
+  "title": "Metroid: Zero Mission",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-04-08"
+ },
+ {
+  "id": "final-fantasy-vi-advance-gba",
+  "title": "Final Fantasy VI Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2007-02-05"
+ },
+ {
+  "id": "final-fantasy-vi-advance-gba",
+  "title": "Final Fantasy VI Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2007-07-06"
+ },
+ {
+  "id": "tony-hawks-pro-skater-2-gba",
+  "title": "Tony Hawk's Pro Skater 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-11"
+ },
+ {
+  "id": "tony-hawks-pro-skater-2-gba",
+  "title": "Tony Hawk's Pro Skater 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-06-22"
+ },
+ {
+  "id": "mario-golf-advance-tour-gba",
+  "title": "Mario Golf: Advance Tour",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-06-22"
+ },
+ {
+  "id": "mario-golf-advance-tour-gba",
+  "title": "Mario Golf: Advance Tour",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-17"
+ },
+ {
+  "id": "jet-set-radio-future-xbox",
+  "title": "Jet Set Radio Future",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "panzer-dragoon-orta-xbox",
+  "title": "Panzer Dragoon Orta",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-21"
+ },
+ {
+  "id": "forza-motorsport-xbox",
+  "title": "Forza Motorsport",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-05-13"
+ },
+ {
+  "id": "burnout-3-takedown-xbox",
+  "title": "Burnout 3: Takedown",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-09-08"
+ },
+ {
+  "id": "burnout-3-takedown-xbox",
+  "title": "Burnout 3: Takedown",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-09-10"
+ },
+ {
+  "id": "ninja-gaiden-black-xbox",
+  "title": "Ninja Gaiden Black",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-09-20"
+ },
+ {
+  "id": "ninja-gaiden-black-xbox",
+  "title": "Ninja Gaiden Black",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-21"
+ },
+ {
+  "id": "psychonauts-xbox",
+  "title": "Psychonauts",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-04-19"
+ },
+ {
+  "id": "psychonauts-xbox",
+  "title": "Psychonauts",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-02-10"
+ },
+ {
+  "id": "star-wars-knights-of-the-old-republic-ii-the-sith-lords-xbox",
+  "title": "Star Wars Knights of the Old Republic II: The Sith Lords",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-11"
+ },
+ {
+  "id": "jade-empire-xbox",
+  "title": "Jade Empire",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-04-12"
+ },
+ {
+  "id": "jade-empire-xbox",
+  "title": "Jade Empire",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-04-22"
+ },
+ {
+  "id": "project-gotham-racing-2-xbox",
+  "title": "Project Gotham Racing 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-18"
+ },
+ {
+  "id": "project-gotham-racing-2-xbox",
+  "title": "Project Gotham Racing 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-28"
+ },
+ {
+  "id": "mechassault-xbox",
+  "title": "MechAssault",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-12"
+ },
+ {
+  "id": "mechassault-xbox",
+  "title": "MechAssault",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-22"
+ },
+ {
+  "id": "crimson-skies-high-road-to-revenge-xbox",
+  "title": "Crimson Skies: High Road to Revenge",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-21"
+ },
+ {
+  "id": "crimson-skies-high-road-to-revenge-xbox",
+  "title": "Crimson Skies: High Road to Revenge",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-31"
+ },
+ {
+  "id": "oddworld-munchs-oddysee-xbox",
+  "title": "Oddworld: Munch's Oddysee",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-15"
+ },
+ {
+  "id": "oddworld-munchs-oddysee-xbox",
+  "title": "Oddworld: Munch's Oddysee",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "oddworld-strangers-wrath-xbox",
+  "title": "Oddworld: Stranger's Wrath",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-01-25"
+ },
+ {
+  "id": "oddworld-strangers-wrath-xbox",
+  "title": "Oddworld: Stranger's Wrath",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-03-03"
+ },
+ {
+  "id": "the-chronicles-of-riddick-escape-from-butcher-bay-xbox",
+  "title": "The Chronicles of Riddick: Escape from Butcher Bay",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-06-01"
+ },
+ {
+  "id": "the-chronicles-of-riddick-escape-from-butcher-bay-xbox",
+  "title": "The Chronicles of Riddick: Escape from Butcher Bay",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-08-13"
+ },
+ {
+  "id": "doom-3-xbox",
+  "title": "Doom 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-04-04"
+ },
+ {
+  "id": "half-life-2-xbox",
+  "title": "Half-Life 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-11-15"
+ },
+ {
+  "id": "half-life-2-xbox",
+  "title": "Half-Life 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-18"
+ },
+ {
+  "id": "black-xbox",
+  "title": "Black",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-02-28"
+ },
+ {
+  "id": "black-xbox",
+  "title": "Black",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-02-24"
+ },
+ {
+  "id": "tom-clancys-splinter-cell-chaos-theory-xbox",
+  "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-03-29"
+ },
+ {
+  "id": "tom-clancys-splinter-cell-chaos-theory-xbox",
+  "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-04-01"
+ },
+ {
+  "id": "max-payne-xbox",
+  "title": "Max Payne",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-12-18"
+ },
+ {
+  "id": "max-payne-xbox",
+  "title": "Max Payne",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "steel-battalion-xbox",
+  "title": "Steel Battalion",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-20"
+ },
+ {
+  "id": "steel-battalion-xbox",
+  "title": "Steel Battalion",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-28"
+ },
+ {
+  "id": "blinx-the-time-sweeper-xbox",
+  "title": "Blinx: The Time Sweeper",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-08"
+ },
+ {
+  "id": "conker-live-reloaded-xbox",
+  "title": "Conker: Live & Reloaded",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-06-21"
+ },
+ {
+  "id": "conker-live-reloaded-xbox",
+  "title": "Conker: Live & Reloaded",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-06-24"
+ },
+ {
+  "id": "rallisport-challenge-2-xbox",
+  "title": "RalliSport Challenge 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-05-04"
+ },
+ {
+  "id": "rallisport-challenge-2-xbox",
+  "title": "RalliSport Challenge 2",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-05-21"
+ },
+ {
+  "id": "amped-freestyle-snowboarding-xbox",
+  "title": "Amped: Freestyle Snowboarding",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-20"
+ },
+ {
+  "id": "amped-freestyle-snowboarding-xbox",
+  "title": "Amped: Freestyle Snowboarding",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "mercenaries-playground-of-destruction-xbox",
+  "title": "Mercenaries: Playground of Destruction",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-01-11"
+ },
+ {
+  "id": "mercenaries-playground-of-destruction-xbox",
+  "title": "Mercenaries: Playground of Destruction",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-18"
+ },
+ {
+  "id": "power-stone-dreamcast",
+  "title": "Power Stone",
+  "platform": "dc",
+  "platformName": "Dreamcast",
+  "region": "US",
+  "currency": "USD",
+  "date": "1999-09-09"
+ },
+ {
+  "id": "samba-de-amigo-dreamcast",
+  "title": "Samba de Amigo",
+  "platform": "dc",
+  "platformName": "Dreamcast",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000-12-08"
+ },
+ {
+  "id": "chuchu-rocket-dreamcast",
+  "title": "ChuChu Rocket!",
+  "platform": "dc",
+  "platformName": "Dreamcast",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2000-06-09"
+ },
+ {
+  "id": "seaman-dreamcast",
+  "title": "Seaman",
+  "platform": "dc",
+  "platformName": "Dreamcast",
+  "region": "US",
+  "currency": "USD",
+  "date": "2000-08-08"
+ },
+ {
+  "id": "garou-mark-of-the-wolves-dreamcast",
+  "title": "Garou: Mark of the Wolves",
+  "platform": "dc",
+  "platformName": "Dreamcast",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-23"
+ },
+ {
+  "id": "virtua-fighter-saturn",
+  "title": "Virtua Fighter",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1995-05-11"
+ },
+ {
+  "id": "virtua-fighter-saturn",
+  "title": "Virtua Fighter",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1995-07-08"
+ },
+ {
+  "id": "panzer-dragoon-ii-zwei-saturn",
+  "title": "Panzer Dragoon II Zwei",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-04-17"
+ },
+ {
+  "id": "panzer-dragoon-ii-zwei-saturn",
+  "title": "Panzer Dragoon II Zwei",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1996-05-10"
+ },
+ {
+  "id": "guardian-heroes-saturn",
+  "title": "Guardian Heroes",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-04-24"
+ },
+ {
+  "id": "dragon-force-saturn",
+  "title": "Dragon Force",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-12-12"
+ },
+ {
+  "id": "tomb-raider-saturn",
+  "title": "Tomb Raider",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-11-14"
+ },
+ {
+  "id": "albert-odyssey-legend-of-eldean-saturn",
+  "title": "Albert Odyssey: Legend of Eldean",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1997-07-23"
+ },
+ {
+  "id": "magic-knight-rayearth-saturn",
+  "title": "Magic Knight Rayearth",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1998-12-11"
+ },
+ {
+  "id": "the-legend-of-oasis-saturn",
+  "title": "The Legend of Oasis",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-07-31"
+ },
+ {
+  "id": "the-legend-of-oasis-saturn",
+  "title": "The Legend of Oasis",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1996-09-19"
+ },
+ {
+  "id": "the-house-of-the-dead-saturn",
+  "title": "The House of the Dead",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1998-04-10"
+ },
+ {
+  "id": "christmas-nights-saturn",
+  "title": "Christmas Nights",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "US",
+  "currency": "USD",
+  "date": "1996-12-12"
+ },
+ {
+  "id": "christmas-nights-saturn",
+  "title": "Christmas Nights",
+  "platform": "saturn",
+  "platformName": "Saturn",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1996-11-14"
+ },
+ {
+  "id": "alex-kidd-in-miracle-world-master-system",
+  "title": "Alex Kidd in Miracle World",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1986-12"
+ },
+ {
+  "id": "wonder-boy-in-monster-land-master-system",
+  "title": "Wonder Boy in Monster Land",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-08"
+ },
+ {
+  "id": "wonder-boy-iii-the-dragons-trap-master-system",
+  "title": "Wonder Boy III: The Dragon's Trap",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1989-09"
+ },
+ {
+  "id": "golden-axe-master-system",
+  "title": "Golden Axe",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1990"
+ },
+ {
+  "id": "golden-axe-master-system",
+  "title": "Golden Axe",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1990"
+ },
+ {
+  "id": "golden-axe-warrior-master-system",
+  "title": "Golden Axe Warrior",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1991-04"
+ },
+ {
+  "id": "out-run-master-system",
+  "title": "Out Run",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1987-10"
+ },
+ {
+  "id": "after-burner-master-system",
+  "title": "After Burner",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-03"
+ },
+ {
+  "id": "hang-on-master-system",
+  "title": "Hang-On",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1986-09"
+ },
+ {
+  "id": "hang-on-master-system",
+  "title": "Hang-On",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1987-08"
+ },
+ {
+  "id": "fantasy-zone-master-system",
+  "title": "Fantasy Zone",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1986-09"
+ },
+ {
+  "id": "fantasy-zone-ii-the-tears-of-opa-opa-master-system",
+  "title": "Fantasy Zone II: The Tears of Opa-Opa",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1987-12"
+ },
+ {
+  "id": "zillion-master-system",
+  "title": "Zillion",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1987-11"
+ },
+ {
+  "id": "r-type-master-system",
+  "title": "R-Type",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-12"
+ },
+ {
+  "id": "castle-of-illusion-starring-mickey-mouse-master-system",
+  "title": "Castle of Illusion Starring Mickey Mouse",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1991-02"
+ },
+ {
+  "id": "asterix-master-system",
+  "title": "Asterix",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992-03"
+ },
+ {
+  "id": "master-of-darkness-master-system",
+  "title": "Master of Darkness",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1992"
+ },
+ {
+  "id": "ys-the-vanished-omens-master-system",
+  "title": "Ys: The Vanished Omens",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1989-03"
+ },
+ {
+  "id": "ys-the-vanished-omens-master-system",
+  "title": "Ys: The Vanished Omens",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1989"
+ },
+ {
+  "id": "double-dragon-master-system",
+  "title": "Double Dragon",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-11"
+ },
+ {
+  "id": "kenseiden-master-system",
+  "title": "Kenseiden",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-10"
+ },
+ {
+  "id": "black-belt-master-system",
+  "title": "Black Belt",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1986-11"
+ },
+ {
+  "id": "the-ninja-master-system",
+  "title": "The Ninja",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1986-12"
+ },
+ {
+  "id": "penguin-land-master-system",
+  "title": "Penguin Land",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1988-01"
+ },
+ {
+  "id": "cyborg-hunter-master-system",
+  "title": "Cyborg Hunter",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "US",
+  "currency": "USD",
+  "date": "1989-01"
+ },
+ {
+  "id": "mortal-kombat-master-system",
+  "title": "Mortal Kombat",
+  "platform": "sms",
+  "platformName": "Master System",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1993-09-13"
+ },
+ {
+  "id": "shining-force-ii-mega-drive",
+  "title": "Shining Force II",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1994-10"
+ },
+ {
+  "id": "the-lion-king-mega-drive",
+  "title": "The Lion King",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1994-11"
+ },
+ {
+  "id": "lightening-force-quest-for-the-darkstar-mega-drive",
+  "title": "Lightening Force: Quest for the Darkstar",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1992"
+ },
+ {
+  "id": "outrun-mega-drive",
+  "title": "OutRun",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "1991-12-12"
+ },
+ {
+  "id": "michael-jacksons-moonwalker-mega-drive",
+  "title": "Michael Jackson's Moonwalker",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1990-09"
+ },
+ {
+  "id": "out-of-this-world-mega-drive",
+  "title": "Out of This World",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1993-03"
+ },
+ {
+  "id": "zombies-ate-my-neighbors-mega-drive",
+  "title": "Zombies Ate My Neighbors",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1993-11"
+ },
+ {
+  "id": "super-street-fighter-ii-the-new-challengers-mega-drive",
+  "title": "Super Street Fighter II: The New Challengers",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1994-07"
+ },
+ {
+  "id": "light-crusader-mega-drive",
+  "title": "Light Crusader",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1995-10-25"
+ },
+ {
+  "id": "space-harrier-ii-mega-drive",
+  "title": "Space Harrier II",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1989-08-14"
+ },
+ {
+  "id": "super-hang-on-mega-drive",
+  "title": "Super Hang-On",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1989-11"
+ },
+ {
+  "id": "star-wars-republic-commando-xbox",
+  "title": "Star Wars: Republic Commando",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-03-01"
+ },
+ {
+  "id": "star-wars-republic-commando-xbox",
+  "title": "Star Wars: Republic Commando",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-03-04"
+ },
+ {
+  "id": "max-payne-2-the-fall-of-max-payne-xbox",
+  "title": "Max Payne 2: The Fall of Max Payne",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-25"
+ },
+ {
+  "id": "max-payne-2-the-fall-of-max-payne-xbox",
+  "title": "Max Payne 2: The Fall of Max Payne",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-12-05"
+ },
+ {
+  "id": "prince-of-persia-the-sands-of-time-xbox",
+  "title": "Prince of Persia: The Sands of Time",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-11"
+ },
+ {
+  "id": "prince-of-persia-the-sands-of-time-xbox",
+  "title": "Prince of Persia: The Sands of Time",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-02-20"
+ },
+ {
+  "id": "beyond-good-evil-xbox",
+  "title": "Beyond Good & Evil",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-12-02"
+ },
+ {
+  "id": "beyond-good-evil-xbox",
+  "title": "Beyond Good & Evil",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-02-27"
+ },
+ {
+  "id": "tony-hawks-underground-xbox",
+  "title": "Tony Hawk's Underground",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-27"
+ },
+ {
+  "id": "tony-hawks-underground-xbox",
+  "title": "Tony Hawk's Underground",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-21"
+ },
+ {
+  "id": "soulcalibur-ii-xbox",
+  "title": "Soulcalibur II",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-08-26"
+ },
+ {
+  "id": "soulcalibur-ii-xbox",
+  "title": "Soulcalibur II",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-09-26"
+ },
+ {
+  "id": "tom-clancys-splinter-cell-pandora-tomorrow-xbox",
+  "title": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-03-27"
+ },
+ {
+  "id": "tom-clancys-splinter-cell-pandora-tomorrow-xbox",
+  "title": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-03-26"
+ },
+ {
+  "id": "ssx-3-xbox",
+  "title": "SSX 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-21"
+ },
+ {
+  "id": "ssx-3-xbox",
+  "title": "SSX 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-31"
+ },
+ {
+  "id": "unreal-championship-xbox",
+  "title": "Unreal Championship",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-11-12"
+ },
+ {
+  "id": "unreal-championship-xbox",
+  "title": "Unreal Championship",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-11-29"
+ },
+ {
+  "id": "grabbed-by-the-ghoulies-xbox",
+  "title": "Grabbed by the Ghoulies",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-21"
+ },
+ {
+  "id": "grabbed-by-the-ghoulies-xbox",
+  "title": "Grabbed by the Ghoulies",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-21"
+ },
+ {
+  "id": "the-warriors-xbox",
+  "title": "The Warriors",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-10-17"
+ },
+ {
+  "id": "the-warriors-xbox",
+  "title": "The Warriors",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-10-21"
+ },
+ {
+  "id": "midtown-madness-3-xbox",
+  "title": "Midtown Madness 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-06-17"
+ },
+ {
+  "id": "midtown-madness-3-xbox",
+  "title": "Midtown Madness 3",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-06-27"
+ },
+ {
+  "id": "brute-force-xbox",
+  "title": "Brute Force",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-05-27"
+ },
+ {
+  "id": "brute-force-xbox",
+  "title": "Brute Force",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-06-20"
+ },
+ {
+  "id": "fuzion-frenzy-xbox",
+  "title": "Fuzion Frenzy",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-11-15"
+ },
+ {
+  "id": "fuzion-frenzy-xbox",
+  "title": "Fuzion Frenzy",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "voodoo-vince-xbox",
+  "title": "Voodoo Vince",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-09-23"
+ },
+ {
+  "id": "voodoo-vince-xbox",
+  "title": "Voodoo Vince",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-17"
+ },
+ {
+  "id": "sudeki-xbox",
+  "title": "Sudeki",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-07-20"
+ },
+ {
+  "id": "sudeki-xbox",
+  "title": "Sudeki",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-08-27"
+ },
+ {
+  "id": "top-spin-xbox",
+  "title": "Top Spin",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-28"
+ },
+ {
+  "id": "top-spin-xbox",
+  "title": "Top Spin",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-11-07"
+ },
+ {
+  "id": "deus-ex-invisible-war-xbox",
+  "title": "Deus Ex: Invisible War",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-12-02"
+ },
+ {
+  "id": "deus-ex-invisible-war-xbox",
+  "title": "Deus Ex: Invisible War",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-03-05"
+ },
+ {
+  "id": "the-house-of-the-dead-iii-xbox",
+  "title": "The House of the Dead III",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-14"
+ },
+ {
+  "id": "full-spectrum-warrior-xbox",
+  "title": "Full Spectrum Warrior",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-06-01"
+ },
+ {
+  "id": "full-spectrum-warrior-xbox",
+  "title": "Full Spectrum Warrior",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-06-25"
+ },
+ {
+  "id": "phantom-dust-xbox",
+  "title": "Phantom Dust",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-03-15"
+ },
+ {
+  "id": "destroy-all-humans-xbox",
+  "title": "Destroy All Humans!",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-06-21"
+ },
+ {
+  "id": "destroy-all-humans-xbox",
+  "title": "Destroy All Humans!",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-06-24"
+ },
+ {
+  "id": "gunvalkyrie-xbox",
+  "title": "Gunvalkyrie",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-05-17"
+ },
+ {
+  "id": "mechassault-2-lone-wolf-xbox",
+  "title": "MechAssault 2: Lone Wolf",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-12-28"
+ },
+ {
+  "id": "mechassault-2-lone-wolf-xbox",
+  "title": "MechAssault 2: Lone Wolf",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-04"
+ },
+ {
+  "id": "kingdom-under-fire-the-crusaders-xbox",
+  "title": "Kingdom Under Fire: The Crusaders",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-10-12"
+ },
+ {
+  "id": "kingdom-under-fire-the-crusaders-xbox",
+  "title": "Kingdom Under Fire: The Crusaders",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-10-29"
+ },
+ {
+  "id": "toejam-earl-iii-mission-to-earth-xbox",
+  "title": "ToeJam & Earl III: Mission to Earth",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-07"
+ },
+ {
+  "id": "the-simpsons-hit-run-xbox",
+  "title": "The Simpsons: Hit & Run",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-09-16"
+ },
+ {
+  "id": "the-simpsons-hit-run-xbox",
+  "title": "The Simpsons: Hit & Run",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-31"
+ },
+ {
+  "id": "dead-or-alive-xtreme-beach-volleyball-xbox",
+  "title": "Dead or Alive Xtreme Beach Volleyball",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-01-22"
+ },
+ {
+  "id": "dead-or-alive-xtreme-beach-volleyball-xbox",
+  "title": "Dead or Alive Xtreme Beach Volleyball",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-03-28"
+ },
+ {
+  "id": "lego-star-wars-the-video-game-xbox",
+  "title": "Lego Star Wars: The Video Game",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-04-05"
+ },
+ {
+  "id": "lego-star-wars-the-video-game-xbox",
+  "title": "Lego Star Wars: The Video Game",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-04-22"
+ },
+ {
+  "id": "otogi-2-immortal-warriors-xbox",
+  "title": "Otogi 2: Immortal Warriors",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-02-11"
+ },
+ {
+  "id": "rallisport-challenge-xbox",
+  "title": "RalliSport Challenge",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-03-07"
+ },
+ {
+  "id": "rallisport-challenge-xbox",
+  "title": "RalliSport Challenge",
+  "platform": "xbox",
+  "platformName": "Xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-03-14"
+ },
+ {
+  "id": "final-fantasy-iv-advance-gba",
+  "title": "Final Fantasy IV Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-12-12"
+ },
+ {
+  "id": "final-fantasy-iv-advance-gba",
+  "title": "Final Fantasy IV Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2006-06-02"
+ },
+ {
+  "id": "final-fantasy-v-advance-gba",
+  "title": "Final Fantasy V Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-11-06"
+ },
+ {
+  "id": "final-fantasy-v-advance-gba",
+  "title": "Final Fantasy V Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2007-04-20"
+ },
+ {
+  "id": "mega-man-zero-2-gba",
+  "title": "Mega Man Zero 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-10-14"
+ },
+ {
+  "id": "mega-man-zero-2-gba",
+  "title": "Mega Man Zero 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-10-31"
+ },
+ {
+  "id": "castlevania-harmony-of-dissonance-gba",
+  "title": "Castlevania: Harmony of Dissonance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-09-17"
+ },
+ {
+  "id": "castlevania-harmony-of-dissonance-gba",
+  "title": "Castlevania: Harmony of Dissonance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-10-11"
+ },
+ {
+  "id": "final-fantasy-i-ii-dawn-of-souls-gba",
+  "title": "Final Fantasy I & II: Dawn of Souls",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-11-29"
+ },
+ {
+  "id": "final-fantasy-i-ii-dawn-of-souls-gba",
+  "title": "Final Fantasy I & II: Dawn of Souls",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-12-10"
+ },
+ {
+  "id": "fire-emblem-the-sacred-stones-gba",
+  "title": "Fire Emblem: The Sacred Stones",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-05-23"
+ },
+ {
+  "id": "fire-emblem-the-sacred-stones-gba",
+  "title": "Fire Emblem: The Sacred Stones",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-04"
+ },
+ {
+  "id": "mega-man-battle-network-2-gba",
+  "title": "Mega Man Battle Network 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-06-11"
+ },
+ {
+  "id": "mega-man-battle-network-2-gba",
+  "title": "Mega Man Battle Network 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-10-18"
+ },
+ {
+  "id": "mega-man-battle-network-gba",
+  "title": "Mega Man Battle Network",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-10-31"
+ },
+ {
+  "id": "mega-man-battle-network-gba",
+  "title": "Mega Man Battle Network",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-11-30"
+ },
+ {
+  "id": "mega-man-zero-gba",
+  "title": "Mega Man Zero",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-09-10"
+ },
+ {
+  "id": "mega-man-zero-gba",
+  "title": "Mega Man Zero",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2002-10-31"
+ },
+ {
+  "id": "donkey-kong-country-2-gba",
+  "title": "Donkey Kong Country 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2004-11-15"
+ },
+ {
+  "id": "donkey-kong-country-2-gba",
+  "title": "Donkey Kong Country 2",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-06-25"
+ },
+ {
+  "id": "boktai-the-sun-is-in-your-hand-gba",
+  "title": "Boktai: The Sun Is in Your Hand",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-09-16"
+ },
+ {
+  "id": "boktai-the-sun-is-in-your-hand-gba",
+  "title": "Boktai: The Sun Is in Your Hand",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-05-14"
+ },
+ {
+  "id": "sword-of-mana-gba",
+  "title": "Sword of Mana",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-12-01"
+ },
+ {
+  "id": "sword-of-mana-gba",
+  "title": "Sword of Mana",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-03-18"
+ },
+ {
+  "id": "harvest-moon-friends-of-mineral-town-gba",
+  "title": "Harvest Moon: Friends of Mineral Town",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-11-17"
+ },
+ {
+  "id": "harvest-moon-friends-of-mineral-town-gba",
+  "title": "Harvest Moon: Friends of Mineral Town",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2004-03-26"
+ },
+ {
+  "id": "warioware-twisted-gba",
+  "title": "WarioWare: Twisted!",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-05-23"
+ },
+ {
+  "id": "tactics-ogre-the-knight-of-lodis-gba",
+  "title": "Tactics Ogre: The Knight of Lodis",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2002-05-07"
+ },
+ {
+  "id": "gunstar-super-heroes-gba",
+  "title": "Gunstar Super Heroes",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-10-25"
+ },
+ {
+  "id": "gunstar-super-heroes-gba",
+  "title": "Gunstar Super Heroes",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-04"
+ },
+ {
+  "id": "mario-tennis-power-tour-gba",
+  "title": "Mario Tennis: Power Tour",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-12-05"
+ },
+ {
+  "id": "mario-tennis-power-tour-gba",
+  "title": "Mario Tennis: Power Tour",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-11-18"
+ },
+ {
+  "id": "drill-dozer-gba",
+  "title": "Drill Dozer",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2006-02-06"
+ },
+ {
+  "id": "ninja-five-o-gba",
+  "title": "Ninja Five-O",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2003-04-17"
+ },
+ {
+  "id": "ninja-five-o-gba",
+  "title": "Ninja Five-O",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-04-11"
+ },
+ {
+  "id": "chuchu-rocket-gba",
+  "title": "ChuChu Rocket!",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-06-11"
+ },
+ {
+  "id": "chuchu-rocket-gba",
+  "title": "ChuChu Rocket!",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-12-07"
+ },
+ {
+  "id": "mario-party-advance-gba",
+  "title": "Mario Party Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-03-28"
+ },
+ {
+  "id": "mario-party-advance-gba",
+  "title": "Mario Party Advance",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2005-06-10"
+ },
+ {
+  "id": "super-monkey-ball-jr-gba",
+  "title": "Super Monkey Ball Jr.",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2003-04-04"
+ },
+ {
+  "id": "breath-of-fire-gba",
+  "title": "Breath of Fire",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2001-12-01"
+ },
+ {
+  "id": "breath-of-fire-gba",
+  "title": "Breath of Fire",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "UK",
+  "currency": "GBP",
+  "date": "2001-12-14"
+ },
+ {
+  "id": "riviera-the-promised-land-gba",
+  "title": "Riviera: The Promised Land",
+  "platform": "gba",
+  "platformName": "Game Boy Advance",
+  "region": "US",
+  "currency": "USD",
+  "date": "2005-06-28"
+ },
+ {
+  "id": "quackshot-starring-donald-duck-mega-drive",
+  "title": "QuackShot Starring Donald Duck",
+  "platform": "genesis",
+  "platformName": "Genesis / Mega Drive",
+  "region": "US",
+  "currency": "USD",
+  "date": "1991-12-19"
+ }
+]
