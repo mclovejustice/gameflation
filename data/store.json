@@ -17518,6 +17518,116 @@
    "age": [
     "adult"
    ]
+  },
+  {
+   "id": "neca-f13-game-savini-jason",
+   "name": "Friday the 13th: The Game Savini Jason figure",
+   "maker": "NECA",
+   "why": "The Tom Savini-designed Jason from Friday the 13th: The Game, as a 7-inch figure. Listed as a pre-order at NECA.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Friday the 13th: The Game Savini Jason figure",
+   "url": "https://store.necaonline.com/products/friday-the-13th-the-game-ultimate-savini-jason-7-inch-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/39704_UNP_2.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-dbd-huntress",
+   "name": "Dead by Daylight The Huntress figure",
+   "maker": "NECA",
+   "why": "The Huntress from Dead by Daylight as a 7-inch figure. Listed as a pre-order at NECA.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Dead by Daylight The Huntress figure",
+   "url": "https://store.necaonline.com/products/dead-by-daylight-the-huntress-7-inch-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/45152_UNP_4.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-dbd-trapper",
+   "name": "Dead by Daylight The Trapper figure",
+   "maker": "NECA",
+   "why": "The Trapper, the first killer most Dead by Daylight players meet, as a 7-inch figure. Listed as a pre-order at NECA.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Dead by Daylight The Trapper figure",
+   "url": "https://store.necaonline.com/products/dead-by-daylight-the-trapper-7-inch-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/45151_UNP_5.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-dbd-trapper-head-knocker",
+   "name": "Dead by Daylight Trapper Head Knocker",
+   "maker": "NECA",
+   "why": "A nodding-head Trapper from Dead by Daylight for the desk.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Dead by Daylight Trapper Head Knocker",
+   "url": "https://store.necaonline.com/products/dead-by-daylight-the-trapper-head-knocker",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/DBD_-_The_Trapper_Head_Knocker_Grid.png?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-gargoyles-goliath-video-game",
+   "name": "Gargoyles Goliath figure (classic video game look)",
+   "maker": "NECA",
+   "why": "Goliath painted in the colours of the 1995 Gargoyles game for the Sega Genesis.",
+   "band": "b",
+   "section": "figs",
+   "fan": "sega",
+   "glyph": "statue",
+   "search": "NECA Gargoyles Goliath figure (classic video game look)",
+   "url": "https://store.necaonline.com/products/gargoyles-ultimate-goliath-classic-video-game-appearance-7-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": "Genesis",
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/34521_UNP_4.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
   }
  ]
 }
