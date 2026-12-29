@@ -36,7 +36,7 @@ Brief: "Gameflation gamer gift store", 29 December 2026. Branch `store-upgrade`.
 - [ ] "funny / weird" searches return everything: needs a Weird & Wonderful tag on products.
 
 ## Decisions for Dan
-- Age guide is our own judgement, not the maker's rating. Mature-rated series and anything in the top budget band are Grown-ups only.
+- Age guide is our own judgement, not the maker's rating. Mature-rated series and anything in the top budget band are Grown-ups only. School and bedtime things (backpacks, lunch boxes, pencil cases, pyjamas, slippers, puppets) always count as kids' gifts, whatever the budget band.
 - Box art on the Wishlist cover and poster is the same publisher artwork already used on game pages.
 
 ## Next step

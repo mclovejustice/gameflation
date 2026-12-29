@@ -81,7 +81,8 @@ module.exports = function makeStore(ctx) {
     if (it.age) return list(it.age);
     const fr = list(it.franchise), t = it.type, cheap = it.band === 'a' || it.band === 'b', txt = it.name + ' ' + it.maker;
     if (fr.some((f) => MATURE.includes(f)) || it.band === 'd' || t === 'Replicas') return ['adult'];
-    const kid = it.shop !== 'etsy' && (t === 'Plush' || (['Toys and games', 'Lights', 'Ornaments'].includes(t) && it.band !== 'c')
+    const school = /backpack|rucksack|lunch|bento|pencil|school|water bottle|puppet|sticker|colou?ring|pyjama|pajama|slipper|headband|bedding/i.test(it.name + ' ' + (it.search || ''));
+    const kid = it.shop !== 'etsy' && (t === 'Plush' || school || (['Toys and games', 'Lights', 'Ornaments'].includes(t) && it.band !== 'c')
       || (t === 'LEGO' && fr.some((f) => ['Pokémon', 'Sonic', 'Super Mario'].includes(f)))
       || (t === 'Statues and figures' && cheap && /Funko|Jakks|amiibo|Jada|Nendoroid/i.test(txt) && fr.some((f) => KID_FR.includes(f)))
       || (['Handhelds', 'Mini consoles'].includes(t) && cheap && /My Arcade|Super Impulse|Tiny Arcade|Game & Watch/i.test(txt))
