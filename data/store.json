@@ -826,7 +826,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/18867086/r/il/c61b87/5071572751/il_1080xN.5071572751_79u2.jpg",
+   "imgSource": "www.etsy.com: Evolution of the Video Game Console Poster | History of Gaming Print ..."
   },
   {
    "id": "etsy-teardown-art",
@@ -842,7 +844,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://img-va.myshopline.com/image/store/2000342678/1637116565587/7Z_1512x.jpeg?w=1500&h=1500",
+   "imgSource": "gridstudio.cc: GRID® Game Boy-Grid Studio"
   },
   {
    "id": "etsy-led-sign",
@@ -858,7 +862,9 @@
    "type": "Lights",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/25558686/r/il/4fa271/7202328237/il_1080xN.7202328237_q6yi.jpg",
+   "imgSource": "www.etsy.com: Gamer Tag Neon Sign,gamer Tag Light Sign,gamer Tag Sign,game Room Sign ..."
   },
   {
    "id": "etsy-valet-tray",
@@ -890,7 +896,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/17801567/r/il/e0be5a/3419021094/il_1080xN.3419021094_eq1d.jpg",
+   "imgSource": "www.etsy.com: Video Game Console Patent Print: Sizes 5x7 to 24x36 Inch Prints and ..."
   },
   {
    "id": "etsy-cart-stand",
@@ -923,7 +931,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/39536493/r/il/e9960d/6678664784/il_fullxfull.6678664784_dsw4.jpg",
+   "imgSource": "www.etsy.com: Shadow the Hedgehog – Shadow Shoot Stage 1 Pixel Art Shadow Box ..."
   },
   {
    "id": "etsy-coasters",
@@ -940,7 +950,9 @@
    "franchise": null,
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.etsystatic.com/45862479/r/il/1f0633/7638520239/il_1080xN.7638520239_2oqm.jpg",
+   "imgSource": "www.etsy.com: Handcrafted Wooden Coasters - Set of 4 Laser-engraved - Gamer Tech ..."
   },
   {
    "id": "analogue-pocket",
@@ -3271,7 +3283,9 @@
    "type": "Lights",
    "franchise": null,
    "console": "Arcade",
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/11709139/r/il/6449a5/1849749993/il_1080xN.1849749993_gh57.jpg",
+   "imgSource": "www.etsy.com: Custom Arcade Marquee Light Box, Retro Video Game LED Sign, Gamer Room ..."
   },
   {
    "id": "etsy-crochet-kirby",
@@ -3288,7 +3302,9 @@
    "franchise": "Kirby",
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://static.platform.michaels.com/2c-prd/444885919375376.jpg",
+   "imgSource": "www.michaels.com: Kirby Crochet 7\" Plush Amigurumi | MakerPlace by Michaels"
   },
   {
    "id": "qa-elevator-action",
@@ -3410,7 +3426,9 @@
    "type": "Replicas",
    "franchise": "Zelda",
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/58014364/r/il/f8224a/6757592322/il_1080xN.6757592322_6klu.jpg",
+   "imgSource": "www.etsy.com: Hand-forged Zelda Master Sword Replica, Full Tang Cosplay Sword - Etsy"
   },
   {
    "id": "etsy-majoras-mask",
@@ -3445,7 +3463,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://img-va.myshopline.com/image/store/2000342678/1637116565587/7Z_1512x.jpeg?w=1500&h=1500",
+   "imgSource": "gridstudio.cc: GRID® Game Boy-Grid Studio"
   },
   {
    "id": "etsy-modded-gameboy",
@@ -3464,7 +3484,9 @@
     "Game Boy",
     "Game Boy Advance"
    ],
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://www.jawa.gg/images/production-listing-bc3b71385f3b3fde2f18e80385c3a58b/width=2048,quality=75,format=auto,height=2048,fit=crop",
+   "imgSource": "www.jawa.gg: Restored Game Boy Color GBC with New Backlit IPS LCD Screen | Jawa"
   },
   {
    "id": "etsy-pip-boy",
@@ -4709,7 +4731,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "etsy",
-   "source": null
+   "source": null,
+   "img": "https://i.etsystatic.com/65113367/r/il/3194ba/8144059980/il_fullxfull.8144059980_nxkk.jpg",
+   "imgSource": "www.etsy.com: Legend of Zelda Triforce Shelf – Handmade Pine Wood Gaming Decor - Etsy"
   },
   {
    "id": "geeki-tikis-sonic",
