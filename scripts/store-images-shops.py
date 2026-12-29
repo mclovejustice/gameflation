@@ -19,7 +19,7 @@ for f in sys.argv[1:]:
                 if im: prods.append({'title': re.sub(r'\\(.)', r'\1', m.group(1)).replace('u2122', '').replace('u00ae', ''), 'images': [{'src': im.group(1).replace('\\', '')}]})
         for p in prods:
             im = (p.get('images') or [{}])[0].get('src')
-            if im: cat.append((p['title'], im.split('?')[0].replace('/_', '_'), host))  # the connector escapes underscores
+            if im: cat.append((p['title'], im.split('?')[0].replace('\\', ''), host))  # the connector escapes underscores
         print(host, len(prods), file=sys.stderr)
 d = json.load(open('data/store.json')); n = 0
 for it in d['items']:
