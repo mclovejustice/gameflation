@@ -2308,7 +2308,9 @@
     "street-fighter-ii-turbo-snes",
     "street-fighter-ii-special-champion-edition-mega-drive",
     "street-fighter-ii-game-boy"
-   ]
+   ],
+   "img": "https://myarcade.com/cdn/shop/files/SSFII-Champion-Micro-Player-PDP-04.png?v=1785350249&width=1080",
+   "imgSource": "www.myarcadegaming.com: Street Fighter II Champion Edition Micro Player, alternate view"
   },
   {
    "id": "ssf2-pocket-player",
@@ -2933,7 +2935,9 @@
    "type": "Music",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.iam8bit.com/cdn/shop/files/JoystickJazzVol3_Vinyl_Lifestyle_0006.jpg?v=1730827555&width=700",
+   "imgSource": "www.iam8bit.com: Joystick Jazz: The Blueshift Big Band Plays Classic Mario Tunes (Vol. 3) Vinyl S"
   },
   {
    "id": "8bitdo-sn30-pro-24g",
@@ -3003,7 +3007,9 @@
    "type": "Ornaments",
    "franchise": null,
    "console": "Xbox",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.hallmark.com/dw/image/v2/AALB_PRD/on/demandware.static/-/Sites-hallmark-master/default/dw37f47ca7/images/finished-goods/products/5QXI8292/Xbox-360-Console-Keepsake-Ornament_5QXI8292_02.jpg?q=80",
+   "imgSource": "www.hallmark.com: Xbox 360 Console Ornament With Light and Sound - Keepsake Ornaments ..."
   },
   {
    "id": "metroid-prime-retrospective",
@@ -3019,7 +3025,9 @@
    "type": "Books",
    "franchise": "Metroid",
    "console": "GameCube",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://nintendoeverything.com/wp-content/uploads/Metroid-Prime-1-3-A-Visual-Retrospective.jpg",
+   "imgSource": "nintendoeverything.com: Metroid Prime 1-3: A Visual Retrospective art book revealed"
   },
   {
    "id": "wipeout-futurism",
@@ -3035,7 +3043,9 @@
    "type": "Books",
    "franchise": null,
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://draw-down.com/cdn/shop/files/WipEoutFuturismTheGraphicArchives.jpg?v=1745192438",
+   "imgSource": "draw-down.com: WipEout Futurism: The Graphic Archives – Draw Down"
   },
   {
    "id": "kirby-warp-star-amiibo",
@@ -3069,7 +3079,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://muckypaws.com/wp-content/uploads/2022/03/gboperator0-1.jpeg",
+   "imgSource": "muckypaws.com: GB Operator – Preserve Your GameBoy Cartridges – www.muckypaws.com"
   },
   {
    "id": "hyperkin-duke",
@@ -3119,7 +3131,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.3dnews.ru/assets/external/illustrations/2025/01/27/1117336/super-station-one-1.jpg",
+   "imgSource": "3dnews.ru: Представлена игровая консоль SuperStation One, которая без эмуляции ..."
   },
   {
    "id": "ayn-thor",
@@ -3567,7 +3581,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/909996/the-legend-of-zelda-breath-of-the-wild-hylian-shield_the-legend-of-zelda_gallery_61ba55aec4f89.jpg",
+   "imgSource": "www.sideshow.com: The Legend of Zelda: Breath of the Wild Hylian Shield Statue by First 4 ..."
   },
   {
    "id": "f4f-totk-link",
@@ -3855,7 +3871,9 @@
    "franchise": "Super Mario",
    "console": "Super Nintendo",
    "shop": "amazon",
-   "source": "https://www.bestbuy.com/site/shop/video-game-character-figures"
+   "source": "https://www.bestbuy.com/site/shop/video-game-character-figures",
+   "img": "https://cdn.store-assets.com/s/1356744/i/102582382.jpeg?width=1024",
+   "imgSource": "toysplayer.easy.co: BANDAI Tamashii Super Mario S.H.Figuarts Yoshi Action Figure – Toys ..."
   },
   {
    "id": "jakks-mega-man-8bit",
@@ -3873,7 +3891,9 @@
    "console": "NES",
    "shop": "amazon",
    "source": "https://www.bestbuy.com/site/shop/video-game-character-figures",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.instacart.com/image-server/1200x1200/www.instacart.com/assets/domains/product-image/file/large_96780e3e-6306-4990-9721-42228fdbfe40.jpeg",
+   "imgSource": "www.instacart.com: JAKKS Pacific 8 Bit Figure Mega Man With Ice Slasher (1 each) Delivery ..."
   },
   {
    "id": "figgyz-solid-snake",
@@ -3952,7 +3972,9 @@
    "franchise": "Metroid",
    "console": null,
    "shop": "amazon",
-   "source": "https://nintendowire.com/news/2025/11/08/2025-2026-amiibo-lineup-and-pre-orders-mario-galaxy-kirby-air-riders-resident-evil-and-more/"
+   "source": "https://nintendowire.com/news/2025/11/08/2025-2026-amiibo-lineup-and-pre-orders-mario-galaxy-kirby-air-riders-resident-evil-and-more/",
+   "img": "https://cdn.smiibo.com/boxart/metroid/samus-metroid-prime-4.png",
+   "imgSource": "www.smiibo.com: Samus (Metroid Prime 4) (Metroid) amiibo figure | Game Compatibility ..."
   },
   {
    "id": "amiibo-mario-galaxy",
@@ -3969,7 +3991,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://nintendowire.com/news/2025/11/08/2025-2026-amiibo-lineup-and-pre-orders-mario-galaxy-kirby-air-riders-resident-evil-and-more/"
+   "source": "https://nintendowire.com/news/2025/11/08/2025-2026-amiibo-lineup-and-pre-orders-mario-galaxy-kirby-air-riders-resident-evil-and-more/",
+   "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_1920,q_auto:low/vljc7f0ekp2pgnkcobvw",
+   "imgSource": "store.nintendo.com: Mario & Luma amiibo (Super Mario Galaxy + Super Mario Galaxy 2 ..."
   },
   {
    "id": "casio-f91-pac-man",
@@ -4236,7 +4260,9 @@
    "franchise": null,
    "console": "Nintendo 64",
    "shop": "amazon",
-   "source": "https://wholesale.hyperkin.com/collections/all"
+   "source": "https://wholesale.hyperkin.com/collections/all",
+   "img": "https://www.hyperkinstore.com/cdn/shop/files/M07260-MRFR_-_Captain_Wired_Controller_for_N64_-_Mod_Retro_Frost_-_Hyperkin_Front.png?v=1783964381&width=2560",
+   "imgSource": "www.hyperkinstore.com: Hyperkin/ModRetro Captain+ Wired Controller for N64 with Hall Effect ..."
   },
   {
    "id": "hyperkin-gn6",
@@ -4330,7 +4356,9 @@
    "franchise": null,
    "console": "Dreamcast",
    "shop": "amazon",
-   "source": "https://castlemaniagames.com/collections/retro-fighters"
+   "source": "https://castlemaniagames.com/collections/retro-fighters",
+   "img": "https://gamesconnection.co.uk/cdn/shop/files/D6-back-white-700x700-1.webp?height=533&v=1734560851",
+   "imgSource": "gamesconnection.co.uk: D6 Dreamcast Wireless 6-Button Controller"
   },
   {
    "id": "gb-heat-mug",
@@ -4368,7 +4396,9 @@
    "console": "PlayStation",
    "shop": "amazon",
    "source": "https://www.target.com/p/-/A-83694430",
-   "stocking": true
+   "stocking": true,
+   "img": "https://image.corptrauma.com/az/8/816fVBnVjeL._SL1500_.jpg",
+   "imgSource": "corptrauma.com: Paladone Playstation 5 Heat Change Mug -Officially Licensed Merchandise ..."
   },
   {
    "id": "pac-man-heat-mug",
@@ -4404,7 +4434,9 @@
    "console": "Xbox",
    "shop": "amazon",
    "source": "https://www.target.com/p/-/A-83694430",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.majorskateboard.com/wp-content/uploads/2024/08/PAL_1122_XBO_LHC_MUG_0_5682.jpg",
+   "imgSource": "www.majorskateboard.com: Paladone Xbox Logo Heat Change Mug - www.majorskateboard.com"
   },
   {
    "id": "huzzle-triforce",
@@ -4479,7 +4511,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic"
+   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic",
+   "img": "https://ichiba-japan.com/cdn/shop/files/hylian-shield-huzzle-puzzle-the-legend-of-zelda-small-toy-hanayama-498886_1024x1024.jpg?v=1779340627",
+   "imgSource": "ichiba-japan.com: Hylian Shield Huzzle Puzzle - The Legend of Zelda | Authentic Japanese The Legen"
   },
   {
    "id": "zelda-heart-light",
@@ -4496,7 +4530,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic"
+   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic",
+   "img": "https://www.toys-shop.gr/354144-thickbox_default/the-legend-of-zelda-heart-container-light-officially-licensed-nintendo-la.jpg",
+   "imgSource": "www.toys-shop.gr: Paladone the legend of zelda heart container light - officially ..."
   },
   {
    "id": "zelda-chess",
@@ -5057,7 +5093,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://www.worldwideshoppingmall.com/images/shop/more/1000x1000_33300_229a5ff249d59c3c8f7fa412a13e5100_ravensburgerpokemonlabyrinthgam.jpeg",
+   "imgSource": "www.worldwideshoppingmall.com: Ravensburger Pokemon Labyrinth? Game Smart Choice | World Wide Shopping ..."
   },
   {
    "id": "pokemon-monopoly",
@@ -5074,7 +5112,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://assets.superwarehouse.com/image/cache/data/product_alt/15163858-850x850-0.JPG",
+   "imgSource": "www.superwarehouse.com: Hasbro Monopoly Pokemon Edition Board Game, Ages 8 and Up (G0716)"
   },
   {
    "id": "razer-gengar-headset",
@@ -5149,7 +5189,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.media.amplience.net/s/hottopic/31708436_hi?$productMainDesktop$&fmt=auto",
+   "imgSource": "www.hottopic.com: PopSockets Pokemon Gengar Phone Grip & Stand | Hot Topic"
   },
   {
    "id": "etsy-wooden-pokemon-cart",
@@ -6308,7 +6350,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://www.gonewmeta.com/cdn/shop/files/Ryu2.webp?v=1743513766",
+   "imgSource": "www.gonewmeta.com: Ultra Street Fighter II Ryu 6-inch action figure by Jada Toys, standing pose wit"
   },
   {
    "id": "jada-sf-ken",
@@ -6325,7 +6369,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://www.uncannycollectibles.com/cdn/shop/files/jada-ultra-street-fighter-ii-the-final-challengers-ken-action-figure-CANDID-PS_2.jpg?v=1788642741&width=3840",
+   "imgSource": "www.uncannycollectibles.com: Ultra Street Fighter II Ken Jada Toys Action Figure"
   },
   {
    "id": "jada-sf-chun-li",
@@ -6395,7 +6441,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://www.uncannycollectibles.com/cdn/shop/files/ultra-street-fighter-ii-blanka-green-jada-toys-action-figure_2.jpg?v=1788637338&width=3840",
+   "imgSource": "www.uncannycollectibles.com: Ultra Street Fighter II Blanka Green Jada Toys Action Figure - figure with head "
   },
   {
    "id": "jada-sf-zangief",
@@ -6429,7 +6477,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://assets.bigcartel.com/product_images/419940921/IMG_5573.JPG?auto=format&fit=max&w=2000",
+   "imgSource": "figurecollections.bigcartel.com: Ultra Street Fighter II Vega 6-Inch Action Figure by Jada Toys | Figure ..."
   },
   {
    "id": "neca-tmnt-arcade-turtles",
@@ -6480,7 +6530,9 @@
    "franchise": "Teenage Mutant Ninja Turtles",
    "console": "Super Nintendo",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://www.kapowtoys.co.uk/uploads/2020/04/s-l1600_87__1.jpg",
+   "imgSource": "www.kapowtoys.co.uk: NECA Teenage Mutant Ninja Turtles In Time Slash Action Figure – Kapow Toys"
   },
   {
    "id": "bring-arts-cloud",
