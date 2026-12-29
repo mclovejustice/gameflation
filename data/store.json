@@ -229,7 +229,9 @@
    "type": "Clocks and watches",
    "franchise": "Super Mario",
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://play-e.com/cdn/shop/products/5055964712877.jpg?v=1709539498",
+   "imgSource": "play-e.com: Paladone Gameboy Alarm Clock | PLAYe"
   },
   {
    "id": "question-lamp",
@@ -334,7 +336,9 @@
    "type": "Clocks and watches",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://down-ph.img.susercontent.com/file/ph-11134207-7r990-lpc6gajbk2fj04",
+   "imgSource": "shopee.ph: Paladone Nintendo Gameboy™ Digital Watch - Official Super Mario Land ..."
   },
   {
    "id": "sn30",
@@ -474,7 +478,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Atari",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://toyterrax.com/cdn/shop/files/super-impulse-tiny-arcade-atar-2600-screen.jpg?v=1778409536&width=1200",
+   "imgSource": "toyterrax.com: Tiny Arcade Atari 2600 Mini Console – 10 Classic Games | Super Impulse ..."
   },
   {
    "id": "game-console-book",
@@ -618,7 +624,9 @@
    "type": "Replicas",
    "franchise": "Zelda",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://triforcecutlery.com/cdn/shop/files/thumbnail_PhotoRoom_012_20231008_163655.jpg?v=1696978047&width=1445",
+   "imgSource": "triforcecutlery.com: Master Sword Replica With Plaque – triforce-cosplay-&-accessories"
   },
   {
    "id": "zelda-monopoly",
@@ -1002,7 +1010,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": "Game Boy Advance",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://anbernic.com/cdn/shop/files/RG35XXSP_be9810bc-87e5-4123-9f2c-f4796382512f.jpg?v=1773382548&width=800",
+   "imgSource": "anbernic.com: ANBERNIC RG35XXSP (ANBERNIC RG35XXSP)"
   },
   {
    "id": "anbernic-rg28xx",
@@ -1090,7 +1100,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://mensgear.net/wp-content/uploads/2019/05/Panic-Playdate-980x657.png",
+   "imgSource": "mensgear.net: Panic Playdate Handheld Game System"
   },
   {
    "id": "pocket-taco",
@@ -1268,7 +1280,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.tomshw.it/storage/media/2024/12/43247/The-Spectrum-(1).jpg",
+   "imgSource": "www.tomshw.it: The Spectrum | Recensione - Una delle migliori \"console\" di Retro Games ..."
   },
   {
    "id": "8bitdo-flippad",
@@ -1302,7 +1316,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "Xbox",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://retromtl.com/cdn/shop/files/360-WhiteHunter360RetroFightersWirelessControllerNew.jpg?v=1776438708&width=1500",
+   "imgSource": "retromtl.com: Xbox 360 Hunter 360 Wireless Controller [Retro Fighter] – Retro MTL"
   },
   {
    "id": "gulikit-elves-2-pro",
@@ -1853,7 +1869,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://down-ph.img.susercontent.com/file/sg-11134201-7rdvt-mbyjqgq9wkh33a",
+   "imgSource": "shopee.ph: Disrupting the Game: From the Bronx to the Top of Nintendo (Paperback) by Reggie"
   },
   {
    "id": "press-reset",
@@ -2089,7 +2107,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://img-va.myshopline.com/image/store/2000342678/1637116565587/7Z_1512x.jpeg?w=1500&h=1500",
+   "imgSource": "gridstudio.cc: GRID® Game Boy-Grid Studio"
   },
   {
    "id": "mega-man-micro-player",
@@ -3696,7 +3716,9 @@
    "franchise": null,
    "console": "PlayStation",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://www.toyark.com/wp-content/uploads/2021/07/F4F-Spyro-2-Exclusive-Edition-008.jpg",
+   "imgSource": "www.toyark.com: Spyro 2: Ripto's Rage Statues by First 4 Figures - The Toyark - News"
   },
   {
    "id": "f4f-pac-man",
@@ -4010,7 +4032,9 @@
    "franchise": "Pac-Man",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html"
+   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html",
+   "img": "https://www.watchdepot.com.au/cdn/shop/files/30271330-f.jpg?v=1739873810",
+   "imgSource": "www.watchdepot.com.au: Casio F91WPC-1A Pac-Man Collaboration– Watch Depot"
   },
   {
    "id": "casio-a168-pac-man",
@@ -4027,7 +4051,9 @@
    "franchise": "Pac-Man",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html"
+   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html",
+   "img": "https://www.casio.com/content/experience-fragments/casio/en/feature/timepiece/watch/casio-vintage/a168wepc/features/master/_jcr_content/root/container_1385902314/container/container_565472278/container_484046462_/carousel_copy/item_1707299352338.casiocoreimg.jpeg/1724843415740/feature-01-02.jpeg",
+   "imgSource": "www.casio.com: A168WEPC-7A | CASIO"
   },
   {
    "id": "casio-calculator-pac-man",
@@ -4044,7 +4070,9 @@
    "franchise": "Pac-Man",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html"
+   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html",
+   "img": "https://www.casio.com/content/dam/casio/product-info/locales/mx/es-ar/timepiece/product/watch/C/CA/CA5/ca-53wpc-1b/assets/CA-53WPC-1B_04.jpg.transform/main-visual-sp/image.jpg",
+   "imgSource": "www.casio.com: CA-53WPC-1B | DIGITAL Naranja | CASIO"
   },
   {
    "id": "casio-abl100-pac-man",
@@ -4061,7 +4089,9 @@
    "franchise": "Pac-Man",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html"
+   "source": "https://www.notebookcheck.net/Casio-Pac-Man-Collaboration-Vintage-Standard-and-Calculator-watches-now-available.947606.0.html",
+   "img": "https://misekionline.com/cdn/shop/files/CASIO_PACMAN_ABL100WEPC-1B_05.png?v=1741149477&width=1946",
+   "imgSource": "misekionline.com: Casio Vintage PAC-MAN Collaboration ABL100WEPC-1B - 41.6mm Black Ion-Plated Stai"
   },
   {
    "id": "collector-craft-gb-tray",
@@ -4568,7 +4598,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic"
+   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic",
+   "img": "https://cdn.shopify.com/s/files/1/0499/4115/1908/files/PZ005-690-2.jpg",
+   "imgSource": "heraldnewstv.com: USAOPOLY The Legend of Zelda “Hyrule Map” Jigsaw Puzzle, 1000-Pieces"
   },
   {
    "id": "zelda-uno",
@@ -4772,7 +4804,9 @@
    "franchise": "Sonic",
    "console": null,
    "shop": "amazon",
-   "source": "https://shop.sega.com/collections/home-office"
+   "source": "https://shop.sega.com/collections/home-office",
+   "img": "https://fanattiktrade.com/cdn/shop/files/SEG-SON08-Lifestyle.jpg?v=1773146937&width=1445",
+   "imgSource": "fanattiktrade.com: Sonic The Hedgehog – Dr. Eggman Deskpad & Coaster Set – Fanattik Trade"
   },
   {
    "id": "sonic-tiny-book",
@@ -4888,7 +4922,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://www.techradar.com/gaming/gaming-accessories/12-pokemon-gift-ideas-that-make-up-for-the-lack-of-tcg-stock-trust-me-i-have-a-pikachu-tattoo"
+   "source": "https://www.techradar.com/gaming/gaming-accessories/12-pokemon-gift-ideas-that-make-up-for-the-lack-of-tcg-stock-trust-me-i-have-a-pikachu-tattoo",
+   "img": "https://cdn.awsli.com.br/2500x2500/1946/1946743/produto/309624841/20-lihnqt5lac.png",
+   "imgSource": "www.ichibanactionfigures.com.br: FUNKO POP DELUXE MOMENT POKÉMON - BULBASAUR - CHARMANDER - SQUIRTLE 100 ..."
   },
   {
    "id": "funko-mew",
@@ -5000,7 +5036,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://cdn.silverbuffaloceramicmugs.com/cdn/2382/2025/09/26/Silver-Buffalo-Pokemon-Snorlax-But-First-Coffee-Ceramic-Mug-20-Ounces20oz-Pokemon-Snorlax-Face-9344317-1044.jpg",
+   "imgSource": "www.silverbuffaloceramicmugs.com: Silver Buffalo Pokemon Snorlax But First Coffee Ceramic Mug, 20 Ounces ..."
   },
   {
    "id": "hallmark-gengar-ornament",
@@ -6496,7 +6534,9 @@
    "franchise": "Teenage Mutant Ninja Turtles",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://www.actionfigure411.com/teenage-mutant-ninja-turtles/images/arcade-box-set-turtles-2824.jpg",
+   "imgSource": "www.actionfigure411.com: Teenage Mutant Ninja Turtles NECA Arcade Box Set - Turtles"
   },
   {
    "id": "neca-tmnt-arcade-foot",
