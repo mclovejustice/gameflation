@@ -18,6 +18,28 @@ Branch `store-expansion` (from main). Not merged, not deployed. Brief received 2
 - Stopped at 188 rather than 200: the remaining priced candidates were near-duplicates of machines already listed.
 - Amazon itself cannot be read from here, so nothing has been checked against Amazon stock, reviews or sales rank.
 
+## Phase 2 (29 Dec, branch store-phase-2)
+- [x] 198 gifts: 53 original kept (tests/run.js checks every original id), 145 added. Amazon 174, Etsy 24.
+- [x] Ten more Etsy handmade categories (Hylian Shield, forged Master Sword, Majora's Mask, Game Boy teardown frames, restored Game Boys, Pip-Boys, shadow boxes, ornaments, bead keychains, Zelda leather). Bands from the Etsy market pages read 29 Dec.
+- [x] Occasion filter: Stocking fillers (32 gifts). Shareable as /retro-store/?for=stocking.
+- [x] Homepage links to the store: top menu, phone menu, quick links.
+- [x] Gift picks under game, console and franchise pages (scripts/store-page.js `recs`): exact game, then franchise, then console, then maker as a top-up. Two or three gifts or nothing. Year pages have none: no gift is tagged to a year.
+- [x] data/affiliate.json: one place for the Amazon tracking ID and the Etsy deep-link pattern. Both null. `asin` on an item gives a direct product link; `url` always wins.
+- [x] Links are marked sponsored, and the commission and Associates lines appear, only once an ID or affiliate url exists.
+- [x] Outbound click event `store_click` to the existing Google Analytics tag: product id, shop, type, franchise, console, band, placement, position, page path.
+- [x] Items can carry several franchises or consoles (arrays) and a `games` list.
+- [x] docs/store-inventory.csv.
+- [ ] Verified ASINs: none. Amazon cannot be opened from the build environment.
+- [ ] Real product photos (brief phase 7): none. Needs Amazon's Product Advertising API or its replacement once the Associates account qualifies, or written permission from makers.
+- [ ] Copy pass in the cheekier voice (phase 11) for all 198.
+- [ ] Statues and figures (First 4 Figures, Nendoroid, NECA), collector accessories, watches: not researched yet.
+- [ ] Per-item scoring sheet (phase 5): not written down.
+
+Counts by type: {'Books': 41, 'Mini consoles': 26, 'Handhelds': 21, 'Arcade cabinets': 21, 'Toys and games': 17, 'Controllers and add-ons': 15, 'LEGO': 13, 'Lights': 10, 'Wall art': 10, 'Replicas': 7, 'Desk and storage': 7, 'Drinkware': 4, 'Ornaments': 3, 'Clocks and watches': 2, 'Music': 1}
+By franchise: {'Super Mario': 12, 'Zelda': 12, 'Pac-Man': 10, 'Sonic': 6, 'Pokémon': 6, 'Tetris': 4, 'Doom': 4, 'Space Invaders': 3, 'Street Fighter': 3, 'Galaga': 2, 'Bubble Bobble': 2, 'Final Fantasy': 2, 'Resident Evil': 2, 'Mega Man': 2, 'Mortal Kombat': 2, 'Teenage Mutant Ninja Turtles': 2, 'Kirby': 2, 'Halo': 2, 'Donkey Kong': 1, 'Streets of Rage': 1, 'Contra': 1, 'Metroid': 1, 'Fallout': 1}
+By console: {'Arcade': 45, 'Game Boy': 13, 'PlayStation': 7, 'Nintendo 64': 6, 'Genesis': 6, 'Atari': 6, 'Super Nintendo': 5, 'NES': 4, 'Game Boy Advance': 4, 'Xbox': 4, 'Neo Geo': 3, 'Game & Watch': 1, 'Commodore 64': 1, 'Saturn': 1, 'GameCube': 1}
+By band: {'b': 90, 'd': 42, 'a': 35, 'c': 31}
+
 ## Still to do
 - Franchises with nothing yet: Metal Gear Solid, Crash Bandicoot, Tomb Raider, Castlevania, Final Fantasy collectibles. Figures and statues need a source that shows prices.
 - Re-tag the original 53 where a franchise or console is missing.

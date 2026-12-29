@@ -301,3 +301,10 @@
 @media(max-width:600px){.rs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.rs-c a{border-width:2px;box-shadow:4px 4px 0 #000}.rs-v{height:118px}.rs-v svg{height:72px}.rs-band{font-size:13px;top:8px}.rs-t{padding:10px 10px 12px}.rs-t small{font-size:9.5px;letter-spacing:1px}.rs-t b{font-size:17px}.rs-w{font-size:12.5px}.rs-btn{font-size:12px;padding:9px 10px}}
 .rs-bar{margin:6px 0 4px}
 .rs-bar{position:static}
+
+/* Gift picks under game, console and franchise pages */
+.rs-rec{margin:44px 0 8px;padding-top:22px;border-top:3px solid var(--border)}
+.gf-page .rs-rec h2,.rs-rec h2{margin:0 0 16px;font:400 clamp(22px,4.4vw,32px)/1.05 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.3px}
+.rs-rec .rs-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rs-more{margin:16px 0 0;font-weight:700}
+@media(max-width:700px){.rs-rec .rs-grid{grid-template-columns:1fr;gap:12px}.rs-rec .rs-c a{flex-direction:row}.rs-rec .rs-v{flex:0 0 104px;height:auto;min-height:118px;border-bottom:0;border-right:3px solid var(--a)}.rs-rec .rs-v svg{height:58px;max-width:64%}.rs-rec .rs-band{right:auto;left:-5px;top:8px;font-size:12px;padding:3px 6px 2px}.rs-rec .rs-t{padding:10px 12px 12px;gap:4px}.rs-rec .rs-t b{font-size:18px}.rs-rec .rs-w{font-size:13px;line-height:1.4}.rs-rec .rs-btn{font-size:12.5px;padding:7px 10px}}

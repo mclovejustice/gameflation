@@ -81,11 +81,38 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('retro store: every gift has a card, a sponsored link and no price figure', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), h = fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8');
     assert.strictEqual((h.match(/<li class="rs-c"/g) || []).length, st.items.length);
-    assert.strictEqual((h.match(/rel="sponsored nofollow noopener"/g) || []).length, st.items.length);
+    const aff = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/affiliate.json'), 'utf8'));
+    assert.strictEqual((h.match(/rel="(sponsored )?nofollow noopener"/g) || []).length, st.items.length);
+    // no tracking ID is configured until the owner supplies one, and then no link may carry any other
+    const tags = [...h.matchAll(/[?&]tag=([^"&]+)/g)].map((m) => m[1]);
+    if (!aff.amazonTag) { assert.strictEqual(tags.length, 0, 'a tracking ID appears with none configured'); assert(!/Amazon Associate/.test(h), 'claims Associates membership with no tracking ID'); }
+    else assert(tags.every((x) => x === encodeURIComponent(aff.amazonTag)));
+    const orig = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store-original-ids.json'), 'utf8')), ids = new Set(st.items.map((i) => i.id));
+    assert.strictEqual(orig.length, 53); orig.forEach((id) => assert(ids.has(id), 'original gift removed: ' + id));
+    const asins = st.items.map((i) => i.asin).filter(Boolean), urls = st.items.map((i) => i.url).filter(Boolean), names = st.items.map((i) => i.name.toLowerCase());
+    assert.strictEqual(new Set(asins).size, asins.length, 'duplicate ASIN'); assert.strictEqual(new Set(urls).size, urls.length, 'duplicate url'); assert.strictEqual(new Set(names).size, names.length, 'duplicate gift name');
+    const links = [...h.matchAll(/<li class="rs-c"[^>]*><a href="([^"]+)"/g)].map((m) => m[1]);
+    links.forEach((u) => assert(/^https:\/\/(www\.amazon\.com|www\.etsy\.com)\//.test(u.replace(/&amp;/g, '&')) || st.items.some((i) => i.url === u), 'unexpected shop link ' + u));
+    const games = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/catalogue.json'), 'utf8')).games.map((g) => g.id));
+    st.items.forEach((i) => (i.games || []).forEach((g) => assert(games.has(g), i.id + ' points at a game that is not in the catalogue: ' + g)));
     assert.strictEqual(new Set(st.items.map((i) => i.id)).size, st.items.length);
     const cards = h.split('<ul class="rs-grid">').slice(1).map((x) => x.split('</ul>')[0]).join('').replace(/<span class="rs-band">[^<]*<\/span>/g, '');
     assert(!/[$£]\d/.test(cards.replace(/<[^>]+>/g, ' ')), 'a price figure appears on a card');
     assert((h.match(/<h1[ >]/g) || []).length === 1 && /FAQPage/.test(h));
+  });
+  t('gift picks: two or three relevant gifts, never an empty section, and the homepage links to the store', () => {
+    const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), by = Object.fromEntries(st.items.map((i) => [i.id, i]));
+    const read = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
+    const picks = (h) => { const m = h.match(/<section class="rs-rec"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)" data-w="rec"/g)].map((x) => by[x[1]]) : null; };
+    let withPicks = 0;
+    for (const g of games) { const h = read('games/' + g.id), p = picks(h); assert.strictEqual((h.match(/class="rs-rec"/g) || []).length, p ? 1 : 0); if (!p) continue; withPicks++; assert(p.length >= 2 && p.length <= 3 && p.every(Boolean) && new Set(p).size === p.length, g.id); assert(h.indexOf('class="rs-rec"') > h.indexOf('class="gf-answer"'), g.id + ': gifts sit above the price answer'); }
+    assert(withPicks > 300, 'only ' + withPicks + ' game pages carry gift picks');
+    const fr = (u) => picks(read(u)).map((i) => [].concat(i.franchise || []));
+    assert(fr('games/the-legend-of-zelda-ocarina-of-time-n64').every((f) => f.includes('Zelda')));
+    assert(fr('games/tetris-game-boy').every((f) => f.includes('Tetris')));
+    assert(fr('franchises/sonic-the-hedgehog').every((f) => f.includes('Sonic')));
+    const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+    assert((home.match(/href="\/retro-store\/"/g) || []).length >= 2, 'homepage does not link to the store from the menu and the phone menu');
   });
   t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));

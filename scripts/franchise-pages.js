@@ -3,7 +3,7 @@
 // Nothing is invented here and no placeholder text is ever written: a block with no data is left out.
 module.exports = function makeFranchisePages(ctx) {
   const fs = require('fs'), path = require('path');
-  const { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT } = ctx;
+  const { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT, recs } = ctx;
   // crumbs, crumbsLd and shell are read from ctx when a page is built (they are defined later in build.js)
   const crumbs = (...a) => ctx.crumbs(...a), crumbsLd = (...a) => ctx.crumbsLd(...a), shell = (...a) => ctx.shell(...a);
   const seenArt = {};
@@ -70,7 +70,7 @@ module.exports = function makeFranchisePages(ctx) {
     if (rows.length < 2) return '';
     const top = Math.max(...rows.map((e) => e.adj || e.usd)) * 1.04;
     return `<section class="fx-panel fx-chartbox"><h2>What each one really cost</h2><p class="fx-small">US launch price, and the same money in ${esc(target)} terms.</p>
-<ol class="fx-chart${rows.length > 9 ? ' fx-chart-many' : ''}">${rows.map((e) => `<li style="--now:${((e.adj || e.usd) / top).toFixed(3)};--then:${(e.usd / (e.adj || e.usd)).toFixed(3)}"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-bar"><i></i></span><span class="fx-c-val">${e.adj ? round(e.adj) : money(e.usd)}</span></li>`).join('')}</ol>
+<ol class="fx-chart${rows.length > 9 ? ' fx-chart-many' : ''}">${rows.map((e) => `<li style="--now:${((e.adj || e.usd) / top).toFixed(3)};--then:${(e.usd / (e.adj || e.usd)).toFixed(3)}"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-bar"><i></i></span><span class="fx-c-val">${e.adj ? `<b class="fx-c-then">${round(e.usd)}</b><span class="fx-c-now">${round(e.adj)}</span>` : `<b class="fx-c-then">${round(e.usd)}</b>`}</span></li>`).join('')}</ol>
 <p class="fx-key"><span><i class="fx-k1"></i>price at launch</span><span><i class="fx-k2"></i>in today's money</span></p></section>`;
   }
 
@@ -119,7 +119,7 @@ ${more.length ? `<section class="fx-in"><h2 class="fx-h">More ${esc(f.name)} in 
 </div>`;
     // Guard: a live page must never carry holder text
     if (/\[[A-Za-z][^\]<>]{6,}\]|goes here|lorem ipsum|TODO|undefined|NaN/.test(body.replace(/<[^>]+>/g, ' '))) throw new Error('franchise page ' + f.slug + ': holder text or a broken value in the page');
-    return shell({ title: `${f.name} game prices adjusted for inflation | Gameflation`, description: `${f.name} launch prices from ${f.years}, game by game, adjusted for inflation with US CPI-U.`, canonical: url, body, mainClass: 'gf-main gf-main-wide',
+    return shell({ title: `${f.name} game prices adjusted for inflation | Gameflation`, description: `${f.name} launch prices from ${f.years}, game by game, adjusted for inflation with US CPI-U.`, canonical: url, body: body.replace(/<\/div>$/, `${recs({ key: f.slug, title: f.name, siteFranchises: [f.name] })}</div>`), mainClass: 'gf-main gf-main-wide',
       jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
   }
 
