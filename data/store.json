@@ -60,7 +60,9 @@
    "franchise": null,
    "console": "Game Boy",
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i5.walmartimages.com/seo/Game-Boy-Light-Night-Light-Collectable-Figure_33ade32c-62c0-4eaf-9ef1-9912bdad46cb.23c30952e2f6fd16c49e885147c31f5e.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "imgSource": "www.walmart.com: Paladone, Game Boy Light, Night Light Collectable Figure - Walmart.com"
   },
   {
    "id": "tamagotchi",
@@ -77,7 +79,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.otto.de/i/otto/7a0c58e4-19a0-54fd-8e67-c3f15b3f037c/spiel-bandai-tamagotchi-original-gadget-celebration-reflection-tamagotchi-original-gadget-celebration-reflection.jpg?$formatz$",
+   "imgSource": "www.otto.de: Bandai Spiel Bandai Tamagotchi Original Gadget Celebration Reflection ..."
   },
   {
    "id": "warp-pipe-mug",
@@ -94,7 +98,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://odditymall.com/includes/content/super-mario-warp-pipe-coffee-mug-og.jpg",
+   "imgSource": "odditymall.com: Super Mario Warp Pipe Coffee Mug"
   },
   {
    "id": "oregon-trail",
@@ -111,7 +117,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.fast-cloud.shop/cdn/1274/2025/02/28/Pressman-The-Oregon-Trail-Card-Game--Cooperative-Gameplay-Based-on-The-Classic-Computer-Game-Ages-12-and-Up-26-Players-6817453-5804376.jpg",
+   "imgSource": "www.pressmangame.com: Pressman The Oregon Trail Card Game – Cooperative Gameplay Based on The ..."
   },
   {
    "id": "ocarina",
@@ -203,7 +211,9 @@
    "games": [
     "tetris-game-boy",
     "tetris-nes"
-   ]
+   ],
+   "img": "https://www.derivefigurine.com/38660-large_default/tetris-lamp-tetrimino-light-blocks.jpg",
+   "imgSource": "www.derivefigurine.com: Tetrimino light blocks lamp - Tetris - Paladone"
   },
   {
    "id": "gb-alarm",
@@ -272,7 +282,9 @@
    "type": "Lights",
    "franchise": "Zelda",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://s.pacn.ws/1/p/1ff/925995.1.jpg?v=tdilf9",
+   "imgSource": "www.play-asia.com: Paladone The Legend Of Zelda Triforce Night Light - Decorative Lamp"
   },
   {
    "id": "retro-keyboard",
@@ -338,7 +350,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "Super Nintendo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://shop.8bitdo.com/cdn/shop/products/2_68e438d6-5ab8-4821-bde8-995e12606abe.jpg?v=1717468828",
+   "imgSource": "shop.8bitdo.com: 8BitDo SN30 Pro (Special Edition) - 8BitDo"
   },
   {
    "id": "atari-2600-plus",
@@ -442,7 +456,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Commodore 64",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://gamex24.com/cdn/shop/files/71NqDMpjBPL.jpg?v=1776088291&width=1445",
+   "imgSource": "gamex24.com: THEC64 Mini – GameX24"
   },
   {
    "id": "tiny-arcade-atari",
@@ -474,7 +490,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/f1/e7/f4/f1e7f44c-185e-9b39-1f42-06ece2fefa66/9781718500617.d.jpg/1200x630wz.png",
+   "imgSource": "books.apple.com: ‎The Game Console 2.0 by Evan Amos on Apple Books"
   },
   {
    "id": "console-wars",
@@ -508,7 +526,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://images.pangobooks.com/images/44dbcaed-7a32-40d2-8922-ca4bd88d0ae5?quality=85&width=1200&crop=1:1",
+   "imgSource": "pangobooks.com: The Ultimate History of Video Games, Volume 1 by Steven L. Kent"
   },
   {
    "id": "gb-box-art",
@@ -561,7 +581,9 @@
    "franchise": "Doom",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://images.pangobooks.com/book_images/UrZjcftRsDcotWU6PA6IC1ZRn7c2/1638398977838_UrZjcftRsDcotWU6PA6IC1ZRn7c2?quality=85&width=1200&crop=1:1",
+   "imgSource": "pangobooks.com: Masters of Doom by David Kushner"
   },
   {
    "id": "blood-sweat-pixels",
@@ -578,7 +600,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://images.pangobooks.com/images/4c7a7824-de58-449e-9327-f7a0caa1f70c?width=800&quality=85&crop=1:1",
+   "imgSource": "app.pangobooks.com: Blood, Sweat, and Pixels by Jason Schreier"
   },
   {
    "id": "master-sword",
@@ -646,7 +670,9 @@
    "type": "LEGO",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://static0.pocketlintimages.com/wordpress/wp-content/uploads/wm/2025/09/lego-game-boy-and-cartridge.jpg?q=49&fit=crop&w=750&dpr=2",
+   "imgSource": "www.pocket-lint.com: The Lego Game Boy is the coolest, most detailed set I’ve ever built"
   },
   {
    "id": "lego-pac-man",
@@ -662,7 +688,9 @@
    "type": "LEGO",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://collectorseditions.co.uk/wp-content/uploads/2023/05/lego-icons-pac-man-arcade-10323.jpeg",
+   "imgSource": "collectorseditions.co.uk: LEGO Icons PAC-MAN Arcade (10323) | Collector’s Editions"
   },
   {
    "id": "lego-deku-tree",
@@ -681,7 +709,9 @@
    "shop": "amazon",
    "games": [
     "the-legend-of-zelda-ocarina-of-time-n64"
-   ]
+   ],
+   "img": "https://www.thebrickland.com/wp-content/uploads/2024/06/Lego-Great-Deku-Tree-.webp",
+   "imgSource": "www.thebrickland.com: LEGO Zelda Great Deku Tree - Brick Land"
   },
   {
    "id": "ps-icons-light",
@@ -697,7 +727,9 @@
    "type": "Lights",
    "franchise": null,
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.overkill.co.nz/cdn/shop/files/PPSILPaladonePlayStationIconsLight_1.webp?v=1779163553&width=400",
+   "imgSource": "www.overkill.co.nz: Paladone PlayStation Icons Light"
   },
   {
    "id": "sonic-encyclopedia",
@@ -713,7 +745,9 @@
    "type": "Books",
    "franchise": "Sonic",
    "console": "Genesis",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://d2lzb5v10mb0lj.cloudfront.net/darkhorse/blog/-2020/soniccov.jpg",
+   "imgSource": "www.darkhorse.com: Dark Horse Books and SEGA Partner to Bring You “Sonic the Hedgehog Encyclo-speed"
   },
   {
    "id": "mario-encyclopedia",
@@ -729,7 +763,9 @@
    "type": "Books",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://images.darkhorse.com/covers/600/31/31057.jpg",
+   "imgSource": "www.darkhorse.com: Super Mario Encyclopedia Ltd. Ed. :: Profile :: Dark Horse Comics"
   },
   {
    "id": "mega-drive-works",
@@ -745,7 +781,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Genesis",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://techraptor.net/sites/default/files/styles/2560_1440/public/imports/2014/12/sega0.jpg?itok=RmPxBhTc",
+   "imgSource": "techraptor.net: SEGA Mega Drive/Genesis: Collected Works – A treasure trove of memories ..."
   },
   {
    "id": "poke-ball",
@@ -910,7 +948,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://images.analogue.co/cartridges.3d733b6eea3686dc29916da8c2600385.jpg?w=5000&s=bd0e869e83250d640cba979471809ab4",
+   "imgSource": "www.analogue.co: Pocket - Analogue"
   },
   {
    "id": "evercade-nexus",
@@ -926,7 +966,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://funstockusa.com/cdn/shop/files/Image_1_5.png?v=1774954365&width=1800",
+   "imgSource": "funstockusa.com: Evercade Nexus 64 Edition"
   },
   {
    "id": "evercade-exp",
@@ -942,7 +984,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://evercade.co.uk/wp-content/uploads/2022/05/TWITTER-ANNOUNCE.jpg",
+   "imgSource": "evercade.co.uk: Evercade EXP Available Now - Evercade"
   },
   {
    "id": "anbernic-rg35sp",
@@ -974,7 +1018,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc4/anbernic-rg28xx-lava.jpg",
+   "imgSource": "www.notebookcheck.net: Anbernic RG28XX: New pocket-sized retro gaming handheld released for ..."
   },
   {
    "id": "anbernic-rg-cube",
@@ -990,7 +1036,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://anbernic.com/cdn/shop/files/RG_Cube_b420272b-f57a-4887-8266-8164f1234e0e.jpg?v=1717646035&width=700",
+   "imgSource": "anbernic.com: ANBERNIC RG Cube"
   },
   {
    "id": "retroid-flip-2",
@@ -1006,7 +1054,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.goretroid.com/cdn/shop/files/20250319164741_2048x.jpg?v=1742381102",
+   "imgSource": "www.goretroid.com: Retroid Pocket Flip 2 Handheld"
   },
   {
    "id": "retroid-pocket-4-pro",
@@ -1074,7 +1124,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Super-Pocket-Rare-Edition-retail-box.jpg",
+   "imgSource": "www.notebookcheck.net: HyperMegaTech Super Pocket gets a Rare edition with 14 classic games ..."
   },
   {
    "id": "modretro-m64",
@@ -1300,7 +1352,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.arcadexpress.com/7764-large_default/gbs-c-odv-control-video-retro-console-scaler.jpg",
+   "imgSource": "www.arcadexpress.com: GBS-C ODV control video Retro Console Scaler - Arcade Express"
   },
   {
    "id": "sn-operator",
@@ -1423,7 +1477,9 @@
    "type": "LEGO",
    "franchise": "Pokémon",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt59f10fadf173c1ba/blt3435be8c14df0276-72154_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
+   "imgSource": "www.lego.com: Iconic Trainer Moments Poké Ball 72154 | Pokémon | Buy online at the Official LE"
   },
   {
    "id": "lego-rayquaza",
@@ -1849,7 +1905,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://a.allegroimg.com/original/11cf4c/c87826ce4c70b2766f13e8306e41/THE-100-GREATEST-CONSOLE-VIDEO-GAMES-BRETT-WEISS",
+   "imgSource": "allegro.cz: 100 Greatest Console Video Games: 1988-1998 Brett Weiss, (9780764364327 ..."
   },
   {
    "id": "mario-mushroom-light",
@@ -1866,7 +1924,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.collectivehobbees.com/cdn/shop/files/paladone-desk-light-super-mario-red-mushroom-light-with-sound-pp4017nn-paladone-super-mario-red-mushroom-light-with-sound-36884212678848.jpg?v=1701492983&width=1946",
+   "imgSource": "www.collectivehobbees.com: Paladone World of Nintendo Super Mario Red Mushroom Light With Sound ..."
   },
   {
    "id": "mario-heat-mug",
@@ -1961,7 +2021,9 @@
    "type": "Ornaments",
    "franchise": null,
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.hallmark.com/dw/image/v2/AALB_PRD/on/demandware.static/-/Sites-hallmark-master/default/dwc851f4d5/images/finished-goods/products/5QXI1136/PlayStation-Game-Console-Keepsake-Ornament_5QXI1136_08.jpg?sw=758&sh=758&sm=fit&q=80",
+   "imgSource": "www.hallmark.com: PlayStation™ Console Ornament With Light and Sound - Keepsake Ornaments ..."
   },
   {
    "id": "console-heroes-genesis",
