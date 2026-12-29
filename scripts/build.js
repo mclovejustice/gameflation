@@ -49,8 +49,10 @@ const target = data.cpi.USD.target.period;
 const fmt = GF.fmtMoney;
 function storyBlock(e) {
   if (!e) return '';
-  const links = e.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id])}”</a>`).join(' and ');
-  return `<section class="gf-story"><h2>The story behind it</h2>${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by <a href="https://www.youtube.com/@GamingHistorian" rel="noopener">Gaming Historian</a> on YouTube. Summary written by Gameflation; watch the video for the full story.</p></section>`;
+  const src = (id) => (typeof HISTORY.sources[id] === 'string' ? { title: HISTORY.sources[id], channel: 'Gaming Historian', handle: 'GamingHistorian' } : HISTORY.sources[id]);
+  const links = e.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(src(id).title)}”</a>`).join(' and ');
+  const who = [...new Map(e.source.map((id) => [src(id).channel, src(id)])).values()].map((c) => (c.handle ? `<a href="https://www.youtube.com/@${esc(c.handle)}" rel="noopener">${esc(c.channel)}</a>` : esc(c.channel))).join(' and ');
+  return `<section class="gf-story"><h2>The story behind it</h2>${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by ${who} on YouTube. Summary written by Gameflation; watch the video for the full story.</p></section>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -172,7 +174,7 @@ write('assets/site.css', fill(css));
 
 // ---------------------------------------------------------------------------
 // Shared page shell for generated pages
-const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/?tab=charts', 'Fun charts'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'Childhood cost'], ['/about/methodology/', 'Methodology']];
+const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/?tab=charts', 'Charts'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'Childhood cost'], ['/about/methodology/', 'Methodology']];
 // The current section is marked, and the bar shows a scroll cue on phones.
 function nav(canonical, section) {
   const here = section || (canonical ? NAV_LINKS.filter(([u]) => u !== '/' && canonical.startsWith(u)).sort((a, b) => b[0].length - a[0].length).map(([u]) => u)[0] : null);
