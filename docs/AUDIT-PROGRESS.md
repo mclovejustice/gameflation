@@ -5,7 +5,7 @@ Brief: ChatGPT audit of 29 Dec 2026. Update this file at the end of every workin
 
 | # | Item | State |
 |---|------|-------|
-| 1 | Regional release dates | IN PROGRESS: see docs/AUDIT-REPORT.md |
+| 1 | Regional release dates | DONE for 884 dates; 93 records still open in docs/audit-unresolved.csv |
 | 2 | Franchise price inconsistencies | DONE: one resolver (`resolveFranchisePrices` in scripts/build.js) |
 | 3 | Wrong franchise references | DONE: explicit refs only, fuzzy matching removed |
 | 4 | Release year vs price observation year | DONE |
@@ -16,4 +16,4 @@ Brief: ChatGPT audit of 29 Dec 2026. Update this file at the end of every workin
 | 9 | Handheld sorting message | DONE |
 | 10 | Build resilience and cleanup | DONE |
 | 11 | Retro store | NO CHANGE: needs owner's affiliate links |
-| 12 | Test coverage | IN PROGRESS |
+| 12 | Test coverage | DONE (12 new checks); WebKit not available, no CI workflow added |

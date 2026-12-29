@@ -191,3 +191,6 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 - All 975 catalogue games now have box art. Last four added from TheGamesDB (US fronts): Winning Eleven 6/7/8 International (PS2), GTA Double Pack (Xbox).
 - `art()` in `scripts/build.js` now throws if a game has no cover file, so the site cannot build with a bare card. New data test checks every game and every franchise entry has a cover and that no built page carries a year tile or "no box art yet".
 - Also on this branch (`back-to-top`, not merged): back-to-top button, styled console art on the home Consoles tab + four cut-out fixes, Franchises index search/filter/sort, collapsible Source notes.
+
+## 29 Dec 2026: audit remediation (branch audit-remediation, PR open, not merged)
+See docs/AUDIT-REPORT.md, docs/AUDIT-PROGRESS.md, docs/audit-date-corrections.csv, docs/audit-unresolved.csv. Key code: `resolveFranchisePrices` (build.js), `GF.readMarket/writeMarket`, `priceFacts().releaseYear/observedLater`, `data/date-exceptions.json`. Catalogue is now 974 games (SNES "Super Street Fighter II Turbo" never existed; URL redirects).
