@@ -230,6 +230,9 @@ document.querySelectorAll('.gf-table-wrap').forEach(function(w){cue(w,w)})})();
 function gfShare(t,u){var d={title:t,text:t,url:u};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t+'\\n'+u).then(function(){var e=document.getElementById('gfToast');if(e){e.hidden=false;setTimeout(function(){e.hidden=true},2000)}})}else{prompt('Copy this link:',u)}}
 </script>
 ${scripts || ''}
+<style>.gf-top{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#FF8A3D;color:#120B22;border:2px solid #120B22;border-radius:0;box-shadow:4px 4px 0 #120B22;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .18s,transform .18s,visibility .18s;-webkit-tap-highlight-color:transparent}.gf-top.on{opacity:1;visibility:visible;transform:none}.gf-top:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #120B22}.gf-top:focus-visible{outline:3px solid #F7C948;outline-offset:2px}.gf-top svg{width:22px;height:22px;display:block}body.scroll-locked .gf-top{display:none}@media(prefers-reduced-motion:reduce){.gf-top{transition:none}}@media print{.gf-top{display:none}}</style>
+<button type="button" class="gf-top" id="gfTop" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 13h6v7h6v-7h6z" fill="currentColor"/></svg></button>
+<script>(function(){var b=document.getElementById('gfTop');if(!b)return;var t=0;function f(){t=0;b.classList.toggle('on',(window.pageYOffset||document.documentElement.scrollTop)>600)}window.addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(f)},{passive:true});b.addEventListener('click',function(){window.scrollTo(0,0);b.blur()});f()})();</script>
 </body>
 </html>
 `;
@@ -242,8 +245,8 @@ function titleCard(g, big) {
   return `<div class="title-card${big ? ' big' : ''}" role="img" aria-label="${esc(g.title)} — ${esc(p.name)} ${g.year} (no box art yet)"><div class="title-card-sys">${esc(p.name)}</div><div class="title-card-name">${esc(g.title)}</div><div class="title-card-year">${g.year}</div></div>`;
 }
 function art(g, big) {
-  if (!g.art || !artOk(g.art)) return titleCard(g, big);
-  return `${titleCard(g, big)}<img src="${esc(g.art)}" alt="${esc(g.title)} box art (${esc(PLAT[g.platform].name)})" class="box-art-img" width="480" height="480" ${big ? '' : 'loading="lazy" '}decoding="async" onload="this.previousElementSibling&&this.previousElementSibling.remove()" onerror="this.remove()">`;
+  if (!g.art || !artOk(g.art)) throw new Error('No cover for ' + g.id + ': every game needs box art (art field + file) before the site will build');
+  return `${titleCard(g, big).replace(/ role="img" aria-label="[^"]*"/, ' aria-hidden="true"')}<img src="${esc(g.art)}" alt="${esc(g.title)} box art (${esc(PLAT[g.platform].name)})" class="box-art-img" width="480" height="480" ${big ? '' : 'loading="lazy" '}decoding="async" onload="this.previousElementSibling&&this.previousElementSibling.remove()" onerror="this.remove()">`;
 }
 const artCache = {};
 function artOk(u) { if (!(u in artCache)) artCache[u] = fs.existsSync(path.join(ROOT, decodeURI(u))); return artCache[u]; }
@@ -308,7 +311,7 @@ function gamePage(g) {
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
   <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
   </div></details>
-  ${evidence ? `<h2>Source notes</h2><ul class="gf-list">${evidence}</ul>` : ''}
+  ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="gf-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
   ${g.desc || g.story ? `<h2>About the game</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}` : ''}
   ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}

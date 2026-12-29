@@ -110,3 +110,4 @@
 .fx-hook em{font-style:normal;font-weight:700;color:var(--fx-text)}
 .fx-hook strong{color:var(--fx-soft)}
 @media(prefers-reduced-motion:reduce){.fx-card:hover,.fx-card:focus-visible{transform:none}}
+.fx-cards>li[hidden]{display:none}.fx-index .gl-bar{margin:0 0 18px}

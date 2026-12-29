@@ -302,6 +302,23 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     assert.deepStrictEqual(C.parseSummary(C.encodeSummary(s)), s);
     for (const bad of ['', '1.EUR.1.1.1.1.-.-', '1.USD.0.1.1.1.-.-', '1.USD.5.1.0.0.-.-', '1.USD.5.1.1.1.2001.1990', '1.USD.5.1.1.1.1990.-', '1.USD.<b>.1.1.1.-.-', '2.USD.5.1.1.1.-.-', '1.USD.5.1.300.1.-.-', '1.USD.' + '9'.repeat(70)]) assert.strictEqual(C.parseSummary(bad), null, bad);
   });
+  t('every game has a cover file, and no built page falls back to a title card or a year tile', () => {
+    const none = games.filter((g) => !g.art || !fs.existsSync(path.join(ROOT, decodeURI(g.art)))).map((g) => g.id);
+    assert.deepStrictEqual(none, []);
+    const fr = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/franchises.json'), 'utf8'));
+    const norm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const bare = [];
+    for (const f of fr) for (const e of f.games) {
+      if (e.art && fs.existsSync(path.join(ROOT, e.art))) continue;
+      const g = (e.ref && games.find((x) => x.id === e.ref)) || games.find((x) => norm(x.title) === norm(e.title) && Math.abs(x.year - e.year) <= 1);
+      if (!g || !g.art) bare.push(f.slug + ': ' + e.title);
+    }
+    assert.deepStrictEqual(bare, []);
+    const DIST = path.join(ROOT, 'dist'), hits = [];
+    const walk = (d) => { for (const n of fs.readdirSync(d)) { const q = path.join(d, n); if (fs.statSync(q).isDirectory()) walk(q); else if (n.endsWith('.html')) { const h = fs.readFileSync(q, 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); if (/class="fx-g-year|no box art yet/.test(h)) hits.push(path.relative(DIST, q)); } } };
+    walk(DIST);
+    assert.deepStrictEqual(hits, []);
+  });
   t('facts sit on the game they describe (no fact names another catalogue game without naming its own)', () => {
     const nm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const titles = [...new Set(games.map((g) => g.title.split(':')[0]))].filter((x) => x.length >= 4).map((o) => [o, nm(o), new RegExp('\\b' + nm(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b')]), bad = [];
