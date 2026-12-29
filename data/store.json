@@ -22,7 +22,9 @@
    "franchise": null,
    "console": "NES",
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.bing.com/th?id=OPHS.alwlvvY%2boqeZXA474C474&o=5&pid=21.1",
+   "imgSource": "Weekly Hype: Nes Cartridge Coasters"
   },
   {
    "id": "ghost-light",
@@ -232,7 +234,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.beansmotobooth.com/cdn/shop/files/O1CN01pKrmfJ2Hv9O7wTab3__3797179212.jpg_q50.jpg?v=1762269880",
+   "imgSource": "beansmotobooth.com: Super Mario Question Block Lamp"
   },
   {
    "id": "piranha-light",
@@ -366,7 +370,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/StreetFighterIIPocketPlayerProRender2_1024x1024.png?v=1694711956",
+   "imgSource": "myarcade.com: Super Street Fighter II Pocket Player Pro"
   },
   {
    "id": "micro-player",
@@ -382,7 +388,9 @@
    "type": "Mini consoles",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/Ms.PAC-MAN-Micro-Player-Pro-PDP-01_1024x1024.png?v=1785350386",
+   "imgSource": "myarcade.com: Ms.PAC-MAN Micro Player Pro"
   },
   {
    "id": "game-and-watch",
@@ -514,7 +522,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.m74Jwl8fk4lFnw474C474&o=5&pid=21.1",
+   "imgSource": "AbeBooks.com: Game Boy: The Box Art Collection Bitmap Books [New] [Hardcover]"
   },
   {
    "id": "hyrule-historia",
@@ -1006,7 +1016,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://hamhels.com/wp-content/uploads/2025/12/device-retroid-pocket-4-pro-1-1.jpg",
+   "imgSource": "hamhels.com: Retroid Pocket 4 Pro"
   },
   {
    "id": "playdate",
@@ -1038,7 +1050,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/2241/8433/files/gamesir_cms_upload_1_6_5720935982.png?v=1783478335",
+   "imgSource": "gamesir.com: Pocket Taco"
   },
   {
    "id": "rare-super-pocket",
@@ -1086,7 +1100,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": "Atari",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://atari.com/cdn/shop/files/GameStationGoPDP01_1.webp?v=1763216093&width=1600",
+   "imgSource": "atari.com: Atari Gamestation Go"
   },
   {
    "id": "atari-gamestation-pro",
@@ -1102,7 +1118,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Atari",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/AtariGameStationProAllinOneRender1_1024x1024.png?v=1694643465",
+   "imgSource": "myarcade.com: Atari Gamestation Pro"
   },
   {
    "id": "galaga-micro-player",
@@ -1118,7 +1136,9 @@
    "type": "Mini consoles",
    "franchise": "Galaga",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/GalagaMicroPlayerRender1_0e074707-91fc-423e-bdc3-4f60f3296b64_1024x1024.png?v=1695326462",
+   "imgSource": "myarcade.com: GALAGA Micro Player Pro"
   },
   {
    "id": "bubble-bobble-micro-player",
@@ -1166,7 +1186,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": "Atari",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/Atari50PocketPlayerProRender2_1024x1024.png?v=1694710944",
+   "imgSource": "myarcade.com: ATARI Pocket Player Pro"
   },
   {
    "id": "the-spectrum",
@@ -1198,7 +1220,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://shop.8bitdo.com/cdn/shop/files/85JA-_-__02_800x.jpg?v=1784000493",
+   "imgSource": "shop.8bitdo.com: 8BitDo FlipPad"
   },
   {
    "id": "retro-fighters-hunter",
@@ -1246,7 +1270,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://static.wixstatic.com/media/af7fb1_371a5aa14e874e17939a1e3a3dcf8d88~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+   "imgSource": "retrotink.com: RetroTINK-5X Pro"
   },
   {
    "id": "gbs-c",
@@ -1278,7 +1304,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "Super Nintendo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0538/7370/5151/files/sn-operator.png?v=1767550421",
+   "imgSource": "epilogue.co: SN Operator"
   },
   {
    "id": "womier-retro-75",
@@ -1326,7 +1354,9 @@
    "type": "LEGO",
    "franchise": "Donkey Kong",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt40ba11f38226fc58/72051_Prod.png",
+   "imgSource": "lego.com: Donkey Kong™ Arcade"
   },
   {
    "id": "lego-oot-final-battle",
@@ -1345,7 +1375,9 @@
    "shop": "amazon",
    "games": [
     "the-legend-of-zelda-ocarina-of-time-n64"
-   ]
+   ],
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltd7895bf495988a25/77093_Prod.png",
+   "imgSource": "lego.com: Ocarina of Time™ – The Final Battle"
   },
   {
    "id": "lego-retro-console",
@@ -1361,7 +1393,9 @@
    "type": "LEGO",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/62/165546.webp",
+   "imgSource": "toypro.com: LEGO Retro Gaming Console - 31380"
   },
   {
    "id": "lego-trainer-poke-ball",
@@ -1409,7 +1443,9 @@
    "type": "LEGO",
    "franchise": "Pokémon",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt95ad294b06a56865/blta15d46ce58a30281-72160_Prod_en-gb.png",
+   "imgSource": "lego.com: Arcanine"
   },
   {
    "id": "lego-munchlax",
@@ -1425,7 +1461,9 @@
    "type": "LEGO",
    "franchise": "Pokémon",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf745dd2c6e23771a/blt1783da84ba57b105-72150_Prod_en-gb.png",
+   "imgSource": "lego.com: Munchlax"
   },
   {
    "id": "lego-tails-tornado",
@@ -1441,7 +1479,9 @@
    "type": "LEGO",
    "franchise": "Sonic",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt7e72ff3e9c657ddd/blta706735cfb9575c0-77119_Prod_en-gb.png",
+   "imgSource": "lego.com: Tails' Tornado-1"
   },
   {
    "id": "lego-shadow-mech",
@@ -1457,7 +1497,9 @@
    "type": "LEGO",
    "franchise": "Sonic",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt24f2546101c93523/bltde0e8804a1cddb51-77120_Prod_en-gb.png",
+   "imgSource": "lego.com: Shadow's Mech vs. G.U.N. Trooper"
   },
   {
    "id": "neogeo-visual-history",
@@ -1489,7 +1531,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Super Nintendo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.dfvBISC9iW%2fGAQ474C474&o=5&pid=21.1",
+   "imgSource": "AwesomeBooks: SNES/Super Famicom: A Visual Compendium | By Bitmap Books"
   },
   {
    "id": "n64-visual-compendium",
@@ -1521,7 +1565,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.hVCVxult6BSskQ474C474&o=5&pid=21.1",
+   "imgSource": "AwesomeBooks: The Art Of The Box | By Bitmap Books"
   },
   {
    "id": "go-straight",
@@ -1569,7 +1615,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Game Boy Advance",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.GB4v%2bxZXCiKVsw474C474&o=5&pid=21.1",
+   "imgSource": "backstory.london: The GBA Pixel Book"
   },
   {
    "id": "run-n-gun",
@@ -1649,7 +1697,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.arcaderenovations.com/media/catalog/product/cache/2fa9077e8588381daa7e7dafe8c18bba/g/a/games-that-werent.jpg",
+   "imgSource": "arcaderenovations.com: The Games That Weren't"
   },
   {
    "id": "trigger-happy",
@@ -1681,7 +1731,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://booksrun.com/image-loader/450/https:__m.media-amazon.com_images_I_51n0nUYUBqL._SL500_.jpg",
+   "imgSource": "booksrun.com: A Handheld History: A comprehensive celebration of handheld consoles and their i"
   },
   {
    "id": "doom-guy",
@@ -1732,7 +1784,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.hachettebookgroup.com/wp-content/uploads/2024/01/9781538735480.jpg?w=427",
+   "imgSource": "hachettebookgroup.com: Press Reset"
   },
   {
    "id": "super-mario-adventures",
@@ -1799,7 +1853,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://media.gamestop.com/i/gamestop/20015719/Super-Mario-Level-Heat-Change-10-oz.-Mug?$pdp$",
+   "imgSource": "gamestop.com: Super Mario Level Heat Change 10 oz. Mug"
   },
   {
    "id": "tubbz-leon",
@@ -1816,7 +1872,9 @@
    "franchise": "Resident Evil",
    "console": "PlayStation",
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.bing.com/th?id=OPHS.xXkj7dUB4l5EQA474C474&o=5&pid=21.1",
+   "imgSource": "replaytoys.com: Resident Evil Leon S Kennedy Tubbz Duck (Boxed Edition)"
   },
   {
    "id": "funko-gengar",
@@ -1836,7 +1894,9 @@
    "games": [
     "pokemon-red-and-blue-game-boy"
    ],
-   "stocking": true
+   "stocking": true,
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw7e8a8580/images/funko/upload/80311_Pokemon_S18_Gengar_POP_GLAM-WEB.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Gengar"
   },
   {
    "id": "mtg-final-fantasy",
@@ -1853,7 +1913,9 @@
    "franchise": "Final Fantasy",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://mechanicalkeyboards.com/cdn/shop/files/25659-P6W2X-Magic-The-Gathering-Final-Fantasy-Starter-Kit.jpg?v=1762289408&width=1920",
+   "imgSource": "mechanicalkeyboards.com: Magic : The Gathering - Final Fantasy Starter Kit"
   },
   {
    "id": "hallmark-playstation-ornament",
@@ -1901,7 +1963,9 @@
    "type": "Toys and games",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.1rQy07Rmu%2f3vKw474C474&o=5&pid=21.1",
+   "imgSource": "Fred Meyer: Hatchin Yoshi™ Interactive, 1 Ea"
   },
   {
    "id": "bop-it",
@@ -1981,7 +2045,9 @@
    "type": "Mini consoles",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/Ms.PAC-MAN-Micro-Player-Pro-PDP-01_1024x1024.png?v=1785350386",
+   "imgSource": "myarcade.com: Ms.PAC-MAN Micro Player Pro"
   },
   {
    "id": "pac-man-joystick-player",
@@ -1997,7 +2063,9 @@
    "type": "Mini consoles",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://atari.com/cdn/shop/files/20_a40ce851-318d-429d-a2df-42a6085af9f4.jpg?v=1794991169&width=1600",
+   "imgSource": "atari.com: PAC-MAN Joystick Player"
   },
   {
    "id": "pac-man-mighty-player",
@@ -2013,7 +2081,9 @@
    "type": "Mini consoles",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/Pac-Man_Mighty_Player-PDP-01_1024x1024.png?v=1764109217",
+   "imgSource": "myarcade.com: PAC-MAN 45th Anniversary Mighty Player"
   },
   {
    "id": "pac-man-pocket-player",
@@ -2061,7 +2131,9 @@
    "type": "Mini consoles",
    "franchise": "Sonic",
    "console": "Genesis",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/Sonic-Joystick-Player-PDP-01_1024x1024.png?v=1785350966",
+   "imgSource": "myarcade.com: Sonic the Hedgehog Joystick Player"
   },
   {
    "id": "sonic-mighty-player",
@@ -2077,7 +2149,9 @@
    "type": "Mini consoles",
    "franchise": "Sonic",
    "console": "Genesis",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/Sonic-Mighty-Player-PDP-01_1024x1024.png?v=1785352045",
+   "imgSource": "myarcade.com: Sonic the Hedgehog Mighty Player"
   },
   {
    "id": "space-invaders-micro-player",
@@ -2093,7 +2167,9 @@
    "type": "Mini consoles",
    "franchise": "Space Invaders",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://myarcade.com/cdn/shop/files/SpaceInvadersMicroPlayerRender1_1024x1024.png?v=1695326038",
+   "imgSource": "myarcade.com: SPACE INVADERS Micro Player Pro"
   },
   {
    "id": "space-invaders-pocket-player",
@@ -2109,7 +2185,9 @@
    "type": "Handhelds",
    "franchise": "Space Invaders",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://atari.com/cdn/shop/files/11_d5bc4963-9403-4faa-b8aa-77db8390899e.jpg?v=1794989592&width=1600",
+   "imgSource": "atari.com: Space Invaders Pocket Player Pro + Case"
   },
   {
    "id": "sf2-micro-player",
@@ -2150,7 +2228,9 @@
    "games": [
     "super-street-fighter-ii-snes",
     "super-street-fighter-ii-the-new-challengers-mega-drive"
-   ]
+   ],
+   "img": "https://myarcade.com/cdn/shop/files/StreetFighterIIPocketPlayerProRender2_1024x1024.png?v=1694711956",
+   "imgSource": "myarcade.com: Super Street Fighter II Pocket Player Pro"
   },
   {
    "id": "tetris-micro-player",
@@ -2170,7 +2250,9 @@
    "games": [
     "tetris-game-boy",
     "tetris-nes"
-   ]
+   ],
+   "img": "https://myarcade.com/cdn/shop/files/Tetris-Micro-Player-Pro-PDP-01_1024x1024.png?v=1785350297",
+   "imgSource": "myarcade.com: Tetris® Micro Player Pro"
   },
   {
    "id": "tetris-pocket-player",
@@ -2186,7 +2268,9 @@
    "type": "Handhelds",
    "franchise": "Tetris",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://atari.com/cdn/shop/files/13_bb471806-3a96-43d3-8f73-b820c484f245.jpg?v=1794989571&width=1600",
+   "imgSource": "atari.com: Tetris Pocket Player Pro + Case"
   },
   {
    "id": "tetris-pixel-pocket",
@@ -2207,7 +2291,9 @@
     "tetris-game-boy",
     "tetris-nes"
    ],
-   "stocking": true
+   "stocking": true,
+   "img": "https://myarcade.com/cdn/shop/files/Tetris-Pixel_Pocket-Player-PDP-01_1024x1024.png?v=1772237607",
+   "imgSource": "myarcade.com: Tetris ® Pixel Pocket"
   },
   {
    "id": "galaga-joystick-player",
@@ -2239,7 +2325,9 @@
    "type": "Arcade cabinets",
    "franchise": "Mortal Kombat",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://i5.walmartimages.com/asr/c76ebfe5-ec52-403a-b508-ff99666f9342.3afd99ea8bda4d4d0e30aecbbdad31b5.jpeg?odnHeight=2000&odnWidth=2000&odnBg=ffffff",
+   "imgSource": "deal.ai: Arcade1Up Mortal Kombat II Deluxe Arcade Machine Gaming Cabinet with 14 Games"
   },
   {
    "id": "a1up-mk2-countercade",
@@ -2255,7 +2343,9 @@
    "type": "Arcade cabinets",
    "franchise": "Mortal Kombat",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/1_20mkb-c-402100.png?v=1784167015&width=1920",
+   "imgSource": "arcade1up.com: Mortal Kombat II Countercade Arcade Machine"
   },
   {
    "id": "a1up-pac-man-deluxe",
@@ -2271,7 +2361,9 @@
    "type": "Arcade cabinets",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/Pacman_delux_render_A_shadow_1.png?v=1776977504&width=1920",
+   "imgSource": "arcade1up.com: PAC-MAN™ Deluxe Arcade Machine"
   },
   {
    "id": "a1up-class-of-81",
@@ -2287,7 +2379,9 @@
    "type": "Arcade cabinets",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/424459_07.jpg?v=1777903793&width=1920",
+   "imgSource": "arcade1up.com: Ms. PAC-MAN™ & Galaga Class of '81 Deluxe Arcade Machine"
   },
   {
    "id": "a1up-sf2-supreme",
@@ -2323,7 +2417,9 @@
    "type": "Arcade cabinets",
    "franchise": "Sonic",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/09739-Arcade1UpSonicSupreme_Right1.png?v=1784227943&width=1920",
+   "imgSource": "arcade1up.com: Sonic the Hedgehog™ Supreme Series Arcade Machine"
   },
   {
    "id": "a1up-outrun",
@@ -2339,7 +2435,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/09715-Arcade1UpOutrunSupreme_Right1.png?v=1786024681&width=1920",
+   "imgSource": "arcade1up.com: OutRun Supreme Series Arcade Machine"
   },
   {
    "id": "a1up-star-wars",
@@ -2355,7 +2453,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/417635_main.jpg?v=1774554330&width=1920",
+   "imgSource": "arcade1up.com: Atari Star Wars Ultra Series Arcade Machine"
   },
   {
    "id": "a1up-centipede",
@@ -2371,7 +2471,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/Centipeded_Deluxe_Right.png?v=1789752835&width=1920",
+   "imgSource": "arcade1up.com: Atari Centipede Deluxe Arcade Machine"
   },
   {
    "id": "a1up-golden-tee",
@@ -2403,7 +2505,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://arcade1up.com/cdn/shop/files/417633_main_204f02ba-6221-4922-97e5-c74645acea88.jpg?v=1773845578&width=1920",
+   "imgSource": "arcade1up.com: WWE WrestleFest Ultra Series Arcade Machine"
   },
   {
    "id": "a1up-pac-man-countercade",
@@ -2451,7 +2555,9 @@
    "type": "Arcade cabinets",
    "franchise": "Teenage Mutant Ninja Turtles",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://numskull.us/cdn/shop/files/TMNT_QuarterArcades_PL_1.jpg?v=1740650119&width=1920",
+   "imgSource": "numskull.us: Teenage Mutant Ninja Turtles Quarter Arcade"
   },
   {
    "id": "qa-turtles-in-time",
@@ -2467,7 +2573,9 @@
    "type": "Arcade cabinets",
    "franchise": "Teenage Mutant Ninja Turtles",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://numskull.us/cdn/shop/files/TMNT_TurtlesInTime_QuarterArcades_PL_2_4d887672-5318-416e-b8fe-941e3ff39b72.jpg?v=1771601284&width=1920",
+   "imgSource": "numskull.us: Official TMNT – Turtles in Time Quarter Arcade Cabinet"
   },
   {
    "id": "qa-bubble-bobble",
@@ -2483,7 +2591,9 @@
    "type": "Arcade cabinets",
    "franchise": "Bubble Bobble",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.YmgspW0DeH%2f15A474C474&o=5&pid=21.1",
+   "imgSource": "Tophatter's Inc.: Bubble Bobble Quarter Size Arcade Cabinet"
   },
   {
    "id": "qa-burgertime",
@@ -2499,7 +2609,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://numskull.us/cdn/shop/files/BurgerTime_QuarterArcades_QASet_PL_1_eb32e4ff-99df-41fe-bdfc-5d38ac88379d.jpg?v=1758100951&width=1920",
+   "imgSource": "numskull.us: Official Data East BurgerTime Quarter Size Arcade Cabinet"
   },
   {
    "id": "qa-bad-dudes",
@@ -2515,7 +2627,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://numskull.us/cdn/shop/files/BadDudes_QA_PL_1_fbc640be-1053-45d9-a296-895c39ca1805.jpg?v=1771601512&width=1920",
+   "imgSource": "numskull.us: Official Data East: Bad Dudes Vs. DragonNinja Quarter Arcade Standard Edition"
   },
   {
    "id": "amiga-visual-compendium",
@@ -2579,7 +2693,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.TN2q6Dct2FJNFw474C474&o=5&pid=21.1",
+   "imgSource": "Walmart: Bitmap Books Leaps + Bounds: A Visual Guide To Nine Console Generations (Hardcov"
   },
   {
    "id": "hurt-me-plenty",
@@ -2627,7 +2743,9 @@
    "type": "Books",
    "franchise": "Resident Evil",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://booksrun.com/image-loader/450/https:__m.media-amazon.com_images_I_41W6ChK1MhL._SL500_.jpg",
+   "imgSource": "booksrun.com: From Ants to Zombies: Six Decades Of Video Game Horror"
   },
   {
    "id": "pc-engine-box-art",
@@ -2643,7 +2761,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.TfmunoxcK1TVPQ474C474&o=5&pid=21.1",
+   "imgSource": "BooksRun: PC Engine: The Box Art Collection"
   },
   {
    "id": "micro-but-many",
@@ -2675,7 +2795,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.RyROrPup0%2f%2bxLw474C474&o=5&pid=21.1",
+   "imgSource": "www.fruugo.us: 50 Indie Games That Changed The World - Bitmap Books"
   },
   {
    "id": "joystick-jazz-mario",
@@ -2741,7 +2863,9 @@
    "type": "Desk and storage",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://shop.8bitdo.com/cdn/shop/files/2_XBOX_800x.jpg?v=1788253453",
+   "imgSource": "shop.8bitdo.com: 8BitDo Retro 87 Mechanical Keyboard - Forest Wonder"
   },
   {
    "id": "hallmark-xbox-360-ornament",
@@ -2805,7 +2929,9 @@
    "type": "Toys and games",
    "franchise": "Kirby",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://store.gameinformer.com/cdn/shop/files/amiibo_Kirby_KirbyAirRiders_Pack_Shot__18376.1758046613.1280.1280.png?v=1795539743&width=1920",
+   "imgSource": "store.gameinformer.com: amiibo: Kirby & Warp Star (Kirby Air Riders Series)"
   },
   {
    "id": "gb-operator",
@@ -2837,7 +2963,9 @@
    "type": "Controllers and add-ons",
    "franchise": "Halo",
    "console": "Xbox",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.hyperkinstore.com/cdn/shop/files/M02668-ANWH-001.png?v=1793137880&width=1920",
+   "imgSource": "hyperkinstore.com: Hyperkin XBOX 20th Anniversary Duke Controller"
   },
   {
    "id": "analogue-3d",
@@ -2885,7 +3013,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/093930f2-0097-466c-a1ac-fd15575bab94.jpg",
+   "imgSource": "bestbuy.com: AYN - Thor Max 6\" Dual‑AMOLED Android Gaming Handheld – Snapdragon 8 Gen 2, 16 G"
   },
   {
    "id": "mega-halo-floodgate",
@@ -2901,7 +3031,9 @@
    "type": "Toys and games",
    "franchise": "Halo",
    "console": "Xbox",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.bing.com/th?id=OPHS.SCTBUfcGtYJaOA474C474&o=5&pid=21.1",
+   "imgSource": "Walmart: Halo Floodgate Firefight Set Mega Bloks"
   },
   {
    "id": "etsy-stained-glass",
@@ -3032,7 +3164,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://numskull.us/cdn/shop/files/QIX_QA_1080x1080_c2a5fc7f-e5c5-45e3-b850-4710f1a14e61.jpg?v=1758100965&width=1920",
+   "imgSource": "numskull.us: OFFICIAL TAITO QIX Quarter Size Arcade Cabinet"
   },
   {
    "id": "qa-battlezone",
@@ -3080,7 +3214,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Atari",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://atari.com/cdn/shop/files/3_49733e2d-5ba0-43d8-90ee-e34262adacaa.jpg?v=1793284872&width=1200",
+   "imgSource": "atari.com: Atari Gamestation Mega"
   },
   {
    "id": "etsy-hylian-shield",
@@ -3265,7 +3401,9 @@
    "franchise": "Metroid",
    "console": "GameCube",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://media.gamestop.com/i/gamestop/20034616/First-4-Figures-Metroid-Prime-Samus-Varia-Suit-PVC-10.8-in-Statue?$pdp$",
+   "imgSource": "gamestop.com: First 4 Figures Metroid Prime Samus Varia Suit PVC 10.8-in Statue"
   },
   {
    "id": "f4f-meta-ridley",
@@ -3282,7 +3420,9 @@
    "franchise": "Metroid",
    "console": "GameCube",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://www.eknightmedia.com/media/catalog/product/F/4/F4F139.jpg",
+   "imgSource": "eknightmedia.com: Metroid Prime: Meta Ridley Resin Statue by First4Figures"
   },
   {
    "id": "f4f-hylian-shield",
@@ -3333,7 +3473,9 @@
    "franchise": "Sonic",
    "console": "Genesis",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://shop.sega.com/cdn/shop/files/SONIC-SonictheHedgehogSonicAdventure2SonicStatueFirst4Figures-GridImage-600x900-1.jpg?v=1785513936&width=1920",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: Sonic Adventure 2 - Sonic Statue - First 4 Figures"
   },
   {
    "id": "f4f-sonic-title",
@@ -3421,7 +3563,9 @@
    "franchise": "Pac-Man",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://www.bing.com/th?id=OPHS.PoQPnp2FkiFKiA474C474&o=5&pid=21.1",
+   "imgSource": "Playback Video Games: First4figures Pac-Man PVC Statue - Standard Edition - First4figures ( New )"
   },
   {
    "id": "f4f-okami",
@@ -3438,7 +3582,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://secretcompassonline.com/cdn/shop/products/F4F_Shiranui_1024x1024.jpg?v=1653959503",
+   "imgSource": "secretcompassonline.com: Okami: Shiranui Statue"
   },
   {
    "id": "f4f-alucard",
@@ -3512,7 +3658,9 @@
    "franchise": null,
    "console": "PlayStation",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://www.bing.com/th?id=OPHS.cA3JtZx%2f3BbH0Q474C474&o=5&pid=21.1",
+   "imgSource": "Walmart: First4figures Silent Hill 2: Red Pyramid Thing Resin Statue"
   },
   {
    "id": "figuarts-mario",
@@ -3529,7 +3677,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.bestbuy.com/site/shop/video-game-character-figures"
+   "source": "https://www.bestbuy.com/site/shop/video-game-character-figures",
+   "img": "https://static.wixstatic.com/media/d26ba2_d0382c32a5ff4b9dab217ca05175995b~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+   "imgSource": "thetoybunker.com: Super Mario Bros. Bowser S.H.Figuarts"
   },
   {
    "id": "figuarts-bowser",
@@ -3546,7 +3696,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.bestbuy.com/site/shop/video-game-character-figures"
+   "source": "https://www.bestbuy.com/site/shop/video-game-character-figures",
+   "img": "https://static.wixstatic.com/media/d26ba2_d0382c32a5ff4b9dab217ca05175995b~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+   "imgSource": "thetoybunker.com: Super Mario Bros. Bowser S.H.Figuarts"
   },
   {
    "id": "figuarts-yoshi",
@@ -3602,7 +3754,9 @@
    "stocking": true,
    "games": [
     "metal-gear-solid-ps1"
-   ]
+   ],
+   "img": "https://xyab.com/cdn/shop/files/preview_images/6f08012731734bd6ac2f40a480c43e8a.thumbnail.0000000000.jpg?v=1764093271&width=1080",
+   "imgSource": "xyab.com: Solid Snake #49"
   },
   {
    "id": "funko-sub-zero",
@@ -3620,7 +3774,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.bestbuy.com/site/shop/video-game-character-figures",
-   "stocking": true
+   "stocking": true,
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw410e32bb/images/funko/45109-1.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Sub-Zero"
   },
   {
    "id": "dark-horse-master-chief",
@@ -3780,7 +3936,9 @@
     "Game Boy Advance"
    ],
    "shop": "amazon",
-   "source": "https://boundbyflame.com/gameboy-accessories/"
+   "source": "https://boundbyflame.com/gameboy-accessories/",
+   "img": "https://trophybit.com/cdn/shop/files/P1060535_473813de-bd5b-478f-af62-23ec5c26e018.jpg?v=1732596546&width=1920",
+   "imgSource": "trophybit.com: Game Boy Game Display Stand for GB, GBC and GBA"
   },
   {
    "id": "gamenook-throne",
@@ -3871,7 +4029,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "https://boundbyflame.com/gameboy-accessories/",
-   "stocking": true
+   "stocking": true,
+   "img": "https://handheldlegend.com/cdn/shop/files/QCBT1037-_7.webp?v=1710348347&width=1920",
+   "imgSource": "handheldlegend.com: Game Boy Color IPS Ready Full Shell Replacement - eXtremeRate"
   },
   {
    "id": "hyperkin-retron-5",
@@ -3915,7 +4075,9 @@
     "Genesis"
    ],
    "shop": "amazon",
-   "source": "https://wholesale.hyperkin.com/collections/all"
+   "source": "https://wholesale.hyperkin.com/collections/all",
+   "img": "https://www.hyperkinstore.com/cdn/shop/files/M07168-HYB.png?v=1796420995&width=1920",
+   "imgSource": "hyperkinstore.com: Hyperkin RetroN 3 AV"
   },
   {
    "id": "hyperkin-captain-n64",
@@ -3968,7 +4130,9 @@
    "console": "Super Nintendo",
    "shop": "amazon",
    "source": "https://wholesale.hyperkin.com/collections/all",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.bing.com/th?id=OPHS.DrooeYwbN87MsA474C474&o=5&pid=21.1",
+   "imgSource": "Walmart: The Hyperkin Hyper Beach Scout Premium Controller For Super NES"
   },
   {
    "id": "hyperkin-cadet",
@@ -3986,7 +4150,9 @@
    "console": "NES",
    "shop": "amazon",
    "source": "https://wholesale.hyperkin.com/collections/all",
-   "stocking": true
+   "stocking": true,
+   "img": "https://static.wixstatic.com/media/fc88ea_be31137c2b5c4f3eaa00b4fe26a2e1d1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+   "imgSource": "extralifegaming.net: \"Cadet\" Premium NES Controller"
   },
   {
    "id": "brawler64-wireless",
@@ -4003,7 +4169,9 @@
    "franchise": null,
    "console": "Nintendo 64",
    "shop": "amazon",
-   "source": "https://castlemaniagames.com/collections/retro-fighters"
+   "source": "https://castlemaniagames.com/collections/retro-fighters",
+   "img": "https://retrofighters.com/wp-content/uploads/2020/12/brawler64-wireless-w-dongle-gray-w-shadow-700x700-1.png",
+   "imgSource": "retrofighters.com: Brawler64 Wireless Edition"
   },
   {
    "id": "retro-fighters-d6",
@@ -4150,7 +4318,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.gamespot.com/articles/these-legend-of-zelda-metal-puzzles-are-probably-more-confusing-than-the-water-temple/1100-6522395/",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.japanzon.com/215317-home_default/hanayama-huzzle-zelda-hyrule-crest-puzzle.webp",
+   "imgSource": "japanzon.com: Hanayama – Huzzle Zelda Hyrule Crest Puzzle"
   },
   {
    "id": "huzzle-hylian-shield",
@@ -4201,7 +4371,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic"
+   "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic",
+   "img": "https://www.bing.com/th?id=OPHS.%2bA0uUd1b%2bKuKyg474C474&o=5&pid=21.1",
+   "imgSource": "Big Bad Toy Store: The Legend Of Zelda Collector's Chess Set"
   },
   {
    "id": "zelda-hyrule-jigsaw",
@@ -4236,7 +4408,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.techradar.com/gaming/nintendo/12-the-legend-of-zelda-gifts-for-gamers-this-holiday-curated-by-a-gaming-guides-editor-and-zelda-fanatic",
-   "stocking": true
+   "stocking": true,
+   "img": "https://legacytoys.com/cdn/shop/files/mattel-uno-the-legend-of-zelda-legacy-toys.webp?v=1778130760&width=300",
+   "imgSource": "legacytoys.com: UNO The Legend of Zelda"
   },
   {
    "id": "zelda-tumbler",
@@ -4287,7 +4461,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://comicbook.com/gear/news/best-gifts-for-legend-of-zelda-fans/"
+   "source": "https://comicbook.com/gear/news/best-gifts-for-legend-of-zelda-fans/",
+   "img": "https://www.bing.com/th?id=OPHS.ZMZ0dbAT%2bpE8Pg474C474&o=5&pid=21.1",
+   "imgSource": "Anime Island CA: Manga | Legend Of Zelda | Box Set | Legendary Edition Box Set By Akira Himekawa"
   },
   {
    "id": "nendoroid-wind-waker-link",
@@ -4304,7 +4480,9 @@
    "franchise": "Zelda",
    "console": "GameCube",
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/best-legend-of-zelda-merchandise-and-gifts-amazon"
+   "source": "https://www.gamesradar.com/best-legend-of-zelda-merchandise-and-gifts-amazon",
+   "img": "https://www.toyho.com/images/Product/Large/TY-GSC-G44392-C.jpg",
+   "imgSource": "toyho.com: Legend of Zelda: Wind Waker Link Nendoroid Action Figure"
   },
   {
    "id": "etsy-wooden-zelda",
@@ -4338,7 +4516,9 @@
    "franchise": "Sonic",
    "console": "Genesis",
    "shop": "amazon",
-   "source": "https://shop.sega.com/collections/home-office"
+   "source": "https://shop.sega.com/collections/home-office",
+   "img": "https://shop.sega.com/cdn/shop/files/SONIC-GeekiTikisMug-GridImage-600x900-6.png?v=1770921987&width=1920",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: Sonic Geeki Tikis Mug"
   },
   {
    "id": "geeki-tikis-shadow",
@@ -4373,7 +4553,9 @@
    "console": "Genesis",
    "shop": "amazon",
    "source": "https://shop.sega.com/collections/home-office",
-   "stocking": true
+   "stocking": true,
+   "img": "https://shop.sega.com/cdn/shop/files/Sonic-Icon-Blocks-Mug-GridImage-600x900-5.png?v=1767899843&width=1920",
+   "imgSource": "shop.sega.com: Sonic The Hedgehog: Icon Blocks Mug"
   },
   {
    "id": "eggman-bottle-opener",
@@ -4391,7 +4573,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://shop.sega.com/collections/home-office",
-   "stocking": true
+   "stocking": true,
+   "img": "https://shop.sega.com/cdn/shop/files/GridImage-600x9006_7aad2a8b-bdd1-4776-ae92-872c23df77df.png?v=1780302163&width=1920",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: Dr. Eggman Bottle Opener by Fanattik"
   },
   {
    "id": "eggman-deskpad",
@@ -4426,7 +4610,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://shop.sega.com/collections/home-office",
-   "stocking": true
+   "stocking": true,
+   "img": "https://insighteditions.com/cdn/shop/files/91692-147790-cover_800x.jpg?v=1774980162",
+   "imgSource": "insighteditions.com: Sonic the Hedgehog: Tiny Book"
   },
   {
    "id": "sonic-35th-journal",
@@ -4444,7 +4630,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://shop.sega.com/collections/home-office",
-   "stocking": true
+   "stocking": true,
+   "img": "https://shop.sega.com/cdn/shop/files/GridImage-600x9005_a874fed0-2760-47fb-8f2d-793b30d09447.png?v=1781875054&width=1920",
+   "imgSource": "shop.sega.com: Sonic The Hedgehog: 35th Anniversary Journal"
   },
   {
    "id": "sega-controller-blanket",
@@ -4479,7 +4667,9 @@
    "console": "Dreamcast",
    "shop": "amazon",
    "source": "https://shop.sega.com/collections/home-office",
-   "stocking": true
+   "stocking": true,
+   "img": "https://shop.sega.com/cdn/shop/files/SEGA-SegaCrazyTaxiClassicEnamelMug-GridImage-2_3-1333x2000-6.jpg?v=1787831133&width=1920",
+   "imgSource": "shop.sega.com: Crazy Taxi Classic Enamel Mug"
   },
   {
    "id": "jet-set-radio-mug",
@@ -4497,7 +4687,9 @@
    "console": "Dreamcast",
    "shop": "amazon",
    "source": "https://shop.sega.com/collections/home-office",
-   "stocking": true
+   "stocking": true,
+   "img": "https://shop.sega.com/cdn/shop/files/Jet-Set-Radio-25th-Anniversary-Mug-GridImage-600x900-4-collab_5c4963ee-8d34-4415-afbe-8ae071cf12fb.png?v=1781095915&width=1920",
+   "imgSource": "shop.sega.com: Jet Set Radio Beat and Gum Graffiti Mug"
   },
   {
    "id": "funko-starters-deluxe",
@@ -4532,7 +4724,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "https://www.techradar.com/gaming/gaming-accessories/12-pokemon-gift-ideas-that-make-up-for-the-lack-of-tcg-stock-trust-me-i-have-a-pikachu-tattoo",
-   "stocking": true
+   "stocking": true,
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw4b331e2f/images/funko/54043-1.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Mew"
   },
   {
    "id": "funko-charmander",
@@ -4550,7 +4744,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
-   "stocking": true
+   "stocking": true,
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dwd0c7e428/images/funko/37603-1.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Charmander"
   },
   {
    "id": "pokemon-starter-plush",
@@ -4567,7 +4763,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://www.bing.com/th?id=OPHS.XLktOTO%2fazTymg474C474&o=5&pid=21.1",
+   "imgSource": "The Retail Market: Pokémon Plush Starter 3 Pack - Charmander, Squirtle & Bulbasaur 8\" Generation On"
   },
   {
    "id": "squishmallow-clefairy",
@@ -4601,7 +4799,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://legacytoys.ca/cdn/shop/files/mattel-mega-pokemon-motion-pikachu-legacy-toys.jpg?v=1762465230&width=300",
+   "imgSource": "legacytoys.ca: MEGA Pokémon Motion Pikachu"
   },
   {
    "id": "snorlax-mug",
@@ -4653,7 +4853,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://uncannybrands.com/cdn/shop/products/TSTE-POK-PK1-022_1024x1024.jpg?v=1666024441",
+   "imgSource": "uncannybrands.com: Pokémon Poké Ball Toaster"
   },
   {
    "id": "my-pokemon-cookbook",
@@ -4670,7 +4872,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://insighteditions.com/cdn/shop/products/84488-106928-cover_2478x.jpg?v=1716017480",
+   "imgSource": "insighteditions.com: My Pokemon Cookbook"
   },
   {
    "id": "pokemon-crochet",
@@ -4688,7 +4892,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
-   "stocking": true
+   "stocking": true,
+   "img": "https://yarnfolk.com/cdn/shop/files/Pokemon_Crochet_Sabrina_Somers_600x.jpg?v=1790957597",
+   "imgSource": "yarnfolk.com: Pokemon Crochet"
   },
   {
    "id": "pokemon-labyrinth",
@@ -4739,7 +4945,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://www.bing.com/th?id=OPHS.FHNkH41quG%2bUQQ474C474&o=5&pid=21.1",
+   "imgSource": "DoorDash: Razer Kraken Kitty V2 Pokemon Gengar Edition Gaming Headset | Target"
   },
   {
    "id": "razer-gengar-mouse",
@@ -4756,7 +4964,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://productimages.microcenter.com/0702206_933622.jpg",
+   "imgSource": "microcenter.com: Razer Cobra RGB Optical Gaming Mouse - Pokemon Gengar Edition"
   },
   {
    "id": "hori-gengar-case",
@@ -4773,7 +4983,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch"
+   "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
+   "img": "https://hypermicro.com/cdn/shop/files/11_11_1063.jpg?v=1787321462&width=1920",
+   "imgSource": "hypermicro.com: Hori - Vault Case (Gengar & Mimikyu) - Gray NSX-095U"
   },
   {
    "id": "gengar-popsocket",
@@ -4843,7 +5055,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/super-mario-bros",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.bing.com/th?id=OPHS.PSdh7gQEIKvizg474C474&o=5&pid=21.1",
+   "imgSource": "www.toynk.com: Nintendo Super Mario Bros. 4-Piece Stackable 3D Coaster Set"
   },
   {
    "id": "mario-coin-lights",
@@ -4860,7 +5074,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://www.toyho.com/images/Product/Large/TY-SRI-SI1508-C.jpg",
+   "imgSource": "toyho.com: Super Mario Bros. Coin String Lights"
   },
   {
    "id": "mario-star-tree-topper",
@@ -4877,7 +5093,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://cdn.faire.com/fastly/bd9c1085469c7863dc16d22bd263dfd9907701a8f0a5bb0c5d54a3e754b282c6.jpeg",
+   "imgSource": "faire.com: Super Mario Super Star Light-Up Tree Topper"
   },
   {
    "id": "mario-40oz-tumbler",
@@ -4928,7 +5146,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://littlebuddytoys.com/wp-content/uploads/2021/01/1244-Bowser_16_Plush.jpg",
+   "imgSource": "littlebuddytoys.com: Bowser 16\" Plush"
   },
   {
    "id": "boo-plush",
@@ -4963,7 +5183,9 @@
    "franchise": "Super Mario",
    "console": "Super Nintendo",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://now.estarland.com/images/products/65/51265/Merchandise-Super-Mario-Yoshi-6-Inch-Orange-Plush-product-image.jpg",
+   "imgSource": "estarland.com: Super Mario Yoshi 6 Inch Orange Plush"
   },
   {
    "id": "yoshi-backpack",
@@ -5015,7 +5237,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.gamesradar.com/best-super-mario-merchandise/",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.bing.com/th?id=OPHS.gZsRWSrN92b%2bLw474C474&o=5&pid=21.1",
+   "imgSource": "usshoppingsos.com: Universal Studios - Super Nintendo World - Pac-N-Flower (Piranha Plant) Plush Ha"
   },
   {
    "id": "nendoroid-mario",
@@ -5032,7 +5256,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.gamesradar.com/best-super-mario-merchandise/"
+   "source": "https://www.gamesradar.com/best-super-mario-merchandise/",
+   "img": "https://www.dandiful.com/cdn/shop/files/good-smile-company-super-mario-nendoroid-figure-reissue-standing-pose_600x.jpg?v=1793457393",
+   "imgSource": "dandiful.com: Super Mario Mario Nendoroid Figure"
   },
   {
    "id": "mario-build-a-level-mug",
@@ -5102,7 +5328,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/pokemon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.bing.com/th?id=OPHS.63nxbU%2bzOa%2fIPA474C474&o=5&pid=21.1",
+   "imgSource": "Faire: Pokemon Charizard Lenticular 16-Oz Carnival Cup, Lid + Straw"
   },
   {
    "id": "gen-one-starters-mug",
@@ -5188,7 +5416,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://joesjapanplushies.com/cdn/shop/files/Eevee_AccompanyBag.jpg?v=1787334560&width=1920",
+   "imgSource": "joesjapanplushies.com: Pokemon China Eevee Companion Series Plush Shoulder Bag"
   },
   {
    "id": "pokemon-backpack",
@@ -5205,7 +5435,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://media.entertainmentearth.com/assets/images/a947205037724b818592fa847c9e5aa3lg.jpg",
+   "imgSource": "entertainmentearth.com: Pokemon Large Character Backpack 5-Piece Set"
   },
   {
    "id": "poke-ball-plush",
@@ -5292,7 +5524,9 @@
    "franchise": "Sonic",
    "console": "Genesis",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/sonic-the-hedgehog"
+   "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
+   "img": "https://shop.sega.com/cdn/shop/files/GridImage-600x9001_762209a5-d763-45f0-9ac5-883639b17c64.png?v=1770887864&width=1920",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: Knuckles Geeki Tikis Mug"
   },
   {
    "id": "geeki-tikis-tails",
@@ -5362,7 +5596,9 @@
    "franchise": "Sonic",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/sonic-the-hedgehog"
+   "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
+   "img": "https://media.gamestop.com/i/gamestop/20010954/Sonic-the-Hedgehog-17-in-Plush-Backpack?$pdp$",
+   "imgSource": "gamestop.com: Sonic the Hedgehog 17-in Plush Backpack"
   },
   {
    "id": "sonic-rc-car",
@@ -5397,7 +5633,9 @@
    "console": "Genesis",
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dwc4eaa120/images/funko/20146-1.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Sonic with Ring"
   },
   {
    "id": "funko-shadow-wings",
@@ -5475,7 +5713,9 @@
    "console": null,
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "img": "https://media.entertainmentearth.com/assets/images/9a6c877348fc4b6abc5f395ffc992c0dlg.jpg",
+   "imgSource": "entertainmentearth.com: Sonic the Hedgehog Sonic with Ring Funko Bitty Pop! Arcade Cabinet"
   },
   {
    "id": "funko-pikachu-waving",
