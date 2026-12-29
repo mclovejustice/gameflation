@@ -2102,22 +2102,6 @@
    "imgSource": "Fred Meyer: Hatchin Yoshi™ Interactive, 1 Ea"
   },
   {
-   "id": "bop-it",
-   "name": "Bop It!",
-   "maker": "Hasbro",
-   "why": "The 1990s shout-along reflex game. Loud, simple and still funny.",
-   "band": "b",
-   "section": "small",
-   "fan": "any",
-   "glyph": "simon",
-   "search": "Bop It game Hasbro",
-   "url": null,
-   "type": "Toys and games",
-   "franchise": null,
-   "console": null,
-   "shop": "amazon"
-  },
-  {
    "id": "grid-studio",
    "name": "Framed console teardown",
    "maker": "Grid Studio",
