@@ -1,0 +1,54 @@
+{
+ "_about": "Research record for the retro store. majorFranchises get every product category checked by scripts/store-coverage.js. notes[franchise][category] records a search that found nothing suitable or needs checking, so a gap is not researched twice. passes is the running log of research batches.",
+ "majorFranchises": [
+  "Pokémon",
+  "Zelda",
+  "Super Mario",
+  "Sonic",
+  "Pac-Man",
+  "Tetris",
+  "Street Fighter",
+  "Mortal Kombat",
+  "Final Fantasy",
+  "Resident Evil",
+  "Metal Gear",
+  "Kirby",
+  "Metroid",
+  "Donkey Kong",
+  "Mega Man",
+  "Castlevania",
+  "Crash Bandicoot",
+  "Tomb Raider",
+  "Doom",
+  "Halo",
+  "Fallout",
+  "Minecraft",
+  "Animal Crossing"
+ ],
+ "notes": {
+  "Sonic": {
+   "Lighting": "Sonic Light with Ring found but it is a Target exclusive; SEGA Logo Lamp is pre-order only (29 Dec)"
+  },
+  "Pokémon": {
+   "Lighting": "Paladone and Etsy pages would not load on 29 Dec; not yet researched"
+  }
+ },
+ "passes": [
+  {
+   "date": "2026-12-28",
+   "what": "Tranche 1: gift guides and maker catalogues (118 gifts)."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Tranche 2: My Arcade, Arcade1Up, Numskull, 8BitDo, Bitmap Books, Etsy markets (198)."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Statues and figures (First 4 Figures in-stock list, Bandai, Funko, amiibo), Casio Pac-Man watches, collector accessories, Hyperkin and Retro Fighters (241)."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Franchise-first pass for Zelda, Pokémon and Sonic: drinkware, puzzles, homeware, books, wooden Etsy pieces; Paladone heat-change mugs (285). Sources: Sega Shop, GamesRadar, TechRadar, ComicBook, GameSpot, Retro Dodo."
+  }
+ ]
+}
