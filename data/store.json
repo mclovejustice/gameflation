@@ -304,7 +304,9 @@
    "console": "NES",
    "shop": "amazon",
    "img": "https://cdn.shopify.com/s/files/1/0621/8894/5585/files/13_d5a3a19e-cbf2-4db7-b828-f0d8ccec4871.jpg",
-   "imgSource": "shop.8bitdo.com: 8BitDo Retro Mechanical Keyboard"
+   "imgSource": "shop.8bitdo.com: 8BitDo Retro Mechanical Keyboard",
+   "asin": "B0CCP8KYGG",
+   "asinTitle": "8Bitdo Retro Mechanical Keyboard, Bluetooth/2.4G/USB-C Hot Swappable Gaming Keyboard With 87 Keys, Dual Super Programmab"
   },
   {
    "id": "pixel-frames",
@@ -410,7 +412,9 @@
    "console": "Arcade",
    "shop": "amazon",
    "img": "https://myarcade.com/cdn/shop/files/Ms.PAC-MAN-Micro-Player-Pro-PDP-01_1024x1024.png?v=1785350386",
-   "imgSource": "myarcade.com: Ms.PAC-MAN Micro Player Pro"
+   "imgSource": "myarcade.com: Ms.PAC-MAN Micro Player Pro",
+   "asin": "B0C63SJG5R",
+   "asinTitle": "My Arcade Pac-Man Micro Player Pro: 6.8\" Handheld Game, Arcade Classics | Retro Gaming, 2.8\" Screen, PAC-MAN Toys"
   },
   {
    "id": "game-and-watch",
@@ -428,7 +432,9 @@
    "console": "Game & Watch",
    "shop": "amazon",
    "img": "https://store.gameinformer.com/cdn/shop/files/045496883041__94856.1599600936.1280.1280.jpg?v=1795539491&width=1920",
-   "imgSource": "store.gameinformer.com: Game & Watch: Super Mario Bros."
+   "imgSource": "store.gameinformer.com: Game & Watch: Super Mario Bros.",
+   "asin": "B08GZ3DRLW",
+   "asinTitle": "Nintendo Game & Watch: Super Mario Bros"
   },
   {
    "id": "neogeo-mini",
@@ -2175,7 +2181,9 @@
    "console": "Arcade",
    "shop": "amazon",
    "img": "https://myarcade.com/cdn/shop/files/Ms.PAC-MAN-Micro-Player-Pro-PDP-01_1024x1024.png?v=1785350386",
-   "imgSource": "myarcade.com: Ms.PAC-MAN Micro Player Pro"
+   "imgSource": "myarcade.com: Ms.PAC-MAN Micro Player Pro",
+   "asin": "B0C63SQ4NG",
+   "asinTitle": "My Arcade Ms. Pac-Man Micro Player Pro: Classic Arcades, 2.75 Inch Screen, Retro Gaming, Games For Kids And Adults"
   },
   {
    "id": "pac-man-joystick-player",
@@ -3113,7 +3121,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "img": "https://muckypaws.com/wp-content/uploads/2022/03/gboperator0-1.jpeg",
-   "imgSource": "muckypaws.com: GB Operator – Preserve Your GameBoy Cartridges – www.muckypaws.com"
+   "imgSource": "muckypaws.com: GB Operator – Preserve Your GameBoy Cartridges – www.muckypaws.com",
+   "asin": "B0DXF6D6BR",
+   "asinTitle": "Epilogue GB Operator ゲームボーイ エミュレーター PCプレイ対応 ゲームボーイ/カラー/アドバンス互換機 セーブデータ管理/バックアップ機能搭載 Windows/Mac/Linux対応【日本語説明書付き】"
   },
   {
    "id": "hyperkin-duke",
@@ -3394,7 +3404,9 @@
    "console": "Atari",
    "shop": "amazon",
    "img": "https://atari.com/cdn/shop/files/3_49733e2d-5ba0-43d8-90ee-e34262adacaa.jpg?v=1793284872&width=1200",
-   "imgSource": "atari.com: Atari Gamestation Mega"
+   "imgSource": "atari.com: Atari Gamestation Mega",
+   "asin": "B0CT65T9TY",
+   "asinTitle": "My Arcade Atari Gamestation Mega: Atari Tabletop, Retro Arcade, 10\" Screen"
   },
   {
    "id": "etsy-hylian-shield",
@@ -4783,7 +4795,7 @@
    "fan": "sega",
    "glyph": "mug",
    "search": "Sonic the Hedgehog Icon Blocks mug",
-   "url": null,
+   "url": "https://shop.sega.com/products/sonic-the-hedgehog-icon-blocks-mug",
    "type": "Drinkware",
    "franchise": "Sonic",
    "console": "Genesis",
@@ -4842,7 +4854,7 @@
    "fan": "sega",
    "glyph": "book",
    "search": "Sonic the Hedgehog Tiny Book",
-   "url": null,
+   "url": "https://shop.sega.com/products/sonic-the-hedgehog-tiny-book",
    "type": "Books",
    "franchise": "Sonic",
    "console": null,
@@ -4862,7 +4874,7 @@
    "fan": "sega",
    "glyph": "book",
    "search": "Sonic the Hedgehog 35th Anniversary Journal",
-   "url": null,
+   "url": "https://shop.sega.com/products/sonic-the-hedgehog-35th-anniversary-journal",
    "type": "Desk and storage",
    "franchise": "Sonic",
    "console": null,
@@ -4882,7 +4894,7 @@
    "fan": "sega",
    "glyph": "pad",
    "search": "SEGA controller throw blanket",
-   "url": null,
+   "url": "https://shop.sega.com/products/sega-controller-holiday-throw-blanket",
    "type": "Homeware",
    "franchise": null,
    "console": "Genesis",
@@ -4901,7 +4913,7 @@
    "fan": "sega",
    "glyph": "mug",
    "search": "Crazy Taxi enamel mug",
-   "url": null,
+   "url": "https://shop.sega.com/products/crazy-taxi-classic-enamel-mug",
    "type": "Drinkware",
    "franchise": null,
    "console": "Dreamcast",
@@ -4921,7 +4933,7 @@
    "fan": "sega",
    "glyph": "mug",
    "search": "Jet Set Radio Beat and Gum graffiti mug",
-   "url": null,
+   "url": "https://shop.sega.com/products/jet-set-radio-beat-and-gum-graffiti-mug",
    "type": "Drinkware",
    "franchise": null,
    "console": "Dreamcast",
@@ -5901,7 +5913,9 @@
    "source": "Parallel product search, 29 Dec 2026",
    "stocking": true,
    "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dwc4eaa120/images/funko/20146-1.png?sw=800&sh=800",
-   "imgSource": "funko.com: Pop! Sonic with Ring"
+   "imgSource": "funko.com: Pop! Sonic with Ring",
+   "asin": "B0764G47JY",
+   "asinTitle": "POP Funko Games: Sonic The Hedgehog - Sonic with Ring"
   },
   {
    "id": "funko-shadow-wings",
@@ -5981,7 +5995,9 @@
    "source": "Parallel product search, 29 Dec 2026",
    "stocking": true,
    "img": "https://media.entertainmentearth.com/assets/images/9a6c877348fc4b6abc5f395ffc992c0dlg.jpg",
-   "imgSource": "entertainmentearth.com: Sonic the Hedgehog Sonic with Ring Funko Bitty Pop! Arcade Cabinet"
+   "imgSource": "entertainmentearth.com: Sonic the Hedgehog Sonic with Ring Funko Bitty Pop! Arcade Cabinet",
+   "asin": "B0DLDQBKBR",
+   "asinTitle": "Funko Bitty Arcade: Sonic the Hedgehog - Sonic"
   },
   {
    "id": "funko-pikachu-waving",
@@ -5999,7 +6015,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "asin": "B07XYKSNXL",
+   "asinTitle": "POP Funko Games: Pokémon - Pikachu (Waving)"
   },
   {
    "id": "funko-charizard",
@@ -6155,7 +6173,9 @@
    "source": "Parallel product search, 29 Dec 2026",
    "stocking": true,
    "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw4ef27aa3/images/funko/upload/1/93684_MetalGear_S2_SolidSnake_POP_GLAM-WEB.png?sw=800&sh=800",
-   "imgSource": "funko.com: Pop! Solid Snake"
+   "imgSource": "funko.com: Pop! Solid Snake",
+   "asin": "B0G2384N97",
+   "asinTitle": "POP Funko Games: Metal Gear Solid - Solid Snake"
   },
   {
    "id": "funko-snake-in-box",
@@ -6270,7 +6290,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "asin": "B0BVXNXL8V",
+   "asinTitle": "The Legend of Zelda Link (Tears of the Kingdom) amiibo"
   },
   {
    "id": "amiibo-link-oot",
@@ -6289,7 +6311,9 @@
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
    "img": "https://www.bing.com/th?id=OPHS.co0zwCxBr%2b%2bwEA474C474&o=5&pid=21.1",
-   "imgSource": "Walmart: Nintendo Link: Ocarina Of Time Amiibo - Nintendo - Nintendo Wii-U"
+   "imgSource": "Walmart: Nintendo Link: Ocarina Of Time Amiibo - Nintendo - Nintendo Wii-U",
+   "asin": "B01LC9A6M4",
+   "asinTitle": "Amiibo Link Ocarina of Time (The Legend of Zelda Series) [Japan Import]"
   },
   {
    "id": "amiibo-wolf-link",
@@ -6306,7 +6330,9 @@
    "franchise": "Zelda",
    "console": "GameCube",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "asin": "B019MOCBCY",
+   "asinTitle": "Wolf Link amiibo (Nintendo Wii U/Nintendo 3DS/Nintendo Switch)"
   },
   {
    "id": "amiibo-toon-link",
@@ -6340,7 +6366,9 @@
    "franchise": "Zelda",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "asin": "B07TB1KW7S",
+   "asinTitle": "amiibo Link (Link's Awakening) (Nintendo Switch) [video game]"
   },
   {
    "id": "amiibo-8-bit-link",
@@ -6357,7 +6385,9 @@
    "franchise": "Zelda",
    "console": "NES",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "asin": "B01LDWMIAI",
+   "asinTitle": "Nintendo 8-Bit Link: The Legend Of Zelda Amiibo - Nintendo Wii U"
   },
   {
    "id": "amiibo-meta-knight",
@@ -6633,7 +6663,9 @@
    "console": "PlayStation",
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "asin": "B0G233FKJY",
+   "asinTitle": "POP Funko Games: Resident Evil - Jill Valentine"
   },
   {
    "id": "fanattik-leon-ingot",
