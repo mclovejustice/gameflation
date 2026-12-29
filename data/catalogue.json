@@ -8592,12 +8592,18 @@
      "currency": "JPY",
      "date": "1988-11-27",
      "dateSource": "wikipedia",
-     "amount": 7000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Altered_Beast"
+     "amount": 5800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists 獣王記 (G-4001), released 27 November 1988, at ¥5,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Altered_Beast",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): 獣王記, G-4001",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -8706,12 +8712,18 @@
      "currency": "JPY",
      "date": "1990-11-21",
      "dateSource": "wikipedia",
-     "amount": 7800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse"
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists アイラブミッキーマウス ふしぎのお城大冒険 (G-4042), released 21 November 1990, at ¥4,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): アイラブミッキーマウス ふしぎのお城大冒険, G-4042",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -8829,12 +8841,18 @@
      "currency": "JPY",
      "date": "1995-09-01",
      "dateSource": "wikipedia",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Comix_Zone"
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists コミックスゾーン (G-4132), released 1 September 1995, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Comix_Zone",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): コミックスゾーン, G-4132",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -9013,12 +9031,18 @@
      "currency": "JPY",
      "date": "1994-02-18",
      "dateSource": "wikipedia",
-     "amount": 9800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Eternal_Champions"
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists エターナルチャンピオンズ (G-4114), released 18 February 1994, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Eternal_Champions",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): エターナルチャンピオンズ, G-4114",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -9071,12 +9095,18 @@
      "currency": "JPY",
      "date": "1989-08-03",
      "dateSource": "wikipedia",
-     "amount": 7800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists 大魔界村 (G-4013), released 3 August 1989, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Ghouls_%27n_Ghosts",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): 大魔界村, G-4013",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -9129,12 +9159,18 @@
      "currency": "JPY",
      "date": "1989-12-23",
      "dateSource": "wikipedia",
-     "amount": 7000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Golden_Axe_%28video_game%29"
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ゴールデンアックス (G-4018), released 23 December 1989, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Golden_Axe_%28video_game%29",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ゴールデンアックス, G-4018",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -9187,12 +9223,18 @@
      "currency": "JPY",
      "date": "1991-12-27",
      "dateSource": "wikipedia",
-     "amount": 8000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Golden_Axe_II"
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ゴールデンアックスⅡ (G-4062), released 27 December 1991, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Golden_Axe_II",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ゴールデンアックスⅡ, G-4062",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -9253,12 +9295,18 @@
      "currency": "JPY",
      "date": "1993-06-25",
      "dateSource": "wikipedia",
-     "amount": 9000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Golden_Axe_III"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ゴールデンアックスⅢ (G-4093), released 25 June 1993, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Golden_Axe_III",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ゴールデンアックスⅢ, G-4093",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -9321,12 +9369,18 @@
      "currency": "JPY",
      "date": "1993-09-10",
      "dateSource": "wikipedia",
-     "amount": 8800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gunstar_Heroes"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ガンスターヒーローズ (G-4103), released 10 September 1993, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gunstar_Heroes",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ガンスターヒーローズ, G-4103",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ],
    "homeDesc": "Treasure's debut. Insane action, combinable weapons."
@@ -9442,12 +9496,18 @@
      "currency": "JPY",
      "date": "1992-05-29",
      "dateSource": "wikipedia",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Chameleon"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists カメレオンキッド (G-4070), released 29 May 1992, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Chameleon",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): カメレオンキッド, G-4070",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10126,11 +10186,17 @@
      "date": "1989-03-21",
      "dateSource": "wikipedia",
      "amount": 8800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_II"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ファンタシースターⅡ 還らざる時の終わりに (G-5501), released 21 March 1989, at ¥8,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_II",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ファンタシースターⅡ 還らざる時の終わりに, G-5501",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10183,12 +10249,18 @@
      "currency": "JPY",
      "date": "1990-04-21",
      "dateSource": "wikipedia",
-     "amount": 8800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III"
+     "amount": 8700,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists 時の継承者 ファンタシースターⅢ (G-5503), released 21 April 1990, at ¥8,700. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): 時の継承者 ファンタシースターⅢ, G-5503",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10250,11 +10322,17 @@
      "currency": "JPY",
      "date": "1993-12-17",
      "dateSource": "Sega Retro release table, citing Sega's Mega Drive software list",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "Sega Retro lists ¥8,800 without a citation, so it is not used. The earlier ¥9,800 figure was an unchecked estimate and has been removed."
+     "amount": 8800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ファンタシースター 千年紀の終りに (G-5524), released 17 December 1993, at ¥8,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ファンタシースター 千年紀の終りに, G-5524",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10306,11 +10384,17 @@
      "currency": "JPY",
      "date": "1995",
      "dateSource": "original-dataset",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet."
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists リスター・ザ・シューティングスター (G-4126), released 17 February 1995, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): リスター・ザ・シューティングスター, G-4126",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10531,12 +10615,18 @@
      "currency": "JPY",
      "date": "1993-07-23",
      "dateSource": "wikipedia",
-     "amount": 9000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ザ・スーパー忍Ⅱ (G-4085), released 23 July 1993, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ザ・スーパー忍Ⅱ, G-4085",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10589,12 +10679,18 @@
      "currency": "JPY",
      "date": "1994-10-18",
      "dateSource": "wikipedia",
-     "amount": 9000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles"
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ソニック＆ナックルズ (G-4124), released 18 October 1994, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ソニック＆ナックルズ, G-4124",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10704,12 +10800,18 @@
      "currency": "JPY",
      "date": "1993-12-10",
      "dateSource": "wikipedia",
-     "amount": 8000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ソニックスピンボール (G-4112), released 10 December 1993, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ソニックスピンボール, G-4112",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10768,11 +10870,17 @@
      "currency": "JPY",
      "date": "1991",
      "dateSource": "original-dataset",
-     "amount": 7800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ソニック・ザ・ヘッジホッグ (G-4049), released 26 July 1991, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ソニック・ザ・ヘッジホッグ, G-4049",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ],
    "homeDesc": "The blue blur arrives. Sonic vs Mario was THE console war of the early 90s."
@@ -10825,12 +10933,18 @@
      "currency": "JPY",
      "date": "1992-11-21",
      "dateSource": "wikipedia",
-     "amount": 7800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ソニック・ザ・ヘッジホッグ２ (G-4088), released 21 November 1992, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ソニック・ザ・ヘッジホッグ２, G-4088",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ],
    "homeDesc": "Tails joins the party. Chemical Plant Zone. The spin dash."
@@ -10884,12 +10998,18 @@
      "currency": "JPY",
      "date": "1994-05-27",
      "dateSource": "wikipedia",
-     "amount": 9000,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3"
+     "amount": 5800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ソニック・ザ・ヘッジホッグ３ (G-5531), released 27 May 1994, at ¥5,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ソニック・ザ・ヘッジホッグ３, G-5531",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -10999,12 +11119,18 @@
      "currency": "JPY",
      "date": "1991-08-02",
      "dateSource": "wikipedia",
-     "amount": 7800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_%28video_game%29"
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ベア・ナックル 怒りの鉄拳 (G-4050), released 2 August 1991, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_%28video_game%29",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ベア・ナックル 怒りの鉄拳, G-4050",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -11066,12 +11192,18 @@
      "currency": "JPY",
      "date": "1993-01-14",
      "dateSource": "wikipedia",
-     "amount": 8500,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_2"
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ベア・ナックルⅡ 死闘への鎮魂歌 (G-4091), released 14 January 1993, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_2",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ベア・ナックルⅡ 死闘への鎮魂歌, G-4091",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ],
    "homeDesc": "The definitive beat'em up. Yuzo Koshiro's best work."
@@ -11124,12 +11256,18 @@
      "currency": "JPY",
      "date": "1994-03-18",
      "dateSource": "wikipedia",
-     "amount": 9800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_3"
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists ベア・ナックルⅢ (G-4116), released 18 March 1994, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_3",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ベア・ナックルⅢ, G-4116",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -11296,12 +11434,18 @@
      "currency": "JPY",
      "date": "1992-03-13",
      "dateSource": "wikipedia",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/ToeJam_%26_Earl"
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "note": "Sega's own Mega Drive history page lists トージャム＆アール (G-4066), released 13 March 1992, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/ToeJam_%26_Earl",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): トージャム＆アール, G-4066",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -57942,13 +58086,17 @@
      "currency": "JPY",
      "date": "1992-03-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥8,700 for JP but gives no citation, so not used."
+     "amount": 8700,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): シャイニング・フォース 神々の遺産, G-5512",
+     "note": "Sega's own Mega Drive history page lists シャイニング・フォース 神々の遺産 (G-5512), released 20 March 1992, at ¥8,700. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58010,13 +58158,17 @@
      "currency": "JPY",
      "date": "1993-10-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥8,800 for JP but gives no citation, so not used."
+     "amount": 8800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): シャイニング・フォースⅡ 古えの封印, G-5521",
+     "note": "Sega's own Mega Drive history page lists シャイニング・フォースⅡ 古えの封印 (G-5521), released 1 October 1993, at ¥8,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58078,13 +58230,17 @@
      "currency": "JPY",
      "date": "1993-07-30",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥6,800 for JP but gives no citation, so not used."
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): エコー・ザ・ドルフィン, G-4106",
+     "note": "Sega's own Mega Drive history page lists エコー・ザ・ドルフィン (G-4106), released 30 July 1993, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58146,13 +58302,17 @@
      "currency": "JPY",
      "date": "1990-06-30",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥5,500 for JP but gives no citation, so not used."
+     "amount": 5500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): コラムス, G-4035",
+     "note": "Sega's own Mega Drive history page lists コラムス (G-4035), released 30 June 1990, at ¥5,500. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58350,13 +58510,17 @@
      "currency": "JPY",
      "date": "1994-12-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥8,800 for JP but gives no citation, so not used."
+     "amount": 8800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ストーリー・オブ・トア 光を継ぐ者, G-5543",
+     "note": "Sega's own Mega Drive history page lists ストーリー・オブ・トア 光を継ぐ者 (G-5543), released 9 December 1994, at ¥8,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58486,13 +58650,17 @@
      "currency": "JPY",
      "date": "1991-03-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥8,700 for JP but gives no citation, so not used."
+     "amount": 8700,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): シャイニング＆ザ・ダクネス, G-5506",
+     "note": "Sega's own Mega Drive history page lists シャイニング＆ザ・ダクネス (G-5506), released 29 March 1991, at ¥8,700. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58554,13 +58722,17 @@
      "currency": "JPY",
      "date": "1994-08-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥6,800 for JP but gives no citation, so not used."
+     "amount": 6800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ダイナマイトヘッディー, G-4117",
+     "note": "Sega's own Mega Drive history page lists ダイナマイトヘッディー (G-4117), released 5 August 1994, at ¥6,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58622,13 +58794,17 @@
      "currency": "JPY",
      "date": "1989-02-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥5,500 for JP but gives no citation, so not used."
+     "amount": 5500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): アレックスキッド 天空魔城, G-4004",
+     "note": "Sega's own Mega Drive history page lists アレックスキッド 天空魔城 (G-4004), released 10 February 1989, at ¥5,500. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58690,13 +58866,17 @@
      "currency": "JPY",
      "date": "1989-12-02",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥6,000 for JP but gives no citation, so not used."
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ザ・スーパー忍, G-4019",
+     "note": "Sega's own Mega Drive history page lists ザ・スーパー忍 (G-4019), released 2 December 1989, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58758,13 +58938,17 @@
      "currency": "JPY",
      "date": "1990-09-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥7,000 for JP but gives no citation, so not used."
+     "amount": 7000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ストライダー飛竜, G-4037",
+     "note": "Sega's own Mega Drive history page lists ストライダー飛竜 (G-4037), released 29 September 1990, at ¥7,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -58962,13 +59146,17 @@
      "currency": "JPY",
      "date": "1994-03-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥9,800 for JP but gives no citation, so not used."
+     "amount": 9800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): バーチャレーシング, G-7001",
+     "note": "Sega's own Mega Drive history page lists バーチャレーシング (G-7001), released 18 March 1994, at ¥9,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -59030,13 +59218,17 @@
      "currency": "JPY",
      "date": "1991-08-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥7,000 for JP but gives no citation, so not used."
+     "amount": 7000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): アウトラン, G-4052",
+     "note": "Sega's own Mega Drive history page lists アウトラン (G-4052), released 9 August 1991, at ¥7,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -59166,13 +59358,17 @@
      "currency": "JPY",
      "date": "1990-08-25",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥6,000 for JP but gives no citation, so not used."
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): マイケルジャクソンズ ムーンウォーカー, G-4028",
+     "note": "Sega's own Mega Drive history page lists マイケルジャクソンズ ムーンウォーカー (G-4028), released 25 August 1990, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -59234,13 +59430,17 @@
      "currency": "JPY",
      "date": "1995-03-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥7,800 for JP but gives no citation, so not used."
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ミッキーマニア, G-4131",
+     "note": "Sega's own Mega Drive history page lists ミッキーマニア (G-4131), released 31 March 1995, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -59914,13 +60114,17 @@
      "currency": "JPY",
      "date": "1995-05-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥7,800 for JP but gives no citation, so not used."
+     "amount": 7800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): ライトクルセイダー, G-5545",
+     "note": "Sega's own Mega Drive history page lists ライトクルセイダー (G-5545), released 26 May 1995, at ¥7,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -60118,13 +60322,17 @@
      "currency": "JPY",
      "date": "1988-10-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥5,800 for JP but gives no citation, so not used."
+     "amount": 5800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): スペースハリアーⅡ, G-4002",
+     "note": "Sega's own Mega Drive history page lists スペースハリアーⅡ (G-4002), released 29 October 1988, at ¥5,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -60186,13 +60394,17 @@
      "currency": "JPY",
      "date": "1989-10-06",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥6,000 for JP but gives no citation, so not used."
+     "amount": 6000,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): スーパーハングオン, G-4011",
+     "note": "Sega's own Mega Drive history page lists スーパーハングオン (G-4011), released 6 October 1989, at ¥6,000. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   },
@@ -64198,13 +64410,17 @@
      "currency": "JPY",
      "date": "1991-12-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists ¥4,800 for JP but gives no citation, so not used."
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/megadrive/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega, Mega Drive software list (Sega-published cartridges): アイラブドナルドダック グルジア王の秘宝, G-4054",
+     "note": "Sega's own Mega Drive history page lists アイラブドナルドダック グルジア王の秘宝 (G-4054), released 20 December 1991, at ¥4,800. This is a retrospective official list, not a period advert, and it does not say whether consumption tax is included.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
+     }
     }
    ]
   }
