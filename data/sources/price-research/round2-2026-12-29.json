@@ -940,12 +940,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 119 (January 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20119_djvu.txt",
+  "note": "Review box: Format PlayStation2; Publisher Square; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "Dragon Quest VIII: Journey of the Cursed King",
@@ -976,12 +976,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PSW (PlayStation World, UK) issue 61, c. late Oct 2004, page unknown",
+  "url": "https://archive.org/stream/PSWUK/PSW%20(UK)%2061_djvu.txt",
+  "note": "Review details-box price. Verbatim (under Madden NFL 2005): 'OUT: NOW / PRICE: £39.99 / PLAYERS: 1-4 / ONLINE: YES'. OCR read via WebFetch."
  },
  {
   "title": "Tekken 4",
@@ -1024,12 +1024,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 45,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 91 (December 2000), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20091_djvu.txt",
+  "note": "Review info box: Format PlayStation2; Price £45; Release November 24 Another source found gives 44.99."
  },
  {
   "title": "God of War II",
@@ -1072,12 +1072,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 126 (August 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20126_djvu.txt",
+  "note": "Review box, OCR shows E40 for £40: Format PlayStation2; Publisher SCEE; Price E40; Release Out now. Review price likely for camera bundle (as sold), not verified in box"
  },
  {
   "title": "Madden NFL 2004",
@@ -1108,12 +1108,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper/news roundup",
+  "source": "NBC News holiday 2002 gift guide",
+  "url": "https://www.nbcnews.com/id/wbna3078919",
+  "note": "roundup list price in launch holiday season (game released Nov 2002); article undated on page Not independently re-checked."
  },
  {
   "title": "Ratchet & Clank",
@@ -1132,12 +1132,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Multiformat review box: Format PS2 (version tested), GC, Xbox, PC; Publisher Electronic Arts; Price £40 Not independently re-checked."
  },
  {
   "title": "Star Wars: Battlefront",
@@ -1156,12 +1156,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PSW (PlayStation World, UK) issue 61, c. late Oct 2004, page unknown",
+  "url": "https://archive.org/stream/PSWUK/PSW%20(UK)%2061_djvu.txt",
+  "note": "Review details-box price. Verbatim (under Star Wars Battlefront): 'OUT: NOW / PRICE: £39.99 / PLAYERS: 1-32 / ONLINE: YES'."
  },
  {
   "title": "Star Wars: Battlefront II",
@@ -1276,12 +1276,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Sony release of 2 Nov 2004 checked: no price stated."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper roundup",
+  "source": "Deseret News gift suggestions, 2004-11-28",
+  "url": "https://www.deseret.com/2004/11/28/19863465/gamer-on-your-gift-list-may-like-these-suggestions",
+  "note": "also $39.99 in NBC News wbna6521017 Not independently re-checked."
  },
  {
   "title": "Ratchet & Clank: Up Your Arsenal",
@@ -1336,12 +1336,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Sony release of 11 Nov 2003 checked: no price stated."
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "newspaper roundup",
+  "source": "Deseret News, \"The gift of games\", 2003-12-08",
+  "url": "https://www.deseret.com/2003/12/8/19799760/the-gift-of-games/",
+  "note": "printed list price about 1 month after launch Not independently re-checked."
  },
  {
   "title": "Sonic Heroes",
@@ -1540,24 +1540,24 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Multiformat review box: Format PS2 (version tested), Xbox, GC; Price £40; Release November 28 Not independently re-checked."
  },
  {
   "title": "The Lord of the Rings: The Two Towers",
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 45,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 117 (December 2002), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20117_djvu.txt",
+  "note": "Review box: Format PS2 (version tested), Xbox (US only); Publisher Electronic Arts; Price £45; Release November (OCR) Not independently re-checked."
  },
  {
   "title": "Driver 3",
@@ -1588,12 +1588,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Multiformat review box (Xbox version tested): Format Xbox, PS2; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "Devil May Cry 3: Dante's Awakening",
@@ -1684,12 +1684,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "SCEA launch, marketing and E3 releases and GameZone reprint give no game price (only $29.99 for the standalone headset)."
+  "amount": 50.0,
+  "status": "documented",
+  "sourceType": "newspaper roundup",
+  "source": "Deseret News, \"The gift of games\", 2003-12-08",
+  "url": "https://www.deseret.com/2003/12/8/19799760/the-gift-of-games/",
+  "note": "printed as $50 (probably rounded $49.99); headset bundle status not stated Not independently re-checked."
  },
  {
   "title": "SOCOM II U.S. Navy SEALs",
@@ -1816,24 +1816,24 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Activision release and Nintendo World Report reprint give no price."
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "newspaper roundup",
+  "source": "Deseret News, \"The gift of games\", 2003-12-08",
+  "url": "https://www.deseret.com/2003/12/8/19799760/the-gift-of-games/",
+  "note": "one price given for Xbox, GameCube, PS2 Not independently re-checked."
  },
  {
   "title": "True Crime: Streets of LA",
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "DVDfever prints £39.99 only on its Xbox review; not used for PS2."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Multiformat review box: Format PS2 (version tested), Xbox, GC; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "007: Agent Under Fire",
@@ -1864,12 +1864,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "publisher press document",
+  "source": "Capcom sales sheet/release, E3 2001 press CD",
+  "url": "https://discmaster.textfiles.com/file/18466/Capcom_E3_2001_Press_CD.bin/onimusha/onimushasales.doc/onimushasales.pdf",
+  "note": "publisher suggested retail price; archived press CD doc dated around E3 2001, after March 2001 launch Not independently re-checked."
  },
  {
   "title": "Onimusha: Warlords",
@@ -1924,12 +1924,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PSW (PlayStation World, UK) issue 61, c. late Oct 2004, p6",
+  "url": "https://archive.org/stream/PSWUK/PSW%20(UK)%2061_djvu.txt",
+  "note": "Pre-release review details box: 'PRICE £39.99', publisher THQ, developer Yuke's, out November."
  },
  {
   "title": "ATV Offroad Fury",
@@ -2188,12 +2188,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Midway pre-launch release (GameZone) and a 2002 review give no price."
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "Deseret News review, 2003-01-01",
+  "url": "https://www.deseret.com/2003/1/1/19696688/latest-mortal-kombat-is-fun-game-for-mature-players/",
+  "note": "printed list price Not independently re-checked."
  },
  {
   "title": "Yakuza",
@@ -2284,12 +2284,12 @@
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine review price box",
+  "source": "Nintendo Official Magazine (UK) issue 127 (2003)",
+  "url": "https://archive.org/stream/nom127/NOM%20%23127_djvu.txt",
+  "note": "Review box price £39.99, publisher Infogrames"
  },
  {
   "title": "Resident Evil",
@@ -2356,24 +2356,24 @@
   "platform": "gc",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Namco ship releases give no price (only a forum comment)."
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "Pittsburgh Post-Gazette, GameDaze column, 26 Sep 2003",
+  "url": "https://post-gazette.com/business/tech-news/2003/09/26/GameDaze-Soul-Calibur-II-Tom-Clancy-s-Ghost-Recon/stories/200309260023",
+  "note": "Review-listed price one month after launch; column gives one price ($49.99) for Xbox, PS2 and GameCube editions, so GameCube is named explicitly. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "Mario Superstar Baseball",
   "platform": "gc",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Nintendo launch release (29 August 2005) gives no price."
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Spokesman-Review, 2005-09-09",
+  "url": "https://www.spokesman.com/stories/2005/sep/09/catch-mario-baseball-fever",
+  "note": "review listing price at launch Not independently re-checked."
  },
  {
   "title": "Mario Superstar Baseball",
@@ -2392,12 +2392,12 @@
   "platform": "gc",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "GameSpot ship news gives no price."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "MSNBC/NBC News holiday games guide, 2003 season (page shows no date)",
+  "url": "https://www.nbcnews.com/id/wbna3678308",
+  "note": "Holiday-2003 guide price, about two months after October launch. Listed as \"Viewtiful Joe\": GameCube, $39.99. Date inferred from content. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "Tales of Symphonia",
@@ -2440,12 +2440,12 @@
   "platform": "gc",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Nintendo launch release (8 February 2006) gives no price."
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "news article",
+  "source": "N-Sider, \"Chibi-Robo charges up Nintendo GameCube\", Feb 2006",
+  "url": "https://nsidr.com/archive/chibi-robo-charges-up-nintendo-gamecube",
+  "note": "states now available for $49.99; likely based on Nintendo announcement Not independently re-checked."
  },
  {
   "title": "Chibi-Robo!",
@@ -2488,12 +2488,12 @@
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Found only the US SRP ($49.99); no GBP price."
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine buyer's guide",
+  "source": "Nintendo Official Magazine (UK) issue 117 (2002), TNT Buyer's Guide",
+  "url": "https://archive.org/stream/nom117/NOM%20%23117_djvu.txt",
+  "note": "Buyer's guide: \"Price £44.99\" (Activision). Same issue Special Reserve advert lists it at advertised price 39.99. Caveat: issue 119 buyer's guide shows \"Price £29.99\" (format of that entry unverified)"
  },
  {
   "title": "SSX Tricky",
@@ -2524,12 +2524,12 @@
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 35,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 130 (December 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20130_djvu.txt",
+  "note": "Review info box price (OCR, via WebFetch): Format GameCube; Publisher Sega; Developer Sonic Team; Price £35; Release November 7"
  },
  {
   "title": "Spider-Man 2",
@@ -2560,24 +2560,24 @@
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "N-Europe launch news gives only a euro price (about 60 euros)."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Nintendo Official Magazine (UK) issue 159, c. Nov 2005, page unknown",
+  "url": "https://archive.org/stream/nom159/NOM%20%23159_djvu.txt",
+  "note": "Review Game Info box; listed under UK title Dancing Stage: Mario Mix. Verbatim: \"Out: OCTOBER 28TH / Price: £39.99 / Players: 1-2 / Publisher: NINTENDO\". Price may include dance mat bundle."
  },
  {
   "title": "NBA Street Vol. 2",
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine review price box",
+  "source": "Nintendo Official Magazine (UK) issue 129 (2003)",
+  "url": "https://archive.org/stream/nom129/NOM%20%23129_djvu.txt",
+  "note": "Review box: \"Price: £39.99\", publisher EA"
  },
  {
   "title": "Pokémon Ruby and Sapphire",
@@ -2668,12 +2668,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Checked GameSpot (7 Mar 2001), GameZone and Game Developer launch articles: they give only a range for all launch software ($29.95-$39.95 / $29.99-$39.99), no per-game price; title-specific searches found none."
+  "amount": 29.95,
+  "status": "documented",
+  "sourceType": "newspaper news",
+  "source": "Deseret News, 2001-06-06",
+  "url": "https://www.deseret.com/2001/6/6/19589950/nintendo-spends-25-million-on-game-boy-push/",
+  "note": "launch price stated at GBA launch Not independently re-checked."
  },
  {
   "title": "Super Mario Advance",
@@ -2956,12 +2956,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Searched Konami announcements; NWR news fetched had no price (used-market pages ignored)."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "Jae-Ha Kim holiday gift list, Chicago Sun-Times, 22 Dec 2002 (reprinted on jaehakim.com)",
+  "url": "https://jaehakim.com/?p=1737",
+  "note": "Newspaper-listed price about two months after launch, not a launch-day MSRP. Listed as \"Yu-Gi-Oh: The Eternal Duelist Soul\" $29.99 under Game Boy Advance. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "Frogger's Adventures: Temple of the Frog",
@@ -3028,12 +3028,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Nintendo Official Magazine (UK) issue 152, April 2005, page unknown",
+  "url": "https://archive.org/stream/nom152/NOM%20%23152_djvu.txt",
+  "note": "Review Game Info box. Verbatim: \"Out: MAY 6TH / Price: £29.99 / Players: 1 / Publisher: SQUARE ENIX\" (under Kingdom Hearts: Chain of Memories)."
  },
  {
   "title": "Kirby & the Amazing Mirror",
@@ -3064,12 +3064,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Searched web for release-time announcements and price (WebSearch); no result showed a price."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Spokesman-Review, 2004-06-11",
+  "url": "https://www.spokesman.com/stories/2004/jun/11/mario-back-to-battle-old-primate-nemesis/",
+  "note": "review listing price at launch Not independently re-checked."
  },
  {
   "title": "Mario vs. Donkey Kong",
@@ -3100,12 +3100,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Fetched THQ ships release on NWR and Worthplaying (Nov 2004): no price."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "Deseret News holiday gift list, 28 Nov 2004",
+  "url": "https://www.deseret.com/2004/11/28/19863465/gamer-on-your-gift-list-may-like-these-suggestions",
+  "note": "Newspaper-listed price in launch month. Platforms and prices listed in order (GameCube, Game Boy Advance, PS2: $39.99, $29.99, $39.99); GBA = $29.99. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "The Incredibles",
@@ -3148,12 +3148,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Fetched EA ships release (NWR, 15 Nov 2002): no price."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "MSNBC/NBC News holiday game guide (holiday 2002; page shows no date)",
+  "url": "https://www.nbcnews.com/id/wbna3078919",
+  "note": "Holiday-2002 guide price, weeks after launch; guide lists Xbox at $49.99 and names PC and Game Boy Advance versions at $29.99. Publication date inferred from content. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "Harry Potter and the Chamber of Secrets",
@@ -3208,12 +3208,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Searched web for release-time announcements and price (WebSearch); no result showed a price."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "MSNBC/NBC News holiday games guide, 2003 season (page shows no date)",
+  "url": "https://www.nbcnews.com/id/wbna3678308",
+  "note": "Holiday-2003 guide price, about six months after May 2003 launch; not a launch-day MSRP. Listed for Game Boy Advance. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "WarioWare, Inc.: Mega Microgames!",
@@ -3232,12 +3232,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Checked GameSpot (7 Mar 2001), GameZone and Game Developer launch articles: they give only a range for all launch software ($29.95-$39.95 / $29.99-$39.99), no per-game price; title-specific searches found none."
+  "amount": 29.95,
+  "status": "documented",
+  "sourceType": "newspaper news",
+  "source": "Deseret News, 2001-06-06",
+  "url": "https://www.deseret.com/2001/6/6/19589950/nintendo-spends-25-million-on-game-boy-push/",
+  "note": "launch price stated at GBA launch Not independently re-checked."
  },
  {
   "title": "F-Zero: Maximum Velocity",
@@ -3268,12 +3268,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched Sega Retro (site blocks automated reading) and general results; no GBP launch price seen."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine review price box",
+  "source": "Nintendo Official Magazine (UK) issue 127 (2003)",
+  "url": "https://archive.org/stream/nom127/NOM%20%23127_djvu.txt",
+  "note": "Review box price £29.99, publisher Infogrames"
  },
  {
   "title": "Spyro: Season of Ice",
@@ -3436,12 +3436,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched Microsoft/UK release queries and fetched the Pocket-lint Xbox review; no price printed."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 132 (January 2004), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20132_djvu.txt",
+  "note": "Review box: Format Xbox; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "Ninja Gaiden",
@@ -3688,12 +3688,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for a UK review or news page printing a price (including DVDfever); no price for this Xbox title was seen."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Multiformat review box (PS2 version tested; single price for all listed formats, incl. Xbox): Format PS2, GC, Xbox, PC; Price £40. Moderate doubt for Xbox-specific price Not independently re-checked."
  },
  {
   "title": "Advance Wars",
@@ -3748,12 +3748,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine review price box",
+  "source": "Nintendo Official Magazine (UK) issue 143 (2004)",
+  "url": "https://archive.org/stream/nom143/NOM%20%23143_djvu.txt",
+  "note": "Review box: \"Price: £29.99\" / Publisher: Nintendo / \"Cart save\"; format inferred from cart save and review context"
  },
  {
   "title": "Castlevania: Aria of Sorrow",
@@ -3772,12 +3772,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Checked GameSpot (7 Mar 2001), GameZone and Game Developer launch articles: they give only a range for all launch software ($29.95-$39.95 / $29.99-$39.99), no per-game price; title-specific searches found none."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "press-release",
+  "source": "Konami press release \"Evil Lurks in Konami's Castlevania: Circle of the Moon for GBA\" (SPOnG, 23 May 2001)",
+  "url": "https://spong.com/press_release/1646/Evil-Lurks-In-Konamis-Castlevania-Circle-Of-The-Moon-For-Gba",
+  "note": "Pre-launch suggested retail price, North America. \"set to release in North America in June 2001 for a suggested retail price of $39.99.\" (sentence mentions 'game and system'; $39.99 cannot be the system, which was $99.99) Not independently re-checked."
  },
  {
   "title": "Castlevania: Circle of the Moon",
@@ -3844,12 +3844,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Checked GameSpot (7 Mar 2001), GameZone and Game Developer launch articles: they give only a range for all launch software ($29.95-$39.95 / $29.99-$39.99), no per-game price; title-specific searches found none."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "GameSpot, \"Tony Hawk's Pro Skater 2 in Stores\"",
+  "url": "https://www.gamespot.com/articles/tony-hawks-pro-skater-2-in-stores/1100-2649056/",
+  "note": "Suggested retail price. \"now available in stores for a suggested retail price of US$39.99.\" GBA launch article. Not independently re-checked."
  },
  {
   "title": "Tony Hawk's Pro Skater 2",
@@ -4072,12 +4072,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "DVDfever's Mech Assault page prints £19.99, which looks like a later or budget price rather than launch, so not used."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 118 (Christmas 2002), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20118_djvu.txt",
+  "note": "Review box: Format Xbox; Publisher Microsoft Game Studios; Developer Day 1 Studios; Price £40; Release Out now. Note: Edge 120 has a separate Xbox Live review box at £45 (OCR) Not independently re-checked."
  },
  {
   "title": "Crimson Skies: High Road to Revenge",
@@ -4096,12 +4096,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Covered only by shared multi-title or DVDfever searches (no full three title-specific searches); no UK price for this Xbox title was seen."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Review box (title OCR-garbled as Grimson Skies; body confirms): Format Xbox; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "Oddworld: Munch's Oddysee",
@@ -4300,12 +4300,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched UK price queries (£129.99 figure was only in my search wording, not seen on a page) and DVDfever; no price seen."
+  "amount": 130,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 122 (April 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20122_djvu.txt",
+  "note": "Review box: Format Xbox; Publisher Microsoft; Price £130 (bundle with controller); Release March 28 (release OCR slightly unclear) Not independently re-checked."
  },
  {
   "title": "Blinx: The Time Sweeper",
@@ -5008,48 +5008,48 @@
   "platform": "genesis",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for US review/retail price (title-specific or shared searches); no period price seen"
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine advertisement",
+  "source": "GamePro Issue 017 December 1990",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Advertised mail-order price (Game Busters ad), not MSRP: 'Michael Jackson's Moonwalker $49.99'. HomEntertainment ad in the same issue shows 'Moonwalker $45' (Christmas special). Read via summarised OCR. Not independently re-checked."
  },
  {
   "title": "Out of This World",
   "platform": "genesis",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for US review/retail price (title-specific or shared searches); no period price seen"
+  "amount": 50,
+  "status": "documented",
+  "sourceType": "magazine-ad",
+  "source": "GamePro, Issue 49, August 1993 (mail-order ad, PO Box 702, Essex, MA)",
+  "url": "https://archive.org/stream/GamePro_Issue_049_August_1993/GamePro_Issue_049_August_1993_djvu.txt",
+  "note": "Advertised mail-order price. Line in Genesis list: \"$50 Out of this World\"."
  },
  {
   "title": "Zombies Ate My Neighbors",
   "platform": "genesis",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for US review/retail price (title-specific or shared searches); no period price seen"
+  "amount": 46,
+  "status": "documented",
+  "sourceType": "magazine-ad",
+  "source": "GamePro, Issue 55, February 1994 (mail-order ad, advertiser name not visible; tel. 1-508-281-0178)",
+  "url": "https://archive.org/stream/GamePro_Issue_055_February_1994/GamePro_Issue_055_February_1994_djvu.txt",
+  "note": "Advertised mail-order price, about 5 months after release. Line under GENESIS GAMES: \"$46 Zombies ate Nghbrs\"."
  },
  {
   "title": "Super Street Fighter II: The New Challengers",
   "platform": "genesis",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for US review/retail price (title-specific or shared searches); no period price seen"
+  "amount": 61.95,
+  "status": "documented",
+  "sourceType": "magazine-ad",
+  "source": "GamePro, Issue 61, August 1994 (Gameosaurus mail-order ad, Batavia, Ohio)",
+  "url": "https://archive.org/stream/GamePro_Issue_061_August_1994/GamePro_Issue_061_August_1994_djvu.txt",
+  "note": "Advertised mail-order price. Line in Sega Genesis list: \"SUPER STREET FIGHTER 2 61.95\"."
  },
  {
   "title": "Light Crusader",
@@ -5200,12 +5200,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for a UK review or news page printing a price (including DVDfever); no price for this Xbox title was seen."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Review box: Format Xbox (version tested), PS2; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "Soulcalibur II",
@@ -5320,12 +5320,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for a UK review or news page printing a price (including DVDfever); no price for this Xbox title was seen."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 131 (Christmas 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+  "note": "Review box: Format Xbox; Publisher Microsoft Game Studios; Developer Rare; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "The Warriors",
@@ -5440,12 +5440,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Covered only by shared multi-title or DVDfever searches (no full three title-specific searches); no UK price for this Xbox title was seen."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 130 (December 2003), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20130_djvu.txt",
+  "note": "Review info box price: Format Xbox; Publisher Microsoft Game Studios; Price £40; Release Out now"
  },
  {
   "title": "Sudeki",
@@ -5488,12 +5488,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Covered only by shared multi-title or DVDfever searches (no full three title-specific searches); no UK price for this Xbox title was seen."
+  "amount": 40,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Edge issue 132 (January 2004), review info box",
+  "url": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20132_djvu.txt",
+  "note": "Review box (heading OCR-garbled, title identified from review text): Format Xbox; Price £40; Release Out now Not independently re-checked."
  },
  {
   "title": "Deus Ex: Invisible War",
@@ -5848,12 +5848,12 @@
   "platform": "gba",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No US GBA launch price seen for this exact title. Searched web for release-time announcements and price (WebSearch); no result showed a price."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "MSNBC/NBC News holiday game guide (holiday 2002; page shows no date)",
+  "url": "https://www.nbcnews.com/id/wbna3078919",
+  "note": "Holiday-2002 guide price listed under Game Boy Advance, a few months after Sept 2002 launch; not a stated MSRP. Date inferred from content. Read via WebFetch extraction. Not independently re-checked."
  },
  {
   "title": "Castlevania: Harmony of Dissonance",
@@ -6076,12 +6076,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched UK review/price; DarkZero review prints no price."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine review price box",
+  "source": "Nintendo Official Magazine (UK) issue 140 (2004)",
+  "url": "https://archive.org/stream/nom140/NOM%20%23140_djvu.txt",
+  "note": "Review box: \"Price: £29.99\" / Publisher: Ubisoft (format not printed in extract; title is GBA only)"
  },
  {
   "title": "WarioWare: Twisted!",
@@ -6124,12 +6124,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 19.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Nintendo Official Magazine (UK) issue 161, January 2006, page unknown",
+  "url": "https://archive.org/stream/nintendoofficialmagazine161january2006/Nintendo%20Official%20Magazine%20161%20%5BJanuary%202006%5D_djvu.txt",
+  "note": "Review Game Info box under the European title Gunstar Future Heroes. Verbatim (OCR): \"Out NOW! Pricer £19.99 Players: 1 Publisher: THQ\" (\"Pricer\" = OCR for \"Price:\")."
  },
  {
   "title": "Mario Tennis: Power Tour",
@@ -6292,11 +6292,11 @@
   "platform": "genesis",
   "region": "US",
   "currency": "USD",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for US review/retail price (title-specific or shared searches); no period price seen"
+  "amount": 42,
+  "status": "documented",
+  "sourceType": "magazine-ad",
+  "source": "GamePro, Issue 30, January 1992 (Chips & Bits mail-order ad)",
+  "url": "https://archive.org/stream/GamePro_Issue_030_January_1992/GamePro_Issue_030_January_1992_djvu.txt",
+  "note": "Advertised mail-order price, not list price. Line: \"Qcksht Donld Duck $42\". Same issue review says \"Price not available\"."
  }
 ]
