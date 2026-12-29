@@ -181,7 +181,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/0621/8894/5585/products/11.webp",
+   "imgSource": "shop.8bitdo.com: 8BitDo Bluetooth Retro Receiver for Original NES"
   },
   {
    "id": "tetris-light",
@@ -287,8 +289,8 @@
    "franchise": null,
    "console": "NES",
    "shop": "amazon",
-   "img": "https://productimages.microcenter.com/0697872_892737.jpg",
-   "imgSource": "microcenter.com: 8Bitdo 8BitDo Retro Mechanical Keyboard"
+   "img": "https://cdn.shopify.com/s/files/1/0621/8894/5585/files/13_d5a3a19e-cbf2-4db7-b828-f0d8ccec4871.jpg",
+   "imgSource": "shop.8bitdo.com: 8BitDo Retro Mechanical Keyboard"
   },
   {
    "id": "pixel-frames",
@@ -608,7 +610,9 @@
    "type": "Toys and games",
    "franchise": "Zelda",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/products/USO-4623-CA.jpg",
+   "imgSource": "www.toynk.com: Monopoly Legend Of Zelda Collector's Edition Boardgame"
   },
   {
    "id": "mario-chess",
@@ -624,7 +628,9 @@
    "type": "Toys and games",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0611/3958/3198/products/SuperMario_ch_3dbt_web.jpg",
+   "imgSource": "theop.games: Super Mario™ Chess"
   },
   {
    "id": "lego-game-boy",
@@ -1084,7 +1090,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Nintendo 64",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0829/2034/1806/files/M64_Clear_top_tilt_2k.webp",
+   "imgSource": "modretro.com: M64"
   },
   {
    "id": "atari-gamestation-go",
@@ -1154,7 +1162,9 @@
    "type": "Mini consoles",
    "franchise": "Bubble Bobble",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/products/DGUNL-3241MicroPlayer_iso-leftcopy.png",
+   "imgSource": "www.myarcade.com: BUBBLE BOBBLE™ Micro Player"
   },
   {
    "id": "data-east-pocket-player",
@@ -1170,7 +1180,9 @@
    "type": "Handhelds",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/files/DataEastPocketPlayerProRender2.png",
+   "imgSource": "www.myarcade.com: Data East Hits Pocket Player"
   },
   {
    "id": "atari-pocket-player",
@@ -1515,7 +1527,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Neo Geo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/XPR06625.jpg",
+   "imgSource": "www.bitmapbooks.com: NEOGEO: A Visual History"
   },
   {
    "id": "snes-visual-compendium",
@@ -1549,7 +1563,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Nintendo 64",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/N64\\_DSCF1191-Edit.jpg",
+   "imgSource": "www.bitmapbooks.com: N64: a visual compendium"
   },
   {
    "id": "art-of-the-box",
@@ -1583,7 +1599,9 @@
    "type": "Books",
    "franchise": "Streets of Rage",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/010\\_GoStraight.jpg",
+   "imgSource": "www.bitmapbooks.com: Go Straight: The Ultimate Guide to Side-Scrolling Beat-âEm-Ups"
   },
   {
    "id": "artcade",
@@ -1599,7 +1617,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/DSCF0603.jpg",
+   "imgSource": "www.bitmapbooks.com: ARTCADE - The Book of Classic Arcade Game Art (Extended Edition)"
   },
   {
    "id": "gba-pixel-book",
@@ -1633,7 +1653,9 @@
    "type": "Books",
    "franchise": "Contra",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/Bitmap\\_RnG\\_DSCF4010.jpg",
+   "imgSource": "www.bitmapbooks.com: Run 'n' Gun: A History of On-Foot Shooters"
   },
   {
    "id": "jrpg-guide",
@@ -1649,7 +1671,9 @@
    "type": "Books",
    "franchise": "Final Fantasy",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/021\\_JapaneseRPG.jpg",
+   "imgSource": "www.bitmapbooks.com: A Guide to Japanese Role-Playing Games"
   },
   {
    "id": "im-too-young-to-die",
@@ -1665,7 +1689,9 @@
    "type": "Books",
    "franchise": "Doom",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/DSCF4509.jpg",
+   "imgSource": "www.bitmapbooks.com: Iâm Too Young To Die: The Ultimate Guide to First-Person Shooters 1992â2002"
   },
   {
    "id": "fatal-fury-history",
@@ -1681,7 +1707,9 @@
    "type": "Books",
    "franchise": null,
    "console": "Neo Geo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/FF\\_Bitmap\\_DSCF2132\\_HR.jpg",
+   "imgSource": "www.bitmapbooks.com: Fatal Fury\\/Garou Densetsu: The Ultimate History"
   },
   {
    "id": "games-that-werent",
@@ -1715,7 +1743,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/TriggerHappy\\_Bitmap\\_DSCF7635\\_LR.jpg",
+   "imgSource": "www.bitmapbooks.com: Trigger Happy: A Visual Celebration of Video Game Controllers"
   },
   {
    "id": "handheld-history",
@@ -2013,7 +2043,9 @@
    "type": "Mini consoles",
    "franchise": "Mega Man",
    "console": "NES",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/files/Mega-Man-Micro-Player-Pro-PDP-01.png",
+   "imgSource": "www.myarcade.com: Mega Man Micro Player Pro"
   },
   {
    "id": "mega-man-pocket-player",
@@ -2029,7 +2061,9 @@
    "type": "Handhelds",
    "franchise": "Mega Man",
    "console": "NES",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/files/MegaManPocketPlayerProRender2.png",
+   "imgSource": "www.myarcade.com: Mega Man Pocket Player Pro"
   },
   {
    "id": "ms-pac-man-micro-player",
@@ -2099,7 +2133,9 @@
    "type": "Handhelds",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/files/Pac-ManPocketPlayerProRender2.png",
+   "imgSource": "www.myarcade.com: PAC-MAN Pocket Player Pro"
   },
   {
    "id": "pole-position-racing-player",
@@ -2115,7 +2151,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/files/PolePosition-Racing_Player-PDP-01.png",
+   "imgSource": "www.myarcade.com: POLE POSITION Racing Player"
   },
   {
    "id": "sonic-joystick-player",
@@ -2309,7 +2347,9 @@
    "type": "Mini consoles",
    "franchise": "Galaga",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/1691/7407/files/Galaga-Joystick-Player-PDP-01.png",
+   "imgSource": "www.myarcade.com: GALAGA Joystick Player"
   },
   {
    "id": "a1up-mk2-deluxe",
@@ -2401,7 +2441,9 @@
    "games": [
     "street-fighter-ii-turbo-snes",
     "street-fighter-ii-special-champion-edition-mega-drive"
-   ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0082/4092/2686/files/09713-Arcade1UpStreetFighterSupreme_Right3.png",
+   "imgSource": "arcade1up.com: Street Fighter II Supreme Series Arcade Machine"
   },
   {
    "id": "a1up-sonic-supreme",
@@ -2489,7 +2531,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0082/4092/2686/files/GT3D_DLX_B_2500x2500_9e71c565-edbb-4c21-9077-01538f8d0260.png",
+   "imgSource": "arcade1up.com: Golden Tee 3D Deluxe Arcade Machine"
   },
   {
    "id": "a1up-wrestlefest",
@@ -2523,7 +2567,9 @@
    "type": "Arcade cabinets",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0082/4092/2686/files/Pac-Man_Countercade_Facing_Right.png",
+   "imgSource": "arcade1up.com: PAC-MAN™ Countercade Arcade Machine"
   },
   {
    "id": "qa-space-invaders",
@@ -2539,7 +2585,9 @@
    "type": "Arcade cabinets",
    "franchise": "Space Invaders",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0030/4227/9494/files/SpaceInvaders_1_QA_PL_2_20e5f8aa-02a6-4836-b0c6-5efab2bfb29e.jpg",
+   "imgSource": "numskull.com: Space Invaders Quarter Size Arcade Cabinet"
   },
   {
    "id": "qa-tmnt",
@@ -2645,7 +2693,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/DSCF8643.jpg",
+   "imgSource": "www.bitmapbooks.com: Commodore Amiga: a visual compendium"
   },
   {
    "id": "spectrum-visual-compendium",
@@ -2661,7 +2711,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/DSCF9485.jpg",
+   "imgSource": "www.bitmapbooks.com: Sinclair ZX Spectrum: a visual compendium"
   },
   {
    "id": "games-of-a-lifetime",
@@ -2711,7 +2763,9 @@
    "type": "Books",
    "franchise": "Doom",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/Bitmap\\_HMP\\_DSCF8093\\_LR.jpg",
+   "imgSource": "www.bitmapbooks.com: Hurt Me Plenty: The Ultimate Guide to First-Person Shooters 2003â2010"
   },
   {
    "id": "tale-of-two-halves",
@@ -2727,7 +2781,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/Bitmap\\_Footy\\_DSCF7031\\_692a2913-8033-4ea6-bbb5-9fcba7ee71f5.jpg",
+   "imgSource": "www.bitmapbooks.com: A Tale of Two Halves: The History Of Football Video Games"
   },
   {
    "id": "ants-to-zombies",
@@ -2744,8 +2800,8 @@
    "franchise": "Resident Evil",
    "console": null,
    "shop": "amazon",
-   "img": "https://booksrun.com/image-loader/450/https:__m.media-amazon.com_images_I_41W6ChK1MhL._SL500_.jpg",
-   "imgSource": "booksrun.com: From Ants to Zombies: Six Decades Of Video Game Horror"
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/AZ\\_BitmapBooks\\_DSCF9104.jpg",
+   "imgSource": "www.bitmapbooks.com: From Ants to Zombies: Six Decades of Video Game Horror"
   },
   {
    "id": "pc-engine-box-art",
@@ -2779,7 +2835,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/products/DSCF1237.jpg",
+   "imgSource": "www.bitmapbooks.com: Micro but Many: an unofficial Micro Machines collection"
   },
   {
    "id": "50-indie-games",
@@ -2847,7 +2905,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0621/8894/5585/files/3_8c20d937-09c6-4c19-b19b-a42cef452910.jpg",
+   "imgSource": "shop.8bitdo.com: 8BitDo Ultimate 3C Bluetooth Controller"
   },
   {
    "id": "8bitdo-retro-87",
@@ -3148,7 +3208,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0030/4227/9494/files/ElevatorAction_Taito_QA_PL_1.jpg",
+   "imgSource": "numskull.com: OFFICIAL TAITO ELEVATOR ACTION Quarter Size Arcade Cabinet"
   },
   {
    "id": "qa-qix",
@@ -3182,7 +3244,9 @@
    "type": "Arcade cabinets",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0030/4227/9494/files/Battlezone_QuarterArcade_PL_1_2226963c-0b92-4fdd-ae19-a0f76eb60a4c.jpg",
+   "imgSource": "numskull.com: Collector's Edition Official Battlezone Quarter Arcade"
   },
   {
    "id": "qa-polybius-hub",
@@ -3198,7 +3262,9 @@
    "type": "Desk and storage",
    "franchise": null,
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0030/4227/9494/files/Polybius26_QA_PL_Hi-Res_1_b4945cb4-eaed-4941-8e9e-f52ac40ee340.jpg",
+   "imgSource": "numskull.com: Polybius V2 Quarter Arcade USB Hub"
   },
   {
    "id": "atari-gamestation-mega",
@@ -3495,7 +3561,9 @@
    "source": "https://first4figures.com/collections/in-stock",
    "games": [
     "sonic-the-hedgehog-mega-drive"
-   ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0396/0573/1491/files/429d280a-e73b-4055-a490-769c8b53b0af.jpg",
+   "imgSource": "first4figures.com: Sonic The Hedgehog - Sonic Title Screen"
   },
   {
    "id": "f4f-kirby",
@@ -3512,7 +3580,9 @@
    "franchise": "Kirby",
    "console": null,
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://cdn.shopify.com/s/files/1/0396/0573/1491/files/rectangle-1480x1600-welovekirby-02.jpg",
+   "imgSource": "first4figures.com: Kirby™ – We Love Kirby"
   },
   {
    "id": "f4f-crash",
@@ -3529,7 +3599,9 @@
    "franchise": "Crash Bandicoot",
    "console": "PlayStation",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://cdn.shopify.com/s/files/1/0396/0573/1491/files/3f518fad-9a38-4b97-bd55-d0decb0cbd5a.jpg",
+   "imgSource": "first4figures.com: Crash Bandicoot™ Classic"
   },
   {
    "id": "f4f-spyro",
@@ -3604,7 +3676,9 @@
    "source": "https://first4figures.com/collections/in-stock",
    "games": [
     "castlevania-symphony-of-the-night-ps1"
-   ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0396/0573/1491/files/alucard17_st_00.jpg",
+   "imgSource": "first4figures.com: Castlevania: Symphony of the Night - Dash Attack Alucard"
   },
   {
    "id": "f4f-gray-fox",
@@ -3624,7 +3698,9 @@
    "source": "https://first4figures.com/collections/in-stock",
    "games": [
     "metal-gear-solid-ps1"
-   ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0396/0573/1491/files/ea7dff2f-bcc5-4ef4-b4ad-cc44939f9b6f.jpg",
+   "imgSource": "first4figures.com: Metal Gear Solid - Cyborg Ninja (Gray Fox)"
   },
   {
    "id": "f4f-banjo",
@@ -3641,7 +3717,9 @@
    "franchise": null,
    "console": "Nintendo 64",
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://cdn.shopify.com/s/files/1/0396/0573/1491/files/banjoduetst_00.jpg",
+   "imgSource": "first4figures.com: Banjo-Kazooie™ - Banjo-Kazooie Duet"
   },
   {
    "id": "f4f-pyramid-head",
@@ -3793,7 +3871,9 @@
    "franchise": "Halo",
    "console": "Xbox",
    "shop": "amazon",
-   "source": "https://www.walmart.com/browse/shop-by-video-game/dark-horse/5324366/YnJhbmQ6RGFyayBIb3JzZQieie"
+   "source": "https://www.walmart.com/browse/shop-by-video-game/dark-horse/5324366/YnJhbmQ6RGFyayBIb3JzZQieie",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/DHC-3009-247-CA.jpg",
+   "imgSource": "www.toynk.com: Halo Infinite Master Chief with Grappleshot 10 Inch PVC Statue"
   },
   {
    "id": "amiibo-samus-prime4",
@@ -4535,7 +4615,9 @@
    "franchise": "Sonic",
    "console": null,
    "shop": "amazon",
-   "source": "https://shop.sega.com/collections/home-office"
+   "source": "https://shop.sega.com/collections/home-office",
+   "img": "https://cdn.shopify.com/s/files/1/0727/4643/4617/files/GridImage-600x9001_57250868-0e0c-4d0b-bf43-fa9d407b2892.png",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: Shadow Geeki Tikis Mug"
   },
   {
    "id": "sonic-icon-mug",
@@ -4649,7 +4731,9 @@
    "franchise": null,
    "console": "Genesis",
    "shop": "amazon",
-   "source": "https://shop.sega.com/collections/home-office"
+   "source": "https://shop.sega.com/collections/home-office",
+   "img": "https://cdn.shopify.com/s/files/1/0727/4643/4617/files/SEGA-LegacyControllerHollidayThrowBlanket-GridImage-2_3-1333x2000-1.jpg",
+   "imgSource": "shop.sega.com: SEGA Controller Holiday Throw Blanket"
   },
   {
    "id": "crazy-taxi-mug",
@@ -5037,7 +5121,9 @@
    "franchise": "Super Mario",
    "console": "NES",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/products/JFL-SM-FSK-13227-CA.jpg",
+   "imgSource": "www.toynk.com: Super Mario Bros NES Cartridge Flask | Licensed Nintendo Merchandise 5oz"
   },
   {
    "id": "mario-3d-coasters",
@@ -5166,7 +5252,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/super-mario-bros",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/LTB-1428-BOO-CA.jpg",
+   "imgSource": "www.toynk.com: Super Mario 4 Inch Character Plush | Boo"
   },
   {
    "id": "orange-yoshi-plush",
@@ -5293,7 +5381,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/CJC-44066-C-1.jpg",
+   "imgSource": "www.toynk.com: Pokemon Pikachu with Red Flower 8-Inch Plush"
   },
   {
    "id": "throw-n-pop-cubone",
@@ -5365,7 +5455,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/TMY-HEADBAND-CA.jpg",
+   "imgSource": "www.toynk.com: Pokemon Headband Plush Sylveon Headband"
   },
   {
    "id": "pikachu-throw",
@@ -5382,7 +5474,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/NHG-GLPK-C-1.jpg",
+   "imgSource": "www.toynk.com: Pokemon Pikachu 45 x 60 Inch Fleece Throw Blanket"
   },
   {
    "id": "funko-lucario",
@@ -5399,7 +5493,9 @@
    "franchise": "Pokémon",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/products/FNK-59342-CA.jpg",
+   "imgSource": "www.toynk.com: Pokemon Funko POP Vinyl Figure | Lucario"
   },
   {
    "id": "eevee-shoulder-plush",
@@ -5436,8 +5532,8 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/pokemon",
-   "img": "https://media.entertainmentearth.com/assets/images/a947205037724b818592fa847c9e5aa3lg.jpg",
-   "imgSource": "entertainmentearth.com: Pokemon Large Character Backpack 5-Piece Set"
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/products/FAB-85615-CA.jpg",
+   "imgSource": "www.toynk.com: Pokemon Character Group Blue 16 Inch Backpack"
   },
   {
    "id": "poke-ball-plush",
@@ -5455,7 +5551,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/pokemon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/products/TMY-T18853-CA.jpg",
+   "imgSource": "www.toynk.com: Pokemon Poke Ball 5-Inch Plush - Poke Ball"
   },
   {
    "id": "poke-ball-pencil-case",
@@ -5543,7 +5641,9 @@
    "franchise": "Sonic",
    "console": "Genesis",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/sonic-the-hedgehog"
+   "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
+   "img": "https://cdn.shopify.com/s/files/1/0727/4643/4617/files/GridImage-600x9001_03aa52de-9c35-4800-a95e-25a3a1bb5176.png",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: Tails Geeki Tikis Mug"
   },
   {
    "id": "console-heroes-sonic-2",
@@ -5674,8 +5774,8 @@
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
    "stocking": true,
-   "img": "https://media.entertainmentearth.com/assets/images/671e7be0ce8f43b6a386938b1194b423lg.jpg",
-   "imgSource": "entertainmentearth.com: Sonic the Hedgehog Treasure Hunter Knuckles Funko Pop! Vinyl Figure #1055"
+   "img": "https://cdn.shopify.com/s/files/1/0727/4643/4617/files/SEGA-SonictheHedgehogPOP_TreasureHunterKnucklesbyFunko-GridImage-2_3-1333x2000-1.png",
+   "imgSource": "shop.sega.com: Sonic the Hedgehog: POP! Treasure Hunter Knuckles by Funko"
   },
   {
    "id": "funko-blaze",
@@ -5751,7 +5851,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/FNK-56308-CA.jpg",
+   "imgSource": "www.toynk.com: Pokemon Funko POP Vinyl Figure | Charizard"
   },
   {
    "id": "funko-jumbo-wartortle",
