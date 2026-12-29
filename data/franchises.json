@@ -255,6 +255,19 @@
     "artW": 268,
     "artH": 372,
     "artSource": "Wikipedia: The Legend of Zelda: Tears of the Kingdom"
+   },
+   {
+    "title": "Ocarina of Time (Switch 2 remake)",
+    "year": 2026,
+    "usd": 69.99,
+    "usdStatus": "documented",
+    "ref": null,
+    "priceNote": "Physical game card $69.99; digital $59.99. Released 5 November 2026 on Nintendo Switch 2.",
+    "priceSource": "https://www.forbes.com/sites/brianmazique/2026/10/14/ocarina-of-time-remake-preorders-are-live---switch-2-price-editions-and-release-date/",
+    "art": "/art/franchises/games/the-legend-of-zelda-12.jpg",
+    "artW": 112,
+    "artH": 112,
+    "artSource": "Wikipedia: The Legend of Zelda: Ocarina of Time (2026 video game)"
    }
   ]
  },
