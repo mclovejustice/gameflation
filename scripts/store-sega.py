@@ -40,7 +40,7 @@ for p in P:
     made = ' Printed to order.' if p['vendor'] == 'Printful' else ''
     pre = ' Listed as a pre-order.' if any(t.strip() == 'status : pre-order' for t in p['tags']) else ''
     name = re.sub(r'^Sonic the Hedgehog: ', 'Sonic: ', title)
-    src = p['images'][0]['src']; m = re.search(r'/files/([^?]+)(\?v=\d+)?', src)
+    src = p['images'][0]['src']; m = re.search(r'/files/([^/?]+)(\?v=\d+)?$', src)
     img = 'https://shop.sega.com/cdn/shop/files/%s%s&width=600' % (m.group(1), m.group(2) or '?v=1') if m else src
     maker = p['vendor'] if p['vendor'] not in ('Printful', 'SEGA', 'SEGA Shop', 'Best Link', 'King Graphics', 'Salesone') else 'Sega Shop'
     items.append({'id': gid, 'name': name, 'maker': maker, 'why': 'Official %s %s, sold by the Sega Shop itself.%s%s' % (g[1], noun, made, pre), 'band': band, 'section': section, 'fan': 'sega', 'glyph': k[2],
