@@ -142,6 +142,10 @@
    {
     "icon": "💾",
     "text": "Zelda was one of the <b>first console games</b> to ship with an internal battery for saves — that battery added ~$10 to the manufacturing cost per cartridge."
+   },
+   {
+    "icon": "⏳",
+    "text": "The 2026 <b>Ocarina of Time</b> remake launched at <b>$69.99</b> on Switch 2. The 1998 original cost <b>$59.99</b>, which is about <b>{{adj:USD:59.99:1998}}</b> in today's money, so the remake is far cheaper in real terms than the game it remakes."
    }
   ],
   "totalSales": "125M+",
@@ -255,6 +259,32 @@
     "artW": 268,
     "artH": 372,
     "artSource": "Wikipedia: The Legend of Zelda: Tears of the Kingdom"
+   },
+   {
+    "title": "Echoes of Wisdom",
+    "year": 2024,
+    "usd": 59.99,
+    "usdStatus": "documented",
+    "ref": null,
+    "art": "/art/franchises/games/the-legend-of-zelda-13.jpg",
+    "artW": 112,
+    "artH": 112,
+    "artSource": "Wikipedia: The Legend of Zelda: Echoes of Wisdom",
+    "priceNote": "Released 26 September 2024 on Nintendo Switch at $59.99.",
+    "priceSource": "https://www.gamesradar.com/games/the-legend-of-zelda/the-legend-of-zelda-echoes-of-wisdom-guide"
+   },
+   {
+    "title": "Ocarina of Time (Switch 2 remake)",
+    "year": 2026,
+    "usd": 69.99,
+    "usdStatus": "documented",
+    "ref": null,
+    "priceNote": "Physical game card $69.99; digital $59.99. Released 5 November 2026 on Nintendo Switch 2.",
+    "priceSource": "https://www.forbes.com/sites/brianmazique/2026/10/14/ocarina-of-time-remake-preorders-are-live---switch-2-price-editions-and-release-date/",
+    "art": "/art/franchises/games/the-legend-of-zelda-12.jpg",
+    "artW": 112,
+    "artH": 112,
+    "artSource": "Wikipedia: The Legend of Zelda: Ocarina of Time (2026 video game)"
    }
   ]
  },
