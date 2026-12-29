@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 module.exports = function makeStore(ctx) {
   const { esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT } = ctx;
+  const FR_SLUGS = ctx.FR_SLUGS || [];
   const store = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/store.json'), 'utf8'));
   const S = '#120B22';
   const svg = (vb, inner) => `<svg viewBox="${vb}" aria-hidden="true" focusable="false">${inner}</svg>`;
@@ -179,6 +180,7 @@ module.exports = function makeStore(ctx) {
 <section class="rs-sur" id="rsSur" hidden aria-live="polite"><h2 class="rs-h">The Goblin’s random pick</h2><ul class="rs-grid"></ul><p><button type="button" class="rs-sug" data-surprise>Another one</button></p></section>
 <ul class="rs-grid rs-flat" id="rsFlat" hidden></ul>
 ${SECTIONS.map(([key, h, sub]) => { const l = store.items.filter((x) => x.section === key); return `<section class="cx-era rs-sec"><h2 class="rs-h">${h}</h2><p class="rs-sub">${sub}</p><ul class="rs-grid">${l.map((it) => card(it)).join('')}</ul></section>`; }).join('')}
+${colNav()}
 <nav class="rs-mbar" aria-label="Store shortcuts"><button type="button" id="mbSearch">Search<b data-rs-count></b></button><button type="button" id="mbFilters">Filters<b data-filter-count></b></button><a href="/retro-store/wishlist/">Wishlist<b data-wish-count>0</b></a><a href="#rsTop">Top</a></nav>
 <p class="gf-note">The budget labels are a guide: prices move, so check the listing. Each button names the shop it opens, in a new tab.${US.tag || UK.tag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}${anyPaid ? ' Gameflation may earn a commission on some purchases, at no cost to you.' : ''}</p>`;
     const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail),
@@ -207,5 +209,62 @@ ${SECTIONS.map(([key, h, sub]) => { const l = store.items.filter((x) => x.sectio
 <p class="gf-note">Box art belongs to its publishers and is shown to identify the games. Each button names the shop it opens.${US.tag || UK.tag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}</p>`;
     return shell({ title: 'My gaming wishlist | Gameflation', description: 'Save retro gaming gifts and share the list with family and friends. No account needed.', canonical: url, robots: 'noindex, follow', body, scripts: `<script>window.GF_WL=${JSON.stringify({ gifts, art }).replace(/</g, '\\u003c')};</script><script src="/assets/gf-store.js" defer></script><script src="/assets/gf-wishlist.js" defer></script>${TRACK}` });
   }
-  return { page, wishlist, count: store.items.length, recs, link, dest, ageOf, items: store.items, promo };
+  // Gift pages by franchise: one indexable page per series with enough gifts, grouped by gift type. Everything on them is worked out from store.json.
+  const COL_MIN = 5;
+  const COL_INTRO = {
+    'Pokémon': 'Plush for the bed, LEGO for the shelf, board games for the table and a Poké Ball for the desk. These are the Pokémon gifts we would actually wrap, from pocket-money picks to showpieces.',
+    'Zelda': 'Hyrule on a shelf: LEGO sets, puzzles, books, amiibo of nearly every Link, and handmade Master Swords and Hylian Shields from Etsy makers.',
+    'Super Mario': 'Mario is the easiest gamer to buy for. LEGO, plush, mugs, books, Game & Watch handhelds and the full run of Mario amiibo are all here.',
+    'Sonic': 'Blue, fast and very giftable. LEGO sets, plush, figures and pieces straight from the official Sega Shop.',
+    'Pac-Man': 'Arcade cabinets, lights, mugs and LEGO for anyone who still hears the waka-waka.',
+    'Street Fighter': 'Figures, statues and arcade hardware for the person who still picks Ryu every time.',
+    'Kirby': 'Soft, round and pink: plush, amiibo and small gifts for Kirby fans.',
+    'Metroid': 'Samus in every suit, plus books and collectables for Metroid fans.',
+    'Splatoon': 'Every Inkling, Octoling and idol released as an amiibo figure.',
+    'Animal Crossing': 'Isabelle, Tom Nook, K.K. Slider and the rest of the village as amiibo figures.',
+  };
+  const FR_PAGE = { Zelda: 'the-legend-of-zelda', Sonic: 'sonic-the-hedgehog' };
+  const slugOf = (t) => plain(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const colList = () => allFr.map((f) => ({ f, items: store.items.filter((x) => list(x.franchise).includes(f)) })).filter((c) => c.items.length >= COL_MIN).sort((p, q) => q.items.length - p.items.length)
+    .map((c) => ({ ...c, url: `/retro-store/${slugOf(c.f)}-gifts/` }));
+  const TYPE_H = { 'Statues and figures': 'figures, statues and amiibo', 'Toys and games': 'toys and games', Plush: 'plush', LEGO: 'LEGO sets', Books: 'books', Drinkware: 'mugs and drinkware', Lights: 'lights', 'Wall art': 'wall art', Replicas: 'replicas', 'Clothing and bags': 'clothing and bags',
+    Homeware: 'homeware', 'Mini consoles': 'mini consoles', Handhelds: 'handhelds', 'Arcade cabinets': 'arcade cabinets', 'Controllers and add-ons': 'controllers', 'Desk and storage': 'desk gifts', 'Collector accessories': 'collector accessories', 'Clocks and watches': 'clocks and watches', Ornaments: 'ornaments', Music: 'music' };
+  const TYPE_ORDER = ['Plush', 'LEGO', 'Toys and games', 'Books', 'Drinkware', 'Lights', 'Clothing and bags', 'Homeware', 'Desk and storage', 'Wall art', 'Replicas', 'Mini consoles', 'Handhelds', 'Arcade cabinets', 'Controllers and add-ons', 'Clocks and watches', 'Ornaments', 'Collector accessories', 'Music', 'Statues and figures'];
+  function colNav() {
+    const l = colList(); if (!l.length) return '';
+    return `<section class="rs-byfr" aria-labelledby="rsByFr"><h2 class="rs-h" id="rsByFr">Gifts by franchise</h2><p class="rs-sub">A full page for each series, sorted by the kind of gift.</p><ul class="rs-byfr-l">${l.map((c) => `<li><a href="${c.url}"><b>${esc(c.f)} gifts</b><span>${c.items.length} ideas</span></a></li>`).join('')}</ul></section>`;
+  }
+  function collections() {
+    const games = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/catalogue.json'), 'utf8')).games, sales = (g) => parseFloat(g.sales) || 0, all = colList();
+    return all.map((c) => {
+      const f = c.f, n = c.items.length, trail = [['Home', '/'], ['Retro store', '/retro-store/'], [`${f} gifts`, c.url]];
+      const rx = FR_TITLE[f] || new RegExp('\\b' + plain(f).replace(/[^a-z0-9]+/g, '[^a-z0-9]+') + '\\b');
+      const art = games.filter((g) => g.art && rx.test(plain(g.title)) && fs.existsSync(path.join(ROOT, decodeURI(g.art)))).sort((p, q) => sales(q) - sales(p)).slice(0, 4);
+      const types = TYPE_ORDER.filter((t) => c.items.some((x) => x.type === t)), by = (t) => c.items.filter((x) => x.type === t);
+      const low = c.items.filter((x) => x.band === 'a'), kids = c.items.filter((x) => ageOf(x).includes('kids')), shops = [...new Set(c.items.map((x) => dest(x).shopName))];
+      const names = (l, k) => l.slice(0, k).map((x) => x.name).join(', ');
+      const frSlug = FR_PAGE[f] || slugOf(f);
+      const faq = [
+        [`What are good ${f} gifts?`, `Gameflation lists ${n} ${f} gift ideas: ${types.map((t) => `${by(t).length} ${TYPE_H[t] || t.toLowerCase()}`).join(', ')}. Picks include ${names(c.items.filter((x) => x.img), 4)}.`],
+        low.length ? [`What ${f} gifts are under $25?`, `${low.length} of the ${n} sit in our under $25 budget band, including ${names(low, 5)}. Bands are a guide, so check the listing for the price on the day.`] : null,
+        kids.length ? [`Which ${f} gifts suit kids?`, `${kids.length} are marked as suitable for under-12s in our own age guide, including ${names(kids, 5)}. It is our judgement, not the maker's age rating.`] : null,
+        [`Where do the ${f} gift links go?`, `Each button names the shop it opens: ${shops.join(', ')}. Handmade pieces link to Etsy search results because many makers sell their own version.`]].filter(Boolean);
+      const body = `${crumbs(trail)}
+<header class="cx-hero rs-chero"><p class="cx-kicker">Gift guide · ${n} ideas</p><h1>${esc(f)} gifts <span>${kids.length ? 'for fans of every age' : 'for grown-up fans'}</span></h1></header>
+${art.length ? `<div class="rs-cart" aria-hidden="true">${art.map((g) => `<img src="${esc(g.art)}" alt="" loading="lazy" decoding="async" width="150" height="150">`).join('')}</div>` : ''}
+<p class="gf-answer">${esc(COL_INTRO[f] || `${n} gift ideas for ${f} fans, from small extras to shelf centrepieces.`)} There are ${n} ${esc(f)} gift ideas here${low.length ? `, ${low.length} of them in the under $25 band` : ''}${kids.length ? ` and ${kids.length} that suit kids` : ''}.</p>
+<nav class="rs-cols rs-jump" aria-label="Jump to a gift type">${types.map((t) => `<a class="rs-col" href="#t-${slugOf(t)}">${esc((TYPE_H[t] || t).replace(/^./, (x) => x.toUpperCase()))} <b>${by(t).length}</b></a>`).join('')}<a class="rs-col" href="/retro-store/wishlist/">Wishlist <b data-wish-count>0</b></a></nav>
+${types.map((t) => `<section class="cx-era rs-sec"><h2 class="rs-h" id="t-${slugOf(t)}">${esc(f)} ${esc(TYPE_H[t] || t.toLowerCase())}</h2><ul class="rs-grid">${by(t).map((it, i) => card(it, 'collection', i + 1)).join('')}</ul></section>`).join('')}
+<section class="rs-faq"><h2 class="rs-h">${esc(f)} gift questions</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
+<p class="rs-more"><a href="/retro-store/">All ${store.items.length} gamer gifts</a>${FR_SLUGS.includes(frSlug) ? ` · <a href="/franchises/${frSlug}/">${esc(f)} game prices through the years</a>` : ''}</p>
+<nav class="rs-byfr" aria-label="More gift guides"><h2 class="rs-h">More gifts by franchise</h2><ul class="rs-byfr-l">${all.filter((o) => o.f !== f).map((o) => `<li><a href="${o.url}"><b>${esc(o.f)} gifts</b><span>${o.items.length} ideas</span></a></li>`).join('')}</ul></nav>
+<p class="gf-note">The budget labels are a guide: prices move, so check the listing. Each button names the shop it opens, in a new tab. Box art belongs to its publishers and is shown to identify the series.${US.tag || UK.tag ? ' As an Amazon Associate Gameflation earns from qualifying purchases.' : ''}${anyPaid ? ' Gameflation may earn a commission on some purchases, at no cost to you.' : ''}</p>`;
+      const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail),
+        { '@type': 'CollectionPage', name: `${f} gifts`, url: SITE + c.url, description: COL_INTRO[f] || `${n} gift ideas for ${f} fans.`, isPartOf: { '@type': 'WebSite', name: 'Gameflation', url: SITE + '/' } },
+        { '@type': 'ItemList', name: `${f} gift ideas`, numberOfItems: n, itemListElement: c.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, ...(it.img ? { image: it.img.startsWith('/') ? SITE + it.img : it.img } : {}) })) },
+        { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] };
+      return { url: c.url, name: `${f} gifts`, n, html: shell({ title: `${f} gifts: ${n} gift ideas for ${f} fans | Gameflation`, description: `${n} ${f} gift ideas sorted by type and budget: ${types.slice(0, 5).map((t) => TYPE_H[t] || t.toLowerCase()).join(', ')}. Hand-picked, with photos, from Amazon, Etsy and official shops.`.slice(0, 300), canonical: c.url, body, jsonld: ld, scripts: `<script src="/assets/gf-store.js" defer></script>${TRACK}${UKJS}` }) };
+    });
+  }
+  return { page, wishlist, collections, count: store.items.length, recs, link, dest, ageOf, items: store.items, promo };
 };

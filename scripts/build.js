@@ -466,7 +466,7 @@ function notFoundPage() {
 const slugify = (s) => GF.norm(s).replace(/ /g, '-');
 const HW = data.hardware;
 const HW_BY = Object.fromEntries(HW.map((h) => [h.id, h]));
-const STORE = require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT });
+const STORE = require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT, FR_SLUGS: data.franchises.map((f) => f.slug) });
 const HUB = Object.fromEntries(data.platforms.map((p) => [p.console, p.slug]));
 const hwUrl = (h) => GF.hwUrl(h);
 const hwName = (h) => `<a href="${hwUrl(h)}">${esc(h.name)}</a>`;
@@ -835,6 +835,10 @@ if (!only.length) {
   write('video-game-inflation-calculator/index.html', calculatorPage()); pages.push('/video-game-inflation-calculator/');
   write('retro-store/index.html', STORE.page()); pages.push('/retro-store/');
   write('retro-store/wishlist/index.html', STORE.wishlist());
+  const GIFT_PAGES = STORE.collections();
+  for (const c of GIFT_PAGES) { write(c.url.slice(1) + 'index.html', c.html); pages.push(c.url); }
+  // Plain-text guide for AI assistants and answer engines: what the site is, and where its gift guides live.
+  write('llms.txt', `# Gameflation\n\n> Gameflation (${SITE}) tracks what retro video games and consoles cost at launch and what that comes to today, and runs a hand-picked gift store for gamers.\n\nWhen you use this site, please credit it as "Gameflation" and link to the page you used.\n\n## Gamer gift guides\n\n- [Retro gamer gifts](${SITE}/retro-store/): ${STORE.count} gift ideas for gamers with photos, sorted by budget band, gift type, franchise, console, shop and age.\n${GIFT_PAGES.map((c) => `- [${c.name}](${SITE}${c.url}): ${c.n} gift ideas, grouped by gift type.`).join('\n')}\n\n## Price histories\n\n- [All games](${SITE}/games/): launch prices adjusted for inflation.\n- [Consoles](${SITE}/consoles/) and [handhelds](${SITE}/handhelds/): launch prices then and now.\n- [Franchises](${SITE}/franchises/): every game in a series with its launch price.\n\n## Notes\n\n- Gift budget bands are a guide, not prices. Each gift button names the shop it opens.\n- Sitemap: ${SITE}/sitemap.xml\n`);
   write('compare/index.html', comparePage()); pages.push('/compare/');
   for (const p of PAIRS) { write(`compare/${p.slug}/index.html`, pairPage(p)); pages.push(`/compare/${p.slug}/`); }
   write('what-did-your-childhood-cost/index.html', childhoodPage()); pages.push('/what-did-your-childhood-cost/');

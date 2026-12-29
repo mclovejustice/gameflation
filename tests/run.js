@@ -77,7 +77,18 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   // home + games + console hubs + franchises + 4 indexes/methodology + year hubs + years index + 3 tools + match-ups
   // + /handhelds/ + one page per console or handheld without a library hub
   const hwPages = data.hardware.filter((h) => !data.platforms.some((p) => p.console === h.id)).length;
-  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1)); // + 1: retro store
+  const giftPages = fs.readdirSync(path.join(DIST, 'retro-store')).filter((d) => /-gifts$/.test(d)).length;
+  t('gift pages by franchise: at least ten, each with cards, photos-first FAQ data, a link back to the store and no price figure', () => {
+    assert(giftPages >= 10, 'gift pages are missing');
+    for (const d of fs.readdirSync(path.join(DIST, 'retro-store')).filter((x) => /-gifts$/.test(x))) {
+      const h = fs.readFileSync(path.join(DIST, 'retro-store', d, 'index.html'), 'utf8');
+      assert((h.match(/<li class="rs-c"/g) || []).length >= 5, d + ' has too few gifts'); assert(/"@type":"FAQPage"/.test(h) && /"@type":"ItemList"/.test(h), d + ' has no structured data');
+      assert(/href="\/retro-store\/"/.test(h) && /data-save=/.test(h), d + ' lacks the store link or Wishlist hearts');
+      assert(!/[$£]\d+\.\d\d/.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), d + ' shows a price figure');
+    }
+    assert(/Gifts by franchise/.test(fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8')), 'the store does not link to the gift pages');
+  });
+  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1 + giftPages)); // + 1: retro store, plus its gift pages by franchise
   t('retro store: every gift has a card, a sponsored link and no price figure', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), h = fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8');
     assert.strictEqual((h.match(/<li class="rs-c"/g) || []).length, st.items.length);
