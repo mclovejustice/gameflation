@@ -312,6 +312,9 @@
 /* Help me buy: the gift picker */
 .hmb{margin:26px 0 30px;background:#120B22;border:3px solid #120B22;box-shadow:8px 8px 0 #000;color:#F4EEFF}
 .hmb[hidden]{display:none}
+.hmb>summary{list-style:none;cursor:pointer;position:relative;display:block;padding-right:64px}.hmb>summary::-webkit-details-marker{display:none}.hmb:not([open])>summary{border-bottom:0}.hmb-k,.hmb-h,.hmb-l{display:block}.hmb-h{font:400 clamp(34px,8vw,58px)/.95 'Anton',sans-serif;text-transform:uppercase;color:#120B22;text-shadow:3px 3px 0 #F7C948}.hmb-x{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:#120B22;color:#F7C948;font:400 30px/1 'Anton',sans-serif;box-shadow:3px 3px 0 #000}.hmb[open] .hmb-x{transform:translateY(-50%) rotate(45deg)}.hmb>summary:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.hmb-c{display:block;margin-top:12px;font-size:13.5px;font-weight:600;color:#B9A8E0}.hmb-c span{display:inline-flex;align-items:center;gap:6px;margin-left:6px;color:#F4EEFF;font-weight:700}.hmb-c input{width:11em;max-width:60vw;min-height:44px;padding:8px 10px;background:#2A1C4A;border:2px solid #4B3577;color:#F4EEFF;font:700 15px 'Inter',sans-serif}.hmb-c input[type=number]{width:7em}.hmb-c input:focus{outline:3px solid #5BC8F5;outline-offset:1px}
+.rs-v .rs-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:10px;box-sizing:border-box}
 .hmb-top{padding:20px 20px 16px;background-color:#FF8A3D;background-image:radial-gradient(rgba(18,11,34,.16) 1.5px,transparent 1.7px);background-size:14px 14px;color:#120B22;border-bottom:3px solid #120B22}
 .hmb-k{margin:0 0 4px;font:700 11px 'Space Mono',monospace;letter-spacing:2px;text-transform:uppercase}
 .gf-page .hmb h2,.hmb h2{margin:0;padding:0;border:0;font:400 clamp(36px,9vw,64px)/.95 'Anton',sans-serif;text-transform:uppercase;color:#120B22;text-shadow:3px 3px 0 #F7C948}
