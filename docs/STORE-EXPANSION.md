@@ -11,8 +11,14 @@ Branch `store-expansion` (from main). Not merged, not deployed. Brief received 2
 - New filter types: Handhelds, Ornaments. New franchise tags: Donkey Kong, Final Fantasy, Resident Evil, Galaga, Bubble Bobble, Contra, Streets of Rage.
 - Left out on purpose: LEGO.com exclusives and Pokémon Center or Nintendo-store exclusives (not sold on Amazon), and anything whose price the sources did not show.
 
+## Tranche 2 (added 29 Dec)
+70 more gifts: 188 in total (174 Amazon, 14 Etsy). Sources read that day: My Arcade catalogue (pages 2-4), Arcade1Up catalogue, Numskull Quarter Arcades, 8BitDo shop, iam8bit vinyl, Bitmap Books, GamesRadar and Gizmodo guides, and six Etsy market pages.
+- Home arcade machines 12, quarter-scale cabinets 9, mini cabinets and plug-in players 18, books 12, controllers and readers 5, new consoles 3, Etsy handmade categories 6, others 5.
+- New filter types: Arcade cabinets, Music. New franchise tags: Street Fighter, Mortal Kombat, Mega Man, Space Invaders, Teenage Mutant Ninja Turtles, Halo, Metroid, Kirby.
+- Stopped at 188 rather than 200: the remaining priced candidates were near-duplicates of machines already listed.
+- Amazon itself cannot be read from here, so nothing has been checked against Amazon stock, reviews or sales rank.
+
 ## Still to do
-- Reach roughly 175-200 with franchise merchandise for the Tier 1 list that is still thin: Street Fighter, Mortal Kombat, Metal Gear Solid, Halo, Crash Bandicoot, Tomb Raider, Tetris, Donkey Kong.
-- Arcade1Up and Numskull Quarter Arcades, vinyl soundtracks, more Etsy categories.
+- Franchises with nothing yet: Metal Gear Solid, Crash Bandicoot, Tomb Raider, Castlevania, Final Fantasy collectibles. Figures and statues need a source that shows prices.
 - Re-tag the original 53 where a franchise or console is missing.
-- Affiliate links: `url` on each item in data/store.json is ready for them. No tracking IDs have been added.
+- Affiliate links: `url` on each item in data/store.json takes an Amazon or Etsy affiliate link. No tracking IDs have been added.
