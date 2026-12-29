@@ -85,7 +85,7 @@ module.exports = function makeFranchisePages(ctx) {
     return `<li class="fx-g"><div class="fx-g-top">${img || `<span class="fx-g-year" aria-hidden="true">${e.year}</span>`}<div class="fx-g-head"><span class="fx-chip">${e.year}</span><h3>${name}</h3>${g ? `<span class="fx-g-plat">${esc(PLAT[g.platform].name)}</span>` : ''}<span class="fx-g-price">${price}</span></div></div>
 ${story ? `<p class="fx-g-story">${esc(story)}</p>` : ''}
 ${fact ? `<div class="fx-g-fact"><span class="fx-tag">Did you know</span>${fact}</div>` : ''}
-${hist ? `<div class="fx-g-fact"><span class="fx-tag">The story behind it</span>${esc(hist.text[0])} <a href="/games/${g.id}/">Read the rest</a><span class="fx-credit">Research: ${hist.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id])}”</a>`).join(' and ')} by Gaming Historian</span></div>` : ''}
+${hist ? `<div class="fx-g-fact"><span class="fx-tag">The story behind it</span>${esc(hist.text[0])} <a href="/games/${g.id}/">Read the rest</a><span class="fx-credit">Research: ${hist.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id].title || HISTORY.sources[id])}”</a>`).join(' and ')} by ${esc(HISTORY.sources[hist.source[0]].channel || 'Gaming Historian')}</span></div>` : ''}
 ${g ? `<a class="fx-g-more" href="/games/${g.id}/">Full price history</a>` : ''}</li>`;
   }
 

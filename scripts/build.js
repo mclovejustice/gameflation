@@ -49,8 +49,10 @@ const target = data.cpi.USD.target.period;
 const fmt = GF.fmtMoney;
 function storyBlock(e) {
   if (!e) return '';
-  const links = e.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id])}”</a>`).join(' and ');
-  return `<section class="gf-story"><h2>The story behind it</h2>${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by <a href="https://www.youtube.com/@GamingHistorian" rel="noopener">Gaming Historian</a> on YouTube. Summary written by Gameflation; watch the video for the full story.</p></section>`;
+  const src = (id) => (typeof HISTORY.sources[id] === 'string' ? { title: HISTORY.sources[id], channel: 'Gaming Historian', handle: 'GamingHistorian' } : HISTORY.sources[id]);
+  const links = e.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(src(id).title)}”</a>`).join(' and ');
+  const who = [...new Map(e.source.map((id) => [src(id).channel, src(id)])).values()].map((c) => (c.handle ? `<a href="https://www.youtube.com/@${esc(c.handle)}" rel="noopener">${esc(c.channel)}</a>` : esc(c.channel))).join(' and ');
+  return `<section class="gf-story"><h2>The story behind it</h2>${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by ${who} on YouTube. Summary written by Gameflation; watch the video for the full story.</p></section>`;
 }
 
 // ---------------------------------------------------------------------------
