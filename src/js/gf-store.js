@@ -282,7 +282,7 @@
   }
   // Chooses gifts whose budget bands plausibly fit. Bands are ranges, so totals are shown as a range, never a promise.
   function choose(list, a, have) {
-    var picks = have.slice(), spent = picks.reduce(function (t, c) { return t + MID[c.band]; }, 0), max = a.mode === 'one' ? 2 : 5;
+    var picks = have.slice(), spent = picks.reduce(function (t, c) { return t + MID[c.band]; }, 0), max = a.mode === 'one' ? 2 : Math.min(12, Math.max(5, Math.floor(a.budget / 20)));
     var pool = shuffle(list.slice()).sort(function (p, q) { return q[0] - p[0] || (state.shown[p[1].id] || 0) - (state.shown[q[1].id] || 0); }).map(function (x) { return x[1]; });
     if (a.mode === 'one') pool.sort(function (p, q) { return BAND[q.band] - BAND[p.band]; });
     for (var pass = 0; pass < 2; pass++) pool.forEach(function (c) {

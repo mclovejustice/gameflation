@@ -64,7 +64,7 @@ module.exports = function makeStore(ctx) {
   }
   const US = (aff.amazon || {}).US || {}, UK = (aff.amazon || {}).UK || {};
   // Where a gift actually goes decides its shop label, filter, disclosure and tracking. Unknown shops fail the build.
-  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' } };
+  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' } };
   function dest(it, country) {
     const raw = it.url || (it.shop === 'etsy' ? `https://www.etsy.com/search?q=${encodeURIComponent(it.search)}` : link(it, null, country)), host = new URL(raw).hostname;
     const shop = Object.keys(MERCH).find((k) => MERCH[k].host.test(host));
@@ -94,7 +94,9 @@ module.exports = function makeStore(ctx) {
   }
   const AGE = { kids: 'Kids (under 12)', teen: 'Teens', adult: 'Grown-ups' };
   const anyPaid = store.items.some(paid);
-  const BIG = ['Arcade cabinets', 'LEGO', 'Wall art', 'Replicas', 'Homeware'], SMALL = ['Drinkware', 'Ornaments', 'Clocks and watches', 'Collector accessories', 'Books', 'Music'];
+  // Keychains, pins and Funko Pops are small things: they count as stocking fillers and as small gifts.
+  for (const it of store.items) if (it.type === 'Keychains and pins' || (/funko/i.test(it.name + ' ' + it.maker) && (it.band === 'a' || it.band === 'b') && !/set|bundle|moments|deluxe/i.test(it.name))) it.stocking = true;
+  const BIG = ['Arcade cabinets', 'LEGO', 'Wall art', 'Replicas', 'Homeware'], SMALL = ['Keychains and pins', 'Jewellery', 'Drinkware', 'Ornaments', 'Clocks and watches', 'Collector accessories', 'Books', 'Music'];
   const sizeOf = (it) => (it.stocking || it.band === 'a' || SMALL.includes(it.type) ? 'small' : BIG.includes(it.type) || it.band === 'd' || (it.band === 'c' && ['Statues and figures', 'Mini consoles'].includes(it.type)) ? 'big' : 'mid');
   function card(it, where, pos) {
     const t = it.section === 'books' ? BOOK : it.shop === 'etsy' ? ['#7A3A0C', '#FFB47A'] : TONE[it.fan] || TONE.any;
