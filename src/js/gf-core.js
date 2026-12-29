@@ -58,6 +58,8 @@ var GF = (function () {
     var showable = r.amount !== null && r.status !== 'unknown' && r.status !== 'not-released';
     return {
       release: r, status: r.status, amount: showable ? r.amount : null, year: y,
+      // year = the year the price applies to (used for inflation and wages); releaseYear = when the game came out there.
+      releaseYear: yearOf(r.date) || null, observedLater: !!(yearOf(r.observed) && yearOf(r.date) && yearOf(r.observed) !== yearOf(r.date)),
       adjusted: showable ? adjust(r.amount, cur, y) : null,
       hours: showable ? hours(r.amount, cur, y) : null
     };
@@ -174,6 +176,8 @@ var GF = (function () {
     var s = String(text === null || text === undefined ? '' : text).replace(/[\u00a0\u202f\u2009]/g, ' ').trim();
     if (!s) return { blank: true };
     if (s.length > 24) return { ok: false, error: 'That is too long for a price.' };
+    var named = /US\$|USD|\$/i.test(s) ? 'USD' : /GBP|£/i.test(s) ? 'GBP' : /JPY|[¥￥円]/i.test(s) ? 'JPY' : null;
+    if (named && named !== cur) return { ok: false, error: 'That is a ' + ({ USD: 'dollar', GBP: 'pound', JPY: 'yen' })[named] + ' amount, but ' + ({ USD: 'US dollars', GBP: 'UK pounds', JPY: 'Japanese yen' })[cur] + ' is selected. Change the country or remove the symbol.' };
     s = s.replace(/^(US\$|USD|GBP|JPY|[$£¥￥])\s*/i, '').replace(/\s*(USD|GBP|JPY|[$£¥￥]|円)$/i, '').trim();
     if (/^[-−–]/.test(s)) return { ok: false, error: 'Prices can’t be negative.' };
     if (/^(nan|inf|infinity)$/i.test(s)) return { ok: false, error: 'Type a number, for example ' + example(cur) + '.' };
@@ -274,7 +278,10 @@ var GF = (function () {
     return String(s === null || s === undefined ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
-  return { STATUS: STATUS, SYMBOL: SYMBOL, FLAG: FLAG, setData: setData, fmtMoney: fmtMoney, adjust: adjust, hours: hours,
+  // One saved-country setting for every tool. Older versions stored it as JSON ("GBP") or as a bare string (GBP); both are read.
+  function readMarket() { try { var v = localStorage.getItem('gfMarket'); if (!v) return null; v = String(v).replace(/^"|"$/g, ''); return SYMBOL[v] ? v : null; } catch (e) { return null; } }
+  function writeMarket(c) { try { if (SYMBOL[c]) localStorage.setItem('gfMarket', c); return true; } catch (e) { return false; } }
+  return { STATUS: STATUS, SYMBOL: SYMBOL, FLAG: FLAG, setData: setData, readMarket: readMarket, writeMarket: writeMarket, fmtMoney: fmtMoney, adjust: adjust, hours: hours,
     priceYear: priceYear, release: release, priceFacts: priceFacts, norm: norm, tokens: tokens, search: search,
     suggest: suggest, inEra: inEra, esc: esc, hwYear: hwYear, yearOf: yearOf,
     parseMoney: parseMoney, parseYear: parseYear, PRECISION: PRECISION, slug: slug, hwUrl: hwUrl, searchHardware: searchHardware, searchAll: searchAll };

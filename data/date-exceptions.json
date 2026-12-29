@@ -1,0 +1,27 @@
+{
+ "_about": "Regional release dates that are earlier than the console reached that region. The test in tests/run.js fails for any record not listed here. Entries marked UNVERIFIED are known problems waiting for a source, not approved exceptions; remove each one as it is fixed.",
+ "records": {
+  "excitebike-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "golf-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "baseball-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "tennis-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "pinball-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "ice-climber-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "gyromite-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "commando-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "donkey-kong-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "1942-nes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "final-fantasy-iv-snes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "gradius-iii-snes:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "golf-game-boy:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "tennis-game-boy:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "baseball-game-boy:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "the-final-fantasy-legend-game-boy:UK": "UNVERIFIED: date carried over from the original dataset and earlier than the console reached this region. Needs a source.",
+  "alex-kidd-in-miracle-world-master-system:JP": "Released for the Sega Mark III, the Japanese machine the Master System was based on (1985); the hardware entry dates the 1987 Master System rebrand.",
+  "space-harrier-master-system:JP": "Released for the Sega Mark III, the Japanese machine the Master System was based on (1985); the hardware entry dates the 1987 Master System rebrand.",
+  "hang-on-master-system:JP": "Released for the Sega Mark III, the Japanese machine the Master System was based on (1985); the hardware entry dates the 1987 Master System rebrand.",
+  "fantasy-zone-master-system:JP": "Released for the Sega Mark III, the Japanese machine the Master System was based on (1985); the hardware entry dates the 1987 Master System rebrand.",
+  "black-belt-master-system:JP": "Released for the Sega Mark III, the Japanese machine the Master System was based on (1985); the hardware entry dates the 1987 Master System rebrand.",
+  "the-ninja-master-system:JP": "Released for the Sega Mark III, the Japanese machine the Master System was based on (1985); the hardware entry dates the 1987 Master System rebrand."
+ }
+}

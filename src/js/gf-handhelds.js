@@ -8,7 +8,10 @@
   var SORT = { year: 'launch order', cost: 'today’s cost, dearest first', hours: 'hours of work, most first' };
   var cards = [].slice.call(grid.querySelectorAll('.hh-card'));
   var state = { m: 'USD', s: 'year' };
-  try { var saved = localStorage.getItem('gfMarket'); if (NAME[saved]) state.m = saved; } catch (e) {}
+  // Same saved-country setting as the calculator (GF.readMarket in gf-core.js, which this page does not load): bare string, older JSON form also read.
+  function readMarket() { try { var v = String(localStorage.getItem('gfMarket') || '').replace(/^"|"$/g, ''); return NAME[v] ? v : null; } catch (e) { return null; } }
+  function writeMarket(c) { try { localStorage.setItem('gfMarket', c); } catch (e) {} }
+  var saved = readMarket(); if (saved) state.m = saved;
   var q = new URLSearchParams(location.search);
   if (NAME[q.get('m')]) state.m = q.get('m');
   if (SORT[q.get('sort')]) state.s = q.get('sort');
@@ -34,14 +37,14 @@
     });
     sorted.forEach(function (c) { grid.appendChild(c); });
     var missing = cards.filter(function (c) { var x = data(c); return !x || x[key || 'l'] === null; }).length;
-    status.textContent = 'Shown in ' + SORT[state.s] + ', ' + NAME[state.m] + ' prices.' + (missing ? ' ' + missing + ' handheld' + (missing === 1 ? ' has' : 's have') + ' no ' + (key === 'h' ? 'wage figure' : key === 'tv' ? 'adjusted figure' : 'price') + ' for ' + WHERE[state.m] + ' and ' + (missing === 1 ? 'is' : 'are') + ' listed last, without a figure.' : '');
+    status.textContent = 'Shown in ' + SORT[state.s] + ', ' + NAME[state.m] + ' prices.' + (missing ? ' ' + missing + ' handheld' + (missing === 1 ? ' has' : 's have') + ' no ' + (key === 'h' ? 'wage figure' : key === 'tv' ? 'adjusted figure' : 'price') + ' for ' + WHERE[state.m] + (key ? ' and ' + (missing === 1 ? 'is' : 'are') + ' listed last, without a figure.' : ' and ' + (missing === 1 ? 'shows' : 'show') + ' no figure; ' + (missing === 1 ? 'it stays' : 'they stay') + ' in launch order.') : '');
     tools.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.m === state.m || b.dataset.s === state.s)); });
     var u = new URLSearchParams(location.search); u.set('m', state.m); if (state.s !== 'year') u.set('sort', state.s); else u.delete('sort');
     try { history.replaceState(null, '', location.pathname + '?' + u.toString()); } catch (e) {}
   }
   tools.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.m) { state.m = b.dataset.m; try { localStorage.setItem('gfMarket', state.m); } catch (err) {} }
+    if (b.dataset.m) { state.m = b.dataset.m; writeMarket(state.m); }
     if (b.dataset.s) state.s = b.dataset.s;
     render();
   });

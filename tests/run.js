@@ -319,6 +319,108 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     walk(DIST);
     assert.deepStrictEqual(hits, []);
   });
+  // ---- December 2026 audit: checks that would have caught each fault ----
+  t('no regional release is dated before the console reached that region, except the recorded exceptions', () => {
+    const EXC = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/date-exceptions.json'), 'utf8')).records, hwById = Object.fromEntries(data.hardware.map((h) => [h.id, h])), bad = [], stale = new Set(Object.keys(EXC));
+    const cur = { US: 'USD', UK: 'GBP', JP: 'JPY' };
+    for (const g of games) { const h = hwById[data.platforms.find((p) => p.key === g.platform).console];
+      for (const r of g.releases) { if (r.status === 'not-released' || !r.date) continue; const hy = (h.years && h.years[cur[r.region]]) || h.year;
+        if (GF.yearOf(r.date) < hy) { const k = g.id + ':' + r.region; if (EXC[k]) stale.delete(k); else bad.push(`${k} ${r.date} (console ${hy})`); } } }
+    assert.deepStrictEqual(bad, []);
+    assert.deepStrictEqual([...stale], [], 'exceptions that no longer apply should be removed from data/date-exceptions.json');
+  });
+  t('franchise links: every ref is the same game (title agrees) and never a different year without a stated reason', () => {
+    const fr = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/franchises.json'), 'utf8')), bad = [];
+    const core = (x) => GF.norm(x).replace(/^the legend of zelda /, '').replace(/^castlevania /, '');
+    for (const f of fr) for (const e of f.games) {
+      if (!e.ref) continue;
+      const g = byId[e.ref];
+      if (!g) { bad.push(`${f.slug}: ${e.title} -> missing ${e.ref}`); continue; }
+      if (core(g.title) !== core(e.title)) bad.push(`${f.slug}: "${e.title}" linked to "${g.title}"`);
+      const us = g.releases.find((r) => r.region === 'US'), years = g.releases.filter((r) => r.status !== 'not-released').map((r) => GF.yearOf(r.date)).filter(Boolean);
+      const usYear = us && us.status !== 'not-released' ? GF.yearOf(us.date) : null;
+      if (!(usYear === e.year || (!usYear && years.includes(e.year)) || e.yearNote)) bad.push(`${f.slug}: ${e.title} is ${e.year} on the franchise page but its US release is ${usYear} (${g.id})`);
+    }
+    assert.deepStrictEqual(bad, []);
+  });
+  t('franchise prices: the homepage data and every franchise page show the same US price for the same entry', () => {
+    const src = fs.readFileSync(path.join(DIST, 'assets/gf-data.js'), 'utf8');
+    const D = (new Function(src + ';return GF_DATA;'))(), bad = [];
+    for (const f of D.franchises) {
+      const html = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8');
+      for (const e of f.games) {
+        if (e.ref) { const us = byId[e.ref].releases.find((r) => r.region === 'US'); if (us && us.amount != null && us.status !== 'unknown' && us.status !== 'not-released' && us.amount !== e.usd) bad.push(`${f.slug}: ${e.title} homepage ${e.usd} vs catalogue ${us.amount}`); }
+        if (e.usd != null && !html.includes('$' + (Number.isInteger(e.usd) ? e.usd : e.usd.toFixed(2)))) bad.push(`${f.slug}: ${e.title} $${e.usd} not on its franchise page`);
+      }
+    }
+    assert.deepStrictEqual(bad, []);
+  });
+  t('no two games share one cover image (same path or same file) unless reviewed', () => {
+    const crypto = require('crypto'), seen = {}, dup = [], OK = new Set([]);
+    for (const g of games) { const k = crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, decodeURI(g.art)))).digest('hex'); if (seen[k] && !OK.has(g.id)) dup.push(`${g.id} = ${seen[k]}`); else seen[k] = g.id; }
+    assert.deepStrictEqual(dup, []);
+  });
+  t('search ignores accents, apostrophes and punctuation on the All games and Franchises pages', () => {
+    const gh = fs.readFileSync(path.join(DIST, 'games/index.html'), 'utf8'), fh = fs.readFileSync(path.join(DIST, 'franchises/index.html'), 'utf8');
+    const rows = [...gh.matchAll(/data-t="([^"]*)"/g)].map((m) => m[1]);
+    const hit = (q) => rows.filter((t) => GF.norm(q).split(' ').every((w) => t.indexOf(w) > -1)).length;
+    assert.strictEqual(rows.length, games.length);
+    assert(hit('pokemon') >= 10 && hit('pokemon') === hit('Pokémon'), 'pokemon / Pokémon');
+    assert(hit('links awakening') >= 1 && hit("Link's Awakening") === hit('links awakening'), 'apostrophes');
+    assert(hit('final fantasy 7') >= 1 && hit('final fantasy vii') >= hit('final fantasy 7'), 'numerals');
+    assert(hit('mega drive sonic') >= 3, 'platform alias');
+    assert(hit('TOEJAM & EARL') >= 1, 'case and ampersand');
+    const keys = [...fh.matchAll(/data-k="([^"]*)"/g)].map((m) => m[1]);
+    assert.strictEqual(keys.filter((k) => k.indexOf('pokemon') > -1).length >= 1, true);
+    assert(/function gfN/.test(gh) && /function gfN/.test(fh), 'both pages carry the shared normaliser');
+  });
+  t('money parser: wrong-currency symbols, negatives, zero and blanks are refused; valid input is accepted', () => {
+    for (const [cur, wrong] of [['USD', ['£50', '¥5000', '50 GBP']], ['GBP', ['$50', 'US$50', '¥5000']], ['JPY', ['$50', '£50']]]) for (const w of wrong) assert.strictEqual(GF.parseMoney(w, cur).ok, false, `${w} accepted as ${cur}`);
+    for (const [cur, right, val] of [['USD', '$49.99', 49.99], ['USD', 'US$1299', 1299], ['GBP', '£39.99', 39.99], ['JPY', '¥6800', 6800], ['JPY', '6800円', 6800]]) assert.strictEqual(GF.parseMoney(right, cur).value, val, `${right} as ${cur}`);
+    assert.strictEqual(GF.parseMoney('-50', 'USD').ok, false);
+    assert.strictEqual(GF.parseMoney('', 'USD').blank, true);
+    const app = fs.readFileSync(path.join(ROOT, 'src/js/gf-app.js'), 'utf8'), home = fs.readFileSync(path.join(ROOT, 'src/index.html'), 'utf8');
+    assert(/function doCalc\(\)[\s\S]{0,700}GF\.parseMoney/.test(app), 'homepage calculator uses the strict parser');
+    assert(!/parseFloat\(document\.getElementById\('calcAmt'\)/.test(app), 'no loose parseFloat on the amount');
+    for (const id of ['calcAmt', 'calcYear', 'calcCur']) assert(new RegExp(`<label[^>]*for="${id}"`).test(home), `label for ${id}`);
+  });
+  t('saved country: one reader and writer, and both old formats are understood', () => {
+    const store = {}; global.localStorage = { getItem: (k) => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } };
+    store.gfMarket = '"GBP"'; assert.strictEqual(GF.readMarket(), 'GBP');
+    store.gfMarket = 'JPY'; assert.strictEqual(GF.readMarket(), 'JPY');
+    store.gfMarket = 'nonsense'; assert.strictEqual(GF.readMarket(), null);
+    GF.writeMarket('GBP'); assert.strictEqual(store.gfMarket, 'GBP');
+    delete global.localStorage;
+    assert(!/localStorage\.(get|set)Item\('gfMarket'/.test(fs.readFileSync(path.join(ROOT, 'src/js/gf-tools.js'), 'utf8')), 'calculator touches gfMarket directly');
+    const hh = fs.readFileSync(path.join(ROOT, 'src/js/gf-handhelds.js'), 'utf8');
+    assert(hh.includes('function readMarket()') && hh.includes("replace(/^\"|\"$/g, '')") && hh.includes("localStorage.setItem('gfMarket', c)") && !/\bGF\.(read|write)Market\(/.test(hh.replace(/\/\/[^\n]*/g, '')), 'handhelds reads both saved formats and writes the bare string, without needing gf-core');
+  });
+  t('a price seen after launch never changes the stated launch year', () => {
+    for (const g of games) for (const r of g.releases) {
+      if (!r.observed || GF.yearOf(r.observed) === GF.yearOf(r.date)) continue;
+      const f = GF.priceFacts(g, r.currency);
+      assert.strictEqual(f.releaseYear, GF.yearOf(r.date)); assert.strictEqual(f.observedLater, true);
+    }
+    const halo = fs.readFileSync(path.join(DIST, 'games/halo-combat-evolved-xbox/index.html'), 'utf8');
+    assert(/launched in North America in 2001\./.test(halo) && !/launched in North America in 2002/.test(halo), 'Halo page states the 2001 launch');
+  });
+  t('the build does not depend on the order of the catalogue', () => {
+    const b = fs.readFileSync(path.join(ROOT, 'scripts/build.js'), 'utf8');
+    assert(!/games\[0\]\.releases/.test(b), 'build.js reads the first game for a default');
+  });
+  t('generated sentences: no doubled full stops, no "in United Kingdom", no stray tokens', () => {
+    const hits = [];
+    const walk = (d) => { for (const n of fs.readdirSync(d)) { const q = path.join(d, n); if (fs.statSync(q).isDirectory()) walk(q); else if (n.endsWith('.html')) { const x = fs.readFileSync(q, 'utf8').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' '); if (/[a-z)]\.\.(?!\.)|\bin United Kingdom\b|\blaunched in North America in (undefined|NaN|null)\b/.test(x)) hits.push(path.relative(DIST, q)); } } };
+    walk(DIST);
+    assert.deepStrictEqual(hits, []);
+  });
+  t('every internal link and image on every built page points at something that exists', () => {
+    const dec = (x) => x.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"'), bad = new Set();
+    const walk = (d) => { for (const n of fs.readdirSync(d)) { const q = path.join(d, n); if (fs.statSync(q).isDirectory()) walk(q); else if (n.endsWith('.html')) { const h = fs.readFileSync(q, 'utf8').replace(/<script[\s\S]*?<\/script>/g, '');
+      for (const m of h.matchAll(/(?:href|src)="(\/[^"]*)"/g)) { let u = dec(m[1]).split('#')[0].split('?')[0]; try { u = decodeURI(u); } catch (e) {} const tgt = path.join(DIST, u); if (!(fs.existsSync(tgt) && (fs.statSync(tgt).isFile() || fs.existsSync(path.join(tgt, 'index.html'))))) bad.add(u); } } } };
+    walk(DIST);
+    assert.deepStrictEqual([...bad].slice(0, 20), []);
+  });
   t('facts sit on the game they describe (no fact names another catalogue game without naming its own)', () => {
     const nm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const titles = [...new Set(games.map((g) => g.title.split(':')[0]))].filter((x) => x.length >= 4).map((o) => [o, nm(o), new RegExp('\\b' + nm(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b')]), bad = [];
