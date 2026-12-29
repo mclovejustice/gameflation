@@ -307,7 +307,8 @@ function gamePage(g) {
     return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = ${GF.SYMBOL[c]}${a.exact.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})} → <b>${fmt(a.value, c)}</b>. <span class="calc-src">${esc(a.publisher)}, ${esc(a.series)}.</span></li>`;
   }).join('');
   const hoursNotes = ['USD', 'GBP'].map((c) => { const f = GF.priceFacts(g, c); return f.hours ? `<li>${c === 'USD' ? 'US' : 'UK'}: ${fmt(f.amount, c)} ÷ ${GF.SYMBOL[c]}${f.hours.wage.toFixed(2)} an hour (${f.year}) = ${f.hours.hours.toFixed(1)} hours. <span class="calc-src">${esc(f.hours.measure)} — ${esc(f.hours.publisher)}.</span></li>` : ''; }).join('');
-  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(r.note || GF.STATUS[r.status].help)}${r.source ? ` <i>${esc(r.source)}.</i>` : ''}${r.evidence ? ` <a href="${esc(r.evidence)}" rel="noopener">Source</a>` : ''}</li>`).join('');
+  const srcHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'link'; } };
+  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(r.note || GF.STATUS[r.status].help)}${r.source ? ` <i>${esc(r.source)}.</i>` : ''}${r.evidence ? ` <a href="${esc(r.evidence)}" target="_blank" rel="noopener">Source: ${esc(srcHost(r.evidence))} ↗</a>` : ''}</li>`).join('');
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
