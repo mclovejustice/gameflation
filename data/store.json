@@ -6821,7 +6821,9 @@
    "console": null,
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "img": "https://media.gamestop.com/i/gamestop/10169304/Jakks-Pacific-Super-Mario-Bros.-Mario-and-Friends-Multi-Pack-Action-Figures?w=600",
+   "imgSource": "GameStop product page"
   },
   {
    "id": "jakks-fire-luigi",
@@ -17626,6 +17628,116 @@
    "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/34521_UNP_4.jpg?width=600",
    "imgSource": "NECA store",
    "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-sonic-20in-plush",
+   "name": "Sonic 20-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "A big Sonic for the sofa, about 20 inches tall, from the maker of most licensed Sonic plush.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Sonic the Hedgehog 20 inch plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/31eba8f9df9642d789e4ab5d81aec901lg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-classic-sonic-8in-plush",
+   "name": "Classic Sonic 8-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "Sonic in his shorter, rounder 1991 Mega Drive look.",
+   "band": "a",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Classic Sonic plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/c031f2b7e877408da9a9041e34fa150flg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-shadow-20in-plush",
+   "name": "Shadow 20-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "Shadow the Hedgehog at about 20 inches tall.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Shadow the Hedgehog 20 inch plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/b1d07115a3cb4c99814962a39cdc1373lg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-eggman-14in-plush",
+   "name": "Dr. Eggman 14-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "Sonic’s moustachioed villain as a 14-inch plush.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Dr. Eggman plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/1b312e68480b48e6ae4e34379ff67694lg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-knuckles-plush-gloves",
+   "name": "Knuckles plush cosplay gloves",
+   "maker": "Great Eastern Entertainment",
+   "why": "A pair of wearable plush Knuckles fists, about 9 inches long.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Knuckles plush cosplay gloves",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/4135aea7f96649e4af1612120836da3elg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
     "adult"
    ]
   }

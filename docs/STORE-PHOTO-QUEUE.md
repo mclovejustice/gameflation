@@ -22,3 +22,7 @@ Real products found with an exact Amazon page and a price, held out of the store
 Also waiting: the 52 Funko Pops already in the store without a photo, and about 28 products from the Jungle Scout exports (MEGA and 4D Build Pokémon kits, Sonic figure packs, Mario and Pokémon board games).
 
 Next source to try: the NECA store catalogue feed (store.necaonline.com/products.json), which has photos for NECA's own figures.
+
+## Pokémon Center plush (found 29 Dec 2026, official store pages, no usable photo source yet)
+
+Chikorita Pokédex-size, Sprigatito 19-inch, Fuecoco 9-inch, Dedenne Pokémon Dreams, Mega Gallade, Dedenne Comfy Friends, Palkia, Greedent, Teal Mask Ogerpon, Gardevoir Holiday Wishes, Keldeo Sitting Cuties, Dialga Origin Forme, Sleeping Vaporeon 21-inch, Yamper, Charmander Soda Pop, Mega Blastoise, Sylveon, Vaporeon, Mandibuzz Sitting Cuties, Toxel Comfy Friends. These would link to pokemoncenter.com.
