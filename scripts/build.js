@@ -56,7 +56,9 @@ function storyBlock(e) {
 // ---------------------------------------------------------------------------
 function browserData(d) {
   // Trim notes that repeat the default wording, to keep the homepage light.
-  const DEFAULT = d.catalogue.games[0].releases.find((r) => r.status === 'estimated').note;
+  // The wording shared by carried-over estimates: whichever estimated-price note is most common, wherever it sits in the file.
+  const noteCount = {}; for (const g of d.catalogue.games) for (const r of g.releases) if (r.status === 'estimated' && r.note) noteCount[r.note] = (noteCount[r.note] || 0) + 1;
+  const DEFAULT = Object.keys(noteCount).sort((a, b) => noteCount[b] - noteCount[a])[0] || '';
   const games = d.catalogue.games.map((g) => {
     const { facts, homeDesc, releaseEvidence, pick, altTitles, salesSource, ...rest } = g;
     return Object.assign(rest, { releases: g.releases.map((r) => {
@@ -141,6 +143,17 @@ function noscriptHome() {
 <h2 class="search-meta">Consoles</h2><ul class="noscript-list">${items}<li><a href="/games/">All games A–Z</a></li><li><a href="/franchises/">Franchises</a></li><li><a href="/years/">Games by year</a></li><li><a href="/compare/">Compare consoles</a></li><li><a href="/video-game-inflation-calculator/">Inflation calculator</a></li><li><a href="/what-did-your-childhood-cost/">What did your childhood cost?</a></li><li><a href="/about/methodology/">Methodology</a></li></ul>
 <h2 class="search-meta">Favourites</h2><ul class="noscript-list">${fav}</ul></div></noscript>`;
 }
+// One price per franchise entry, resolved once and used everywhere (homepage chart and modal, franchise pages).
+// A linked entry takes the US price and evidence status of its catalogue game; an unlinked one keeps its own figure.
+function resolveFranchisePrices(franchises, byId) {
+  for (const f of franchises) for (const e of f.games) {
+    const g = e.ref ? byId[e.ref] : null;
+    const r = g && g.releases.find((x) => x.region === 'US');
+    if (r && r.amount != null && r.status !== 'unknown' && r.status !== 'not-released') { e.usd = r.amount; e.usdStatus = r.status; }
+  }
+  return franchises;
+}
+resolveFranchisePrices(data.franchises, BY_ID);
 // Franchise pages module; also gives each franchise its three-cover preview for the homepage cards
 const FX_CTX = { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT };
 const FX = require('./franchise-pages')(FX_CTX);
@@ -274,10 +287,15 @@ function gamePage(g) {
     const hrs = f.hours ? `${f.hours.hours.toFixed(1)}h` : '—';
     return `<tr><th scope="row">${GF.FLAG[r.currency]} ${esc(r.regionName)}</th><td>${when}</td><td>${price}</td><td>${chip(r.status)}</td><td>${today}</td><td>${hrs}</td></tr>`;
   }).join('');
+  const whereOf = (r) => ({ 'North America': 'in North America', 'United Kingdom': 'in the United Kingdom', Japan: 'in Japan' })[r.regionName] || 'in ' + esc(r.regionName);
+  const evTag = h && h.status !== 'estimated' ? ` (${GF.STATUS[h.status].label.toLowerCase()})` : '';
+  const relYear = h ? (h.releaseYear || g.year) : g.year;
   const answer = h
-    ? `<p class="gf-answer"><b>${esc(g.title)}</b> launched ${h.release.regionName === 'North America' ? 'in North America' : 'in ' + esc(h.release.regionName)} in ${h.year} at <b>${fmt(h.amount, h.cur)}</b>${h.status === 'estimated' ? '' : ` (${GF.STATUS[h.status].label.toLowerCase()})`}.` +
-      (h.adjusted ? ` That is about <b>${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` : '') +
-      (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.') + `</p>`
+    ? `<p class="gf-answer">` + (h.observedLater
+        ? `<b>${esc(g.title)}</b> launched ${whereOf(h.release)} in ${relYear}. A ${h.year} source prices it at <b>${fmt(h.amount, h.cur)}</b>${evTag}, the earliest price we have evidence for.`
+        : `<b>${esc(g.title)}</b> launched ${whereOf(h.release)} in ${relYear} at <b>${fmt(h.amount, h.cur)}</b>${evTag}.`) +
+      (h.adjusted ? ` That is about <b>${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` + (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.')
+        : (h.hours ? ` That was <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '')) + `</p>`
     : `<p class="gf-answer">We have not found the ${g.releases.some((r) => r.currency === 'USD' && r.status !== 'not-released') ? 'US' : 'UK'} launch price for <b>${esc(g.title)}</b> yet.${g.releases.some((r) => r.currency === 'JPY' && r.amount != null) ? ' The Japanese launch price is in the table below.' : ''}</p>`;
   const calc = ['USD', 'GBP', 'JPY'].map((c) => {
     const f = GF.priceFacts(g, c);
@@ -290,9 +308,9 @@ function gamePage(g) {
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
-    ? `${g.title} (${p.name}, ${h.year}) launched at ${fmt(h.amount, h.cur)}${h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : ''}. Launch prices by region, inflation-adjusted values and hours of work to buy it.`
+    ? `${g.title} (${p.name}, ${relYear}) ${h.observedLater ? `was priced at ${fmt(h.amount, h.cur)} in ${h.year}` : `launched at ${fmt(h.amount, h.cur)}`}${h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : ''}. Launch prices by region, inflation-adjusted values and hours of work to buy it.`
     : `${g.title} (${p.name}, ${g.year}): release details on Gameflation. Launch price evidence still needed.`;
-  const titleTag = h && h.adjusted ? `${g.title} (${p.name}, ${h.year}) price: ${fmt(h.amount, h.cur)} then, ${fmt(h.adjusted.value, h.cur)} today | Gameflation` : `${g.title} (${p.name}, ${g.year}) launch price | Gameflation`;
+  const titleTag = h && h.adjusted ? `${g.title} (${p.name}, ${relYear}) price: ${fmt(h.amount, h.cur)} then, ${fmt(h.adjusted.value, h.cur)} today | Gameflation` : `${g.title} (${p.name}, ${g.year}) launch price | Gameflation`;
   const body = `${crumbs(trail)}
 <article class="gf-game">
   <div class="gf-game-top">
@@ -309,7 +327,7 @@ function gamePage(g) {
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
   <details class="gf-details"><summary>How it is calculated</summary><div>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
-  <p class="gf-note">Only the launch year is known, so the annual average index for that year is used and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
+  <p class="gf-note">Official price indexes are compared as annual averages, so the average for the year of the price is used whatever the exact release date, and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
   </div></details>
   ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="gf-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
@@ -346,9 +364,11 @@ function gamesFilterBar() {
 <label class="gl-f"><span>Sort by</span><select id="glS"><option value="az">A to Z</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="dear">Dearest today (US$)</option><option value="cheap">Cheapest today (US$)</option></select></label>
 <p class="gl-count" id="glCount" aria-live="polite"></p></form>`;
 }
-const GAMES_FILTER_JS = `(function(){var bar=document.getElementById('glBar');if(!bar)return;bar.hidden=false;var tb=document.querySelector('.gf-table tbody'),rows=[].slice.call(tb.rows),q=document.getElementById('glQ'),p=document.getElementById('glP'),d=document.getElementById('glD'),s=document.getElementById('glS'),c=document.getElementById('glCount'),none=document.getElementById('glNone'),wrap=document.querySelector('.gf-table-wrap');
+const SEARCH_NORM_JS = `function gfN(x){return String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/&/g,' and ').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}function gfHit(t,q){var w=gfN(q).split(' ');for(var i=0;i<w.length;i++)if(w[i]&&t.indexOf(w[i])<0)return false;return true}`;
+const searchKey = (...parts) => GF.tokens(parts.filter(Boolean).join(' ')).join(' ');
+const GAMES_FILTER_JS = `(function(){${SEARCH_NORM_JS}var bar=document.getElementById('glBar');if(!bar)return;bar.hidden=false;var tb=document.querySelector('.gf-table tbody'),rows=[].slice.call(tb.rows),q=document.getElementById('glQ'),p=document.getElementById('glP'),d=document.getElementById('glD'),s=document.getElementById('glS'),c=document.getElementById('glCount'),none=document.getElementById('glNone'),wrap=document.querySelector('.gf-table-wrap');
 rows.forEach(function(r,i){r._i=i;r._t=r.getAttribute('data-t');r._y=+r.getAttribute('data-y');r._a=r.getAttribute('data-a')===''?null:+r.getAttribute('data-a')});
-function run(){var term=q.value.trim().toLowerCase(),pv=p.value,dv=d.value,n=0;rows.forEach(function(r){var ok=(!term||r._t.indexOf(term)>-1)&&(!pv||r.getAttribute('data-p')===pv)&&(!dv||Math.floor(r._y/10)*10==dv);r.hidden=!ok;if(ok)n++});
+function run(){var term=q.value.trim(),pv=p.value,dv=d.value,n=0;rows.forEach(function(r){var ok=(!term||gfHit(r._t,term))&&(!pv||r.getAttribute('data-p')===pv)&&(!dv||Math.floor(r._y/10)*10==dv);r.hidden=!ok;if(ok)n++});
 var m=s.value,list=rows.slice();list.sort(function(a,b){if(m==='new')return b._y-a._y||a._i-b._i;if(m==='old')return a._y-b._y||a._i-b._i;if(m==='dear'||m==='cheap'){if(a._a==null&&b._a==null)return a._i-b._i;if(a._a==null)return 1;if(b._a==null)return -1;return m==='dear'?b._a-a._a:a._a-b._a}return a._i-b._i});
 var f=document.createDocumentFragment();list.forEach(function(r){f.appendChild(r)});tb.appendChild(f);c.textContent='Showing '+n+' of '+rows.length+' games';none.hidden=n>0;wrap.hidden=n===0;
 try{var u=new URLSearchParams();if(term)u.set('q',q.value.trim());if(pv)u.set('console',pv);if(dv)u.set('decade',dv);if(m!=='az')u.set('sort',m);history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:''))}catch(e){}}
@@ -358,7 +378,7 @@ try{var u=new URLSearchParams(location.search);if(u.get('q'))q.value=u.get('q');
 function gameTable(list, filterable) {
   const ev = list.some((g) => { const h = headline(g); return !h || h.status !== 'estimated'; });
   return `<div class="gf-table-wrap"><table class="gf-table${ev ? '' : ' tl-fit'}"><thead><tr><th scope="col">Game</th><th scope="col">Year</th><th scope="col">Launch price</th><th scope="col">Today</th>${ev ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${list.map((g) =>
-    `<tr${filterable ? ((u) => ` data-t="${esc(g.title.toLowerCase())}" data-p="${g.platform}" data-y="${g.year}" data-a="${u && u.amount != null && u.adjusted ? Math.round(u.adjusted.value * 100) / 100 : ''}"`)(GF.priceFacts(g, 'USD')) : ''}><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
+    `<tr${filterable ? ((u) => ` data-t="${esc(searchKey(g.title, (g.aliases || []).join(' '), PLAT[g.platform].name, PLAT[g.platform].fullName, (PLAT[g.platform].aliases || []).join(' ')))}" data-p="${g.platform}" data-y="${g.year}" data-a="${u && u.amount != null && u.adjusted ? Math.round(u.adjusted.value * 100) / 100 : ''}"`)(GF.priceFacts(g, 'USD')) : ''}><th scope="row"><a href="/games/${g.id}/">${esc(g.title)}</a>${g.platform && list.some((x) => x.platform !== g.platform) ? ` <small>(${esc(PLAT[g.platform].name)})</small>` : ''}</th><td>${g.year}</td>${priceCellsFor(g, ev)}</tr>`).join('')}</tbody></table></div>`;
 }
 // Picture cards: one link per game, cover art (or its title card), launch price and today's money.
 function gameCards(list) {
@@ -806,7 +826,7 @@ ${hwPodium(HANDHELDS, `The three dearest handheld launches, in today's money`)}
   <div class="hh-seg" role="group" aria-label="Country"><span class="hh-lab">Country</span><button type="button" data-m="USD" aria-pressed="true">US $</button><button type="button" data-m="GBP" aria-pressed="false">UK £</button><button type="button" data-m="JPY" aria-pressed="false">Japan ¥</button></div>
   <div class="hh-seg" role="group" aria-label="Sort by"><span class="hh-lab">Sort</span><button type="button" data-s="year" aria-pressed="true">Year</button><button type="button" data-s="cost" aria-pressed="false">Today's cost</button><button type="button" data-s="hours" aria-pressed="false">Hours of work</button></div>
 </div>
-<p class="gf-note" id="hhStatus" aria-live="polite">Shown in launch order, US prices. Handhelds without a price in the chosen country are listed last.</p>
+<p class="gf-note" id="hhStatus" aria-live="polite">Shown in launch order, US prices. Handhelds without a price in the chosen country show no figure.</p>
 <ol class="hh-grid" id="hhGrid">${HANDHELDS.map(handheldCard).join('')}</ol>
 <h2>Related hybrids</h2>
 <p>These Switch models play on a TV or in the hand. They are shown for comparison and left out of the handheld rankings above.</p>

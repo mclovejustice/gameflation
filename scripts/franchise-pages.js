@@ -31,16 +31,12 @@ module.exports = function makeFranchisePages(ctx) {
   const norm = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
   const KEY = { 'super-mario': ['mario'], 'the-legend-of-zelda': ['zelda'], 'sonic-the-hedgehog': ['sonic'], pokemon: ['pokemon'], 'tony-hawks': ['tony hawk'], 'fifa-ea-sports-fc': ['fifa'], 'donkey-kong': ['donkey kong'] };
   const usPrice = (g) => { const r = g && g.releases.find((x) => x.region === 'US'); return r && r.amount != null ? r.amount : null; };
+  // Entries are linked to catalogue games only by an explicit ref in data/franchises.json; the build resolves
+  // each entry's price once (see resolveFranchisePrices in build.js) so the homepage and these pages always agree.
   function entries(f) {
-    const taken = new Set();
     return f.games.map((e) => {
-      let g = e.ref ? BY_ID[e.ref] : null;
-      if (!g) { // link an entry to its catalogue page when title and year plainly agree
-        const k = norm(e.title);
-        g = GAMES.filter((x) => norm(x.title) === k && Math.abs(x.year - e.year) <= 1 && !taken.has(x.id)).sort((a, b) => ((a.releases.find((r) => r.region === 'US') || {}).date || String(a.year)).localeCompare((b.releases.find((r) => r.region === 'US') || {}).date || String(b.year)))[0] || null;
-      }
-      if (g) taken.add(g.id);
-      const usd = (g && usPrice(g) != null && Math.abs(g.year - e.year) <= 1) ? usPrice(g) : e.usd;
+      const g = e.ref ? BY_ID[e.ref] : null;
+      const usd = e.usd != null ? e.usd : null;
       const adj = usd != null ? GF.adjust(usd, 'USD', e.year) : null;
       return { title: e.title, year: e.year, usd, adj: adj ? adj.value : null, g, art: e.art, artW: e.artW, artH: e.artH };
     });
@@ -132,7 +128,7 @@ ${more.length ? `<section class="fx-in"><h2 class="fx-h">More ${esc(f.name)} in 
     const top = Math.max(1, ...priced.map((e) => e.adj || e.usd));
     const strip = priced.length > 1 ? `<span class="fx-strip" aria-hidden="true">${priced.map((e) => `<i style="height:${Math.max(12, Math.round((e.adj || e.usd) / top * 100))}%"></i>`).join('')}</span>` : '';
     const y0 = list.length ? list[0].year : 0, y1 = list.length ? list[list.length - 1].year : 0;
-    return `<li data-n="${esc(f.name.toLowerCase())}" data-mk="${esc(f.maker)}" data-y="${y0}" data-y1="${y1}" data-g="${f.games.length}" data-a="${first && first.adj ? Math.round(first.adj) : ''}"><a class="fx-card" style="${t.css}" href="/franchises/${f.slug}/"><span class="fx-card-art">${fan(f, list, true)}</span><span class="fx-card-b"><b>${esc(f.name)}</b><small>${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} games</small>${strip}${first ? `<span class="fx-hook"><em>${money(first.usd)}</em> in ${first.year}${first.adj ? ` = <strong>${round(first.adj)}</strong> today` : ''}</span>` : ''}</span></a></li>`;
+    return `<li data-n="${esc(f.name.toLowerCase())}" data-k="${esc(GF.tokens(f.name + ' ' + f.maker + ' ' + f.games.map((e) => e.title).join(' ')).join(' '))}" data-mk="${esc(f.maker)}" data-y="${y0}" data-y1="${y1}" data-g="${f.games.length}" data-a="${first && first.adj ? Math.round(first.adj) : ''}"><a class="fx-card" style="${t.css}" href="/franchises/${f.slug}/"><span class="fx-card-art">${fan(f, list, true)}</span><span class="fx-card-b"><b>${esc(f.name)}</b><small>${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} games</small>${strip}${first ? `<span class="fx-hook"><em>${money(first.usd)}</em> in ${first.year}${first.adj ? ` = <strong>${round(first.adj)}</strong> today` : ''}</span>` : ''}</span></a></li>`;
   }
   function index() {
     const makers = [...new Set(data.franchises.map((f) => f.maker))].sort();
@@ -141,9 +137,9 @@ ${more.length ? `<section class="fx-in"><h2 class="fx-h">More ${esc(f.name)} in 
 <label class="gl-f"><span>Maker</span><select id="fxM"><option value="">All makers</option>${makers.map((m) => `<option value="${esc(m)}">${esc(m)} (${data.franchises.filter((f) => f.maker === m).length})</option>`).join('')}</select></label>
 <label class="gl-f"><span>Sort by</span><select id="fxS"><option value="">Featured</option><option value="az">A to Z</option><option value="old">Oldest series first</option><option value="new">Newest series first</option><option value="most">Most games charted</option><option value="dear">Dearest first game today</option></select></label>
 <p class="gl-count" id="fxCount" aria-live="polite"></p></form>`;
-    const js = `<script>(function(){var bar=document.getElementById('fxBar');if(!bar)return;bar.hidden=false;var ul=document.querySelector('.fx-cards'),li=[].slice.call(ul.children),q=document.getElementById('fxQ'),m=document.getElementById('fxM'),s=document.getElementById('fxS'),c=document.getElementById('fxCount'),none=document.getElementById('fxNone');
+    const js = `<script>(function(){function gfN(x){return String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/&/g,' and ').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}function gfHit(t,q){var w=gfN(q).split(' ');for(var i=0;i<w.length;i++)if(w[i]&&t.indexOf(w[i])<0)return false;return true}var bar=document.getElementById('fxBar');if(!bar)return;bar.hidden=false;var ul=document.querySelector('.fx-cards'),li=[].slice.call(ul.children),q=document.getElementById('fxQ'),m=document.getElementById('fxM'),s=document.getElementById('fxS'),c=document.getElementById('fxCount'),none=document.getElementById('fxNone');
 li.forEach(function(e,i){e._i=i;e._n=e.getAttribute('data-n');e._y=+e.getAttribute('data-y');e._g=+e.getAttribute('data-g');e._a=e.getAttribute('data-a')===''?null:+e.getAttribute('data-a')});
-function run(){var t=q.value.trim().toLowerCase(),mv=m.value,n=0;li.forEach(function(e){var ok=(!t||e._n.indexOf(t)>-1)&&(!mv||e.getAttribute('data-mk')===mv);e.hidden=!ok;if(ok)n++});
+function run(){var t=q.value.trim(),mv=m.value,n=0;li.forEach(function(e){var ok=(!t||gfHit(e.getAttribute('data-k'),t))&&(!mv||e.getAttribute('data-mk')===mv);e.hidden=!ok;if(ok)n++});
 var k=s.value,l=li.slice();l.sort(function(a,b){if(k==='az')return a._n<b._n?-1:a._n>b._n?1:0;if(k==='old')return a._y-b._y||a._i-b._i;if(k==='new')return b._y-a._y||a._i-b._i;if(k==='most')return b._g-a._g||a._i-b._i;if(k==='dear'){if(a._a==null&&b._a==null)return a._i-b._i;if(a._a==null)return 1;if(b._a==null)return -1;return b._a-a._a}return a._i-b._i});
 l.forEach(function(e){ul.appendChild(e)});c.textContent=n===li.length?'All '+n+' series':n+' of '+li.length+' series';none.hidden=n>0}
 q.addEventListener('input',run);m.addEventListener('change',run);s.addEventListener('change',run);run()})();</script>`;

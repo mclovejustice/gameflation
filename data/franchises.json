@@ -55,7 +55,7 @@
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "super-mario-sunshine-gamecube"
    },
    {
     "title": "New Super Mario Bros.",
@@ -328,14 +328,14 @@
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "final-fantasy-x-ps2"
    },
    {
     "title": "Final Fantasy XII",
     "year": 2006,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "final-fantasy-xii-ps2"
    },
    {
     "title": "Final Fantasy XIII",
@@ -450,21 +450,21 @@
     "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "sonic-adventure-dreamcast"
    },
    {
     "title": "Sonic Adventure 2",
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "sonic-adventure-2-dreamcast"
    },
    {
     "title": "Sonic Heroes",
     "year": 2003,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "sonic-heroes-gamecube"
    },
    {
     "title": "Sonic Generations",
@@ -529,7 +529,7 @@
     "year": 1987,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "mega-man-nes"
    },
    {
     "title": "Mega Man 2",
@@ -781,7 +781,12 @@
     "year": 1992,
     "usd": 69.99,
     "usdStatus": "estimated",
-    "ref": "street-fighter-ii-game-boy"
+    "platformNote": "SNES",
+    "refNote": "The 1992 SNES release has no catalogue page yet; the catalogue only holds the 1995 Game Boy port.",
+    "art": "/art/franchises/games/street-fighter-0.webp",
+    "artW": 480,
+    "artH": 341,
+    "artSource": "libretro-thumbnails: Street Fighter II (USA), SNES"
    },
    {
     "title": "Street Fighter II Turbo",
@@ -813,7 +818,7 @@
     "year": 1996,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "street-fighter-alpha-2-saturn"
    },
    {
     "title": "Street Fighter Alpha 3",
@@ -827,7 +832,7 @@
     "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "street-fighter-iii-3rd-strike-dreamcast"
    },
    {
     "title": "Street Fighter IV",
@@ -1050,7 +1055,7 @@
     "year": 2000,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "resident-evil-code-veronica-dreamcast"
    },
    {
     "title": "Resident Evil 0",
@@ -1068,7 +1073,7 @@
     "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "resident-evil-4-gamecube"
    },
    {
     "title": "Resident Evil 5",
@@ -1191,7 +1196,7 @@
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "gran-turismo-4-ps2"
    },
    {
     "title": "Gran Turismo 5 Prologue",
@@ -1306,7 +1311,7 @@
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "crash-bandicoot-the-wrath-of-cortex-ps2"
    },
    {
     "title": "Crash Twinsanity",
@@ -1504,7 +1509,7 @@
     "year": 2003,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "pokemon-ruby-and-sapphire-gba",
     "art": "/art/franchises/games/pokemon-4.webp",
     "artW": 446,
     "artH": 223,
@@ -1515,7 +1520,7 @@
     "year": 2004,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "pokemon-firered-and-leafgreen-gba",
     "art": "/art/franchises/games/pokemon-5.webp",
     "artW": 446,
     "artH": 223,
@@ -1631,7 +1636,7 @@
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "grand-theft-auto-iii-ps2"
    },
    {
     "title": "GTA: Vice City",
@@ -1847,21 +1852,21 @@
     "year": 2000,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "tekken-tag-tournament-ps2"
    },
    {
     "title": "Tekken 4",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "tekken-4-ps2"
    },
    {
     "title": "Tekken 5",
     "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "tekken-5-ps2"
    },
    {
     "title": "Tekken 6",
@@ -2036,21 +2041,21 @@
     "year": 2002,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "metroid-fusion-gba"
    },
    {
     "title": "Metroid Prime",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "metroid-prime-gamecube"
    },
    {
     "title": "Metroid Prime 2: Echoes",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "metroid-prime-2-echoes-gamecube"
    },
    {
     "title": "Metroid Prime 3: Corruption",
@@ -2137,7 +2142,12 @@
     "year": 2004,
     "usd": 54.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": null,
+    "refNote": "Original 2004 release was for PC; the catalogue only holds the 2005 Xbox port, so it is not linked.",
+    "art": "/art/franchises/games/doom-3.webp",
+    "artW": 480,
+    "artH": 681,
+    "artSource": "TheGamesDB: DOOM 3 (PC, 2004)"
    },
    {
     "title": "Doom (2016)",
@@ -2191,14 +2201,14 @@
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "halo-combat-evolved-xbox"
    },
    {
     "title": "Halo 2",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "halo-2-xbox"
    },
    {
     "title": "Halo 3",
@@ -2328,7 +2338,7 @@
     "year": 2003,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "tony-hawks-underground-ps2"
    },
    {
     "title": "Tony Hawk's Underground 2",
@@ -2428,7 +2438,7 @@
     "year": 2002,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "kirby-nightmare-in-dream-land-gba"
    },
    {
     "title": "Kirby's Epic Yarn",
@@ -3168,14 +3178,14 @@
     "year": 2005,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "fire-emblem-the-sacred-stones-gba"
    },
    {
     "title": "Fire Emblem: Path of Radiance",
     "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "fire-emblem-path-of-radiance-gamecube"
    },
    {
     "title": "Fire Emblem: Radiant Dawn",
@@ -3251,14 +3261,14 @@
     "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "god-of-war-ps2"
    },
    {
     "title": "God of War II",
     "year": 2007,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null
+    "ref": "god-of-war-ii-ps2"
    },
    {
     "title": "God of War III",

@@ -7761,61 +7761,6 @@
    ]
   },
   {
-   "id": "super-street-fighter-ii-turbo-snes",
-   "title": "Super Street Fighter II Turbo",
-   "platform": "snes",
-   "year": 1994,
-   "aliases": [],
-   "legacyIds": [
-    "snes-074"
-   ],
-   "genre": "Fighting",
-   "publisher": "Capcom",
-   "rating": 5,
-   "sales": null,
-   "desc": null,
-   "facts": [],
-   "art": "/art/snes/Super Street Fighter II Turbo.png",
-   "releases": [
-    {
-     "region": "US",
-     "regionName": "North America",
-     "currency": "USD",
-     "date": "1994",
-     "dateSource": "original-dataset",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
-    },
-    {
-     "region": "UK",
-     "regionName": "United Kingdom",
-     "currency": "GBP",
-     "date": "1994",
-     "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
-    },
-    {
-     "region": "JP",
-     "regionName": "Japan",
-     "currency": "JPY",
-     "date": "1994",
-     "dateSource": "original-dataset",
-     "amount": 9800,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
-    }
-   ]
-  },
-  {
    "id": "tmnt-iv-turtles-in-time-snes",
    "title": "TMNT IV: Turtles in Time",
    "platform": "snes",
@@ -14880,7 +14825,7 @@
    "sales": "4.95M",
    "desc": "Four-player link cable racing. Surprisingly fun top-down F1 action.",
    "facts": [],
-   "art": "/art/gb/F-1-Race--World---Rev-A-.png",
+   "art": "/art/gb/F-1-Race--World-.png",
    "releases": [
     {
      "region": "US",
@@ -20205,7 +20150,7 @@
    "sales": "1.59M",
    "desc": "Japan-only PS1 SRPG that spawned a series. Hugely influential on the Japanese market.",
    "facts": [],
-   "art": "/art/ps1/Arc the Lad Collection - Arc the Lad II (USA).png",
+   "art": "/art/ps1/Arc the Lad (Japan).png",
    "releases": [
     {
      "region": "US",
@@ -20920,7 +20865,7 @@
    "sales": "1.41M",
    "desc": "The game that installed dance floors in arcades worldwide. Arrow pads, Eurobeat, the mat controller.",
    "facts": [],
-   "art": "/art/ps1/Dance Dance Revolution - Konamix (USA).png",
+   "art": "/art/ps1/Dance Dance Revolution (USA).png",
    "releases": [
     {
      "region": "US",
@@ -21195,7 +21140,7 @@
    "sales": "1.31M",
    "desc": "Futuristic hover-bike racing. Sequel improved on the original's handling and course design.",
    "facts": [],
-   "art": "/art/ps1/Jet Moto (USA).png",
+   "art": "/art/ps1/Jet Moto 2 (USA).png",
    "releases": [
     {
      "region": "US",
@@ -21965,7 +21910,7 @@
    "sales": "1.18M",
    "desc": "Japan-only sequel. Larger scale, more characters, carried save data from the first game.",
    "facts": [],
-   "art": "/art/ps1/Arc the Lad Collection - Arc the Lad II (USA).png",
+   "art": "/art/ps1/Arc the Lad II (Japan).png",
    "releases": [
     {
      "region": "US",
@@ -23285,7 +23230,7 @@
    "sales": "1.03M",
    "desc": "Second DDR home release. New songs, refined timing windows. Still the mat game everyone remembers.",
    "facts": [],
-   "art": "/art/ps1/Dance Dance Revolution - Konamix (USA).png",
+   "art": "/art/ps1/Dance Dance Revolution 2nd Remix (Japan).png",
    "releases": [
     {
      "region": "US",
@@ -28433,7 +28378,7 @@
    },
    "sales": "14.2M",
    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games",
-   "art": "/art/ps2/Grand-Theft-Auto---Vice-City--Japan-.png",
+   "art": "/art/ps2/Grand-Theft-Auto---Vice-City--USA---v1-40-.png",
    "releases": [
     {
      "region": "US",
@@ -31433,7 +31378,7 @@
    },
    "sales": "2.78M",
    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games",
-   "art": "/art/ps2/SOCOM---U-S--Navy-SEALs--Japan-.png",
+   "art": "/art/ps2/SOCOM---U-S--Navy-SEALs--USA---v1-00-.png",
    "releases": [
     {
      "region": "US",
@@ -34469,7 +34414,7 @@
    },
    "sales": "1.8M",
    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games",
-   "art": "/art/ps2/Ace-Combat-5---The-Unsung-War--Japan-.png",
+   "art": "/art/ps2/Ace-Combat-5---The-Unsung-War--USA---En-Ja-.png",
    "releases": [
     {
      "region": "US",
@@ -34815,7 +34760,7 @@
    },
    "sales": "1.71M",
    "salesSource": "Wikipedia, List of best-selling PlayStation 2 video games (accessed 19 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games",
-   "art": "/art/ps2/Call-of-Duty---Finest-Hour--Japan-.png",
+   "art": "/art/ps2/Call-of-Duty---Finest-Hour--USA---v1-04-.png",
    "releases": [
     {
      "region": "US",
@@ -40837,7 +40782,7 @@
    },
    "sales": null,
    "salesSource": null,
-   "art": "/art/gc/Dance-Dance-Revolution-Mario-Mix-USA-Rev-1.png",
+   "art": "/art/gc/Dance-Dance-Revolution-Mario-Mix-USA-front.png",
    "releases": [
     {
      "region": "US",
@@ -43436,7 +43381,7 @@
    },
    "sales": "1.1M",
    "salesSource": "Wikipedia, List of best-selling Game Boy Advance video games (accessed 28 Dec 2026). https://en.wikipedia.org/wiki/List_of_best-selling_Game_Boy_Advance_video_games",
-   "art": "/art/gba/Made-in-Wario-Japan.png",
+   "art": "/art/gba/WarioWare-Inc-Mega-Microgames-USA.png",
    "releases": [
     {
      "region": "US",
@@ -58981,7 +58926,7 @@
    },
    "sales": null,
    "salesSource": null,
-   "art": "/art/genesis/Virtua Fighter 2 (USA).png",
+   "art": "/art/genesis/Virtua-Fighter-2-USA-front.png",
    "releases": [
     {
      "region": "US",
