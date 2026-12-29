@@ -6821,7 +6821,9 @@
    "console": null,
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "img": "https://media.gamestop.com/i/gamestop/10169304/Jakks-Pacific-Super-Mario-Bros.-Mario-and-Friends-Multi-Pack-Action-Figures?w=600",
+   "imgSource": "GameStop product page"
   },
   {
    "id": "jakks-fire-luigi",
@@ -17496,6 +17498,248 @@
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0FF98QMX4",
    "asinTitle": "POP Funko Games: Tomb Raider - Lara Croft (Polygon)"
+  },
+  {
+   "id": "neca-friday-13th-nes-jason",
+   "name": "Friday the 13th NES Jason action figure",
+   "maker": "NECA",
+   "why": "Jason in the purple and teal colours of the 1989 NES game, in a box that plays the game’s theme music.",
+   "band": "b",
+   "section": "figs",
+   "fan": "nintendo",
+   "glyph": "statue",
+   "search": "NECA Friday the 13th Classic Video Game Jason",
+   "url": "https://store.necaonline.com/products/friday-the-13th-classic-video-game-jason-7-inch-scale-action-figure-with-theme-music-packaging",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": "NES",
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://store.necaonline.com/cdn/shop/files/39715_UNP_2.jpg?v=1761254347&width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-f13-game-savini-jason",
+   "name": "Friday the 13th: The Game Savini Jason figure",
+   "maker": "NECA",
+   "why": "The Tom Savini-designed Jason from Friday the 13th: The Game, as a 7-inch figure. Listed as a pre-order at NECA.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Friday the 13th: The Game Savini Jason figure",
+   "url": "https://store.necaonline.com/products/friday-the-13th-the-game-ultimate-savini-jason-7-inch-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/39704_UNP_2.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-dbd-huntress",
+   "name": "Dead by Daylight The Huntress figure",
+   "maker": "NECA",
+   "why": "The Huntress from Dead by Daylight as a 7-inch figure. Listed as a pre-order at NECA.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Dead by Daylight The Huntress figure",
+   "url": "https://store.necaonline.com/products/dead-by-daylight-the-huntress-7-inch-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/45152_UNP_4.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-dbd-trapper",
+   "name": "Dead by Daylight The Trapper figure",
+   "maker": "NECA",
+   "why": "The Trapper, the first killer most Dead by Daylight players meet, as a 7-inch figure. Listed as a pre-order at NECA.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Dead by Daylight The Trapper figure",
+   "url": "https://store.necaonline.com/products/dead-by-daylight-the-trapper-7-inch-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/45151_UNP_5.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-dbd-trapper-head-knocker",
+   "name": "Dead by Daylight Trapper Head Knocker",
+   "maker": "NECA",
+   "why": "A nodding-head Trapper from Dead by Daylight for the desk.",
+   "band": "b",
+   "section": "figs",
+   "fan": "pc",
+   "glyph": "statue",
+   "search": "NECA Dead by Daylight Trapper Head Knocker",
+   "url": "https://store.necaonline.com/products/dead-by-daylight-the-trapper-head-knocker",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": null,
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/DBD_-_The_Trapper_Head_Knocker_Grid.png?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "neca-gargoyles-goliath-video-game",
+   "name": "Gargoyles Goliath figure (classic video game look)",
+   "maker": "NECA",
+   "why": "Goliath painted in the colours of the 1995 Gargoyles game for the Sega Genesis.",
+   "band": "b",
+   "section": "figs",
+   "fan": "sega",
+   "glyph": "statue",
+   "search": "NECA Gargoyles Goliath figure (classic video game look)",
+   "url": "https://store.necaonline.com/products/gargoyles-ultimate-goliath-classic-video-game-appearance-7-scale-action-figure",
+   "type": "Statues and figures",
+   "franchise": null,
+   "console": "Genesis",
+   "shop": "amazon",
+   "source": "https://store.necaonline.com",
+   "img": "https://cdn.shopify.com/s/files/1/1227/0654/files/34521_UNP_4.jpg?width=600",
+   "imgSource": "NECA store",
+   "age": [
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-sonic-20in-plush",
+   "name": "Sonic 20-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "A big Sonic for the sofa, about 20 inches tall, from the maker of most licensed Sonic plush.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Sonic the Hedgehog 20 inch plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/31eba8f9df9642d789e4ab5d81aec901lg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-classic-sonic-8in-plush",
+   "name": "Classic Sonic 8-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "Sonic in his shorter, rounder 1991 Mega Drive look.",
+   "band": "a",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Classic Sonic plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/c031f2b7e877408da9a9041e34fa150flg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-shadow-20in-plush",
+   "name": "Shadow 20-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "Shadow the Hedgehog at about 20 inches tall.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Shadow the Hedgehog 20 inch plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/b1d07115a3cb4c99814962a39cdc1373lg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-eggman-14in-plush",
+   "name": "Dr. Eggman 14-inch plush",
+   "maker": "Great Eastern Entertainment",
+   "why": "Sonic’s moustachioed villain as a 14-inch plush.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Dr. Eggman plush",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/1b312e68480b48e6ae4e34379ff67694lg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
+  },
+  {
+   "id": "ge-knuckles-plush-gloves",
+   "name": "Knuckles plush cosplay gloves",
+   "maker": "Great Eastern Entertainment",
+   "why": "A pair of wearable plush Knuckles fists, about 9 inches long.",
+   "band": "b",
+   "section": "play",
+   "fan": "sega",
+   "glyph": "pet",
+   "search": "Great Eastern Knuckles plush cosplay gloves",
+   "type": "Plush",
+   "franchise": "Sonic",
+   "console": null,
+   "shop": "amazon",
+   "img": "https://media.entertainmentearth.com/assets/images/4135aea7f96649e4af1612120836da3elg.jpg",
+   "imgSource": "Entertainment Earth product page",
+   "age": [
+    "kids",
+    "teen",
+    "adult"
+   ]
   }
  ]
 }

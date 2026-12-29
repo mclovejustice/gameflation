@@ -64,7 +64,7 @@ module.exports = function makeStore(ctx) {
   }
   const US = (aff.amazon || {}).US || {}, UK = (aff.amazon || {}).UK || {};
   // Where a gift actually goes decides its shop label, filter, disclosure and tracking. Unknown shops fail the build.
-  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' } };
+  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' }, neca: { name: 'NECA', host: /^store\.necaonline\.com$/, on: 'at' } };
   function dest(it, country) {
     const raw = it.url || (it.shop === 'etsy' ? `https://www.etsy.com/search?q=${encodeURIComponent(it.search)}` : link(it, null, country)), host = new URL(raw).hostname;
     const shop = Object.keys(MERCH).find((k) => MERCH[k].host.test(host));
