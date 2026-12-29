@@ -120,6 +120,7 @@ const scReceipt = `<div class="sc-receipt-wrap"><div class="sc-sticker" aria-hid
 const fill = (html) => html
   .replace(/\{\{CONSOLE_GRID\}\}/g, scGrid)
   .replace(/\{\{RECEIPT\}\}/g, scReceipt)
+  .replace(/\{\{STORE_PROMO\}\}/g, () => require('./store-page')({ esc, ROOT }).promo())
   .replace(/\{\{YEAR_LINKS\}\}/g, () => YEARS.map((y) => `<a href="/years/${y}/">${y}</a>`).join(''))
   .replace(/\{\{GAME_COUNT\}\}/g, String(GAMES.length))
   .replace(/\{\{HARDWARE_COUNT\}\}/g, String(data.hardware.length))

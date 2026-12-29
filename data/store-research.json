@@ -53,6 +53,10 @@
   {
    "date": "2026-12-29",
    "what": "Retailer-first pass on Toynk collection pages (page 1 of Super Mario 18, Pokémon and Sonic 12): plush, drinkware, clothing, lights (318). Pages 2 onward of each collection are still to read."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Product-first pass for Funko Pops and amiibo using live store listings (Sonic, Pokémon, Street Fighter, Mega Man, Metal Gear, Halo, Pac-Man, Zelda, Kirby, Metroid). Store exclusives and second-hand listings left out. Not yet searched: Mario, Donkey Kong, Crash, Resident Evil, Final Fantasy, Castlevania, Tomb Raider, Doom, Fallout Funkos; Mario, Donkey Kong, Pokémon amiibo."
   }
  ]
 }
