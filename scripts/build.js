@@ -155,7 +155,7 @@ function resolveFranchisePrices(franchises, byId) {
 }
 resolveFranchisePrices(data.franchises, BY_ID);
 // Franchise pages module; also gives each franchise its three-cover preview for the homepage cards
-const FX_CTX = { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT };
+const FX_CTX = { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT, recs: (o) => STORE.recs(o) };
 const FX = require('./franchise-pages')(FX_CTX);
 for (const f of data.franchises) { const t = FX.theme(f); f.fan = FX.fanPicks(f); f.fx = { ground: t.ground, accent: t.accent, text: t.text }; }
 const gfDataJs = 'const GF_DATA=' + JSON.stringify(browserData(data)).replace(/</g, '\\u003c') + ';';
@@ -342,6 +342,7 @@ function gamePage(g) {
     ${frs.map((f) => `<li>The <a href="/franchises/${f.slug}/">${esc(f.name)}</a> franchise price history</li>`).join('')}
   </ul>
   ${similar.length ? `<h2>Other ${esc(p.name)} games from around ${g.year}</h2><ul class="gf-links">${similar.map((x) => `<li><a href="/games/${x.id}/">${esc(x.title)}</a> (${x.year})</li>`).join('')}</ul>` : ''}
+${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.name), platform: g.platform })}
 </article>`;
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), Object.assign({ '@type': 'VideoGame', name: g.title, url: SITE + url, gamePlatform: p.fullName, datePublished: String(g.year) },
     g.publisher ? { publisher: { '@type': 'Organization', name: g.publisher } } : {}, g.genre ? { genre: g.genre } : {}, g.art && artOk(g.art) ? { image: abs(g.art) } : {})] };
@@ -403,7 +404,8 @@ function consolePage(p) {
 <p class="gf-actions"><a class="share-btn" href="/?tab=byConsole&amp;console=${p.key}">BROWSE WITH FILTERS</a></p>
 ${hubHardware(p)}
 ${gameCards(list)}
-<p class="gf-note">Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>`;
+<p class="gf-note">Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
+${STORE.recs({ key: p.key, platform: p.key, max: 3 })}`;
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `${p.fullName} game prices`, url: SITE + url }] };
   return shell({ title: `${p.name} game prices then and now (${list.length} games) | Gameflation`, description: `Launch prices of ${list.length} ${p.fullName} games in dollars, pounds and yen, adjusted for inflation with official price indices.`, canonical: url, body, jsonld: ld });
 }
@@ -461,6 +463,7 @@ function notFoundPage() {
 const slugify = (s) => GF.norm(s).replace(/ /g, '-');
 const HW = data.hardware;
 const HW_BY = Object.fromEntries(HW.map((h) => [h.id, h]));
+const STORE = require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT });
 const HUB = Object.fromEntries(data.platforms.map((p) => [p.console, p.slug]));
 const hwUrl = (h) => GF.hwUrl(h);
 const hwName = (h) => `<a href="${hwUrl(h)}">${esc(h.name)}</a>`;
@@ -827,7 +830,7 @@ if (!only.length) {
   for (const y of YEARS) { write(`years/${y}/index.html`, yearPage(y)); pages.push(`/years/${y}/`); }
   write('years/index.html', yearsIndex()); pages.push('/years/');
   write('video-game-inflation-calculator/index.html', calculatorPage()); pages.push('/video-game-inflation-calculator/');
-  write('retro-store/index.html', require('./store-page')({ esc, crumbs, crumbsLd, shell, SITE, HW_BY, ROOT }).page()); pages.push('/retro-store/');
+  write('retro-store/index.html', STORE.page()); pages.push('/retro-store/');
   write('compare/index.html', comparePage()); pages.push('/compare/');
   for (const p of PAIRS) { write(`compare/${p.slug}/index.html`, pairPage(p)); pages.push(`/compare/${p.slug}/`); }
   write('what-did-your-childhood-cost/index.html', childhoodPage()); pages.push('/what-did-your-childhood-cost/');

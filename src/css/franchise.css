@@ -111,3 +111,6 @@
 .fx-hook strong{color:var(--fx-soft)}
 @media(prefers-reduced-motion:reduce){.fx-card:hover,.fx-card:focus-visible{transform:none}}
 .fx-cards>li[hidden]{display:none}.fx-index .gl-bar{margin:0 0 18px}
+
+.fx-c-val{display:flex;gap:7px;align-items:baseline;justify-content:flex-end}.fx-c-then{color:var(--fx-text);font-weight:700}.fx-c-now{color:var(--fx-accent)}.fx-chart:not(.fx-chart-many) .fx-c-val{flex-direction:column;align-items:center;gap:0;font-size:12px}
+.fx .rs-rec{max-width:1180px;margin:34px auto 0;padding:0 16px}

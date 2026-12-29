@@ -21,7 +21,8 @@
    "type": "Drinkware",
    "franchise": null,
    "console": "NES",
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "ghost-light",
@@ -37,7 +38,8 @@
    "type": "Lights",
    "franchise": "Pac-Man",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "game-boy-light",
@@ -53,7 +55,8 @@
    "type": "Lights",
    "franchise": null,
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "tamagotchi",
@@ -69,7 +72,8 @@
    "type": "Toys and games",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "warp-pipe-mug",
@@ -85,7 +89,8 @@
    "type": "Drinkware",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "oregon-trail",
@@ -101,7 +106,8 @@
    "type": "Toys and games",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "simon",
@@ -117,7 +123,8 @@
    "type": "Toys and games",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "ocarina",
@@ -133,7 +140,11 @@
    "type": "Replicas",
    "franchise": "Zelda",
    "console": "Nintendo 64",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "the-legend-of-zelda-ocarina-of-time-n64"
+   ],
+   "stocking": true
   },
   {
    "id": "patent-prints",
@@ -165,7 +176,8 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "retro-receiver",
@@ -181,7 +193,8 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "tetris-light",
@@ -197,7 +210,11 @@
    "type": "Lights",
    "franchise": "Tetris",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "tetris-game-boy",
+    "tetris-nes"
+   ]
   },
   {
    "id": "gb-alarm",
@@ -229,7 +246,8 @@
    "type": "Lights",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "piranha-light",
@@ -469,7 +487,8 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "ultimate-history",
@@ -485,7 +504,8 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "gb-box-art",
@@ -533,7 +553,8 @@
    "type": "Books",
    "franchise": "Doom",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "blood-sweat-pixels",
@@ -549,7 +570,8 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "master-sword",
@@ -645,7 +667,10 @@
    "type": "LEGO",
    "franchise": "Zelda",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "the-legend-of-zelda-ocarina-of-time-n64"
+   ]
   },
   {
    "id": "ps-icons-light",
@@ -725,7 +750,10 @@
    "type": "Replicas",
    "franchise": "Pokémon",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "pokemon-red-and-blue-game-boy"
+   ]
   },
   {
    "id": "etsy-timeline-poster",
@@ -821,7 +849,8 @@
    "type": "Desk and storage",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "stocking": true
   },
   {
    "id": "etsy-pixel-art",
@@ -853,7 +882,8 @@
    "type": "Drinkware",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "stocking": true
   },
   {
    "id": "analogue-pocket",
@@ -1317,7 +1347,10 @@
    "type": "LEGO",
    "franchise": "Zelda",
    "console": "Nintendo 64",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "the-legend-of-zelda-ocarina-of-time-n64"
+   ]
   },
   {
    "id": "lego-retro-console",
@@ -1669,7 +1702,8 @@
    "type": "Books",
    "franchise": "Doom",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "disrupting-the-game",
@@ -1685,7 +1719,8 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "press-reset",
@@ -1701,7 +1736,8 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "super-mario-adventures",
@@ -1717,7 +1753,8 @@
    "type": "Books",
    "franchise": "Super Mario",
    "console": "Super Nintendo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "100-greatest-console-games",
@@ -1749,7 +1786,8 @@
    "type": "Lights",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "mario-heat-mug",
@@ -1765,7 +1803,8 @@
    "type": "Drinkware",
    "franchise": "Super Mario",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "tubbz-leon",
@@ -1781,7 +1820,8 @@
    "type": "Toys and games",
    "franchise": "Resident Evil",
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "funko-gengar",
@@ -1797,7 +1837,11 @@
    "type": "Toys and games",
    "franchise": "Pokémon",
    "console": "Game Boy",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "pokemon-red-and-blue-game-boy"
+   ],
+   "stocking": true
   },
   {
    "id": "mtg-final-fantasy",
@@ -1813,7 +1857,8 @@
    "type": "Toys and games",
    "franchise": "Final Fantasy",
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "stocking": true
   },
   {
    "id": "hallmark-playstation-ornament",
@@ -2085,7 +2130,12 @@
    "type": "Mini consoles",
    "franchise": "Street Fighter",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "street-fighter-ii-turbo-snes",
+    "street-fighter-ii-special-champion-edition-mega-drive",
+    "street-fighter-ii-game-boy"
+   ]
   },
   {
    "id": "ssf2-pocket-player",
@@ -2101,7 +2151,11 @@
    "type": "Handhelds",
    "franchise": "Street Fighter",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "super-street-fighter-ii-snes",
+    "super-street-fighter-ii-the-new-challengers-mega-drive"
+   ]
   },
   {
    "id": "tetris-micro-player",
@@ -2117,7 +2171,11 @@
    "type": "Mini consoles",
    "franchise": "Tetris",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "tetris-game-boy",
+    "tetris-nes"
+   ]
   },
   {
    "id": "tetris-pocket-player",
@@ -2149,7 +2207,12 @@
    "type": "Handhelds",
    "franchise": "Tetris",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "tetris-game-boy",
+    "tetris-nes"
+   ],
+   "stocking": true
   },
   {
    "id": "galaga-joystick-player",
@@ -2245,7 +2308,11 @@
    "type": "Arcade cabinets",
    "franchise": "Street Fighter",
    "console": "Arcade",
-   "shop": "amazon"
+   "shop": "amazon",
+   "games": [
+    "street-fighter-ii-turbo-snes",
+    "street-fighter-ii-special-champion-edition-mega-drive"
+   ]
   },
   {
    "id": "a1up-sonic-supreme",
@@ -2869,7 +2936,8 @@
    "type": "Toys and games",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "stocking": true
   },
   {
    "id": "etsy-controller-stand",
@@ -2901,7 +2969,8 @@
    "type": "Toys and games",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "stocking": true
   },
   {
    "id": "etsy-marquee",
@@ -2933,7 +3002,8 @@
    "type": "Toys and games",
    "franchise": "Kirby",
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "stocking": true
   },
   {
    "id": "qa-elevator-action",
@@ -3014,6 +3084,174 @@
    "franchise": null,
    "console": "Atari",
    "shop": "amazon"
+  },
+  {
+   "id": "etsy-hylian-shield",
+   "name": "Full-size Hylian Shield replicas",
+   "maker": "Etsy makers",
+   "why": "Life-size shields in wood, resin or metal, many with a grip on the back. The centrepiece of any Zelda shelf.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "nintendo",
+   "glyph": "shield",
+   "search": "hylian shield full size",
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Zelda",
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-forged-master-sword",
+   "name": "Hand-forged Master Sword replicas",
+   "maker": "Etsy makers",
+   "why": "Steel Master Swords made by bladesmiths, often engraved to order. For display, not for Ganon.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "nintendo",
+   "glyph": "sword",
+   "search": "master sword replica hand forged",
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Zelda",
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-majoras-mask",
+   "name": "Majora's Mask wall replicas",
+   "maker": "Etsy makers",
+   "why": "Hand-painted masks from palm-sized to life-size. Unsettling in exactly the right way.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "nintendo",
+   "glyph": "shield",
+   "search": "majoras mask replica",
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Zelda",
+   "console": "Nintendo 64",
+   "shop": "etsy",
+   "games": [
+    "the-legend-of-zelda-majoras-mask-n64"
+   ]
+  },
+  {
+   "id": "etsy-gameboy-teardown",
+   "name": "Framed Game Boy teardown displays",
+   "maker": "Etsy makers",
+   "why": "A real Game Boy taken apart and mounted piece by piece in a frame, every part labelled.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "nintendo",
+   "glyph": "frame",
+   "search": "framed game boy teardown",
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": "Game Boy",
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-modded-gameboy",
+   "name": "Restored Game Boys with backlit screens",
+   "maker": "Etsy makers",
+   "why": "Original Game Boy, Color and Advance consoles refurbished with modern backlit screens and new shells.",
+   "band": "d",
+   "section": "handmade",
+   "fan": "nintendo",
+   "glyph": "hand",
+   "search": "modded game boy ips backlit",
+   "url": null,
+   "type": "Handhelds",
+   "franchise": null,
+   "console": [
+    "Game Boy",
+    "Game Boy Advance"
+   ],
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-pip-boy",
+   "name": "Pip-Boy replicas and kits",
+   "maker": "Etsy makers",
+   "why": "Wearable Pip-Boys from Fallout, from build-it-yourself kits to finished props with working screens.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "watch",
+   "search": "pip boy replica",
+   "url": null,
+   "type": "Replicas",
+   "franchise": "Fallout",
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-shadow-box",
+   "name": "Game scene shadow boxes",
+   "maker": "Etsy makers",
+   "why": "Layered paper dioramas of famous game screens, framed behind glass. Many makers take requests.",
+   "band": "c",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "frame",
+   "search": "video game shadow box",
+   "url": null,
+   "type": "Wall art",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy"
+  },
+  {
+   "id": "etsy-ornaments",
+   "name": "Handmade gamer tree ornaments",
+   "maker": "Etsy makers",
+   "why": "Cartridges, tiny arcade cabinets and controllers for the tree. Plenty can be personalised.",
+   "band": "a",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "ball",
+   "search": "retro gaming ornament",
+   "url": null,
+   "type": "Ornaments",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy",
+   "stocking": true
+  },
+  {
+   "id": "etsy-perler",
+   "name": "Pixel bead keychains and magnets",
+   "maker": "Etsy makers",
+   "why": "Game sprites rebuilt bead by bead. Pocket-money prices and endless choice.",
+   "band": "a",
+   "section": "handmade",
+   "fan": "any",
+   "glyph": "ghost",
+   "search": "perler bead video game keychain",
+   "url": null,
+   "type": "Toys and games",
+   "franchise": null,
+   "console": null,
+   "shop": "etsy",
+   "stocking": true
+  },
+  {
+   "id": "etsy-zelda-leather",
+   "name": "Engraved Zelda leather journals and wallets",
+   "maker": "Etsy makers",
+   "why": "Leather goods tooled with the Triforce and Hylian crest. Most sellers add a name.",
+   "band": "b",
+   "section": "handmade",
+   "fan": "nintendo",
+   "glyph": "book",
+   "search": "zelda leather journal",
+   "url": null,
+   "type": "Desk and storage",
+   "franchise": "Zelda",
+   "console": null,
+   "shop": "etsy"
   }
  ]
 }

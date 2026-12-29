@@ -1,0 +1,6 @@
+{
+ "_about": "One place for affiliate tracking. Leave a value as null until the programme has approved the site. amazonTag is the Associates tracking ID (for example yourname-20); it is added to every Amazon link built from an ASIN or a search. etsyLinkTemplate is the deep-link pattern from Etsy's affiliate network with {url} where the encoded Etsy address goes. A per-item url in store.json always wins and is never rewritten.",
+ "amazonTag": null,
+ "amazonDomain": "www.amazon.com",
+ "etsyLinkTemplate": null
+}
