@@ -28,6 +28,7 @@ module.exports = function makeStore(ctx) {
     watch: svg('0 0 100 110', `<g stroke="${S}" stroke-width="5"><rect x="36" y="2" width="28" height="106" fill="#8E8AA8"/><rect x="22" y="30" width="56" height="50" fill="#D9D3C7"/><rect x="32" y="40" width="36" height="24" fill="#8BAC0F"/></g>`),
     ball: svg('0 0 100 100', `<g stroke="${S}" stroke-width="5"><circle cx="50" cy="50" r="40" fill="#fff"/><path d="M10 50a40 40 0 0 1 80 0z" fill="#E24B4A"/><path d="M10 50h80" fill="none"/><circle cx="50" cy="50" r="11" fill="#fff"/></g>`),
     shield: svg('0 0 100 110', `<g stroke="${S}" stroke-width="5"><path d="M12 10h76v38c0 28-18 46-38 56C30 94 12 76 12 48z" fill="#2B4FA8"/><path d="M50 26l11 19H39z" fill="#F7C948"/><path d="M34 60h32L50 86z" fill="#E24B4A"/></g>`),
+    statue: svg('0 0 100 110', `<g stroke="${S}" stroke-width="5"><rect x="18" y="88" width="64" height="16" fill="#5A2A82"/><path d="M36 88V62l-12-14 8-8 12 10h12l12-10 8 8-12 14v26z" fill="#F7C948"/><circle cx="50" cy="26" r="16" fill="#F7C948"/></g>`),
     sword: svg('0 0 100 110', `<g stroke="${S}" stroke-width="5"><path d="M50 4l9 14v52H41V18z" fill="#E4DAF7"/><path d="M26 70h48l-6 12H32z" fill="#5A2A82"/><rect x="45" y="82" width="10" height="20" fill="#5A2A82"/></g><path d="M50 34l5 9h-10z" fill="#F7C948"/>`),
   };
   const TONE = { nintendo: ['#A31D0E', '#FFD9D2'], sega: ['#0B3F8F', '#7CC4FF'], playstation: ['#27324F', '#9DB7FF'], arcade: ['#5A4A00', '#F7C948'], any: ['#3A2A6B', '#FF8A3D'] };
@@ -37,6 +38,8 @@ module.exports = function makeStore(ctx) {
     ['desk', 'Gamer gift ideas for the desk and game room', 'Lights, clocks and shelf pieces for the place they play.'],
     ['play', 'Gifts that play the old games again', 'Modern hardware that runs the classics without hunting down a 30-year-old console.'],
     ['books', 'Books for retro gamers', 'For the person who already owns every console.'],
+    ['figs', 'Video game statues and figures', 'Display pieces, from pocket-money figures to statues that need their own shelf.'],
+    ['collect', 'Gifts for retro game collectors', 'Stands, cases and tools for someone who already has the games and wants to look after them.'],
     ['fans', 'Gifts for Zelda, Mario and arcade fans', 'The showpieces. For when you know exactly which series they love.'],
     ['handmade', 'Handmade retro gamer gifts on Etsy', 'Made by small sellers, often to order. Each button opens the current Etsy listings for that kind of gift.'],
   ];
@@ -67,7 +70,7 @@ module.exports = function makeStore(ctx) {
   // Contextual picks for a game, console or franchise page: exact game, then franchise, then console, then maker. Never padded with unrelated gifts.
   const FR_TITLE = { Zelda: /\bzelda\b/, Sonic: /\bsonic\b/, 'Super Mario': /\bmario\b/, 'Pokémon': /\bpokemon\b/, 'Teenage Mutant Ninja Turtles': /\bturtles\b/ };
   const FR_SITE = { 'The Legend of Zelda': 'Zelda', 'Sonic the Hedgehog': 'Sonic' };
-  const CON = { nes: 'NES', snes: 'Super Nintendo', gb: 'Game Boy', gba: 'Game Boy Advance', n64: 'Nintendo 64', gc: 'GameCube', ps1: 'PlayStation', genesis: 'Genesis', saturn: 'Saturn', xbox: 'Xbox' };
+  const CON = { dc: 'Dreamcast', nes: 'NES', snes: 'Super Nintendo', gb: 'Game Boy', gba: 'Game Boy Advance', n64: 'Nintendo 64', gc: 'GameCube', ps1: 'PlayStation', genesis: 'Genesis', saturn: 'Saturn', xbox: 'Xbox' };
   const FAN = { nes: 'nintendo', snes: 'nintendo', gb: 'nintendo', gba: 'nintendo', n64: 'nintendo', gc: 'nintendo', ps1: 'playstation', ps2: 'playstation', genesis: 'sega', sms: 'sega', saturn: 'sega', dc: 'sega' };
   const FAN_NAME = { nintendo: 'Nintendo', sega: 'Sega', playstation: 'PlayStation' };
   const plain = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

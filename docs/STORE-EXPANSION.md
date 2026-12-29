@@ -40,6 +40,13 @@ By franchise: {'Super Mario': 12, 'Zelda': 12, 'Pac-Man': 10, 'Sonic': 6, 'Poké
 By console: {'Arcade': 45, 'Game Boy': 13, 'PlayStation': 7, 'Nintendo 64': 6, 'Genesis': 6, 'Atari': 6, 'Super Nintendo': 5, 'NES': 4, 'Game Boy Advance': 4, 'Xbox': 4, 'Neo Geo': 3, 'Game & Watch': 1, 'Commodore 64': 1, 'Saturn': 1, 'GameCube': 1}
 By band: {'b': 90, 'd': 42, 'a': 35, 'c': 31}
 
+## Phase 3 (29 Dec, branch store-figures)
+- [x] 241 gifts. 43 added: 24 statues and figures (First 4 Figures in-stock list, Bandai S.H.Figuarts, Jakks, Funko, Dark Horse, amiibo), 4 Casio Pac-Man watches, 7 collector accessories, 8 consoles and controllers for original hardware (Hyperkin, Retro Fighters).
+- [x] Two new store sections and gift types: Statues and figures, Collector accessories.
+- [x] scripts/import-asins.js: bulk import of verified Amazon product codes from a CSV. docs/amazon-asin-sheet.csv is the sheet to fill in.
+- [ ] Left out for lack of a price or stock I could read: G-Shock Pokemon, Wand Company Pip-Boy, Hot Toys Sonic Cosbaby, Timex Space Invaders and Pac-Man (2020-21 releases), TUBBZ Solid Snake, NECA and McFarlane lines (no price pages reachable), Good Smile Nendoroids (none from classic series on the current list), Young Link and Young Zelda amiibo (out 31 Dec 2026).
+- [ ] Real product photos.
+
 ## Still to do
 - Franchises with nothing yet: Metal Gear Solid, Crash Bandicoot, Tomb Raider, Castlevania, Final Fantasy collectibles. Figures and statues need a source that shows prices.
 - Re-tag the original 53 where a franchise or console is missing.
