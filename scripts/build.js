@@ -834,6 +834,7 @@ if (!only.length) {
   write('years/index.html', yearsIndex()); pages.push('/years/');
   write('video-game-inflation-calculator/index.html', calculatorPage()); pages.push('/video-game-inflation-calculator/');
   write('retro-store/index.html', STORE.page()); pages.push('/retro-store/');
+  write('retro-store/wishlist/index.html', STORE.wishlist());
   write('compare/index.html', comparePage()); pages.push('/compare/');
   for (const p of PAIRS) { write(`compare/${p.slug}/index.html`, pairPage(p)); pages.push(`/compare/${p.slug}/`); }
   write('what-did-your-childhood-cost/index.html', childhoodPage()); pages.push('/what-did-your-childhood-cost/');
@@ -850,6 +851,8 @@ if (!only.length) {
   write('assets/gf-core.js', coreJs);
   write('assets/gf-data.js', gfDataJs + '\n' + coreJs);
   write('assets/gf-tools.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-tools.js'), 'utf8'));
+  write('assets/gf-store.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-store.js'), 'utf8'));
+  write('assets/gf-wishlist.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-wishlist.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
 write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8'));
