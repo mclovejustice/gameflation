@@ -8,7 +8,10 @@
   var SORT = { year: 'launch order', cost: 'today’s cost, dearest first', hours: 'hours of work, most first' };
   var cards = [].slice.call(grid.querySelectorAll('.hh-card'));
   var state = { m: 'USD', s: 'year' };
-  var saved = GF.readMarket(); if (NAME[saved]) state.m = saved;
+  // Same saved-country setting as the calculator (GF.readMarket in gf-core.js, which this page does not load): bare string, older JSON form also read.
+  function readMarket() { try { var v = String(localStorage.getItem('gfMarket') || '').replace(/^"|"$/g, ''); return NAME[v] ? v : null; } catch (e) { return null; } }
+  function writeMarket(c) { try { localStorage.setItem('gfMarket', c); } catch (e) {} }
+  var saved = readMarket(); if (saved) state.m = saved;
   var q = new URLSearchParams(location.search);
   if (NAME[q.get('m')]) state.m = q.get('m');
   if (SORT[q.get('sort')]) state.s = q.get('sort');
@@ -41,7 +44,7 @@
   }
   tools.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.m) { state.m = b.dataset.m; GF.writeMarket(state.m); }
+    if (b.dataset.m) { state.m = b.dataset.m; writeMarket(state.m); }
     if (b.dataset.s) state.s = b.dataset.s;
     render();
   });

@@ -38,7 +38,7 @@
    },
    {
     "title": "Super Mario World",
-    "year": 1990,
+    "year": 1991,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "super-mario-world-snes"
@@ -150,7 +150,7 @@
   "games": [
    {
     "title": "The Legend of Zelda",
-    "year": 1986,
+    "year": 1987,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "the-legend-of-zelda-nes"
@@ -164,7 +164,7 @@
    },
    {
     "title": "A Link to the Past",
-    "year": 1991,
+    "year": 1992,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "a-link-to-the-past-snes"
@@ -461,7 +461,7 @@
    },
    {
     "title": "Sonic Heroes",
-    "year": 2003,
+    "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "sonic-heroes-gamecube"
@@ -547,14 +547,14 @@
    },
    {
     "title": "Mega Man X",
-    "year": 1993,
+    "year": 1994,
     "usd": 54.99,
     "usdStatus": "estimated",
     "ref": "mega-man-x-snes"
    },
    {
     "title": "Mega Man X2",
-    "year": 1994,
+    "year": 1995,
     "usd": 59.99,
     "usdStatus": "estimated",
     "ref": "mega-man-x2-snes"
@@ -790,7 +790,7 @@
    },
    {
     "title": "Street Fighter II Turbo",
-    "year": 1992,
+    "year": 1993,
     "usd": 69.99,
     "usdStatus": "estimated",
     "ref": "street-fighter-ii-turbo-snes"
@@ -822,14 +822,14 @@
    },
    {
     "title": "Street Fighter Alpha 3",
-    "year": 1998,
+    "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "street-fighter-alpha-3-ps1"
    },
    {
     "title": "Street Fighter III: 3rd Strike",
-    "year": 1999,
+    "year": 2000,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "street-fighter-iii-3rd-strike-dreamcast"
@@ -1168,7 +1168,7 @@
   "games": [
    {
     "title": "Gran Turismo",
-    "year": 1997,
+    "year": 1998,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "gran-turismo-ps1"
@@ -1193,7 +1193,7 @@
    },
    {
     "title": "Gran Turismo 4",
-    "year": 2004,
+    "year": 2005,
     "usd": 49.99,
     "usdStatus": "estimated",
     "ref": "gran-turismo-4-ps2"
@@ -2306,7 +2306,7 @@
     "year": 1999,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": "tony-hawks-pro-skater-n64"
+    "ref": "tony-hawks-pro-skater-ps1"
    },
    {
     "title": "Tony Hawk's Pro Skater 2",
@@ -2992,17 +2992,6 @@
     "artSource": "Wikipedia: Far Cry 5"
    },
    {
-    "title": "Far Cry 6",
-    "year": 2021,
-    "usd": 59.99,
-    "usdStatus": "estimated",
-    "ref": null,
-    "art": "/art/franchises/games/far-cry-6.webp",
-    "artW": 276,
-    "artH": 361,
-    "artSource": "Wikipedia: Far Cry 6"
-   },
-   {
     "title": "Far Cry New Dawn",
     "year": 2019,
     "usd": 39.99,
@@ -3012,6 +3001,17 @@
     "artW": 276,
     "artH": 361,
     "artSource": "Wikipedia: Far Cry New Dawn"
+   },
+   {
+    "title": "Far Cry 6",
+    "year": 2021,
+    "usd": 59.99,
+    "usdStatus": "estimated",
+    "ref": null,
+    "art": "/art/franchises/games/far-cry-6.webp",
+    "artW": 276,
+    "artH": 361,
+    "artSource": "Wikipedia: Far Cry 6"
    }
   ]
  },

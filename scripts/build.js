@@ -407,36 +407,6 @@ ${gameCards(list)}
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `${p.fullName} game prices`, url: SITE + url }] };
   return shell({ title: `${p.name} game prices then and now (${list.length} games) | Gameflation`, description: `Launch prices of ${list.length} ${p.fullName} games in dollars, pounds and yen, adjusted for inflation with official price indices.`, canonical: url, body, jsonld: ld });
 }
-// Franchise hubs
-function frArt(f, lazy) {
-  const ok = f.art && artOk(f.art);
-  return `<span class="fr-art" style="background:${esc(f.color || '#2A1C4A')}22"><span aria-hidden="true">${esc(f.emoji || '🎮')}</span>${ok ? `<img src="${esc(encodeURI(f.art))}" alt="${esc(f.name)} artwork" width="240" height="240" ${lazy ? 'loading="lazy" ' : ''}decoding="async" onerror="this.remove()">` : ''}</span>`;
-}
-function franchisePage(f) {
-  const url = `/franchises/${f.slug}/`;
-  const trail = [['Home', '/'], ['Franchises', '/franchises/'], [f.name, url]];
-  const frEv = f.games.some((e) => e.usdStatus !== 'estimated');
-  // Facts can carry {{adj:CUR:amount:year}} tokens: fill them with the site's own calculation.
-  const fillAdj = (t) => t.replace(/\{\{adj:([A-Z]{3}):([0-9.]+):(\d{4})\}\}/g, (m, c, a, y) => { const r = GF.adjust(Number(a), c, Number(y)); return r ? fmt(r.value, c) : 'no figure'; });
-  const facts = (f.facts || []).map((x) => `<li>${fillAdj(x.text)}</li>`).join('');
-  const pills = [f.genres, f.entries ? f.entries + ' entries' : '', f.totalSales && f.totalSales !== 'null' ? f.totalSales + ' sold (reported)' : ''].filter(Boolean).map(esc).join(' · ');
-  const rows = f.games.map((e) => {
-    const a = e.usd != null ? GF.adjust(e.usd, 'USD', e.year) : null;
-    const name = e.ref ? `<a href="/games/${e.ref}/">${esc(e.title)}</a>` : esc(e.title);
-    return `<tr><th scope="row">${name}</th><td>${e.year}</td><td>${e.usd != null ? fmt(e.usd, 'USD') : 'Unknown'}</td><td>${a ? fmt(a.value, 'USD') : '—'}</td>${frEv ? `<td>${chip(e.usdStatus)}</td>` : ''}</tr>`;
-  }).join('');
-  const body = `${crumbs(trail)}
-<div class="fr-hero">${frArt(f, false)}<h1>${esc(f.name)} price history</h1></div>
-<p class="gf-sub">${pills}</p>
-<p class="gf-answer">${esc(f.maker)} · ${esc(f.years)} · ${f.games.length} entries. US launch prices for each entry, and what they come to in ${esc(target)} money (US CPI-U).</p>
-<p class="gf-actions"><a class="share-btn" href="/?tab=franchises&amp;franchise=${encodeURIComponent(f.name)}">OPEN THE CHART</a></p>
-${facts ? `<h2>Worth knowing</h2><ul class="gf-list fr-facts">${facts}</ul>` : ''}
-<h2>Every entry and its launch price</h2>
-<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Entry</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th>${frEv ? '<th scope="col">Source</th>' : ''}</tr></thead><tbody>${rows}</tbody></table></div>
-<p class="gf-note">Entries from ${new Date().getFullYear()} show no adjusted figure until a full year of index data exists. Linked titles have their own page.</p>`;
-  return shell({ title: `${f.name} game prices adjusted for inflation | Gameflation`, description: `${f.name} launch prices from ${f.years}, entry by entry, adjusted for inflation with US CPI-U.`, canonical: url, body,
-    jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
-}
 function indexPage(kind) {
   if (kind === 'games') {
     const list = [...GAMES].sort((a, b) => a.title.localeCompare(b.title) || a.year - b.year);
@@ -453,8 +423,7 @@ function indexPage(kind) {
       })(),
       scripts: `<script>${HW_FILTER_JS}</script>` });
   }
-  return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/',
-    body: `${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><ul class="fr-grid">${data.franchises.map((f) => `<li><a href="/franchises/${f.slug}/">${frArt(f, true)}<b>${esc(f.name)}</b><small>${esc(f.maker)} · ${f.games.length} entries</small></a></li>`).join('')}</ul>` });
+  throw new Error('indexPage: unknown kind ' + kind);
 }
 function methodologyPage() {
   const counts = {};
