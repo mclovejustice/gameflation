@@ -88,24 +88,24 @@
   "platform": "genesis",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Sega Retro refused the fetch (bot protection), so its pages were not read. Web search found no other UK launch price."
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine retailer advert (OCR)",
+  "source": "Mean Machines issue 4, January 1991, The Sega Shop (Ewell, Surrey) Mega Drive price list, page not known",
+  "url": "https://archive.org/stream/mean-machines-magazine-04/MeanMachines_04_Jan_1991_djvu.txt",
+  "note": "Retailer advertised price, not an official RRP. The advert states it is an official Sega stockist selling UK versions only. Read from OCR; not checked against the page scan."
  },
  {
   "title": "Phantasy Star III",
   "platform": "genesis",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Sega Retro refused the fetch (bot protection), so its pages were not read. Web search for a UK review or listing price found none."
+  "amount": 38.99,
+  "status": "documented",
+  "sourceType": "magazine retailer advert (OCR)",
+  "source": "Mean Machines issue 15, December 1991, Special Reserve mail-order Mega Drive list, page not known",
+  "url": "https://archive.org/stream/mean-machines-magazine-15/MeanMachines_15_Dec_1991_djvu.txt",
+  "note": "Retailer advertised price, not RRP. Special Reserve may be a members' club price; UK vs import not stated in the advert. Other shops vary widely: Trybridge £37.99 (same issue), Raven £49.99 and Pro Games £39.99 (issue 14). OCR text."
  },
  {
   "title": "Phantasy Star IV",
@@ -1000,12 +1000,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Tekken Tag Tournament",
@@ -1120,12 +1120,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Special Reserve advert in Official PlayStation 2 Magazine (UK) Special: Buyer's Guide (advert sent to press 17/09/2002)",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Advertised retailer (Special Reserve) pre-release price, about two months before launch; not an RRP (likely below RRP)."
  },
  {
   "title": "Need for Speed: Underground",
@@ -1180,12 +1180,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced title-specific launch price found in web search this run."
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Lego Star Wars: The Video Game",
@@ -1396,12 +1396,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 33.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Special Reserve advert in Official PlayStation 2 Magazine (UK) Special: Buyer's Guide (advert sent to press 17/09/2002)",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Advertised retailer price, not RRP. Listed under the UK title Pro Evolution Soccer 2; check that the site treats this row as the PES2 UK release before using."
  },
  {
   "title": "Spider-Man",
@@ -1420,12 +1420,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Madden NFL 07",
@@ -1480,12 +1480,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Ace Combat 04: Shattered Skies",
@@ -1504,12 +1504,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week. Listed under PAL title Ace Combat: Distant Thunder; OCR pairing somewhat unclear."
  },
  {
   "title": "Dragon Ball Z: Budokai",
@@ -1612,12 +1612,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week. OCR review layout noted as somewhat ambiguous."
  },
  {
   "title": "Resident Evil 4",
@@ -1648,12 +1648,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "The Simpsons: Road Rage",
@@ -1672,12 +1672,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "No sourced launch price found for this platform and region. Web searches of press releases, news and reviews did not surface a price."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week. Compact also-rans table."
  },
  {
   "title": "SOCOM II U.S. Navy SEALs",
@@ -1720,12 +1720,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Hot Shots Golf 3",
@@ -1756,12 +1756,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched UK reviews; no GBP price seen on the pages or results."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Need for Speed: Underground 2",
@@ -1792,12 +1792,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Dragon Ball Z: Budokai 2",
@@ -1876,12 +1876,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week."
  },
  {
   "title": "Dragon Ball Z: Budokai Tenkaichi",
@@ -2164,12 +2164,12 @@
   "platform": "ps2",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Web search for this title and platform found no launch price for this region in the results or pages seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+  "url": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+  "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week. Sports round-up entry."
  },
  {
   "title": "Devil May Cry 2",
@@ -2236,24 +2236,24 @@
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Nintendo release gives only a euro price (about 60 euros)."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Cube (UK magazine) issue 39, Dec 2004, review info box",
+  "url": "https://archive.org/stream/cube-39/Cube%20%2339_djvu.txt",
+  "note": "Price printed in the UK review info box around launch (advertised/list price). The review info box also reads 'JAPAN'; confirm it is not an import review."
  },
  {
   "title": "Resident Evil 4",
   "platform": "gc",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "TrustedReviews shows \"Review Price £30.00\" on an undated page; not treated as a launch price. The List column gives no price for it."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "press",
+  "source": "UK Anime Network review, 10 April 2005",
+  "url": "https://uk-anime.net/Games/Resident_Evil_4.html",
+  "note": "Price listed in a UK review about three weeks after launch (GameCube)."
  },
  {
   "title": "The Legend of Zelda: Twilight Princess",
@@ -2584,12 +2584,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for Nintendo/BBC pricing; the DVDfever release story and review quote only about 45 euros, no GBP."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Listed RRP, printed some months after launch (not a launch-month source). Price per version."
  },
  {
   "title": "Pokémon FireRed and LeafGreen",
@@ -2692,12 +2692,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-buyers-guide",
+  "source": "Nintendo Official Magazine (UK) 134, November 2003, buyer's guide",
+  "url": "https://archive.org/stream/nom134/NOM%20%23134_djvu.txt",
+  "note": "Price listed in the buyer's guide of the Nov 2003 issue, around launch month."
  },
  {
   "title": "Namco Museum",
@@ -2716,12 +2716,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 35.0,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "GBX (Thin Ice Media, UK) issue 07, January 2002, review text of the five-game Namco compilation",
+  "url": "https://archive.org/stream/gbx-07/GBX%20%2307_djvu.txt",
+  "note": "Reported price near launch, rounded (body text: stump up £35). Title heading missing from OCR; identified by its game list (Ms Pac-Man, Dig Dug, Pole Position, Galaga)."
  },
  {
   "title": "Pac-Man Collection",
@@ -2752,12 +2752,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 123, December 2002, review price block",
+  "url": "https://archive.org/stream/nom123/NOM%20%23123_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "The Legend of Zelda: A Link to the Past and Four Swords",
@@ -2776,12 +2776,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched SP-era UK pricing and DVDfever; no game price seen."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Listed RRP, printed some months after launch (not a launch-month source)."
  },
  {
   "title": "Pokémon Mystery Dungeon: Red Rescue Team",
@@ -2812,12 +2812,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 14.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 142, 2004, Classic NES Series coverage",
+  "url": "https://archive.org/stream/nom142/NOM%20%23142_djvu.txt",
+  "note": "Reported price near launch, stated for the Classic NES Series cartridges (\"each\"), not printed against this title alone."
  },
  {
   "title": "Wario Land 4",
@@ -2836,24 +2836,24 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "GBX (Thin Ice Media, UK) issue 05, November 2001, review sidebar",
+  "url": "https://archive.org/stream/GBX-Magazine-Print-Collection/05%20GBX%20November%202001_djvu.txt",
+  "note": "Reported price near launch. OCR splits sidebar from title; price sits in the Wario Land 4 header block (on sale 16 Nov 2001). Publisher field garbled, so check the scan. Doubt: a Special Reserve advert in Nintendo Official Magazine 111 appears to group it at £29 (members price)."
  },
  {
   "title": "Mario & Luigi: Superstar Saga",
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 136, January 2004, review game-info box",
+  "url": "https://archive.org/stream/nom136/NOM%20%23136_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Kirby: Nightmare in Dream Land",
@@ -2872,12 +2872,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 128, May 2003, review sidebar",
+  "url": "https://archive.org/stream/nom128/NOM%20%23128_djvu.txt",
+  "note": "Printed price in review, months before the listed Sept 2003 UK date; OCR sidebar layout, check the scan."
  },
  {
   "title": "Finding Nemo",
@@ -2920,12 +2920,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 130, July 2003, review",
+  "url": "https://archive.org/stream/NintendoOfficialMagazine130/Nintendo%20Official%20Magazine%20130_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "The Legend of Zelda: The Minish Cap",
@@ -2944,12 +2944,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched UK price and review; the European launch press release could not be fetched (redirect) and an Everygamegoing review returned no content."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 147, December 2004, review price box",
+  "url": "https://archive.org/stream/nom147/NOM%20%23147_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
@@ -3016,12 +3016,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 124, January 2003, review/verdict box",
+  "url": "https://archive.org/stream/nom124/NOM%20%23124_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Kingdom Hearts: Chain of Memories",
@@ -3040,12 +3040,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 142, 2004, review",
+  "url": "https://archive.org/stream/nom142/NOM%20%23142_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Dragon Ball Z: The Legacy of Goku",
@@ -3088,12 +3088,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched; the European press release (nintendoworldreport.com/pr/9107) gives only about 40 euros, no GBP."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 135, December 2003, review",
+  "url": "https://archive.org/stream/nom135/NOM%20%23135_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "The Incredibles",
@@ -3136,12 +3136,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 145, October 2004, review (Blue Moon)",
+  "url": "https://archive.org/stream/nom145/NOM%20%23145_djvu.txt",
+  "note": "Reported price near launch, printed for the Blue Moon version; per version."
  },
  {
   "title": "Harry Potter and the Chamber of Secrets",
@@ -3160,12 +3160,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 123, December 2002, review price block",
+  "url": "https://archive.org/stream/nom123/NOM%20%23123_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Disney Princess",
@@ -3196,12 +3196,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, review",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "WarioWare, Inc.: Mega Microgames!",
@@ -3220,12 +3220,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Listed RRP, printed some months after launch (not a launch-month source)."
  },
  {
   "title": "F-Zero: Maximum Velocity",
@@ -3244,12 +3244,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "retail-guide",
+  "source": "Nintendo Game Boy Advance Official UK Retail Launch Guide, 2001 (launch line-up pages)",
+  "url": "https://archive.org/stream/nintendo-game-boy-advance-official-uk-retail-launch-guide/Nintendo%20GameBoy%20Advance%20Official%20UK%20Retail%20Launch%20Guide_djvu.txt",
+  "note": "Listed price in the pre-launch UK retail guide (trade/launch guide; price printed per title)."
  },
  {
   "title": "Sonic Advance 2",
@@ -3280,12 +3280,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "GBX (Thin Ice Media, UK) issue 06, December 2001, review header",
+  "url": "https://archive.org/stream/GBX-Magazine-Print-Collection/06%20GBX%20December%202001_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Halo 2",
@@ -3568,12 +3568,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for a UK review or news page printing a price (including DVDfever); no price for this Xbox title was seen."
+  "amount": 32.99,
+  "status": "documented",
+  "sourceType": "retailer advert",
+  "source": "XBM (Paragon Publishing), Issue 14, December 2002 — MX2 Computers advert, 'UK Games' price list",
+  "url": "https://archive.org/stream/xbm-issue-14/XBM%2014_djvu.txt",
+  "note": "Advertised price (mail-order retailer), not RRP. OCR line: 'ELDER SCROLLS 3: MORROWIND.......... £32.99'."
  },
  {
   "title": "Star Wars: Battlefront",
@@ -3664,12 +3664,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "DVDfever Xbox review prints no price (the £44.99 found is for the Island Thunder add-on, a different product)."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine review price box",
+  "source": "XBM (Paragon Publishing), Issue 14, December 2002 — Tom Clancy's Ghost Recon review 'PRICE' box",
+  "url": "https://archive.org/stream/xbm-issue-14/XBM%2014_djvu.txt",
+  "note": "Price printed in the magazine review box near launch: 'PRICE £39.99'. The same issue's MX2 Computers advert lists it at £32.99."
  },
  {
   "title": "Need for Speed: Underground",
@@ -3712,12 +3712,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-advert",
+  "source": "Special Reserve mail-order advert, Nintendo Official Magazine (UK) 111, December 2001 (sent to press 17/10/2001)",
+  "url": "https://archive.org/stream/nintendo-official-magazine-uk-111-december-2001/Nintendo%20Official%20Magazine%20(UK)%20111%20December%202001_djvu.txt",
+  "note": "Advertised retailer price (members-only mail-order, listed before release); not an official RRP."
  },
  {
   "title": "Advance Wars 2: Black Hole Rising",
@@ -3736,12 +3736,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 134, November 2003, buyer's guide",
+  "url": "https://archive.org/stream/nom134/NOM%20%23134_djvu.txt",
+  "note": "RRP list in the November 2003 buyer's guide, some months after launch."
  },
  {
   "title": "Fire Emblem",
@@ -3760,12 +3760,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Listed RRP, printed some months after launch (not a launch-month source)."
  },
  {
   "title": "Castlevania: Circle of the Moon",
@@ -3784,12 +3784,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "retail-guide",
+  "source": "Nintendo Game Boy Advance Official UK Retail Launch Guide, 2001 (launch line-up pages)",
+  "url": "https://archive.org/stream/nintendo-game-boy-advance-official-uk-retail-launch-guide/Nintendo%20GameBoy%20Advance%20Official%20UK%20Retail%20Launch%20Guide_djvu.txt",
+  "note": "Listed price in the pre-launch UK retail guide (trade/launch guide; price printed per title)."
  },
  {
   "title": "Metroid: Zero Mission",
@@ -3856,12 +3856,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "retail-guide",
+  "source": "Nintendo Game Boy Advance Official UK Retail Launch Guide, 2001 (launch line-up pages)",
+  "url": "https://archive.org/stream/nintendo-game-boy-advance-official-uk-retail-launch-guide/Nintendo%20GameBoy%20Advance%20Official%20UK%20Retail%20Launch%20Guide_djvu.txt",
+  "note": "Listed price in the pre-launch UK retail guide (trade/launch guide; price printed per title)."
  },
  {
   "title": "Mario Golf: Advance Tour",
@@ -4492,12 +4492,12 @@
   "platform": "saturn",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for UK 1995 launch price; no period price for standalone game found"
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine price guide (OCR)",
+  "source": "Official Sega Saturn Magazine issue 20, June 1997, games directory, page not known",
+  "url": "https://archive.org/stream/segasaturnmagazinecollection/Official%20Sega%20Saturn%20Magazine%20020%20-%20jun%201997%20(UK)_djvu.txt",
+  "note": "Directory list price for standalone Virtua Fighter (listed separately from Remix £29.99), printed about two years after the July 1995 launch, so not proven to be the launch price (the game is also understood to have been bundled with the launch console; that was not checked in this pass). Issue 16 (Feb 1997) directory also shows £49.99. OCR text."
  },
  {
   "title": "Panzer Dragoon II Zwei",
@@ -4996,12 +4996,12 @@
   "platform": "genesis",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched for UK 1991 review/advert price; no price in results"
+  "amount": 31.99,
+  "status": "documented",
+  "sourceType": "magazine retailer advert (OCR)",
+  "source": "Mean Machines issue 15, December 1991, Special Reserve mail-order Mega Drive list, page not known",
+  "url": "https://archive.org/stream/mean-machines-magazine-15/MeanMachines_15_Dec_1991_djvu.txt",
+  "note": "Retailer advertised price, not RRP. Special Reserve may be a members' club price; UK vs import not stated. Same figure in issue 14 (Nov 1991). Other shops: Trybridge £30.99, Raven £34.99. OCR text."
  },
  {
   "title": "Michael Jackson's Moonwalker",
@@ -5596,12 +5596,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Covered only by shared multi-title or DVDfever searches (no full three title-specific searches); no UK price for this Xbox title was seen."
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "retailer advert",
+  "source": "XBM (Paragon Publishing), Issue 14, December 2002 — MX2 Computers advert, 'UK Games' price list",
+  "url": "https://archive.org/stream/xbm-issue-14/XBM%2014_djvu.txt",
+  "note": "Advertised price, not RRP, about seven months after release. Doubt: OCR prints the currency sign as a garbled character ('ғ39.99') and the line is partly garbled; check the page scan."
  },
  {
   "title": "MechAssault 2: Lone Wolf",
@@ -5704,12 +5704,12 @@
   "platform": "xbox",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Covered only by shared multi-title or DVDfever searches (no full three title-specific searches); no UK price for this Xbox title was seen."
+  "amount": 32.99,
+  "status": "documented",
+  "sourceType": "retailer advert",
+  "source": "XBM (Paragon Publishing), Issue 14, December 2002 — MX2 Computers advert, 'UK Games' price list",
+  "url": "https://archive.org/stream/xbm-issue-14/XBM%2014_djvu.txt",
+  "note": "Advertised price listed before the UK release (issue Dec 2002, release March 2003), so a pre-release retailer price, not RRP. OCR line: 'DOA: XTREME BEACH VOLLEYBALL .....£32.99'."
  },
  {
   "title": "Lego Star Wars: The Video Game",
@@ -5836,12 +5836,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 134, November 2003, review",
+  "url": "https://archive.org/stream/nom134/NOM%20%23134_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Castlevania: Harmony of Dissonance",
@@ -5860,12 +5860,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 121, October 2002, review sidebar",
+  "url": "https://archive.org/stream/nom121/NOM%20%23121_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Final Fantasy I & II: Dawn of Souls",
@@ -5908,12 +5908,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 158, October 2005, review game-info box",
+  "url": "https://archive.org/stream/nom158/NOM%20%23158_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Mega Man Battle Network 2",
@@ -5932,12 +5932,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 122, November 2002, review sidebar",
+  "url": "https://archive.org/stream/nintendo-official-magazine-122-2002-11-james-bond-cover/Nintendo%20Official%20Magazine%20122%20%5B2002-11%5D%20%28James%20Bond%20Cover%29_djvu.txt",
+  "note": "Reported price near launch (review price field; release 18 October)."
  },
  {
   "title": "Mega Man Battle Network",
@@ -5956,12 +5956,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "GBX (Thin Ice Media, UK) issue 07, January 2002, review header",
+  "url": "https://archive.org/stream/gbx-07/GBX%20%2307_djvu.txt",
+  "note": "Reported price near launch. OCR reads 34.93, taken as 34.99."
  },
  {
   "title": "Mega Man Zero",
@@ -5980,12 +5980,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 121, October 2002, review sidebar",
+  "url": "https://archive.org/stream/nom121/NOM%20%23121_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Donkey Kong Country 2",
@@ -6004,12 +6004,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 141, June 2004, review info box",
+  "url": "https://archive.org/stream/nom141/NOM%20%23141_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Boktai: The Sun Is in Your Hand",
@@ -6028,12 +6028,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 141, June 2004, review info box",
+  "url": "https://archive.org/stream/nom141/NOM%20%23141_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Sword of Mana",
@@ -6184,12 +6184,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Listed RRP, printed some months after launch (not a launch-month source). Listed under its PAL title Ninja Cop."
  },
  {
   "title": "ChuChu Rocket!",
@@ -6232,24 +6232,24 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-review",
+  "source": "Nintendo Official Magazine (UK) 153, May 2005, review",
+  "url": "https://archive.org/stream/nom153/NOM%20%23153_djvu.txt",
+  "note": "Reported price near launch (review price field)."
  },
  {
   "title": "Super Monkey Ball Jr.",
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "Searched Sega Retro and press releases; no GBP launch price seen."
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine-rrp-list",
+  "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+  "url": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+  "note": "Listed RRP, printed some months after launch (not a launch-month source)."
  },
  {
   "title": "Breath of Fire",
@@ -6268,12 +6268,12 @@
   "platform": "gba",
   "region": "UK",
   "currency": "GBP",
-  "amount": null,
-  "status": "unknown",
-  "sourceType": null,
-  "source": null,
-  "url": null,
-  "note": "One title or small-group web search for a UK launch price; no GBP price for this title was seen in results or fetched pages."
+  "amount": 32.99,
+  "status": "documented",
+  "sourceType": "magazine-advert",
+  "source": "Special Reserve mail-order advert, Nintendo Official Magazine (UK) 111, December 2001 (sent to press 17/10/2001)",
+  "url": "https://archive.org/stream/nintendo-official-magazine-uk-111-december-2001/Nintendo%20Official%20Magazine%20(UK)%20111%20December%202001_djvu.txt",
+  "note": "Advertised retailer price (members-only mail-order, listed before release); not an official RRP."
  },
  {
   "title": "Riviera: The Promised Land",
