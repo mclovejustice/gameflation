@@ -1,0 +1,124 @@
+{
+ "_note": "Merged write-ups for game pages where the editorial paragraph (editorial.json) and the story summary (history.json) covered the same ground. Facts come only from those two texts. The page shows these paragraphs in place of both, and keeps the history source credit.",
+ "games": {
+  "mega-man-2-nes": [
+   "The first Mega Man sold poorly, and Capcom apparently never authorised a sequel. The well-worn story, which may have grown in the telling, is that the team built Mega Man 2 in their own time alongside other projects and presented the company's executives with a complete game.",
+   "It let players tackle eight Robot Masters in any order, taking each boss's weapon to use against the next, and added energy tanks and a password system. Nintendo Power got firmly behind it in 1989, making it the cover feature of the July/August issue with a 16-page spread.",
+   "With Takashi Tateishi's soundtrack it sold more than 1.5 million copies and stayed the best-selling game in the series for three decades, until Mega Man 11 passed it. When Inti Creates built Mega Man 9 in 8-bit style, it used this game as its touchstone and stripped the hero's skills back to the ones he has here. It is still the entry most fans point to first."
+  ],
+  "castlevania-nes": [
+   "Castlevania came out in Japan in 1986 as Akumajo Dracula, which translates as Demon Castle Dracula, on the Famicom Disk System, and reached the NES in the West a year later. Kinuyo Yamashita had only just joined Konami when she composed tracks for it, her first project at the company.",
+   "Simon Belmont fights through Dracula's castle with a whip and a set of sub-weapons: holy water, axe, cross, dagger and stopwatch. In most games hearts refill your life; here they are ammunition for those sub-weapons. Its bosses are borrowed from classic horror films, and its stiff, committed jump makes every platform a decision. It started one of Konami's longest-running series."
+  ],
+  "contra-hard-corps-mega-drive": [
+   "Konami did not bring Contra to a Sega console until the second half of 1994, and three regions got three rather different games. The Japanese release, Contra: The Hard Corps, gives each life three hits and as many continues as you need. In America a single hit costs a life and continues are limited, which is why it is known as one of the hardest games on the system. Europe received it as Probotector, with every playable character turned into a robot to appease the censors.",
+   "There are four characters, including a werewolf with a machine gun for an arm and a tiny robot, each with their own weapons. Choices along the way lead to branching routes and several endings."
+  ],
+  "disneys-aladdin-mega-drive": [
+   "Seven months before its deadline, Disney had no Aladdin game in development and no studio to make one. Its answer was unusual: Disney's own feature animation team would produce the art and character animation, and Virgin Games, with David Perry leading, would write the code. The drawings were scanned and turned into sprites, which gave the game movement closer to the film than anything else on a console in 1993. It was finished in six months.",
+   "It sold around four million copies and is one of the best-selling games on the system. A separate SNES Aladdin exists because Capcom still had a multi-year deal to make Disney games for Nintendo consoles. Shinji Mikami, who worked on that version, has said he prefers this one."
+  ],
+  "donkey-kong-country-snes": [
+   "Sega's Aladdin on the Mega Drive set this one in motion. A Nintendo development manager saw its fluid animation at a trade show in summer 1993, decided Nintendo had to strike back, and went looking for a partner outside Japan. At Rare in the UK he was shown tech demos with pre-rendered 3D graphics.",
+   "Rare modelled the characters in 3D on Silicon Graphics workstations and converted them into sprites, which made the game look like nothing else on a 16-bit console in 1994. A core team of around 16 started production that winter. Rendering usually ran overnight, and the story goes that in summer the heat from the equipment made the office unbearable. Levels were laid out with Post-it notes so sections could be rearranged quickly.",
+   "David Wise wrote the soundtrack. The game sold more than eight million copies and helped the SNES hold its ground just as the 32-bit machines were arriving."
+  ],
+  "banjo-kazooie-n64": [
+   "Banjo-Kazooie started life as Project Dream, an isometric adventure for the Super Nintendo about a boy called Edison and his dog Dinger, who get tangled up with a band of pirates. After a few months the project moved to the N64 and Edison fell out of favour. Rare tried a rabbit before settling on a bear with a backpack.",
+   "Kazooie did not exist yet; she grew out of the idea of giving Banjo a double jump. The last change of direction came after the team saw an early build of Super Mario 64, and the game was finished 16 months later. Full voice acting was planned, then dropped because recording speech would have taken too long.",
+   "The 1998 platformer sends the bear and the bird through nine worlds collecting jigsaw pieces and musical notes, with Grant Kirkhope's music shifting as you move between areas. It is usually ranked just behind Super Mario 64 among the console's platform games."
+  ],
+  "a-link-to-the-past-snes": [
+   "After the side-scrolling Zelda II, the third game returned to the overhead view and added a second, darker version of the whole map to travel between. Planning began as early as 1989 and the work took three years, with the Japanese version arriving in November 1991 and the rest of the world following in 1992.",
+   "In Japan the game is The Legend of Zelda: Triforce of the Gods. Religious symbols and references were still a no-go for Nintendo products in the West, so the name had to change, and the team settled on the pun A Link to the Past. The Western edition also gained a bonus room for the winner of a Nintendo Power contest, hidden so well that you more or less have to glitch the game to find it.",
+   "It introduced the Master Sword and many things the series kept, including the hookshot, pieces of heart and the spin attack. It sold more than four million copies and became the model for 2D Zelda games."
+  ],
+  "chrono-trigger-snes": [
+   "Chrono Trigger grew out of brainstorming between Final Fantasy creator Hironobu Sakaguchi and two of the key talents behind Dragon Quest, scenario writer Yuji Horii and Dragon Ball artist Akira Toriyama. Square billed them as a dream team. Horii's own character sketches were very rough, which left Toriyama free to come up with his own interpretations.",
+   "The game went to Square's fourth division, as the first was busy with Final Fantasy VI, and its art team of 15 was already large for the time. Once Final Fantasy VI was finished, half of its art team joined in for the rest of 1994. The cartridge grew to 32 megabits, 8 more than planned, and it was among Square's first projects to feature pre-rendered 3D imagery.",
+   "Enemies are visible on the map instead of appearing at random, and the story runs across several eras with many endings, set to music mostly by Yasunori Mitsuda. It also gave the New Game Plus mode its name. The SNES version was never officially released in Europe, which waited until the Nintendo DS edition in 2009."
+  ],
+  "castlevania-bloodlines-mega-drive": [
+   "The first Castlevania on a Sega console, and the only one made for the Mega Drive, goes by three names. North America knew it as Castlevania: Bloodlines, a nod to its heroes' distant relation to the Belmont clan. Europe and other PAL territories got Castlevania: The New Generation, after its two new lead characters, and in Japan it was Vampire Killer, which is also the name of the whip carried by John Morris.",
+   "It is set in 1917 and travels across Europe. Players choose between John with the whip and Eric Lecarde with a spear, and the two sometimes take different routes because Eric can jump higher. The PAL release was censored a little, losing the dripping blood from the opening stage.",
+   "It was the first Castlevania scored by Michiru Yamane, who went on to write the music for Symphony of the Night."
+  ],
+  "goldeneye-007-n64": [
+   "Rare's GoldenEye came out in 1997, two years after the film, from a team mostly new to making games. It is built around objectives: every mission comes with a list of requirements to complete, and the higher difficulty levels add more of them. The four-player split-screen mode was added late in development and became the reason many people bought it.",
+   "It was an unlikely hit, a film-licensed game published by Nintendo that turned out to be much more than anyone had predicted. It sold more than eight million copies and showed that first-person shooters could work on a console.",
+   "Its engine was the starting point for Rare's own follow-up, Perfect Dark, released nearly three years later. Early in that game's development a number of key GoldenEye staff left to found a new studio, Free Radical, whose first title was TimeSplitters."
+  ],
+  "gran-turismo-ps1": [
+   "Kazunori Yamauchi's team at Polyphony Digital, a studio owned by Sony, spent about five years on Gran Turismo. It offered around 140 licensed cars, licence tests to pass and handling far closer to real driving than racing games had been. Released in Japan in December 1997 and elsewhere in 1998, it sold more than 10 million copies and is the best-selling PlayStation game.",
+   "A sequel followed less than two years later. In between, the same studio made something very different: Omega Boost, a shooter that puts the player in control of a mechanised war machine. Polyphony has stuck to racing ever since."
+  ],
+  "gunstar-heroes-mega-drive": [
+   "Gunstar Heroes was the first game from Treasure, a studio formed by a group who left Konami under programmer Masato Maegawa, and Sega published it in 1993. Four basic weapons can be combined in pairs to make new ones, and the bosses are the main attraction, above all the shape-changing Seven Force. It squeezed effects out of the Mega Drive that people did not think the machine could do.",
+   "In Japan, the reader-voted chart in the magazine Beep Mega Drive had it at number one for many months, with a Mega Drive version of Gauntlet stuck behind it in second place. The people who made that Gauntlet, a team called M2, ended up playing a great deal of Gunstar Heroes. When Sega later asked them for a Game Gear game, they offered to port it. They expected to finish in under six months and it took about 14."
+  ],
+  "resident-evil-2-ps1": [
+   "The Resident Evil 2 that came out on 21 January 1998, directed by Hideki Kamiya, was not the first attempt at it. Capcom scrapped an earlier version that was well over half finished, known today as Resident Evil 1.5. A screenwriter who was a fan of the first game had been asked to look it over, and he reported that it did not feel like a proper sequel.",
+   "Changes followed to tie the game more closely to its predecessor. Chief among them, the prototype's heroine became Claire Redfield, the younger sister of Chris Redfield. The final game comes on two discs, one each for Leon Kennedy and Claire, and what you do in one story changes details in the other. It sold nearly six million copies on PlayStation."
+  ],
+  "resident-evil-ps1": [
+   "Resident Evil owes a great deal to Sweet Home, a Capcom role-playing game released for the Famicom in December 1989 and based on a Japanese horror film. Some sources say the project started life as a Sweet Home remake. The older game is also set in a mansion, limits how much each character can carry, and tells much of its story through documents left lying around. Even the door-opening animations were borrowed from it.",
+   "Sweet Home's heroes each have a special tool, among them a lighter, a medical kit and a key. In Resident Evil, Chris carries the lighter, Rebecca is the medic and Jill opens the locks.",
+   "With Shinji Mikami directing, the new game put 3D characters over pre-drawn backgrounds with fixed camera angles, so players often cannot see what is around the corner. Ammunition and saves are limited on purpose. Capcom's marketing named the result survival horror, and the term stuck."
+  ],
+  "secret-of-mana-snes": [
+   "Secret of Mana started life as a different game. Square had been planning a grand adventure, codenamed Maru Island, for the CD-ROM add-on that Nintendo and Sony were developing for the SNES, with time travel in the plot and Akira Toriyama asked to join as illustrator. When the add-on stalled, management asked for a cartridge game instead. The time travel and art style were set aside for what became Chrono Trigger, and the leftover story and gameplay ideas were heavily rewritten into a sequel to the Game Boy's Seiken Densetsu.",
+   "Known in Japan as Seiken Densetsu 2, it is an action role-playing game with fights in real time, a ring-shaped menu and room for three players with a multitap. Its real-time battles had been considered a few years earlier for Final Fantasy IV, but felt too far removed for that series. Hiroki Kikuta composed the music."
+  ],
+  "sonic-the-hedgehog-2-mega-drive": [
+   "Sonic's second outing was made in California. Yuji Naka moved there in September 1991 to join the Sega Technical Institute, whose head, Mark Cerny, ended up acting as translator between the Japanese and American staff. With five months less than the first game had, the team dropped an early time travel concept as too ambitious, and Wood Zone was scrapped even though much of its art was finished.",
+   "The game added Tails, the spin dash, a split-screen two-player mode and half-pipe special stages. Sega gave it a single worldwide launch day, a Tuesday in November 1992, and advertised it as Sonic 2sday, with 750,000 copies already on order beforehand. It sold about seven and a half million copies."
+  ],
+  "super-mario-64-n64": [
+   "Work on Super Mario 64 began long before the Nintendo 64 existed, so the team built prototypes on a computer and keyboard and, with no proper controller for six months, tested with modified Sega pads. The game started as Mario running around an empty grid, and months went on perfecting his movement and the camera before a single stage was built.",
+   "Luigi was meant to be playable and earlier versions were called Ultra 64 Mario Brothers, but programming difficulties saw him cut just months before release.",
+   "It launched with the console in June 1996 and showed how a character could be controlled in three dimensions, using the analogue stick and a camera the player could move. Its courses are open spaces with several goals each, 120 stars in total, and most 3D platform games that followed borrowed from it. At roughly 12 million copies it is the best-selling game on the system."
+  ],
+  "super-mario-bros-3-nes": [
+   "Early in development, Super Mario Bros. 3 was planned as a top-down game. The view was switched back to the side, but the checkered floor on the title screen is a leftover from that experiment. The designers also considered a suit that would turn Mario into a centaur, then dropped it in favour of the Tanooki suit.",
+   "The finished game added a map for each world and a wardrobe of power-ups, led by the raccoon tail that lets Mario fly. It came out in Japan in October 1988. A shortage of ROM chips then held up its international release for 16 months, and American audiences first saw it in the 1989 film The Wizard before it arrived in 1990. It sold about 18 million copies, including those packed in with later console bundles."
+  ],
+  "super-mario-bros-nes": [
+   "Designed by Shigeru Miyamoto and Takashi Tezuka, with music by Koji Kondo, Super Mario Bros. arrived in Japan in September 1985. Mario himself had only recently changed trade: no longer a carpenter, he became a plumber with a brother named Luigi in 1983's Mario Bros. Its smooth scrolling, hidden warp zones and precise jump set the pattern for the platform game.",
+   "Contrary to what many people believe, it was not a pack-in with the original NES launch hardware in the United States in 1985, and there is still some argument over the game's exact American launch date. Nintendo only bundled it with the console later, and kept doing so for years. It also had an arcade release, on the Nintendo Vs. System.",
+   "It sold more than 40 million copies, which made it the best-selling game in the world for a long time, and it is often credited with reviving the American console market after the crash of 1983."
+  ],
+  "the-legend-of-zelda-links-awakening-game-boy": [
+   "Link's Awakening began with no official project behind it. Programmer Kazuaki Morita was testing what the Game Boy could do by making a Zelda-style game, and Takashi Tezuka, fresh from co-directing A Link to the Past, joined in. They worked on it after normal hours, rather like a school club, until Tezuka formally pitched it to Nintendo.",
+   "It became the first Zelda set outside Hyrule, with no Princess Zelda and no Triforce. The surreal mood of Koholint Island was heavily inspired by the American TV series Twin Peaks. Yoshiaki Koizumi was brought in only to write the manual and ended up co-writing the whole story, and the team slipped in Yoshi, Kirby and other Nintendo characters, often without asking permission.",
+   "A colour version followed in 1998 and a full remake in 2019."
+  ],
+  "the-legend-of-zelda-nes": [
+   "Shigeru Miyamoto based Zelda on his childhood memories of exploring the countryside near Kyoto without a map. Work began while its makers were still busy with Super Mario Bros., and it took the team more than a year to finish. The overworld alone runs to 128 screens.",
+   "In Japan it launched on 21 February 1986 as the lead game for the Famicom Disk System, whose rewritable disks let players save their progress, and it sold over one and a half million copies there. The West got it in late 1987 on a gold cartridge. To copy the disk's save function, it became the first game to carry a battery backup inside the cartridge.",
+   "Players were dropped into an open world and left to work it out, and finishing the game unlocked a harder second quest."
+  ],
+  "tomb-raider-ps1": [
+   "Tomb Raider was made by Core Design in Derby, England, with Lara Croft designed by Toby Gard. She was not always Lara: early on the heroine was called Laura, and the name was one of the first things to change as she became the English adventurer everyone knows.",
+   "The game came out in 1996, first on the Sega Saturn and then on PlayStation and PC. Players explore large 3D ruins, climbing, swimming and solving puzzles as much as shooting. It sold around seven million copies, turned its publisher, Eidos, into a major name almost overnight, and made Lara Croft one of the few game characters known to people who never played games."
+  ],
+  "final-fantasy-vii-ps1": [
+   "Until this game, every Final Fantasy had appeared only on Nintendo consoles, apart from an MSX port of the first. In 1995 Square showed a 3D combat demo powered by Silicon Graphics hardware, and many in the press and on early fan sites presented it as a preview of Final Fantasy VII. Then in 1996 came the news that Square had gone over to Sony, because a CD could hold the game it wanted to make.",
+   "Final Fantasy VII shipped in 1997 on three discs with long computer-animated scenes. Square had first tried its hand at pre-rendered computer visuals on a 16-bit Mario role-playing game made with Nintendo. Yoshinori Kitase directed, Tetsuya Nomura designed the characters and Nobuo Uematsu wrote the music.",
+   "Sony released it as a first-party title with an elaborate marketing campaign that carried it into Western homes that had never bought a Japanese role-playing game. It sold about 10 million copies on PlayStation."
+  ],
+  "spyro-the-dragon-ps1": [
+   "Spyro was nearly called Pete. Lawyers worried the name sat too close to Disney's Pete's Dragon, so he became Pyro, which was judged too mature, and finally Spyro. He was also green at first, but vanished against the mostly green scenery and was turned purple. The design itself was finished in a day and a half, starting as a full-grown dragon before being made younger.",
+   "To show wide open levels on the PlayStation, Insomniac Games built every area twice: a detailed version, and a simpler one used for distant scenery and swapped out as you approached. The purple dragon glides between islands collecting gems and freeing other dragons. Stewart Copeland, the drummer of The Police, composed the music. Released in 1998, it sold close to five million copies."
+  ],
+  "mario-kart-64-n64": [
+   "The project began with director Hideki Konno buying radio-controlled cars to study, and an early prototype based on a simulation of them felt too realistic. A later version was shown at Nintendo's Space World show in 1995 as Super Mario Kart R, the R standing for rendered.",
+   "A hard disk crash during development wiped out the character models for the select screen. They had been static figures that could not move or blink, and with no hope of recovering them the team built new ones, this time with animations.",
+   "After an eight-month delay the game reached Japan in December 1996 and the rest of the world in 1997. It moved the series onto 3D tracks with hills, jumps and shortcuts, let four people race on one screen, and introduced the blue shell that chases down whoever is in first place. It is the second best-selling game on the Nintendo 64."
+  ],
+  "super-smash-bros-n64": [
+   "Super Smash Bros. did not begin as a fighting game. Director Masahiro Sakurai first based it on a traditional Japanese children's game in which marbles are flicked between other marbles, and the fighting crept in bit by bit. It was a side project at HAL Laboratory, with Satoru Iwata programming the prototype, and Nintendo's characters were added later.",
+   "Instead of health bars, damage makes fighters easier to knock out of the arena. Knocking opponents off the screen was an idea Sakurai had once had for Kirby's Dream Land and never used.",
+   "It was planned as a small Japanese release. After two years in development it sold more than a million copies in Japan, which led Nintendo to release it overseas in English, French, German and Chinese. It went on to sell more than five million copies worldwide and started a series."
+  ]
+ }
+}

@@ -139,7 +139,9 @@
    "games": [
     "the-legend-of-zelda-ocarina-of-time-n64"
    ],
-   "stocking": true
+   "stocking": true,
+   "img": "https://i5.walmartimages.com/asr/14c011de-c1d2-4780-a3e0-c1fe5eec3520.193d6cc20d00d587861f8cc5e1f92aab.jpeg?odnHeight=640&odnWidth=640&odnBg=FFFFFF",
+   "imgSource": "www.walmart.com.mx: Ocarina Ohuhu Alto C de 12 Agujeros en Cerámica con Cancionero ..."
   },
   {
    "id": "patent-prints",
@@ -172,7 +174,9 @@
    "franchise": null,
    "console": "PlayStation",
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/1018/0254/1385/files/ps2basic.png?width=600",
+   "imgSource": "www.kaicolabs.com product page: Kaico Edition HDMI Adapter for PlayStation 2"
   },
   {
    "id": "retro-receiver",
@@ -322,7 +326,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": "Genesis",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.retrogamingsystems.com/cdn/shop/files/pf-sga-110_01.jpg?v=1725917327",
+   "imgSource": "www.retrogamingsystems.com: Sega Streets of Rage Shadow Box Pixel Frame 9\"x9\" Officially Licensed"
   },
   {
    "id": "gb-watch",
@@ -450,7 +456,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Neo Geo",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.shop-justforgames.com/cdn/shop/files/console-snk-neo-geo-mini-international-snk-479859.png?v=1745855400&width=2048",
+   "imgSource": "www.shop-justforgames.com: Console SNK Neo Geo Mini International"
   },
   {
    "id": "c64-mini",
@@ -521,7 +529,9 @@
    "franchise": null,
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://mphonline.com/cdn/shop/products/9780062276704_b.jpg?v=1622727793",
+   "imgSource": "mphonline.com: Console Wars: Sega, Nintendo, and the Battle that Defined a Generation"
   },
   {
    "id": "ultimate-history",
@@ -818,7 +828,9 @@
    "shop": "amazon",
    "games": [
     "pokemon-red-and-blue-game-boy"
-   ]
+   ],
+   "img": "https://www.propsandreplicas.co.uk/cdn/shop/products/16119_1200x1200.jpg?v=1631373781",
+   "imgSource": "www.propsandreplicas.co.uk: Pokémon Diecast Replica Poké Ball - The Wand Company"
   },
   {
    "id": "etsy-timeline-poster",
@@ -888,7 +900,9 @@
    "type": "Desk and storage",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://cjwoodworkdesigns.com/cdn/shop/files/il_fullxfull.5603956307_gid9.jpg?v=1750699397",
+   "imgSource": "cjwoodworkdesigns.com: Retro Handheld Gaming Wooden Valet Tray | Catch-All Organizer"
   },
   {
    "id": "etsy-patent-prints",
@@ -923,7 +937,9 @@
    "franchise": null,
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.etsystatic.com/48560418/r/il/423d1a/6504749287/il_1080xN.6504749287_6dmq.jpg",
+   "imgSource": "www.etsy.com: Nintendo NES 18 Game Cartridge Display Stand - Etsy"
   },
   {
    "id": "etsy-pixel-art",
@@ -1354,7 +1370,9 @@
    "type": "Controllers and add-ons",
    "franchise": null,
    "console": "Saturn",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://img.website.xin/contents/sitefiles3604/18023503/images/11572086.jpg",
+   "imgSource": "ecommerce.datablitz.com.ph: Gulikit Elves 2 Pro Controller (NS59) (Black, SS Retro)"
   },
   {
    "id": "retrotink-5x",
@@ -1440,7 +1458,9 @@
    "type": "LEGO",
    "franchise": null,
    "console": "PlayStation",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt59f8e9c961cb7e14/72306_Prod.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
+   "imgSource": "www.lego.com: PlayStation™ 72306 | Outros | Compra online na Loja LEGO® Oficial PT"
   },
   {
    "id": "lego-donkey-kong-arcade",
@@ -1892,7 +1912,9 @@
    "franchise": "Doom",
    "console": null,
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://static1.squarespace.com/static/5fef3318f8ce9b562500206e/5fef331bf8ce9b56250020ba/627937efb3b9d8705d706152/1716122436326/doomguy.png?format=1500w",
+   "imgSource": "romero.com: DOOM Guy: Life in First Person is the long-awaited autobiography of John Romero."
   },
   {
    "id": "disrupting-the-game",
@@ -1947,7 +1969,9 @@
    "franchise": "Super Mario",
    "console": "Super Nintendo",
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://shop.thirdeyecomics.com/cdn/shop/files/viz-media-books-kids-super-mario-adventures-9781421588643-ss-9781421588643-1192495884_601x.jpg?v=1757708603",
+   "imgSource": "shop.thirdeyecomics.com: Viz Media Books > Kids Super Mario Adventures 9781421588643 SS-9781421588643"
   },
   {
    "id": "100-greatest-console-games",
@@ -2099,7 +2123,9 @@
    "type": "Toys and games",
    "franchise": null,
    "console": "Genesis",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://comicbook.com/wp-content/uploads/sites/4/2025/07/console-heroes-sega-genesis.jpeg",
+   "imgSource": "comicbook.com: Console Heroes Sega Genesis Dioramas Now Available On Amazon, VHS Added ..."
   },
   {
    "id": "hatchin-yoshi",
@@ -2841,7 +2867,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/preview_images/cba81e73346d4f36b0c6e6a2608982fe.thumbnail.0000000000.jpg?width=600",
+   "imgSource": "www.bitmapbooks.com product page: The Games of a Lifetime"
   },
   {
    "id": "leaps-and-bounds",
@@ -3165,7 +3193,9 @@
    "type": "Mini consoles",
    "franchise": null,
    "console": "Nintendo 64",
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://uncrate.com/p/2025/11/analogue-3d-console-1.jpg",
+   "imgSource": "uncrate.com: Analogue 3D Console | Uncrate"
   },
   {
    "id": "superstation-one",
@@ -3235,7 +3265,9 @@
    "type": "Wall art",
    "franchise": "Zelda",
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/10835273/r/il/2256cc/1979487495/il_fullxfull.1979487495_hc91.jpg",
+   "imgSource": "www.etsy.com: Zelda Wind Waker Link Painted Stained Glass Panel / Hanger, for Wall ..."
   },
   {
    "id": "etsy-cart-keychains",
@@ -3252,7 +3284,9 @@
    "franchise": null,
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.etsystatic.com/32802135/r/il/e50d13/6636343997/il_fullxfull.6636343997_oxwn.jpg",
+   "imgSource": "www.etsy.com: Mini NES Game Cart Keychain, Retro Cartridge Cover Art, Miniature ..."
   },
   {
    "id": "etsy-controller-stand",
@@ -3268,7 +3302,9 @@
    "type": "Desk and storage",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/46144487/r/il/49aabe/5661924987/il_fullxfull.5661924987_51an.jpg",
+   "imgSource": "www.etsy.com: Personalized Wooden Controller Stand Engraved Pc Gamer Gift Holder Xbox ..."
   },
   {
    "id": "etsy-cross-stitch",
@@ -3285,7 +3321,9 @@
    "franchise": null,
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.etsystatic.com/23510673/r/il/226108/7507215330/il_fullxfull.7507215330_k95a.jpg",
+   "imgSource": "www.etsy.com: Beginner Friendly Retro Cross Stitch Mystery Cup - Blind Box DIY Kit ..."
   },
   {
    "id": "etsy-marquee",
@@ -3430,7 +3468,9 @@
    "type": "Replicas",
    "franchise": "Zelda",
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/27071929/r/il/afcf95/5031469034/il_600x600.5031469034_tnff.jpg",
+   "imgSource": "www.etsy.com: Hylian Shield - Etsy"
   },
   {
    "id": "etsy-master-sword",
@@ -3483,7 +3523,9 @@
    "shop": "etsy",
    "games": [
     "the-legend-of-zelda-majoras-mask-n64"
-   ]
+   ],
+   "img": "https://3dprintpgh.com/wp-content/uploads/2022/05/MM_03.jpg",
+   "imgSource": "3dprintpgh.com: Hand Painted Legend of Zelda: Majora's Mask Replica Wall Decor - 3D ..."
   },
   {
    "id": "etsy-gameboy-teardown",
@@ -3538,7 +3580,9 @@
    "type": "Replicas",
    "franchise": "Fallout",
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/11088768/r/il/818c1d/1680455279/il_fullxfull.1680455279_27su.jpg",
+   "imgSource": "www.etsy.com: Pip Boy 3000 Fallout Cosplay Replica 3D Printed Pip Boy - Etsy Canada"
   },
   {
    "id": "etsy-shadow-box",
@@ -3554,7 +3598,9 @@
    "type": "Wall art",
    "franchise": null,
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/14402422/r/il/47c692/4233263584/il_1588xN.4233263584_8k17.jpg",
+   "imgSource": "www.etsy.com: Super Mario World Video Game Shadow Box Wall Art - Etsy"
   },
   {
    "id": "etsy-ornaments",
@@ -3571,7 +3617,9 @@
    "franchise": null,
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.etsystatic.com/8731957/r/il/6c2ce7/1724406545/il_1080xN.1724406545_5bfa.jpg",
+   "imgSource": "www.etsy.com: Retro Game Christmas Ornaments Set of 12 - HANDMADE Arcade Ornaments ..."
   },
   {
    "id": "etsy-perler",
@@ -3588,7 +3636,9 @@
    "franchise": null,
    "console": null,
    "shop": "etsy",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i.etsystatic.com/24915541/r/il/beaa0b/2957530307/il_794xN.2957530307_bpo3.jpg",
+   "imgSource": "www.etsy.com: Custom Perler Bead Key Chain - Etsy UK"
   },
   {
    "id": "etsy-zelda-leather",
@@ -3604,7 +3654,9 @@
    "type": "Desk and storage",
    "franchise": "Zelda",
    "console": null,
-   "shop": "etsy"
+   "shop": "etsy",
+   "img": "https://i.etsystatic.com/8008412/r/il/b542c9/5064164999/il_fullxfull.5064164999_l6pq.jpg",
+   "imgSource": "www.etsy.com: Legend of Zelda Green Grimoire Leather Journal, Magic Book, Gamer Gift ..."
   },
   {
    "id": "f4f-samus-varia",
@@ -3678,7 +3730,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://first4figures.com/collections/in-stock"
+   "source": "https://first4figures.com/collections/in-stock",
+   "img": "https://d3gamers.com/cdn/shop/files/5060316628607b.webp?v=1791774474&width=3840",
+   "imgSource": "d3gamers.com: First 4 Figures: Zelda Tears Of The Kingdom - Link Standard"
   },
   {
    "id": "f4f-sonic",
@@ -4209,7 +4263,9 @@
    "franchise": null,
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://retrododo.com/retro-gaming-gifts"
+   "source": "https://retrododo.com/retro-gaming-gifts",
+   "img": "https://gamenook.co.uk/cdn/shop/files/throne-dmg-2.jpg?v=1770045325&width=1946",
+   "imgSource": "gamenook.co.uk: All Products – gamenook"
   },
   {
    "id": "evoretro-box-protectors",
@@ -4229,7 +4285,9 @@
     "Nintendo 64"
    ],
    "shop": "amazon",
-   "source": "https://siemens-mobile.com/best-retro-game-console-display-stands/"
+   "source": "https://siemens-mobile.com/best-retro-game-console-display-stands/",
+   "img": "https://cdn.shopify.com/s/files/1/0042/2795/6809/files/EVO-SNES-PR-4015Mainimages2_040c108b-6cbb-4c22-aa0c-1d7dcfd855f2.jpg?width=600",
+   "imgSource": "www.evoretro.com product page: Nintendo N64 SNES Super Nintendo (Game Box) EVORETRO PET Protectors - "
   },
   {
    "id": "1upcard-cleaning-kit",
@@ -4247,7 +4305,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://boundbyflame.com/gameboy-accessories/",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.1upcard.com/cdn/shop/files/1UPcard_retro_video_game_cartridge_cleaning_kit_3_cards_and_fluid.jpg?v=1756322389&width=533",
+   "imgSource": "www.1upcard.com: Shop by Console: Super Nintendo Entertainment System (SNES) – 1UPcard"
   },
   {
    "id": "gamebit-screwdrivers",
@@ -4265,7 +4325,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://boundbyflame.com/gameboy-accessories/",
-   "stocking": true
+   "stocking": true,
+   "img": "https://rometechcases.com/cdn/shop/files/Gamebit-3.8mm-4.5mm-Tri-Wing-Screwdriver-Rome-Tech-Set_01.jpg?v=1748958632",
+   "imgSource": "rometechcases.com: Gamebit Screwdriver 3.8mm 4.5mm & Tri-Wing Screwdriver Gameboy Set"
   },
   {
    "id": "extremerate-gbc-shell",
@@ -4308,7 +4370,9 @@
     "Game Boy Advance"
    ],
    "shop": "amazon",
-   "source": "https://wholesale.hyperkin.com/collections/all"
+   "source": "https://wholesale.hyperkin.com/collections/all",
+   "img": "https://cdn.shopify.com/s/files/1/0698/8300/2963/files/m01688-bk_prod1_bcdd9d46-ce64-495e-89fb-4039d7241e92.jpg?width=600",
+   "imgSource": "hyperkin.com product page: Hyperkin RetroN 5 Console - Black"
   },
   {
    "id": "hyperkin-retron-3",
@@ -4368,7 +4432,9 @@
    "console": "Genesis",
    "shop": "amazon",
    "source": "https://wholesale.hyperkin.com/collections/all",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/0698/8300/2963/files/m07016_prod1.png?width=600",
+   "imgSource": "hyperkin.com product page: Hyperkin GN6 Controller -Black"
   },
   {
    "id": "hyperkin-scout",
@@ -4504,7 +4570,9 @@
    "console": "Arcade",
    "shop": "amazon",
    "source": "https://www.target.com/p/-/A-83694430",
-   "stocking": true
+   "stocking": true,
+   "img": "https://deepsanddeeps.com/media/catalog/product/cache/4/image/750x750/9df78eab33525d08d6e5fb8d27136e95/d/e/deeps-and-deeps-paladone-taza-pac-man-sensible-al-calor-foto-completa-pp2525pm.jpg",
+   "imgSource": "deepsanddeeps.com: Pac-Man heat changing Mug"
   },
   {
    "id": "xbox-heat-mug",
@@ -4705,7 +4773,9 @@
    "franchise": "Zelda",
    "console": null,
    "shop": "amazon",
-   "source": "https://comicbook.com/gear/news/best-gifts-for-legend-of-zelda-fans/"
+   "source": "https://comicbook.com/gear/news/best-gifts-for-legend-of-zelda-fans/",
+   "img": "https://pyramidamerica.com/cdn/shop/files/MBWS0011_2.jpg?v=1782485227&width=416",
+   "imgSource": "pyramidamerica.com: Zelda- Hyrule Logo 40oz Stainless Steel Tumbler"
   },
   {
    "id": "zelda-throw",
@@ -5076,7 +5146,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://retrododo.com/best-pokemon-gifts"
+   "source": "https://retrododo.com/best-pokemon-gifts",
+   "img": "https://www.pokemoncenter.com/images/DAMRoot/High/10000/P9913_701E11085_02.jpg",
+   "imgSource": "www.pokemoncenter.com: Clefairy Squishmallows Plush - 12 In. | Pokémon Center UK Official Site"
   },
   {
    "id": "mega-motion-pikachu",
@@ -5132,7 +5204,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "https://www.gamesradar.com/toys-collectibles/best-pokemon-merch",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.media.amplience.net/s/hottopic/36751740_hi?$productMainDesktop$&fmt=auto",
+   "imgSource": "www.boxlunch.com: Hallmark Pokémon Gengar Ornament | BoxLunch"
   },
   {
    "id": "pokeball-toaster",
@@ -5322,7 +5396,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "etsy",
-   "source": null
+   "source": null,
+   "img": "https://i.etsystatic.com/13912625/r/il/2712b0/1461045540/il_1080xN.1461045540_6h45.jpg",
+   "imgSource": "www.etsy.com: Wooden Pokemon Yellow Gameboy Cartridge With Option for a - Etsy Canada"
   },
   {
    "id": "mario-nes-cart-flask",
@@ -5416,7 +5492,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://www.toynk.com/cdn/shop/files/PYR-MBWS0007-C-1.jpg?v=1732252295",
+   "imgSource": "www.toynk.com: Super Mario Bros. Mario Icon Metal Travel Tumbler | Holds 40 Ounces"
   },
   {
    "id": "mario-yoshi-tumbler",
@@ -5433,7 +5511,9 @@
    "franchise": "Super Mario",
    "console": "Super Nintendo",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://media.gamestop.com/i/gamestop/20022869_ALT01/Super-Mario---Mario-and-Yoshi-30oz-Tumbler?w=1256&h=664&fmt=auto",
+   "imgSource": "www.gamestop.com: Super Mario - Mario and Yoshi 30oz Tumbler"
   },
   {
    "id": "bowser-16-plush",
@@ -5508,7 +5588,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://eu.geekcore.co.uk/cdn/shop/files/super-mario-bros-yoshi-face-print-backpack-434041.jpg?v=1718118132&width=713",
+   "imgSource": "eu.geekcore.co.uk: Super Mario Bros. Yoshi Backpack – GeekCore"
   },
   {
    "id": "mario-snapback",
@@ -5525,7 +5607,9 @@
    "franchise": "Super Mario",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/super-mario-bros"
+   "source": "https://www.toynk.com/collections/super-mario-bros",
+   "img": "https://geekbouteek.com/cdn/shop/files/sb950rsmb_419206_henzzwirbcvpl4ig.jpg?v=1746642793&width=1445",
+   "imgSource": "geekbouteek.com: Super Mario Brothers Mario Embroidered Symbol Black Snapback Hat – Geek ..."
   },
   {
    "id": "piranha-puppet",
@@ -5582,7 +5666,9 @@
    "console": "NES",
    "shop": "amazon",
    "source": "https://www.gamesradar.com/best-super-mario-merchandise/",
-   "stocking": true
+   "stocking": true,
+   "img": "https://thenerdporium.com/cdn/shop/products/Super_Mario_Bros._Build_A_Level_Mug__71322_2048x.jpg?v=1666756540",
+   "imgSource": "thenerdporium.com: Taza Super Mario Bros. Construye un nivel"
   },
   {
    "id": "pikachu-plush",
@@ -5618,7 +5704,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://images.stockx.com/images/Tomy-Pokemon-Throw-n-Pop-Pokeball-Cubone-Poke-Ball-Figure-Set-2.jpg?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1657658425?height=78&width=78",
+   "imgSource": "stockx.com: Tomy Pokemon Throw 'n' Pop Pokeball Cubone & Poke Ball Figure Set - GB"
   },
   {
    "id": "charizard-carnival-cup",
@@ -5656,7 +5744,9 @@
    "console": "Game Boy",
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/pokemon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.toynk.com/cdn/shop/products/JFL-PKM-CMG-7350-CA_65f2bc25-9afe-47bc-ac4a-a536e26cc30f_1800x.jpg?v=1647639537",
+   "imgSource": "www.toynk.com: Pokémon Original Generation One Starters Coffee Mug | Features Pikachu & More"
   },
   {
    "id": "sylveon-headband",
@@ -5791,7 +5881,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/pokemon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://i5.walmartimages.com/seo/Pokemon-Pokeball-Molded-Pencil-Case_803e4587-2f53-4846-b385-8dbfa23efa20.5ba4c389778022ed26288deb432a452a.jpeg",
+   "imgSource": "www.walmart.com: Pokemon \"Pokeball\" Molded Pencil Case - Walmart.com"
   },
   {
    "id": "mega-mudkip-battle",
@@ -5808,7 +5900,9 @@
    "franchise": "Pokémon",
    "console": "Game Boy Advance",
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/pokemon"
+   "source": "https://www.toynk.com/collections/pokemon",
+   "img": "https://ziggytoys.com/wp-content/uploads/2022/06/megapokemon6.jpg",
+   "imgSource": "ziggytoys.com: Mega Construx Pokemon Mudkip VS. Poochyena - Ziggytoys"
   },
   {
    "id": "geeki-tikis-sonic-set",
@@ -5825,7 +5919,9 @@
    "franchise": "Sonic",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/sonic-the-hedgehog"
+   "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/BLC-802SONIC-B5-1.jpg?width=600",
+   "imgSource": "www.toynk.com product page: Geeki Tikis Sonic The Hedgehog 5-Piece Ceramic Mug Set | Each Holds 10"
   },
   {
    "id": "geeki-tikis-knuckles",
@@ -5881,7 +5977,9 @@
    "console": "Genesis",
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
-   "stocking": true
+   "stocking": true,
+   "img": "https://gameguru.co.uk/cdn/shop/files/qnsr3kywlcw.jpg?v=1781713413&width=1024",
+   "imgSource": "gameguru.co.uk: Console Heroes - Sonic The Hedgehog 2 Playset – GameGuru"
   },
   {
    "id": "tails-plush",
@@ -5899,7 +5997,9 @@
    "console": null,
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
-   "stocking": true
+   "stocking": true,
+   "img": "https://www.toynk.com/cdn/shop/products/AIC-B20SH47719-CA_1800x.jpg?v=1663938841",
+   "imgSource": "www.toynk.com: Sonic the Hedgehog 8-Inch Character Plush Toy | Tails"
   },
   {
    "id": "sonic-backpack",
@@ -5935,7 +6035,9 @@
    "franchise": "Sonic",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/sonic-the-hedgehog"
+   "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
+   "img": "https://i5.walmartimages.com/seo/NKOK-Sonic-All-Stars-Racing-Transformed-RC-Vehicle-Sonic_9199995e-730b-444e-8c3a-b6f31c3b29b3.a7591f9b094789e55a5e5ceb3dcd4dc4.jpeg",
+   "imgSource": "www.walmart.com: NKOK Sonic All Stars Racing Transformed RC Vehicle - Sonic - Walmart.com"
   },
   {
    "id": "funko-sonic-ring",
@@ -6059,7 +6161,9 @@
    "source": "Parallel product search, 29 Dec 2026",
    "stocking": true,
    "asin": "B07XYKSNXL",
-   "asinTitle": "POP Funko Games: Pokémon - Pikachu (Waving)"
+   "asinTitle": "POP Funko Games: Pokémon - Pikachu (Waving)",
+   "img": "https://media.entertainmentearth.com/assets/images/6b270cdacc304e668501be3e10ac552exl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Pikachu Waving Funko Pop! Vinyl Figure #553"
   },
   {
    "id": "funko-charizard",
@@ -6205,7 +6309,9 @@
    "console": "NES",
    "shop": "amazon",
    "source": "Parallel product search, 29 Dec 2026",
-   "stocking": true
+   "stocking": true,
+   "img": "https://toytokyo.com/cdn/shop/products/NEWIMAGE_d55dbfed-c5ad-4d78-8caa-12731e67a73e.jpg?v=1675894512",
+   "imgSource": "toytokyo.com: Funko Pop! Games: Mega Man - Rush #103"
   },
   {
    "id": "funko-solid-snake",
@@ -6309,7 +6415,9 @@
    "source": "Parallel product search, 29 Dec 2026",
    "stocking": true,
    "asin": "B01AZAL314",
-   "asinTitle": "Funko POP Games: Pac-Man - Blinky Action Figure"
+   "asinTitle": "Funko POP Games: Pac-Man - Blinky Action Figure",
+   "img": "https://deepsanddeeps.com/media/catalog/product/cache/4/image/750x750/9df78eab33525d08d6e5fb8d27136e95/d/e/deeps-and-deeps-funko-pop-pac-man-blinky-foto-con-caja-7641.jpg",
+   "imgSource": "deepsanddeeps.com: Funko Pop 7641 - Games - Pac-Man - Blinky"
   },
   {
    "id": "funko-shovel-knight",
@@ -6546,7 +6654,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://media.entertainmentearth.com/assets/images/17883e3c592c4bf198374ad36df73fa4xl.jpg",
+   "imgSource": "Entertainment Earth product page: Ultra Street Fighter II Chun-Li 6-Inch Scale Action Figure"
   },
   {
    "id": "jada-sf-akuma",
@@ -6582,7 +6692,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://media.entertainmentearth.com/assets/images/65b7bd50fa674d4c801a641a5f5e0f5axl.jpg",
+   "imgSource": "Entertainment Earth product page: Ultra Street Fighter II Guile 6-Inch Scale Action Figure"
   },
   {
    "id": "jada-sf-blanka",
@@ -6618,7 +6730,9 @@
    "franchise": "Street Fighter",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://media.entertainmentearth.com/assets/images/f47a50209c0047ae9a3949c867168e8axl.jpg",
+   "imgSource": "Entertainment Earth product page: Ultra Street Fighter II Zangief Deluxe 6-Inch Scale Action Figure"
   },
   {
    "id": "jada-sf-vega",
@@ -6673,7 +6787,9 @@
    "franchise": "Teenage Mutant Ninja Turtles",
    "console": "Arcade",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://www.figures.com/wordpress/wp-content/uploads/2016/05/TMNT_Foot-Soldiers4-1300x.jpg",
+   "imgSource": "www.figures.com: NECA SDCC Exclusive: TMNT Arcade Turtles and Foot Clan Box Sets ..."
   },
   {
    "id": "neca-turtles-in-time-slash",
@@ -6750,7 +6866,9 @@
    "franchise": "Resident Evil",
    "console": "PlayStation",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://cdn2.vendiloshop.it/641711-thickbox_default/resident-evil-2-collectible-ingot-leon-s-kennedy-limited-edition-fanattik.jpg",
+   "imgSource": "www.vendiloshop.it: Resident Evil 2 Collectible Ingot Leon S. Kennedy Limited Edition ..."
   },
   {
    "id": "dark-horse-lara-classic",
@@ -6805,7 +6923,9 @@
    "franchise": "Crash Bandicoot",
    "console": "PlayStation",
    "shop": "amazon",
-   "source": "Parallel product search, 29 Dec 2026"
+   "source": "Parallel product search, 29 Dec 2026",
+   "img": "https://media.entertainmentearth.com/assets/images/028e2d3c5c9d4c1c817bc950769673f4xl.jpg",
+   "imgSource": "Entertainment Earth product page: Crash Bandicoot Collection Crash Bandicoot Vinyl Figure #9"
   },
   {
    "id": "jakks-mario-multipack",
@@ -16593,7 +16713,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B084DX4Z98",
-   "asinTitle": "Funko POP! Games: Pokémon - Mewtwo"
+   "asinTitle": "Funko POP! Games: Pokémon - Mewtwo",
+   "img": "https://media.entertainmentearth.com/assets/images/551a56089a684eefb71573abbdf04912xl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Mewtwo Funko Pop! Vinyl Figure #581"
   },
   {
    "id": "funko-pokemon-pikachu-sitting",
@@ -16612,7 +16734,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08XC3RSST",
-   "asinTitle": "POP Funko Games: Pokémon - Pikachu (Sitting)"
+   "asinTitle": "POP Funko Games: Pokémon - Pikachu (Sitting)",
+   "img": "https://media.entertainmentearth.com/assets/images/5479196b2a6848dcba6bcde16ed287ecxl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Pikachu Sitting Funko Pop! Vinyl Figure #842"
   },
   {
    "id": "funko-elden-ring-malenia",
@@ -16652,7 +16776,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0CVNMTPCX",
-   "asinTitle": "POP Funko Buddy: Sonic the Hedgehog - Shadow with DChao"
+   "asinTitle": "POP Funko Buddy: Sonic the Hedgehog - Shadow with DChao",
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw74e23260/images/funko/upload/80308_Sonic_ShadowWDarkChao_POPBuddy_GLAM-WEB.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! & Buddy Shadow with Dark Chao | Funko"
   },
   {
    "id": "funko-sonic-sonic-with-emerald",
@@ -16671,7 +16797,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0763VXJ51",
-   "asinTitle": "POP Funko Games: Sonic the Hedgehog - Sonic with Emerald"
+   "asinTitle": "POP Funko Games: Sonic the Hedgehog - Sonic with Emerald",
+   "img": "https://www.mythicalmountain.com/cdn/shop/files/Sonic-the-Hedgehog-Sonic-with-Emerald-284-Funko-Pop-Vinyl-Figure.webp?v=1770593814",
+   "imgSource": "www.mythicalmountain.com: Sonic the Hedgehog with Emerald #284 Funko Pop! Vinyl Figure"
   },
   {
    "id": "funko-pokemon-pikachu-vaporeon-caterpie-cubone",
@@ -16732,7 +16860,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B07JJF5RTL",
-   "asinTitle": "POP Funko Games: Pokémon - Armarouge"
+   "asinTitle": "POP Funko Games: Pokémon - Armarouge",
+   "img": "https://media.entertainmentearth.com/assets/images/79d2c78953af48229900b366d804ff06lg.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Armarouge Funko Pop! Vinyl Figure #1269, Not Mint"
   },
   {
    "id": "funko-pokemon-nidoking",
@@ -16751,7 +16881,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B07JJDPYZ2",
-   "asinTitle": "POP Funko Games: Pokémon - Nidoking"
+   "asinTitle": "POP Funko Games: Pokémon - Nidoking",
+   "img": "https://media.entertainmentearth.com/assets/images/f68cc1b2fbe3494babd0f3bdd5ae5d71xl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Nidoking Funko Pop! Vinyl Figure"
   },
   {
    "id": "funko-resident-evil-wesker",
@@ -16770,7 +16902,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0G21XGZDJ",
-   "asinTitle": "POP Funko Games: Resident Evil - Wesker"
+   "asinTitle": "POP Funko Games: Resident Evil - Wesker",
+   "img": "https://media.entertainmentearth.com/assets/images/a23621826c964009936f5ed7d3748ec1xl.jpg",
+   "imgSource": "Entertainment Earth product page: Resident Evil Albert Wesker Funko Pop! Vinyl Figure #1295"
   },
   {
    "id": "funko-baldur-s-gate-karlach-clive",
@@ -16789,7 +16923,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0D19R5Y5S",
-   "asinTitle": "POP Funko Buddy: Baldur’s Gate 3 - Karlach & Clive"
+   "asinTitle": "POP Funko Buddy: Baldur’s Gate 3 - Karlach & Clive",
+   "img": "https://media.entertainmentearth.com/assets/images/4278f9b00a68482faefd2bd2fb018d58xl.jpg",
+   "imgSource": "Entertainment Earth product page: Baldur's Gate 3 Karlach with Clive Funko Pop! Vinyl Figure and Buddy #1018"
   },
   {
    "id": "funko-pokemon-fuecoco-crokel",
@@ -16808,7 +16944,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0D4264TP3",
-   "asinTitle": "POP Funko Games: Pokémon - Fuecoco - Crokel"
+   "asinTitle": "POP Funko Games: Pokémon - Fuecoco - Crokel",
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dwf45a0b9b/images/funko/upload/80310_Pokemon_S18_Fuecoco_POP_GLAM-WEB.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Fuecoco"
   },
   {
    "id": "funko-pokemon-lycanroc-midnight",
@@ -16827,7 +16965,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH87FWY",
-   "asinTitle": "POP Funko Games: Pokémon - Lycanroc (Midnight)"
+   "asinTitle": "POP Funko Games: Pokémon - Lycanroc (Midnight)",
+   "img": "https://media.entertainmentearth.com/assets/images/def43c56f0bd48558cece691fe948d67xl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Lycanroc (Midnight Form) Funko Pop! Vinyl Figure #1211"
   },
   {
    "id": "funko-pokemon-ivysaur",
@@ -16846,7 +16986,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0F448NJFH",
-   "asinTitle": "POP Funko Games: Pokémon - Ivysaur"
+   "asinTitle": "POP Funko Games: Pokémon - Ivysaur",
+   "img": "https://media.entertainmentearth.com/assets/images/ddf9716202c9488c87791e8191bc63b4xl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Ivysaur Funko Pop! Vinyl Figure #1126"
   },
   {
    "id": "funko-pokemon-venusaur-pokemon-premium-funko-pop",
@@ -16865,7 +17007,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0GTM8T6QQ",
-   "asinTitle": "Venusaur Pokémon Premium Funko Pop!"
+   "asinTitle": "Venusaur Pokémon Premium Funko Pop!",
+   "img": "https://media.entertainmentearth.com/assets/images/85611cb00b74405a8597eb8bc044a07elg.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Venusaur Premium Funko Pop! Vinyl Figure #1158"
   },
   {
    "id": "funko-pokemon-morpeko-full-belly",
@@ -16884,7 +17028,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH7ZF66",
-   "asinTitle": "POP Funko Games: Pokémon - Morpeko - Full Belly"
+   "asinTitle": "POP Funko Games: Pokémon - Morpeko - Full Belly",
+   "img": "https://media.entertainmentearth.com/assets/images/be208f74b5904fce9d0b8d3a36dea1fflg.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Morpeko (Full Belly Mode) Funko Pop! Vinyl Figure #1271"
   },
   {
    "id": "funko-pokemon-charmander-jolteon-lapras-rattata",
@@ -16924,7 +17070,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH5V55W",
-   "asinTitle": "POP Funko Games: Astro Bot"
+   "asinTitle": "POP Funko Games: Astro Bot",
+   "img": "https://media.entertainmentearth.com/assets/images/cfcab6054afc441ba6bbecd9327274adxl.jpg",
+   "imgSource": "Entertainment Earth product page: Astro Bot Funko Pop! Vinyl Figure #1089"
   },
   {
    "id": "funko-bioshock-little-sister-with-syringe",
@@ -16943,7 +17091,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0FGFC7VPG",
-   "asinTitle": "POP Funko Games: Bioshock - Little Sister with Syringe"
+   "asinTitle": "POP Funko Games: Bioshock - Little Sister with Syringe",
+   "img": "https://media.entertainmentearth.com/assets/images/0cf704f148a2410aac4ce0f73ddae81exl.jpg",
+   "imgSource": "Entertainment Earth product page: Bioshock Little Sister with Syringe Funko Pop! Vinyl Figure #1143"
   },
   {
    "id": "funko-pokemon-bulbasaur-flareon-pichu-charizard",
@@ -17067,7 +17217,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH7DJ7T",
-   "asinTitle": "POP Funko Games: Pokémon - Lycanroc (Midday)"
+   "asinTitle": "POP Funko Games: Pokémon - Lycanroc (Midday)",
+   "img": "https://media.entertainmentearth.com/assets/images/de957d0e731641199b6c3a8bb096ec1blg.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Lycanroc (Midday Form) Funko Pop! Vinyl Figure #1210, Not Mint"
   },
   {
    "id": "funko-pokemon-charmeleon",
@@ -17086,7 +17238,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH81GS5",
-   "asinTitle": "POP Funko Games: Pokémon - Charmeleon"
+   "asinTitle": "POP Funko Games: Pokémon - Charmeleon",
+   "img": "https://media.entertainmentearth.com/assets/images/210cf12f5827450c8df1eee9041621b5lg.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Charmeleon Funko Pop! Vinyl Figure #1157"
   },
   {
    "id": "funko-pokemon-nidoqueen",
@@ -17105,7 +17259,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B07JJ5B3LP",
-   "asinTitle": "POP Funko Games: Pokémon - Nidoqueen"
+   "asinTitle": "POP Funko Games: Pokémon - Nidoqueen",
+   "img": "https://media.entertainmentearth.com/assets/images/3da255a8992446e88a01b37c428a0aadxl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Nidoqueen Funko Pop! Vinyl Figure"
   },
   {
    "id": "funko-pokemon-espeon",
@@ -17145,7 +17301,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0G36D1B1L",
-   "asinTitle": "POP Funko Games: Tomb Raider - Lara Croft"
+   "asinTitle": "POP Funko Games: Tomb Raider - Lara Croft",
+   "img": "https://pop-figures.com/assets/img/figurine/2048/168-tomb-raider-lara-croft-6vd88_unbox.webp",
+   "imgSource": "pop-figures.com: Lara Croft Funko Pop! figure — Tomb Raider"
   },
   {
    "id": "funko-metal-gear-naked-snake",
@@ -17206,7 +17364,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0G23D83M7",
-   "asinTitle": "POP Funko Games: Street Fighter 6 - Chun-Li"
+   "asinTitle": "POP Funko Games: Street Fighter 6 - Chun-Li",
+   "img": "https://media.entertainmentearth.com/assets/images/f73714248aae4a3c943aeebae5e63615xl.jpg",
+   "imgSource": "Entertainment Earth product page: Street Fighter 6 Chun-li Funko Pop! Vinyl Figure #1259"
   },
   {
    "id": "funko-pokemon-morpeko-hangry",
@@ -17225,7 +17385,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH9LHPX",
-   "asinTitle": "POP Funko Games: Pokémon - Morpeko - Hangry"
+   "asinTitle": "POP Funko Games: Pokémon - Morpeko - Hangry",
+   "img": "https://media.entertainmentearth.com/assets/images/bec86145cbf549e9b3fec191dfe364a3xl.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Morpeko (Hangry Mode) Funko Pop! Vinyl Figure #1272"
   },
   {
    "id": "funko-pokemon-zoroark",
@@ -17244,7 +17406,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0FG3X3KQZ",
-   "asinTitle": "POP Funko Games: Pokémon - Zoroark"
+   "asinTitle": "POP Funko Games: Pokémon - Zoroark",
+   "img": "https://media.entertainmentearth.com/assets/images/b0863acd1a634cbabd8bd8b849e508c7lg.jpg",
+   "imgSource": "Entertainment Earth product page: Pokemon Zoroark Funko Pop! Vinyl Figure #1156"
   },
   {
    "id": "funko-pokemon-electabuzz",
@@ -17284,7 +17448,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0DSWDYBK4",
-   "asinTitle": "Funko POP! Games: Pokémon - Ninetales"
+   "asinTitle": "Funko POP! Games: Pokémon - Ninetales",
+   "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6d53a763-3229-498d-91bd-a18d7d81f348.jpg;maxHeight=1920;maxWidth=900?format=webp",
+   "imgSource": "www.bestbuy.com: Funko Pop! Pokemon: Ninetales #1091 Multicolor - Best Buy"
   },
   {
    "id": "funko-pokemon-magmar",
@@ -17324,7 +17490,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0DSWG7SQL",
-   "asinTitle": "POP Funko Games: Pokémon - Rowlet"
+   "asinTitle": "POP Funko Games: Pokémon - Rowlet",
+   "img": "https://funko.com/dw/image/v2/BGTS_PRD/on/demandware.static/-/Sites-funko-master-catalog/default/dw80991718/images/funko/upload/1/86367_Pokemon_Rowlet_POP_GLAM_1-WEB.png?sw=800&sh=800",
+   "imgSource": "funko.com: Pop! Rowlet | Funko"
   },
   {
    "id": "funko-baldur-s-gate-shadowheart",
@@ -17343,7 +17511,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0D1979PLB",
-   "asinTitle": "POP Funko Games: Baldur’s Gate 3 - Shadowheart"
+   "asinTitle": "POP Funko Games: Baldur’s Gate 3 - Shadowheart",
+   "img": "https://media.entertainmentearth.com/assets/images/20f0b01c882e436fa5275d78d9cf7045lg.jpg",
+   "imgSource": "Entertainment Earth product page: Baldur's Gate 3 Shadowheart with Artifact Funko Pop! Vinyl Figure #1016"
   },
   {
    "id": "funko-silent-hill-james-sunderland",
@@ -17362,7 +17532,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B08HH5BJXN",
-   "asinTitle": "POP Funko Games: Silent Hill - James Sunderland"
+   "asinTitle": "POP Funko Games: Silent Hill - James Sunderland",
+   "img": "https://media.entertainmentearth.com/assets/images/2d0b27728f73472ca2a79f74dfd1901clg.jpg",
+   "imgSource": "Entertainment Earth product page: Silent Hill 2 James Sunderland Funko Pop! Vinyl Figure #1206"
   },
   {
    "id": "funko-borderlands-claptrap",
@@ -17402,7 +17574,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0HTY52VKV",
-   "asinTitle": "Funko Pop! Games: Pokémon - Chimchar (Flocked) Exclusive Vinyl Figure"
+   "asinTitle": "Funko Pop! Games: Pokémon - Chimchar (Flocked) Exclusive Vinyl Figure",
+   "img": "https://funko.com/on/demandware.static/-/Sites-funko-master-catalog/default/dw9105fb73/images/funko/upload/82504_Pokemon_Chimchar(FL)_POP_GLAM_1_FW-WEB.png",
+   "imgSource": "funko.com: Buy Pop! Chimchar (Flocked) at Funko."
   },
   {
    "id": "funko-world-of-warcraft-xal-atath",
@@ -17442,7 +17616,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0797NJSG3",
-   "asinTitle": "Funko POP! Games: Halo - Master ChiefF with Cortana - Collectible Vinyl Figure - Gift Idea - Official Merchandise - for "
+   "asinTitle": "Funko POP! Games: Halo - Master ChiefF with Cortana - Collectible Vinyl Figure - Gift Idea - Official Merchandise - for ",
+   "img": "https://www.funkotienda.com/wp-content/uploads/2018/07/Funko-Pop-Halo-Master-Chief-with-Cortana.jpg",
+   "imgSource": "www.funkotienda.com: Funko Pop Master Chief con Cortana"
   },
   {
    "id": "funko-street-fighter-funko-street-fighter-blanka",
@@ -17461,7 +17637,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B01LEJD14M",
-   "asinTitle": "Funko Street Fighter Blanka Pop Games Figure"
+   "asinTitle": "Funko Street Fighter Blanka Pop Games Figure",
+   "img": "https://www.cmpop.co.uk/cdn/shop/files/blanka-140-funko-pop-street-fighter-190.jpg?v=1742185323&width=1024",
+   "imgSource": "www.cmpop.co.uk: Blanka - #140 - Funko Pop! - Street Fighter"
   },
   {
    "id": "funko-doom-cyberdemon",
@@ -17480,7 +17658,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B01AD1SYLC",
-   "asinTitle": "Funko POP Games: Doom - Cyberdemon Action Figure, 6’"
+   "asinTitle": "Funko POP Games: Doom - Cyberdemon Action Figure, 6’",
+   "img": "https://pop-figures.com/assets/img/figurine/2048/91-doom-cyberdemon-supersized-yax4b_unbox.webp",
+   "imgSource": "pop-figures.com: Cyberdemon (Supersized) Funko Pop! figure — Doom"
   },
   {
    "id": "funko-pokemon-sylveon-nymphali",
@@ -17541,7 +17721,9 @@
    "shop": "amazon",
    "source": "Jungle Scout export, 29 Dec 2026",
    "asin": "B0FF98QMX4",
-   "asinTitle": "POP Funko Games: Tomb Raider - Lara Croft (Polygon)"
+   "asinTitle": "POP Funko Games: Tomb Raider - Lara Croft (Polygon)",
+   "img": "https://media.entertainmentearth.com/assets/images/337bf88d65884b97afc9aa5b5ca3499fxl.jpg",
+   "imgSource": "Entertainment Earth product page: Tomb Raider Lara Croft (Polygonal) Funko Pop! Vinyl Figure #1192"
   },
   {
    "id": "neca-friday-13th-nes-jason",

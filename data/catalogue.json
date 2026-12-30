@@ -28864,13 +28864,17 @@
      "currency": "USD",
      "date": "2000-04-10",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A contemporary US launch price was not located."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.mobygames.com/game/4707/-/adblurbs/",
+     "sourceType": "publisher press release",
+     "source": "Nintendo of America press release, April 10, 2000, as reproduced on MobyGames (ad blurbs)",
+     "note": "Release says the game \"will be available on April 10 for a suggested retail price of $29.95.\"",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -29937,13 +29941,17 @@
      "currency": "GBP",
      "date": "2002-11-15",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20119_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 119 (January 2003), review info box",
+     "note": "Review box: Format PlayStation2; Publisher Square; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -30306,13 +30314,17 @@
      "currency": "GBP",
      "date": "2004-09-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/PSWUK/PSW%20(UK)%2061_djvu.txt",
+     "sourceType": "magazine",
+     "source": "PSW (PlayStation World, UK) issue 61, c. late Oct 2004, page unknown",
+     "note": "Review details-box price. Verbatim (under Madden NFL 2005): 'OUT: NOW / PRICE: £39.99 / PLAYERS: 1-4 / ONLINE: YES'.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -30374,13 +30386,17 @@
      "currency": "GBP",
      "date": "2002-09-13",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -30442,13 +30458,17 @@
      "currency": "GBP",
      "date": "2000-11-24",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20091_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 91 (December 2000), review info box",
+     "note": "Review info box: Format PlayStation2; Price £45; Release November 24 Another source found gives 44.99.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -30730,13 +30750,17 @@
      "currency": "GBP",
      "date": "2003-07-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20126_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 126 (August 2003), review info box",
+     "note": "Review box: Format PlayStation2; Publisher SCEE; Price £40; Release Out now. Review price likely for camera bundle (as sold)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -30928,13 +30952,17 @@
      "currency": "USD",
      "date": "2002-11-06",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3078919",
+     "sourceType": "newspaper/news roundup",
+     "source": "NBC News holiday 2002 gift guide",
+     "note": "roundup list price in launch holiday season (game released Nov 2002); article undated on page",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -31014,13 +31042,17 @@
      "currency": "GBP",
      "date": "2003-11-21",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Multiformat review box: Format PS2 (version tested), GC, Xbox, PC; Publisher Electronic Arts; Price £40",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -31082,13 +31114,17 @@
      "currency": "GBP",
      "date": "2004-09-24",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/PSWUK/PSW%20(UK)%2061_djvu.txt",
+     "sourceType": "magazine",
+     "source": "PSW (PlayStation World, UK) issue 61, c. late Oct 2004, page unknown",
+     "note": "Review details-box price. Verbatim (under Star Wars Battlefront): 'OUT: NOW / PRICE: £39.99 / PLAYERS: 1-32 / ONLINE: YES'.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -31226,13 +31262,17 @@
      "currency": "GBP",
      "date": "2002-06-07",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -31349,13 +31389,17 @@
      "currency": "USD",
      "date": "2006-11-07",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 79.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://investor.activision.com/node/16946",
+     "sourceType": "publisher press release",
+     "source": "RedOctane press release (Business Wire), November 6, 2006, \"Guitar Hero II Hits the Streets on November 7th\"; Activision investor site copy",
+     "note": "Official suggested retail price. This is the PS2 launch product sold with the guitar controller; not a game-only price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -31363,13 +31407,17 @@
      "currency": "GBP",
      "date": "2006-11-24",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theskinny.co.uk/tech/gaming/guitar-hero-2-red-octane",
+     "sourceType": "review with listed price",
+     "source": "The Skinny, \"Guitar Hero 2 (Red Octane)\", review dated January 11, 2007",
+     "note": "Reported price near launch, £49.99 including the guitar controller. Not confirmed as an official RRP; not a game-only price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -31562,13 +31610,17 @@
      "currency": "USD",
      "date": "2007-10-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 89.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.shacknews.com/article/49536/target-reveals-guitar-hero-iii",
+     "sourceType": "news article",
+     "source": "Shacknews, October 19, 2007, \"Target Reveals Guitar Hero III Dueling Axe Pack\"",
+     "note": "Reported price shortly before launch for the PS2 standard bundle with one wireless guitar; not a game-only price. GameSpot also gave $90 for the PS2 bundle.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -31631,13 +31683,17 @@
      "currency": "USD",
      "date": "2004-11-02",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2004/11/28/19863465/gamer-on-your-gift-list-may-like-these-suggestions",
+     "sourceType": "newspaper roundup",
+     "source": "Deseret News gift suggestions, 2004-11-28",
+     "note": "also $39.99 in NBC News wbna6521017",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -31917,13 +31973,17 @@
      "currency": "USD",
      "date": "2003-11-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2003/12/8/19799760/the-gift-of-games/",
+     "sourceType": "newspaper roundup",
+     "source": "Deseret News, \"The gift of games\", 2003-12-08",
+     "note": "printed list price about 1 month after launch",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -32288,13 +32348,17 @@
      "currency": "GBP",
      "date": "2002-06-07",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -32414,13 +32478,17 @@
      "currency": "USD",
      "date": "2002-08-27",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://sony.mediaroom.com/2002-05-20-SOCOM-U.S.-Navy-SEALs-Allows-Players-to-Command-Their-Teammates-Through-Revolutionary-Voice-Recognition-and-Online-Communication-Technology-For-Playstation-2",
+     "sourceType": "publisher press release",
+     "source": "Sony Computer Entertainment America press release, 20 May 2002",
+     "note": "Official retail price announced before launch, for the game bundled with the SOCOM USB headset (release due August 2002).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -32428,13 +32496,17 @@
      "currency": "GBP",
      "date": "2003-06-13",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ispreview.co.uk/news/EpVuyuZkyEfAoUxkjK.html",
+     "sourceType": "news article",
+     "source": "ISPreview UK, 3 June 2003",
+     "note": "Reported price near launch (launch due 11 June 2003), for the game sold separately from the Network Adaptor kit.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -32496,13 +32568,17 @@
      "currency": "GBP",
      "date": "2001-11-23",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -32854,13 +32930,17 @@
      "currency": "GBP",
      "date": "2003-11-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Multiformat review box: Format PS2 (version tested), Xbox, GC; Price £40; Release November 28",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -32926,13 +33006,17 @@
      "currency": "GBP",
      "date": "2002-11-08",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20117_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 117 (December 2002), review info box",
+     "note": "Review box: Format PS2 (version tested), Xbox (US only); Publisher Electronic Arts; Price £45; Release November",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -33139,13 +33223,17 @@
      "currency": "GBP",
      "date": "2003-11-21",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Multiformat review box (Xbox version tested): Format Xbox, PS2; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -33499,13 +33587,17 @@
      "currency": "GBP",
      "date": "2002-03-22",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -33564,13 +33656,17 @@
      "currency": "GBP",
      "date": "2001-11-30",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week. Compact also-rans table.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -33695,13 +33791,17 @@
      "currency": "USD",
      "date": "2003-11-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2003/12/8/19799760/the-gift-of-games/",
+     "sourceType": "newspaper roundup",
+     "source": "Deseret News, \"The gift of games\", 2003-12-08",
+     "note": "printed as $50 (probably rounded $49.99); headset bundle status not stated",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -33777,13 +33877,17 @@
      "currency": "GBP",
      "date": "2001-12-07",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -33913,13 +34017,17 @@
      "currency": "GBP",
      "date": "2002-01-11",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -34053,13 +34161,17 @@
      "currency": "GBP",
      "date": "2002-10-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -34179,13 +34291,17 @@
      "currency": "USD",
      "date": "2003-11-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2003/12/8/19799760/the-gift-of-games/",
+     "sourceType": "newspaper roundup",
+     "source": "Deseret News, \"The gift of games\", 2003-12-08",
+     "note": "one price given for Xbox, GameCube, PS2",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -34193,13 +34309,17 @@
      "currency": "GBP",
      "date": "2003-11-07",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Multiformat review box: Format PS2 (version tested), Xbox, GC; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -34258,13 +34378,17 @@
      "currency": "GBP",
      "date": "2001-11-30",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/jbagent",
+     "sourceType": "review",
+     "source": "DVDfever review, PlayStation 2 (page dated 2018, apparently a republished original)",
+     "note": "Price printed with the review; original review date not shown on the page.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -34312,13 +34436,17 @@
      "currency": "USD",
      "date": "2001-03-14",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://discmaster.textfiles.com/file/18466/Capcom_E3_2001_Press_CD.bin/onimusha/onimushasales.doc/onimushasales.pdf",
+     "sourceType": "publisher press document",
+     "source": "Capcom sales sheet/release, E3 2001 press CD",
+     "note": "publisher suggested retail price; archived press CD doc dated around E3 2001, after March 2001 launch",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -34326,13 +34454,17 @@
      "currency": "GBP",
      "date": "2001-07-06",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -34688,13 +34820,17 @@
      "currency": "GBP",
      "date": "2004-11-12",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/PSWUK/PSW%20(UK)%2061_djvu.txt",
+     "sourceType": "magazine",
+     "source": "PSW (PlayStation World, UK) issue 61, c. late Oct 2004, p6",
+     "note": "Pre-release review details box: 'PRICE £39.99', publisher THQ, developer Yuke's, out November.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -34897,13 +35033,17 @@
      "currency": "GBP",
      "date": "2002-02-08",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/mclub",
+     "sourceType": "review",
+     "source": "DVDfever review, PlayStation 2 (copyright 2001; page republished 2018)",
+     "note": "Price printed with the review. Review year (2001) is earlier than the list date (2002-02-08).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -35882,13 +36022,17 @@
      "currency": "GBP",
      "date": "2001-07-05",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/official-playstation-2-magazine-uk-special-buyers-guide/Official%20Playstation%202%20Magazine%20(UK)%20Special%20-%20Buyer's%20Guide_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Official PlayStation 2 Magazine (UK) Special: Buyer's Guide, Future Publishing, c. Sept 2002 (advert dated sent to press 17/09/2002; no cover date in OCR), game review/listing price",
+     "note": "Price printed by the magazine (full-price listing) in a guide published within about a year of launch, not necessarily at launch week. Sports round-up entry.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -36078,13 +36222,17 @@
      "currency": "USD",
      "date": "2002-11-22",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2003/1/1/19696688/latest-mortal-kombat-is-fun-game-for-mature-players/",
+     "sourceType": "newspaper review",
+     "source": "Deseret News review, 2003-01-01",
+     "note": "printed list price",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -36388,13 +36536,17 @@
      "currency": "GBP",
      "date": "2002-05-24",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/ssbm1",
+     "sourceType": "review",
+     "source": "DVDfever review, GameCube (copyright 2002; page republished 2018)",
+     "note": "Price printed with the review.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -37582,13 +37734,17 @@
      "currency": "GBP",
      "date": "2005-03-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://uk-anime.net/Games/Resident_Evil_4.html",
+     "sourceType": "press",
+     "source": "UK Anime Network review, 10 April 2005",
+     "note": "Price listed in a UK review about three weeks after launch (GameCube).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -38025,13 +38181,17 @@
      "currency": "GBP",
      "date": "2003-03-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom127/NOM%20%23127_djvu.txt",
+     "sourceType": "magazine review price box",
+     "source": "Nintendo Official Magazine (UK) issue 127 (2003)",
+     "note": "Review box price £39.99, publisher Infogrames",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -38152,13 +38312,17 @@
      "currency": "USD",
      "date": "2003-10-13",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2003/11/3/19793245/road-games-nintendo-style/",
+     "sourceType": "newspaper",
+     "source": "Deseret News, 3 November 2003, \"Road games, Nintendo style\"",
+     "note": "Reported price near launch.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -38463,13 +38627,17 @@
      "currency": "GBP",
      "date": "2004-10-15",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/9864/uk-donkey-konga-bundle-announced",
+     "sourceType": "publisher press release",
+     "source": "Nintendo UK press release on Nintendo World Report, 2 September 2004",
+     "note": "Official estimated retail price (\"around £39.99\") for the game with one set of bongos.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -38807,13 +38975,17 @@
      "currency": "USD",
      "date": "2003-08-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://post-gazette.com/business/tech-news/2003/09/26/GameDaze-Soul-Calibur-II-Tom-Clancy-s-Ghost-Recon/stories/200309260023",
+     "sourceType": "news",
+     "source": "Pittsburgh Post-Gazette, GameDaze column, 26 Sep 2003",
+     "note": "Review-listed price one month after launch; column gives one price ($49.99) for Xbox, PS2 and GameCube editions, so GameCube is named explicitly.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -38879,13 +39051,17 @@
      "currency": "USD",
      "date": "2005-08-29",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.spokesman.com/stories/2005/sep/09/catch-mario-baseball-fever",
+     "sourceType": "newspaper review",
+     "source": "The Spokesman-Review, 2005-09-09",
+     "note": "review listing price at launch",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -38893,13 +39069,17 @@
      "currency": "GBP",
      "date": "2005-11-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/10819/mario-baseball-european-release-date",
+     "sourceType": "publisher press release",
+     "source": "Nintendo press release on Nintendo World Report, 26 September 2005",
+     "note": "Official estimated retail price (\"around £40\").",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -39182,13 +39362,17 @@
      "currency": "USD",
      "date": "2003-10-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3678308",
+     "sourceType": "news",
+     "source": "MSNBC/NBC News holiday games guide, 2003 season (page shows no date)",
+     "note": "Holiday-2003 guide price, about two months after October launch. Listed as \"Viewtiful Joe\": GameCube, $39.99. Date inferred from content.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -40046,13 +40230,17 @@
      "currency": "GBP",
      "date": "2005-01-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/11/26/news/20854-legend-of-zelda-four-swords-adventures-ngc-coming-to-europe",
+     "sourceType": "publisher press release",
+     "source": "Nintendo press release on N-Europe, 26 November 2004 (also Worthplaying)",
+     "note": "Official estimated retail price (\"around £40\"), bundled with a GBA link cable.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -40403,13 +40591,17 @@
      "currency": "USD",
      "date": "2006-02-08",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nsidr.com/archive/chibi-robo-charges-up-nintendo-gamecube",
+     "sourceType": "news article",
+     "source": "N-Sider, \"Chibi-Robo charges up Nintendo GameCube\", Feb 2006",
+     "note": "states now available for $49.99; likely based on Nintendo announcement",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -40417,13 +40609,17 @@
      "currency": "GBP",
      "date": "2006-05-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/11146/chibi-robo-comes-to-europe",
+     "sourceType": "publisher press release",
+     "source": "Nintendo press release on Nintendo World Report, 28 February 2006",
+     "note": "Official estimated retail price (\"around £30\").",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -41144,13 +41340,17 @@
      "currency": "USD",
      "date": "2001-11-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamezone.com/news/ssx_tricky_ships_for_gc/amp",
+     "sourceType": "publisher press release",
+     "source": "EA press release reprinted by GameZone, 27 November 2001, GameCube",
+     "note": "Official suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -41520,13 +41720,17 @@
      "currency": "USD",
      "date": "2004-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/news/2004/11/18/news_6113550.html",
+     "sourceType": "games news",
+     "source": "GameSpot, November 2004 launch news (URL dated 2004-11-18)",
+     "note": "Reported retail price at launch for the GameCube and PS2 versions.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -41610,13 +41814,17 @@
      "currency": "GBP",
      "date": "2003-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20130_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 130 (December 2003), review info box",
+     "note": "Review info box price : Format GameCube; Publisher Sega; Developer Sonic Team; Price £35; Release November 7",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -41836,13 +42044,17 @@
      "currency": "GBP",
      "date": "2005-10-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom159/NOM%20%23159_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Nintendo Official Magazine (UK) issue 159, c. Nov 2005, page unknown",
+     "note": "Review Game Info box; listed under UK title Dancing Stage: Mario Mix. Verbatim: \"Out: OCTOBER 28TH / Price: £39.99 / Players: 1-2 / Publisher: NINTENDO\". Price may include dance mat bundle.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -41908,13 +42120,17 @@
      "currency": "GBP",
      "date": "2003-05-02",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom129/NOM%20%23129_djvu.txt",
+     "sourceType": "magazine review price box",
+     "source": "Nintendo Official Magazine (UK) issue 129 (2003)",
+     "note": "Review box: \"Price: £39.99\", publisher EA",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -41980,13 +42196,17 @@
      "currency": "GBP",
      "date": "2003-07-25",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+     "note": "Listed RRP, printed some months after launch (not a launch-month source). Price per version.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42184,13 +42404,17 @@
      "currency": "GBP",
      "date": "2001-09-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/mariok/",
+     "sourceType": "review",
+     "source": "DVDfever.co.uk game review (standard GBA edition); page is stamped January 2018, apparently not the original review date",
+     "note": "Reported price printed in a UK review (\"Price: £34.99\"). Not an official RRP. The displayed page date is later than launch.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42256,13 +42480,17 @@
      "currency": "GBP",
      "date": "2002-04-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/smario2",
+     "sourceType": "review",
+     "source": "DVDfever.co.uk game review (standard GBA edition); page is stamped April 2018, apparently not the original review date",
+     "note": "Reported price printed in a UK review (\"Price: £34.99\"). Not an official RRP. The displayed page date is later than launch, so contemporaneity rests on the review itself.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42310,13 +42538,17 @@
      "currency": "USD",
      "date": "2001-06-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2001/6/6/19589950/nintendo-spends-25-million-on-game-boy-push/",
+     "sourceType": "newspaper news",
+     "source": "Deseret News, 2001-06-06",
+     "note": "launch price stated at GBA launch",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -42324,13 +42556,17 @@
      "currency": "GBP",
      "date": "2001-06-22",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/smarioad",
+     "sourceType": "review",
+     "source": "DVDfever.co.uk game review (standard GBA edition); page is stamped April 2018, apparently not the original review date",
+     "note": "Reported price printed in a UK review (\"Price: £29.99\"). Not an official RRP. The displayed page date is later than launch, so contemporaneity rests on the review itself.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42392,13 +42628,17 @@
      "currency": "GBP",
      "date": "2003-10-17",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom134/NOM%20%23134_djvu.txt",
+     "sourceType": "magazine-buyers-guide",
+     "source": "Nintendo Official Magazine (UK) 134, November 2003, buyer's guide",
+     "note": "Price listed in the buyer's guide of the Nov 2003 issue, around launch month.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42457,13 +42697,17 @@
      "currency": "GBP",
      "date": "2001-12-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/gbx-07/GBX%20%2307_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "GBX (Thin Ice Media, UK) issue 07, January 2002, review text of the five-game Namco compilation",
+     "note": "Reported price near launch, rounded (body text: stump up £35). Identified by its game list (Ms Pac-Man, Dig Dug, Pole Position, Galaga).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42594,13 +42838,17 @@
      "currency": "GBP",
      "date": "2002-10-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom123/NOM%20%23123_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 123, December 2002, review price block",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42648,13 +42896,17 @@
      "currency": "USD",
      "date": "2002-12-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8080",
+     "sourceType": "news report",
+     "source": "Nintendo World Report news, 3 Dec 2002, US",
+     "note": "reported price near launch (MSRP as stated by NWR). Note: a May 2002 pre-release list (thenintendoindex) had shown $29.95",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -42662,13 +42914,17 @@
      "currency": "GBP",
      "date": "2003-03-28",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+     "note": "Listed RRP, printed some months after launch (not a launch-month source).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42799,13 +43055,17 @@
      "currency": "GBP",
      "date": "2004-07-09",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 14.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom142/NOM%20%23142_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 142, 2004, Classic NES Series coverage",
+     "note": "Reported price near launch, stated for the Classic NES Series cartridges (\"each\"), not printed against this title alone.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42935,13 +43195,17 @@
      "currency": "GBP",
      "date": "2003-11-21",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom136/NOM%20%23136_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 136, January 2004, review game-info box",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -42989,13 +43253,17 @@
      "currency": "USD",
      "date": "2002-12-02",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/news/8080",
+     "sourceType": "news report",
+     "source": "Nintendo World Report news, 3 Dec 2002, US",
+     "note": "reported price near launch (MSRP as stated by NWR)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -43003,13 +43271,17 @@
      "currency": "GBP",
      "date": "2003-09-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom128/NOM%20%23128_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 128, May 2003, review sidebar",
+     "note": "Printed price in review, months before the listed Sept 2003 UK date.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43136,13 +43408,17 @@
      "currency": "GBP",
      "date": "2003-06-06",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/NintendoOfficialMagazine130/Nintendo%20Official%20Magazine%20130_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 130, July 2003, review",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43190,13 +43466,17 @@
      "currency": "USD",
      "date": "2005-01-10",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/the-legend-of-zelda-the-minish-cap-shrinks-onto-gba/1100-6116159/",
+     "sourceType": "news report",
+     "source": "GameSpot, 11 Jan 2005, US",
+     "note": "reported price near launch (SRP)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -43204,13 +43484,17 @@
      "currency": "GBP",
      "date": "2004-11-12",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom147/NOM%20%23147_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 147, December 2004, review price box",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43255,13 +43539,17 @@
      "currency": "USD",
      "date": "2002",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://jaehakim.com/?p=1737",
+     "sourceType": "news",
+     "source": "Jae-Ha Kim holiday gift list, Chicago Sun-Times, 22 Dec 2002 (reprinted on jaehakim.com)",
+     "note": "Newspaper-listed price about two months after launch, not a launch-day MSRP. Listed as \"Yu-Gi-Oh: The Eternal Duelist Soul\" $29.99 under Game Boy Advance.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -43402,13 +43690,17 @@
      "currency": "GBP",
      "date": "2002-02-22",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/gsun/",
+     "sourceType": "review",
+     "source": "DVDfever.co.uk, Dom Robinson review of Golden Sun (GBA); original review date not seen",
+     "note": "Reported price listed in a UK review (£34.99). Not an official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43543,13 +43835,17 @@
      "currency": "GBP",
      "date": "2002-11-22",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom124/NOM%20%23124_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 124, January 2003, review/verdict box",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43612,13 +43908,17 @@
      "currency": "GBP",
      "date": "2005-05-06",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom152/NOM%20%23152_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Nintendo Official Magazine (UK) issue 152, April 2005, page unknown",
+     "note": "Review Game Info box. Verbatim: \"Out: MAY 6TH / Price: £29.99 / Players: 1 / Publisher: SQUARE ENIX\" (under Kingdom Hearts: Chain of Memories).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43761,13 +44061,17 @@
      "currency": "GBP",
      "date": "2004-07-02",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom142/NOM%20%23142_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 142, 2004, review",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -43881,13 +44185,17 @@
      "currency": "USD",
      "date": "2002",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2002/5/14/news/3719-dragon-ball-z-legacy-of-goku-gba/",
+     "sourceType": "publisher press release",
+     "source": "Publisher press release via Worthplaying, 14 May 2002, US",
+     "note": "official RRP (suggested retail price)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -43949,13 +44257,17 @@
      "currency": "USD",
      "date": "2004-05-24",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.spokesman.com/stories/2004/jun/11/mario-back-to-battle-old-primate-nemesis/",
+     "sourceType": "newspaper review",
+     "source": "The Spokesman-Review, 2004-06-11",
+     "note": "review listing price at launch",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44035,13 +44347,17 @@
      "currency": "GBP",
      "date": "2003-11-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom135/NOM%20%23135_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 135, December 2003, review",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44086,13 +44402,17 @@
      "currency": "USD",
      "date": "2004-11-01",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2004/11/28/19863465/gamer-on-your-gift-list-may-like-these-suggestions",
+     "sourceType": "news",
+     "source": "Deseret News holiday gift list, 28 Nov 2004",
+     "note": "Newspaper-listed price in launch month. Platforms and prices listed in order (GameCube, Game Boy Advance, PS2: $39.99, $29.99, $39.99); GBA = $29.99.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44165,13 +44485,17 @@
      "currency": "GBP",
      "date": "2004-09-03",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom145/NOM%20%23145_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 145, October 2004, review (Blue Moon)",
+     "note": "Reported price near launch, printed for the Blue Moon version; per version.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44216,13 +44540,17 @@
      "currency": "USD",
      "date": "2002-11-15",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3078919",
+     "sourceType": "news",
+     "source": "MSNBC/NBC News holiday game guide (holiday 2002; page shows no date)",
+     "note": "Holiday-2002 guide price, weeks after launch; guide lists Xbox at $49.99 and names PC and Game Boy Advance versions at $29.99. Publication date inferred from content.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44230,13 +44558,17 @@
      "currency": "GBP",
      "date": "2002-11-15",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom123/NOM%20%23123_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 123, December 2002, review price block",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44363,13 +44695,17 @@
      "currency": "GBP",
      "date": "2003-09-19",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, review",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44417,13 +44753,17 @@
      "currency": "USD",
      "date": "2003-05-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3678308",
+     "sourceType": "news",
+     "source": "MSNBC/NBC News holiday games guide, 2003 season (page shows no date)",
+     "note": "Holiday-2003 guide price, about six months after May 2003 launch; not a launch-day MSRP. Listed for Game Boy Advance.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44431,13 +44771,17 @@
      "currency": "GBP",
      "date": "2003-05-23",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+     "note": "Listed RRP, printed some months after launch (not a launch-month source).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44485,13 +44829,17 @@
      "currency": "USD",
      "date": "2001-06-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2001/6/6/19589950/nintendo-spends-25-million-on-game-boy-push/",
+     "sourceType": "newspaper news",
+     "source": "Deseret News, 2001-06-06",
+     "note": "launch price stated at GBA launch",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44499,13 +44847,17 @@
      "currency": "GBP",
      "date": "2001-06-22",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendo-game-boy-advance-official-uk-retail-launch-guide/Nintendo%20GameBoy%20Advance%20Official%20UK%20Retail%20Launch%20Guide_djvu.txt",
+     "sourceType": "retail-guide",
+     "source": "Nintendo Game Boy Advance Official UK Retail Launch Guide, 2001 (launch line-up pages)",
+     "note": "Listed price in the pre-launch UK retail guide (trade/launch guide; price printed per title).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44564,13 +44916,17 @@
      "currency": "GBP",
      "date": "2003-03-28",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom127/NOM%20%23127_djvu.txt",
+     "sourceType": "magazine review price box",
+     "source": "Nintendo Official Magazine (UK) issue 127 (2003)",
+     "note": "Review box price £29.99, publisher Infogrames",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44637,13 +44993,17 @@
      "currency": "GBP",
      "date": "2001-11-16",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GBX-Magazine-Print-Collection/06%20GBX%20December%202001_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "GBX (Thin Ice Media, UK) issue 06, December 2001, review header",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44706,13 +45066,17 @@
      "currency": "GBP",
      "date": "2004-11-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/halo2/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP. Standard edition page; the £44.99 Limited Collector's Edition street price (HEXUS) was not used.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44772,13 +45136,17 @@
      "currency": "GBP",
      "date": "2002-03-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/reviews/halo.shtml",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44892,13 +45260,17 @@
      "currency": "USD",
      "date": "2003-11-04",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/gta-iii-and-vice-city-pack-confirmed-for-ps2-and-xbox/1100-6074470/",
+     "sourceType": "announcement news",
+     "source": "GameSpot, 2003, GTA III and Vice City pack confirmed for PS2 and Xbox",
+     "note": "Reported price for the Xbox version ahead of November 4 release (PS2 pack was $39.99).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44906,13 +45278,17 @@
      "currency": "GBP",
      "date": "2004-01-02",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/reviews/gtaxbox.shtml",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP. Page titles the product 'Grand Theft Auto III/Vice City Box Set' (Xbox), i.e. the Double Pack under a descriptive name.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -44957,13 +45333,17 @@
      "currency": "USD",
      "date": "2002-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2002/11/18/news/6911-tom-clancys-splinter-cell-xbox-ships-nationwide/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2002-11-18, Splinter Cell (Xbox) ships nationwide",
+     "note": "Announced price at ship (\"will be priced at $49.99\").",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -44971,13 +45351,17 @@
      "currency": "GBP",
      "date": "2002-11-29",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/reviews/scell.shtml",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -45036,13 +45420,17 @@
      "currency": "GBP",
      "date": "2002-03-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/reviews/doa3.shtml",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -45087,13 +45475,17 @@
      "currency": "USD",
      "date": "2003-07-16",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3678308",
+     "sourceType": "news roundup",
+     "source": "NBC News/MSNBC 2003 games roundup, c. December 2003",
+     "note": "Reported price for Xbox, about five months after July 2003 release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -45152,13 +45544,17 @@
      "currency": "USD",
      "date": "2003-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/11/19/news/13836-counter-strike-xbox-in-stores-now",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2003-11-19, Counter-Strike (Xbox) in stores now",
+     "note": "Official estimated retail price (U.S.) as stated.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -45166,13 +45562,17 @@
      "currency": "GBP",
      "date": "2003-12-05",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20132_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 132 (January 2004), review info box",
+     "note": "Review box: Format Xbox; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -45286,13 +45686,17 @@
      "currency": "USD",
      "date": "2005-06-07",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/san-andreas-rumbles-onto-pc-xbox/1100-6127022/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2005-06-06, San Andreas rumbles onto PC, Xbox",
+     "note": "Reported retail price at launch (Xbox and PC versions).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -45300,13 +45704,17 @@
      "currency": "GBP",
      "date": "2005-06-10",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/gtasanx/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -45420,13 +45828,17 @@
      "currency": "USD",
      "date": "2004-08-10",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/madden-nfl-2005-ships/1100-6104392",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2004-08-09, Madden NFL 2005 ships",
+     "note": "Price for console versions; WorthPlaying's copy of the EA release gives $49.95 MSRP for Xbox.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -45836,13 +46248,17 @@
      "currency": "GBP",
      "date": "2002-03-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/gothamr/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -45887,13 +46303,17 @@
      "currency": "USD",
      "date": "2005-11-01",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna10036687",
+     "sourceType": "news gift guide",
+     "source": "NBC News/MSNBC, 'Finding the right gift for the gamer in your life', 2005 holiday season",
+     "note": "Reported price near launch (holiday 2005), listed for Xbox, PS2 and PC.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -45952,13 +46372,17 @@
      "currency": "USD",
      "date": "2002-11-12",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamezone.com/news/tom_clancy_s_ghost_recon_tm_ships_for_xbox/amp",
+     "sourceType": "publisher press release repost",
+     "source": "GameZone, 2002-11-12, Tom Clancy's Ghost Recon ships for Xbox",
+     "note": "Announced price at ship (\"will be priced at $49.99\").",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -45966,13 +46390,17 @@
      "currency": "GBP",
      "date": "2002-12-06",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/xbm-issue-14/XBM%2014_djvu.txt",
+     "sourceType": "magazine review price box",
+     "source": "XBM (Paragon Publishing), Issue 14, December 2002 — Tom Clancy's Ghost Recon review 'PRICE' box",
+     "note": "Price printed in the magazine review box near launch: 'PRICE £39.99'. The same issue's MX2 Computers advert lists it at £32.99.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46031,13 +46459,17 @@
      "currency": "GBP",
      "date": "2003-11-21",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Multiformat review box (PS2 version tested; single price for all listed formats, incl. Xbox): Format PS2, GC, Xbox, PC; Price £40.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46173,13 +46605,17 @@
      "currency": "GBP",
      "date": "2003-03-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom134/NOM%20%23134_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 134, November 2003, buyer's guide",
+     "note": "RRP list in the November 2003 buyer's guide, some months after launch.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46244,13 +46680,17 @@
      "currency": "GBP",
      "date": "2004-07-16",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom143/NOM%20%23143_djvu.txt",
+     "sourceType": "magazine review price box",
+     "source": "Nintendo Official Magazine (UK) issue 143 (2004)",
+     "note": "Review box: \"Price: £29.99\" / Publisher: Nintendo / \"Cart save\"; format inferred from cart save and review context",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46316,13 +46756,17 @@
      "currency": "GBP",
      "date": "2003-05-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+     "note": "Listed RRP, printed some months after launch (not a launch-month source).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46370,13 +46814,17 @@
      "currency": "USD",
      "date": "2001-06-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://spong.com/press_release/1646/Evil-Lurks-In-Konamis-Castlevania-Circle-Of-The-Moon-For-Gba",
+     "sourceType": "press-release",
+     "source": "Konami press release \"Evil Lurks in Konami's Castlevania: Circle of the Moon for GBA\" (SPOnG, 23 May 2001)",
+     "note": "Pre-launch suggested retail price, North America. \"set to release in North America in June 2001 for a suggested retail price of $39.99.\" (sentence mentions 'game and system'; $39.99 cannot be the system, which was $99.99)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -46384,13 +46832,17 @@
      "currency": "GBP",
      "date": "2001-06-22",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendo-game-boy-advance-official-uk-retail-launch-guide/Nintendo%20GameBoy%20Advance%20Official%20UK%20Retail%20Launch%20Guide_djvu.txt",
+     "sourceType": "retail-guide",
+     "source": "Nintendo Game Boy Advance Official UK Retail Launch Guide, 2001 (launch line-up pages)",
+     "note": "Listed price in the pre-launch UK retail guide (trade/launch guide; price printed per title).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46591,13 +47043,17 @@
      "currency": "GBP",
      "date": "2007-07-06",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/13474/final-fantasy-vi-advances-into-europe-this-summer",
+     "sourceType": "press-release",
+     "source": "Nintendo press release dated 16 May 2007, reproduced by Nintendo World Report 17 May 2007",
+     "note": "Official estimated retail price: \"around €40 (£30 UK)\".",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -46645,13 +47101,17 @@
      "currency": "USD",
      "date": "2001-06-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/tony-hawks-pro-skater-2-in-stores/1100-2649056/",
+     "sourceType": "news",
+     "source": "GameSpot, \"Tony Hawk's Pro Skater 2 in Stores\"",
+     "note": "Suggested retail price. \"now available in stores for a suggested retail price of US$39.99.\" GBA launch article.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -46659,13 +47119,17 @@
      "currency": "GBP",
      "date": "2001-06-22",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendo-game-boy-advance-official-uk-retail-launch-guide/Nintendo%20GameBoy%20Advance%20Official%20UK%20Retail%20Launch%20Guide_djvu.txt",
+     "sourceType": "retail-guide",
+     "source": "Nintendo Game Boy Advance Official UK Retail Launch Guide, 2001 (launch line-up pages)",
+     "note": "Listed price in the pre-launch UK retail guide (trade/launch guide; price printed per title).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -47079,13 +47543,17 @@
      "currency": "USD",
      "date": "2004-09-08",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/9/8/news/19081-burnout-3-takedown-ps2xbox-ships-to-stores",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2004-09-08, Burnout 3 Takedown (PS2/Xbox) ships to stores",
+     "note": "MSRP stated at ship.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47147,13 +47615,17 @@
      "currency": "USD",
      "date": "2005-09-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/ninja-gaiden-black-only-2999/1100-6127044/",
+     "sourceType": "announcement news",
+     "source": "GameSpot, 2005-06-07, Ninja Gaiden Black only $29.99",
+     "note": "Pre-launch price from EB listing, which GameSpot says Tecmo confirmed (discounted price). About three months before the September release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47215,13 +47687,17 @@
      "currency": "USD",
      "date": "2005-04-19",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/psychonauts-melds-with-retailers/1100-6122522/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2005-04-20, Psychonauts melds with retailers",
+     "note": "Reported retail price for Xbox at launch.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47355,13 +47831,17 @@
      "currency": "USD",
      "date": "2005-04-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/4/12/news/23821-jade-empire-xbox-conjures-itself-into-stores",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2005-04-12, Jade Empire (Xbox) conjures itself into stores",
+     "note": "Official estimated price (U.S.) as stated; standard edition.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47423,13 +47903,17 @@
      "currency": "USD",
      "date": "2003-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2003/10/29/news/13439-project-gotham-racing-2-xbox-goes-gold/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2003-10-29, Project Gotham Racing 2 (Xbox) goes gold",
+     "note": "Official estimated retail price (U.S.).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47437,13 +47921,17 @@
      "currency": "GBP",
      "date": "2003-11-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/pgr2/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -47491,13 +47979,17 @@
      "currency": "USD",
      "date": "2002-11-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://news.microsoft.com/source/2002/11/12/mechassault-offers-xbox-players-the-ultimate-action-experience/",
+     "sourceType": "official press release",
+     "source": "Microsoft, 2002-11-12, MechAssault offers Xbox players the ultimate action experience",
+     "note": "Official estimated retail price (U.S.) as stated in the release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47559,13 +48051,17 @@
      "currency": "USD",
      "date": "2003-10-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2003/10/21/news/13271-crimson-skies-ghoulies-xbox-shipping-to-stores/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2003-10-21, Crimson Skies / Ghoulies shipping to stores",
+     "note": "Official estimated retail price (U.S.).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47573,13 +48069,17 @@
      "currency": "GBP",
      "date": "2003-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Review box: Format Xbox; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -47695,13 +48195,17 @@
      "currency": "USD",
      "date": "2005-01-25",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/1/25/news/21951-oddworld-strangers-wrath-xbox-attacks-retail-stores",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2005-01-25, Oddworld Stranger's Wrath (Xbox) attacks retail stores",
+     "note": "MSRP stated at ship.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47763,13 +48267,17 @@
      "currency": "USD",
      "date": "2004-06-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/chronicles-of-riddick-escape-from-butcher-bay-ships/1100-6099681/%253c%2525=%2520profileurl%2520%2525%253e/",
+     "sourceType": "launch news",
+     "source": "GameSpot, June 2004, The Chronicles of Riddick: Escape From Butcher Bay ships",
+     "note": "Retail price reported at ship.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47777,13 +48285,17 @@
      "currency": "GBP",
      "date": "2004-08-13",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/riddickx/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -47903,13 +48415,17 @@
      "currency": "USD",
      "date": "2005-11-15",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/half-life-wholly-gold-for-xbox/1100-6136545/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2005, Half-Life wholly gold for Xbox",
+     "note": "Announced price ahead of November 15 release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47917,13 +48433,17 @@
      "currency": "GBP",
      "date": "2005-11-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/halfl2x/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -47971,13 +48491,17 @@
      "currency": "USD",
      "date": "2006-02-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://s204.q4cdn.com/701424631/files/doc_news/2006/02/1/314710.pdf",
+     "sourceType": "publisher press release",
+     "source": "Electronic Arts press release, February 2006, BLACK (PS2/Xbox)",
+     "note": "Official MSRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -47985,13 +48509,17 @@
      "currency": "GBP",
      "date": "2006-02-24",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/black",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -48039,13 +48567,17 @@
      "currency": "USD",
      "date": "2005-03-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamespot.com/articles/ubisoft-ships-splinter-cell-chaos-theory/1100-6121157/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2005-03-28, Ubisoft ships Splinter Cell Chaos Theory",
+     "note": "SRP stated at ship; article covers Xbox, PS2, GameCube and PC; standard edition.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -48175,13 +48707,17 @@
      "currency": "USD",
      "date": "2002-11-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 199.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/steel-battalion-us-pricing-date-revealed/1100-2880883/",
+     "sourceType": "announcement news",
+     "source": "GameSpot, 2002, Steel Battalion US pricing, date revealed",
+     "note": "Official suggested retail price; game bundled with 40-button controller.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -48189,13 +48725,17 @@
      "currency": "GBP",
      "date": "2003-03-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 130,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20122_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 122 (April 2003), review info box",
+     "note": "Review box: Format Xbox; Publisher Microsoft; Price £130 (bundle with controller); Release March 28",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -48311,13 +48851,17 @@
      "currency": "USD",
      "date": "2005-06-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2005/6/21/news/25383-conker-live-reloaded-xbox-squeezes-its-way-to-retail/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2005-06-21, Conker: Live & Reloaded retail announcement",
+     "note": "Official suggested price (U.S.).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -48379,13 +48923,17 @@
      "currency": "USD",
      "date": "2004-05-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2004/6/10/19833688/xbox-rallisport-is-one-wild-ride/",
+     "sourceType": "newspaper review",
+     "source": "Deseret News, 2004-06-10, Xbox 'RalliSport' is one wild ride",
+     "note": "Price listed in review about a month after release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -48537,13 +49085,17 @@
      "currency": "GBP",
      "date": "2002-03-14",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/amped",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -50382,13 +50934,17 @@
      "currency": "USD",
      "date": "2000-08-08",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/seaman-ships-for-dreamcast/1100-2613206/",
+     "sourceType": "news article",
+     "source": "GameSpot, \"Seaman Ships for Dreamcast\" (page metadata 9 Aug 2000; visible byline shows 2006), US edition with microphone",
+     "note": "Reported price at launch: US$49.99 including microphone peripheral",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -55881,13 +56437,17 @@
      "currency": "GBP",
      "date": "1990",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.smspower.org/Reviews/GoldenAxe-SMS-CVG-100",
+     "sourceType": "magazine review (SMS Power transcription)",
+     "source": "Computer and Video Games issue 100 (UK), Master System review; date not shown on page",
+     "note": "Reported price near launch: \"Sega £24.95\"",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -60588,13 +61148,17 @@
      "currency": "GBP",
      "date": "2003-12-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/mpayne2/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -60642,13 +61206,17 @@
      "currency": "USD",
      "date": "2003-11-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3678308",
+     "sourceType": "news roundup",
+     "source": "NBC News/MSNBC 2003 games roundup, c. December 2003",
+     "note": "Reported price near launch (lists Xbox at $49.99); article date inferred from page, about a month after release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -60710,13 +61278,17 @@
      "currency": "USD",
      "date": "2003-12-02",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/12/2/news/14023-beyond-good-evil-xboxpc-in-stores-now",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2003-12-02, Beyond Good & Evil (Xbox/PC) in stores now",
+     "note": "Official suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -60778,13 +61350,17 @@
      "currency": "USD",
      "date": "2003-10-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2003/10/28/news/13412-tony-hawks-underground-ps2ngcxbox-ships-to-stores/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2003-10-28, Activision ships Tony Hawk's Underground (PS2/GC/Xbox)",
+     "note": "Official suggested retail price in ships announcement.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -60792,13 +61368,17 @@
      "currency": "GBP",
      "date": "2003-11-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Review box: Format Xbox (version tested), PS2; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -60914,13 +61494,17 @@
      "currency": "USD",
      "date": "2004-03-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/a-golden-tomorrow-for-splinter-cell/1100-6091489/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2004-03-15, A golden Tomorrow for Splinter Cell",
+     "note": "Expected retail price from Ubisoft announcement (Xbox/PC).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -60982,13 +61566,17 @@
      "currency": "USD",
      "date": "2003-10-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendoworldreport.com/pr/9067/ssx-3-now-available",
+     "sourceType": "publisher press release repost",
+     "source": "Nintendo World Report, 2003-10-21, SSX 3 now available",
+     "note": "EA release: \"retails for $49.95 on console platforms\".",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61050,13 +61638,17 @@
      "currency": "USD",
      "date": "2002-11-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2002/11/23/news/7013-ataris-unreal-championship-blasts-onto-the-xbox/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2002-11-23, Atari's Unreal Championship blasts onto the Xbox",
+     "note": "Official estimated retail price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61064,13 +61656,17 @@
      "currency": "GBP",
      "date": "2002-11-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/unrealc/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61118,13 +61714,17 @@
      "currency": "USD",
      "date": "2003-10-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/10/13/news/13098-grabbed-by-the-ghoulies-xbox-goes-gold/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2003-10-13, Grabbed by the Ghoulies (Xbox) goes gold",
+     "note": "Official estimated retail price (U.S.).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61132,13 +61732,17 @@
      "currency": "GBP",
      "date": "2003-11-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20131_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 131 (Christmas 2003), review info box",
+     "note": "Review box: Format Xbox; Publisher Microsoft Game Studios; Developer Rare; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61186,13 +61790,17 @@
      "currency": "USD",
      "date": "2005-10-17",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/warriors-come-out-to-play/1100-6135902/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2005-10-17, Warriors come out to play",
+     "note": "Reported retail price at launch.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61254,13 +61862,17 @@
      "currency": "USD",
      "date": "2003-06-17",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.hometheaterforum.com/community/threads/pc-and-videogame-wrapup-for-6-15-to-6-21.130048/",
+     "sourceType": "retail advertisement roundup",
+     "source": "Home Theater Forum, PC and videogame wrapup for 6/15 to 6/21 (2003)",
+     "note": "Advertised/listed price in release-week retail roundup, not an official RRP statement.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61268,13 +61880,17 @@
      "currency": "GBP",
      "date": "2003-06-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/reviews/midtown3.shtml",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61322,13 +61938,17 @@
      "currency": "USD",
      "date": "2003-05-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.hometheaterforum.com/community/threads/pc-and-videogame-wrapup-for-5-25-to-5-31.126881/",
+     "sourceType": "retail listing roundup",
+     "source": "Home Theater Forum, PC and videogame wrapup for 5/25 to 5/31 (2003), EBGames prices",
+     "note": "Advertised retailer (EBGames) price for the 5/27 release, not an official RRP statement.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61336,13 +61956,17 @@
      "currency": "GBP",
      "date": "2003-06-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/brutef",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61458,13 +62082,17 @@
      "currency": "USD",
      "date": "2003-09-23",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/voodoo-vince-hits-shelves/1100-6075823/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2003-09-25, Voodoo Vince hits shelves",
+     "note": "MSRP reported at launch.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61472,13 +62100,17 @@
      "currency": "GBP",
      "date": "2003-10-17",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20130_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 130 (December 2003), review info box",
+     "note": "Review info box price: Format Xbox; Publisher Microsoft Game Studios; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61526,13 +62158,17 @@
      "currency": "USD",
      "date": "2004-07-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/7/22/news/18203-sudeki-xbox-in-stores-now",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2004-07-22, Sudeki (Xbox) in stores now",
+     "note": "Official estimated retail price (U.S.) as stated.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61594,13 +62230,17 @@
      "currency": "USD",
      "date": "2003-10-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.deseret.com/2004/1/26/19808274/xbox-top-spin-is-the-best/",
+     "sourceType": "newspaper review",
+     "source": "Deseret News, 2004-01-26, Xbox 'Top Spin' is the best",
+     "note": "Price listed in review, about three months after release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61608,13 +62248,17 @@
      "currency": "GBP",
      "date": "2003-11-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/Edge_Gaming/Edge%20Gaming%20Magazine%20132_djvu.txt",
+     "sourceType": "magazine review",
+     "source": "Edge issue 132 (January 2004), review info box",
+     "note": "Review box: Format Xbox; Price £40; Release Out now",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61662,13 +62306,17 @@
      "currency": "USD",
      "date": "2003-12-02",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://classic.rpgfan.com/news/2003/2202.html",
+     "sourceType": "publisher announcement news",
+     "source": "RPGFan, 2003, Deus Ex: Invisible War Ships",
+     "note": "Stated retail price for PC and Xbox at ship.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61676,13 +62324,17 @@
      "currency": "GBP",
      "date": "2004-03-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/deusex2/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61744,13 +62396,17 @@
      "currency": "GBP",
      "date": "2003-03-14",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/housed3/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -61798,13 +62454,17 @@
      "currency": "USD",
      "date": "2004-06-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.worthplaying.com/article/2004/6/1/news/17257-full-spectrum-warrior-xbox-ships-to-stores/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2004-06-01, Full Spectrum Warrior (Xbox) ships to stores",
+     "note": "Official suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61866,13 +62526,17 @@
      "currency": "USD",
      "date": "2005-03-15",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/3/15/news/23169-phantom-dust-xbox-sweeps-into-stores",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2005-03-15, Phantom Dust (Xbox) sweeps into stores",
+     "note": "Official suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -61934,13 +62598,17 @@
      "currency": "USD",
      "date": "2005-06-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2005/6/21/news/25372-destroy-all-humans-ps2xbox-lands-in-stores/",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2005-06-21, Destroy All Humans! (PS2/Xbox) lands in stores",
+     "note": "Official suggested retail price.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -62070,13 +62738,17 @@
      "currency": "USD",
      "date": "2004-12-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/12/28/news/21450-mechassault-2-lone-wolf-xbox-rolls-into-stores",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2004-12-28, MechAssault 2 (Xbox) rolls into stores",
+     "note": "Official estimated retail price (U.S.), standard edition.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -62138,13 +62810,17 @@
      "currency": "USD",
      "date": "2004-10-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2004/10/4/news/19645-kingdom-under-fire-the-crusaders-xbox-goes-gold",
+     "sourceType": "publisher press release repost",
+     "source": "WorthPlaying, 2004-10-04, Kingdom Under Fire: The Crusaders (Xbox) goes gold",
+     "note": "Official estimated retail price (U.S.).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -62274,13 +62950,17 @@
      "currency": "USD",
      "date": "2003-09-16",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/8984/simpsons-hit-n-run-released",
+     "sourceType": "publisher press release repost",
+     "source": "Nintendo World Report, 2003-09-16, Simpsons Hit n Run released",
+     "note": "Official suggested retail price for PS2, Xbox and GameCube.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -62410,13 +63090,17 @@
      "currency": "USD",
      "date": "2005-04-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/lego-star-wars-pieces-together-gold/1100-6120957/",
+     "sourceType": "launch news",
+     "source": "GameSpot, 2005, Lego Star Wars pieces together gold",
+     "note": "Announced retail price for Xbox and PS2 ahead of April release.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -62560,13 +63244,17 @@
      "currency": "GBP",
      "date": "2002-03-14",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/ralli1/",
+     "sourceType": "contemporary review (price printed by reviewer)",
+     "source": "DVDfever.co.uk (UK), Xbox review; original review date not shown (page carries a later republication date)",
+     "note": "Reported price near launch as printed in the review; not confirmed as official RRP.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -62696,13 +63384,17 @@
      "currency": "GBP",
      "date": "2006-06-02",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://hexus.net/gaming/items/ds/5110-final-fantasy-iv-advance-coming-game-boy-advance/",
+     "sourceType": "press-release",
+     "source": "HEXUS.net, Nintendo press release, 21 March 2006",
+     "note": "Official estimated retail price: \"around £30\" for the 2 June 2006 launch. Also seen at https://nintendoworldreport.com/pr/11209/final-fantasy-iv-advance-gets-european-release-date",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -62764,13 +63456,17 @@
      "currency": "GBP",
      "date": "2007-04-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nintendo.com/en-gb/News/2007/Step-into-a-world-of-fantasy-and-intrigue-250071.html",
+     "sourceType": "official",
+     "source": "Nintendo UK news (nintendo.com/en-gb), 2007, \"Step into a world of fantasy and intrigue\"",
+     "note": "Official estimated retail price of £30 in the UK.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -62832,13 +63528,17 @@
      "currency": "GBP",
      "date": "2003-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom134/NOM%20%23134_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 134, November 2003, review",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -62886,13 +63586,17 @@
      "currency": "USD",
      "date": "2002-09-17",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nbcnews.com/id/wbna3078919",
+     "sourceType": "news",
+     "source": "MSNBC/NBC News holiday game guide (holiday 2002; page shows no date)",
+     "note": "Holiday-2002 guide price listed under Game Boy Advance, a few months after Sept 2002 launch; not a stated MSRP. Date inferred from content.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -62900,13 +63604,17 @@
      "currency": "GBP",
      "date": "2002-10-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom121/NOM%20%23121_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 121, October 2002, review sidebar",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -62954,13 +63662,17 @@
      "currency": "USD",
      "date": "2004-11-29",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/10143/nintendo-ships-final-fantasy-i-n-ii-dawn-of-souls",
+     "sourceType": "publisher press release",
+     "source": "Nintendo press release via Nintendo World Report, 29 Nov 2004, US",
+     "note": "official RRP (MSRP)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -63036,13 +63748,17 @@
      "currency": "GBP",
      "date": "2005-11-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom158/NOM%20%23158_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 158, October 2005, review game-info box",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63104,13 +63820,17 @@
      "currency": "GBP",
      "date": "2002-10-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendo-official-magazine-122-2002-11-james-bond-cover/Nintendo%20Official%20Magazine%20122%20%5B2002-11%5D%20%28James%20Bond%20Cover%29_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 122, November 2002, review sidebar",
+     "note": "Reported price near launch (review price field; release 18 October).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63158,13 +63878,17 @@
      "currency": "USD",
      "date": "2001-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/news/6679/capcom-gba-goodness-here-at-last",
+     "sourceType": "publisher press release",
+     "source": "Capcom press release of 31 Oct 2001, quoted by Nintendo World Report, 1 Nov 2001, US",
+     "note": "official RRP (suggested retail price)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -63308,13 +64032,17 @@
      "currency": "GBP",
      "date": "2002-10-31",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom121/NOM%20%23121_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 121, October 2002, review sidebar",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63376,13 +64104,17 @@
      "currency": "GBP",
      "date": "2004-06-25",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom141/NOM%20%23141_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 141, June 2004, review info box",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63430,13 +64162,17 @@
      "currency": "USD",
      "date": "2003-09-16",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://worthplaying.com/article/2003/9/16/news/12494-boktai-the-sun-is-in-your-hand-gba-ships-to-stores",
+     "sourceType": "publisher press release",
+     "source": "Konami ships-to-stores release via Worthplaying, 16 Sep 2003, US",
+     "note": "official RRP (SRP)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -63444,13 +64180,17 @@
      "currency": "GBP",
      "date": "2004-05-14",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom141/NOM%20%23141_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 141, June 2004, review info box",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63498,13 +64238,17 @@
      "currency": "USD",
      "date": "2003-12-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/9006/nintendo-quenches-gamers-thirst-for-depth",
+     "sourceType": "publisher press release",
+     "source": "Nintendo press release via Nintendo World Report, 25 Sep 2003, US",
+     "note": "official RRP (MSRP)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -63580,13 +64324,17 @@
      "currency": "GBP",
      "date": "2004-03-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom140/NOM%20%23140_djvu.txt",
+     "sourceType": "magazine review price box",
+     "source": "Nintendo Official Magazine (UK) issue 140 (2004)",
+     "note": "Review box: \"Price: £29.99\" / Publisher: Ubisoft (format not printed in extract; title is GBA only)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63770,13 +64518,17 @@
      "currency": "USD",
      "date": "2005-10-25",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/news/10893/gunstar-super-heroes-ships",
+     "sourceType": "publisher press release",
+     "source": "Publisher press release via Nintendo World Report, 25 Oct 2005, US",
+     "note": "official RRP (MSRP)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
@@ -63784,13 +64536,17 @@
      "currency": "GBP",
      "date": "2005-11-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendoofficialmagazine161january2006/Nintendo%20Official%20Magazine%20161%20%5BJanuary%202006%5D_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Nintendo Official Magazine (UK) issue 161, January 2006, page unknown",
+     "note": "Review Game Info box under the European title Gunstar Future Heroes. Verbatim: \"Out NOW! Price: £19.99 Players: 1 Publisher: THQ\".",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -63988,13 +64744,17 @@
      "currency": "GBP",
      "date": "2003-04-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+     "note": "Listed RRP, printed some months after launch (not a launch-month source). Listed under its PAL title Ninja Cop.",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -64124,13 +64884,17 @@
      "currency": "GBP",
      "date": "2005-06-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom153/NOM%20%23153_djvu.txt",
+     "sourceType": "magazine-review",
+     "source": "Nintendo Official Magazine (UK) 153, May 2005, review",
+     "note": "Reported price near launch (review price field).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -64192,13 +64956,17 @@
      "currency": "GBP",
      "date": "2003-04-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nom132/NOM%20%23132_djvu.txt",
+     "sourceType": "magazine-rrp-list",
+     "source": "Nintendo Official Magazine (UK) 132, September 2003, Game Selector list (RRP); same price in the buyer's guide of issue 134, November 2003",
+     "note": "Listed RRP, printed some months after launch (not a launch-month source).",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "JP",
@@ -64314,13 +65082,17 @@
      "currency": "USD",
      "date": "2005-06-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nintendoworldreport.com/pr/10639/atlus-ships-riviera-the-promised-land",
+     "sourceType": "publisher press release",
+     "source": "Atlus press release via Nintendo World Report, 28 Jun 2005, US",
+     "note": "official RRP (suggested retail price)",
+     "priceResearch": {
+      "researched": "2026-12-29",
+      "file": "data/sources/price-research/round2-2026-12-29.json"
+     }
     },
     {
      "region": "UK",
