@@ -4409,12 +4409,18 @@
      "currency": "USD",
      "date": "1996-11-18",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_3"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US/GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US_djvu.txt",
+     "note": "Price printed in the magazine's review, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_3",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 100, January 1997",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",

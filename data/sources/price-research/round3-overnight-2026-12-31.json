@@ -70,5 +70,17 @@
   "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
   "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
   "note": "Price printed in the magazine's holiday guide to Game Boy games, about ten months after the US launch."
+ },
+ {
+  "title": "Donkey Kong Country 3",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 100, January 1997",
+  "url": "https://archive.org/stream/GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US/GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US_djvu.txt",
+  "note": "Price printed in the magazine's review, about two months after the US launch."
  }
 ]
