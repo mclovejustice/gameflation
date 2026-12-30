@@ -58,5 +58,29 @@
   "source": "PlayStation Plus (UK) issue 40, January 1999",
   "url": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
   "note": "List price printed in the magazine's A to Z of PlayStation games, about three months after the UK launch."
+ },
+ {
+  "title": "Colin McRae Rally",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 34, mid 1998",
+  "url": "https://archive.org/stream/playstation-plus-34/Playstation%20Plus%20%2334_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as July 1998."
+ },
+ {
+  "title": "WCW Nitro",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 34, mid 1998",
+  "url": "https://archive.org/stream/playstation-plus-34/Playstation%20Plus%20%2334_djvu.txt",
+  "note": "Price printed in the magazine's review, around the UK launch."
  }
 ]

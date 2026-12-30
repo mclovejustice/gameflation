@@ -22248,11 +22248,17 @@
      "date": "1998-06",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WCW_Nitro_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-34/Playstation%20Plus%20%2334_djvu.txt",
+     "note": "Price printed in the magazine's review, around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WCW_Nitro_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 34, mid 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -24573,12 +24579,18 @@
      "currency": "GBP",
      "date": "1998-07-15",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Colin_McRae_Rally_%281998_video_game%29"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-34/Playstation%20Plus%20%2334_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as July 1998.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Colin_McRae_Rally_%281998_video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 34, mid 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
