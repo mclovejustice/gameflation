@@ -20,3 +20,9 @@
   from = "/games/super-street-fighter-ii-turbo-snes/*"
   to = "/games/super-street-fighter-ii-snes/"
   status = 301
+
+# The Game Gear got its own game library on 30 December 2026, so its page moved from Handhelds to Consoles.
+[[redirects]]
+  from = "/handhelds/sega-game-gear/*"
+  to = "/consoles/game-gear/"
+  status = 301

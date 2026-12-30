@@ -1,6 +1,6 @@
 {
  "_about": "The build fails if any of these counts changes unexpectedly. Update deliberately when adding or removing records.",
- "games": 974,
+ "games": 1014,
  "featured": 36,
  "franchises": 31,
  "hardware": 75,
@@ -16,5 +16,6 @@
  "platform:xbox": 80,
  "platform:dc": 43,
  "platform:saturn": 40,
- "platform:sms": 40
+ "platform:sms": 40,
+ "platform:gg": 40
 }

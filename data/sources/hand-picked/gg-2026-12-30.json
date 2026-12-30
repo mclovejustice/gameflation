@@ -1,0 +1,2002 @@
+[
+ {
+  "title": "Sonic the Hedgehog",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ソニック・ザ・ヘッジホッグ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Ancient",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An 8-bit Sonic built by Ancient, with stages the Mega Drive game never had.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992-02",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991-11-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1991-12-28",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ソニック・ザ・ヘッジホッグ at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic the Hedgehog 2",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ソニック・ザ・ヘッジホッグ2",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "The best-selling Game Gear game, at a reported 400,000 copies.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1992-11-24",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1992-11-21",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ソニック・ザ・ヘッジホッグ2 at ¥3,800."
+   }
+  ],
+  "reportedSales": "0.4M",
+  "salesSource": "Wikipedia, Game Gear (best-selling game)"
+ },
+ {
+  "title": "Sonic Chaos",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ソニック＆テイルス",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Play as Sonic or as Tails, who can fly. Sold in Japan as Sonic & Tails.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-11-23",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1993-11-23",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-11-19",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ソニック＆テイルス at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic the Hedgehog: Triple Trouble",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ソニック＆テイルス2",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A Game Gear Sonic that introduced Fang the Sniper, known in the West as Nack the Weasel.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1994-11-11",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ソニック＆テイルス2 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic Blast",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "Gソニック",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "A late Game Gear release with pre-rendered graphics and a playable Knuckles.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1996-11",
+    "currency": "USD",
+    "amount": 34.99,
+    "status": "documented",
+    "sourceType": "reference site",
+    "source": "Sega Retro, list of Game Gear games in the United States",
+    "url": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+    "note": "Sega Retro lists the US recommended price as $34.99. Taken from their list, not checked against the original source by us."
+   },
+   {
+    "region": "UK",
+    "date": "1996-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1996-12-13",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as Gソニック at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic Spinball",
+  "platform": "gg",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega Interactive",
+  "genre": "Pinball",
+  "whyPicked": "cult classic",
+  "whyNote": "The pinball Sonic, shrunk for the handheld. It was not released in Japan on this console.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Sonic Drift 2",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ソニックドリフト2",
+   "EU": "Sonic Drift Racing"
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Sonic and friends in a kart-style racer, sold in Europe as Sonic Drift Racing.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1995-04",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1995-03-17",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ソニックドリフト2 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Tails Adventure",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "テイルスアドベンチャー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "A slower exploration game starring Tails on his own.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1995-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1995-09-22",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as テイルスアドベンチャー at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Dr. Robotnik's Mean Bean Machine",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ぷよぷよ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Compile",
+  "genre": "Puzzle",
+  "whyPicked": "cult classic",
+  "whyNote": "Compile's Puyo Puyo with Sonic's enemies dropped in for the West.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-03-19",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ぷよぷよ at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The G.G. Shinobi",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "The GG 忍",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "A Shinobi made for the Game Gear, where each ninja you rescue becomes playable.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1991-04-26",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as The GG 忍 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The G.G. Shinobi II: The Silent Fury",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "The GG忍2",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "The follow-up to the Game Gear's own Shinobi, again built around a team of ninja.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992-12",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1992",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1992-12-11",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as The GG忍2 at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Castle of Illusion Starring Mickey Mouse",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ミッキーマウスのキャッスルイリュージョン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The 8-bit version of Mickey's castle adventure, with its own level designs.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-06",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1991-03-21",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ミッキーマウスのキャッスルイリュージョン at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Land of Illusion Starring Mickey Mouse",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ミッキーマウスの魔法のクリスタル",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "An 8-bit Mickey Mouse adventure that never came to the Mega Drive.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1993",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-03-26",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ミッキーマウスの魔法のクリスタル at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Legend of Illusion Starring Mickey Mouse",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ミッキーマウス伝説の王国",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The last of the 8-bit Illusion games starring Mickey Mouse.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-01",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1995-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1995-01-13",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ミッキーマウス伝説の王国 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The Lucky Dime Caper Starring Donald Duck",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ドナルドダックのラッキーダイム",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Donald Duck sets out to win back Scrooge's Number One Dime from Magica De Spell.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1991-12-20",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ドナルドダックのラッキーダイム at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Deep Duck Trouble Starring Donald Duck",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ドナルドダックの4つの秘宝",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Donald Duck's second big Game Gear platformer.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-12-17",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ドナルドダックの4つの秘宝 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Streets of Rage",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ベア・ナックル 怒りの鉄拳",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Japan System House",
+  "genre": "Beat 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's street brawler on a handheld, with two-player link cable support.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992-12-31",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1992-10-18",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1992-11-27",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ベア・ナックル 怒りの鉄拳 at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Streets of Rage 2",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ベア・ナックルII 死闘への鎮魂歌",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Japan System House",
+  "genre": "Beat 'em up",
+  "whyPicked": "cult classic",
+  "whyNote": "The portable version of the Mega Drive sequel, with two-player link cable support.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-08",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1993",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-07-23",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ベア・ナックルII 死闘への鎮魂歌 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Mortal Kombat",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "モータルコンバット",
+   "EU": null
+  },
+  "publisher": "Arena Entertainment",
+  "developer": "Probe Software",
+  "genre": "Fighting",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Released on Mortal Monday, 13 September 1993. The blood was hidden behind a code.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-09-13",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1993-09-13",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-12-17",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software_l.html",
+    "note": "Listed by Sega as モータルコンバット at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Mortal Kombat II",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "モータルコンバットII 究極神拳",
+   "EU": null
+  },
+  "publisher": "Acclaim",
+  "developer": "Probe Software",
+  "genre": "Fighting",
+  "whyPicked": "cult classic",
+  "whyNote": "The arcade sequel squeezed onto the handheld with a smaller line-up of fighters.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-09-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-09-09",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1994-09-09",
+    "currency": "JPY",
+    "amount": 4800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software_l.html",
+    "note": "Listed by Sega as モータルコンバットII 究極神拳 at ¥4,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Columns",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "コラムス",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Puzzle",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "Sega's jewel-matching puzzle game, on sale the day the Game Gear launched in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-04-26",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991-06",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1990-10-06",
+    "currency": "JPY",
+    "amount": 2900,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as コラムス at ¥2,900."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Super Monaco GP",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "スーパーモナコGP",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Racing",
+  "whyPicked": "notable hardware or history",
+  "whyNote": "An arcade Formula racer that was on sale the day the Game Gear launched in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1990-10-06",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as スーパーモナコGP at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Wonder Boy: The Dragon's Trap",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "モンスターワールドII ドラゴンの罠",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Westone",
+  "genre": "Action-adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "A portable version of the shape-shifting Wonder Boy adventure.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1992",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1992-03-27",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as モンスターワールドII ドラゴンの罠 at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Out Run",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "アウトラン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's open-top arcade drive in your hands, with a link cable race mode.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1991",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1991-08-09",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as アウトラン at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Space Harrier",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "スペースハリアー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Shooter",
+  "whyPicked": "cult classic",
+  "whyNote": "The arcade into-the-screen shooter, shrunk to a handheld.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1991-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1991-12-28",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as スペースハリアー at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Lemmings",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "レミングス",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Probe Software",
+  "genre": "Puzzle",
+  "whyPicked": "cult classic",
+  "whyNote": "Save as many of the green-haired walkers as you can, now on batteries.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1992-12",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-02-05",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as レミングス at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Ecco the Dolphin",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "エコー・ザ・ドルフィン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Novotrade",
+  "genre": "Adventure",
+  "whyPicked": "cult classic",
+  "whyNote": "The undersea Mega Drive adventure remade for 8-bit hardware.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-11",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1993-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1994-03-11",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as エコー・ザ・ドルフィン at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Shining Force: The Sword of Hajya",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "シャイニング・フォース外伝II 邪神の覚醒",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sonic! Software Planning",
+  "genre": "Tactical role-playing",
+  "whyPicked": "collector favourite",
+  "whyNote": "One of three Shining Force games made for the Game Gear, and the only one released in English at the time.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1993-06-25",
+    "currency": "JPY",
+    "amount": 5500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as シャイニング・フォース外伝II 邪神の覚醒 at ¥5,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Gunstar Heroes",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ガンスターヒーローズ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "M2",
+  "genre": "Run and gun",
+  "whyPicked": "collector favourite",
+  "whyNote": "M2's handheld version of the Treasure classic, sold only in Japan.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1995-03-24",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ガンスターヒーローズ at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Power Strike II",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "GGアレスタII",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Compile",
+  "genre": "Shooter",
+  "whyPicked": "collector favourite",
+  "whyNote": "A Compile shooter known in Japan as GG Aleste II. It was not released in America.",
+  "releases": [
+   {
+    "region": "US",
+    "date": null,
+    "currency": "USD",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No North American release on this console is listed."
+   },
+   {
+    "region": "UK",
+    "date": "1993",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-10-01",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as GGアレスタII at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Batman Returns",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "バットマンリターンズ",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Aspect",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "Sega's own 8-bit game of the 1992 film.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992-09",
+    "currency": "USD",
+    "amount": 34.95,
+    "status": "documented",
+    "sourceType": "reference site",
+    "source": "Sega Retro, list of Game Gear games in the United States",
+    "url": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+    "note": "Sega Retro lists the US recommended price as $34.95. Taken from their list, not checked against the original source by us."
+   },
+   {
+    "region": "UK",
+    "date": "1992",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1992-10-23",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as バットマンリターンズ at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Jurassic Park",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ジュラシック・パーク",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Sega",
+  "genre": "Action",
+  "whyPicked": "cult classic",
+  "whyNote": "The handheld game of the 1993 dinosaur film.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1993-11",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1993-07-30",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ジュラシック・パーク at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Aladdin",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "アラジン",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "SIMS",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Not a cut-down Mega Drive game: SIMS made its own 8-bit take on the Disney film.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-02",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1994-03-25",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as アラジン at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "The Lion King",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ライオンキング",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Syrox Developments",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Simba's 1994 film game in 8-bit form.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-11-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-11-04",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1995-01-13",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ライオンキング at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Pac-Man",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "パックマン",
+   "EU": null
+  },
+  "publisher": "Namco",
+  "developer": "Namco",
+  "genre": "Maze",
+  "whyPicked": "cult classic",
+  "whyNote": "The arcade maze game in colour on a handheld, with two-player link cable support.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1991",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": "1991-01-29",
+    "currency": "JPY",
+    "amount": 3500,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software_l.html",
+    "note": "Listed by Sega as パックマン at ¥3,500."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Prince of Persia",
+  "platform": "gg",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Domark",
+  "developer": "Domark",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The hour-long race through the dungeons, on a console that ran for three to five hours a set of batteries.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1992",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1992",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Mega Man",
+  "platform": "gg",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "U.S. Gold",
+  "developer": "Freestyle",
+  "genre": "Action",
+  "whyPicked": "collector favourite",
+  "whyNote": "The Blue Bomber's Game Gear outing, released only in North America.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-10",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": null,
+    "currency": "GBP",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No European release on this console is listed."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Dynamite Headdy",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "ダイナマイトヘッディー",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Minato Giken",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "Treasure's head-throwing puppet, converted from the Mega Drive.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-09",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-10",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1994-08-05",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as ダイナマイトヘッディー at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Ristar",
+  "platform": "gg",
+  "altTitles": {
+   "JP": "リスター・ザ・シューティングスター",
+   "EU": null
+  },
+  "publisher": "Sega",
+  "developer": "Japan System House",
+  "genre": "Platformer",
+  "whyPicked": "cult classic",
+  "whyNote": "The long-armed star's handheld game, released alongside the Mega Drive version.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1995-02-16",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1995-01",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": "1995-02-17",
+    "currency": "JPY",
+    "amount": 3800,
+    "status": "documented",
+    "sourceType": "official publisher price list",
+    "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+    "url": "https://www.sega.jp/history/hard/gamegear/software.html",
+    "note": "Listed by Sega as リスター・ザ・シューティングスター at ¥3,800."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ },
+ {
+  "title": "Micro Machines",
+  "platform": "gg",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "publisher": "Codemasters",
+  "developer": "Codemasters",
+  "genre": "Racing",
+  "whyPicked": "cult classic",
+  "whyNote": "Toy-sized racing across breakfast tables and workbenches.",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1994-03",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "A launch-period US price has not been found yet."
+   },
+   {
+    "region": "UK",
+    "date": "1994-03",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]

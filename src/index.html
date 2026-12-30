@@ -1168,6 +1168,7 @@ a.tab{display:block;text-decoration:none}
     <button class="sub-tab" onclick="switchConsole('dc',this)">🌀 DREAMCAST</button>
     <button class="sub-tab" onclick="switchConsole('saturn',this)">🪐 SATURN</button>
     <button class="sub-tab" onclick="switchConsole('sms',this)">🔴 MASTER SYSTEM</button>
+    <button class="sub-tab" onclick="switchConsole('gg',this)">🔋 GAME GEAR</button>
     <span class="sub-tab-coming">MORE SOON...</span>
   </div>
 
@@ -1582,6 +1583,37 @@ a.tab{display:block;text-decoration:none}
       <div class="stat-item">FULL LIBRARY: <span>~320</span></div>
       <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
+
+  <!-- Game Gear sub-panel -->
+  <div id="consolePanel-gg" class="console-panel">
+    <div style="background:var(--header-bg);border-bottom:2px solid var(--border2);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <div class="controls-label">🔍</div>
+      <input class="pixel-input" type="text" id="ggSearch" placeholder="SEARCH GAME GEAR..." oninput="filterGG()">
+      <select class="pixel-select" id="ggGenre" onchange="filterGG()">
+        <option value="">ALL GENRES</option>
+      </select>
+      <div style="font-size:var(--font-size-small);color:var(--text3);margin-left:auto" id="ggCount"></div>
+    </div>
+    <div class="sort-bar">
+      <span class="sort-label">SORT:</span>
+      <button class="sort-btn active" onclick="sortGames('gg','year',this)">YEAR</button>
+      <button class="sort-btn" onclick="sortGames('gg','price',this)">PRICE</button>
+      <button class="sort-btn" onclick="sortGames('gg','rating',this)">RATING</button>
+      <button class="sort-btn" onclick="sortGames('gg','inflation',this)">INFLATION ×</button>
+      <button class="sort-btn" onclick="sortGames('gg','title',this)">A–Z</button>
+    </div>
+    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
+      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
+      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gg/</span>
+    </div>
+    <div class="main">
+      <div id="ggGrid" class="games-grid"></div>
+    </div>
+    <div class="footer-stats">
+      <div class="stat-item">GAME GEAR IN DB: <span>40</span></div>
+      <div class="stat-item">FULL LIBRARY: <span>~365</span></div>
+      <div class="stat-item">ART: <span>PENDING</span></div>
+    </div>
   </div>
 </div>
 
@@ -1923,6 +1955,7 @@ function switchConsole(console_id,btn){
     else if(console_id==='dc'){initDCFilters();renderDC();}
     else if(console_id==='saturn'){initSATURNFilters();renderSATURN();}
     else if(console_id==='sms'){initSMSFilters();renderSMS();}
+    else if(console_id==='gg'){initGGFilters();renderGG();}
   }
   // Push URL state
   if(!_restoringUrl){
@@ -2398,6 +2431,29 @@ function filterSMS(){
   renderSMS();
 }
 
+// ══════════════════════════════════════════
+// GAME GEAR
+// ══════════════════════════════════════════
+let ggFiltered=[...GG_GAMES];
+
+function initGGFilters(){
+  const genres=[...new Set(GG_GAMES.map(g=>g.genre))].sort();
+  const gSel=document.getElementById('ggGenre');
+  genres.forEach(g=>{const o=document.createElement('option');o.value=g;o.textContent=g;gSel.appendChild(o);});
+}
+
+function filterGG(){
+  const s=document.getElementById('ggSearch').value.toLowerCase().trim();
+  const g=document.getElementById('ggGenre').value;
+  ggFiltered=GG_GAMES.filter(n=>{
+    const searchIn=[n.title,n.publisher,n.genre].join(' ').toLowerCase();
+    const ms=!s||s.split(' ').every(w=>searchIn.includes(w));
+    const mg=!g||n.genre===g;
+    return ms&&mg;
+  });
+  renderGG();
+}
+
 
 
 
@@ -2693,7 +2749,7 @@ function gfShowTabContent(smooth){
 
 
 // ── SORT ─────────────────────────────────────────────────────────
-const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year',gc:'year',gba:'year',xbox:'year',dc:'year',saturn:'year',sms:'year'};
+const sortState={nes:'year',snes:'year',genesis:'year',n64:'year',gb:'year',ps1:'year',ps2:'year',gc:'year',gba:'year',xbox:'year',dc:'year',saturn:'year',sms:'year',gg:'year'};
 
 function sortGames(console_id, method, btn){
   sortState[console_id]=method;
@@ -2715,6 +2771,7 @@ function sortGames(console_id, method, btn){
   else if(console_id==='dc'){dcFiltered.sort(sortFn);renderDC();}
   else if(console_id==='saturn'){saturnFiltered.sort(sortFn);renderSATURN();}
   else if(console_id==='sms'){smsFiltered.sort(sortFn);renderSMS();}
+  else if(console_id==='gg'){ggFiltered.sort(sortFn);renderGG();}
 }
 
 

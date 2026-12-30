@@ -45,3 +45,14 @@
 
 .modal-story{font-family:'Inter',sans-serif;font-size:14px;line-height:1.7;color:var(--text2);margin:14px 0 18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
 .fr-facts b{color:var(--accent)}
+
+/* Console and handheld pages: the photo credit sits under the links, never over them. */
+.hw-page .img-credit{margin:14px 0 0;text-align:left;clear:both}
+@media(max-width:600px){
+ .hw-page p{line-height:1.6}
+ .hw-page .gf-note{line-height:1.55;margin:10px 0}
+ .hw-page h2{margin-top:26px;line-height:1.25}
+ .hw-page .gf-links li{line-height:1.5}
+ .hw-page .gf-table th,.hw-page .gf-table td,.hw-hub~.gf-table-wrap .gf-table th,.hw-hub~.gf-table-wrap .gf-table td{padding:7px 8px;line-height:1.4;font-size:13px}
+ .hw-page .gf-table:not(.tl-fit) tr>:first-child{max-width:32vw}
+}
