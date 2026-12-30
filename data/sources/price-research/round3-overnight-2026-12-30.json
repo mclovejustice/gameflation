@@ -130,5 +130,17 @@
   "source": "PlayStation Plus (UK) issue 43, spring 1999",
   "url": "https://archive.org/stream/playstation-plus-43/Playstation%20Plus%20%2343_djvu.txt",
   "note": "Price printed in the magazine's review of the game, listed there as Rugrats, around the UK launch."
+ },
+ {
+  "title": "Syphon Filter",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 46, mid 1999",
+  "url": "https://archive.org/stream/playstation-plus-46/Playstation%20Plus%20%2346_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as July 1999."
  }
 ]
