@@ -142,5 +142,29 @@
   "source": "PlayStation Plus (UK) issue 46, mid 1999",
   "url": "https://archive.org/stream/playstation-plus-46/Playstation%20Plus%20%2346_djvu.txt",
   "note": "Price printed in the magazine's review, which gave the release as July 1999."
+ },
+ {
+  "title": "Final Fantasy VIII",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 49, autumn 1999",
+  "url": "https://archive.org/stream/playstation-plus-49/Playstation%20Plus%20%2349_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as October 1999."
+ },
+ {
+  "title": "Tony Hawk's Pro Skater",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 49, autumn 1999",
+  "url": "https://archive.org/stream/playstation-plus-49/Playstation%20Plus%20%2349_djvu.txt",
+  "note": "Price printed in the magazine's review, which called the game Tony Hawk's Skateboarding and gave the release as October 1999."
  }
 ]

@@ -17985,11 +17985,17 @@
      "date": "1999-10-27",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-49/Playstation%20Plus%20%2349_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as October 1999.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 49, autumn 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -19082,11 +19088,17 @@
      "date": "1999-10-18",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-49/Playstation%20Plus%20%2349_djvu.txt",
+     "note": "Price printed in the magazine's review, which called the game Tony Hawk's Skateboarding and gave the release as October 1999.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 49, autumn 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",

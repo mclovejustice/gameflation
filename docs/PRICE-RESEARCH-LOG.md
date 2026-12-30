@@ -35,3 +35,4 @@ Next to try: Mean Machines 9, 12 and 13; Nintendo Magazine System 17 to 21 and 2
 2026-12-30 18:51 | playstation-plus-37 | read (review boxes; shop adverts rejected; A to Z prices drifted) | 1 | 0
 2026-12-30 18:51 | playstation-plus-43 | read (review boxes; shop adverts rejected) | 3 | 0
 2026-12-30 18:52 | playstation-plus-46 | read (review boxes; shop adverts rejected; Ape Escape box not clearly matched) | 1 | 0
+2026-12-30 18:52 | playstation-plus-49 | read (review boxes; shop adverts rejected) | 2 | 0
