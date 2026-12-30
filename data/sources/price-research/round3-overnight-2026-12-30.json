@@ -562,5 +562,17 @@
   "source": "GamePro (US) issue 29, December 1991",
   "url": "https://archive.org/stream/game-pro-issue-29-december-1991/GamePro%20Issue%2029%20%28December%201991%29_djvu.txt",
   "note": "Price printed in the magazine's review of the Game Gear version in December 1991."
+ },
+ {
+  "title": "Grand Theft Auto",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 33, mid 1998",
+  "url": "https://archive.org/stream/playstation-plus-33/Playstation%20Plus%20%2333_djvu.txt",
+  "note": "List price printed in the magazine's A to Z of PlayStation games, about six months after the UK launch."
  }
 ]
