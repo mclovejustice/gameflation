@@ -11541,12 +11541,18 @@
      "currency": "USD",
      "date": "1993-03",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/World_of_Illusion"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://retrocdn.net/images/d/de/GamePro_US_044.pdf",
+     "note": "Price printed in the magazine's review, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/World_of_Illusion",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 44, March 1993",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -12166,12 +12172,18 @@
      "currency": "USD",
      "date": "1999-11-22",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_64"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_64",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -12611,11 +12623,17 @@
      "date": "1999-10-11",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Jet_Force_Gemini"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Jet_Force_Gemini",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -12911,11 +12929,17 @@
      "date": "1999-07-26",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about five months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -13044,12 +13068,18 @@
      "currency": "USD",
      "date": "1999-02-08",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_%28video_game%29"
+     "amount": 54.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about ten months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -14180,11 +14210,17 @@
      "date": "1999-04-26",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about eight months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -14695,12 +14731,18 @@
      "currency": "USD",
      "date": "1999-11-18",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_%28video_game%29"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -18857,12 +18899,18 @@
      "currency": "USD",
      "date": "1999-10-19",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Team_Racing"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Team_Racing",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -19092,12 +19140,18 @@
      "currency": "USD",
      "date": "1999-09-29",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -19629,11 +19683,17 @@
      "date": "1999-09-23",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's holiday shopping guide, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -21094,11 +21154,17 @@
      "currency": "USD",
      "date": "1999",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "note": "Price printed in the magazine's review and again in its holiday shopping guide, around the US launch.",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -50122,13 +50188,17 @@
      "currency": "USD",
      "date": "1999-09-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-135-december-1999_202301/GamePro%20Issue%20135%20%28December%201999%29_djvu.txt",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 135, December 1999",
+     "note": "Price printed in the magazine's holiday shopping guide, about three months after the US launch.",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-us-gamepro-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
