@@ -32,3 +32,4 @@ Unclear or did not work as written:
 Next to try: Mean Machines 9, 12 and 13; Nintendo Magazine System 17 to 21 and 27 (27 has a review-guide supplement). Mean Machines Sega may be a poor source for text searching, judging from one issue.
 2026-12-30 18:49 | playstation-plus-31 | read (review boxes) ; Resident Evil 2 UK corrected from 49.99 (issue 40) to 44.99, closer to launch | 1 | 0
 2026-12-30 18:50 | playstation-plus-34 | read (review boxes; shop advert lists rejected; A to Z prices drifted: Final Fantasy VII, Crash Bandicoot 2, Cool Boarders 2, Monopoly, NASCAR 98, Ace Combat 2, Grand Theft Auto) | 2 | 0
+2026-12-30 18:51 | playstation-plus-37 | read (review boxes; shop adverts rejected; A to Z prices drifted) | 1 | 0

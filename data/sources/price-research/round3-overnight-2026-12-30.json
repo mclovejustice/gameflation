@@ -82,5 +82,17 @@
   "source": "PlayStation Plus (UK) issue 34, mid 1998",
   "url": "https://archive.org/stream/playstation-plus-34/Playstation%20Plus%20%2334_djvu.txt",
   "note": "Price printed in the magazine's review, around the UK launch."
+ },
+ {
+  "title": "Medievil",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 37, autumn 1998",
+  "url": "https://archive.org/stream/playstation-plus-37/Playstation%20Plus%20%2337_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as October 1998."
  }
 ]
