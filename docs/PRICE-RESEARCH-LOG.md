@@ -81,3 +81,4 @@ Unclear or did not work as written:
 2026-12-30 20:22 | playstation-plus-32 | read (UK; review boxes; shop adverts rejected; A to Z prices drifted; a £34.99 SCEE snowboarding box not clearly matched) | 2 | 0
 2026-12-30 22:15 | GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US | read (US; review boxes; only ten dollar boxes scan; Resident Evil box is the Saturn version, already sourced) | 2 | 0
 2026-12-30 22:16 | game-pro-issue-77-december-1995 | read (US; review boxes) | 2 | 0
+2026-12-30 22:18 | game-pro-issue-53-december-1993 | read (US; review boxes checked by eye; other boxes are for games we do not need, adverts and accessories) | 1 | 0

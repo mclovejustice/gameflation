@@ -466,5 +466,17 @@
   "source": "GamePro (US) issue 77, December 1995",
   "url": "https://archive.org/stream/game-pro-issue-77-december-1995/GamePro%20Issue%2077%20%28December%201995%29_djvu.txt",
   "note": "Price printed in the magazine's review, around the US launch in late 1995."
+ },
+ {
+  "title": "Secret of Mana",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 72.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 53, December 1993",
+  "url": "https://archive.org/stream/game-pro-issue-53-december-1993/GamePro%20Issue%2053%20%28December%201993%29_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as late October 1993."
  }
 ]

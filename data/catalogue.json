@@ -6835,12 +6835,18 @@
      "currency": "USD",
      "date": "1993-10",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Secret_of_Mana"
+     "amount": 72.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-53-december-1993/GamePro%20Issue%2053%20%28December%201993%29_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as late October 1993.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Secret_of_Mana",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 53, December 1993",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
