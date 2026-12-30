@@ -7242,12 +7242,18 @@
      "currency": "GBP",
      "date": "1994-11",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Bomberman_2"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendo-magazine-system-uk-26-november-1994/Nintendo%20Magazine%20System%20%28UK%29%2026%20November%201994_djvu.txt",
+     "note": "Price printed in the review, which gave the release as December 1994.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Bomberman_2",
+     "sourceType": "magazine",
+     "source": "Nintendo Magazine System (UK) issue 26, November 1994",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -17546,11 +17552,17 @@
      "currency": "GBP",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 25.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/nintendo-magazine-system-uk-26-november-1994/Nintendo%20Magazine%20System%20%28UK%29%2026%20November%201994_djvu.txt",
+     "note": "Price printed in the review of the Game Boy version, which gave the release as November 1994.",
+     "sourceType": "magazine",
+     "source": "Nintendo Magazine System (UK) issue 26, November 1994",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
