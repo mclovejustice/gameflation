@@ -166,5 +166,17 @@
   "source": "PlayStation Plus (UK) issue 49, autumn 1999",
   "url": "https://archive.org/stream/playstation-plus-49/Playstation%20Plus%20%2349_djvu.txt",
   "note": "Price printed in the magazine's review, which called the game Tony Hawk's Skateboarding and gave the release as October 1999."
+ },
+ {
+  "title": "Medal of Honor",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 52, early 2000",
+  "url": "https://archive.org/stream/playstation-plus-52/Playstation%20Plus%20%2352_djvu.txt",
+  "note": "Printed in the magazine's review as the most you should pay, around the UK launch."
  }
 ]

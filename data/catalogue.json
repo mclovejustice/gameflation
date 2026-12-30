@@ -21077,10 +21077,16 @@
      "date": "1999",
      "dateSource": "original-dataset",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-52/Playstation%20Plus%20%2352_djvu.txt",
+     "note": "Printed in the magazine's review as the most you should pay, around the UK launch.",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 52, early 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
