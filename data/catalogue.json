@@ -4345,12 +4345,18 @@
      "currency": "USD",
      "date": "1995-12-04",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-77-december-1995/GamePro%20Issue%2077%20%28December%201995%29_djvu.txt",
+     "note": "Price printed in the magazine's review of Diddy's Kong Quest, which gave the release as December 1995.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 77, December 1995",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -6756,12 +6762,18 @@
      "currency": "USD",
      "date": "1995-10-17",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Secret_of_Evermore"
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-77-december-1995/GamePro%20Issue%2077%20%28December%201995%29_djvu.txt",
+     "note": "Price printed in the magazine's review, around the US launch in late 1995.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Secret_of_Evermore",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 77, December 1995",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",

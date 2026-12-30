@@ -442,5 +442,29 @@
   "source": "GamePro (US) issue 111, December 1997",
   "url": "https://archive.org/stream/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US_djvu.txt",
   "note": "Price printed in the magazine's review, which gave the release as November 1997."
+ },
+ {
+  "title": "Donkey Kong Country 2",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 77, December 1995",
+  "url": "https://archive.org/stream/game-pro-issue-77-december-1995/GamePro%20Issue%2077%20%28December%201995%29_djvu.txt",
+  "note": "Price printed in the magazine's review of Diddy's Kong Quest, which gave the release as December 1995."
+ },
+ {
+  "title": "Secret of Evermore",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 77, December 1995",
+  "url": "https://archive.org/stream/game-pro-issue-77-december-1995/GamePro%20Issue%2077%20%28December%201995%29_djvu.txt",
+  "note": "Price printed in the magazine's review, around the US launch in late 1995."
  }
 ]
