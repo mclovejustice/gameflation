@@ -12096,12 +12096,18 @@
      "currency": "USD",
      "date": "1996-12-02",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Cruis%27n_USA"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US_djvu.txt",
+     "note": "Price printed in the magazine's review of the Nintendo 64 version, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Cruis%27n_USA",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 101, February 1997",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -25545,12 +25551,18 @@
      "currency": "USD",
      "date": "1996-11-14",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US_djvu.txt",
+     "note": "Price printed in the magazine's review of the PlayStation version, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 101, February 1997",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",

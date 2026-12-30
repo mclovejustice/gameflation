@@ -82,5 +82,29 @@
   "source": "GamePro (US) issue 100, January 1997",
   "url": "https://archive.org/stream/GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US/GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US_djvu.txt",
   "note": "Price printed in the magazine's review, about two months after the US launch."
+ },
+ {
+  "title": "Tomb Raider",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 101, February 1997",
+  "url": "https://archive.org/stream/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US_djvu.txt",
+  "note": "Price printed in the magazine's review of the PlayStation version, about three months after the US launch."
+ },
+ {
+  "title": "Cruis'n USA",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 101, February 1997",
+  "url": "https://archive.org/stream/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US_djvu.txt",
+  "note": "Price printed in the magazine's review of the Nintendo 64 version, about two months after the US launch."
  }
 ]
