@@ -478,5 +478,41 @@
   "source": "GamePro (US) issue 53, December 1993",
   "url": "https://archive.org/stream/game-pro-issue-53-december-1993/GamePro%20Issue%2053%20%28December%201993%29_djvu.txt",
   "note": "Price printed in the magazine's review, which gave the release as late October 1993."
+ },
+ {
+  "title": "Super Mario Kart",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 41, December 1992",
+  "url": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
+  "note": "Price printed in the magazine's review, about three months after the US launch."
+ },
+ {
+  "title": "Mario Paint",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 41, December 1992",
+  "url": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
+  "note": "Price printed in the magazine for Mario Paint with the mouse, about four months after the US launch."
+ },
+ {
+  "title": "Kirby's Dream Land",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 19.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 41, December 1992",
+  "url": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
+  "note": "Price printed in the magazine's review, about four months after the US launch."
  }
 ]

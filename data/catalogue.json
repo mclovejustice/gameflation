@@ -5785,12 +5785,18 @@
      "currency": "USD",
      "date": "1992-08-17",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Paint"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
+     "note": "Price printed in the magazine for Mario Paint with the mouse, about four months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Paint",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 41, December 1992",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -7562,12 +7568,18 @@
      "currency": "USD",
      "date": "1992-09-01",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Kart"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
+     "note": "Price printed in the magazine's review, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 41, December 1992",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -15520,11 +15532,17 @@
      "date": "1992-08",
      "dateSource": "wikipedia",
      "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
+     "note": "Price printed in the magazine's review, about four months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 41, December 1992",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
