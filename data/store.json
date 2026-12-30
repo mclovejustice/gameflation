@@ -172,7 +172,9 @@
    "franchise": null,
    "console": "PlayStation",
    "shop": "amazon",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/1018/0254/1385/files/ps2basic.png?width=600",
+   "imgSource": "www.kaicolabs.com product page: Kaico Edition HDMI Adapter for PlayStation 2"
   },
   {
    "id": "retro-receiver",
@@ -2841,7 +2843,9 @@
    "type": "Books",
    "franchise": null,
    "console": null,
-   "shop": "amazon"
+   "shop": "amazon",
+   "img": "https://cdn.shopify.com/s/files/1/0943/3604/files/preview_images/cba81e73346d4f36b0c6e6a2608982fe.thumbnail.0000000000.jpg?width=600",
+   "imgSource": "www.bitmapbooks.com product page: The Games of a Lifetime"
   },
   {
    "id": "leaps-and-bounds",
@@ -4229,7 +4233,9 @@
     "Nintendo 64"
    ],
    "shop": "amazon",
-   "source": "https://siemens-mobile.com/best-retro-game-console-display-stands/"
+   "source": "https://siemens-mobile.com/best-retro-game-console-display-stands/",
+   "img": "https://cdn.shopify.com/s/files/1/0042/2795/6809/files/EVO-SNES-PR-4015Mainimages2_040c108b-6cbb-4c22-aa0c-1d7dcfd855f2.jpg?width=600",
+   "imgSource": "www.evoretro.com product page: Nintendo N64 SNES Super Nintendo (Game Box) EVORETRO PET Protectors - "
   },
   {
    "id": "1upcard-cleaning-kit",
@@ -4308,7 +4314,9 @@
     "Game Boy Advance"
    ],
    "shop": "amazon",
-   "source": "https://wholesale.hyperkin.com/collections/all"
+   "source": "https://wholesale.hyperkin.com/collections/all",
+   "img": "https://cdn.shopify.com/s/files/1/0698/8300/2963/files/m01688-bk_prod1_bcdd9d46-ce64-495e-89fb-4039d7241e92.jpg?width=600",
+   "imgSource": "hyperkin.com product page: Hyperkin RetroN 5 Console - Black"
   },
   {
    "id": "hyperkin-retron-3",
@@ -4368,7 +4376,9 @@
    "console": "Genesis",
    "shop": "amazon",
    "source": "https://wholesale.hyperkin.com/collections/all",
-   "stocking": true
+   "stocking": true,
+   "img": "https://cdn.shopify.com/s/files/1/0698/8300/2963/files/m07016_prod1.png?width=600",
+   "imgSource": "hyperkin.com product page: Hyperkin GN6 Controller -Black"
   },
   {
    "id": "hyperkin-scout",
@@ -5825,7 +5835,9 @@
    "franchise": "Sonic",
    "console": null,
    "shop": "amazon",
-   "source": "https://www.toynk.com/collections/sonic-the-hedgehog"
+   "source": "https://www.toynk.com/collections/sonic-the-hedgehog",
+   "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/BLC-802SONIC-B5-1.jpg?width=600",
+   "imgSource": "www.toynk.com product page: Geeki Tikis Sonic The Hedgehog 5-Piece Ceramic Mug Set | Each Holds 10"
   },
   {
    "id": "geeki-tikis-knuckles",
