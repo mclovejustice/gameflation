@@ -91,3 +91,4 @@ Unclear or did not work as written:
 2026-12-31 00:15 | GamePro_Issue_005_December_1989 | read (US; no game prices printed in the scanned text) | 0 | 0
 2026-12-31 00:16 | GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US | read (US; review boxes; only nine dollar boxes scan) | 1 | 0
 2026-12-31 00:17 | GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US | read (US; review boxes) | 2 | 0
+2026-12-31 00:18 | GamePro_Issue_102_Volume_09_Number_03_1997-03_IDG_Publishing_US | read (US; review boxes; only six dollar boxes scan, none for games we need) | 0 | 0
