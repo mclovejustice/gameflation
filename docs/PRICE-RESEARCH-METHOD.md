@@ -41,7 +41,7 @@ Not worth reading: Play (UK) issue 37 and Mean Machines Sega 2 print adverts, no
 
 ### What PlayStation Plus issues actually print (noted 30 Dec 2026, issues 31 to 55)
 
-The finder script misses most of these, so also search the text by hand:
+The finder script now lists review boxes as REVIEW lines, with the needed game named after the box. Still search the text by hand for respelled titles:
 
 - Review boxes: "OUT APRIL BY VIRGIN COSTS £44.99" (issues 31 to 49, sometimes scanned as BOOSTS) or "PAY NO MORE THAN: £39.99" (issues 52 and 55). The box usually comes just before the game's title. Check that the publisher and description match.
 - Lines like "Title . 86% PY . £34.99" or plain "Title . £29.99" lists are shop adverts. Reject them.

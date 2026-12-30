@@ -11,7 +11,7 @@ Scans often misread the pound sign as 2 or E, so 244.99 is shown as 44.99 with M
 """
 import json, re, sys, html
 path, platform, issue = sys.argv[1:4]
-region = sys.argv[4] if len(sys.argv) > 4 else 'UK'
+region = next((a for a in sys.argv[4:] if not a.startswith('--')), 'UK')
 raw = open(path, encoding='utf-8').read()
 try: raw = json.loads(raw)['results'][0]['full_content']
 except (ValueError, KeyError, IndexError, TypeError): pass
@@ -48,3 +48,22 @@ for g in games:
                 print(f"PRICE DETACHED | {g['title']} | launch {d} | {age} months | ...{text[max(0, m.start()-120):m.end()+160]}")
                 break
 print(n, 'candidates')
+
+# PlayStation Plus review boxes: the price box comes BEFORE the captions and the game's title.
+# "OUT JULY BY CODEMASTERS COSTS 44.99 ... COLIN McRAE RALLY" or "PAY NO MORE THAN: 39.99 ... MEDAL OF HONOUR".
+if region == 'UK':
+    print('\nREVIEW BOXES (the needed game is named just after the box; read each one):')
+    for b in re.finditer(r'(?:C[O0]STS|B[O0]{2}STS|MORE THAN:?|PRICE:)\s*£?\s?(\d\d[.,]\s?\d\d)', text):
+        nxt = re.search(r'(?:C[O0]STS|B[O0]{2}STS|MORE THAN:?)\s*£?\s?\d\d[.,]', text[b.end():])
+        body = text[b.end():b.end() + min(450, nxt.start() if nxt else 450)]
+        for g in games:
+            if g['platform'] != platform: continue
+            r = next((r for r in g['releases'] if r['region'] == region), None)
+            if not r or (r['status'] not in ('estimated', 'unknown') and '--all' not in sys.argv): continue
+            d = str(r.get('date') or '')
+            if len(d) >= 7 and not -3 <= months(issue) - months(d) <= 12: continue
+            if len(d) < 7 and d[:4] not in (issue[:4], str(int(issue[:4]) - 1)): continue
+            for name in [g['title'], g['title'].split(':')[0]]:
+                w = re.findall(r'[A-Za-z0-9&]+', name)
+                if len(''.join(w)) > 3 and re.search(r'(?<![A-Za-z0-9])' + r"[^A-Za-z0-9]*".join(map(re.escape, w)) + r'(?![A-Za-z0-9])', body, re.I):
+                    print(f"REVIEW | {g['title']} | launch {d} | ours {r['amount']} {r['status']} | printed {b.group(1)} | ...{text[max(0, b.start()-60):b.end()+230]}"); break
