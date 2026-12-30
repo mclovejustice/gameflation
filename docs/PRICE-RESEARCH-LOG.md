@@ -88,3 +88,4 @@ Unclear or did not work as written:
 2026-12-30 22:22 | playstation-plus-35 | read (A to Z price directory and review boxes; shop advert lists rejected) | 1 | 0
 2026-12-30 22:23 | playstation-plus-36 | read (review boxes and A to Z price directory; Final Fantasy VII, Cool Boarders 2 and Everybody's Golf list prices drifted) | 3 | 0
 2026-12-31 00:15 | GamePro_Issue_017_December_1990 | read (US; Game Boy holiday catalogue; 1989 games such as Tennis, Golf, Baseball, Alleyway and Super Mario Land left alone as more than a year after launch) | 6 | 0
+2026-12-31 00:15 | GamePro_Issue_005_December_1989 | read (US; no game prices printed in the scanned text) | 0 | 0
