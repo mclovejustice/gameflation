@@ -38,3 +38,26 @@ Next to try: Mean Machines 9, 12 and 13; Nintendo Magazine System 17 to 21 and 2
 2026-12-30 18:52 | playstation-plus-49 | read (review boxes; shop adverts rejected) | 2 | 0
 2026-12-30 18:53 | playstation-plus-52 | read (review price boxes; shop adverts rejected; 007: Tomorrow Never Dies price garbled) | 1 | 0
 2026-12-30 18:54 | playstation-plus-55 | read (A to Z price directory, very good; unclear: Resident Evil 3, Grand Theft Auto 2) | 7 | 0
+
+## Test run 2 notes (30 December 2026, about 18:47 to 18:55 Sofia)
+
+The request for a 4-issue test arrived after this run had already read 8 issues under the normal limit, so the notes cover all 8. The first 4 (31, 34, 37, 43) are the ones the test asked for. All 8 took about 8 minutes. No archive.org request was refused and no fallback service was needed.
+
+| PlayStation Plus issue | New prices | Corrections | Held or unclear (no price changed) |
+| --- | --- | --- | --- |
+| 31 | 0 | 1 (Resident Evil 2, 49.99 to 44.99) | none |
+| 34 | 2 | 0 | A to Z prices detached: Final Fantasy VII, Crash Bandicoot 2, Cool Boarders 2, Monopoly, NASCAR 98, Ace Combat 2, Grand Theft Auto |
+| 37 | 1 | 0 | A to Z prices detached |
+| 43 | 3 | 0 | none noted |
+| 46 | 1 | 0 | Ape Escape (price box not clearly matched; settled by issue 55) |
+| 49 | 2 | 0 | none noted |
+| 52 | 1 | 0 | 007: Tomorrow Never Dies (price garbled) |
+| 55 | 7 | 0 | Resident Evil 3, Grand Theft Auto 2 |
+
+First 4 issues: 6 new prices and 1 correction. All 8: 17 new prices and 1 correction.
+
+Unclear or did not work as written:
+- The reading order expects a price list in every issue. In 31 to 49 the usable prices were in review boxes, which the finder script does not pick up. Only issue 55 had a usable A to Z list. Details are now in the method file.
+- "When a later issue prints a different price, prefer the issue closest to launch" also says nothing about how to change a price already applied: the apply script will not overwrite it. Resident Evil 2 was edited directly in the research file and catalogue.json. The task also says to hold a price when sources conflict, so please confirm that 44.99 is the right choice.
+- Unmatched or detached titles were noted in the log and not added to the research file as held entries.
+- Commit messages have [skip netlify] on the first line, with the attribution lines after it.
