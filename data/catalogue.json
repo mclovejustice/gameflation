@@ -17924,11 +17924,17 @@
      "date": "2000-01-28",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_2"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_2",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -18420,11 +18426,17 @@
      "date": "1999-06-25",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Driver_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Driver_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -18859,11 +18871,17 @@
      "date": "1999-12",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Team_Racing"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Team_Racing",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -19624,11 +19642,17 @@
      "date": "1999-10-29",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -20157,11 +20181,17 @@
      "date": "1999-07-16",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Silent_Hill_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Silent_Hill_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -21424,11 +21454,17 @@
      "date": "1999-09-03",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Legacy_of_Kain%3A_Soul_Reaver"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Legacy_of_Kain%3A_Soul_Reaver",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -21991,11 +22027,17 @@
      "currency": "GBP",
      "date": "1999",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-55/Playstation%20Plus%20%2355_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, within a year of the UK launch.",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 55, spring 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",

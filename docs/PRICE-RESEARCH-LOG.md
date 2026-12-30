@@ -37,3 +37,4 @@ Next to try: Mean Machines 9, 12 and 13; Nintendo Magazine System 17 to 21 and 2
 2026-12-30 18:52 | playstation-plus-46 | read (review boxes; shop adverts rejected; Ape Escape box not clearly matched) | 1 | 0
 2026-12-30 18:52 | playstation-plus-49 | read (review boxes; shop adverts rejected) | 2 | 0
 2026-12-30 18:53 | playstation-plus-52 | read (review price boxes; shop adverts rejected; 007: Tomorrow Never Dies price garbled) | 1 | 0
+2026-12-30 18:54 | playstation-plus-55 | read (A to Z price directory, very good; unclear: Resident Evil 3, Grand Theft Auto 2) | 7 | 0
