@@ -334,5 +334,17 @@
   "source": "GamePro (US) issue 147, December 2000",
   "url": "https://archive.org/stream/game-pro-issue-147-december-2000_202212/GamePro%20Issue%20147%20%28December%202000%29_djvu.txt",
   "note": "Price printed in the magazine's review box for the PlayStation version, in the December 2000 issue."
+ },
+ {
+  "title": "Pokémon Crystal",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 158, November 2001",
+  "url": "https://archive.org/stream/game-pro-issue-158-november-2001/GamePro%20-%20Issue%20158%20-%20November%202001_djvu.txt",
+  "note": "Price printed in the magazine's review box, about three months after the US launch."
  }
 ]

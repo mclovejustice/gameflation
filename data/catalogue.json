@@ -15118,11 +15118,17 @@
      "date": "2001-07-30",
      "dateSource": "wikipedia",
      "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-158-november-2001/GamePro%20-%20Issue%20158%20-%20November%202001_djvu.txt",
+     "note": "Price printed in the magazine's review box, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 158, November 2001",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
