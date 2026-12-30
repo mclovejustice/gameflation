@@ -6,9 +6,9 @@ One line per issue attempted: date and time (Sofia) | archive.org id | result | 
 2026-12-30 18:23 | Mean_Machines_Issue_11_1991-08_EMAP_Images_GB | no usable prices for catalogue games | 0 | 0
 2026-12-30 18:24 | Mean_Machines_Issue_10_1991-07_EMAP_Images_GB | read | 1 | 0
 2026-12-30 18:27 | nintendo-magazine-system-uk-26-november-1994 | read | 2 | 0
-2026-12-30 19:00 | playstation-plus-issue-040-january-1999 | read (A to Z price directory) | 2 | 0
-2026-12-30 19:00 | play-uk-issue-37-august-1998 | no usable prices (adverts only) | 0 | 0
-2026-12-30 19:00 | total-issue-37-january-1995 | sampled only, review boxes still to be read | 0 | 0
+2026-12-30 18:42 | playstation-plus-issue-040-january-1999 | read (A to Z price directory) | 2 | 0
+2026-12-30 18:42 | play-uk-issue-37-august-1998 | no usable prices (adverts only) | 0 | 0
+2026-12-30 18:42 | total-issue-37-january-1995 | sampled only, review boxes still to be read | 0 | 0
 
 ## Test run notes (30 December 2026, 18:18 to about 18:28 Sofia)
 
