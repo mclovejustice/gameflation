@@ -12804,11 +12804,17 @@
      "date": "2000-10-26",
      "dateSource": "wikipedia",
      "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-147-december-2000_202212/GamePro%20Issue%20147%20%28December%202000%29_djvu.txt",
+     "note": "Price printed in the magazine's review box, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora%27s_Mask",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -14674,12 +14680,18 @@
      "currency": "USD",
      "date": "2000-11-14",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_No_Mercy_%28video_game%29"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-147-december-2000_202212/GamePro%20Issue%20147%20%28December%202000%29_djvu.txt",
+     "note": "Price printed in the magazine's review box, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_No_Mercy_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -18645,12 +18657,18 @@
      "currency": "USD",
      "date": "2000-11-14",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_IX"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-147-december-2000_202212/GamePro%20Issue%20147%20%28December%202000%29_djvu.txt",
+     "note": "Price printed in the magazine's review box, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_IX",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -19390,12 +19408,18 @@
      "currency": "USD",
      "date": "2000-10-10",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro%3A_Year_of_the_Dragon"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-147-december-2000_202212/GamePro%20Issue%20147%20%28December%202000%29_djvu.txt",
+     "note": "Price printed in the magazine's review box, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro%3A_Year_of_the_Dragon",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -21451,11 +21475,17 @@
      "currency": "USD",
      "date": "2000",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-147-december-2000_202212/GamePro%20Issue%20147%20%28December%202000%29_djvu.txt",
+     "note": "Price printed in the magazine's review box for the PlayStation version, in the December 2000 issue.",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
