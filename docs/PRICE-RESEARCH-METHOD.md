@@ -38,3 +38,11 @@ One-off review issues gave 0 to 2 prices each. Magazines with a full A to Z pric
 Not worth reading: Play (UK) issue 37 and Mean Machines Sega 2 print adverts, not list prices, in the scanned text. No good US series has been found yet.
 
 `python3 scripts/find-price-candidates.py <saved file> <platform> <YYYY-MM>` lists every price in an issue that we still need and that falls inside the one-year rule. DIRECTORY lines are the magazine's own list. CHECK lines are often shop adverts and usually have to be rejected. PRICE DETACHED lines have the title but the price has drifted away in the scan. MISREAD means the scan garbled the pound sign or pence: 244.99 for £44.99 is safe when the entry is otherwise clean, but pence such as .39 or .93 must be confirmed in another issue.
+
+### What PlayStation Plus issues actually print (noted 30 Dec 2026, issues 31 to 55)
+
+The finder script misses most of these, so also search the text by hand:
+
+- Review boxes: "OUT APRIL BY VIRGIN COSTS £44.99" (issues 31 to 49, sometimes scanned as BOOSTS) or "PAY NO MORE THAN: £39.99" (issues 52 and 55). The box usually comes just before the game's title. Check that the publisher and description match.
+- Lines like "Title . 86% PY . £34.99" or plain "Title . £29.99" lists are shop adverts. Reject them.
+- The A to Z at the back of issue 55 prints "PRICE £39.99" for each game and is the best source so far. Issues 31 to 49 have an A to Z whose prices are mostly missing or drifted.
