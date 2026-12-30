@@ -35,7 +35,7 @@ One-off review issues gave 0 to 2 prices each. Magazines with a full A to Z pric
 3. **TOTAL! (UK)** for SNES, NES and Game Boy: `total-issue-12-december-1992` through `total-issue-56-august-1996`. Only the review box counts ("FROM: publisher, PRICE:, RELEASE:"). The long lists in it are shop adverts.
 4. **Nintendo Magazine System (UK)** `nintendo-magazine-system-uk-13-october-1993` to 51, and **Mean Machines** 9, 12, 13 for Mega Drive: review boxes ("BY:, PRICE:, RELEASE:").
 
-Not worth reading: Play (UK) issue 37 and Mean Machines Sega 2 print adverts, not list prices, in the scanned text. No good US series has been found yet.
+Not worth reading: Play (UK) issue 37 and Mean Machines Sega 2 print adverts, not list prices, in the scanned text. US magazines are in their own section below.
 
 `python3 scripts/find-price-candidates.py <saved file> <platform> <YYYY-MM>` lists every price in an issue that we still need and that falls inside the one-year rule. DIRECTORY lines are the magazine's own list. CHECK lines are often shop adverts and usually have to be rejected. PRICE DETACHED lines have the title but the price has drifted away in the scan. MISREAD means the scan garbled the pound sign or pence: 244.99 for £44.99 is safe when the entry is otherwise clean, but pence such as .39 or .93 must be confirmed in another issue.
 
@@ -46,3 +46,18 @@ The finder script misses most of these, so also search the text by hand:
 - Review boxes: "OUT APRIL BY VIRGIN COSTS £44.99" (issues 31 to 49, sometimes scanned as BOOSTS) or "PAY NO MORE THAN: £39.99" (issues 52 and 55). The box usually comes just before the game's title. Check that the publisher and description match.
 - Lines like "Title . 86% PY . £34.99" or plain "Title . £29.99" lists are shop adverts. Reject them.
 - The A to Z at the back of issue 55 prints "PRICE £39.99" for each game and is the best source so far. Issues 31 to 49 have an A to Z whose prices are mostly missing or drifted.
+
+
+### US reading order (30 Dec 2026)
+
+Two US magazines print prices for every game they review. Read these ids; many other GamePro uploads are images only, with no text (their file list has no `_djvu.txt`), so skip those rather than counting them as a failure.
+
+1. **GamePro holiday shopping guides** first: the December issues. December 1999 gave 11 prices on its own, as "Donkey Kong 64 (Nintendo) $59.99". Skip its "Budget Blockbusters" list: those are reduced prices. Ids: `GamePro_Issue_113_December_1998`, `game-pro-issue-147-december-2000_202212`, `game-pro-issue-158-november-2001`, `game-pro-issue-160-january-2002`, `GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US`, `GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US`, `game-pro-issue-77-december-1995`, `game-pro-issue-53-december-1993`, `game-pro-issue-41-december-1992`, `game-pro-issue-29-december-1991`, `GamePro_Issue_017_December_1990`, `GamePro_Issue_005_December_1989`.
+2. **GamePro 1997 to 2001** (PlayStation and N64, the biggest US gap): `GamePro_Issue_100_...1997-01` to `GamePro_Issue_111_...1997-12` (ids ending `_IDG_Publishing_US`), `game-pro-issue-116-may-1998`, `GamePro_Issue_111_October_1998`, `game-pro-issue-126-march-1999_202308`, 127, 128, `GamePro_Issue_120_July_1999`, `GamePro_Issue_122_September_1999`, `game-pro-issue-134-november-1999`, 137, 139, 141 to 149, 152, 155 to 158. The issue number and month in some file names are wrong: use the month printed on the contents page.
+3. **GamePro 1990 to 1996** (NES, SNES, Genesis, Game Boy): `game-pro-issue-7-february-1990` to `game-pro-issue-80`. Boxes read "World of Illusion ... by Sega ... $49.99 ... Available March".
+4. **VideoGames & Computer Entertainment** 1988 to 1993 for NES, Master System, Genesis and early SNES: `vgce_02`, `vgce_89-04`, `vgce_89-09`, `vgce_90-02` to `vgce_93-02`, and `video-games-computer-entertainment-<month>-<year>`. Headings read "Super Mario Bros. 2, Nintendo, For the Nintendo Entertainment System ($39.95)".
+5. GamePro 2002 to 2003 for PlayStation 2, Xbox and Game Boy Advance: `game-pro-issue-161-february-2002` to 180.
+
+Run `python3 scripts/find-us-review-prices.py <saved file> <YYYY-MM>`; add `--all` to list every box by eye. BOX and HEAD lines pair title and price directly. NEAR lines only mean the game is named somewhere in the text before that price: read the review and confirm it is that game and that platform. Retailer adverts (Target, Electronics Boutique, Best Buy, order forms) are not used. If the same issue prints two different prices for one game, hold it (Spyro 2 is $39.99 in the review and $44.99 in the guide).
+
+Tried and not useful: Game Players Encyclopedia of Nintendo Games (no prices), GamePro November 1994 (boxes scan badly). Some GamePro and Ultra Game Players issues are also at `https://retrocdn.net/images/.../GamePro_US_0NN.pdf`, found by web search; that site is not subject to archive.org's one-a-minute limit.

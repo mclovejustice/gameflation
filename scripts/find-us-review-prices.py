@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List US launch prices we still need that a GamePro-style review box appears to print.
+"""List US launch prices we still need that a GamePro or VG&CE issue appears to print.
 
 Usage: python3 scripts/find-us-review-prices.py <text or saved fetch .json/.txt> <YYYY-MM of issue>
 
@@ -60,6 +60,14 @@ for m in boxes:
         k = len(rx.findall(body))
         if k: print(f"NEAR x{k} | {g['title']} [{g['platform']}] | launch {r.get('date')} | ours {r['amount']} | printed {m.group(0)} | ...{text[max(0, m.start()-110):m.end()+70]}")
 print(len(boxes), 'price boxes in the issue')
+# VideoGames & Computer Entertainment: "Title Publisher For the Nintendo Entertainment System ($39.95)".
+# GamePro December shopping guides: "Title (Publisher) $59.99". Both are checked here.
+print('\nTITLE THEN PRICE (VG&CE review headings and GamePro shopping guides):')
+for g, r, rx in need:
+    for m in rx.finditer(text):
+        after = text[m.end():m.end()+130]
+        q = re.match(r'[^$]{0,70}(?:For the|for the)[^$]{0,45}\(\s?([$]\s?\d\d[.,]\d\d)', after) or re.match(r'[^$(]{0,25}\([A-Z][^$)]{2,50}\)?\s?([$]\s?\d\d[.,]\d\d)', after)
+        if q: print(f"HEAD | {g['title']} [{g['platform']}] | launch {r.get('date')} | ours {r['amount']} | printed {q.group(1)} | ...{text[max(0, m.start()-30):m.end()+110]}")
 if '--all' in sys.argv:
     print('\nEvery box in the issue (match by eye for respelled titles):')
     for m in re.finditer(r'(.{0,60})\(?\b[Bb]y\s([^$]{0,200}?)([$]\s?\d\d[.,]\s?\d\d)', text):

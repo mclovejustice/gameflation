@@ -61,3 +61,11 @@ Unclear or did not work as written:
 - "When a later issue prints a different price, prefer the issue closest to launch" also says nothing about how to change a price already applied: the apply script will not overwrite it. Resident Evil 2 was edited directly in the research file and catalogue.json. The task also says to hold a price when sources conflict, so please confirm that 44.99 is the right choice.
 - Unmatched or detached titles were noted in the log and not added to the research file as held entries.
 - Commit messages have [skip netlify] on the first line, with the attribution lines after it.
+
+2026-12-30 19:10 | game-pro-issue-135-december-1999_202301 | read (US; holiday shopping guide and review boxes) | 11 | 1
+2026-12-30 19:10 | retrocdn GamePro_US_044 (March 1993) | read (US review boxes) | 1 | 0
+2026-12-30 19:10 | retrocdn GamePro_US_023 (June 1991) | no prices for games we need (US) | 0 | 0
+2026-12-30 19:10 | GamePro_Issue_064_November_1994 | no usable prices (US; boxes scan badly) | 0 | 0
+2026-12-30 19:10 | game-pro-issue-180-september-2003 | sampled only (US) | 0 | 0
+2026-12-30 19:20 | vgce_02 | sampled only (US), full read still to do | 0 | 0
+2026-12-30 19:20 | Game_Players_Encyclopedia_of_Nintendo_Games_Vol_01 | no prices printed (US) | 0 | 0
