@@ -74,3 +74,4 @@ Unclear or did not work as written:
 2026-12-30 20:15 | GamePro_Issue_113_December_1998 | read (US; review boxes, few print prices; shop adverts rejected) | 1 | 0
 2026-12-30 20:17 | game-pro-issue-147-december-2000_202212 | read (US; review boxes; accessory prices rejected; Crash Bash price unreadable) | 5 | 0
 2026-12-30 20:18 | game-pro-issue-158-november-2001 | read (US; review boxes; other boxes for games already sourced or not in catalogue) | 1 | 0
+2026-12-30 20:20 | game-pro-issue-160-january-2002 | read (US; review boxes; no price found for Dead or Alive 3, Crash Bandicoot: The Wrath of Cortex, Agent Under Fire) | 4 | 0
