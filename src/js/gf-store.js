@@ -134,7 +134,9 @@
   });
   var VOCAB = {}; cards.forEach(function (c) { c.tok.forEach(function (t) { VOCAB[t] = (VOCAB[t] || 0) + 1; }); });
   function parse(q) { return respell(parseQuery(q), VOCAB); }
-  var F = { band: $('#rsBand'), type: $('#rsType'), fr: $('#rsFr'), con: $('#rsCon'), shop: $('#rsShop'), age: $('#rsAge') }, Q = $('#rsQ'), SORT = $('#rsSort');
+  var F = { band: $('#rsBand'), type: $('#rsType'), fr: $('#rsFr'), con: $('#rsCon'), shop: $('#rsShop'), age: $('#rsAge') }, Q = $('#rsQ'), SORT = $('#rsSort'), MAX = $('#rsMax');
+  var TOP = { a: 25, b: 60, c: 150 }; // where each budget band ends; the last one has no top
+  function maxVal() { var n = MAX ? parseInt(MAX.value.replace(/[^0-9]/g, ''), 10) : 0; return n > 0 ? n : 0; }
   var cnt = $('#rsCount'), none = $('#rsNone'), flat = $('#rsFlat'), secs = $$('.rs-sec'), chips = $('#rsChips');
   var BAND = { a: 0, b: 1, c: 2, d: 3 };
   function passes(c, pq) {
@@ -143,7 +145,8 @@
       else if (k === 'age') { if (c.age.indexOf(v) < 0) return false; }
       else if (k === 'fr' || k === 'con') { if (c[k].indexOf(v) < 0) return false; }
       else if (c[k] !== v) return false; }
-    if (pq.bands && !F.band.value && pq.bands.indexOf(c.band) < 0) return false;
+    var mx = maxVal(); if (mx && bandsUpTo(mx).indexOf(c.band) < 0) return false;
+    if (pq.bands && !mx && !F.band.value && pq.bands.indexOf(c.band) < 0) return false;
     if (pq.age && !F.age.value && c.age.indexOf(pq.age) < 0) return false;
     if (pq.stocking && !c.stocking) return false;
     return true;
@@ -169,7 +172,14 @@
     }).map(function (x) { return x[1]; });
   }
   var last = { main: [] };
-  function anyFilter() { for (var k in F) if (F[k] && F[k].value) return true; return false; }
+  // We hold price ranges, not exact prices, so say when the top range can run past the number typed.
+  function budgetNote() {
+    var n = maxVal(); if (!n) return '';
+    if (n < 25) return '. Our lowest range is “under $25”, so some of these may cost more than $' + n + '. Check the listing.';
+    var b = bandsUpTo(n), t = b[b.length - 1];
+    return TOP[t] === n ? '' : t === 'd' ? '. Gifts marked “$150+” may cost more than $' + n + '. Check the listing.' : '. Gifts marked “$' + TOP[b[b.length - 2]] + '–' + TOP[t] + '” may cost more than $' + n + '. Check the listing.';
+  }
+  function anyFilter() { for (var k in F) if (F[k] && F[k].value) return true; return maxVal() > 0; }
   function run(push) {
     var r = find(), textual = r.pq.words.length > 0, sorted = SORT && SORT.value, useFlat = !!(Q.value.trim() || sorted), any = anyFilter() || !!Q.value.trim();
     last = r;
@@ -187,12 +197,12 @@
       secs.forEach(function (s) { var m = 0; $$('.rs-c', s).forEach(function (e) { var a = $('a[data-gid]', e), on = !!show[a.getAttribute('data-gid')]; e.hidden = !on; if (on) m++; }); s.hidden = !m; });
     }
     var n = r.main.length;
-    cnt.hidden = !any; cnt.textContent = any ? 'Showing ' + n + ' of ' + cards.length + ' gifts' + (r.alt.length && textual ? ', plus ' + r.alt.length + ' related' : '') + (sorted === 'lo' || sorted === 'hi' ? '. Sorted by budget band, not exact price.' : '') : '';
+    cnt.hidden = !any; cnt.textContent = any ? 'Showing ' + n + ' of ' + cards.length + ' gifts' + (r.alt.length && textual ? ', plus ' + r.alt.length + ' related' : '') + (sorted === 'lo' || sorted === 'hi' ? '. Sorted by budget band, not exact price.' : '') + budgetNote() : '';
     renderNone(r, n);
     renderChips();
     paintHearts();
     $$('[data-rs-count]').forEach(function (e) { e.textContent = n; });
-    if (push) { var q = new URLSearchParams(); for (var k in F) if (F[k] && F[k].value) q.set(k, F[k].value); if (Q.value.trim()) q.set('q', Q.value.trim()); if (sorted) q.set('sort', sorted); try { history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash); } catch (e) {} }
+    if (push) { var q = new URLSearchParams(); for (var k in F) if (F[k] && F[k].value) q.set(k, F[k].value); if (maxVal()) q.set('max', maxVal()); if (Q.value.trim()) q.set('q', Q.value.trim()); if (sorted) q.set('sort', sorted); try { history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash); } catch (e) {} }
   }
   function btn(label, fn) { var b = doc.createElement('button'); b.type = 'button'; b.className = 'rs-sug'; b.textContent = label; b.addEventListener('click', fn); return b; }
   function countWith(fn) { return cards.filter(fn).length; }
@@ -208,25 +218,32 @@
     });
     r.pq.chars.forEach(function (c) { if (!frSeen[c.fr]) { frSeen[c.fr] = 1; box.appendChild(btn('All ' + c.fr + ' gifts', function () { reset(true); F.fr.value = c.fr; run(true); })); } });
     for (var k in F) (function (k) { if (F[k] && F[k].value) box.appendChild(btn('Drop the ' + F[k].options[F[k].selectedIndex].text.replace(/\s*\(\d+\)$/, '') + ' filter', function () { F[k].value = ''; run(true); })); })(k);
+    if (maxVal()) box.appendChild(btn('Drop the $' + maxVal() + ' budget', function () { MAX.value = ''; run(true); }));
     box.appendChild(btn('Ask the Gift Goblin', function () { var h = $('#hmb'); if (h) { h.open = true; var fc = $('#hmbFC'); if (fc && Q.value.trim()) fc.value = Q.value.trim(); h.scrollIntoView({ behavior: 'smooth' }); } }));
     track('store_no_results', { filters: Object.keys(F).filter(function (k) { return F[k] && F[k].value; }).join(',') });
   }
   function renderChips() {
     if (!chips) return; chips.innerHTML = '';
     for (var k in F) (function (k) { if (!F[k] || !F[k].value) return; var b = btn(F[k].options[F[k].selectedIndex].text.replace(/\s*\(\d+\)$/, '') + ' ×', function () { F[k].value = ''; run(true); }); b.className = 'rs-chip'; b.setAttribute('aria-label', 'Remove filter ' + b.textContent.replace(' ×', '')); chips.appendChild(b); })(k);
+    if (maxVal()) { var mb = btn('Up to $' + maxVal() + ' ×', function () { MAX.value = ''; run(true); }); mb.className = 'rs-chip'; mb.setAttribute('aria-label', 'Remove filter Up to $' + maxVal()); chips.appendChild(mb); }
     chips.hidden = !chips.children.length;
     $$('[data-filter-count]').forEach(function (e) { e.textContent = chips.children.length || ''; });
     $$('.rs-fr-t').forEach(function (t) { t.classList.toggle('on', t.getAttribute('data-fr') === F.fr.value); t.setAttribute('aria-pressed', t.getAttribute('data-fr') === F.fr.value ? 'true' : 'false'); });
   }
-  function reset(keepQ) { for (var k in F) if (F[k]) F[k].value = ''; if (!keepQ) Q.value = ''; if (SORT) SORT.value = ''; }
-  for (var k in F) if (F[k]) F[k].addEventListener('change', function () { run(true); });
+  function reset(keepQ) { for (var k in F) if (F[k]) F[k].value = ''; if (MAX) MAX.value = ''; if (!keepQ) Q.value = ''; if (SORT) SORT.value = ''; }
+  for (var k in F) if (F[k]) (function (k) { F[k].addEventListener('change', function () { if (k === 'band' && F.band.value && MAX) MAX.value = ''; run(true); }); })(k);
+  // A typed budget and a chosen band would fight each other, so using one clears the other.
+  var mt; if (MAX) {
+    MAX.addEventListener('input', function () { var c = MAX.value.replace(/[^0-9]/g, ''); if (c !== MAX.value) MAX.value = c; if (c) F.band.value = ''; clearTimeout(mt); mt = setTimeout(function () { run(true); }, 250); });
+    MAX.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); MAX.blur(); } });
+  }
   if (SORT) SORT.addEventListener('change', function () { try { root.localStorage.setItem('gfStoreSort', SORT.value); } catch (e) {} run(true); });
   var qt; Q.addEventListener('input', function () { clearTimeout(qt); qt = setTimeout(function () { run(true); }, 120); });
   $('#rsReset').addEventListener('click', function () { reset(); run(true); });
   doc.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('[data-set]'); if (!t) return;
     e.preventDefault(); var kv = t.getAttribute('data-set').split('='), same = F[kv[0]] && F[kv[0]].value === kv[1];
-    if (kv[0] === 'q') Q.value = kv[1]; else if (F[kv[0]]) F[kv[0]].value = same ? '' : kv[1];
+    if (kv[0] === 'q') Q.value = kv[1]; else if (F[kv[0]]) { F[kv[0]].value = same ? '' : kv[1]; if (kv[0] === 'band' && MAX) MAX.value = ''; }
     run(true); var top = $('#rsTop'); if (top && t.hasAttribute('data-jump')) top.scrollIntoView({ behavior: 'smooth' });
   });
   // Surprise me: one random gift from whatever is currently showing, avoiding the last few.
@@ -247,6 +264,7 @@
   var sp = new URLSearchParams(location.search);
   for (var k2 in F) { var v = sp.get(k2); if (v && F[k2] && [].some.call(F[k2].options, function (o) { return o.value === v; })) F[k2].value = v; }
   if (sp.get('for') === 'stocking' && !sp.get('type')) F.type.value = '__stocking';
+  if (MAX && !F.band.value && /^[0-9]{1,5}$/.test(sp.get('max') || '')) MAX.value = sp.get('max');
   if (sp.get('q')) Q.value = sp.get('q');
   if (SORT) { var sv = sp.get('sort'); if (!sv) { try { sv = root.localStorage.getItem('gfStoreSort') || ''; } catch (e) {} } if (sv && [].some.call(SORT.options, function (o) { return o.value === sv; })) SORT.value = sv; }
   run(false);

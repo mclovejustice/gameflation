@@ -1,0 +1,14 @@
+[
+ {
+  "title": "Sonic the Hedgehog: Triple Trouble",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 64, November 1994",
+  "url": "https://archive.org/stream/GamePro_Issue_064_November_1994/GamePro_Issue_064_November_1994_djvu.txt",
+  "note": "Price printed in the magazine's Game Gear review, around the US launch."
+ }
+]

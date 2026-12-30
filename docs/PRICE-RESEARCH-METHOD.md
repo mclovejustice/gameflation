@@ -61,3 +61,7 @@ Two US magazines print prices for every game they review. Read these ids; many o
 Run `python3 scripts/find-us-review-prices.py <saved file> <YYYY-MM>`; add `--all` to list every box by eye. BOX and HEAD lines pair title and price directly. NEAR lines only mean the game is named somewhere in the text before that price: read the review and confirm it is that game and that platform. Retailer adverts (Target, Electronics Boutique, Best Buy, order forms) are not used. If the same issue prints two different prices for one game, hold it (Spyro 2 is $39.99 in the review and $44.99 in the guide).
 
 Tried and not useful: Game Players Encyclopedia of Nintendo Games (no prices), GamePro November 1994 (boxes scan badly). Some GamePro and Ultra Game Players issues are also at `https://retrocdn.net/images/.../GamePro_US_0NN.pdf`, found by web search; that site is not subject to archive.org's one-a-minute limit.
+
+### Game Gear (added 30 Dec 2026, platform key `gg`)
+
+40 Game Gear games are in the catalogue. Japanese prices are complete; most US and all UK prices are missing. GamePro reviews carry a "Game Gear Game ProFile" heading, so check for that before using a price: the same title often has a dearer Genesis version. For the UK, try Mean Machines Sega, Sega Power and CVG review boxes. Sega Retro blocks automated reading, so do not use it.

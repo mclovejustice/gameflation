@@ -65541,6 +65541,2839 @@
      }
     }
    ]
+  },
+  {
+   "id": "sonic-the-hedgehog-game-gear",
+   "title": "Sonic the Hedgehog",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "ソニック・ザ・ヘッジホッグ"
+   ],
+   "altTitles": {
+    "JP": "ソニック・ザ・ヘッジホッグ",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Ancient",
+   "desc": "An 8-bit Sonic built by Ancient, with stages the Mega Drive game never had.",
+   "pick": {
+    "reason": "notable hardware or history",
+    "note": "An 8-bit Sonic built by Ancient, with stages the Mega Drive game never had.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Sonic-The-Hedgehog-World-Rev-A.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-02",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-11-18",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-12-28",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ソニック・ザ・ヘッジホッグ at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "sonic-the-hedgehog-2-game-gear",
+   "title": "Sonic the Hedgehog 2",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "ソニック・ザ・ヘッジホッグ2"
+   ],
+   "altTitles": {
+    "JP": "ソニック・ザ・ヘッジホッグ2",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "The best-selling Game Gear game, at a reported 400,000 copies.",
+   "pick": {
+    "reason": "notable hardware or history",
+    "note": "The best-selling Game Gear game, at a reported 400,000 copies.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": "0.4M",
+   "salesSource": "Wikipedia, Game Gear (best-selling game)",
+   "art": "/art/gg/Sonic-The-Hedgehog-2-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-12",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-11-24",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-11-21",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ソニック・ザ・ヘッジホッグ2 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "sonic-chaos-game-gear",
+   "title": "Sonic Chaos",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "ソニック＆テイルス"
+   ],
+   "altTitles": {
+    "JP": "ソニック＆テイルス",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "Play as Sonic or as Tails, who can fly. Sold in Japan as Sonic & Tails.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Play as Sonic or as Tails, who can fly. Sold in Japan as Sonic & Tails.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Sonic-Chaos-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-11-23",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-11-23",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-11-19",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ソニック＆テイルス at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "sonic-the-hedgehog-triple-trouble-game-gear",
+   "title": "Sonic the Hedgehog: Triple Trouble",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "aliases": [
+    "ソニック＆テイルス2"
+   ],
+   "altTitles": {
+    "JP": "ソニック＆テイルス2",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "A Game Gear Sonic that introduced Fang the Sniper, known in the West as Nack the Weasel.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A Game Gear Sonic that introduced Fang the Sniper, known in the West as Nack the Weasel.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Sonic-The-Hedgehog-Triple-Trouble-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_064_November_1994/GamePro_Issue_064_November_1994_djvu.txt",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 64, November 1994",
+     "note": "Price printed in the magazine's Game Gear review, around the US launch.",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-gamegear-2026-12-30.json"
+     }
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-11-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ソニック＆テイルス2 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "sonic-blast-game-gear",
+   "title": "Sonic Blast",
+   "platform": "gg",
+   "year": 1996,
+   "layer": "hand-picked",
+   "aliases": [
+    "Gソニック"
+   ],
+   "altTitles": {
+    "JP": "Gソニック",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "A late Game Gear release with pre-rendered graphics and a playable Knuckles.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A late Game Gear release with pre-rendered graphics and a playable Knuckles.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Sonic-Blast-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1996-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "reference site",
+     "source": "Sega Retro, list of Game Gear games in the United States",
+     "note": "Sega Retro lists the US recommended price as $34.99. Taken from their list, not checked against the original source by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1996-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1996-12-13",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as Gソニック at ¥4,800."
+    }
+   ]
+  },
+  {
+   "id": "sonic-spinball-game-gear",
+   "title": "Sonic Spinball",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Pinball",
+   "publisher": "Sega",
+   "developer": "Sega Interactive",
+   "desc": "The pinball Sonic, shrunk for the handheld. It was not released in Japan on this console.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The pinball Sonic, shrunk for the handheld. It was not released in Japan on this console.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Sonic-Spinball-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-08",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release on this console is listed."
+    }
+   ]
+  },
+  {
+   "id": "sonic-drift-2-game-gear",
+   "title": "Sonic Drift 2",
+   "platform": "gg",
+   "year": 1995,
+   "layer": "hand-picked",
+   "aliases": [
+    "Sonic Drift Racing",
+    "ソニックドリフト2"
+   ],
+   "altTitles": {
+    "JP": "ソニックドリフト2",
+    "EU": "Sonic Drift Racing"
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Sonic and friends in a kart-style racer, sold in Europe as Sonic Drift Racing.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Sonic and friends in a kart-style racer, sold in Europe as Sonic Drift Racing.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Sonic-Drift-2-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-04",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-03-17",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ソニックドリフト2 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "tails-adventure-game-gear",
+   "title": "Tails Adventure",
+   "platform": "gg",
+   "year": 1995,
+   "layer": "hand-picked",
+   "aliases": [
+    "テイルスアドベンチャー"
+   ],
+   "altTitles": {
+    "JP": "テイルスアドベンチャー",
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "A slower exploration game starring Tails on his own.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A slower exploration game starring Tails on his own.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Tails-Adventure-World-En-Ja.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-09-22",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as テイルスアドベンチャー at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "dr-robotniks-mean-bean-machine-game-gear",
+   "title": "Dr. Robotnik's Mean Bean Machine",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "ぷよぷよ"
+   ],
+   "altTitles": {
+    "JP": "ぷよぷよ",
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "Sega",
+   "developer": "Compile",
+   "desc": "Compile's Puyo Puyo with Sonic's enemies dropped in for the West.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Compile's Puyo Puyo with Sonic's enemies dropped in for the West.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Dr-Robotnik-s-Mean-Bean-Machine-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-12",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-01",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-03-19",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ぷよぷよ at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "the-g-g-shinobi-game-gear",
+   "title": "The G.G. Shinobi",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "The GG 忍"
+   ],
+   "altTitles": {
+    "JP": "The GG 忍",
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "A Shinobi made for the Game Gear, where each ninja you rescue becomes playable.",
+   "pick": {
+    "reason": "notable hardware or history",
+    "note": "A Shinobi made for the Game Gear, where each ninja you rescue becomes playable.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/GG-Shinobi-The-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-06",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-04-26",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as The GG 忍 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "the-g-g-shinobi-ii-the-silent-fury-game-gear",
+   "title": "The G.G. Shinobi II: The Silent Fury",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "The GG忍2"
+   ],
+   "altTitles": {
+    "JP": "The GG忍2",
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The follow-up to the Game Gear's own Shinobi, again built around a team of ninja.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The follow-up to the Game Gear's own Shinobi, again built around a team of ninja.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/GG-Shinobi-Part-II-The-The-Silent-Fury.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-12",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-12-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as The GG忍2 at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "castle-of-illusion-starring-mickey-mouse-game-gear",
+   "title": "Castle of Illusion Starring Mickey Mouse",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "ミッキーマウスのキャッスルイリュージョン"
+   ],
+   "altTitles": {
+    "JP": "ミッキーマウスのキャッスルイリュージョン",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The 8-bit version of Mickey's castle adventure, with its own level designs.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The 8-bit version of Mickey's castle adventure, with its own level designs.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Castle-of-Illusion-Starring-Mickey-Mouse-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-06",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-03-21",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ミッキーマウスのキャッスルイリュージョン at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "land-of-illusion-starring-mickey-mouse-game-gear",
+   "title": "Land of Illusion Starring Mickey Mouse",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "ミッキーマウスの魔法のクリスタル"
+   ],
+   "altTitles": {
+    "JP": "ミッキーマウスの魔法のクリスタル",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "An 8-bit Mickey Mouse adventure that never came to the Mega Drive.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "An 8-bit Mickey Mouse adventure that never came to the Mega Drive.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Land-of-Illusion-Starring-Mickey-Mouse-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-05",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-03-26",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ミッキーマウスの魔法のクリスタル at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "legend-of-illusion-starring-mickey-mouse-game-gear",
+   "title": "Legend of Illusion Starring Mickey Mouse",
+   "platform": "gg",
+   "year": 1995,
+   "layer": "hand-picked",
+   "aliases": [
+    "ミッキーマウス伝説の王国"
+   ],
+   "altTitles": {
+    "JP": "ミッキーマウス伝説の王国",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "The last of the 8-bit Illusion games starring Mickey Mouse.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The last of the 8-bit Illusion games starring Mickey Mouse.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Legend-of-Illusion-Starring-Mickey-Mouse-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-01",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-02",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-01-13",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ミッキーマウス伝説の王国 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "the-lucky-dime-caper-starring-donald-duck-game-gear",
+   "title": "The Lucky Dime Caper Starring Donald Duck",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "ドナルドダックのラッキーダイム"
+   ],
+   "altTitles": {
+    "JP": "ドナルドダックのラッキーダイム",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Donald Duck sets out to win back Scrooge's Number One Dime from Magica De Spell.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Donald Duck sets out to win back Scrooge's Number One Dime from Magica De Spell.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Lucky-Dime-Caper-Starring-Donald-Duck-The-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-12-20",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ドナルドダックのラッキーダイム at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "deep-duck-trouble-starring-donald-duck-game-gear",
+   "title": "Deep Duck Trouble Starring Donald Duck",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "ドナルドダックの4つの秘宝"
+   ],
+   "altTitles": {
+    "JP": "ドナルドダックの4つの秘宝",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "Donald Duck's second big Game Gear platformer.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Donald Duck's second big Game Gear platformer.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Deep-Duck-Trouble-Starring-Donald-Duck-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-01",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-12-17",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ドナルドダックの4つの秘宝 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "streets-of-rage-game-gear",
+   "title": "Streets of Rage",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "ベア・ナックル 怒りの鉄拳"
+   ],
+   "altTitles": {
+    "JP": "ベア・ナックル 怒りの鉄拳",
+    "EU": null
+   },
+   "genre": "Beat 'em up",
+   "publisher": "Sega",
+   "developer": "Japan System House",
+   "desc": "Sega's street brawler on a handheld, with two-player link cable support.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Sega's street brawler on a handheld, with two-player link cable support.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Streets-of-Rage-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-12-31",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-10-18",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-11-27",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ベア・ナックル 怒りの鉄拳 at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "streets-of-rage-2-game-gear",
+   "title": "Streets of Rage 2",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "ベア・ナックルII 死闘への鎮魂歌"
+   ],
+   "altTitles": {
+    "JP": "ベア・ナックルII 死闘への鎮魂歌",
+    "EU": null
+   },
+   "genre": "Beat 'em up",
+   "publisher": "Sega",
+   "developer": "Japan System House",
+   "desc": "The portable version of the Mega Drive sequel, with two-player link cable support.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The portable version of the Mega Drive sequel, with two-player link cable support.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Streets-of-Rage-2-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-08",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-07-23",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ベア・ナックルII 死闘への鎮魂歌 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "mortal-kombat-game-gear",
+   "title": "Mortal Kombat",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "モータルコンバット"
+   ],
+   "altTitles": {
+    "JP": "モータルコンバット",
+    "EU": null
+   },
+   "genre": "Fighting",
+   "publisher": "Arena Entertainment",
+   "developer": "Probe Software",
+   "desc": "Released on Mortal Monday, 13 September 1993. The blood was hidden behind a code.",
+   "pick": {
+    "reason": "notable hardware or history",
+    "note": "Released on Mortal Monday, 13 September 1993. The blood was hidden behind a code.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Mortal-Kombat-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-09-13",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-09-13",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-12-17",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software_l.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as モータルコンバット at ¥4,800."
+    }
+   ]
+  },
+  {
+   "id": "mortal-kombat-ii-game-gear",
+   "title": "Mortal Kombat II",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "aliases": [
+    "モータルコンバットII 究極神拳"
+   ],
+   "altTitles": {
+    "JP": "モータルコンバットII 究極神拳",
+    "EU": null
+   },
+   "genre": "Fighting",
+   "publisher": "Acclaim",
+   "developer": "Probe Software",
+   "desc": "The arcade sequel squeezed onto the handheld with a smaller line-up of fighters.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The arcade sequel squeezed onto the handheld with a smaller line-up of fighters.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Mortal-Kombat-II-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-09-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-09-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-09-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 4800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software_l.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as モータルコンバットII 究極神拳 at ¥4,800."
+    }
+   ]
+  },
+  {
+   "id": "columns-game-gear",
+   "title": "Columns",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "コラムス"
+   ],
+   "altTitles": {
+    "JP": "コラムス",
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Sega's jewel-matching puzzle game, on sale the day the Game Gear launched in Japan.",
+   "pick": {
+    "reason": "notable hardware or history",
+    "note": "Sega's jewel-matching puzzle game, on sale the day the Game Gear launched in Japan.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Columns-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-04-26",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-06",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1990-10-06",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 2900,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as コラムス at ¥2,900."
+    }
+   ]
+  },
+  {
+   "id": "super-monaco-gp-game-gear",
+   "title": "Super Monaco GP",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "スーパーモナコGP"
+   ],
+   "altTitles": {
+    "JP": "スーパーモナコGP",
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "An arcade Formula racer that was on sale the day the Game Gear launched in Japan.",
+   "pick": {
+    "reason": "notable hardware or history",
+    "note": "An arcade Formula racer that was on sale the day the Game Gear launched in Japan.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Super-Monaco-GP-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1990-10-06",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as スーパーモナコGP at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "wonder-boy-the-dragons-trap-game-gear",
+   "title": "Wonder Boy: The Dragon's Trap",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "モンスターワールドII ドラゴンの罠"
+   ],
+   "altTitles": {
+    "JP": "モンスターワールドII ドラゴンの罠",
+    "EU": null
+   },
+   "genre": "Action-adventure",
+   "publisher": "Sega",
+   "developer": "Westone",
+   "desc": "A portable version of the shape-shifting Wonder Boy adventure.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "A portable version of the shape-shifting Wonder Boy adventure.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Wonder-Boy-The-Dragon-s-Trap-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No North American release on this console is listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-03-27",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as モンスターワールドII ドラゴンの罠 at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "out-run-game-gear",
+   "title": "Out Run",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "アウトラン"
+   ],
+   "altTitles": {
+    "JP": "アウトラン",
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "Sega's open-top arcade drive in your hands, with a link cable race mode.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Sega's open-top arcade drive in your hands, with a link cable race mode.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Out-Run.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No North American release on this console is listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-08-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as アウトラン at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "space-harrier-game-gear",
+   "title": "Space Harrier",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "スペースハリアー"
+   ],
+   "altTitles": {
+    "JP": "スペースハリアー",
+    "EU": null
+   },
+   "genre": "Shooter",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The arcade into-the-screen shooter, shrunk to a handheld.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The arcade into-the-screen shooter, shrunk to a handheld.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Space-Harrier-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1991-12",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-12-28",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as スペースハリアー at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "lemmings-game-gear",
+   "title": "Lemmings",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "レミングス"
+   ],
+   "altTitles": {
+    "JP": "レミングス",
+    "EU": null
+   },
+   "genre": "Puzzle",
+   "publisher": "Sega",
+   "developer": "Probe Software",
+   "desc": "Save as many of the green-haired walkers as you can, now on batteries.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Save as many of the green-haired walkers as you can, now on batteries.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Lemmings-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-12",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-02-05",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as レミングス at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "ecco-the-dolphin-game-gear",
+   "title": "Ecco the Dolphin",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "エコー・ザ・ドルフィン"
+   ],
+   "altTitles": {
+    "JP": "エコー・ザ・ドルフィン",
+    "EU": null
+   },
+   "genre": "Adventure",
+   "publisher": "Sega",
+   "developer": "Novotrade",
+   "desc": "The undersea Mega Drive adventure remade for 8-bit hardware.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The undersea Mega Drive adventure remade for 8-bit hardware.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Ecco-the-Dolphin-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-03-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as エコー・ザ・ドルフィン at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "shining-force-the-sword-of-hajya-game-gear",
+   "title": "Shining Force: The Sword of Hajya",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "aliases": [
+    "シャイニング・フォース外伝II 邪神の覚醒"
+   ],
+   "altTitles": {
+    "JP": "シャイニング・フォース外伝II 邪神の覚醒",
+    "EU": null
+   },
+   "genre": "Tactical role-playing",
+   "publisher": "Sega",
+   "developer": "Sonic! Software Planning",
+   "desc": "One of three Shining Force games made for the Game Gear, and the only one released in English at the time.",
+   "pick": {
+    "reason": "collector favourite",
+    "note": "One of three Shining Force games made for the Game Gear, and the only one released in English at the time.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Shining-Force-The-Sword-of-Hajya-USA.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No European release on this console is listed."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-06-25",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 5500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as シャイニング・フォース外伝II 邪神の覚醒 at ¥5,500."
+    }
+   ]
+  },
+  {
+   "id": "gunstar-heroes-game-gear",
+   "title": "Gunstar Heroes",
+   "platform": "gg",
+   "year": 1995,
+   "layer": "hand-picked",
+   "aliases": [
+    "ガンスターヒーローズ"
+   ],
+   "altTitles": {
+    "JP": "ガンスターヒーローズ",
+    "EU": null
+   },
+   "genre": "Run and gun",
+   "publisher": "Sega",
+   "developer": "M2",
+   "desc": "M2's handheld version of the Treasure classic, sold only in Japan.",
+   "pick": {
+    "reason": "collector favourite",
+    "note": "M2's handheld version of the Treasure classic, sold only in Japan.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Gunstar-Heroes-Japan.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No North American release on this console is listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No European release on this console is listed."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-03-24",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ガンスターヒーローズ at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "power-strike-ii-game-gear",
+   "title": "Power Strike II",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "GGアレスタII"
+   ],
+   "altTitles": {
+    "JP": "GGアレスタII",
+    "EU": null
+   },
+   "genre": "Shooter",
+   "publisher": "Sega",
+   "developer": "Compile",
+   "desc": "A Compile shooter known in Japan as GG Aleste II. It was not released in America.",
+   "pick": {
+    "reason": "collector favourite",
+    "note": "A Compile shooter known in Japan as GG Aleste II. It was not released in America.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Power-Strike-II.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No North American release on this console is listed."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-10-01",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as GGアレスタII at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "batman-returns-game-gear",
+   "title": "Batman Returns",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "aliases": [
+    "バットマンリターンズ"
+   ],
+   "altTitles": {
+    "JP": "バットマンリターンズ",
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Aspect",
+   "desc": "Sega's own 8-bit game of the 1992 film.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Sega's own 8-bit game of the 1992 film.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Batman-Returns-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "reference site",
+     "source": "Sega Retro, list of Game Gear games in the United States",
+     "note": "Sega Retro lists the US recommended price as $34.95. Taken from their list, not checked against the original source by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-10-23",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as バットマンリターンズ at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "jurassic-park-game-gear",
+   "title": "Jurassic Park",
+   "platform": "gg",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "ジュラシック・パーク"
+   ],
+   "altTitles": {
+    "JP": "ジュラシック・パーク",
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "Sega",
+   "developer": "Sega",
+   "desc": "The handheld game of the 1993 dinosaur film.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The handheld game of the 1993 dinosaur film.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Jurassic-Park-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-11",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1993-07-30",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ジュラシック・パーク at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "aladdin-game-gear",
+   "title": "Aladdin",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "aliases": [
+    "アラジン"
+   ],
+   "altTitles": {
+    "JP": "アラジン",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "SIMS",
+   "desc": "Not a cut-down Mega Drive game: SIMS made its own 8-bit take on the Disney film.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Not a cut-down Mega Drive game: SIMS made its own 8-bit take on the Disney film.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Aladdin-USA-Europe-Brazil-En.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-05",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-02",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-03-25",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as アラジン at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "the-lion-king-game-gear",
+   "title": "The Lion King",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "aliases": [
+    "ライオンキング"
+   ],
+   "altTitles": {
+    "JP": "ライオンキング",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Syrox Developments",
+   "desc": "Simba's 1994 film game in 8-bit form.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Simba's 1994 film game in 8-bit form.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Lion-King-The-USA.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-11-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-11-04",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-01-13",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ライオンキング at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "pac-man-game-gear",
+   "title": "Pac-Man",
+   "platform": "gg",
+   "year": 1991,
+   "layer": "hand-picked",
+   "aliases": [
+    "パックマン"
+   ],
+   "altTitles": {
+    "JP": "パックマン",
+    "EU": null
+   },
+   "genre": "Maze",
+   "publisher": "Namco",
+   "developer": "Namco",
+   "desc": "The arcade maze game in colour on a handheld, with two-player link cable support.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The arcade maze game in colour on a handheld, with two-player link cable support.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Pac-Man-USA.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1991",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No European release on this console is listed."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1991-01-29",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3500,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software_l.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as パックマン at ¥3,500."
+    }
+   ]
+  },
+  {
+   "id": "prince-of-persia-game-gear",
+   "title": "Prince of Persia",
+   "platform": "gg",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Domark",
+   "developer": "Domark",
+   "desc": "The hour-long race through the dungeons, on a console that ran for three to five hours a set of batteries.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The hour-long race through the dungeons, on a console that ran for three to five hours a set of batteries.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Prince-of-Persia-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release on this console is listed."
+    }
+   ]
+  },
+  {
+   "id": "mega-man-game-gear",
+   "title": "Mega Man",
+   "platform": "gg",
+   "year": 1995,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Action",
+   "publisher": "U.S. Gold",
+   "developer": "Freestyle",
+   "desc": "The Blue Bomber's Game Gear outing, released only in North America.",
+   "pick": {
+    "reason": "collector favourite",
+    "note": "The Blue Bomber's Game Gear outing, released only in North America.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Mega-Man-USA.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No European release on this console is listed."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release on this console is listed."
+    }
+   ]
+  },
+  {
+   "id": "dynamite-headdy-game-gear",
+   "title": "Dynamite Headdy",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "aliases": [
+    "ダイナマイトヘッディー"
+   ],
+   "altTitles": {
+    "JP": "ダイナマイトヘッディー",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Minato Giken",
+   "desc": "Treasure's head-throwing puppet, converted from the Mega Drive.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Treasure's head-throwing puppet, converted from the Mega Drive.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Dynamite-Headdy-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-09",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-10",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-08-05",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as ダイナマイトヘッディー at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "ristar-game-gear",
+   "title": "Ristar",
+   "platform": "gg",
+   "year": 1995,
+   "layer": "hand-picked",
+   "aliases": [
+    "リスター・ザ・シューティングスター"
+   ],
+   "altTitles": {
+    "JP": "リスター・ザ・シューティングスター",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Sega",
+   "developer": "Japan System House",
+   "desc": "The long-armed star's handheld game, released alongside the Mega Drive version.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "The long-armed star's handheld game, released alongside the Mega Drive version.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Ristar-World.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1995-02-16",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1995-01",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1995-02-17",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": 3800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.sega.jp/history/hard/gamegear/software.html",
+     "sourceType": "official publisher price list",
+     "source": "Sega Corporation, Sega Hard Encyclopedia software list",
+     "note": "Listed by Sega as リスター・ザ・シューティングスター at ¥3,800."
+    }
+   ]
+  },
+  {
+   "id": "micro-machines-game-gear",
+   "title": "Micro Machines",
+   "platform": "gg",
+   "year": 1994,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Racing",
+   "publisher": "Codemasters",
+   "developer": "Codemasters",
+   "desc": "Toy-sized racing across breakfast tables and workbenches.",
+   "pick": {
+    "reason": "cult classic",
+    "note": "Toy-sized racing across breakfast tables and workbenches.",
+    "researched": "2026-12-30",
+    "file": "data/sources/hand-picked/gg-2026-12-30.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/gg/Micro-Machines-USA-Europe.png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1994-03",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "A launch-period US price has not been found yet."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1994-03",
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-30",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release on this console is listed."
+    }
+   ]
   }
  ]
 }
