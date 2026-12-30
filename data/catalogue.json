@@ -18184,11 +18184,17 @@
      "date": "1998-09-12",
      "dateSource": "wikipedia",
      "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tekken_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-36/Playstation%20Plus%20%2336_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as September 1998.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tekken_3",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 36, September 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -20108,11 +20114,17 @@
      "date": "1998-08-28",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_War_Zone"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-36/Playstation%20Plus%20%2336_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as September 1998.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_War_Zone",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 36, September 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -24102,12 +24114,18 @@
      "currency": "GBP",
      "date": "1997-10-24",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Ace_Combat_2"
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-36/Playstation%20Plus%20%2336_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, about eleven months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Ace_Combat_2",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 36, September 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
