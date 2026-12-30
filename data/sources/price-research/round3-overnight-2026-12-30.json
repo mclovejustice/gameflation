@@ -40,12 +40,12 @@
   "platform": "ps1",
   "region": "UK",
   "currency": "GBP",
-  "amount": 49.99,
+  "amount": 44.99,
   "status": "documented",
   "sourceType": "magazine",
-  "source": "PlayStation Plus (UK) issue 40, January 1999",
-  "url": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
-  "note": "List price printed in the magazine's A to Z of PlayStation games, about nine months after the UK launch."
+  "source": "PlayStation Plus (UK) issue 31, early 1998",
+  "url": "https://archive.org/stream/playstation-plus-31/Playstation%20Plus%20%2331_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as April 1998. A list in issue 40, about nine months later, printed £49.99."
  },
  {
   "title": "Spyro the Dragon",

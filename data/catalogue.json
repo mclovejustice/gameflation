@@ -18473,14 +18473,14 @@
      "currency": "GBP",
      "date": "1998-04-29",
      "dateSource": "wikipedia",
-     "amount": 49.99,
+     "amount": 44.99,
      "status": "documented",
      "priceType": "price as stated in the source (see note)",
-     "evidence": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
-     "note": "List price printed in the magazine's A to Z of PlayStation games, about nine months after the UK launch.",
+     "evidence": "https://archive.org/stream/playstation-plus-31/Playstation%20Plus%20%2331_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as April 1998. A list in issue 40, about nine months later, printed £49.99.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_2",
      "sourceType": "magazine",
-     "source": "PlayStation Plus (UK) issue 40, January 1999",
+     "source": "PlayStation Plus (UK) issue 31, early 1998",
      "priceResearch": {
       "researched": "2026-12-30",
       "file": "data/sources/price-research/round3-overnight-2026-12-30.json"

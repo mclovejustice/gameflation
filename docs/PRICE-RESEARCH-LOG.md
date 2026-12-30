@@ -30,3 +30,4 @@ Unclear or did not work as written:
 - The method file suggests Mean Machines Sega and Nintendo Magazine System without archive.org ids, so each new series needs one search request first.
 
 Next to try: Mean Machines 9, 12 and 13; Nintendo Magazine System 17 to 21 and 27 (27 has a review-guide supplement). Mean Machines Sega may be a poor source for text searching, judging from one issue.
+2026-12-30 18:49 | playstation-plus-31 | read (review boxes) ; Resident Evil 2 UK corrected from 49.99 (issue 40) to 44.99, closer to launch | 1 | 0
