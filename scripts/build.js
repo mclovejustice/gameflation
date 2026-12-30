@@ -47,12 +47,13 @@ const BY_ID = Object.fromEntries(GAMES.map((g) => [g.id, g]));
 const YEARS = [...new Set(GAMES.map((g) => g.year))].sort((a, b) => a - b);
 const target = data.cpi.USD.target.period;
 const fmt = GF.fmtMoney;
-function storyBlock(e) {
+function storyBlock(e, bare) {
   if (!e) return '';
   const src = (id) => (typeof HISTORY.sources[id] === 'string' ? { title: HISTORY.sources[id], channel: 'Gaming Historian', handle: 'GamingHistorian' } : HISTORY.sources[id]);
   const links = e.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(src(id).title)}”</a>`).join(' and ');
   const who = [...new Map(e.source.map((id) => [src(id).channel, src(id)])).values()].map((c) => (c.handle ? `<a href="https://www.youtube.com/@${esc(c.handle)}" rel="noopener">${esc(c.channel)}</a>` : esc(c.channel))).join(' and ');
-  return `<section class="gf-story"><h2>The story behind it</h2>${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by ${who} on YouTube. Summary written by Gameflation; watch the video for the full story.</p></section>`;
+  const body = `${e.text.map((t) => `<p>${esc(t)}</p>`).join('')}<p class="gf-note gf-credit">Source: ${links} by ${who} on YouTube. Summary written by Gameflation; watch the video for the full story.</p>`;
+  return bare ? body : `<section class="gf-story"><h2>The story behind it</h2>${body}</section>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -335,9 +336,7 @@ function gamePage(g) {
   </div></details>
   ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="gf-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
-  ${g.desc || g.story ? `<h2>About the game</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}` : ''}
-  ${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}
-  ${storyBlock(HISTORY.games[g.id])}
+  ${g.desc || g.story || HISTORY.games[g.id] ? `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>` : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
   <p class="gf-actions">${addToChildhood([g.id], 'ADD TO MY CHILDHOOD LIST')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">

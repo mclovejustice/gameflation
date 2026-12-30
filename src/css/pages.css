@@ -54,3 +54,5 @@
 .gf-src>summary:focus-visible{outline:3px solid var(--yellow,#F7C948);outline-offset:2px}
 .gf-src>.gf-list{margin:0;padding:14px 16px 16px 34px}
 @media print{.gf-src>.gf-list{display:block}}
+
+.gf-about .gf-about-lead{font-weight:600;color:var(--text)}
