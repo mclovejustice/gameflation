@@ -18303,11 +18303,17 @@
      "date": "1997-12-05",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-35/Playstation%20Plus%20%2335_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, about eight months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 35, August 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",

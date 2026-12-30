@@ -574,5 +574,17 @@
   "source": "PlayStation Plus (UK) issue 33, mid 1998",
   "url": "https://archive.org/stream/playstation-plus-33/Playstation%20Plus%20%2333_djvu.txt",
   "note": "List price printed in the magazine's A to Z of PlayStation games, about six months after the UK launch."
+ },
+ {
+  "title": "Crash Bandicoot 2: Cortex Strikes Back",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 35, August 1998",
+  "url": "https://archive.org/stream/playstation-plus-35/Playstation%20Plus%20%2335_djvu.txt",
+  "note": "List price printed in the magazine's A to Z of PlayStation games, about eight months after the UK launch."
  }
 ]

@@ -85,3 +85,4 @@ Unclear or did not work as written:
 2026-12-30 22:19 | game-pro-issue-41-december-1992 | read (US; review boxes) | 3 | 0
 2026-12-30 22:20 | game-pro-issue-29-december-1991 | read (US; review boxes) | 4 | 0
 2026-12-30 22:21 | playstation-plus-33 | read (A to Z price directory and review boxes; shop advert lists rejected) | 1 | 0
+2026-12-30 22:22 | playstation-plus-35 | read (A to Z price directory and review boxes; shop advert lists rejected) | 1 | 0
