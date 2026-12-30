@@ -17853,11 +17853,17 @@
      "date": "1998-05-08",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as May 1998. A shop advert in the same issue asked £44.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 32, 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -21089,11 +21095,17 @@
      "date": "1998-04-03",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Need_for_Speed_III%3A_Hot_Pursuit"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
+     "note": "Price printed in the magazine's review, around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Need_for_Speed_III%3A_Hot_Pursuit",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 32, 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",

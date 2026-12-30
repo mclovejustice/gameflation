@@ -78,3 +78,4 @@ Unclear or did not work as written:
 2026-12-30 20:20 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | no usable prices (US; only two dollar prices in the scanned text) | 0 | 0
 2026-12-30 20:20 | playstation-plus-58 | read (UK; no usable prices for games we need: review boxes are for other games, price list is a shop advert) | 0 | 0
 2026-12-30 20:21 | playstation-plus-61 | read (UK; no usable prices: review boxes are for other games, price list is a shop advert) | 0 | 0
+2026-12-30 20:22 | playstation-plus-32 | read (UK; review boxes; shop adverts rejected; A to Z prices drifted; a £34.99 SCEE snowboarding box not clearly matched) | 2 | 0

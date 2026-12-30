@@ -394,5 +394,29 @@
   "source": "GamePro (US) issue 160, January 2002",
   "url": "https://archive.org/stream/game-pro-issue-160-january-2002/GamePro%20-%20Issue%20160%20-%20January%202002_djvu.txt",
   "note": "Price printed in the magazine's review box, about two months after the US launch."
+ },
+ {
+  "title": "Gran Turismo",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 32, 1998",
+  "url": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as May 1998. A shop advert in the same issue asked £44.99."
+ },
+ {
+  "title": "Need for Speed III: Hot Pursuit",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 32, 1998",
+  "url": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
+  "note": "Price printed in the magazine's review, around the UK launch."
  }
 ]
