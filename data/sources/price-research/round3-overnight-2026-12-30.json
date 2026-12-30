@@ -34,5 +34,29 @@
   "url": "https://archive.org/stream/nintendo-magazine-system-uk-26-november-1994/Nintendo%20Magazine%20System%20%28UK%29%2026%20November%201994_djvu.txt",
   "amount": 25.99,
   "note": "Price printed in the review of the Game Boy version, which gave the release as November 1994."
+ },
+ {
+  "title": "Resident Evil 2",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 40, January 1999",
+  "url": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
+  "note": "List price printed in the magazine's A to Z of PlayStation games, about nine months after the UK launch."
+ },
+ {
+  "title": "Spyro the Dragon",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 40, January 1999",
+  "url": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
+  "note": "List price printed in the magazine's A to Z of PlayStation games, about three months after the UK launch."
  }
 ]

@@ -18473,12 +18473,18 @@
      "currency": "GBP",
      "date": "1998-04-29",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_2"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, about nine months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 40, January 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -18784,11 +18790,17 @@
      "date": "1998-10-23",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro_the_Dragon"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-issue-040-january-1999/Playstation%20Plus%20Issue%20040%20%28January%201999%29_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, about three months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro_the_Dragon",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 40, January 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
