@@ -418,5 +418,29 @@
   "source": "PlayStation Plus (UK) issue 32, 1998",
   "url": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
   "note": "Price printed in the magazine's review, around the UK launch."
+ },
+ {
+  "title": "Bomberman 64",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 111, December 1997",
+  "url": "https://archive.org/stream/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US_djvu.txt",
+  "note": "Price printed in the magazine's review of the Nintendo 64 game, which gave the release as December 1997."
+ },
+ {
+  "title": "Cool Boarders 2",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 111, December 1997",
+  "url": "https://archive.org/stream/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as November 1997."
  }
 ]

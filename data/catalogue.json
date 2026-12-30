@@ -11923,11 +11923,17 @@
      "currency": "USD",
      "date": "1997",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US_djvu.txt",
+     "note": "Price printed in the magazine's review of the Nintendo 64 game, which gave the release as December 1997.",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 111, December 1997",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
@@ -22946,12 +22952,18 @@
      "currency": "USD",
      "date": "1997-11-11",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Cool_Boarders_2"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US/GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as November 1997.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Cool_Boarders_2",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 111, December 1997",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
