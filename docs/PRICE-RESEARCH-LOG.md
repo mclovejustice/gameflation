@@ -71,3 +71,4 @@ Unclear or did not work as written:
 2026-12-30 19:20 | Game_Players_Encyclopedia_of_Nintendo_Games_Vol_01 | no prices printed (US) | 0 | 0
 
 2026-12-30 19:45 | check | all 17 new UK prices from PlayStation Plus 31 to 55, plus Resident Evil 2, compared with the scans: all correct
+2026-12-30 20:15 | GamePro_Issue_113_December_1998 | read (US; review boxes, few print prices; shop adverts rejected) | 1 | 0

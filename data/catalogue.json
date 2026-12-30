@@ -24200,12 +24200,18 @@
      "currency": "USD",
      "date": "1998-10-07",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Test_Drive_5"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_113_December_1998/GamePro_Issue_113_December_1998_djvu.txt",
+     "note": "Price printed in the magazine's review box, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Test_Drive_5",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 113, December 1998",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "UK",
