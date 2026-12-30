@@ -106,5 +106,19 @@
   "source": "GamePro (US) issue 101, February 1997",
   "url": "https://archive.org/stream/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US/GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US_djvu.txt",
   "note": "Price printed in the magazine's review of the Nintendo 64 version, about two months after the US launch."
+ },
+ {
+  "title": "Devil Dice",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": null,
+  "status": "unknown",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 41, early 1999",
+  "url": "https://archive.org/stream/playstation-plus-41/Playstation%20Plus%20%2341_djvu.txt",
+  "note": "The magazine's review box printed £39.99, but shop adverts in this and the next issue sold the game for £29.99 to £31.50, so the figure is held until another source agrees.",
+  "heldAmount": 39.99,
+  "heldReason": "The magazine's review box printed £39.99, but shop adverts in this and the next issue sold the game for £29.99 to £31.50, so the figure is held until another source agrees."
  }
 ]
