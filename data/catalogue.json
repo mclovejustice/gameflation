@@ -21680,12 +21680,18 @@
      "currency": "GBP",
      "date": "1998-11",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-43/Playstation%20Plus%20%2343_djvu.txt",
+     "note": "Price printed in the magazine's review of the game, listed there as Rugrats, around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 43, spring 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -24244,11 +24250,17 @@
      "date": "1999-04-16",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/R4%3A_Ridge_Racer_Type_4"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-43/Playstation%20Plus%20%2343_djvu.txt",
+     "note": "Price printed in the magazine's review, around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/R4%3A_Ridge_Racer_Type_4",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 43, spring 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
@@ -24698,11 +24710,17 @@
      "date": "1999-06-25",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-43/Playstation%20Plus%20%2343_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as April 1999.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 43, spring 1999",
+     "priceResearch": {
+      "researched": "2026-12-30",
+      "file": "data/sources/price-research/round3-overnight-2026-12-30.json"
+     }
     },
     {
      "region": "JP",
