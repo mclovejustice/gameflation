@@ -514,5 +514,53 @@
   "source": "GamePro (US) issue 41, December 1992",
   "url": "https://archive.org/stream/game-pro-issue-41-december-1992/GamePro%20Issue%2041%20%28December%201992%29_djvu.txt",
   "note": "Price printed in the magazine's review, about four months after the US launch."
+ },
+ {
+  "title": "UN Squadron",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 29, December 1991",
+  "url": "https://archive.org/stream/game-pro-issue-29-december-1991/GamePro%20Issue%2029%20%28December%201991%29_djvu.txt",
+  "note": "Price printed in the magazine's review, about three months after the US launch."
+ },
+ {
+  "title": "Final Fight",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 29, December 1991",
+  "url": "https://archive.org/stream/game-pro-issue-29-december-1991/GamePro%20Issue%2029%20%28December%201991%29_djvu.txt",
+  "note": "Price printed in the magazine's review of the Super NES version, around the US launch."
+ },
+ {
+  "title": "Space Harrier",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 34.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 29, December 1991",
+  "url": "https://archive.org/stream/game-pro-issue-29-december-1991/GamePro%20Issue%2029%20%28December%201991%29_djvu.txt",
+  "note": "Price printed in the magazine's review of the Game Gear version, which gave the release as November 1991."
+ },
+ {
+  "title": "Pac-Man",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 29, December 1991",
+  "url": "https://archive.org/stream/game-pro-issue-29-december-1991/GamePro%20Issue%2029%20%28December%201991%29_djvu.txt",
+  "note": "Price printed in the magazine's review of the Game Gear version in December 1991."
  }
 ]
