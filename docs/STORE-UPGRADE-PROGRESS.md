@@ -26,7 +26,7 @@ Brief: "Gameflation gamer gift store", 29 December 2026. Branch `store-upgrade`.
 
 ## Not done yet
 - [ ] Verified Amazon product IDs for the 320 search links (queue: `scripts/store-asins.py`; Amazon is closed to the browser, Firecrawl is out of credits, Bright Data next).
-- [ ] Photos: 81 gifts without a working photo.
+- [ ] Photos: 5 gifts without a working photo (30 Dec 2026): patent-prints, womier-retro-75, etsy-master-sword, collector-craft-gb-tray, zelda-throw.
 - [ ] Mobile filter bottom sheet (currently a fold-away panel), sticky header.
 - [ ] Shared-wishlist default 1200 x 630 link preview image.
 - [ ] Poster: product photo only appears when the photo's host allows it; otherwise an initial tile.
