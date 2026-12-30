@@ -77,3 +77,4 @@ Unclear or did not work as written:
 2026-12-30 20:20 | game-pro-issue-160-january-2002 | read (US; review boxes; no price found for Dead or Alive 3, Crash Bandicoot: The Wrath of Cortex, Agent Under Fire) | 4 | 0
 2026-12-30 20:20 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | no usable prices (US; only two dollar prices in the scanned text) | 0 | 0
 2026-12-30 20:20 | playstation-plus-58 | read (UK; no usable prices for games we need: review boxes are for other games, price list is a shop advert) | 0 | 0
+2026-12-30 20:21 | playstation-plus-61 | read (UK; no usable prices: review boxes are for other games, price list is a shop advert) | 0 | 0
