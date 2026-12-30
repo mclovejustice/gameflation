@@ -1,0 +1,14 @@
+[
+ {
+  "title": "Sonic the Hedgehog",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Mean Machines (UK) issue 10, July 1991",
+  "url": "https://archive.org/stream/Mean_Machines_Issue_10_1991-07_EMAP_Images_GB/Mean_Machines_Issue_10_1991-07_EMAP_Images_GB_djvu.txt",
+  "note": "Price printed in the magazine's review, around the UK launch."
+ }
+]
