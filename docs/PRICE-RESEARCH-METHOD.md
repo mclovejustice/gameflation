@@ -15,3 +15,13 @@ US example — Microsoft, 8 November 2004\. Halo 2 standard \$49.99, limited \$5
 https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-madness-frenzy/
 
 4\. Save source URL, date, exact edition, territory and price type. Keep advertised prices separate from official RRPs. Follow Gameflation’s evidence labels. If text searches fail, search existing OCR for a whole batch and inspect only matching pages. Leave unresolved prices flagged.
+
+## Round 3 (30 Dec 2026): estimated prices, most famous games first
+
+- Working order: featured games, then by sales. Both US and UK.
+- Best UK source type: magazines that print a list price for every game. Full scanned text is on archive.org at `https://archive.org/stream/<id>/<file>_djvu.txt`. Fetch ONE issue per request and wait 40 seconds or more; several at once gets every request refused.
+- `64-magazine-NN` uses the file name `64 Magazine #NN_djvu.txt`. Tips pages print "Title: Publisher (£xx.xx)"; the directory at the back prints "Publisher, Reviewed, Price", but its titles and prices are in separate columns, so use an entry only when the title is unmistakable.
+- `official-uk-playstation-magazine-issue-0NN-...` review boxes print PRICE beside PUBLISHER and RELEASE DATE.
+- Not used: mail-order adverts, and list prices printed more than about a year after launch (ISS 64 fell from £64.99 to £34.99 inside six months).
+- Issues to read next: 64 Magazine 11 to 17, 22 to 37; Official UK PlayStation Magazine 20 to 27, 42, 48, 54, 63, 65; PlayStation Plus 24 to 60; CVG 1990 to 1999; Mean Machines 1 to 21; Mean Machines Sega; Nintendo Magazine System 22 to 45; Nintendo Game Zone 1 to 18; CVG Go! 2 to 24 for Game Boy.
+- US: Game Players and VideoGames & Computer Entertainment (1988 to 1995), Nintendo and Sony press releases (1996 on).
