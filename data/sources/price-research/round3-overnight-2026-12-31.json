@@ -1,0 +1,74 @@
+[
+ {
+  "title": "Dr. Mario",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 19.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Price printed in the magazine's holiday guide to Game Boy games, about two months after the US launch."
+ },
+ {
+  "title": "DuckTales",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Price printed in the magazine's holiday guide to Game Boy games, about a month after the US launch."
+ },
+ {
+  "title": "The Final Fantasy Legend",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 34.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Price printed in the magazine's holiday guide to Game Boy games, about three months after the US launch."
+ },
+ {
+  "title": "Qix",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 19.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Price printed in the magazine's holiday guide to Game Boy games, about seven months after the US launch."
+ },
+ {
+  "title": "The Bugs Bunny Crazy Castle",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 24.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Price printed in the magazine's holiday guide to Game Boy games, about nine months after the US launch."
+ },
+ {
+  "title": "Solar Striker",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 19.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+  "url": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+  "note": "Price printed in the magazine's holiday guide to Game Boy games, about ten months after the US launch."
+ }
+]

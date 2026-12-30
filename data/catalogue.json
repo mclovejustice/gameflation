@@ -15359,12 +15359,18 @@
      "currency": "USD",
      "date": "1990-10",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dr._Mario"
+     "amount": 19.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+     "note": "Price printed in the magazine's holiday guide to Game Boy games, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dr._Mario",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16564,12 +16570,18 @@
      "currency": "USD",
      "date": "1990-11",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/DuckTales_%28video_game%29"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+     "note": "Price printed in the magazine's holiday guide to Game Boy games, about a month after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/DuckTales_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16622,12 +16634,18 @@
      "currency": "USD",
      "date": "1990-09-30",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+     "note": "Price printed in the magazine's holiday guide to Game Boy games, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16795,12 +16813,18 @@
      "currency": "USD",
      "date": "1990-02-02",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Solar_Striker"
+     "amount": 19.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+     "note": "Price printed in the magazine's holiday guide to Game Boy games, about ten months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Solar_Striker",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16858,12 +16882,18 @@
      "currency": "USD",
      "date": "1990-05",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Qix"
+     "amount": 19.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+     "note": "Price printed in the magazine's holiday guide to Game Boy games, about seven months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Qix",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -17030,12 +17060,18 @@
      "currency": "USD",
      "date": "1990-03",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle"
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_017_December_1990/GamePro_Issue_017_December_1990_djvu.txt",
+     "note": "Price printed in the magazine's holiday guide to Game Boy games, about nine months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 17, December 1990, handheld holiday catalogue",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
