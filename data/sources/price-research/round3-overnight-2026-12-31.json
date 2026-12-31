@@ -1320,5 +1320,17 @@
   "source": "PlayStation Plus (UK) issue 32, 1998",
   "url": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
   "note": "List price printed in the magazine's A to Z of PlayStation games, about seven months after the UK launch."
+ },
+ {
+  "title": "NASCAR 98",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 36, 1998",
+  "url": "https://archive.org/stream/playstation-plus-36/Playstation%20Plus%20%2336_djvu.txt",
+  "note": "List price printed in the magazine's A to Z of PlayStation games, about ten months after the UK launch."
  }
 ]

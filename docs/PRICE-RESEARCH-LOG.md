@@ -194,3 +194,4 @@ Unclear or did not work as written:
 2026-12-31 20:24 | Computer_and_Video_Games_Issue_190_1997-09_EMAP_Images_GB | read (UK; few list prices; a passing GoldenEye 59.99 remark, ours is sourced at 49.99, left) | 0 | 0
 2026-12-31 20:25 | sega-pro-issue-036-september-1994 | read (UK; only shop adverts in the scanned text) | 0 | 0
 2026-12-31 20:27 | playstation-plus-32 | second look with word positions; A to Z games guide | 1 | 0
+2026-12-31 20:28 | playstation-plus-36 | second look with word positions; A to Z games guide; Parappa 29.99 not used (a year after launch) | 1 | 0

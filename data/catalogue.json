@@ -25920,12 +25920,18 @@
      "currency": "GBP",
      "date": "1997-11",
      "dateSource": "wikipedia",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/NASCAR_98"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-36/Playstation%20Plus%20%2336_djvu.txt",
+     "note": "List price printed in the magazine's A to Z of PlayStation games, about ten months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/NASCAR_98",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 36, 1998",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
