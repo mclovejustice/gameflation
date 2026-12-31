@@ -180,3 +180,6 @@ Unclear or did not work as written:
 2026-12-31 18:17 | Video_Games_Computer_Entertainment_Issue_54_July_1993 | read (US; review headers print 'For the Super NES ($49.95)', a format both finders miss: search for 'For the'; none for games we need) | 0 | 0
 2026-12-31 18:18 | Computer_and_Video_Games_Issue_192_1997-11_EMAP_Images_GB | read (UK; only shop adverts, no list prices) | 0 | 0
 2026-12-31 18:18 | nintendo-magazine-system-uk-24-september-1994 | read (UK; review boxes; Sparkster 49.99 and the other priced boxes are for games we do not list) | 0 | 0
+2026-12-31 18:20 | game-pro-issue-51-october-1993_202310 | read (US; review boxes; none for games we need; DuckTales 2 box says price not available) | 0 | 0
+2026-12-31 18:21 | GamePro_Issue_055_February_1994 | read (US; review and Sega CD preview boxes; priced boxes are for games or platforms we do not need) | 0 | 0
+2026-12-31 18:23 | playstation-plus-issue-24-september-1997 | read (UK; A to Z games guide; scan confuses 9 and 5, so 44.95 rows held; Resident Evil held, 13 months) | 2 | 4

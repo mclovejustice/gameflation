@@ -20415,11 +20415,17 @@
      "currency": "GBP",
      "date": "1996",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/playstation-plus-issue-24-september-1997",
+     "note": "Price printed beside the game in the magazine's own games guide, about 10 months after the UK launch.",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 24, September 1997, games guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -26632,12 +26638,18 @@
      "currency": "GBP",
      "date": "1997-03-06",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/2Xtreme"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/playstation-plus-issue-24-september-1997",
+     "note": "Price printed beside the game in the magazine's own games guide, about 6 months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/2Xtreme",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 24, September 1997, games guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
