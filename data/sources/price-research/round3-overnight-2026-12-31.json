@@ -836,5 +836,17 @@
   "source": "GamePro, issue 40, November 1992",
   "url": "https://archive.org/details/game-pro-issue-40-november-1992",
   "note": "$54.95 printed in GamePro's review box, November 1992, around the time of release."
+ },
+ {
+  "title": "ChuChu Rocket!",
+  "platform": "gba",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GBX, issue 1, July 2001",
+  "url": "https://archive.org/details/gbx-2001-07-01",
+  "note": "£29.99 printed in GBX's review box, July 2001, around the time of release."
  }
 ]

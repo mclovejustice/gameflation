@@ -65756,13 +65756,17 @@
      "currency": "GBP",
      "date": "2001-12-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/gbx-2001-07-01",
+     "sourceType": "magazine review",
+     "source": "GBX, issue 1, July 2001",
+     "note": "£29.99 printed in GBX's review box, July 2001, around the time of release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
