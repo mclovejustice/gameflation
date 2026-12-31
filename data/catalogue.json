@@ -69240,6 +69240,74 @@
      "note": "No Japanese release on this console is listed."
     }
    ]
+  },
+  {
+   "id": "action-52-nes",
+   "title": "Action 52",
+   "platform": "nes",
+   "year": 1992,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Compilation",
+   "publisher": "Active Enterprises",
+   "developer": "Active Enterprises",
+   "desc": "52 games on one unlicensed cartridge, with the $199 price printed on the front of the box.",
+   "pick": {
+    "reason": "price story",
+    "note": "52 games on one unlicensed cartridge, with the $199 price printed on the front of the box.",
+    "researched": "2026-12-31",
+    "file": "data/sources/hand-picked/nes-2026-12-31.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/nes/Action 52 (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-05",
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": 199,
+     "status": "verified",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/index.php?title=File:GamePro_US_034.pdf&page=16",
+     "sourceType": "price printed on the box, and magazine scan",
+     "source": "Front of the US box (Suggested Retail $199.00); GamePro, May 1992, Cutting Edge column",
+     "note": "The box front prints a suggested retail price of $199.00. GamePro's May 1992 issue also gives $199 suggested retail for this NES cartridge; both were checked by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sold in North America only."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "Sold in North America only."
+    }
+   ]
   }
  ]
 }

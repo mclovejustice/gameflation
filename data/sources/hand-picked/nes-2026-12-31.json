@@ -1,0 +1,19 @@
+[
+ {
+  "title": "Action 52",
+  "platform": "nes",
+  "altTitles": {"JP": null, "EU": null},
+  "publisher": "Active Enterprises",
+  "developer": "Active Enterprises",
+  "genre": "Compilation",
+  "whyPicked": "price story",
+  "whyNote": "52 games on one unlicensed cartridge, with the $199 price printed on the front of the box.",
+  "releases": [
+   {"region": "US", "date": "1992-05", "currency": "USD", "amount": 199.00, "status": "verified", "sourceType": "price printed on the box, and magazine scan", "source": "Front of the US box (Suggested Retail $199.00); GamePro, May 1992, Cutting Edge column", "url": "https://segaretro.org/index.php?title=File:GamePro_US_034.pdf&page=16", "note": "The box front prints a suggested retail price of $199.00. GamePro's May 1992 issue also gives $199 suggested retail for this NES cartridge; both were checked by us."},
+   {"region": "UK", "date": null, "currency": "GBP", "amount": null, "status": "not-released", "sourceType": null, "source": null, "url": null, "note": "Sold in North America only."},
+   {"region": "JP", "date": null, "currency": "JPY", "amount": null, "status": "not-released", "sourceType": null, "source": null, "url": null, "note": "Sold in North America only."}
+  ],
+  "reportedSales": null,
+  "salesSource": null
+ }
+]
