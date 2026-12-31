@@ -38,7 +38,7 @@ module.exports = function makeFranchisePages(ctx) {
       const g = e.ref ? BY_ID[e.ref] : null;
       const usd = e.usd != null ? e.usd : null;
       const adj = usd != null ? GF.adjust(usd, 'USD', e.year) : null;
-      return { title: e.title, year: e.year, usd, adj: adj ? adj.value : null, g, art: e.art, artW: e.artW, artH: e.artH };
+      return { title: e.title, year: e.year, usd, adj: adj ? adj.value : null, g, art: e.art, artW: e.artW, artH: e.artH, text: e.text, video: e.video, priceLabel: e.priceLabel };
     });
   }
   function alsoInCatalogue(f, list) {
@@ -77,13 +77,16 @@ module.exports = function makeFranchisePages(ctx) {
   function gameCard(e) {
     const g = e.g;
     const img = cover(g, 'fx-g-art', true) || ((e.art && artOk(e.art)) ? `<img class="fx-g-art" src="${esc(encodeURI(e.art))}" alt="${esc(e.title)} cover art" width="${e.artW || 480}" height="${e.artH || 480}" loading="lazy" decoding="async">` : '');
-    const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : '<span>US price not found yet</span>';
-    const story = g ? (EDITORIAL[g.id] || g.desc || '') : '';
+    const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : `<span>${e.priceLabel ? esc(e.priceLabel) : 'US price not found yet'}</span>`;
+    const story = g ? (EDITORIAL[g.id] || g.desc || '') : (e.text || '');
+    // Entries without a catalogue page carry their own text in franchises.json; `video` is a key in history.json sources.
+    if (e.video && !HISTORY.sources[e.video]) throw new Error(`franchises.json: unknown video ${e.video} on ${e.title}`);
+    const vid = !g && e.video ? HISTORY.sources[e.video] : null;
     const fact = g && Array.isArray(g.facts) && g.facts[0] ? fillAdj(g.facts[0].text) : '';
     const hist = g && HISTORY.games[g.id];
     const name = g ? `<a href="/games/${g.id}/">${esc(e.title)}</a>` : esc(e.title);
     return `<li class="fx-g"><div class="fx-g-top">${img || `<span class="fx-g-year" aria-hidden="true">${e.year}</span>`}<div class="fx-g-head"><span class="fx-chip">${e.year}</span><h3>${name}</h3>${g ? `<span class="fx-g-plat">${esc(PLAT[g.platform].name)}</span>` : ''}<span class="fx-g-price">${price}</span></div></div>
-${story ? `<p class="fx-g-story">${esc(story)}</p>` : ''}
+${story ? `<p class="fx-g-story">${esc(story)}</p>` : ''}${vid ? `<span class="fx-credit">Research: <a href="https://www.youtube.com/watch?v=${esc(e.video)}" rel="noopener">“${esc(vid.title || vid)}”</a> by ${esc(vid.channel || 'Gaming Historian')}</span>` : ''}
 ${fact ? `<div class="fx-g-fact"><span class="fx-tag">Did you know</span>${fact}</div>` : ''}
 ${hist ? `<div class="fx-g-fact"><span class="fx-tag">The story behind it</span>${esc(hist.text[0])} <a href="/games/${g.id}/">Read the rest</a><span class="fx-credit">Research: ${hist.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id].title || HISTORY.sources[id])}”</a>`).join(' and ')} by ${esc(HISTORY.sources[hist.source[0]].channel || 'Gaming Historian')}</span></div>` : ''}
 ${g ? `<a class="fx-g-more" href="/games/${g.id}/">Full price history</a>` : ''}</li>`;
