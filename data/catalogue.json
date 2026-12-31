@@ -7265,12 +7265,18 @@
      "currency": "GBP",
      "date": "1993-11-05",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo"
+     "amount": 62.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+     "note": "£62.99 printed in CVG's Christmas round-up of its reviews, January 1994, a few months after release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo",
+     "sourceType": "magazine review",
+     "source": "Computer and Video Games, issue 146, January 1994",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -7641,11 +7647,17 @@
      "date": "1993-09-24",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_All-Stars"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+     "note": "£49.99 printed in CVG's Christmas round-up of its reviews, January 1994, around the time of release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_All-Stars",
+     "sourceType": "magazine review",
+     "source": "Computer and Video Games, issue 146, January 1994",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11278,11 +11290,17 @@
      "date": "1993-10-29",
      "dateSource": "wikipedia",
      "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+     "note": "£59.99 printed in CVG's Christmas round-up of its reviews, January 1994, about three months after release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition",
+     "sourceType": "magazine review",
+     "source": "Computer and Video Games, issue 146, January 1994",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67428,13 +67446,17 @@
      "currency": "GBP",
      "date": "1993",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 32.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+     "sourceType": "magazine review",
+     "source": "Computer and Video Games, issue 146, January 1994",
+     "note": "£32.99 printed in CVG's Christmas round-up of its reviews, January 1994, within a year of release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68071,13 +68093,17 @@
      "currency": "GBP",
      "date": "1993-10",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+     "sourceType": "magazine review",
+     "source": "Computer and Video Games, issue 146, January 1994",
+     "note": "£29.99 printed in CVG's Christmas round-up of its reviews, January 1994, about three months after release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",

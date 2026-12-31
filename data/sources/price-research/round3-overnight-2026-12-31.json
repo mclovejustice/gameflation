@@ -934,5 +934,65 @@
   "source": "GamePro, issue 42, January 1993",
   "url": "https://archive.org/details/game-pro-issue-42-january-1993",
   "note": "$49.95 printed in GamePro's review box, January 1993, about the time of release."
+ },
+ {
+  "title": "Streets of Rage 2",
+  "platform": "gg",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 32.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Computer and Video Games, issue 146, January 1994",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+  "note": "£32.99 printed in CVG's Christmas round-up of its reviews, January 1994, within a year of release."
+ },
+ {
+  "title": "Ecco the Dolphin",
+  "platform": "gg",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Computer and Video Games, issue 146, January 1994",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+  "note": "£29.99 printed in CVG's Christmas round-up of its reviews, January 1994, about three months after release."
+ },
+ {
+  "title": "Street Fighter II Turbo",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 62.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Computer and Video Games, issue 146, January 1994",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+  "note": "£62.99 printed in CVG's Christmas round-up of its reviews, January 1994, a few months after release."
+ },
+ {
+  "title": "Super Mario All-Stars",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Computer and Video Games, issue 146, January 1994",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+  "note": "£49.99 printed in CVG's Christmas round-up of its reviews, January 1994, around the time of release."
+ },
+ {
+  "title": "Street Fighter II: Special Champion Edition",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "Computer and Video Games, issue 146, January 1994",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
+  "note": "£59.99 printed in CVG's Christmas round-up of its reviews, January 1994, about three months after release."
  }
 ]
