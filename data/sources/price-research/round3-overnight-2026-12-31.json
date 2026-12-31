@@ -338,5 +338,65 @@
   "source": "PlayStation Plus (UK) issue 53",
   "url": "https://archive.org/stream/playstation-plus-53/Playstation%20Plus%20%2353_djvu.txt",
   "note": "A price of 39.99 appears beside the description of this game in the magazine's A to Z list, but the match is not certain."
+ },
+ {
+  "title": "Syphon Filter 2",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 139, April 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-139-april-2000/GamePro%20Issue%20139%20%28April%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, about a month after the US launch."
+ },
+ {
+  "title": "WWF SmackDown!",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 139, April 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-139-april-2000/GamePro%20Issue%20139%20%28April%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, about a month after the US launch."
+ },
+ {
+  "title": "Tony Hawk's Pro Skater",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 139, April 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-139-april-2000/GamePro%20Issue%20139%20%28April%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box for the Nintendo 64 version, about a month after the US launch."
+ },
+ {
+  "title": "Ace Combat 3: Electrosphere",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 139, April 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-139-april-2000/GamePro%20Issue%20139%20%28April%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, about a month after the US launch."
+ },
+ {
+  "title": "Colin McRae Rally",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 139, April 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-139-april-2000/GamePro%20Issue%20139%20%28April%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, about two months after the US launch."
  }
 ]

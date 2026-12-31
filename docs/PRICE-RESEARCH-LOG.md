@@ -114,3 +114,4 @@ Unclear or did not work as written:
 2026-12-31 04:27 | playstation-plus-51 | read (UK; review boxes and Essential 101 list; shop adverts rejected; Devil Dice listed at 34.99 again, still held) | 1 | 0
 2026-12-31 06:15 | game-pro-issue-137-february-2000 | read (US; review boxes; priced boxes are for games we do not need) | 0 | 0
 2026-12-31 06:17 | playstation-plus-53 | read (UK; Essential 101 A to Z list; only needed game is Resident Evil 3, its 39.99 held until another issue confirms) | 0 | 1
+2026-12-31 06:19 | game-pro-issue-139-april-2000 | read (US; review boxes) | 5 | 0
