@@ -66,7 +66,8 @@
     "art": "/art/franchises/games/super-mario-5.webp",
     "artW": 256,
     "artH": 230,
-    "artSource": "Wikipedia: New Super Mario Bros."
+    "artSource": "Wikipedia: New Super Mario Bros.",
+    "text": "The first proper side-scrolling Mario since Yoshi's Island in 1995, and a whole generation had grown up in the gap. It went back to running right and jumping on things, then added a mushroom that made Mario big enough to smash through the level. It sold more than 30 million copies and is the best-selling game on the DS."
    },
    {
     "title": "Super Mario Galaxy",
@@ -77,7 +78,8 @@
     "art": "/art/franchises/games/super-mario-6.webp",
     "artW": 256,
     "artH": 362,
-    "artSource": "Wikipedia: Super Mario Galaxy"
+    "artSource": "Wikipedia: Super Mario Galaxy",
+    "text": "Mario had already gone 3D, so Nintendo's Tokyo team sent him into space. The idea of running all the way around a small round planet came from a GameCube demo called Super Mario 128, shown in 2000 and never sold as a game. It was also the first Mario with a full orchestra behind it."
    },
    {
     "title": "Super Mario Galaxy 2",
@@ -88,7 +90,8 @@
     "art": "/art/franchises/games/super-mario-7.webp",
     "artW": 250,
     "artH": 354,
-    "artSource": "Wikipedia: Super Mario Galaxy 2"
+    "artSource": "Wikipedia: Super Mario Galaxy 2",
+    "text": "This began as a souped-up edition of the first game, with the working title Super Mario Galaxy More. The team kept coming up with new ideas until it had outgrown that plan and become a sequel in its own right, two and a half years later. Yoshi came along for the ride."
    },
    {
     "title": "Super Mario 3D World",
@@ -99,7 +102,8 @@
     "art": "/art/franchises/games/super-mario-8.webp",
     "artW": 250,
     "artH": 353,
-    "artSource": "Wikipedia: Super Mario 3D World"
+    "artSource": "Wikipedia: Super Mario 3D World",
+    "text": "The one where Mario turns into a cat. The Super Bell lets him climb walls and scratch enemies, and up to four players can pile into the same level. It came out on the Wii U, which not many people owned, so far more copies were sold when it was reissued on the Switch."
    },
    {
     "title": "Super Mario Odyssey",
@@ -110,7 +114,8 @@
     "art": "/art/franchises/games/super-mario-9.webp",
     "artW": 300,
     "artH": 300,
-    "artSource": "Wikipedia: Super Mario Odyssey"
+    "artSource": "Wikipedia: Super Mario Odyssey",
+    "text": "After years of tighter, more linear levels, Odyssey went back to the big open playgrounds of Super Mario 64 and Sunshine. Mario's hat is alive, and throwing it at an enemy lets you take control of whatever it lands on. The team had so many odd ideas that a sandbox was the only way to fit them all in."
    },
    {
     "title": "Super Mario Bros. Wonder",
@@ -121,7 +126,8 @@
     "art": "/art/franchises/games/super-mario-10.webp",
     "artW": 298,
     "artH": 296,
-    "artSource": "Wikipedia: Super Mario Bros. Wonder"
+    "artSource": "Wikipedia: Super Mario Bros. Wonder",
+    "text": "Producer Takashi Tezuka wanted to reinvent 2D Mario, and he got his wish. Touch a Wonder Flower and the level loses its mind: pipes start crawling, the view flips, the rules change. It was the first new side-scrolling Mario in over a decade."
    }
   ]
  },
@@ -195,22 +201,22 @@
     "ref": "the-legend-of-zelda-majoras-mask-n64"
    },
    {
-    "title": "Wind Waker",
-    "year": 2002,
+    "title": "The Legend of Zelda: The Wind Waker",
+    "year": 2003,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "the-legend-of-zelda-the-wind-waker-gamecube",
     "art": "/art/franchises/games/the-legend-of-zelda-6.webp",
     "artW": 256,
     "artH": 309,
     "artSource": "Wikipedia: The Legend of Zelda: The Wind Waker"
    },
    {
-    "title": "Twilight Princess",
+    "title": "The Legend of Zelda: Twilight Princess",
     "year": 2006,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "the-legend-of-zelda-twilight-princess-gamecube",
     "art": "/art/franchises/games/the-legend-of-zelda-7.webp",
     "artW": 250,
     "artH": 354,
@@ -225,7 +231,8 @@
     "art": "/art/franchises/games/the-legend-of-zelda-8.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: The Legend of Zelda: Skyward Sword"
+    "artSource": "Wikipedia: The Legend of Zelda: Skyward Sword",
+    "text": "The very start of the Zelda story, explaining where the Master Sword came from. Link lives in a town floating above the clouds, and Zelda is his childhood friend rather than a princess. It took about five years to make and was built around swinging the Wii Remote like a sword."
    },
    {
     "title": "A Link Between Worlds",
@@ -236,7 +243,8 @@
     "art": "/art/franchises/games/the-legend-of-zelda-9.webp",
     "artW": 250,
     "artH": 250,
-    "artSource": "Wikipedia: The Legend of Zelda: A Link Between Worlds"
+    "artSource": "Wikipedia: The Legend of Zelda: A Link Between Worlds",
+    "text": "Shigeru Miyamoto asked for it to be set in the world of A Link to the Past, so this is the same map SNES players had learned in the early nineties, with new things in it. Link can flatten himself into a painting and slide along the walls. The project was shelved completely in 2010 when its team was moved elsewhere, then picked up again a year later."
    },
    {
     "title": "Breath of the Wild",
@@ -247,7 +255,8 @@
     "art": "/art/franchises/games/the-legend-of-zelda-10.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: The Legend of Zelda: Breath of the Wild"
+    "artSource": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+    "text": "Nintendo spent five years questioning everything people took for granted about Zelda. The answer looked a lot like the 1986 original: here is a huge world, go wherever you like. You can climb almost anything, and fire, wind and metal all behave the way you would expect. The Xenoblade studio, Monolith Soft, helped shape the landscape."
    },
    {
     "title": "Tears of the Kingdom",
@@ -258,7 +267,8 @@
     "art": "/art/franchises/games/the-legend-of-zelda-11.webp",
     "artW": 268,
     "artH": 372,
-    "artSource": "Wikipedia: The Legend of Zelda: Tears of the Kingdom"
+    "artSource": "Wikipedia: The Legend of Zelda: Tears of the Kingdom",
+    "text": "It started as a list of ideas for extra Breath of the Wild content that got too big. The hook is building: glue planks, wheels and fans together and see whether it flies. The team had been watching what players were posting online and wanted to encourage even more of it."
    },
    {
     "title": "Echoes of Wisdom",
@@ -271,7 +281,8 @@
     "artH": 112,
     "artSource": "Wikipedia: The Legend of Zelda: Echoes of Wisdom",
     "priceNote": "Released 26 September 2024 on Nintendo Switch at $59.99.",
-    "priceSource": "https://www.gamesradar.com/games/the-legend-of-zelda/the-legend-of-zelda-echoes-of-wisdom-guide"
+    "priceSource": "https://www.gamesradar.com/games/the-legend-of-zelda/the-legend-of-zelda-echoes-of-wisdom-guide",
+    "text": "Nearly forty years into a series named after her, Zelda finally got to be the hero of a main game. She makes copies of things she has seen, from beds to monsters, and uses them to fight and climb. It shares its toy-like look with the 2019 Link's Awakening remake, made by the same partner studio, Grezzo."
    },
    {
     "title": "Ocarina of Time (Switch 2 remake)",
@@ -284,7 +295,8 @@
     "art": "/art/franchises/games/the-legend-of-zelda-12.jpg",
     "artW": 112,
     "artH": 112,
-    "artSource": "Wikipedia: The Legend of Zelda: Ocarina of Time (2026 video game)"
+    "artSource": "Wikipedia: The Legend of Zelda: Ocarina of Time (2026 video game)",
+    "text": "Nintendo rebuilt its most celebrated game for Zelda's 40th anniversary, partly so that younger developers could learn how the older ones were made. The look borrows from puppet shows and practical film effects, and the story has been expanded. It sold 5.2 million copies in four days."
    }
   ]
  },
@@ -376,7 +388,8 @@
     "art": "/art/franchises/games/final-fantasy-8.webp",
     "artW": 250,
     "artH": 310,
-    "artSource": "Wikipedia: Final Fantasy XIII"
+    "artSource": "Wikipedia: Final Fantasy XIII",
+    "text": "Six years passed between the start of development and the game reaching shops outside Japan. The lead is Lightning, a former soldier who takes on her own government to save her sister. It is also the one fans still argue about, mostly because of how long it keeps you walking in a straight line."
    },
    {
     "title": "Final Fantasy XV",
@@ -387,7 +400,8 @@
     "art": "/art/franchises/games/final-fantasy-9.webp",
     "artW": 281,
     "artH": 355,
-    "artSource": "Wikipedia: Final Fantasy XV"
+    "artSource": "Wikipedia: Final Fantasy XV",
+    "text": "It was announced in 2006 as a PlayStation 3 spin-off called Final Fantasy Versus XIII and finally arrived ten years later as a main game with a new number. Four friends drive across an open world, camp out and cook dinner in between fighting an empire."
    },
    {
     "title": "Final Fantasy VII Remake",
@@ -398,7 +412,8 @@
     "art": "/art/franchises/games/final-fantasy-10.webp",
     "artW": 264,
     "artH": 377,
-    "artSource": "Wikipedia: Final Fantasy VII Remake"
+    "artSource": "Wikipedia: Final Fantasy VII Remake",
+    "text": "Fans had been asking for this for years, and Square Enix gave them only the beginning of it. The whole game takes place in Midgar, the city that filled the first few hours in 1997, and it is the first of three parts. Menus and turns gave way to real-time fighting."
    },
    {
     "title": "Final Fantasy XVI",
@@ -409,7 +424,8 @@
     "art": "/art/franchises/games/final-fantasy-11.webp",
     "artW": 300,
     "artH": 330,
-    "artSource": "Wikipedia: Final Fantasy XVI"
+    "artSource": "Wikipedia: Final Fantasy XVI",
+    "text": "The most grown-up and most action-heavy of the lot. You control one man, Clive, with everyone else looking after themselves, and the big set pieces are fights between summoned monsters the size of mountains. It was the first main Final Fantasy made for the PlayStation 5."
    }
   ]
  },
@@ -459,7 +475,9 @@
     "art": "/art/franchises/games/sonic-the-hedgehog-2.webp",
     "artW": 242,
     "artH": 409,
-    "artSource": "Wikipedia: Sonic CD"
+    "artSource": "Wikipedia: Sonic CD",
+    "text": "The animated opening alone took up about 13 megabytes, more than eight times the size of an average cartridge. Director Naoto Oshima turned down the first music demos for being too ordinary, so the composers studied house and techno, from Frankie Knuckles to The KLF, and built the soundtrack out of club sounds.",
+    "video": "yVZR9ecdsAw"
    },
    {
     "title": "Sonic the Hedgehog 3",
@@ -505,7 +523,8 @@
     "art": "/art/franchises/games/sonic-the-hedgehog-8.webp",
     "artW": 295,
     "artH": 337,
-    "artSource": "Wikipedia: Sonic Generations"
+    "artSource": "Wikipedia: Sonic Generations",
+    "text": "A 20th birthday party where the guest of honour turns up twice. The chubby Sonic of the Mega Drive plays from the side, the taller modern one runs in 3D, and between them they visit remade levels from right across the series."
    },
    {
     "title": "Sonic Mania",
@@ -516,7 +535,8 @@
     "art": "/art/franchises/games/sonic-the-hedgehog-9.webp",
     "artW": 300,
     "artH": 333,
-    "artSource": "Wikipedia: Sonic Mania"
+    "artSource": "Wikipedia: Sonic Mania",
+    "text": "Sega handed Sonic to the fans, and it worked. Christian Whitehead and his team came out of the fan-game scene, and they made the Mega Drive sequel people had wanted since 1994, with old zones rebuilt and new ones that fit right in. It sold a million copies in its first year."
    },
    {
     "title": "Sonic Frontiers",
@@ -527,7 +547,8 @@
     "art": "/art/franchises/games/sonic-the-hedgehog-10.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: Sonic Frontiers"
+    "artSource": "Wikipedia: Sonic Frontiers",
+    "text": "Sonic gets wide open islands to run around in instead of a line of levels. The shorter, faster stages are still there, hidden inside a place called Cyber Space. Sonic Team started looking for a new direction after Sonic Forces in 2017, and this was the result."
    }
   ]
  },
@@ -598,7 +619,8 @@
     "art": "/art/franchises/games/mega-man-5.webp",
     "artW": 250,
     "artH": 183,
-    "artSource": "Wikipedia: Mega Man 7"
+    "artSource": "Wikipedia: Mega Man 7",
+    "text": "The original Mega Man finally made it to the SNES, by which time his cooler younger brother X had already been there for two games. The sprites were bigger and the robots more cartoonish. Its creators have said it was made in a hurry."
    },
    {
     "title": "Mega Man X4",
@@ -609,7 +631,8 @@
     "art": "/art/franchises/games/mega-man-6.webp",
     "artW": 295,
     "artH": 338,
-    "artSource": "Wikipedia: Mega Man X4"
+    "artSource": "Wikipedia: Mega Man X4",
+    "text": "The first X game built for the PlayStation and Saturn, and the first to let you play the whole thing as Zero. X shoots from a distance and Zero has to get close with his sword, so it is really two games in one. The anime cutscenes are remembered for some gloriously bad English voice acting."
    },
    {
     "title": "Mega Man 9",
@@ -620,7 +643,8 @@
     "art": "/art/franchises/games/mega-man-7.webp",
     "artW": 219,
     "artH": 260,
-    "artSource": "Wikipedia: Mega Man 9"
+    "artSource": "Wikipedia: Mega Man 9",
+    "text": "In 2008, with everybody else chasing high definition, Capcom made a brand new NES game. It looks, sounds and punishes you like it is 1988, with Mega Man back to his most basic moves. It was also the first in the series you could only download."
    },
    {
     "title": "Mega Man 10",
@@ -631,7 +655,8 @@
     "art": "/art/franchises/games/mega-man-8.webp",
     "artW": 250,
     "artH": 333,
-    "artSource": "Wikipedia: Mega Man 10"
+    "artSource": "Wikipedia: Mega Man 10",
+    "text": "The joke in Mega Man 9 went down so well that Capcom did it again, 8-bit graphics and all. A robot flu called Roboenza is going around, and you can play as Mega Man or Proto Man. It was the last new game in the series for eight years."
    },
    {
     "title": "Mega Man 11",
@@ -642,7 +667,8 @@
     "art": "/art/franchises/games/mega-man-9.webp",
     "artW": 295,
     "artH": 338,
-    "artSource": "Wikipedia: Mega Man 11"
+    "artSource": "Wikipedia: Mega Man 11",
+    "text": "The comeback after eight quiet years, and the first without longtime producer Keiji Inafune, who had left Capcom. It moved to a modern cartoon look and added a gear system that slows time or powers up your shots. It has since sold more than two million copies, the most of any Mega Man game."
    }
   ]
  },
@@ -684,11 +710,11 @@
     "ref": "castlevania-ii-simons-quest-nes"
    },
    {
-    "title": "Castlevania III",
+    "title": "Castlevania III: Dracula's Curse",
     "year": 1990,
     "usd": 44.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "castlevania-iii-draculas-curse-nes",
     "art": "/art/franchises/games/castlevania-2.webp",
     "artW": 277,
     "artH": 377,
@@ -724,25 +750,27 @@
     "art": "/art/franchises/games/castlevania-6.webp",
     "artW": 382,
     "artH": 261,
-    "artSource": "Wikipedia: Castlevania (1999 video game)"
+    "artSource": "Wikipedia: Castlevania (1999 video game)",
+    "text": "Konami nicknamed it Dracula 3D. It was planned with four heroes, but deadlines cut that to two: Reinhardt Schneider with a whip and Carrie Fernandez with magic. One of the dropped characters ended up as a Frankenstein-style boss. Spend more than 30,000 gold at the demon shopkeeper's and he comes for your soul near the end.",
+    "video": "pGlUVr3nFS4"
    },
    {
-    "title": "Circle of the Moon",
+    "title": "Castlevania: Circle of the Moon",
     "year": 2001,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "castlevania-circle-of-the-moon-gba",
     "art": "/art/franchises/games/castlevania-7.webp",
     "artW": 277,
     "artH": 266,
     "artSource": "Wikipedia: Castlevania: Circle of the Moon"
    },
    {
-    "title": "Aria of Sorrow",
+    "title": "Castlevania: Aria of Sorrow",
     "year": 2003,
     "usd": 29.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "castlevania-aria-of-sorrow-gba",
     "art": "/art/franchises/games/castlevania-8.webp",
     "artW": 256,
     "artH": 256,
@@ -757,7 +785,9 @@
     "art": "/art/franchises/games/castlevania-9.webp",
     "artW": 332,
     "artH": 301,
-    "artSource": "Wikipedia: Castlevania: Dawn of Sorrow"
+    "artSource": "Wikipedia: Castlevania: Dawn of Sorrow",
+    "text": "Soma Cruz still steals the souls of the monsters he beats, and now the DS stylus gets involved: finishing off a boss means tracing a magic seal on the screen before it recovers. A cult wants to bring Dracula back by getting rid of Soma. Finish it and Julius mode opens up, with Alucard and Yoko along for the ride.",
+    "video": "qeCORlif1H0"
    },
    {
     "title": "Order of Ecclesia",
@@ -768,7 +798,9 @@
     "art": "/art/franchises/games/castlevania-10.webp",
     "artW": 256,
     "artH": 230,
-    "artSource": "Wikipedia: Castlevania: Order of Ecclesia"
+    "artSource": "Wikipedia: Castlevania: Order of Ecclesia",
+    "text": "Shanoa fights with glyphs, magic symbols she absorbs and combines, so there is no whip and no Belmont in the lead. Beating it unlocks a mode where you play as Albus, the friend who stole them. It collected more awards than any other handheld Castlevania.",
+    "video": "qeCORlif1H0"
    },
    {
     "title": "Lords of Shadow",
@@ -779,7 +811,8 @@
     "art": "/art/franchises/games/castlevania-11.webp",
     "artW": 256,
     "artH": 315,
-    "artSource": "Wikipedia: Castlevania: Lords of Shadow"
+    "artSource": "Wikipedia: Castlevania: Lords of Shadow",
+    "text": "The Spanish studio MercurySteam started the story again from scratch. It was first announced without a word about Castlevania, and only later revealed to be one. Gabriel Belmont sets out in the Middle Ages to bring his wife back from the dead, and climbs a few giants along the way."
    }
   ]
  },
@@ -807,6 +840,20 @@
   "entries": "8 mainline",
   "games": [
    {
+    "title": "Street Fighter",
+    "year": 1987,
+    "usd": null,
+    "usdStatus": "unknown",
+    "ref": null,
+    "priceLabel": "Arcade machine, paid for by the coin",
+    "art": "/art/franchises/games/street-fighter-1987.webp",
+    "artW": 512,
+    "artH": 430,
+    "artSource": "libretro-thumbnails (MAME): Street Fighter (US) arcade flyer",
+    "text": "The one almost nobody talks about. Takashi Nishiyama had made Kung-Fu Master at another company before Capcom hired him, and he took his inspiration here from Enter the Dragon. It introduced Ryu and Ken and the hidden special moves. The first machines had pressure-sensitive pads you had to thump, which caused more trouble than fun and were replaced by the six buttons everyone knows.",
+    "video": "USC6c9Dtak8"
+   },
+   {
     "title": "Street Fighter II",
     "year": 1992,
     "usd": 69.99,
@@ -816,7 +863,8 @@
     "art": "/art/franchises/games/street-fighter-0.webp",
     "artW": 480,
     "artH": 341,
-    "artSource": "libretro-thumbnails: Street Fighter II (USA), SNES"
+    "artSource": "libretro-thumbnails: Street Fighter II (USA), SNES",
+    "text": "Almost everything a fighting game does today started here: a line-up of fighters who all play differently, special moves worth learning by heart, and combos. The arcade machine arrived in 1991, designed by Yoshiki Okamoto and Akira Yasuda, who had just worked on Final Fight. The SNES version followed in 1992 and gave a lot of people their reason to own one."
    },
    {
     "title": "Street Fighter II Turbo",
@@ -841,7 +889,8 @@
     "art": "/art/franchises/games/street-fighter-3.webp",
     "artW": 277,
     "artH": 359,
-    "artSource": "Wikipedia: Street Fighter Alpha"
+    "artSource": "Wikipedia: Street Fighter Alpha",
+    "text": "Capcom had spent four years updating Street Fighter II, so this was the first completely new one since 1991. It goes back in time, with younger versions of Ryu, Ken and Chun-Li and some old faces from the first game and Final Fight, all drawn like an anime."
    },
    {
     "title": "Street Fighter Alpha 2",
@@ -873,7 +922,8 @@
     "art": "/art/franchises/games/street-fighter-7.webp",
     "artW": 250,
     "artH": 348,
-    "artSource": "Wikipedia: Street Fighter IV"
+    "artSource": "Wikipedia: Street Fighter IV",
+    "text": "The series had been silent for so long that plenty of people thought fighting games were finished. This brought both back. The fighters became 3D models but the fighting stayed flat, and the original cast from Street Fighter II was all there. Every version put together has sold more than nine million."
    },
    {
     "title": "Street Fighter V",
@@ -884,7 +934,8 @@
     "art": "/art/franchises/games/street-fighter-8.webp",
     "artW": 300,
     "artH": 298,
-    "artSource": "Wikipedia: Street Fighter V"
+    "artSource": "Wikipedia: Street Fighter V",
+    "text": "It had a rough start in 2016, with so little to do on your own that sales missed Capcom's target. Years of updates turned it around. With about eight million sold, it has now overtaken the original Street Fighter II as the best-selling Street Fighter on home consoles."
    },
    {
     "title": "Street Fighter 6",
@@ -895,7 +946,8 @@
     "art": "/art/franchises/games/street-fighter-9.webp",
     "artW": 282,
     "artH": 354,
-    "artSource": "Wikipedia: Street Fighter 6"
+    "artSource": "Wikipedia: Street Fighter 6",
+    "text": "This one was built to let newcomers in. There is a simple control scheme that does the hard moves for you, and a World Tour mode where your own made-up fighter wanders a city picking fights. Players on different consoles can face each other, too."
    }
   ]
  },
@@ -966,14 +1018,16 @@
     "art": "/art/franchises/games/mortal-kombat-5.webp",
     "artW": 288,
     "artH": 300,
-    "artSource": "Wikipedia: Mortal Kombat 4"
+    "artSource": "Wikipedia: Mortal Kombat 4",
+    "text": "Mortal Kombat's first step into 3D. You could sidestep, pick up rocks to throw and pull out a weapon mid-fight. With no more actors being filmed in costume, animation became much easier, though the size of the team made it a long, hard project. It dropped the sillier jokes and went back to being grim.",
+    "video": "Gm9gTQ-N9FY"
    },
    {
-    "title": "Deadly Alliance",
+    "title": "Mortal Kombat: Deadly Alliance",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "mortal-kombat-deadly-alliance-ps2",
     "art": "/art/franchises/games/mortal-kombat-6.webp",
     "artW": 233,
     "artH": 350,
@@ -988,7 +1042,9 @@
     "art": "/art/franchises/games/mortal-kombat-7.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: Mortal Kombat: Deception"
+    "artSource": "Wikipedia: Mortal Kombat: Deception",
+    "text": "It has chess in it, played with fighters who battle for every square, and a puzzle game as well. Konquest mode became a full adventure starring Shujinko, a monk tricked into collecting artefacts for the wrong side. If you were losing, you could finish yourself off first and rob your opponent of the pleasure. It was Midway's fastest-selling game at the time.",
+    "video": "Gm9gTQ-N9FY"
    },
    {
     "title": "Mortal Kombat (2011)",
@@ -999,7 +1055,8 @@
     "art": "/art/franchises/games/mortal-kombat-8.webp",
     "artW": 300,
     "artH": 332,
-    "artSource": "Wikipedia: Mortal Kombat (2011 video game)"
+    "artSource": "Wikipedia: Mortal Kombat (2011 video game)",
+    "text": "Midway had gone bust and the team, now called NetherRealm and owned by Warner Bros., started over. Raiden sends a warning to his past self and the first three games play out again, differently. Fights went back to a flat plane, X-ray moves showed the bones breaking, and it sold a million in its first month."
    },
    {
     "title": "Mortal Kombat X",
@@ -1010,7 +1067,8 @@
     "art": "/art/franchises/games/mortal-kombat-9.webp",
     "artW": 274,
     "artH": 364,
-    "artSource": "Wikipedia: Mortal Kombat X"
+    "artSource": "Wikipedia: Mortal Kombat X",
+    "text": "The story jumps forward 25 years, so the old heroes now have grown-up children in the fight, including Cassie Cage, daughter of Johnny and Sonya. Every character comes in three versions with different moves. It was the first Mortal Kombat made for the PlayStation 4 and Xbox One."
    },
    {
     "title": "Mortal Kombat 11",
@@ -1021,7 +1079,8 @@
     "art": "/art/franchises/games/mortal-kombat-10.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Mortal Kombat 11"
+    "artSource": "Wikipedia: Mortal Kombat 11",
+    "text": "Time gets broken, and the young versions of the cast meet their older selves. It slowed the pace down, put the weight on choosing your moment, and let you change each fighter's gear. Later updates brought back stage fatalities and friendships for the first time in years."
    },
    {
     "title": "Mortal Kombat 1",
@@ -1032,7 +1091,8 @@
     "art": "/art/franchises/games/mortal-kombat-11.webp",
     "artW": 288,
     "artH": 346,
-    "artSource": "Wikipedia: Mortal Kombat 1"
+    "artSource": "Wikipedia: Mortal Kombat 1",
+    "text": "The number is not a mistake. Liu Kang became a god at the end of Mortal Kombat 11 and built the universe again his own way, so everyone starts over with a new past. A second fighter can jump in to help you in the middle of a combo."
    }
   ]
  },
@@ -1088,11 +1148,11 @@
     "ref": "resident-evil-code-veronica-dreamcast"
    },
    {
-    "title": "Resident Evil 0",
+    "title": "Resident Evil Zero",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "resident-evil-zero-gamecube",
     "art": "/art/franchises/games/resident-evil-4.webp",
     "artW": 259,
     "artH": 345,
@@ -1114,7 +1174,8 @@
     "art": "/art/franchises/games/resident-evil-6.webp",
     "artW": 256,
     "artH": 314,
-    "artSource": "Wikipedia: Resident Evil 5"
+    "artSource": "Wikipedia: Resident Evil 5",
+    "text": "The first one designed to be played by two people from start to finish. Chris Redfield, by now the size of a wardrobe, works alongside Sheva Alomar in Africa. It leans much harder on shooting than scares, and it sold in enormous numbers anyway."
    },
    {
     "title": "Resident Evil 7",
@@ -1125,7 +1186,8 @@
     "art": "/art/franchises/games/resident-evil-7.webp",
     "artW": 250,
     "artH": 370,
-    "artSource": "Wikipedia: Resident Evil 7: Biohazard"
+    "artSource": "Wikipedia: Resident Evil 7: Biohazard",
+    "text": "After two games of explosions, Capcom locked the doors and turned the lights off. You are Ethan Winters, looking for your missing wife in a rotting Louisiana house, and the family who live there want you to stay for dinner. It was the first main game seen through the character's own eyes."
    },
    {
     "title": "Resident Evil 2 Remake",
@@ -1136,7 +1198,8 @@
     "art": "/art/franchises/games/resident-evil-8.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Resident Evil 2 (2019 video game)"
+    "artSource": "Wikipedia: Resident Evil 2 (2019 video game)",
+    "text": "Capcom had thought about remaking this back in 2002, but producer Shinji Mikami did not want to take people away from Resident Evil 4. Seventeen years later they did it properly, with an over-the-shoulder camera, wet streets, and a Mr. X who follows you around the police station and will not stop."
    },
    {
     "title": "Resident Evil Village",
@@ -1147,7 +1210,8 @@
     "art": "/art/franchises/games/resident-evil-9.webp",
     "artW": 250,
     "artH": 375,
-    "artSource": "Wikipedia: Resident Evil Village"
+    "artSource": "Wikipedia: Resident Evil Village",
+    "text": "Ethan's quiet life ends when his baby daughter is taken to a snowy village run by four monstrous lords. One of them, the very tall Lady Dimitrescu, was famous on the internet before the game even came out. It mixes the scares of Resident Evil 7 with the shooting of 4."
    },
    {
     "title": "Resident Evil 4 Remake",
@@ -1158,7 +1222,8 @@
     "art": "/art/franchises/games/resident-evil-10.webp",
     "artW": 259,
     "artH": 388,
-    "artSource": "Wikipedia: Resident Evil 4 (2023 video game)"
+    "artSource": "Wikipedia: Resident Evil 4 (2023 video game)",
+    "text": "How do you remake one of the most admired games ever made? Carefully. Leon is still rescuing the president's daughter from a village in Spain, but Ashley is far better written, the knife can stop a chainsaw, and the story has been reworked. It has now outsold the original."
    },
    {
     "title": "Resident Evil 9: Requiem",
@@ -1169,7 +1234,8 @@
     "art": "/art/franchises/games/resident-evil-11.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Resident Evil Requiem"
+    "artSource": "Wikipedia: Resident Evil Requiem",
+    "text": "The ninth main game, and the return of an older Leon Kennedy, last seen in a big role in 2012. He shares the story with a second lead, and both can be played in first or third person. It was directed by Koshi Nakanishi, who made Resident Evil 7."
    }
   ]
  },
@@ -1211,11 +1277,11 @@
     "ref": "gran-turismo-2-ps1"
    },
    {
-    "title": "Gran Turismo 3",
+    "title": "Gran Turismo 3: A-Spec",
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "gran-turismo-3-a-spec-ps2",
     "art": "/art/franchises/games/gran-turismo-2.webp",
     "artW": 268,
     "artH": 372,
@@ -1237,7 +1303,8 @@
     "art": "/art/franchises/games/gran-turismo-4.webp",
     "artW": 296,
     "artH": 336,
-    "artSource": "Wikipedia: Gran Turismo 5 Prologue"
+    "artSource": "Wikipedia: Gran Turismo 5 Prologue",
+    "text": "A taster with a price tag. Sony sold this slice of Gran Turismo 5 while people waited for the real thing, which took another couple of years. They clearly did not mind: it sold more than five million copies."
    },
    {
     "title": "Gran Turismo 5",
@@ -1248,7 +1315,8 @@
     "art": "/art/franchises/games/gran-turismo-5.webp",
     "artW": 256,
     "artH": 295,
-    "artSource": "Wikipedia: Gran Turismo 5"
+    "artSource": "Wikipedia: Gran Turismo 5",
+    "text": "By the time it arrived in 2010, the wait had become a running joke. It was the first main entry with online racing, for up to 16 players, and it added NASCAR, rally and Super GT cars. It is the best-selling exclusive on the PlayStation 3."
    },
    {
     "title": "Gran Turismo 6",
@@ -1259,7 +1327,8 @@
     "art": "/art/franchises/games/gran-turismo-6.webp",
     "artW": 250,
     "artH": 288,
-    "artSource": "Wikipedia: Gran Turismo 6"
+    "artSource": "Wikipedia: Gran Turismo 6",
+    "text": "A PlayStation 3 game that came out a few weeks after the PlayStation 4 did, which did it no favours. It polished what Gran Turismo 5 had started, added officially approved FIA content, and even let you drive on the Moon."
    },
    {
     "title": "Gran Turismo 7",
@@ -1270,7 +1339,8 @@
     "art": "/art/franchises/games/gran-turismo-7.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Gran Turismo 7"
+    "artSource": "Wikipedia: Gran Turismo 7",
+    "text": "A return to buying a second-hand hatchback and working your way up, with a café that sends you out to collect cars and tells you their history. An update soon after launch made the best cars much slower to earn. Players were furious, and series creator Kazunori Yamauchi apologised and handed out credits."
    }
   ]
  },
@@ -1305,11 +1375,11 @@
     "ref": "crash-bandicoot-ps1"
    },
    {
-    "title": "Crash Bandicoot 2",
+    "title": "Crash Bandicoot 2: Cortex Strikes Back",
     "year": 1997,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "crash-bandicoot-2-cortex-strikes-back-ps1",
     "art": "/art/franchises/games/crash-bandicoot-1.webp",
     "artW": 300,
     "artH": 303,
@@ -1352,7 +1422,8 @@
     "art": "/art/franchises/games/crash-bandicoot-6.webp",
     "artW": 252,
     "artH": 319,
-    "artSource": "Wikipedia: Crash Twinsanity"
+    "artSource": "Wikipedia: Crash Twinsanity",
+    "text": "Crash and Doctor Cortex are stuck with each other, and it is the funniest the series has been. To stop a pair of evil parrots they fight, roll down hills in a ball and use each other as tools. The levels opened up, too, and the soundtrack was performed a cappella."
    },
    {
     "title": "Crash N. Sane Trilogy",
@@ -1363,7 +1434,8 @@
     "art": "/art/franchises/games/crash-bandicoot-7.webp",
     "artW": 281,
     "artH": 354,
-    "artSource": "Wikipedia: Crash Bandicoot N. Sane Trilogy"
+    "artSource": "Wikipedia: Crash Bandicoot N. Sane Trilogy",
+    "text": "The first three games, rebuilt from the ground up by Vicarious Visions. Crash had been missing for years, and it turned out a lot of people wanted him back. It also reminded everyone just how hard the first one is."
    },
    {
     "title": "Crash Bandicoot 4: It's About Time",
@@ -1374,7 +1446,8 @@
     "art": "/art/franchises/games/crash-bandicoot-8.webp",
     "artW": 316,
     "artH": 316,
-    "artSource": "Wikipedia: Crash Bandicoot 4: It's About Time"
+    "artSource": "Wikipedia: Crash Bandicoot 4: It's About Time",
+    "text": "The number tells you what it thinks of the games in between. It picks up after Warped, with four masks that let Crash slow time or flip gravity, and it is happy to be brutally difficult. Even Cortex and Tawna get their own levels."
    }
   ]
  },
@@ -1417,7 +1490,9 @@
     "art": "/art/franchises/games/metal-gear-1.webp",
     "artW": 272,
     "artH": 367,
-    "artSource": "Wikipedia: Metal Gear 2: Solid Snake"
+    "artSource": "Wikipedia: Metal Gear 2: Solid Snake",
+    "text": "Konami knew this would be its last game for the MSX, a computer that was already fading. Being put on hold while the team finished SD Snatcher turned out to help, because it gave them time to think and a bigger cartridge to fill. It came out in the summer of 1990, and Hideo Kojima went back to its ideas when he made Metal Gear Solid.",
+    "video": "NzdvCqGzu08"
    },
    {
     "title": "Metal Gear Solid",
@@ -1427,22 +1502,22 @@
     "ref": "metal-gear-solid-ps1"
    },
    {
-    "title": "Metal Gear Solid 2",
+    "title": "Metal Gear Solid 2: Sons of Liberty",
     "year": 2001,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "metal-gear-solid-2-sons-of-liberty-ps2",
     "art": "/art/franchises/games/metal-gear-3.webp",
     "artW": 260,
     "artH": 368,
     "artSource": "Wikipedia: Metal Gear Solid 2: Sons of Liberty"
    },
    {
-    "title": "Metal Gear Solid 3",
+    "title": "Metal Gear Solid 3: Snake Eater",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "metal-gear-solid-3-snake-eater-ps2",
     "art": "/art/franchises/games/metal-gear-4.webp",
     "artW": 266,
     "artH": 375,
@@ -1457,7 +1532,8 @@
     "art": "/art/franchises/games/metal-gear-5.webp",
     "artW": 294,
     "artH": 339,
-    "artSource": "Wikipedia: Metal Gear Solid 4: Guns of the Patriots"
+    "artSource": "Wikipedia: Metal Gear Solid 4: Guns of the Patriots",
+    "text": "Snake is old before his time, his back hurts, and he has one last job. Hideo Kojima used it to tie up nearly every loose end in the series, with some very long cutscenes. It gave PlayStation 3 sales a visible lift and had sold six million by 2014."
    },
    {
     "title": "Metal Gear Rising",
@@ -1468,7 +1544,8 @@
     "art": "/art/franchises/games/metal-gear-6.webp",
     "artW": 250,
     "artH": 307,
-    "artSource": "Wikipedia: Metal Gear Rising: Revengeance"
+    "artSource": "Wikipedia: Metal Gear Rising: Revengeance",
+    "text": "Kojima's own team could not make it work, so it went to PlatinumGames, who turned a stealth series into a sword fight. Raiden can slow time and slice almost anything into as many pieces as you like. The soundtrack kicks in with vocals at exactly the right moment."
    },
    {
     "title": "MGSV: The Phantom Pain",
@@ -1479,7 +1556,8 @@
     "art": "/art/franchises/games/metal-gear-7.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Metal Gear Solid V: The Phantom Pain"
+    "artSource": "Wikipedia: Metal Gear Solid V: The Phantom Pain",
+    "text": "Hideo Kojima's last game for Konami. It drops you into open country in Afghanistan and Africa and lets you sort things out your own way, then has you attach balloons to soldiers and sheep to send them back to your base. Many fans feel the story stops before it is finished."
    }
   ]
  },
@@ -1565,7 +1643,8 @@
     "art": "/art/franchises/games/pokemon-6.webp",
     "artW": 472,
     "artH": 211,
-    "artSource": "Wikipedia: Pokémon Diamond and Pearl"
+    "artSource": "Wikipedia: Pokémon Diamond and Pearl",
+    "text": "The first main Pokémon games on the DS, and the first you could play online against strangers around the world. They also split every attack into physical or special, which sounds like small print but changed how the whole game is played."
    },
    {
     "title": "Pokémon Black & White",
@@ -1576,7 +1655,8 @@
     "art": "/art/franchises/games/pokemon-7.webp",
     "artW": 471,
     "artH": 211,
-    "artSource": "Wikipedia: Pokémon Black and White"
+    "artSource": "Wikipedia: Pokémon Black and White",
+    "text": "Game Freak wanted it to feel like starting from the beginning, so until you finish the story every wild Pokémon you meet is new. The region is based on New York, and the villains ask an awkward question: is it fair to keep them in balls at all?"
    },
    {
     "title": "Pokémon X & Y",
@@ -1587,7 +1667,8 @@
     "art": "/art/franchises/games/pokemon-8.webp",
     "artW": 476,
     "artH": 209,
-    "artSource": "Wikipedia: Pokémon X and Y"
+    "artSource": "Wikipedia: Pokémon X and Y",
+    "text": "The jump to full 3D, in a region modelled on France. It added the Fairy type and Mega Evolution, and let you dress your own trainer. It was also the first Pokémon to come out everywhere at once, and four million copies went in the first weekend."
    },
    {
     "title": "Pokémon Sun & Moon",
@@ -1598,7 +1679,8 @@
     "art": "/art/franchises/games/pokemon-9.webp",
     "artW": 474,
     "artH": 210,
-    "artSource": "Wikipedia: Pokémon Sun and Moon"
+    "artSource": "Wikipedia: Pokémon Sun and Moon",
+    "text": "Released for the series' 20th birthday and set on islands inspired by Hawaii. The gyms were replaced by a string of island trials, and some old Pokémon came back in tropical forms, including an Exeggutor with a very long neck."
    },
    {
     "title": "Pokémon Sword & Shield",
@@ -1609,7 +1691,8 @@
     "art": "/art/franchises/games/pokemon-10.webp",
     "artW": 446,
     "artH": 223,
-    "artSource": "Wikipedia: Pokémon Sword and Shield"
+    "artSource": "Wikipedia: Pokémon Sword and Shield",
+    "text": "Pokémon's first new generation on a home console, set in a region based on Britain, with gym battles in packed football-style stadiums. Fans were angry that many older Pokémon were left out, and gave the row a name: Dexit. It has sold more than 27 million copies regardless."
    },
    {
     "title": "Pokémon Scarlet & Violet",
@@ -1620,7 +1703,8 @@
     "art": "/art/franchises/games/pokemon-11.webp",
     "artW": 420,
     "artH": 237,
-    "artSource": "Wikipedia: Pokémon Scarlet and Violet"
+    "artSource": "Wikipedia: Pokémon Scarlet and Violet",
+    "text": "The first fully open-world main games, set in a region based on Spain and Portugal. You can take on the gyms, the bandits and the giant Pokémon in whatever order you like, with up to three friends. It launched with plenty of glitches and sold in huge numbers anyway."
    }
   ]
  },
@@ -1669,22 +1753,22 @@
     "ref": "grand-theft-auto-iii-ps2"
    },
    {
-    "title": "GTA: Vice City",
+    "title": "Grand Theft Auto: Vice City",
     "year": 2002,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "grand-theft-auto-vice-city-ps2",
     "art": "/art/franchises/games/grand-theft-auto-3.webp",
     "artW": 256,
     "artH": 325,
     "artSource": "Wikipedia: Grand Theft Auto: Vice City"
    },
    {
-    "title": "GTA: San Andreas",
+    "title": "Grand Theft Auto: San Andreas",
     "year": 2004,
     "usd": 49.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "grand-theft-auto-san-andreas-ps2",
     "art": "/art/franchises/games/grand-theft-auto-4.webp",
     "artW": 284,
     "artH": 351,
@@ -1699,7 +1783,9 @@
     "art": "/art/franchises/games/grand-theft-auto-5.webp",
     "artW": 256,
     "artH": 320,
-    "artSource": "Wikipedia: Grand Theft Auto IV"
+    "artSource": "Wikipedia: Grand Theft Auto IV",
+    "text": "Niko Bellic arrives in Liberty City from Eastern Europe, though the game never says exactly where, looking for the men who betrayed his friends in the war. The map is far smaller than San Andreas but packed with detail: comedy clubs, television channels, an internet, and a cousin who keeps ringing.",
+    "video": "YoFfUac40qI"
    },
    {
     "title": "Grand Theft Auto V",
@@ -1710,18 +1796,22 @@
     "art": "/art/franchises/games/grand-theft-auto-6.webp",
     "artW": 284,
     "artH": 351,
-    "artSource": "Wikipedia: Grand Theft Auto V"
+    "artSource": "Wikipedia: Grand Theft Auto V",
+    "text": "Three criminals instead of one, and you can jump between them at any moment. Michael is a retired bank robber, Franklin is trying to get out of the neighbourhood, and Trevor is Trevor. The heists were the big new idea. Then came GTA Online, which kept it selling for more than ten years."
    },
    {
     "title": "Grand Theft Auto VI",
-    "year": 2025,
-    "usd": 69.99,
-    "usdStatus": "estimated",
+    "year": 2026,
+    "usd": 79.99,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/grand-theft-auto-7.webp",
     "artW": 282,
     "artH": 353,
-    "artSource": "Wikipedia: Grand Theft Auto VI"
+    "artSource": "Wikipedia: Grand Theft Auto VI",
+    "text": "Thirteen years after the last one, it came out in November 2026. Jason and Lucia are a couple on the run, with a bit of Bonnie and Clyde about them, in a Florida-style state that includes a new Vice City. More than 32 million people had bought it before it was even out.",
+    "priceNote": "Standard Edition $79.99; Ultimate Edition $99.99. Released 19 November 2026 on PlayStation 5 and Xbox Series X/S.",
+    "priceSource": "https://gameinformer.com/2026/06/24/grand-theft-auto-vi-price-and-ultimate-edition-revealed-physical-version-will-not"
    }
   ]
  },
@@ -1778,7 +1868,8 @@
     "art": "/art/franchises/games/tomb-raider-3.webp",
     "artW": 279,
     "artH": 358,
-    "artSource": "Wikipedia: Tomb Raider: The Last Revelation"
+    "artSource": "Wikipedia: Tomb Raider: The Last Revelation",
+    "text": "Core Design had made a Tomb Raider every year since 1996 and was worn out. So the team wrote an ending in which Lara dies, buried in an Egyptian temple. It didn't stick. Before that there is a whole game set in Egypt, and a flashback where you play her as a teenager."
    },
    {
     "title": "Tomb Raider: Chronicles",
@@ -1796,7 +1887,9 @@
     "art": "/art/franchises/games/tomb-raider-5.webp",
     "artW": 281,
     "artH": 354,
-    "artSource": "Wikipedia: Tomb Raider: Legend"
+    "artSource": "Wikipedia: Tomb Raider: Legend",
+    "text": "Crystal Dynamics took over and went back to chapter one. Lara's mother vanished in a temple in the Himalayas when she was a child, and the trail leads to pieces of Excalibur, King Arthur's sword. Keeley Hawes gave her a new voice, and the hunt takes in seven locations, from Peru to Tokyo.",
+    "video": "s-XErk5Mf2Q"
    },
    {
     "title": "Tomb Raider (2013)",
@@ -1807,7 +1900,8 @@
     "art": "/art/franchises/games/tomb-raider-6.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Tomb Raider (2013 video game)"
+    "artSource": "Wikipedia: Tomb Raider (2013 video game)",
+    "text": "Lara before she was Lara. She is young, shipwrecked on an island and scared, and by the end she is not somebody you would want to cross. It was the first Tomb Raider from Square Enix and the first with multiplayer, and it led to two sequels."
    },
    {
     "title": "Rise of the Tomb Raider",
@@ -1818,7 +1912,8 @@
     "art": "/art/franchises/games/tomb-raider-7.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Rise of the Tomb Raider"
+    "artSource": "Wikipedia: Rise of the Tomb Raider",
+    "text": "Lara goes to Siberia looking for a lost city and the secret of living forever, with a private army called Trinity after the same thing. Microsoft paid to have it on Xbox first, so PlayStation owners had to wait about a year."
    },
    {
     "title": "Shadow of the Tomb Raider",
@@ -1829,7 +1924,8 @@
     "art": "/art/franchises/games/tomb-raider-8.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Shadow of the Tomb Raider"
+    "artSource": "Wikipedia: Shadow of the Tomb Raider",
+    "text": "The end of the story that began in 2013. Lara takes a dagger she should have left alone and sets off a Mayan apocalypse, then has to stop it. The jungle is thicker and the tombs are nastier. Eidos-Montréal led this one while Crystal Dynamics was busy with a Marvel game."
    }
   ]
  },
@@ -1907,7 +2003,8 @@
     "art": "/art/franchises/games/tekken-6.webp",
     "artW": 265,
     "artH": 376,
-    "artSource": "Wikipedia: Tekken 6"
+    "artSource": "Wikipedia: Tekken 6",
+    "text": "The first main Tekken on a console that was not made by Sony, with an Xbox 360 version alongside the PlayStation 3 one. It had been in arcades for two years by then. It gave struggling players a burst of extra strength when their health ran low, and that idea has been in the series ever since."
    },
    {
     "title": "Tekken 7",
@@ -1918,7 +2015,8 @@
     "art": "/art/franchises/games/tekken-7.webp",
     "artW": 265,
     "artH": 376,
-    "artSource": "Wikipedia: Tekken 7"
+    "artSource": "Wikipedia: Tekken 7",
+    "text": "The Mishima family feud comes to a head, with Heihachi and his son Kazuya settling it by a volcano. When both players go for a hit at the last moment, the game drops into slow motion and everyone holds their breath. It was the first Tekken on PC."
    },
    {
     "title": "Tekken 8",
@@ -1929,7 +2027,8 @@
     "art": "/art/franchises/games/tekken-8.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Tekken 8"
+    "artSource": "Wikipedia: Tekken 8",
+    "text": "Every main Tekken before it had started life in an arcade. This one went straight to people's homes. It rewards you for attacking and never letting up, and the story is the final showdown between Jin and his father Kazuya."
    }
   ]
  },
@@ -2007,7 +2106,8 @@
     "art": "/art/franchises/games/donkey-kong-6.webp",
     "artW": 250,
     "artH": 355,
-    "artSource": "Wikipedia: Donkey Kong Country Returns"
+    "artSource": "Wikipedia: Donkey Kong Country Returns",
+    "text": "Rare had been sold to Microsoft, so Nintendo gave its gorilla to the people who made Metroid Prime. Retro Studios brought him back after fourteen years away from the Country series, with levels that crumble as you run through them and mine carts as cruel as ever."
    },
    {
     "title": "Donkey Kong Country: Tropical Freeze",
@@ -2018,7 +2118,8 @@
     "art": "/art/franchises/games/donkey-kong-7.webp",
     "artW": 250,
     "artH": 353,
-    "artSource": "Wikipedia: Donkey Kong Country: Tropical Freeze"
+    "artSource": "Wikipedia: Donkey Kong Country: Tropical Freeze",
+    "text": "Vikings blow a horn, winter arrives, and the Kongs are thrown off their own island. The composer of the SNES games, David Wise, came back to write the music. Not many people had a Wii U to play it on, so it found most of its fans on the Switch."
    }
   ]
  },
@@ -2096,7 +2197,9 @@
     "art": "/art/franchises/games/metroid-6.webp",
     "artW": 256,
     "artH": 360,
-    "artSource": "Wikipedia: Metroid Prime 3: Corruption"
+    "artSource": "Wikipedia: Metroid Prime 3: Corruption",
+    "text": "Samus has been poisoned by Phazon, and can use it for a burst of huge power if she is willing to pay with her own health. Several planets are in trouble this time, so she gets to call in her ship to bomb things and lift them out of the way. Her weapons stack up as in Super Metroid, with no more swapping beams.",
+    "video": "qPE64QDjvek"
    },
    {
     "title": "Metroid Dread",
@@ -2107,7 +2210,8 @@
     "art": "/art/franchises/games/metroid-7.webp",
     "artW": 268,
     "artH": 372,
-    "artSource": "Wikipedia: Metroid Dread"
+    "artSource": "Wikipedia: Metroid Dread",
+    "text": "Producer Yoshio Sakamoto had wanted to make this since the mid-2000s, but the DS was not up to it. It took until 2021, nineteen years after Fusion, for the story to continue. The dread comes from the EMMI, robots that hunt you through the corridors and kill you almost instantly."
    }
   ]
  },
@@ -2143,7 +2247,8 @@
     "art": "/art/franchises/games/doom-0.webp",
     "artW": 256,
     "artH": 380,
-    "artSource": "Wikipedia: Doom (1993 video game)"
+    "artSource": "Wikipedia: Doom (1993 video game)",
+    "text": "A small team in Texas gave away the first third of the game and let word of mouth do the rest. A marine on the moons of Mars, a gate to Hell, a shotgun. John Carmack's engine made it faster and more convincing than anything else on a PC, and being able to shoot your friends over a network cost a lot of offices a lot of work."
    },
    {
     "title": "Doom II",
@@ -2154,7 +2259,8 @@
     "art": "/art/franchises/games/doom-1.webp",
     "artW": 273,
     "artH": 364,
-    "artSource": "Wikipedia: Doom II"
+    "artSource": "Wikipedia: Doom II",
+    "text": "More of the same, which was exactly what people wanted. The big arrival was the Super Shotgun, along with a lot of new demons and a trip back to an Earth that had been overrun. The first game had been sold by post; this one went straight onto shop shelves."
    },
    {
     "title": "Doom 64",
@@ -2165,7 +2271,9 @@
     "art": "/art/franchises/games/doom-2.webp",
     "artW": 381,
     "artH": 261,
-    "artSource": "Wikipedia: Doom 64"
+    "artSource": "Wikipedia: Doom 64",
+    "text": "Not a port at all. Midway made a new Doom for the Nintendo 64, with its own levels, redrawn monsters and coloured lighting that made the other console versions look old. There was no multiplayer, but there was plenty of atmosphere, and it has ended up with a devoted following.",
+    "video": "Qfhd49KeO1Q"
    },
    {
     "title": "Doom 3",
@@ -2177,7 +2285,8 @@
     "art": "/art/franchises/games/doom-3.webp",
     "artW": 480,
     "artH": 681,
-    "artSource": "TheGamesDB: DOOM 3 (PC, 2004)"
+    "artSource": "TheGamesDB: DOOM 3 (PC, 2004)",
+    "text": "Id told the original story again as a horror game. The corridors are pitch black, and you can hold a torch or a gun but not both, which people complained about so much that it was later changed. The new engine did things with light and shadow that few PCs in 2004 could keep up with."
    },
    {
     "title": "Doom (2016)",
@@ -2188,7 +2297,8 @@
     "art": "/art/franchises/games/doom-4.webp",
     "artW": 260,
     "artH": 370,
-    "artSource": "Wikipedia: Doom (2016 video game)"
+    "artSource": "Wikipedia: Doom (2016 video game)",
+    "text": "It nearly came out as something very different. A game called Doom 4 was announced in 2008, then scrapped and started again in 2011. What arrived was loud, fast and simple: never stop moving, and tear a demon apart when you need health."
    },
    {
     "title": "Doom Eternal",
@@ -2199,7 +2309,8 @@
     "art": "/art/franchises/games/doom-5.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Doom Eternal"
+    "artSource": "Wikipedia: Doom Eternal",
+    "text": "Hell has come to Earth and the Slayer is not pleased. It is faster and fussier than the 2016 game: chainsaw enemies for ammo, burn them for armour, finish them by hand for health. Fight any other way and you will not last long."
    }
   ]
  },
@@ -2249,7 +2360,9 @@
     "art": "/art/franchises/games/halo-2.webp",
     "artW": 256,
     "artH": 325,
-    "artSource": "Wikipedia: Halo 3"
+    "artSource": "Wikipedia: Halo 3",
+    "text": "Billed as the one to finish the fight. Four people could play through the story together, now online as well as on the sofa. It shipped with 11 multiplayer maps and gained 13 more over the next two years, along with a zombie mode inspired by the matches fans had been making up in Halo 2.",
+    "video": "VrnECPjRXBg"
    },
    {
     "title": "Halo 3: ODST",
@@ -2260,7 +2373,8 @@
     "art": "/art/franchises/games/halo-3.webp",
     "artW": 268,
     "artH": 323,
-    "artSource": "Wikipedia: Halo 3: ODST"
+    "artSource": "Wikipedia: Halo 3: ODST",
+    "text": "No Master Chief. You are an ordinary soldier who drops into a city at night and has to find out what happened to your squad, told like an old detective film with rain and saxophones. It was planned as a small add-on and grew. It also introduced Firefight, where you hold out against wave after wave."
    },
    {
     "title": "Halo: Reach",
@@ -2271,7 +2385,8 @@
     "art": "/art/franchises/games/halo-4.webp",
     "artW": 256,
     "artH": 326,
-    "artSource": "Wikipedia: Halo: Reach"
+    "artSource": "Wikipedia: Halo: Reach",
+    "text": "Bungie's farewell to Halo is a story you already know ends badly. You are Noble Six, one of a squad of Spartans defending a planet that is going to fall, just before the first game begins. The final mission simply asks how long you can last."
    },
    {
     "title": "Halo 4",
@@ -2282,7 +2397,8 @@
     "art": "/art/franchises/games/halo-5.webp",
     "artW": 250,
     "artH": 317,
-    "artSource": "Wikipedia: Halo 4"
+    "artSource": "Wikipedia: Halo 4",
+    "text": "The first main Halo made by somebody else. Bungie had moved on, and Microsoft set up 343 Industries to carry the series. Master Chief wakes up after years adrift, and the heart of the story is Cortana, the voice in his helmet, who is starting to fall apart."
    },
    {
     "title": "Halo 5: Guardians",
@@ -2293,7 +2409,8 @@
     "art": "/art/franchises/games/halo-6.webp",
     "artW": 275,
     "artH": 350,
-    "artSource": "Wikipedia: Halo 5: Guardians"
+    "artSource": "Wikipedia: Halo 5: Guardians",
+    "text": "Two teams of Spartans, one led by Master Chief and one sent to bring him in. The adverts promised a bigger hunt than the story delivered. It left out split screen, which upset people who had grown up on it, but the 24-player Warzone mode went down well."
    },
    {
     "title": "Halo Infinite",
@@ -2304,7 +2421,8 @@
     "art": "/art/franchises/games/halo-7.webp",
     "artW": 280,
     "artH": 356,
-    "artSource": "Wikipedia: Halo Infinite"
+    "artSource": "Wikipedia: Halo Infinite",
+    "text": "The Chief gets an open world and a grappling hook, and the hook is the best thing to happen to him in years. It was due to launch alongside the Xbox Series X, then held back a year after a poor first showing. The multiplayer was released separately at no charge, 20 years to the day after the first game."
    }
   ]
  },
@@ -2361,7 +2479,8 @@
     "art": "/art/franchises/games/tony-hawks-3.webp",
     "artW": 256,
     "artH": 318,
-    "artSource": "Wikipedia: Tony Hawk's Pro Skater 4"
+    "artSource": "Wikipedia: Tony Hawk's Pro Skater 4",
+    "text": "The two-minute timer is gone. Instead you skate around talking to people, who give you jobs to do when you are ready for them. It was the last game to carry the Pro Skater name for years, and it was remade along with the third in 2025."
    },
    {
     "title": "Tony Hawk's Underground",
@@ -2379,7 +2498,8 @@
     "art": "/art/franchises/games/tony-hawks-5.webp",
     "artW": 256,
     "artH": 327,
-    "artSource": "Wikipedia: Tony Hawk's Underground 2"
+    "artSource": "Wikipedia: Tony Hawk's Underground 2",
+    "text": "Tony Hawk and Bam Margera pick teams and set off on a World Destruction Tour, and it is every bit as daft as that sounds. It owes as much to Jackass as to skateboarding. A classic mode with the old two-minute runs was put in for anyone who had missed them."
    },
    {
     "title": "Tony Hawk's American Wasteland",
@@ -2390,7 +2510,8 @@
     "art": "/art/franchises/games/tony-hawks-6.webp",
     "artW": 250,
     "artH": 310,
-    "artSource": "Wikipedia: Tony Hawk's American Wasteland"
+    "artSource": "Wikipedia: Tony Hawk's American Wasteland",
+    "text": "One joined-up Los Angeles to skate across, with your crew building a park out of whatever you can steal. You could ride a BMX as well. It was a launch game for the Xbox 360 and the first in the series to go online on Xbox."
    },
    {
     "title": "Tony Hawk's Pro Skater 1+2",
@@ -2401,7 +2522,8 @@
     "art": "/art/franchises/games/tony-hawks-7.webp",
     "artW": 290,
     "artH": 344,
-    "artSource": "Wikipedia: Tony Hawk's Pro Skater 1 + 2"
+    "artSource": "Wikipedia: Tony Hawk's Pro Skater 1 + 2",
+    "text": "The first two games remade with the same levels, most of the same songs, and the skaters shown at the age they are now. It sold a million copies in two weeks, faster than any Tony Hawk game before it."
    }
   ]
  },
@@ -2479,7 +2601,8 @@
     "art": "/art/franchises/games/kirby-6.webp",
     "artW": 256,
     "artH": 360,
-    "artSource": "Wikipedia: Kirby's Epic Yarn"
+    "artSource": "Wikipedia: Kirby's Epic Yarn",
+    "text": "Kirby is turned into a piece of wool, and so is everything else. He unzips the scenery, pulls on loose threads and turns himself into a car or a tank made of string. You cannot die, which makes it one of the gentlest games Nintendo has ever put out. It was made by a studio called Good-Feel."
    },
    {
     "title": "Kirby and the Forgotten Land",
@@ -2490,7 +2613,8 @@
     "art": "/art/franchises/games/kirby-7.webp",
     "artW": 316,
     "artH": 316,
-    "artSource": "Wikipedia: Kirby and the Forgotten Land"
+    "artSource": "Wikipedia: Kirby and the Forgotten Land",
+    "text": "His first main adventure in full 3D, set in the overgrown ruins of what looks a lot like our world. He can also stretch his mouth over a whole car, a vending machine or a traffic cone and use that instead. It is the best-selling Kirby game, with more than 7.5 million sold."
    },
    {
     "title": "Kirby's Return to Dream Land Deluxe",
@@ -2501,7 +2625,8 @@
     "art": "/art/franchises/games/kirby-8.webp",
     "artW": 264,
     "artH": 378,
-    "artSource": "Wikipedia: Kirby's Return to Dream Land"
+    "artSource": "Wikipedia: Kirby's Return to Dream Land",
+    "text": "A tidied-up version of the 2011 Wii game, itself the first traditional Kirby on a home console in eleven years. Four players help a stranded alien called Magolor fix his ship. The Switch version adds new powers, a lot of minigames and an extra chapter about what Magolor did next."
    }
   ]
  },
@@ -2537,7 +2662,8 @@
     "art": "/art/franchises/games/call-of-duty-0.webp",
     "artW": 264,
     "artH": 377,
-    "artSource": "Wikipedia: Call of Duty (video game)"
+    "artSource": "Wikipedia: Call of Duty (video game)",
+    "text": "The first one was a PC game about the Second World War, and its trick was that you were never alone. Other soldiers shouted, covered you and got on with the battle around you, when most shooters still sent you in as a one-man army."
    },
    {
     "title": "Call of Duty 2",
@@ -2548,7 +2674,8 @@
     "art": "/art/franchises/games/call-of-duty-1.webp",
     "artW": 261,
     "artH": 380,
-    "artSource": "Wikipedia: Call of Duty 2"
+    "artSource": "Wikipedia: Call of Duty 2",
+    "text": "This is where your health started coming back if you hid for a few seconds, an idea that nearly every shooter copied. It also put a warning on screen when a grenade landed nearby. It was the game to have with an Xbox 360 at launch."
    },
    {
     "title": "Call of Duty 4: Modern Warfare",
@@ -2559,7 +2686,8 @@
     "art": "/art/franchises/games/call-of-duty-2.webp",
     "artW": 261,
     "artH": 380,
-    "artSource": "Wikipedia: Call of Duty 4: Modern Warfare"
+    "artSource": "Wikipedia: Call of Duty 4: Modern Warfare",
+    "text": "Infinity Ward left the Second World War behind, and the series was never the same size again. The campaign takes you from a sinking ship to crawling through Chernobyl in camouflage. Online, you earned better weapons and perks by playing, and everybody else has been borrowing that ever since."
    },
    {
     "title": "Call of Duty: World at War",
@@ -2570,7 +2698,8 @@
     "art": "/art/franchises/games/call-of-duty-3.webp",
     "artW": 270,
     "artH": 371,
-    "artSource": "Wikipedia: Call of Duty: World at War"
+    "artSource": "Wikipedia: Call of Duty: World at War",
+    "text": "Treyarch went back to 1945 and made it as grim as it could, moving between the Pacific and the road to Berlin. The surprise came after the credits: a small bonus mode where you board up a building against Nazi zombies. It turned into a series of its own."
    },
    {
     "title": "Modern Warfare 2",
@@ -2581,7 +2710,8 @@
     "art": "/art/franchises/games/call-of-duty-4.webp",
     "artW": 261,
     "artH": 380,
-    "artSource": "Wikipedia: Call of Duty: Modern Warfare 2"
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare 2",
+    "text": "One of the biggest entertainment launches anyone had seen, and one of the most argued about, thanks to a mission in an airport that you could choose to skip. Online, 25 kills in a row without dying got you a nuclear strike that ended the match for everyone."
    },
    {
     "title": "Black Ops",
@@ -2592,7 +2722,8 @@
     "art": "/art/franchises/games/call-of-duty-5.webp",
     "artW": 256,
     "artH": 363,
-    "artSource": "Wikipedia: Call of Duty: Black Ops"
+    "artSource": "Wikipedia: Call of Duty: Black Ops",
+    "text": "The Cold War, brainwashing, and a voice asking what the numbers mean. Treyarch's story jumps between Cuba, Vietnam and a chair in an interrogation room. It brought zombies back too, including a level where you defend the Pentagon as John F. Kennedy."
    },
    {
     "title": "Modern Warfare 3",
@@ -2603,7 +2734,8 @@
     "art": "/art/franchises/games/call-of-duty-6.webp",
     "artW": 261,
     "artH": 380,
-    "artSource": "Wikipedia: Call of Duty: Modern Warfare 3"
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare 3",
+    "text": "World War Three, fought through New York, Paris and Berlin, and the end of the story that started in 2007. A lot of Infinity Ward's senior people had left by then, so Sledgehammer Games came in to help finish it."
    },
    {
     "title": "Black Ops II",
@@ -2614,7 +2746,8 @@
     "art": "/art/franchises/games/call-of-duty-7.webp",
     "artW": 269,
     "artH": 372,
-    "artSource": "Wikipedia: Call of Duty: Black Ops II"
+    "artSource": "Wikipedia: Call of Duty: Black Ops II",
+    "text": "Half of it is set in the 1980s and half in 2025, and for once your choices matter: who lives and how it ends depends on what you do. It was the first Call of Duty to look into the future instead of the past or present."
    },
    {
     "title": "Advanced Warfare",
@@ -2625,7 +2758,8 @@
     "art": "/art/franchises/games/call-of-duty-8.webp",
     "artW": 270,
     "artH": 368,
-    "artSource": "Wikipedia: Call of Duty: Advanced Warfare"
+    "artSource": "Wikipedia: Call of Duty: Advanced Warfare",
+    "text": "Soldiers in powered suits, boosting and dashing through the air, with Kevin Spacey as the man in charge of a private army. It was the first from Sledgehammer as lead studio, which had started out making a Vietnam game before being asked to help with Modern Warfare 3."
    },
    {
     "title": "Modern Warfare (2019)",
@@ -2636,7 +2770,8 @@
     "art": "/art/franchises/games/call-of-duty-9.webp",
     "artW": 282,
     "artH": 352,
-    "artSource": "Wikipedia: Call of Duty: Modern Warfare (2019 video game)"
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare (2019 video game)",
+    "text": "Same name, fresh start. Captain Price is back in a slower, more uncomfortable story, with a night raid on a London house seen through night-vision goggles. It let PlayStation, Xbox and PC players meet online, and a few months later it gave the world Warzone."
    },
    {
     "title": "Black Ops Cold War",
@@ -2647,7 +2782,8 @@
     "art": "/art/franchises/games/call-of-duty-10.webp",
     "artW": 270,
     "artH": 371,
-    "artSource": "Wikipedia: Call of Duty: Black Ops Cold War"
+    "artSource": "Wikipedia: Call of Duty: Black Ops Cold War",
+    "text": "It is 1981, and a CIA team is chasing a Soviet spy known as Perseus. You make your own character, go through evidence on a board, and can end up on either side. It was the best-selling game of 2020 in the United States."
    },
    {
     "title": "Modern Warfare III",
@@ -2658,7 +2794,8 @@
     "art": "/art/franchises/games/call-of-duty-11.webp",
     "artW": 286,
     "artH": 350,
-    "artSource": "Wikipedia: Call of Duty: Modern Warfare III (2023 video game)"
+    "artSource": "Wikipedia: Call of Duty: Modern Warfare III (2023 video game)",
+    "text": "Task Force 141 goes after Makarov, the villain from the older trilogy. The campaign was short and widely panned, but every one of the maps from the 2009 Modern Warfare 2 was there online, which was what many people had come for."
    }
   ]
  },
@@ -2694,7 +2831,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-0.webp",
     "artW": 237,
     "artH": 320,
-    "artSource": "Wikipedia: FIFA International Soccer"
+    "artSource": "Wikipedia: FIFA International Soccer",
+    "text": "Football games were usually seen from above or from the side. EA tilted the camera, and suddenly it looked like television. There were only national teams, and the players' names were made up. It came out just before Christmas and was still the best-selling game of 1993 in Britain on the Mega Drive."
    },
    {
     "title": "FIFA 96",
@@ -2705,7 +2843,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-1.webp",
     "artW": 244,
     "artH": 408,
-    "artSource": "Wikipedia: FIFA Soccer 96"
+    "artSource": "Wikipedia: FIFA Soccer 96",
+    "text": "The first FIFA in real 3D, at least if you had a PlayStation, Saturn or PC. The system was called Virtual Stadium, and it let the camera swing around the ground. Mega Drive and SNES owners got an updated version of the year before instead."
    },
    {
     "title": "FIFA 98",
@@ -2716,7 +2855,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-2.webp",
     "artW": 316,
     "artH": 316,
-    "artSource": "Wikipedia: FIFA: Road to World Cup 98"
+    "artSource": "Wikipedia: FIFA: Road to World Cup 98",
+    "text": "The one with Blur's Song 2 on the intro. The full title was Road to World Cup 98, and it meant it: you could take any national team in the world through qualifying. There was indoor football as well. It was the last FIFA for the Mega Drive, SNES and Saturn."
    },
    {
     "title": "FIFA 2000",
@@ -2727,7 +2867,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-3.webp",
     "artW": 247,
     "artH": 299,
-    "artSource": "Wikipedia: FIFA 2000"
+    "artSource": "Wikipedia: FIFA 2000",
+    "text": "The seventh game in the series, sold in North America with Major League Soccer in the title. Robbie Williams did the theme song, and in return got Port Vale, the club he supports, put in the game."
    },
    {
     "title": "FIFA Football 2004",
@@ -2738,7 +2879,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-4.webp",
     "artW": 280,
     "artH": 354,
-    "artSource": "Wikipedia: FIFA Football 2004"
+    "artSource": "Wikipedia: FIFA Football 2004",
+    "text": "This added a career mode where you could take a small club up through the divisions, and lower leagues to do it in. It also let you control a second player off the ball, so you could send someone on a run yourself. The slogan was Create Brilliance."
    },
    {
     "title": "FIFA 07",
@@ -2749,7 +2891,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-5.webp",
     "artW": 281,
     "artH": 348,
-    "artSource": "Wikipedia: FIFA 07"
+    "artSource": "Wikipedia: FIFA 07",
+    "text": "Sold on nearly everything with a screen, from the Game Boy Advance to the Xbox 360. The older consoles got the full package. The Xbox 360 had a new engine built from scratch, with far fewer teams, and it was the start of the FIFA people came to know."
    },
    {
     "title": "FIFA 14",
@@ -2760,7 +2903,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-6.webp",
     "artW": 284,
     "artH": 350,
-    "artSource": "Wikipedia: FIFA 14"
+    "artSource": "Wikipedia: FIFA 14",
+    "text": "It turned up on the new PlayStation 4 and Xbox One and, at the same time, on a PlayStation 2 that was by then thirteen years old. In the Americas it was the last PlayStation 2 game ever released."
    },
    {
     "title": "FIFA 22",
@@ -2771,7 +2915,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-7.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: FIFA 22"
+    "artSource": "Wikipedia: FIFA 22",
+    "text": "EA filmed two real teams playing a full match in motion-capture suits and used the data to animate the players. It was called HyperMotion, and only the newest consoles got it. Kylian Mbappé was on the cover for the second year running."
    },
    {
     "title": "EA Sports FC 24",
@@ -2782,7 +2927,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-8.webp",
     "artW": 314,
     "artH": 318,
-    "artSource": "Wikipedia: EA Sports FC 24"
+    "artSource": "Wikipedia: EA Sports FC 24",
+    "text": "After thirty years, EA and FIFA could not agree on a deal and went their separate ways. The name changed and the game did not, really: the clubs, leagues and players were all still there. Women joined the men in Ultimate Team for the first time."
    },
    {
     "title": "EA Sports FC 25",
@@ -2793,7 +2939,8 @@
     "art": "/art/franchises/games/fifa-ea-sports-fc-9.webp",
     "artW": 324,
     "artH": 324,
-    "artSource": "Wikipedia: EA Sports FC 25"
+    "artSource": "Wikipedia: EA Sports FC 25",
+    "text": "The second under the new name. The main addition was Rush, a five-a-side mode where everybody controls one player. It also changed how teams are set up, so each player can be given a proper role."
    }
   ]
  },
@@ -2829,7 +2976,8 @@
     "art": "/art/franchises/games/assassins-creed-0.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed (video game)"
+    "artSource": "Wikipedia: Assassin's Creed (video game)",
+    "text": "It started life as a Prince of Persia game and turned into something else. You climb the cities of the Holy Land in 1191, during the Third Crusade, and vanish into the crowd afterwards. Then it reveals that you are really a man in the present day, reliving an ancestor's memories in a machine."
    },
    {
     "title": "Assassin's Creed II",
@@ -2840,7 +2988,8 @@
     "art": "/art/franchises/games/assassins-creed-1.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed II"
+    "artSource": "Wikipedia: Assassin's Creed II",
+    "text": "This is the game that made the series. Ezio Auditore starts out as a cheeky young man in Renaissance Florence, loses his father and brothers, and spends the next twenty years getting even. Leonardo da Vinci builds his gadgets. Nearly everything people had grumbled about in the first game was fixed."
    },
    {
     "title": "Assassin's Creed: Brotherhood",
@@ -2851,7 +3000,8 @@
     "art": "/art/franchises/games/assassins-creed-2.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed: Brotherhood"
+    "artSource": "Wikipedia: Assassin's Creed: Brotherhood",
+    "text": "Ezio again, this time almost entirely in Rome, which you take back from the Borgias one tower at a time. You can train your own assassins and whistle for them. It was also the first with multiplayer, where the trick was to act like one of the computer's characters."
    },
    {
     "title": "Assassin's Creed III",
@@ -2862,7 +3012,8 @@
     "art": "/art/franchises/games/assassins-creed-3.webp",
     "artW": 256,
     "artH": 327,
-    "artSource": "Wikipedia: Assassin's Creed III"
+    "artSource": "Wikipedia: Assassin's Creed III",
+    "text": "America in the years around the Revolution, seen by Ratonhnhaké:ton, also called Connor, who is half English and half Mohawk. You climb trees as well as buildings, and there are battles at sea. The sailing went down so well that the next game was built around it."
    },
    {
     "title": "Assassin's Creed IV: Black Flag",
@@ -2873,7 +3024,8 @@
     "art": "/art/franchises/games/assassins-creed-4.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed IV: Black Flag"
+    "artSource": "Wikipedia: Assassin's Creed IV: Black Flag",
+    "text": "The one that would rather be about pirates, and is all the better for it. Edward Kenway only puts on the assassin's hood to make money. You sail the Caribbean, chase down ships and listen to your crew sing shanties, and plenty of people never got round to the plot."
    },
    {
     "title": "Assassin's Creed: Origins",
@@ -2884,7 +3036,8 @@
     "art": "/art/franchises/games/assassins-creed-5.webp",
     "artW": 283,
     "artH": 352,
-    "artSource": "Wikipedia: Assassin's Creed Origins"
+    "artSource": "Wikipedia: Assassin's Creed Origins",
+    "text": "Ubisoft skipped a year and came back with a role-playing game. Bayek is a kind of sheriff in Cleopatra's Egypt, hunting the men who killed his son, and how the Assassins began is part of his story. You can climb the pyramids, and there is a mode with no fighting that is simply a guided tour."
    },
    {
     "title": "Assassin's Creed: Odyssey",
@@ -2895,7 +3048,8 @@
     "art": "/art/franchises/games/assassins-creed-6.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed Odyssey"
+    "artSource": "Wikipedia: Assassin's Creed Odyssey",
+    "text": "Ancient Greece at the time of the war between Athens and Sparta. For the first time you pick your lead, Kassandra or Alexios, and choose what they say. You can be thrown off a mountain, fall in love on every island and kick people off cliffs. It is enormous."
    },
    {
     "title": "Assassin's Creed: Valhalla",
@@ -2906,7 +3060,8 @@
     "art": "/art/franchises/games/assassins-creed-7.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed Valhalla"
+    "artSource": "Wikipedia: Assassin's Creed Valhalla",
+    "text": "Vikings in ninth-century England. Eivor brings a clan over from Norway, builds a village and makes friends with the neighbours, or burns them down. In between raids there are drinking contests and rap battles, more or less."
    },
    {
     "title": "Assassin's Creed Mirage",
@@ -2917,7 +3072,8 @@
     "art": "/art/franchises/games/assassins-creed-8.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed Mirage"
+    "artSource": "Wikipedia: Assassin's Creed Mirage",
+    "text": "A shorter, simpler game on purpose, after three giant ones. It is set in ninth-century Baghdad and follows Basim, a street thief who had appeared in Valhalla. The emphasis went back on hiding, rooftops and one clean kill. It began as an add-on."
    },
    {
     "title": "Assassin's Creed Shadows",
@@ -2928,7 +3084,8 @@
     "art": "/art/franchises/games/assassins-creed-9.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Assassin's Creed Shadows"
+    "artSource": "Wikipedia: Assassin's Creed Shadows",
+    "text": "Fans had been asking for Japan since the very first game. You get two leads: Naoe, a small and silent shinobi, and Yasuke, an African samurai based on a real man, who prefers the front door. They start as enemies."
    }
   ]
  },
@@ -2964,7 +3121,8 @@
     "art": "/art/franchises/games/far-cry-0.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry (video game)"
+    "artSource": "Wikipedia: Far Cry (video game)",
+    "text": "A tropical island you could see right across, at a time when most shooters kept you in corridors. The German studio Crytek built it around letting you pick your own way in. Jack Carver is looking for a missing journalist. Ubisoft kept the name and made all the later ones itself."
    },
    {
     "title": "Far Cry 2",
@@ -2975,7 +3133,8 @@
     "art": "/art/franchises/games/far-cry-1.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry 2"
+    "artSource": "Wikipedia: Far Cry 2",
+    "text": "Hot, dusty and set on making your life difficult. You are a mercenary with malaria in an African civil war, your guns jam, and fire spreads through the dry grass. It was too harsh for a lot of people, and those who love it really love it."
    },
    {
     "title": "Far Cry 3",
@@ -2986,7 +3145,8 @@
     "art": "/art/franchises/games/far-cry-2.webp",
     "artW": 283,
     "artH": 352,
-    "artSource": "Wikipedia: Far Cry 3"
+    "artSource": "Wikipedia: Far Cry 3",
+    "text": "A holiday goes very wrong, and Jason Brody has to rescue his friends from pirates. What everyone remembers is Vaas, the pirate who asks if you know the definition of insanity. Its mix of outposts, hunting and towers to climb became the recipe for the rest of the series. It sold ten million copies."
    },
    {
     "title": "Far Cry 4",
@@ -2997,7 +3157,8 @@
     "art": "/art/franchises/games/far-cry-3.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry 4"
+    "artSource": "Wikipedia: Far Cry 4",
+    "text": "The recipe goes to the Himalayas. Ajay Ghale is bringing his mother's ashes home when he meets Pagan Min, a dictator in a pink suit who seems quite fond of him. You can ride elephants. And if you do as Min asks at the start and wait, the game ends in about fifteen minutes."
    },
    {
     "title": "Far Cry Primal",
@@ -3008,7 +3169,8 @@
     "art": "/art/franchises/games/far-cry-4.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry Primal"
+    "artSource": "Wikipedia: Far Cry Primal",
+    "text": "A first-person shooter with nothing to shoot. It is set in the Stone Age, so you have clubs, spears and a bow, and you can tame a sabre-toothed tiger to do the work for you. The characters speak languages that were made up for the game with the help of experts."
    },
    {
     "title": "Far Cry 5",
@@ -3019,7 +3181,8 @@
     "art": "/art/franchises/games/far-cry-5.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry 5"
+    "artSource": "Wikipedia: Far Cry 5",
+    "text": "The first set in America, in a corner of Montana taken over by a doomsday cult. Its leader, Joseph Seed, is calm, polite and frightening. You can play the whole thing with a friend and recruit a bear called Cheeseburger. The ending surprised a lot of people."
    },
    {
     "title": "Far Cry New Dawn",
@@ -3030,7 +3193,8 @@
     "art": "/art/franchises/games/far-cry-7.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry New Dawn"
+    "artSource": "Wikipedia: Far Cry New Dawn",
+    "text": "Seventeen years after the end of Far Cry 5, which should tell you how that went. The same valley has grown back in bright pinks and greens, and a pair of twins called Mickey and Lou are making life miserable for the survivors. It is a shorter game, and it was sold as one."
    },
    {
     "title": "Far Cry 6",
@@ -3041,7 +3205,8 @@
     "art": "/art/franchises/games/far-cry-6.webp",
     "artW": 276,
     "artH": 361,
-    "artSource": "Wikipedia: Far Cry 6"
+    "artSource": "Wikipedia: Far Cry 6",
+    "text": "Giancarlo Esposito, from Breaking Bad, plays the dictator of a Caribbean island who is teaching his young son to take over. You are a guerrilla fighting him with weapons made from scrap, helped by a crocodile in a shirt and a sausage dog on wheels."
    }
   ]
  },
@@ -3077,7 +3242,8 @@
     "art": "/art/franchises/games/hitman-0.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: Hitman: Codename 47"
+    "artSource": "Wikipedia: Hitman: Codename 47",
+    "text": "The first outing for the bald man with the barcode on his head. He wakes in an asylum, escapes, and starts taking contracts around the world. The idea that matters was already there: put on somebody else's clothes and walk straight in. It was only ever released on PC."
    },
    {
     "title": "Hitman 2: Silent Assassin",
@@ -3088,7 +3254,8 @@
     "art": "/art/franchises/games/hitman-1.webp",
     "artW": 258,
     "artH": 386,
-    "artSource": "Wikipedia: Hitman 2: Silent Assassin"
+    "artSource": "Wikipedia: Hitman 2: Silent Assassin",
+    "text": "Agent 47 has retired to a church in Sicily and is growing vegetables, until his friend the priest is kidnapped. It was the first Hitman on consoles, and it added a rating at the end of each mission. Getting the top one, with nobody but the target hurt, became the whole point."
    },
    {
     "title": "Hitman: Contracts",
@@ -3099,7 +3266,8 @@
     "art": "/art/franchises/games/hitman-2.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: Hitman: Contracts"
+    "artSource": "Wikipedia: Hitman: Contracts",
+    "text": "47 has been shot and is lying in a Paris hotel room, remembering old jobs. That was a neat way of remaking levels from the first game, which console owners had never seen, and making it darker and wetter. It is the gloomiest of the lot."
    },
    {
     "title": "Hitman: Blood Money",
@@ -3110,7 +3278,8 @@
     "art": "/art/franchises/games/hitman-3.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: Hitman: Blood Money"
+    "artSource": "Wikipedia: Hitman: Blood Money",
+    "text": "For many fans this is still the one. Every level is a clockwork toy with a dozen ways to arrange an accident, from a falling chandelier to swapping the prop gun at an opera for a real one. Make a mess and your face starts turning up in the newspapers. The last scene is a classic."
    },
    {
     "title": "Hitman: Absolution",
@@ -3121,7 +3290,8 @@
     "art": "/art/franchises/games/hitman-4.webp",
     "artW": 258,
     "artH": 387,
-    "artSource": "Wikipedia: Hitman: Absolution"
+    "artSource": "Wikipedia: Hitman: Absolution",
+    "text": "A more cinematic game, with a proper story and a lot of sneaking from one end to the other, which was not what the fans had come for. Its best idea was Contracts, where you set up your own hit for other people to try. The next game went back to the big open levels."
    },
    {
     "title": "Hitman (2016)",
@@ -3132,7 +3302,8 @@
     "art": "/art/franchises/games/hitman-5.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Hitman (2016 video game)"
+    "artSource": "Wikipedia: Hitman (2016 video game)",
+    "text": "It came out in episodes, one location at a time, which annoyed people until they realised what it did: you had a month to learn a Paris fashion show inside out. Some targets appeared only once, for a couple of days, and never again."
    },
    {
     "title": "Hitman 2",
@@ -3143,7 +3314,8 @@
     "art": "/art/franchises/games/hitman-6.webp",
     "artW": 288,
     "artH": 346,
-    "artSource": "Wikipedia: Hitman 2 (2018 video game)"
+    "artSource": "Wikipedia: Hitman 2 (2018 video game)",
+    "text": "The developer IO Interactive had just bought its freedom from Square Enix and kept the rights to its assassin. It carries straight on from the last game, with a car race in Miami and a sleepy American suburb full of secrets. You can also kill people with a fish."
    },
    {
     "title": "Hitman 3",
@@ -3154,7 +3326,8 @@
     "art": "/art/franchises/games/hitman-7.webp",
     "artW": 277,
     "artH": 358,
-    "artSource": "Wikipedia: Hitman 3"
+    "artSource": "Wikipedia: Hitman 3",
+    "text": "The end of the trilogy, and the first that IO published by itself. One level is a murder mystery in an English manor, and you can take the detective's place and solve it. The three games were later rolled into one and renamed World of Assassination."
    }
   ]
  },
@@ -3170,7 +3343,7 @@
   "facts": [
    {
     "icon": "💀",
-    "text": "Fire Emblem's defining feature is <b>permadeath</b> — when a unit dies, they're gone forever. Nintendo nearly cancelled the series in 2003 before Awakening's handheld revival sold 1.9 million and saved it entirely."
+    "text": "Fire Emblem's defining feature is <b>permadeath</b> — when a unit dies, they're gone forever. Nintendo was ready to end the series before Awakening sold 1.9 million on the 3DS and saved it."
    },
    {
     "icon": "📉",
@@ -3182,6 +3355,19 @@
   "entries": "17 mainline",
   "games": [
    {
+    "title": "Fire Emblem: Shadow Dragon and the Blade of Light",
+    "year": 1990,
+    "usd": null,
+    "usdStatus": "not-released",
+    "ref": null,
+    "priceLabel": "Released in Japan only",
+    "art": "/art/franchises/games/fire-emblem-1990.webp",
+    "artW": 360,
+    "artH": 512,
+    "artSource": "libretro-thumbnails: Fire Emblem - Ankoku Ryuu to Hikari no Tsurugi (Japan), Famicom",
+    "text": "Where it all began, on the Famicom in Japan. Marth is an exiled prince trying to win back his throne from a sorcerer and the dragon behind him, and any soldier you lose along the way stays lost. Outside Japan, most people first met Marth as a fighter in Super Smash Bros. and wondered who he was."
+   },
+   {
     "title": "Fire Emblem: Genealogy of the Holy War",
     "year": 1996,
     "usd": null,
@@ -3190,14 +3376,16 @@
     "art": "/art/franchises/games/fire-emblem-0.webp",
     "artW": 235,
     "artH": 424,
-    "artSource": "Wikipedia: Fire Emblem: Genealogy of the Holy War"
+    "artSource": "Wikipedia: Fire Emblem: Genealogy of the Holy War",
+    "text": "The epic of the early games, released only in Japan. The maps are huge, and the story covers two generations: the couples you match up in the first half decide who their children are, and how strong, in the second. That idea came back years later in Awakening.",
+    "priceLabel": "Released in Japan only"
    },
    {
-    "title": "Fire Emblem (GBA)",
+    "title": "Fire Emblem",
     "year": 2003,
     "usd": 34.99,
     "usdStatus": "estimated",
-    "ref": null,
+    "ref": "fire-emblem-gba",
     "art": "/art/franchises/games/fire-emblem-1.webp",
     "artW": 316,
     "artH": 316,
@@ -3226,7 +3414,8 @@
     "art": "/art/franchises/games/fire-emblem-4.webp",
     "artW": 258,
     "artH": 364,
-    "artSource": "Wikipedia: Fire Emblem: Radiant Dawn"
+    "artSource": "Wikipedia: Fire Emblem: Radiant Dawn",
+    "text": "The Wii follow-up to Path of Radiance, set three years later. You spend each part of it with a different army, some of whom were on opposite sides in the last game. As usual, anybody who falls in battle is gone for good."
    },
    {
     "title": "Fire Emblem: Awakening",
@@ -3237,7 +3426,8 @@
     "art": "/art/franchises/games/fire-emblem-5.webp",
     "artW": 250,
     "artH": 250,
-    "artSource": "Wikipedia: Fire Emblem Awakening"
+    "artSource": "Wikipedia: Fire Emblem Awakening",
+    "text": "The team was told that this would be the last one if it did not sell, so they threw in everything they liked about the series. You could turn permanent death off, pair people up and meet their children from the future. It sold well enough to save Fire Emblem."
    },
    {
     "title": "Fire Emblem Fates",
@@ -3248,7 +3438,8 @@
     "art": "/art/franchises/games/fire-emblem-6.webp",
     "artW": 365,
     "artH": 265,
-    "artSource": "Wikipedia: Fire Emblem Fates"
+    "artSource": "Wikipedia: Fire Emblem Fates",
+    "text": "Do you side with the family that raised you or the one you were stolen from? Your answer was a different game: Birthright and Conquest were sold separately, with a third path to download. Conquest is the hard one."
    },
    {
     "title": "Fire Emblem: Three Houses",
@@ -3259,7 +3450,8 @@
     "art": "/art/franchises/games/fire-emblem-7.webp",
     "artW": 300,
     "artH": 300,
-    "artSource": "Wikipedia: Fire Emblem: Three Houses"
+    "artSource": "Wikipedia: Fire Emblem: Three Houses",
+    "text": "You are a teacher at a military academy, and you choose which class is yours. You eat with your students, have tea with them, get fond of them, and then five years pass and there is a war. It was the first Fire Emblem on a home console in twelve years."
    }
   ]
  },
@@ -3309,7 +3501,8 @@
     "art": "/art/franchises/games/god-of-war-2.webp",
     "artW": 294,
     "artH": 337,
-    "artSource": "Wikipedia: God of War III"
+    "artSource": "Wikipedia: God of War III",
+    "text": "It starts with Kratos riding a Titan up Mount Olympus and gets more violent from there. He works his way through the Greek gods one after another until there are hardly any left. It was the first main game without the series' creator, David Jaffe."
    },
    {
     "title": "God of War: Ascension",
@@ -3320,7 +3513,8 @@
     "art": "/art/franchises/games/god-of-war-3.webp",
     "artW": 250,
     "artH": 289,
-    "artSource": "Wikipedia: God of War: Ascension"
+    "artSource": "Wikipedia: God of War: Ascension",
+    "text": "A step back in time, to six months after Kratos was tricked into killing his own family. He is trying to break his oath to Ares, with the Furies after him. It was the first in the series with multiplayer, and the last of the Greek stories for a good while."
    },
    {
     "title": "God of War (2018)",
@@ -3331,7 +3525,8 @@
     "art": "/art/franchises/games/god-of-war-4.webp",
     "artW": 273,
     "artH": 364,
-    "artSource": "Wikipedia: God of War (2018 video game)"
+    "artSource": "Wikipedia: God of War (2018 video game)",
+    "text": "Kratos is older, bearded and living in the land of the Norse gods, with a son he does not know how to talk to. The two of them carry his wife's ashes to the top of a mountain. The camera never once cuts away. Throwing the axe and calling it back never gets old."
    },
    {
     "title": "God of War: Ragnarök",
@@ -3342,7 +3537,8 @@
     "art": "/art/franchises/games/god-of-war-5.webp",
     "artW": 287,
     "artH": 352,
-    "artSource": "Wikipedia: God of War Ragnarök"
+    "artSource": "Wikipedia: God of War Ragnarök",
+    "text": "The end of the world is coming, and Atreus is a teenager. This time he gets to strike out alone, and you play as him when he does. Thor is a drinker and Odin is a charming old liar. It finished the Norse story in two games because the makers did not want it to take fifteen years."
    }
   ]
  },
@@ -3378,7 +3574,8 @@
     "art": "/art/franchises/games/fallout-0.webp",
     "artW": 357,
     "artH": 285,
-    "artSource": "Wikipedia: Fallout (video game)"
+    "artSource": "Wikipedia: Fallout (video game)",
+    "text": "The bombs fell, but the future they fell on looked like the 1950s. You leave an underground vault to find a chip that keeps its water clean, and you have about 150 days. You could talk your way past the final villain. Interplay hardly noticed the game was being made at first."
    },
    {
     "title": "Fallout 2",
@@ -3389,7 +3586,8 @@
     "art": "/art/franchises/games/fallout-1.webp",
     "artW": 316,
     "artH": 316,
-    "artSource": "Wikipedia: Fallout 2"
+    "artSource": "Wikipedia: Fallout 2",
+    "text": "Eighty years on, you are the grandchild of the first hero, sent from a dying village to find a miracle machine. It is bigger, ruder and stuffed with jokes, and it was made in about a year. It is the last one played from above, turn by turn, before the series changed hands."
    },
    {
     "title": "Fallout 3",
@@ -3400,7 +3598,8 @@
     "art": "/art/franchises/games/fallout-2.webp",
     "artW": 244,
     "artH": 408,
-    "artSource": "Wikipedia: Fallout 3"
+    "artSource": "Wikipedia: Fallout 3",
+    "text": "Bethesda bought the series and rebuilt it as a first-person game in the ruins of Washington, D.C. Stepping out of the vault and waiting for your eyes to adjust is one of the great openings. You can stop time to pick which limb to shoot, and in one town, you decide what to do about the nuclear bomb."
    },
    {
     "title": "Fallout: New Vegas",
@@ -3411,7 +3610,8 @@
     "art": "/art/franchises/games/fallout-3.webp",
     "artW": 300,
     "artH": 358,
-    "artSource": "Wikipedia: Fallout: New Vegas"
+    "artSource": "Wikipedia: Fallout: New Vegas",
+    "text": "Made by Obsidian, home to some of the people behind the original games. You are a courier who gets shot in the head over a poker chip and wants to know why. The Mojave is full of factions who all think they should run the place, and nearly every quest can go several ways. It was buggy, and it is adored."
    },
    {
     "title": "Fallout 4",
@@ -3422,7 +3622,8 @@
     "art": "/art/franchises/games/fallout-4.webp",
     "artW": 285,
     "artH": 350,
-    "artSource": "Wikipedia: Fallout 4"
+    "artSource": "Wikipedia: Fallout 4",
+    "text": "You see the world before the war, for about ten minutes. Then you wake up two hundred years later in Boston, looking for your son. All the rubbish you pick up is useful now, for building guns or whole towns, and plenty of people forgot about the son completely."
    },
    {
     "title": "Fallout 76",
@@ -3433,7 +3634,8 @@
     "art": "/art/franchises/games/fallout-5.webp",
     "artW": 285,
     "artH": 350,
-    "artSource": "Wikipedia: Fallout 76"
+    "artSource": "Wikipedia: Fallout 76",
+    "text": "The one where everybody else in the wasteland is a real person. It launched in 2018 with no human characters to talk to and a long list of problems, and had a dreadful time of it. Bethesda added people, stories and years of updates, and it has a loyal crowd in the hills of West Virginia now."
    }
   ]
  },
@@ -3490,7 +3692,8 @@
     "art": "/art/franchises/games/streets-of-rage-3.webp",
     "artW": 273,
     "artH": 365,
-    "artSource": "Wikipedia: Streets of Rage 4"
+    "artSource": "Wikipedia: Streets of Rage 4",
+    "text": "Twenty-six years after the third game, a few small studios asked Sega if they could make another one. Axel has a beard now. Everything is drawn by hand, the punches land with a proper crunch, and Yuzo Koshiro came back to do some of the music."
    }
   ]
  }

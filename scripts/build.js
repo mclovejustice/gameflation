@@ -630,6 +630,27 @@ const PAIRS = [['c-13', 'c-09', 'snes-vs-mega-drive', 'SNES', 'Mega Drive / Gene
   ['c-32', 'c-69', 'psp-vs-psp-go', 'PSP', 'PSP Go'], ['c-42', 'c-47', 'switch-lite-vs-steam-deck', 'Switch Lite', 'Steam Deck'], ['c-47', 'c-71', 'steam-deck-vs-rog-ally', 'Steam Deck', 'ROG Ally'], ['c-31', 'c-36', 'ds-vs-3ds', 'Nintendo DS', 'Nintendo 3DS']]
   .map(([a, b, slug, na, nb]) => ({ a: HW_BY[a], b: HW_BY[b], slug, na, nb }))
   .filter((p) => { if (!p.a || !p.b) throw new Error('compare pair: unknown console in ' + p.slug); return [p.a, p.b].every((h) => h.origUSD != null && GF.adjust(h.origUSD, 'USD', GF.hwYear(h, 'USD'))); });
+// Versus graphics (scripts/versus-graphics.js): one shareable picture per match-up. `facts` is every word and number drawn
+// on the picture; a picture is only shown while its recorded facts still match, so a price or CPI update can never leave
+// an old figure on the page. Run `node scripts/versus-graphics.js` to redraw them.
+function versusFacts(p) {
+  const side = (h, name) => { const y = GF.hwYear(h, 'USD'); const a = GF.adjust(h.origUSD, 'USD', y); return { id: h.id, name, year: y, then: fmt(h.origUSD, 'USD'), now: fmt(a.value, 'USD'), exact: Math.round(a.exact * 100) / 100, img: h.img, credit: h.imgCredit ? { author: h.imgCredit.author, licence: h.imgCredit.licence } : null }; };
+  const a = side(p.a, p.na), b = side(p.b, p.nb), hi = a.exact >= b.exact ? a : b, lo = hi === a ? b : a;
+  return { slug: p.slug, a, b, pct: Math.round((GF.adjust(hi === a ? p.a.origUSD : p.b.origUSD, 'USD', hi.year).exact / GF.adjust(lo === a ? p.a.origUSD : p.b.origUSD, 'USD', lo.year).exact - 1) * 100), dearer: hi.name, target };
+}
+const VERSUS_PATH = path.join(ROOT, 'data/versus-graphics.json');
+const VERSUS_DRAWN = fs.existsSync(VERSUS_PATH) ? JSON.parse(fs.readFileSync(VERSUS_PATH, 'utf8')).graphics : {};
+if (process.env.GF_VERSUS_OUT) fs.writeFileSync(process.env.GF_VERSUS_OUT, JSON.stringify(PAIRS.map(versusFacts)));
+const versusOk = (p) => { const d = VERSUS_DRAWN[p.slug]; return !!d && JSON.stringify(d) === JSON.stringify(versusFacts(p)) && fs.existsSync(path.join(ROOT, `art/versus/${p.slug}.jpg`)); };
+const versusAlt = (p) => { const v = versusFacts(p); return `${v.a.name} vs ${v.b.name}: ${v.a.now} against ${v.b.now} in ${target} money. ${v.pct === 0 ? 'About the same.' : `${v.dearer} cost ${v.pct}% more.`}`; };
+{ const stale = PAIRS.filter((p) => !versusOk(p)); if (stale.length && !process.env.GF_VERSUS_OUT) console.log(`note: ${stale.length} versus graphics are out of date and hidden (${stale.map((p) => p.slug).join(', ')}). Run node scripts/versus-graphics.js`); }
+function versusFigure(p) {
+  if (!versusOk(p)) return '';
+  const src = `/art/versus/${p.slug}.jpg`;
+  return `<figure class="vs-fig"><img src="${src}" width="1200" height="630" alt="${esc(versusAlt(p))}" fetchpriority="high">
+<figcaption class="gf-actions"><button type="button" class="share-btn" data-vs="${src}" data-text="${esc(versusAlt(p))}" onclick="gfShareVs(this)">SHARE THIS PICTURE</button> <a class="share-btn" href="${src}" download="gameflation-${p.slug}.jpg">DOWNLOAD IT</a></figcaption></figure>
+<script>function gfShareVs(b){var u=location.origin+location.pathname,t=b.dataset.text,link=function(){gfShare(t,u)};if(!navigator.canShare||!window.File)return link();fetch(b.dataset.vs).then(function(r){return r.blob()}).then(function(x){var d={files:[new File([x],b.dataset.vs.split('/').pop(),{type:'image/jpeg'})],text:t+' '+u};if(!navigator.canShare(d))return link();navigator.share(d).catch(function(e){if(e&&e.name!=='AbortError')link()})}).catch(link)}</script>`;
+}
 function pairPage(p) {
   const url = `/compare/${p.slug}/`, trail = [['Home', '/'], ['Compare', '/compare/'], [`${p.na} vs ${p.nb}`, url]];
   const f = (h, c) => { const amt = h['orig' + c]; return { amt, adj: amt != null ? GF.adjust(amt, c, GF.hwYear(h, c)) : null, hrs: amt != null ? GF.hours(amt, c, GF.hwYear(h, c)) : null }; };
@@ -641,6 +662,7 @@ function pairPage(p) {
   const money = (c) => (h) => { const x = f(h, c); return x.amt == null ? ((h.priceStatus || {})[c] === 'not-released' ? 'Not released there' : 'Unknown') : `${fmt(x.amt, c)} (${GF.hwYear(h, c)})${x.adj ? ` → <b>${fmt(x.adj.value, c)}</b>` : ' → no index for that year'}`; };
   const body = `${crumbs(trail)}
 <h1>${esc(p.na)} vs ${esc(p.nb)}: which cost more at launch?</h1>
+${versusFigure(p)}
 <p class="gf-answer">The ${esc(p.a.name)} launched in the US in ${GF.hwYear(p.a, 'USD')} at <b>${fmt(A.amt, 'USD')}</b>, about <b>${fmt(A.adj.value, 'USD')}</b> today. The ${esc(p.b.name)} launched in ${GF.hwYear(p.b, 'USD')} at <b>${fmt(B.amt, 'USD')}</b>, about <b>${fmt(B.adj.value, 'USD')}</b> today. ${verdict}</p>
 <div class="gf-table-wrap"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">United States</th><th scope="col">${hwName(p.a)}</th><th scope="col">${hwName(p.b)}</th></tr></thead><tbody>
 ${row('US launch year', (h) => GF.hwYear(h, 'USD'))}
@@ -653,11 +675,12 @@ ${row('Japan launch price → today', money('JPY'))}
 ${[p.a, p.b].every((h) => /\d/.test(String(h.units || ''))) ? row('Reported lifetime sales', (h) => esc(h.units)) : ''}
 </tbody></table></div>
 <p class="gf-note">Both sides use the same market, the same kind of price (console launch price) and the same target month. Launch bundles differed from console to console and are not adjusted for. Hours of work show “unavailable” where no official wage figure is loaded for that year. Console launch prices are the typical US launch price. <a href="/about/methodology/">Methodology</a>.</p>
-<div class="hw-duo">${[p.a, p.b].map((h) => `<a href="${hwUrl(h)}"${hwAttrs(h)}>${hwImg(h, { lazy: false })}<span>${esc(h.name)}</span></a>`).join('')}</div>
+${versusOk(p) ? '' : `<div class="hw-duo">${[p.a, p.b].map((h) => `<a href="${hwUrl(h)}"${hwAttrs(h)}>${hwImg(h, { lazy: false })}<span>${esc(h.name)}</span></a>`).join('')}</div>`}
 <p class="gf-actions"><a class="share-btn" href="/compare/?a=${p.a.id}&amp;b=${p.b.id}&amp;m=USD">COMPARE IN ANOTHER COUNTRY OR AT YOUR OWN PAY</a> ${addToChildhood([p.a.id, p.b.id], 'I HAD ONE OF THESE')}</p>
 ${p.a.type === 'handheld' || p.b.type === 'handheld' ? '<p class="gf-note">Every handheld, from the Microvision to the Steam Deck: <a href="/handhelds/">what would your first handheld cost today?</a></p>' : ''}
 <h2>More match-ups</h2><ul class="gf-links">${PAIRS.filter((x) => x !== p).sort((x, y) => ((y.a.type === p.a.type) - (x.a.type === p.a.type))).map((x) => `<li><a href="/compare/${x.slug}/">${esc(x.na)} vs ${esc(x.nb)}</a></li>`).join('')}</ul>`;
   return shell({ title: `${p.na} vs ${p.nb} launch price, adjusted for inflation | Gameflation`, description: `${p.a.name} (${p.a.year}, ${fmt(A.amt, 'USD')}) against ${p.b.name} (${p.b.year}, ${fmt(B.amt, 'USD')}): what each console's US launch price comes to in today's money, and the hours of work it took.`, canonical: url, body,
+    ...(versusOk(p) ? { image: `${SITE}/art/versus/${p.slug}.jpg`, imageSize: [1200, 630], imageAlt: versusAlt(p) } : {}),
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
 }
 function comparePage() {
@@ -675,7 +698,7 @@ function comparePage() {
 </form>
 <div id="cmpOut" aria-live="polite"><noscript><p class="gf-note">The picker needs JavaScript. The match-ups below work without it.</p></noscript></div>
 <h2>Classic console match-ups</h2>
-<ul class="gf-links">${PAIRS.map((p) => `<li><a href="/compare/${p.slug}/">${esc(p.na)} vs ${esc(p.nb)}</a></li>`).join('')}</ul>
+<ul class="vs-grid">${PAIRS.map((p) => `<li><a href="/compare/${p.slug}/">${versusOk(p) ? `<img src="/art/versus/${p.slug}-small.jpg" width="480" height="252" loading="lazy" decoding="async" alt="">` : ''}<span>${esc(p.na)} vs ${esc(p.nb)}</span></a></li>`).join('')}</ul>
 <h2>More to work out</h2>${TOOL_CARDS}`;
   return shell({ title: 'Compare game and console launch prices side by side | Gameflation', description: `Compare any two of ${GAMES.length} games and ${HW.length} consoles: launch price, today's money and hours of work, for the US, UK or Japan.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] }, scripts: dataScript });

@@ -1,0 +1,805 @@
+{
+ "_about": "What each picture in art/versus/ says. Written by scripts/versus-graphics.js. The build shows a picture only while these facts still match the site.",
+ "graphics": {
+  "snes-vs-mega-drive": {
+   "slug": "snes-vs-mega-drive",
+   "a": {
+    "id": "c-13",
+    "name": "SNES",
+    "year": 1991,
+    "then": "$199",
+    "now": "$491",
+    "exact": 490.98,
+    "img": "/art/consoles/c-13.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "CC BY-SA 3.0"
+    }
+   },
+   "b": {
+    "id": "c-09",
+    "name": "Mega Drive / Genesis",
+    "year": 1989,
+    "then": "$189",
+    "now": "$512",
+    "exact": 512.19,
+    "img": "/art/consoles/c-09.webp",
+    "credit": {
+     "author": "Original by Evan-AmosDerivative version by ReneeWrites",
+     "licence": "CC BY 4.0"
+    }
+   },
+   "pct": 4,
+   "dearer": "Mega Drive / Genesis",
+   "target": "November 2026"
+  },
+  "n64-vs-playstation": {
+   "slug": "n64-vs-playstation",
+   "a": {
+    "id": "c-22",
+    "name": "Nintendo 64",
+    "year": 1996,
+    "then": "$199",
+    "now": "$426",
+    "exact": 426.21,
+    "img": "/art/consoles/c-22.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-20",
+    "name": "PlayStation",
+    "year": 1995,
+    "then": "$299",
+    "now": "$659",
+    "exact": 659.29,
+    "img": "/art/consoles/c-20.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 55,
+   "dearer": "PlayStation",
+   "target": "November 2026"
+  },
+  "nes-vs-master-system": {
+   "slug": "nes-vs-master-system",
+   "a": {
+    "id": "c-05",
+    "name": "NES",
+    "year": 1985,
+    "then": "$179.99",
+    "now": "$562",
+    "exact": 562.12,
+    "img": "/art/consoles/c-05.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "public domain"
+    }
+   },
+   "b": {
+    "id": "c-07",
+    "name": "Master System",
+    "year": 1986,
+    "then": "$200",
+    "now": "$613",
+    "exact": 613.21,
+    "img": "/art/consoles/c-07.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 9,
+   "dearer": "Master System",
+   "target": "November 2026"
+  },
+  "game-boy-vs-game-gear": {
+   "slug": "game-boy-vs-game-gear",
+   "a": {
+    "id": "c-11",
+    "name": "Game Boy",
+    "year": 1989,
+    "then": "$89.99",
+    "now": "$244",
+    "exact": 243.87,
+    "img": "/art/consoles/c-11.webp",
+    "credit": {
+     "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos.",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-14",
+    "name": "Game Gear",
+    "year": 1991,
+    "then": "$149.99",
+    "now": "$370",
+    "exact": 370.06,
+    "img": "/art/consoles/c-14.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 52,
+   "dearer": "Game Gear",
+   "target": "November 2026"
+  },
+  "saturn-vs-playstation": {
+   "slug": "saturn-vs-playstation",
+   "a": {
+    "id": "c-18",
+    "name": "Saturn",
+    "year": 1995,
+    "then": "$399.99",
+    "now": "$882",
+    "exact": 881.97,
+    "img": "/art/consoles/c-18.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-20",
+    "name": "PlayStation",
+    "year": 1995,
+    "then": "$299",
+    "now": "$659",
+    "exact": 659.29,
+    "img": "/art/consoles/c-20.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 34,
+   "dearer": "Saturn",
+   "target": "November 2026"
+  },
+  "dreamcast-vs-ps2": {
+   "slug": "dreamcast-vs-ps2",
+   "a": {
+    "id": "c-25",
+    "name": "Dreamcast",
+    "year": 1999,
+    "then": "$199",
+    "now": "$401",
+    "exact": 401.39,
+    "img": "/art/consoles/c-25.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "CC BY-SA 3.0"
+    }
+   },
+   "b": {
+    "id": "c-26",
+    "name": "PlayStation 2",
+    "year": 2000,
+    "then": "$299",
+    "now": "$583",
+    "exact": 583.48,
+    "img": "/art/consoles/c-26.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 45,
+   "dearer": "PlayStation 2",
+   "target": "November 2026"
+  },
+  "ps2-vs-xbox": {
+   "slug": "ps2-vs-xbox",
+   "a": {
+    "id": "c-26",
+    "name": "PlayStation 2",
+    "year": 2000,
+    "then": "$299",
+    "now": "$583",
+    "exact": 583.48,
+    "img": "/art/consoles/c-26.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-29",
+    "name": "Xbox",
+    "year": 2001,
+    "then": "$299",
+    "now": "$567",
+    "exact": 567.34,
+    "img": "/art/consoles/c-29.webp",
+    "credit": {
+     "author": "Remove white background. Original by Evan-Amos.",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 3,
+   "dearer": "PlayStation 2",
+   "target": "November 2026"
+  },
+  "gamecube-vs-xbox": {
+   "slug": "gamecube-vs-xbox",
+   "a": {
+    "id": "c-28",
+    "name": "GameCube",
+    "year": 2001,
+    "then": "$199",
+    "now": "$378",
+    "exact": 377.59,
+    "img": "/art/consoles/c-28.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-29",
+    "name": "Xbox",
+    "year": 2001,
+    "then": "$299",
+    "now": "$567",
+    "exact": 567.34,
+    "img": "/art/consoles/c-29.webp",
+    "credit": {
+     "author": "Remove white background. Original by Evan-Amos.",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 50,
+   "dearer": "Xbox",
+   "target": "November 2026"
+  },
+  "xbox-360-vs-ps3": {
+   "slug": "xbox-360-vs-ps3",
+   "a": {
+    "id": "c-33",
+    "name": "Xbox 360",
+    "year": 2005,
+    "then": "$299",
+    "now": "$514",
+    "exact": 514.47,
+    "img": "/art/consoles/c-33.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-35",
+    "name": "PlayStation 3",
+    "year": 2006,
+    "then": "$499.99",
+    "now": "$833",
+    "exact": 833.42,
+    "img": "/art/consoles/c-35.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 62,
+   "dearer": "PlayStation 3",
+   "target": "November 2026"
+  },
+  "ps4-vs-xbox-one": {
+   "slug": "ps4-vs-xbox-one",
+   "a": {
+    "id": "c-39",
+    "name": "PlayStation 4",
+    "year": 2013,
+    "then": "$399",
+    "now": "$576",
+    "exact": 575.56,
+    "img": "/art/consoles/c-39.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-40",
+    "name": "Xbox One",
+    "year": 2013,
+    "then": "$499",
+    "now": "$720",
+    "exact": 719.81,
+    "img": "/art/consoles/c-40.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 25,
+   "dearer": "Xbox One",
+   "target": "November 2026"
+  },
+  "ps5-vs-xbox-series-x": {
+   "slug": "ps5-vs-xbox-series-x",
+   "a": {
+    "id": "c-45",
+    "name": "PlayStation 5",
+    "year": 2020,
+    "then": "$499",
+    "now": "$648",
+    "exact": 647.9,
+    "img": "/art/consoles/c-45.webp",
+    "credit": {
+     "author": "Howardcorn33",
+     "licence": "CC0"
+    }
+   },
+   "b": {
+    "id": "c-44",
+    "name": "Xbox Series X",
+    "year": 2020,
+    "then": "$499.99",
+    "now": "$649",
+    "exact": 649.19,
+    "img": "/art/consoles/c-44.webp",
+    "credit": {
+     "author": "Microsoft",
+     "licence": "manufacturer product image"
+    }
+   },
+   "pct": 0,
+   "dearer": "Xbox Series X",
+   "target": "November 2026"
+  },
+  "playstation-vs-ps5": {
+   "slug": "playstation-vs-ps5",
+   "a": {
+    "id": "c-20",
+    "name": "PlayStation",
+    "year": 1995,
+    "then": "$299",
+    "now": "$659",
+    "exact": 659.29,
+    "img": "/art/consoles/c-20.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-45",
+    "name": "PlayStation 5",
+    "year": 2020,
+    "then": "$499",
+    "now": "$648",
+    "exact": 647.9,
+    "img": "/art/consoles/c-45.webp",
+    "credit": {
+     "author": "Howardcorn33",
+     "licence": "CC0"
+    }
+   },
+   "pct": 2,
+   "dearer": "PlayStation",
+   "target": "November 2026"
+  },
+  "snes-vs-switch-2": {
+   "slug": "snes-vs-switch-2",
+   "a": {
+    "id": "c-13",
+    "name": "SNES",
+    "year": 1991,
+    "then": "$199",
+    "now": "$491",
+    "exact": 490.98,
+    "img": "/art/consoles/c-13.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "CC BY-SA 3.0"
+    }
+   },
+   "b": {
+    "id": "c-50",
+    "name": "Switch 2",
+    "year": 2025,
+    "then": "$449.99",
+    "now": "$470",
+    "exact": 469.69,
+    "img": "/art/consoles/c-50.webp",
+    "credit": {
+     "author": "Crisco 1492",
+     "licence": "CC BY-SA 4.0"
+    }
+   },
+   "pct": 5,
+   "dearer": "SNES",
+   "target": "November 2026"
+  },
+  "n64-vs-switch": {
+   "slug": "n64-vs-switch",
+   "a": {
+    "id": "c-22",
+    "name": "Nintendo 64",
+    "year": 1996,
+    "then": "$199",
+    "now": "$426",
+    "exact": 426.21,
+    "img": "/art/consoles/c-22.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-41",
+    "name": "Switch",
+    "year": 2017,
+    "then": "$299.99",
+    "now": "$411",
+    "exact": 411.26,
+    "img": "/art/consoles/c-41.webp",
+    "credit": {
+     "author": "Evan-Amos, modified by Gunnar.offel",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 4,
+   "dearer": "Nintendo 64",
+   "target": "November 2026"
+  },
+  "game-boy-vs-switch-lite": {
+   "slug": "game-boy-vs-switch-lite",
+   "a": {
+    "id": "c-11",
+    "name": "Game Boy",
+    "year": 1989,
+    "then": "$89.99",
+    "now": "$244",
+    "exact": 243.87,
+    "img": "/art/consoles/c-11.webp",
+    "credit": {
+     "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos.",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-42",
+    "name": "Switch Lite",
+    "year": 2019,
+    "then": "$199.99",
+    "now": "$263",
+    "exact": 262.87,
+    "img": "/art/consoles/c-42.webp",
+    "credit": {
+     "author": "GerdeeX",
+     "licence": "CC BY-SA 4.0"
+    }
+   },
+   "pct": 8,
+   "dearer": "Switch Lite",
+   "target": "November 2026"
+  },
+  "ds-vs-psp": {
+   "slug": "ds-vs-psp",
+   "a": {
+    "id": "c-31",
+    "name": "Nintendo DS",
+    "year": 2004,
+    "then": "$149.99",
+    "now": "$267",
+    "exact": 266.82,
+    "img": "/art/consoles/c-31.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-32",
+    "name": "PSP",
+    "year": 2005,
+    "then": "$249.99",
+    "now": "$430",
+    "exact": 430.14,
+    "img": "/art/consoles/c-32.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 61,
+   "dearer": "PSP",
+   "target": "November 2026"
+  },
+  "game-boy-vs-steam-deck": {
+   "slug": "game-boy-vs-steam-deck",
+   "a": {
+    "id": "c-11",
+    "name": "Game Boy",
+    "year": 1989,
+    "then": "$89.99",
+    "now": "$244",
+    "exact": 243.87,
+    "img": "/art/consoles/c-11.webp",
+    "credit": {
+     "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos.",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-47",
+    "name": "Steam Deck",
+    "year": 2022,
+    "then": "$399",
+    "now": "$458",
+    "exact": 458.15,
+    "img": "/art/consoles/c-47.webp",
+    "credit": {
+     "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+     "licence": "CC BY-SA 4.0"
+    }
+   },
+   "pct": 88,
+   "dearer": "Steam Deck",
+   "target": "November 2026"
+  },
+  "3ds-vs-ps-vita": {
+   "slug": "3ds-vs-ps-vita",
+   "a": {
+    "id": "c-36",
+    "name": "Nintendo 3DS",
+    "year": 2011,
+    "then": "$249.99",
+    "now": "$373",
+    "exact": 373.46,
+    "img": "/art/consoles/c-36.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-37",
+    "name": "PS Vita",
+    "year": 2012,
+    "then": "$249.99",
+    "now": "$366",
+    "exact": 365.89,
+    "img": "/art/consoles/c-37.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 2,
+   "dearer": "Nintendo 3DS",
+   "target": "November 2026"
+  },
+  "game-boy-vs-atari-lynx": {
+   "slug": "game-boy-vs-atari-lynx",
+   "a": {
+    "id": "c-11",
+    "name": "Game Boy",
+    "year": 1989,
+    "then": "$89.99",
+    "now": "$244",
+    "exact": 243.87,
+    "img": "/art/consoles/c-11.webp",
+    "credit": {
+     "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos.",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-08",
+    "name": "Atari Lynx",
+    "year": 1989,
+    "then": "$179.99",
+    "now": "$488",
+    "exact": 487.77,
+    "img": "/art/consoles/c-08.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 100,
+   "dearer": "Atari Lynx",
+   "target": "November 2026"
+  },
+  "game-boy-color-vs-neo-geo-pocket-color": {
+   "slug": "game-boy-color-vs-neo-geo-pocket-color",
+   "a": {
+    "id": "c-23",
+    "name": "Game Boy Color",
+    "year": 1998,
+    "then": "$79.95",
+    "now": "$165",
+    "exact": 164.82,
+    "img": "/art/consoles/c-23.webp",
+    "credit": {
+     "author": "Evan-Amos, modified by Gunnar.offel",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-24",
+    "name": "Neo Geo Pocket Color",
+    "year": 1999,
+    "then": "$69.95",
+    "now": "$141",
+    "exact": 141.09,
+    "img": "/art/consoles/c-24.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "CC0"
+    }
+   },
+   "pct": 17,
+   "dearer": "Game Boy Color",
+   "target": "November 2026"
+  },
+  "game-boy-advance-vs-game-boy-advance-sp": {
+   "slug": "game-boy-advance-vs-game-boy-advance-sp",
+   "a": {
+    "id": "c-27",
+    "name": "Game Boy Advance",
+    "year": 2001,
+    "then": "$99.99",
+    "now": "$190",
+    "exact": 189.73,
+    "img": "/art/consoles/c-27.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-59",
+    "name": "Game Boy Advance SP",
+    "year": 2003,
+    "then": "$99.99",
+    "now": "$183",
+    "exact": 182.61,
+    "img": "/art/consoles/c-59.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "CC BY-SA 3.0"
+    }
+   },
+   "pct": 4,
+   "dearer": "Game Boy Advance",
+   "target": "November 2026"
+  },
+  "psp-vs-psp-go": {
+   "slug": "psp-vs-psp-go",
+   "a": {
+    "id": "c-32",
+    "name": "PSP",
+    "year": 2005,
+    "then": "$249.99",
+    "now": "$430",
+    "exact": 430.14,
+    "img": "/art/consoles/c-32.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-69",
+    "name": "PSP Go",
+    "year": 2009,
+    "then": "$249.99",
+    "now": "$392",
+    "exact": 391.57,
+    "img": "/art/consoles/c-69.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 10,
+   "dearer": "PSP",
+   "target": "November 2026"
+  },
+  "switch-lite-vs-steam-deck": {
+   "slug": "switch-lite-vs-steam-deck",
+   "a": {
+    "id": "c-42",
+    "name": "Switch Lite",
+    "year": 2019,
+    "then": "$199.99",
+    "now": "$263",
+    "exact": 262.87,
+    "img": "/art/consoles/c-42.webp",
+    "credit": {
+     "author": "GerdeeX",
+     "licence": "CC BY-SA 4.0"
+    }
+   },
+   "b": {
+    "id": "c-47",
+    "name": "Steam Deck",
+    "year": 2022,
+    "then": "$399",
+    "now": "$458",
+    "exact": 458.15,
+    "img": "/art/consoles/c-47.webp",
+    "credit": {
+     "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+     "licence": "CC BY-SA 4.0"
+    }
+   },
+   "pct": 74,
+   "dearer": "Steam Deck",
+   "target": "November 2026"
+  },
+  "steam-deck-vs-rog-ally": {
+   "slug": "steam-deck-vs-rog-ally",
+   "a": {
+    "id": "c-47",
+    "name": "Steam Deck",
+    "year": 2022,
+    "then": "$399",
+    "now": "$458",
+    "exact": 458.15,
+    "img": "/art/consoles/c-47.webp",
+    "credit": {
+     "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+     "licence": "CC BY-SA 4.0"
+    }
+   },
+   "b": {
+    "id": "c-71",
+    "name": "ROG Ally",
+    "year": 2023,
+    "then": "$599.99",
+    "now": "$662",
+    "exact": 661.7,
+    "img": "/art/consoles/c-71.webp",
+    "credit": {
+     "author": "Asus",
+     "licence": "manufacturer product image"
+    }
+   },
+   "pct": 44,
+   "dearer": "ROG Ally",
+   "target": "November 2026"
+  },
+  "ds-vs-3ds": {
+   "slug": "ds-vs-3ds",
+   "a": {
+    "id": "c-31",
+    "name": "Nintendo DS",
+    "year": 2004,
+    "then": "$149.99",
+    "now": "$267",
+    "exact": 266.82,
+    "img": "/art/consoles/c-31.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "b": {
+    "id": "c-36",
+    "name": "Nintendo 3DS",
+    "year": 2011,
+    "then": "$249.99",
+    "now": "$373",
+    "exact": 373.46,
+    "img": "/art/consoles/c-36.webp",
+    "credit": {
+     "author": "Evan-Amos",
+     "licence": "Public domain"
+    }
+   },
+   "pct": 40,
+   "dearer": "Nintendo 3DS",
+   "target": "November 2026"
+  }
+ }
+}

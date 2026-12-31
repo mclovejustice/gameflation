@@ -192,6 +192,17 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   });
   t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
+  t('versus graphics: every one shown exists in both sizes, says what the page says, and is the share picture', () => {
+    const drawn = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/versus-graphics.json'), 'utf8')).graphics;
+    pairs.forEach((u) => {
+      const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'), slug = u.split('/').filter(Boolean).pop();
+      if (!h.includes('class="vs-fig"')) return; // out of date: hidden by the build until redrawn
+      const d = drawn[slug], answer = (h.match(/class="gf-answer">([\s\S]*?)<\/p>/) || [])[1];
+      ['', '-small'].forEach((x) => assert(fs.existsSync(path.join(DIST, `art/versus/${slug}${x}.jpg`)), slug + x));
+      [d.a.now, d.b.now, d.a.then, d.b.then].forEach((m) => assert(answer.includes(`<b>${m}</b>`), `${slug}: ${m}`));
+      assert(h.includes(`property="og:image" content="https://gameflation.com/art/versus/${slug}.jpg"`), slug + ' share picture');
+    });
+  });
   t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });
   t('tools: calculator, compare and childhood pages carry their scripts and a no-JavaScript note', () => {
     for (const [u, id] of [['video-game-inflation-calculator', 'calcAmount'], ['compare', 'cmpA'], ['what-did-your-childhood-cost', 'kidAdd']]) {
@@ -203,6 +214,13 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('calculator table reproduces the site calculation', () => { const h = fs.readFileSync(path.join(DIST, 'video-game-inflation-calculator/index.html'), 'utf8'); assert(h.includes(`<td>${GF.fmtMoney(GF.adjust(49.99, 'USD', 1997).value, 'USD')}</td>`)); });
   t('old whole-site copy under /art/ is gone', () => assert(!fs.existsSync(path.join(DIST, 'art/index.html'))));
   t('homepage has one h1 and no hidden text block', () => { assert.strictEqual((home.match(/<h1[\s>]/g) || []).length, 1); assert(!/clip:rect\(0,0,0,0\);white-space:nowrap" aria-hidden/.test(home)); });
+  t('franchise pages: every game has a description, and every series that should open with its first game does', () => {
+    const bare = [];
+    for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'); h.split('<li class="fx-g">').slice(1).forEach((c, i) => { if (!/class="fx-g-story"|class="fx-g-fact"/.test(c)) bare.push(`${f.slug}: ${f.games[i].title}`); }); }
+    assert.deepStrictEqual(bare, []);
+    const first = (s) => data.franchises.find((f) => f.slug === s).games[0];
+    assert.strictEqual(first('street-fighter').year, 1987); assert.strictEqual(first('fire-emblem').year, 1990);
+  });
   t('franchise pages: one h1, chart on the page, game cards for every entry, no holder text', () => { for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'); const txt = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' '); assert.strictEqual((h.match(/<h1[\s>]/g) || []).length, 1, f.slug); assert(h.includes('class="fx-chart'), f.slug + ' chart'); assert.strictEqual((h.match(/<li class="fx-g">/g) || []).length, f.games.length, f.slug + ' cards'); assert(!/\[[A-Za-z][^\]]{6,}\]|goes here|lorem ipsum|undefined|NaN|[$£¥]0(?![\d.,])/.test(txt), f.slug + ' holder text'); assert(!h.includes('OPEN THE CHART'), f.slug); } });
   t('franchise index: a preview card for every franchise', () => { const h = fs.readFileSync(path.join(DIST, 'franchises/index.html'), 'utf8'); assert.strictEqual((h.match(/class="fx-card"/g) || []).length, data.franchises.length); });
   t('sitemap URLs all exist', () => locs.forEach((u) => assert(exists(u), u)));
