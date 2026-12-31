@@ -23,7 +23,7 @@ const md = `# Data status (${new Date().toISOString().slice(0, 10)})
 
 | Label | Count |
 | --- | --- |
-${['verified', 'documented', 'estimated', 'unknown', 'not-released'].map((k) => `| ${k} | ${by[k] || 0} |`).join('\n')}
+${['verified', 'documented', 'shop-price', 'estimated', 'unknown', 'not-released'].map((k) => `| ${k} | ${by[k] || 0} |`).join('\n')}
 
 Every "estimated" price is listed in \`price-evidence.csv\`, biggest same-price clusters first.
 

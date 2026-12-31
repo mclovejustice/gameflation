@@ -84,3 +84,67 @@ Unclear or did not work as written:
 2026-12-30 22:18 | game-pro-issue-53-december-1993 | read (US; review boxes checked by eye; other boxes are for games we do not need, adverts and accessories) | 1 | 0
 2026-12-30 22:19 | game-pro-issue-41-december-1992 | read (US; review boxes) | 3 | 0
 2026-12-30 22:20 | game-pro-issue-29-december-1991 | read (US; review boxes) | 4 | 0
+2026-12-30 22:21 | playstation-plus-33 | read (A to Z price directory and review boxes; shop advert lists rejected) | 1 | 0
+2026-12-30 22:22 | playstation-plus-35 | read (A to Z price directory and review boxes; shop advert lists rejected) | 1 | 0
+2026-12-30 22:23 | playstation-plus-36 | read (review boxes and A to Z price directory; Final Fantasy VII, Cool Boarders 2 and Everybody's Golf list prices drifted) | 3 | 0
+2026-12-31 00:15 | GamePro_Issue_017_December_1990 | read (US; Game Boy holiday catalogue; 1989 games such as Tennis, Golf, Baseball, Alleyway and Super Mario Land left alone as more than a year after launch) | 6 | 0
+2026-12-31 00:15 | GamePro_Issue_005_December_1989 | read (US; no game prices printed in the scanned text) | 0 | 0
+2026-12-31 00:16 | GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US | read (US; review boxes; only nine dollar boxes scan) | 1 | 0
+2026-12-31 00:17 | GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US | read (US; review boxes) | 2 | 0
+2026-12-31 00:18 | GamePro_Issue_102_Volume_09_Number_03_1997-03_IDG_Publishing_US | read (US; review boxes; only six dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 00:20 | playstation-plus-39 | read (UK; review boxes are for other games; price list is a shop advert; Test Drive 5 box not clearly matched) | 0 | 0
+2026-12-31 00:21 | playstation-plus-41 | read (UK; review boxes and price list; shop adverts rejected; Devil Dice box £39.99 held) | 0 | 1
+2026-12-31 00:21 | playstation-plus-42 | read (UK; review boxes; shop adverts rejected; A to Z prices drifted) | 1 | 0
+2026-12-31 02:13 | GamePro_Issue_103_Volume_09_Number_04_1997-04_IDG_Publishing_US | read (US; review boxes; only six dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 02:14 | GamePro_Issue_104_Volume_09_Number_05_1997-05_IDG_Publishing_US | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 02:14 | playstation-plus-44 | read (UK; review boxes; shop advert lists rejected) | 1 | 0
+2026-12-31 02:15 | game-pro-issue-116-may-1998 | read (US; review boxes; other boxes are for games we do not need, adverts and accessories) | 2 | 0
+2026-12-31 02:15 | playstation-plus-45 | read (UK; review boxes are for other games or a Platinum re-release; price lists are shop adverts) | 0 | 0
+2026-12-31 02:15 | GamePro_Issue_111_October_1998 | read (US; review boxes; only eight dollar boxes scan) | 1 | 0
+2026-12-31 02:16 | GamePro_Issue_111_October_1998 | second pass: price for a title the scan spells 'FI World Grand Prix' | 1 | 0
+2026-12-31 02:16 | playstation-plus-47 | read (UK; review boxes are for other games; price lists are shop adverts) | 0 | 0
+2026-12-31 02:18 | game-pro-issue-126-march-1999_202308 | read (US; review boxes; shop price list at the back rejected) | 1 | 0
+2026-12-31 04:15 | game-pro-issue-127-april-1999 | read (US; review boxes; only three dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 04:17 | game-pro-issue-128-may-1999 | read (US; review boxes; sweepstakes values rejected) | 3 | 0
+2026-12-31 04:19 | GamePro_Issue_120_July_1999 | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 04:21 | GamePro_Issue_122_September_1999 | read (US; review boxes; only four dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 04:23 | game-pro-issue-134-november-1999 | read (US; review boxes; Jet Force Gemini box prints 59.95 against our documented 49.99, left alone) | 1 | 0
+2026-12-31 04:24 | playstation-plus-48 | read (UK; review boxes are for games we do not need; price lists are shop adverts) | 0 | 0
+2026-12-31 04:26 | playstation-plus-50 | read (UK; Essential 101 price list and reviews; shop adverts rejected; Metal Gear Solid VR Missions review prints 18.99, possibly a misread, left alone; Devil Dice listed at 34.99 against 39.99 in issue 41, still held) | 5 | 0
+2026-12-31 04:27 | playstation-plus-51 | read (UK; review boxes and Essential 101 list; shop adverts rejected; Devil Dice listed at 34.99 again, still held) | 1 | 0
+2026-12-31 06:15 | game-pro-issue-137-february-2000 | read (US; review boxes; priced boxes are for games we do not need) | 0 | 0
+2026-12-31 06:17 | playstation-plus-53 | read (UK; Essential 101 A to Z list; only needed game is Resident Evil 3, its 39.99 held until another issue confirms) | 0 | 1
+2026-12-31 06:19 | game-pro-issue-139-april-2000 | read (US; review boxes) | 5 | 0
+2026-12-31 06:20 | playstation-plus-54 | read (UK; A to Z list; Resident Evil 3 price box still cannot be matched with certainty, stays held; nothing else needed) | 0 | 0
+2026-12-31 06:21 | game-pro-issue-141-june-2000 | read (US; review boxes; Perfect Dark box prints 69.95 but LA Times June 2000 says 60, held) | 2 | 1
+2026-12-31 06:23 | playstation-plus-56 | read (UK; A to Z list and review boxes; settles Resident Evil 3 held from issue 53) | 2 | 0
+2026-12-31 06:24 | game-pro-issue-142-july-2000 | read (US; review boxes; other boxes are for games we do not need) | 1 | 0
+2026-12-31 06:25 | game-pro-issue-143-august-2000 | read (US; review boxes; Spec Ops: Stealth Patrol held, text says 9.99 and box scans as 559.99) | 1 | 1
+2026-12-31 08:16 | game-pro-issue-144-september-2000 | read (US; review boxes; Chrono Cross: a $39.99 RPG box with no title or publisher line is probably its own, not applied, another issue needed) | 1 | 0
+2026-12-31 08:17 | playstation-plus-57 | read (UK; review boxes; shop adverts rejected) | 1 | 0
+2026-12-31 08:18 | game-pro-issue-145-october-2000 | read (US; review boxes; release-list price pages at the back rejected as a shop advert) | 1 | 0
+2026-12-31 08:18 | playstation-plus-59 | read (UK; review boxes are for games we do not need; price lists are shop adverts) | 0 | 0
+2026-12-31 08:19 | game-pro-issue-146-november-2000 | read (US; review boxes) | 2 | 0
+2026-12-31 08:19 | playstation-plus-60 | read (UK; review boxes are for games we do not need; no price list usable) | 0 | 0
+2026-12-31 08:19 | game-pro-issue-148-january-2001 | read (US; review boxes; Hey You, Pikachu! box scans as 2549.99, unclear whether it includes the microphone, not applied, another issue needed) | 1 | 0
+2026-12-31 08:20 | game-pro-issue-149-february-2001 | read (US; review boxes) | 2 | 0
+2026-12-31 09:25 | nintendo-game-zone-08 | read from page pictures (UK; games guide, pages 86 to 91; page 85 not read) | 22 | 2
+2026-12-31 10:17 | web search (15 searches + article pages) | searched: God of War, Devil May Cry 3, Metal Gear Solid 3, Fable, Ninja Gaiden, Forza, Jade Empire, Tekken 4, Jak and Daxter, Ace Combat 04, Devil May Cry, Max Payne, Dynasty Warriors 3, Mario Kart Super Circuit, Wario Land 4, Golden Sun, Dead or Alive 3, Morrowind, RalliSport, Battlefront, NFS Underground, Mercenaries, Republic Commando, Soulcalibur II, KOTOR, Simpsons Hit & Run, Prince of Persia, Splinter Cell, Beyond Good & Evil, Driver 3, Ratchet & Clank, Blinx, MechAssault, Nightfire, God of War II, Dragon Quest VIII, Yakuza, Guitar Hero III, PES 2008, Metroid Zero Mission, Mario vs Donkey Kong, FF Tactics Advance, Destroy All Humans, Conker, Call of Duty Finest Hour, NFS Underground 2, Devil May Cry 2, Virtua Fighter 4, Onimusha 2. Guardian Games watch columns read: 2002-01-10, 2003-04-24/05-15/09-18/10-30/11-27, 2004-02-05/12/26, 03-04/11, 06-03/17, 08-12/26, 10-21, 11-04/25, 12-02/09, 2005-01-13, 02-24, 03-17/31, 06-16/30, 07-14, 08-11/25 | 7 | 0
+2026-12-31 10:17 | vgce_02 | full read (US; review headings; other headings are for games we do not need or released more than a year earlier) | 1 | 0
+2026-12-31 10:19 | game-pro-issue-7-february-1990 | read (US; review boxes are for games we do not need) | 0 | 0
+2026-12-31 10:21 | Computer_and_Video_Games_Go_Magazine_01 | read (UK; Game Boy and Game Gear review prices; Out Run GG scans as 24.001, held; Punisher GB not in catalogue) | 0 | 1
+2026-12-31 10:22 | Computer_and_Video_Games_Go_Magazine_02 | read (UK; review prices scan as 24.00 or 24.0C, unclear; no needed game among them) | 0 | 0
+2026-12-31 10:23 | vgce_89-04 | read (US; review headings are for games we do not need) | 0 | 0
+2026-12-31 10:24 | vgce_90-02 | read (US; review headings; other headings are for games we do not need) | 1 | 0
+2026-12-31 10:26 | gb-action-10-march-1993 | read (UK; clear review price boxes, but all for games we do not need) | 0 | 0
+2026-12-31 10:27 | gb-action-21 | read (UK; review price boxes are for games we do not need; price lists are shop adverts) | 0 | 0
+2026-12-31 10:27 | nintendo-game-zone-05 | needs page pictures (no browser in this run; not a failed try) | 0 | 0
+2026-12-31 12:15 | game-pro-issue-30-january-1992 | read (US; review boxes) | 4 | 0
+2026-12-31 12:16 | web search (6 search calls + Guardian pages) | searched: Jet Set Radio Future, Doom 3, Psychonauts, Stranger's Wrath, Splinter Cell Chaos Theory, The Warriors, Full Spectrum Warrior (Guardian prints £35/£45 for Xbox, PC, order unclear, not used), Sonic Heroes, Advance Wars 1 and 2, Golden Sun 2, Sonic Advance 2, Fire Emblem, Hot Shots Golf 3, ATV Offroad Fury 2, Agent Under Fire, Crash Wrath of Cortex, Harvest Moon, Drill Dozer, WarioWare Twisted, Mario Golf, Pokemon Mystery Dungeon, Pokemon Emerald, Metroid Zero Mission, FF Tactics Advance: no usable list price | 0 | 0
+2026-12-31 12:17 | Computer_and_Video_Games_Go_Magazine_03 | read (UK; review prices scan as 24.00 and are unclear, none for games we need; price lists are shop adverts) | 0 | 0
+2026-12-31 12:19 | vgce_91-12 | read (US; review headings are for games we do not need; price lists are shop adverts) | 0 | 0
+2026-12-31 12:21 | total-issue-19-july-1993 | read (UK; review price boxes are not in the scanned text; only adverts) | 0 | 0
+2026-12-31 12:22 | game-pro-issue-52-november-1993 | read (US; review boxes; Zombies $49.95 box is Addams Family and was rejected; Mega Man IV box scans as $21.50, held) | 5 | 1
+2026-12-31 12:24 | game-pro-issue-40-november-1992 | read (US; review boxes) | 1 | 0
+2026-12-31 12:26 | gbx-02 | read (UK; GBA review boxes scan well as DAMAGE:.£xx.xx, but none for games we need; worth reading more GBX) | 0 | 0
+2026-12-31 12:27 | gbx-2001-07-01 | read (UK; DAMAGE:.£xx.xx review boxes; GBX is a good GBA source for 2001 to 2002) | 1 | 0

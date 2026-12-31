@@ -57,7 +57,7 @@ t('missing wage year gives no figure (no 2009 fallback)', () => { assert.strictE
 t('missing amount never calculates as zero', () => { assert.strictEqual(GF.adjust(null, 'USD', 1990), null); assert.strictEqual(GF.hours(null, 'USD', 1990), null); });
 t('Chrono Trigger: no UK SNES release', () => { const r = GF.release(byId['chrono-trigger-snes'], 'GBP'); assert.strictEqual(r.status, 'not-released'); assert.strictEqual(r.amount, null); });
 t('Zelda: territories and evidence', () => { const g = byId['the-legend-of-zelda-nes']; assert.strictEqual(GF.release(g, 'USD').date, '1987-08-22'); assert.strictEqual(GF.release(g, 'JPY').date, '1986-02-21'); const uk = GF.release(g, 'GBP'); assert.strictEqual(uk.status, 'documented'); assert(uk.evidence); });
-t('no Verified/Documented price without evidence', () => games.forEach((g) => g.releases.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.evidence, g.id); })));
+t('no Verified/Documented price without evidence', () => games.forEach((g) => g.releases.forEach((r) => { if (['verified', 'documented', 'shop-price'].includes(r.status)) assert(r.evidence, g.id); if (r.status === 'shop-price') assert(/^shop /.test(r.sourceType), g.id); })));
 
 // 4. Built output
 const exists = (u) => { let f = path.join(DIST, decodeURI(u.split('#')[0].split('?')[0])); if (u.endsWith('/') || !path.extname(f)) f = path.join(f, 'index.html'); return fs.existsSync(f); };
@@ -233,7 +233,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       const rs = hp.flatMap((g) => g.releases);
       const c = (st) => rs.filter((r) => r.status === st).length;
       console.log(`    ${f}: ${hp.length} games, ${rs.length} releases, ${rs.filter((r) => r.amount != null).length} priced, ${c('unknown')} unknown, ${c('not-released')} not released`);
-      rs.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
+      rs.forEach((r) => { if (['verified', 'documented', 'shop-price'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
     });
     t(`hand-picked ${f}: pages never show a missing price as 0 or free`, () => hp.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h.replace(/given away free|Free Radical Design/gi, '')), g.id); assert(h.includes('Hand-picked for Gameflation'), g.id); }));
   }
@@ -264,7 +264,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       const rs = bs.flatMap((g) => g.releases);
       const c = (st) => rs.filter((r) => r.status === st).length;
       console.log(`    ${f}: ${bs.length} games, ${rs.length} releases, ${rs.filter((r) => r.amount != null).length} priced, ${c('unknown')} unknown, ${c('not-released')} not released`);
-      rs.forEach((r) => { if (['verified', 'documented'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
+      rs.forEach((r) => { if (['verified', 'documented', 'shop-price'].includes(r.status)) assert(r.amount > 0 && r.evidence); else assert.strictEqual(r.amount, null); });
       bs.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h), g.id); assert(!h.includes('Hand-picked for Gameflation'), g.id); });
     });
   }
@@ -274,14 +274,17 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     const src = JSON.parse(fs.readFileSync(path.join(prDir, f), 'utf8'));
     t(`price research ${f}: every sourced price applied exactly, nothing else`, () => {
       const filled = games.flatMap((g) => g.releases.filter((r) => r.priceResearch && r.priceResearch.file === 'data/sources/price-research/' + f).map((r) => ({ g, r })));
-      const sourced = src.filter((e) => ['verified', 'documented'].includes(e.status));
+      const relOf = (e) => games.find((x) => x.title === e.title && x.platform === e.platform).releases.find((x) => x.region === e.region);
+      // A shop price may since have been replaced by a list price from another file.
+      const replaced = src.filter((e) => e.status === 'shop-price' && ['verified', 'documented'].includes(relOf(e).status));
+      const sourced = src.filter((e) => ['verified', 'documented', 'shop-price'].includes(e.status) && !replaced.includes(e));
       assert.strictEqual(filled.length, sourced.length);
       for (const e of sourced) {
         const g = games.find((x) => x.title === e.title && x.platform === e.platform); const r = g.releases.find((x) => x.region === e.region);
         assert(e.amount > 0 && e.url, e.title);
         for (const [a, b] of [['amount', 'amount'], ['status', 'status'], ['currency', 'currency'], ['evidence', 'url'], ['sourceType', 'sourceType'], ['source', 'source'], ['note', 'note']]) assert.deepStrictEqual(r[a], e[b], `${e.title}/${e.region}/${b}`);
       }
-      src.filter((e) => !sourced.includes(e)).forEach((e) => assert.strictEqual(e.amount, null, e.title));
+      src.filter((e) => !sourced.includes(e) && !replaced.includes(e)).forEach((e) => assert.strictEqual(e.amount, null, e.title));
       console.log(`    ${f}: ${src.length} searched, ${sourced.length} prices found`);
     });
   }

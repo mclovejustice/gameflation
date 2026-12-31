@@ -22,9 +22,38 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 - Best UK source type: magazines that print a list price for every game. Full scanned text is on archive.org at `https://archive.org/stream/<id>/<file>_djvu.txt`. Fetch ONE issue per request and wait 40 seconds or more; several at once gets every request refused.
 - `64-magazine-NN` uses the file name `64 Magazine #NN_djvu.txt`. Tips pages print "Title: Publisher (£xx.xx)"; the directory at the back prints "Publisher, Reviewed, Price", but its titles and prices are in separate columns, so use an entry only when the title is unmistakable.
 - `official-uk-playstation-magazine-issue-0NN-...` review boxes print PRICE beside PUBLISHER and RELEASE DATE.
-- Not used: mail-order adverts, and list prices printed more than about a year after launch (ISS 64 fell from £64.99 to £34.99 inside six months).
+- Not used as list prices: mail-order adverts, and list prices printed more than about a year after launch (ISS 64 fell from £64.99 to £34.99 inside six months).
 - Issues to read next: 64 Magazine 11 to 17, 22 to 37; Official UK PlayStation Magazine 20 to 27, 42, 48, 54, 63, 65; PlayStation Plus 24 to 60; CVG 1990 to 1999; Mean Machines 1 to 21; Mean Machines Sega; Nintendo Magazine System 22 to 45; Nintendo Game Zone 1 to 18; CVG Go! 2 to 24 for Game Boy.
 - US: Game Players and VideoGames & Computer Entertainment (1988 to 1995), Nintendo and Sony press releases (1996 on).
+
+### READ FIRST: order from 31 Dec 2026 (comes before every list below)
+
+The 1997 to 2001 PlayStation issues are down to about one new price each, while SNES, NES, Mega Drive and Game Boy still have hundreds of gaps. Read these first, then carry on with the older lists.
+
+**Live web pages for PlayStation 2, Xbox and Game Boy Advance (2001 to 2007), every run, before the magazines**
+
+Magazine scans are thin for these years, but articles from the time are still online and print list prices. Work through the missing and estimated PS2, Xbox and GBA games, about 15 searches per run, UK and US, with the Parallel Search web_search tool (fallback order as usual). These sites do not count towards the 45-second archive.org gap or the 8 issues.
+- US: GameSpot news, "<game> ships": "suggested retail price of $49.99". Search `site:gamespot.com <game> ships retail price`. Read each price against its platform: one article often gives different prices for console, GBA and PC.
+- UK: the Guardian's "Games watch" and "Games reviews" columns, with "Xbox, £39.99 Climax/Microsoft" under each title. Search `site:theguardian.com games <game> <year> £`. The Independent ran the same kind of column.
+- The article must date from around that region's launch, and the title and platform must match. sourceType "news".
+- Best single source found (31 Dec): the Guardian's Games watch columns, listed at `https://www.theguardian.com/games/series/gameswatch` (fetch with Parallel web_fetch, full content; pages 2 and 3 of the list gave network errors, so find older columns by search). Each game has its platform and price under the title. Columns read are linked in the research files and log.
+- Do NOT use the Wayback Machine (web.archive.org): it is blocked here. Do not go round that.
+- Official UK PlayStation 2 Magazine 2003 is on archive.org too: `Playstation2OfficialMagazineUK033` prints "PRICE: £39.99" in its review boxes. Look for other numbers with the same id pattern.
+
+**UK**
+1. **Nintendo Game Zone**, ids `nintendo-game-zone-01` to `-18` (no 10), issue 1 = November 1992, issue 8 = June 1993. Its games guide (pages 85 to 91 in issue 8) lists about 350 SNES, NES and Game Boy games as "Nintendo/£39.99". Issue 8 alone gave 22 prices. READ THE PAGE PICTURES, NOT THE TEXT: the titles are in display type and scan as gibberish, so matching prices from the text alone gives the wrong game. Open `https://archive.org/download/nintendo-game-zone-08/page/n88_w2000.jpg` in the cloud browser and take zoomed screenshots of each part of the page (n88 is page 89: picture number = page number minus 1). The title is ABOVE its price. Section logos mark NES, then Super NES, then Game Boy. Hold whole-pound prices such as £45, and skip "tba". Same 45-second gap. If this run has no browser tools, log "needs page pictures" and move on: it does not count as a failed try. Next: 05, 03, 01, 11, 13, 15, 17, then the rest.
+2. **CVG Go!**, ids `Computer_and_Video_Games_Go_Magazine_01` to `_24`, for Game Boy and Game Gear. Reviews end "GAME GEAR- £24.99". Run the UK checker with `--boxes`.
+3. **CVG** 1993 to 1996: `Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB`, 146, 153, 155, 168 to 181 (same id pattern), and 0191 onwards only after that. For PlayStation 2, Xbox and Game Boy Advance: `Computer_and_Video_Games_Issue_0240`, `_0246`, `_0259`, `_0271`, `_0272`, `_0273`, `_0276`, `_0277`. Untested: try one of each first.
+4. **Specialist UK magazines** in `docs/PRICE-SOURCES-MORE.md`: test one issue of each family, starting with GB Action, GBX, Total Game Boy and Sega Master Force. Read this list alongside items 1 to 3, one family per run.
+   GB Action tested 31 Dec (issue 10, March 1993): scanned text prints clear "PRICE • £24.99 / RELEASE DATE" review boxes. Keep it, and read the 1994 issues first (most Game Boy gaps launched then). Match each box to the review on the same page.
+5. **TOTAL!** and **Nintendo Magazine System**, as listed below.
+6. **Argos catalogues**, as a fallback only, once a game has been looked for in the magazines and news articles for its year. Rules and addresses are in `docs/PRICE-SOURCES-MORE.md`. US shop catalogues work the same way.
+
+**US**
+1. **GamePro 1990 to 1996** and **VideoGames & Computer Entertainment 1988 to 1993** (items 3 and 4 of the US list below).
+2. Then finish GamePro 1997 to 2003. The checker now repairs dollar signs scanned as 5 or S and marks them "[misread $]", so the 1996 to 2000 issues that gave nothing before (102, 103, 104 and similar) can be read once more.
+
+Tried on 31 Dec and rejected: CVG Complete Guide to Consoles 3 (shop adverts only), Mean Machines Sega 20 (poor scan, mostly adverts), Official UK PlayStation 2 Magazine 001 to 006 (clear prices, but every game in those months is already done).
 
 ### Reading order after the first test run (30 Dec 2026, replaces the list above)
 
@@ -65,3 +94,7 @@ Tried and not useful: Game Players Encyclopedia of Nintendo Games (no prices), G
 ### Game Gear (added 30 Dec 2026, platform key `gg`)
 
 40 Game Gear games are in the catalogue. Japanese prices are complete; most US and all UK prices are missing. GamePro reviews carry a "Game Gear Game ProFile" heading, so check for that before using a price: the same title often has a dearer Genesis version. For the UK, try Mean Machines Sega, Sega Power and CVG review boxes. Sega Retro blocks automated reading, so do not use it.
+
+GamePro 1997 (noted 31 Dec 2026): issues 102, 103 and 104 gave no usable prices because few review boxes scan. Read `game-pro-issue-116-may-1998` onwards first; come back to issues 105 to 110 after that.
+
+GamePro 2000 (noted 31 Dec 2026, issues 137 to 143): the scan often reads the dollar sign as 5 ("539.99" is $39.99), and the finder script skips those boxes. Search the text for "Published by" and read each box by eye. Earlier GamePro issues that gave very few boxes may be worth a second look for the same reason.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """List launch prices we still need that a scanned magazine appears to print.
 
-Usage: python3 scripts/find-price-candidates.py <text or saved fetch .json/.txt> <platform> <YYYY-MM of issue> [region=UK]
+Usage: python3 scripts/find-price-candidates.py <text or saved fetch .json/.txt> <platform> <YYYY-MM of issue> [region=UK] [--boxes]
 
 Finds "Title <price>" for games on that platform whose price is estimated or unknown
 and whose launch was 0 to 12 months before the issue. Prints candidates only: every one must still be
@@ -67,3 +67,11 @@ if region == 'UK':
                 w = re.findall(r'[A-Za-z0-9&]+', name)
                 if len(''.join(w)) > 3 and re.search(r'(?<![A-Za-z0-9])' + r"[^A-Za-z0-9]*".join(map(re.escape, w)) + r'(?![A-Za-z0-9])', body, re.I):
                     print(f"REVIEW | {g['title']} | launch {d} | ours {r['amount']} {r['status']} | printed {b.group(1)} | ...{text[max(0, b.start()-60):b.end()+230]}"); break
+
+# CVG Go! ends a review with "GAME GEAR- £24.99"; Official PlayStation 2 Magazine prints
+# "Publisher SCEE Developer X Price: £39.99 Players". The title is in display type and often scans
+# badly, so --boxes prints every such box with the text around it to be matched by reading.
+if region == 'UK' and '--boxes' in sys.argv:
+    print('\nALL PRICE BOXES (name the game from the text around each one):')
+    for b in re.finditer(r'(?:Price:?|(?:GAME ?GEAR|GAME ?BOY|MEGA ?DRIVE|MASTER ?SYSTEM|SNES|NES|SUPER ?NES)\s?[-–—:])\s?£\s?\d\d[.,]\d\d', text, re.I):
+        print('BOX |', text[max(0, b.start()-260):b.end()+160], '\n')

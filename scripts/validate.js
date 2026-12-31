@@ -17,7 +17,7 @@ function loadData() {
   };
 }
 
-const STATUSES = ['verified', 'documented', 'estimated', 'unknown', 'not-released'];
+const STATUSES = ['verified', 'documented', 'shop-price', 'estimated', 'unknown', 'not-released'];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 function validate(d) {
@@ -41,9 +41,9 @@ function validate(d) {
       if (curs.has(r.currency)) err(`${g.id}: two ${r.currency} releases`);
       curs.add(r.currency);
       if (!STATUSES.includes(r.status)) err(`${g.id}/${r.currency}: unknown status ${r.status}`);
-      if (['verified', 'documented', 'estimated'].includes(r.status) && (r.amount === null || typeof r.amount !== 'number' || !(r.amount > 0))) err(`${g.id}/${r.currency}: ${r.status} price needs a positive amount`);
+      if (['verified', 'documented', 'shop-price', 'estimated'].includes(r.status) && (r.amount === null || typeof r.amount !== 'number' || !(r.amount > 0))) err(`${g.id}/${r.currency}: ${r.status} price needs a positive amount`);
       if (['unknown', 'not-released'].includes(r.status) && r.amount !== null) err(`${g.id}/${r.currency}: ${r.status} must not carry an amount`);
-      if (['verified', 'documented'].includes(r.status) && !r.evidence) err(`${g.id}/${r.currency}: ${r.status} price needs an evidence link`);
+      if (['verified', 'documented', 'shop-price'].includes(r.status) && !r.evidence) err(`${g.id}/${r.currency}: ${r.status} price needs an evidence link`);
       if (r.date && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(r.date)) err(`${g.id}/${r.currency}: bad date ${r.date}`);
     }
     if (g.art) {
