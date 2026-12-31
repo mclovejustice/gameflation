@@ -664,5 +664,17 @@
   "source": "GameSpot, 9 February 2005",
   "url": "https://www.gamespot.com/articles/star-wars-republic-commando-infiltrates-factory/1100-6118308",
   "note": "Retail price given in the news report, about three weeks before the US release."
+ },
+ {
+  "title": "Super Mario Bros. 2",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US), January/February 1989, review heading",
+  "url": "https://archive.org/stream/vgce_02/vgce_02_djvu.txt",
+  "note": "Price printed with the magazine's review, about three months after the US launch."
  }
 ]

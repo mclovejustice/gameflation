@@ -298,12 +298,18 @@
      "currency": "USD",
      "date": "1988-10-09",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/vgce_02/vgce_02_djvu.txt",
+     "note": "Price printed with the magazine's review, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US), January/February 1989, review heading",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
