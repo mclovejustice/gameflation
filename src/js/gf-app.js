@@ -322,11 +322,6 @@ function getSortFn(method) {
   if (method === 'price') return (a, b) => (b.prices.USD || 0) - (a.prices.USD || 0);
   if (method === 'rating') return (a, b) => (b.rating || 0) - (a.rating || 0);
   if (method === 'title') return (a, b) => a.title.localeCompare(b.title);
-  if (method === 'inflation') return (a, b) => {
-    const ma = a.prices.USD ? (cpiFactor('USD', GF.priceFacts(a, 'USD').year) || 0) : 0;
-    const mb = b.prices.USD ? (cpiFactor('USD', GF.priceFacts(b, 'USD').year) || 0) : 0;
-    return mb - ma;
-  };
   return () => 0;
 }
 function doCalc() {

@@ -66173,13 +66173,17 @@
      "currency": "USD",
      "date": "1992-02",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_(8-bit)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment, February 1992, p.94",
+     "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66187,13 +66191,17 @@
      "currency": "GBP",
      "date": "1991-11-18",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_(8-bit)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: ACE, March 1992, p.87; Sega Power, April 1992, p.47",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66244,13 +66252,17 @@
      "currency": "USD",
      "date": "1992-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_2_(8-bit)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro, March 1993, p.163",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66258,13 +66270,17 @@
      "currency": "GBP",
      "date": "1992-11-24",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 27.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_2_(8-bit)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games, December 1992 (Go! issue 14), p.12",
+     "note": "Sega Retro lists the UK Game Gear price as £27.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66333,13 +66349,17 @@
      "currency": "GBP",
      "date": "1993-11-23",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/index.php?title=File:SegaZone_UK_15.pdf&page=79",
+     "sourceType": "magazine review",
+     "source": "Sega Zone (UK) issue 15, January 1994, p.79",
+     "note": "£29.99 printed in the magazine's Game Gear review. Sega Pro (February 1994) printed £27.99.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66408,13 +66428,17 @@
      "currency": "GBP",
      "date": "1994-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_Triple_Trouble",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mean Machines Sega, December 1994, p.108",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66533,13 +66557,17 @@
      "currency": "USD",
      "date": "1994-09",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/index.php?title=File:GamePro_US_062.pdf&page=136",
+     "sourceType": "magazine review",
+     "source": "GamePro (US) issue 62, September 1994, p.136",
+     "note": "$39.99 printed in the magazine's Game Gear review box.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66547,13 +66575,17 @@
      "currency": "GBP",
      "date": "1994-08",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_Spinball_(8-bit)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mean Machines Sega, October 1994, p.90; Sega Power, September 1994, p.64",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66605,13 +66637,17 @@
      "currency": "USD",
      "date": "1995-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_079_February_1996",
+     "sourceType": "magazine review",
+     "source": "GamePro (US) issue 79, February 1996, p.80",
+     "note": "$34.99 printed in the magazine's Game Gear review box.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66619,13 +66655,17 @@
      "currency": "GBP",
      "date": "1995-04",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_Drift_2",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Computer & Video Games, April 1995, p.97",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66676,13 +66716,17 @@
      "currency": "USD",
      "date": "1995-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_079_February_1996",
+     "sourceType": "magazine review",
+     "source": "GamePro (US) issue 79, February 1996, p.80",
+     "note": "$34.99 printed in the magazine's Game Gear review box.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66690,13 +66734,17 @@
      "currency": "GBP",
      "date": "1995-10",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Tails_Adventures",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: Mean Machines Sega, November 1995, p.78",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66747,13 +66795,17 @@
      "currency": "USD",
      "date": "1993-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Dr._Robotnik%27s_Mean_Bean_Machine_(8-bit)",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, citing: GamePro, February 1994, p.152",
+     "note": "Sega Retro lists the US Game Gear price as $34.95. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66761,13 +66813,17 @@
      "currency": "GBP",
      "date": "1994-01",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 27.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/index.php?title=File:SegaPro_UK_29.pdf&page=58",
+     "sourceType": "magazine review",
+     "source": "Sega Pro (UK) issue 29, March 1994, p.58",
+     "note": "£27.99 printed in the magazine's Game Gear review box.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+     }
     },
     {
      "region": "JP",

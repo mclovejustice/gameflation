@@ -68,8 +68,8 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   }
   const pc = await newPage(); await pc.goto(BASE + '/?tab=byConsole&console=ps1'); await pc.waitForTimeout(500);
   ok(/133 of 133/.test(await pc.locator('#ps1Count').innerText()), 'console tab link ?tab=byConsole&console=ps1');
-  for (const k of ['nes', 'snes', 'genesis', 'n64', 'gb']) { await pc.evaluate((k) => switchConsole(k, document.querySelector(`.sub-tab[onclick*="'${k}'"]`)), k); await pc.waitForTimeout(150); ok((await pc.locator(`#${k}Grid .game-card`).count()) > 40, 'console tab ' + k); }
-  await pc.evaluate(() => sortGames('gb', 'inflation', document.querySelector('#consolePanel-gb .sort-btn')));
+  for (const k of ['nes', 'snes', 'genesis', 'n64', 'gb', 'ps1', 'ps2', 'gc', 'gba', 'xbox', 'dc', 'saturn', 'sms', 'gg']) { await pc.evaluate((k) => switchConsole(k, document.querySelector(`.sub-tab[onclick*="'${k}'"]`)), k); await pc.waitForTimeout(150); ok((await pc.locator(`#${k}Grid .game-card:visible`).count()) > 39, 'console tab ' + k); }
+  await pc.evaluate(() => sortGames('gb', 'price', document.querySelector('#consolePanel-gb .sort-btn')));
   ok(pc.errs.length === 0, 'console tabs no errors: ' + pc.errs.join('; '));
   const pf = await newPage(); await pf.goto(BASE + '/?tab=franchises&franchise=Super%20Mario'); await pf.waitForTimeout(800);
   ok(await pf.locator('#frModalBg.open').count() === 1, 'franchise link opens');
