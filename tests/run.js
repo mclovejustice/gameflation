@@ -596,6 +596,16 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     const okB = Buffer.from(await ok.arrayBuffer());
     t('card image: valid summary draws a PNG; anything else gets the static card', () => { assert.strictEqual(ok.headers.get('content-type'), 'image/png'); assert.strictEqual(okB.readUInt32BE(16), 1200); assert.strictEqual(bad.status, 302); assert(/\/og\/childhood-card\.png$/.test(bad.headers.get('location'))); assert(/query=s/.test(ok.headers.get('netlify-vary'))); });
   }
+  // "What the full set really cost" boxes (data/full-sets.json): shown, and the totals match the catalogue.
+  const SETS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/full-sets.json'), 'utf8')).games;
+  for (const [id, s] of Object.entries(SETS)) t(`full set ${id}`, () => {
+    const page = fs.readFileSync(path.join(DIST, 'games', id, 'index.html'), 'utf8');
+    const block = (page.match(/<section class="gf-fullset">[\s\S]*?<\/section>/) || [])[0];
+    assert(block, 'section missing: a price in the set is probably unknown');
+    const f = s.items.map((i) => GF.priceFacts(byId[i.id], s.currency));
+    const then = Math.round(f.reduce((n, x) => n + x.amount, 0) * 100) / 100, now = Math.round(f.reduce((n, x) => n + x.adjusted.exact, 0));
+    assert(block.includes(`<td>${GF.fmtMoney(then, s.currency)}</td><td>${GF.fmtMoney(now, s.currency)}</td></tr></tfoot>`), 'total does not match the catalogue');
+  });
   console.log(`${passed} passed, ${failed} failed`);
   if (failed) { console.error(fails.slice(0, 40).join('\n')); process.exit(1); }
 })();

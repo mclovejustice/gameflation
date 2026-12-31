@@ -1,0 +1,22 @@
+{
+  "_note": "Games that needed other cartridges for the full experience. Keyed by catalogue game id; shown on that game's page under the launch prices. No price figures here: scripts/build.js adds them up from data/catalogue.json. freeWith is for a cartridge many buyers got in the box with a console.",
+  "games": {
+    "sonic-and-knuckles-mega-drive": {
+      "heading": "What the full set really cost",
+      "intro": "The Sonic & Knuckles cartridge has a slot on top, and what you plug into it changes the game. To see everything it could do, you needed three more Sonic cartridges.",
+      "currency": "USD",
+      "items": [
+        { "id": "sonic-and-knuckles-mega-drive", "adds": "The cartridge with the slot" },
+        { "id": "sonic-the-hedgehog-3-mega-drive", "adds": "Joins both halves into one long game" },
+        { "id": "sonic-the-hedgehog-2-mega-drive", "adds": "Lets you play Sonic 2 as Knuckles" },
+        { "id": "sonic-the-hedgehog-mega-drive", "adds": "Opens every stage of the Blue Sphere bonus game" }
+      ],
+      "freeWith": { "id": "sonic-the-hedgehog-mega-drive", "text": "Sonic the Hedgehog also came bundled with the Genesis, so plenty of people already had it." },
+      "sources": [
+        { "name": "Sonic & Knuckles, Wikipedia", "url": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles" },
+        { "name": "Sonic the Hedgehog (1991), Wikipedia", "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)" }
+      ],
+      "checked": "2026-12-31"
+    }
+  }
+}

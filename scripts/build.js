@@ -288,6 +288,25 @@ function headline(g) {
 function franchisesFor(g) { return data.franchises.filter((f) => f.games.some((e) => e.ref === g.id)); }
 
 // ---------------------------------------------------------------------------
+// "What the full set really cost" (data/full-sets.json): a game that needed other cartridges, added up from the catalogue.
+const FULL_SETS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/full-sets.json'), 'utf8')).games;
+for (const [id, s] of Object.entries(FULL_SETS)) for (const x of [id, ...s.items.map((i) => i.id), ...(s.freeWith ? [s.freeWith.id] : [])]) {
+  if (!BY_ID[x]) { console.error('BUILD FAILED — full-sets.json: unknown game id ' + x); process.exit(1); }
+}
+function fullSetBlock(g) {
+  const s = FULL_SETS[g.id];
+  if (!s) return '';
+  const c = s.currency, rows = s.items.map((i) => ({ i, g: BY_ID[i.id], f: GF.priceFacts(BY_ID[i.id], c) }));
+  if (rows.some((r) => !r.f.adjusted)) return ''; // never show a total with a price missing
+  const whole = (n) => fmt(Math.round(n), c);
+  const then = rows.reduce((n, r) => n + r.f.amount, 0), now = rows.reduce((n, r) => n + r.f.adjusted.exact, 0);
+  const free = s.freeWith && rows.find((r) => r.i.id === s.freeWith.id);
+  return `<section class="gf-fullset"><h2>${esc(s.heading)}</h2>
+  <p>${esc(s.intro)} At US launch prices that comes to <b>${fmt(Math.round(then * 100) / 100, c)}</b>, or about <b>${whole(now)}</b> in ${esc(target)} money.</p>
+  <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Cartridge</th><th scope="col">Launch price</th><th scope="col">In today's money</th></tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${r.g.id === g.id ? esc(r.g.title) : `<a href="/games/${r.g.id}/">${esc(r.g.title)}</a>`} (${r.f.year})<small>${esc(r.i.adds)}</small></th><td>${fmt(r.f.amount, c)}</td><td>${fmt(r.f.adjusted.value, c)}</td></tr>`).join('')}</tbody><tfoot><tr><th scope="row">All ${rows.length} together</th><td>${fmt(Math.round(then * 100) / 100, c)}</td><td>${whole(now)}</td></tr></tfoot></table></div>
+  ${free ? `<p>${esc(s.freeWith.text)} Without it, the set comes to about <b>${whole(now - free.f.adjusted.exact)}</b> today.</p>` : ''}
+  <p class="gf-note">Each price is adjusted from its own year. The total is rounded once at the end, so it can differ by a dollar from the lines above. How the cartridges work together: ${s.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join('; ')}.</p></section>`;
+}
 // Game pages
 function gamePage(g) {
   const p = PLAT[g.platform];
@@ -341,6 +360,7 @@ function gamePage(g) {
   <h2>Launch prices by territory</h2>
   <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
+  ${fullSetBlock(g)}
   <details class="gf-details"><summary>How it is calculated</summary><div>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
   <p class="gf-note">Official price indexes are compared as annual averages, so the average for the year of the price is used whatever the exact release date, and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
