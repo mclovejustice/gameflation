@@ -192,6 +192,17 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   });
   t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
+  t('versus graphics: every one shown exists in both sizes, says what the page says, and is the share picture', () => {
+    const drawn = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/versus-graphics.json'), 'utf8')).graphics;
+    pairs.forEach((u) => {
+      const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'), slug = u.split('/').filter(Boolean).pop();
+      if (!h.includes('class="vs-fig"')) return; // out of date: hidden by the build until redrawn
+      const d = drawn[slug], answer = (h.match(/class="gf-answer">([\s\S]*?)<\/p>/) || [])[1];
+      ['', '-small'].forEach((x) => assert(fs.existsSync(path.join(DIST, `art/versus/${slug}${x}.jpg`)), slug + x));
+      [d.a.now, d.b.now, d.a.then, d.b.then].forEach((m) => assert(answer.includes(`<b>${m}</b>`), `${slug}: ${m}`));
+      assert(h.includes(`property="og:image" content="https://gameflation.com/art/versus/${slug}.jpg"`), slug + ' share picture');
+    });
+  });
   t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });
   t('tools: calculator, compare and childhood pages carry their scripts and a no-JavaScript note', () => {
     for (const [u, id] of [['video-game-inflation-calculator', 'calcAmount'], ['compare', 'cmpA'], ['what-did-your-childhood-cost', 'kidAdd']]) {

@@ -452,3 +452,12 @@
 .gf-page .rs-clear{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.25)}
 
 body:has(.rs-mbar) .gf-top{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+/* Versus graphics on the match-up pages, and the picture grid on /compare/ */
+.vs-fig{margin:14px 0 18px}
+.vs-fig img{display:block;width:100%;height:auto;border:3px solid var(--border)}
+.vs-grid{list-style:none;margin:12px 0 20px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.vs-grid a{display:block;height:100%;background:var(--card);border:2px solid var(--border);color:var(--text);text-decoration:none;font-weight:700}
+.vs-grid a:focus-visible{outline:3px solid #f7c948;outline-offset:2px}
+@media(hover:hover){.vs-grid a:hover{border-color:#f7c948}}
+.vs-grid img{display:block;width:100%;height:auto}
+.vs-grid span{display:block;padding:10px 12px}
