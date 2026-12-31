@@ -977,6 +977,18 @@
   "i8oTMYp5YII": {
    "title": "Syphon Filter 2 Review - PlayStation - Kimble Justice",
    "channel": "Kim Justice"
+  },
+  "SZ57kLWQv1M": {
+   "title": "Mortal Kombat Retrospective Part 1",
+   "channel": "GameTrailers"
+  },
+  "Gm9gTQ-N9FY": {
+   "title": "Mortal Kombat Retrospective Part 2",
+   "channel": "GameTrailers"
+  },
+  "g5Tb8znzo6Y": {
+   "title": "The History of Mortal Kombat 3 - Arcade Console documentary",
+   "channel": "PatmanQC"
   }
  },
  "hardware": {
@@ -3446,6 +3458,64 @@
    "text": [
     "Syphon Filter 2's air taser never runs out of charge and reaches as far as a sniper rifle. It can knock an enemy out or burn them to a crisp.",
     "Released in 2000, the game switches between open gunfights and strict stealth sections. Being discovered in those usually means automatic mission failure, though checkpoints are frequent. There was no cover system yet, so firefights are about rolling out of danger and using the auto lock. The fourth mission sends agent Gabe Logan onto a bridge to disarm explosives, and a deathmatch mode is included as well."
+   ]
+  },
+  "mortal-kombat-3-mega-drive": {
+   "source": [
+    "g5Tb8znzo6Y"
+   ],
+   "text": [
+    "Mortal Kombat 3 walked away from almost everything that made the first two look the way they did. The temples and Asian music were swapped for subways, streets and a bank rooftop, and the ninjas were left out completely, which meant no Scorpion. Robots took their place. Before they had proper names, Sektor and Cyrax were known in the studio as Ketchup and Mustard.",
+    "A lot of the faces changed too. Several of the original actors were in legal disputes with Midway, and Daniel Pesina, who had played Johnny Cage and every one of the ninjas, had also worked on a rival fighting game. Cage was written out and given a tombstone in the graveyard stage. Sub-Zero came back without his mask, and the rumour is that this was to show somebody new was playing him.",
+    "The Run button was the big change to the controls, and long-time players argued about whether it belonged. Animalities came from fans: there was a popular rumour that Sub-Zero could turn into a polar bear in Mortal Kombat II, so in this one he does. On the Mega Drive the colours were washed out next to the SNES version, but the fighting held up, and some players preferred it for the six-button pad."
+   ]
+  },
+  "mortal-kombat-3-snes": {
+   "source": [
+    "g5Tb8znzo6Y"
+   ],
+   "text": [
+    "Squeezing Mortal Kombat 3 onto a SNES cartridge meant shrinking it. The fighters are roughly half the size they were in the arcade, and a few stages were dropped, including the graveyard, even though it had appeared in early promotional shots. The voices and the bone-crunching sound effects mostly survived.",
+    "It was the third Mortal Kombat on the console and the first that let you pause, although you had to switch pausing on from a cheat menu. Three of those menus were hidden in the game, and they also let you play as the two bosses, Motaro and Shao Khan.",
+    "The arcade game had been built to be the biggest in the series so far, with 15 fighters and better equipment for filming the actors. It was also the first to use three colours of blood: red for humans, black for the robots, and green for Sheeva and Motaro."
+   ]
+  },
+  "ultimate-mortal-kombat-3-mega-drive": {
+   "source": [
+    "g5Tb8znzo6Y"
+   ],
+   "text": [
+    "Players complained that Mortal Kombat 3 had left out too many favourites, and Midway had an answer in arcades about six months later. Ultimate Mortal Kombat 3 brought back Scorpion, Reptile, Kitana and Jade, hid Mileena, Ermac and the classic Sub-Zero behind codes, and added two-on-two fights and an eight-player tournament.",
+    "The home cartridges lost some of the arcade game, including the Animalities, but they gained something as well. Brutalities, where a long enough combo makes your opponent explode, turned up first in the Mega Drive and SNES versions, before Mortal Kombat Trilogy used them. You could also play as Motaro and Shao Khan.",
+    "Midway tried out an online version of the arcade game in San Francisco and Chicago, with cabinets playing each other over a dedicated high-speed line. The line cost arcade owners thousands to install, which is one of the reasons it never spread any further."
+   ]
+  },
+  "mortal-kombat-deadly-alliance-ps2": {
+   "source": [
+    "Gm9gTQ-N9FY"
+   ],
+   "text": [
+    "Deadly Alliance opens by killing the hero. Liu Kang is dead before you have picked a fighter, murdered by Shang Tsung and Quan Chi, the two sorcerers whose partnership gives the game its name. They get rid of Shao Khan as well.",
+    "It arrived five years after Mortal Kombat 4, the longest wait the series had seen between main games, and it skipped arcades completely. The fighting was rebuilt. Every character had several fighting styles to switch between and fewer special moves, so they finally played differently from one another. The Run button was dropped, and you could move freely around the 3D arenas.",
+    "Winning earned coins to spend in the Krypt, where the extras were locked away, and the Konquest mode was half tutorial, half adventure. One old favourite was missing: there were no stage fatalities."
+   ]
+  },
+  "mortal-kombat-game-gear": {
+   "source": [
+    "SZ57kLWQv1M"
+   ],
+   "text": [
+    "The K in Kombat started on a whiteboard. Somebody had written the word outside Ed Boon's office and swapped the C for a K to make it look harder. Steve Ritchie, who designed pinball machines, saw it one day and came up with the full title on the spot.",
+    "The team had first wanted Jean-Claude Van Damme as the star, but he was busy filming Universal Soldier. The game they made without him has a Hollywood action hero called Johnny Cage, who happens to share his initials. The Game Gear was one of many machines the arcade game was squeezed onto once it became a hit."
+   ]
+  },
+  "mortal-kombat-ii-game-gear": {
+   "source": [
+    "SZ57kLWQv1M"
+   ],
+   "text": [
+    "Ed Boon described Mortal Kombat II as everything the team had wanted in the first game but had no time for. They filmed the performances again frame by frame to make the movement smoother, and tidied up a story that had been left with several endings that contradicted each other.",
+    "The new arrivals included Baraka, Kung Lao, Jax, Kitana and Mileena, and Reptile went from hidden opponent to playable fighter. Alongside the gore came the jokes: you could finish a beaten opponent by turning them into a baby or by offering them friendship."
    ]
   }
  }
