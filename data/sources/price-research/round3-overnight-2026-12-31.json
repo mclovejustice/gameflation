@@ -324,5 +324,19 @@
   "source": "PlayStation Plus (UK) issue 51, late 1999, review box",
   "url": "https://archive.org/stream/playstation-plus-51/Playstation%20Plus%20%2351_djvu.txt",
   "note": "Price printed in the magazine's review box, around the UK launch."
+ },
+ {
+  "title": "Resident Evil 3: Nemesis",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": null,
+  "status": "unknown",
+  "heldAmount": 39.99,
+  "heldReason": "In the scanned A to Z list the price boxes have drifted apart from the titles, so 39.99 cannot be matched to this game with certainty.",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 53",
+  "url": "https://archive.org/stream/playstation-plus-53/Playstation%20Plus%20%2353_djvu.txt",
+  "note": "A price of 39.99 appears beside the description of this game in the magazine's A to Z list, but the match is not certain."
  }
 ]
