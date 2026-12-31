@@ -1296,5 +1296,17 @@
   "source": "VideoGames & Computer Entertainment (US) issue 53, June 1993",
   "url": "https://archive.org/details/Video_Games_Computer_Entertainment_Issue_53_June_1993",
   "note": "Price printed in the magazine's review of the Game Gear version, about a month after the US launch."
+ },
+ {
+  "title": "TMNT IV: Turtles in Time",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 35, June 1992",
+  "url": "https://archive.org/stream/game-pro-issue-35-june-1992/GamePro%20Issue%2035%20%28June%201992%29_djvu.txt",
+  "note": "Price printed in the magazine's review of the Super NES version, in an issue dated two months before the listed US release month; the review box says it is available now."
  }
 ]

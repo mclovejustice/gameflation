@@ -8970,12 +8970,18 @@
      "currency": "USD",
      "date": "1992-08",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-35-june-1992/GamePro%20Issue%2035%20%28June%201992%29_djvu.txt",
+     "note": "Price printed in the magazine's review of the Super NES version, in an issue dated two months before the listed US release month; the review box says it is available now.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 35, June 1992",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
