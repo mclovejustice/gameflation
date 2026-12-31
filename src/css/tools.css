@@ -184,7 +184,7 @@
 .hh-card.hh-none{opacity:.8}
 .hh-card[hidden]{display:none}
 .hh-card::before{content:attr(data-y);position:absolute;left:8px;top:-2px;z-index:1;font:700 clamp(44.8px,5.6vw,72.8px)/1.12 'Inter',sans-serif;color:rgba(255,255,255,.11);pointer-events:none}
-.hh-art{aspect-ratio:4/3;background-color:var(--plate);border-bottom:1px solid var(--a,var(--border-strong))}
+.hh-art{aspect-ratio:4/3;background-color:var(--plate);border-bottom:1px solid var(--border)}
 .hh-art{position:relative}
 .hh-art img{position:absolute;left:7%;top:10%;z-index:2;width:86%;height:80%;padding:0;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
 .hh-card[data-ph] .hh-art img{position:relative;left:auto;top:auto;width:auto;height:auto;max-width:72%;max-height:74%;background:#fff;border:1px solid var(--border);filter:none;box-shadow:none}

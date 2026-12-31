@@ -70796,6 +70796,153 @@
      "note": "Sold in North America only."
     }
    ]
+  },
+  {
+   "id": "bubsy-in-claws-encounters-of-the-furred-kind-mega-drive",
+   "title": "Bubsy in: Claws Encounters of the Furred Kind",
+   "platform": "genesis",
+   "year": 1993,
+   "layer": "hand-picked",
+   "altTitles": {
+    "JP": null,
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Accolade",
+   "developer": "Accolade / Al Baker & Associates",
+   "desc": "A wisecracking bobcat chasing stolen yarn balls, pushed hard as the next Sonic. One of the best-remembered faces of the 1990s mascot boom.",
+   "pick": {
+    "reason": "cult favourite",
+    "note": "A wisecracking bobcat chasing stolen yarn balls, pushed hard as the next Sonic. One of the best-remembered faces of the 1990s mascot boom.",
+    "researched": "2026-12-31",
+    "file": "data/sources/hand-picked/genesis-2026-12-31.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/genesis/Bubsy in - Claws Encounters of the Furred Kind (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-07",
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Bubsy",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, Bubsy in Claws Encounters of the Furred Kind (Mega Drive)",
+     "note": "Sega Retro lists the US RRP as $59.95. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-08",
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Bubsy",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro release table, Bubsy in Claws Encounters of the Furred Kind (Mega Drive)",
+     "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": null,
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": null,
+     "status": "not-released",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "No Japanese release on this console is listed."
+    }
+   ],
+   "aliases": [
+    "Bubsy",
+    "Bubsy the Bobcat",
+    "Bubsy in Claws Encounters of the Furred Kind"
+   ]
+  },
+  {
+   "id": "bubsy-in-claws-encounters-of-the-furred-kind-snes",
+   "title": "Bubsy in: Claws Encounters of the Furred Kind",
+   "platform": "snes",
+   "year": 1993,
+   "layer": "hand-picked",
+   "aliases": [
+    "Yamaneko Bubsy no Daibouken",
+    "Bubsy",
+    "Bubsy the Bobcat",
+    "Bubsy in Claws Encounters of the Furred Kind"
+   ],
+   "altTitles": {
+    "JP": "Yamaneko Bubsy no Daibouken",
+    "EU": null
+   },
+   "genre": "Platformer",
+   "publisher": "Accolade",
+   "developer": "Accolade / Solid Software",
+   "desc": "A wisecracking bobcat chasing stolen yarn balls, pushed hard as the next Sonic. One of the best-remembered faces of the 1990s mascot boom.",
+   "pick": {
+    "reason": "cult favourite",
+    "note": "A wisecracking bobcat chasing stolen yarn balls, pushed hard as the next Sonic. One of the best-remembered faces of the 1990s mascot boom.",
+    "researched": "2026-12-31",
+    "file": "data/sources/hand-picked/snes-2026-12-31.json"
+   },
+   "sales": null,
+   "salesSource": null,
+   "art": "/art/snes/Bubsy in - Claws Encounters of the Furred Kind (USA).png",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1993-05",
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "US launch price not found yet. GamePro shop adverts of September and October 1993 list Bubsy at $49, but do not say which console, so that price is not used."
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1993-08",
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": null,
+     "status": "unknown",
+     "priceType": null,
+     "evidence": null,
+     "sourceType": null,
+     "source": null,
+     "note": "UK launch price not found yet. A shop advert in Computer and Video Games, August 1993, lists the American import at £49.99, which is an import price, so it is not used."
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1994-06-17",
+     "dateSource": "hand-picked research 2026-12-31",
+     "amount": 9800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "http://tk-nz.game.coocan.jp/gamedatabase/software/DB_NTC2_SFC1994.html",
+     "sourceType": "retro game database",
+     "source": "GAME Data Room and game-soft / Super Famicom Soft List (GitHub): やまねこバブジーの大冒険",
+     "note": "¥9,800 in two separately compiled Japanese software lists (GAME Data Room and game-soft / Super Famicom Soft List (GitHub)). These are later databases, not adverts or price lists from the time."
+    }
+   ]
   }
  ]
 }

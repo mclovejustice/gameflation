@@ -206,3 +206,5 @@ See docs/AUDIT-REPORT.md, docs/AUDIT-PROGRESS.md, docs/audit-date-corrections.cs
 
 ## Visual touches branch (31 December 2026, not live)
 Branch `visual-touches`: pictures on the three homepage tools, product pictures on the gift store series buttons, handheld photo tiles in the childhood calculator, source notes printed as receipts (`sourceReceipt` in scripts/build.js), and the original colours back on the fun facts tiles. Gameplay screenshots are a trial only: docs/gameplay-screenshots.md.
+
+Released together on 31 December 2026: `visual-touches` + `console-cards` + Bubsy (Mega Drive and SNES; US and UK SNES launch prices still to find). Previous live commit, for rollback: 52d31a7.

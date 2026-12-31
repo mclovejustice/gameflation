@@ -2,7 +2,7 @@
  "_about": "Artwork register, one entry per catalogue game. status: reused (valid file already referenced), repaired (path fixed to an existing file), fallback (original title card shown), unresolved (file present but unusable). Manual fields source/licence/credit are kept between runs. Never overwrite a good cover with an unverified match.",
  "generated": "2026-12-31",
  "totals": {
-  "reused": 1015,
+  "reused": 1017,
   "repaired": 0,
   "fallback": 0,
   "unresolved": 0
@@ -57,11 +57,15 @@
   "/art/nes/Zanac (USA).png",
   "/art/nes/Zen - Intergalactic Ninja (USA).png",
   "/art/nes/Zombie Nation (USA).png",
+  "/art/snes/Dragon Quest V.jpg",
+  "/art/snes/Romancing SaGa.jpg",
   "/art/snes/Super Street Fighter II Turbo.png",
   "/art/genesis/Virtua Fighter 2 (USA).png",
   "/art/gb/F-1-Race--World---Rev-A-.png",
+  "/art/gb/Pokemon pinball.png",
   "/art/ps1/Arc the Lad Collection - Arc Arena - Monster Tournament (USA).png",
   "/art/ps1/Arc the Lad Collection - Arc the Lad II (USA).png",
+  "/art/ps1/Chocobo_s Magical Dungeon 2 (USA) [SLUS-00814].png",
   "/art/ps1/Dance Dance Revolution - Konamix (USA).png",
   "/art/ps2/Ace-Combat-5---The-Unsung-War--Japan-.png",
   "/art/ps2/Call-of-Duty---Finest-Hour--Japan-.png",
@@ -1361,7 +1365,8 @@
    "width": 512,
    "height": 933,
    "bytes": 181115,
-   "checksum": "ec9dd57dbee36bea"
+   "checksum": "ec9dd57dbee36bea",
+   "note": "larger than the 480px target (512×933)"
   },
   {
    "id": "earthbound-snes",
@@ -2007,7 +2012,8 @@
    "width": 512,
    "height": 282,
    "bytes": 48181,
-   "checksum": "7081846fba517359"
+   "checksum": "7081846fba517359",
+   "note": "larger than the 480px target (512×282)"
   },
   {
    "id": "secret-of-evermore-snes",
@@ -4405,7 +4411,8 @@
    "width": 512,
    "height": 512,
    "bytes": 88703,
-   "checksum": "aa73b1d356c6bda4"
+   "checksum": "aa73b1d356c6bda4",
+   "note": "larger than the 480px target (512×512)"
   },
   {
    "id": "wario-land-super-mario-land-3-game-boy",
@@ -6671,7 +6678,8 @@
    "width": 512,
    "height": 512,
    "bytes": 34732,
-   "checksum": "7bc3afdb70fdc82e"
+   "checksum": "7bc3afdb70fdc82e",
+   "note": "larger than the 480px target (512×512)"
   },
   {
    "id": "ace-combat-3-electrosphere-ps1",
@@ -17343,6 +17351,40 @@
    "height": 480,
    "bytes": 303540,
    "checksum": "473b76df8a837637"
+  },
+  {
+   "id": "bubsy-in-claws-encounters-of-the-furred-kind-mega-drive",
+   "title": "Bubsy in: Claws Encounters of the Furred Kind",
+   "platform": "genesis",
+   "asset": "/art/genesis/Bubsy in - Claws Encounters of the Furred Kind (USA).png",
+   "status": "reused",
+   "reason": null,
+   "source": "already in repository (origin not recorded)",
+   "licence": "not recorded — needs rights review before reuse outside the site",
+   "credit": null,
+   "lastAttempt": "2026-12-31",
+   "type": "png",
+   "width": 338,
+   "height": 480,
+   "bytes": 295688,
+   "checksum": "8099accfb7800886"
+  },
+  {
+   "id": "bubsy-in-claws-encounters-of-the-furred-kind-snes",
+   "title": "Bubsy in: Claws Encounters of the Furred Kind",
+   "platform": "snes",
+   "asset": "/art/snes/Bubsy in - Claws Encounters of the Furred Kind (USA).png",
+   "status": "reused",
+   "reason": null,
+   "source": "already in repository (origin not recorded)",
+   "licence": "not recorded — needs rights review before reuse outside the site",
+   "credit": null,
+   "lastAttempt": "2026-12-31",
+   "type": "png",
+   "width": 480,
+   "height": 341,
+   "bytes": 207304,
+   "checksum": "dc6c9b5e2d21fdb4"
   }
  ]
 }

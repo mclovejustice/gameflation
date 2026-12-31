@@ -1,0 +1,52 @@
+[
+ {
+  "title": "Bubsy in: Claws Encounters of the Furred Kind",
+  "genre": "Platformer",
+  "publisher": "Accolade",
+  "whyPicked": "cult favourite",
+  "whyNote": "A wisecracking bobcat chasing stolen yarn balls, pushed hard as the next Sonic. One of the best-remembered faces of the 1990s mascot boom.",
+  "reportedSales": null,
+  "salesSource": null,
+  "platform": "genesis",
+  "altTitles": {
+   "JP": null,
+   "EU": null
+  },
+  "developer": "Accolade / Al Baker & Associates",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-07",
+    "currency": "USD",
+    "amount": 59.95,
+    "status": "documented",
+    "sourceType": "magazine scan (via Sega Retro)",
+    "source": "Sega Retro release table, Bubsy in Claws Encounters of the Furred Kind (Mega Drive)",
+    "url": "https://segaretro.org/Bubsy",
+    "note": "Sega Retro lists the US RRP as $59.95. Taken from their cited source, not checked against the original scan by us."
+   },
+   {
+    "region": "UK",
+    "date": "1993-08",
+    "currency": "GBP",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "magazine scan (via Sega Retro)",
+    "source": "Sega Retro release table, Bubsy in Claws Encounters of the Furred Kind (Mega Drive)",
+    "url": "https://segaretro.org/Bubsy",
+    "note": "Sega Retro lists the UK RRP as £39.99. Taken from their cited source, not checked against the original scan by us."
+   },
+   {
+    "region": "JP",
+    "date": null,
+    "currency": "JPY",
+    "amount": null,
+    "status": "not-released",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "No Japanese release on this console is listed."
+   }
+  ]
+ }
+]
