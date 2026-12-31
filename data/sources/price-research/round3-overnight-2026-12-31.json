@@ -1030,5 +1030,53 @@
   "source": "IGN, \"Tactics Ogre Ships\", 10 May 2002",
   "url": "http://kraken.ignimgs.com/articles/2002/05/10/tactics-ogre-ships",
   "note": "IGN reported the suggested retail price of $39.99 when the game shipped."
+ },
+ {
+  "title": "Super Metroid",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 64.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+  "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+  "note": "Price printed by the magazine, about the time of the UK release, with the free players’ guide."
+ },
+ {
+  "title": "Streets of Rage 3",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+  "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+  "note": "Price printed by the magazine within weeks of the UK release."
+ },
+ {
+  "title": "Wario Land: Super Mario Land 3",
+  "platform": "gb",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 24.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+  "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+  "note": "Price printed by the magazine (as “Warioland”), about three months after the UK release."
+ },
+ {
+  "title": "Micro Machines",
+  "platform": "gg",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 27.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+  "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+  "note": "Price printed by the magazine, a few months after the UK release."
  }
 ]

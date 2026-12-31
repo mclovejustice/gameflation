@@ -7979,12 +7979,18 @@
      "currency": "GBP",
      "date": "1994-07-22",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Metroid"
+     "amount": 64.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+     "note": "Price printed by the magazine, about the time of the UK release, with the free players’ guide.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Metroid",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11489,12 +11495,18 @@
      "currency": "GBP",
      "date": "1994-07-22",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_3"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+     "note": "Price printed by the magazine within weeks of the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Streets_of_Rage_3",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -15752,12 +15764,18 @@
      "currency": "GBP",
      "date": "1994-04-28",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Wario_Land%3A_Super_Mario_Land_3"
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+     "note": "Price printed by the magazine (as “Warioland”), about three months after the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Wario_Land%3A_Super_Mario_Land_3",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -69027,13 +69045,17 @@
      "currency": "GBP",
      "date": "1994-03",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 27.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
+     "note": "Price printed by the magazine, a few months after the UK release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
