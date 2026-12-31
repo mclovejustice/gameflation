@@ -322,13 +322,16 @@ function toolPics() {
   const by = (id) => data.hardware.find((h) => h.id === id), nes = by('c-05'), snes = by('c-13'), gen = by('c-09');
   const today = Math.round(GF.adjust(nes.origUSD, 'USD', nes.year).value);
   const pic = (h, c) => `<img class="${c}" src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" loading="lazy" decoding="async" onerror="this.remove()">`;
-  const keys = [0, 1, 2, 3].map((y) => [0, 1, 2, 3].map((x) => `<rect x="${13 + x * 20}" y="${45 + y * 17}" width="15" height="12" rx="2.5" fill="${x === 3 ? '#FF7A52' : '#3A3E40'}"/>`).join('')).join('');
+  // The inflation joke: a $50 game from 1990 as a small coin, today's money as a giant one.
+  const coins = require('./pictures').coins('$50', '$' + Math.round(GF.adjust(50, 'USD', 1990).value));
   return {
     receipt: `<span class="tp tp-rec" aria-hidden="true"><span class="tp-paper"><span>GAMEFLATION</span><span>NES ${nes.origUSD.toFixed(2)}</span><span>TODAY $${today}</span></span></span>`,
     pair: `<span class="tp tp-duo" aria-hidden="true">${pic(snes, 'tp-a')}${pic(gen, 'tp-b')}</span>`,
-    calc: `<span class="tp tp-calc" aria-hidden="true"><svg viewBox="0 0 100 124" focusable="false"><rect x="2" y="6" width="96" height="116" rx="9" fill="#A9A698"/><rect x="2" y="2" width="96" height="115" rx="9" fill="#DEDBCF"/><rect x="11" y="11" width="78" height="26" rx="3" fill="#A9B78E"/><text x="84" y="30" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" font-size="18" fill="#171819">199.00</text>${keys}</svg></span>`,
+    calc: `<span class="tp tp-coin" aria-hidden="true">${coins}</span>`,
   };
 }
+// "About the game" sits on the colour of the console's maker, the same colours as the console cards.
+const aboutTone = (p) => `--g:${MAKER_TONES.tones[(data.hardware.find((h) => h.id === p.console) || {}).maker] || MAKER_TONES.default}`;
 // ---------- gameplay screenshot in "About the game" (trial, see docs/gameplay-screenshots.md) ----------
 // data/gameplay.json lists pictures by game id. Only entries marked "cleared": true are ever published.
 // GAMEPLAY_PREVIEW=1 shows the rest on a local build so the layout can be judged. No entry, or a picture that fails, leaves no gap.
@@ -432,7 +435,7 @@ function gamePage(g) {
   </div></details>
   ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="sr-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
-  ${g.desc || g.story || HISTORY.games[g.id] ? withShot(g, p, `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>`) : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
+  ${g.desc || g.story || HISTORY.games[g.id] ? withShot(g, p, `<section class="gf-story gf-about" style="${aboutTone(p)}" data-y="${g.year}"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>`) : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
   <p class="gf-actions">${addToChildhood([g.id], 'Add to my childhood list')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">
