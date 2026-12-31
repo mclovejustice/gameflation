@@ -10,7 +10,8 @@
 <meta name="theme-color" content="#f7c948">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/art/banner-art.jpg" imagesrcset="/art/banner-art-720.jpg 720w, /art/banner-art.jpg 1322w" imagesizes="(max-width:1240px) calc(100vw - 40px), 1160px">
+<link rel="preload" as="image" type="image/webp" href="/art/banner-mobile.webp" media="(max-width:600px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/art/banner-desktop.webp" media="(min-width:600.02px)" fetchpriority="high">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://gameflation.com/">
 
@@ -19,9 +20,11 @@
 <meta property="og:url" content="https://gameflation.com/">
 <meta property="og:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
 <meta property="og:description" content="{{GAME_COUNT}} classic games. Launch prices in USD, GBP and JPY — adjusted for inflation with official price indices. NES, SNES, Mega Drive, PlayStation, PS2, GameCube, Xbox, Dreamcast, Saturn, Game Boy and more. How many hours did you have to work to buy them?">
-<meta property="og:image" content="https://gameflation.com/art/banner-art.jpg">
-<meta property="og:image:width" content="1600">
-<meta property="og:image:height" content="710">
+<meta property="og:image" content="https://gameflation.com/art/social-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gameflation: game prices then and now, with the box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot">
 <meta property="og:site_name" content="Gameflation">
 <meta property="og:locale" content="en_US">
 
@@ -30,7 +33,8 @@
 <meta name="twitter:url" content="https://gameflation.com/">
 <meta name="twitter:title" content="Gameflation — Retro Game Prices Adjusted for Inflation">
 <meta name="twitter:description" content="Super Mario Bros. cost $29.99 in 1985 — {{SMB_TODAY}} in {{CPI_TARGET}} money. Explore {{GAME_COUNT}} retro game launch prices adjusted for inflation across NES, SNES, PlayStation, N64 and more.">
-<meta name="twitter:image" content="https://gameflation.com/art/banner-art.jpg">
+<meta name="twitter:image" content="https://gameflation.com/art/social-card.jpg">
+<meta name="twitter:image:alt" content="Gameflation: game prices then and now, with the box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot">
 
 <!-- Schema.org structured data -->
 <script type="application/ld+json">
@@ -810,7 +814,7 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 .header .hamburger{position:static;transform:none}
 
 .sc-hero,.sc-consoles{max-width:1200px;margin:0 auto;padding:32px 20px 0}
-.sc-banner{display:block;width:100%;height:auto;aspect-ratio:1322/558;object-fit:cover;border:4px solid #4B3577;box-shadow:10px 10px 0 #FF8A3D}
+.sc-banner{display:block;border:4px solid #4B3577;box-shadow:10px 10px 0 #FF8A3D}
 .sc-hero-row{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px 0 8px}
 .sc-hero-text{flex:1 1 480px;min-width:0}
 .sc-label{font-family:'Press Start 2P',monospace;font-size:10px;color:#FF8A3D;margin:0 0 14px;letter-spacing:1px}
@@ -826,7 +830,7 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 .sc-search input::placeholder{color:#B3A6D4}
 .sc-search button{height:54px;padding:0 22px;border:0;background:#FF8A3D;color:#1C1233;font-family:'Press Start 2P',monospace;font-size:11px;cursor:pointer}
 .mode-smooth .sc-search button{font-family:'Anton',sans-serif;font-size:20px;letter-spacing:1px}
-.sc-receipt-wrap{flex:0 1 380px;min-width:280px;position:relative;padding:30px 24px 0 0}
+.sc-receipt-wrap{flex:0 1 380px;min-width:min(280px,100%);position:relative;padding:30px 24px 0 0}
 .sc-receipt{display:block;background:#F6EEFF;color:#1C1233;padding:24px;font-family:'VT323',monospace;font-size:23px;line-height:1.3;box-shadow:8px 8px 0 #FF8A3D;transform:rotate(-2deg);text-decoration:none}
 .mode-smooth .sc-receipt{font-family:'Space Mono',monospace;font-size:15px}
 .sc-receipt p{margin:0}
@@ -835,7 +839,7 @@ body.mode-smooth{--font-head:'Anton',sans-serif;--font-label:'Space Mono',monosp
 .sc-receipt hr{border:0;border-top:2px dashed #1C1233;margin:10px 0}
 .sc-receipt .b{font-weight:700}
 .sc-receipt .s{opacity:.85;font-size:.8em;text-align:center;margin-top:10px}
-.sc-sticker{position:absolute;top:-34px;right:-12px;width:96px;height:96px;border-radius:50%;background:#F7C948;color:#1C1233;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Press Start 2P',monospace;font-size:9px;line-height:1.5;transform:rotate(-12deg);z-index:1}
+.sc-sticker{position:absolute;top:-34px;right:-10px;width:96px;height:96px;border-radius:50%;background:#F7C948;color:#1C1233;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Press Start 2P',monospace;font-size:9px;line-height:1.5;transform:rotate(-12deg);z-index:1}
 .mode-smooth .sc-sticker{font-family:'Anton',sans-serif;font-size:18px;line-height:1.1}
 
 .sc-consoles{padding-bottom:40px}
@@ -893,7 +897,9 @@ a.tab{display:block;text-decoration:none}
 .sc-nav a:focus-visible{outline:3px solid #F7C948;outline-offset:-3px}
 @media(max-width:600px){.sc-nav{display:none}}
 .sc-hero{padding-top:18px}
-.sc-banner{width:auto;max-width:100%;height:auto;max-height:clamp(140px,32vh,490px);margin:0 auto}
+/* The whole picture always shows: the box is the exact shape of the artwork (border outside it), as wide as the column or --bh tall. */
+.sc-banner{--ar:calc(1600/440);--bh:clamp(140px,32vh,490px);--bw:4px;box-sizing:content-box;width:min(100% - 2*var(--bw),var(--bh)*var(--ar));height:auto;aspect-ratio:var(--ar);margin:0 auto}
+@media(max-width:600px){.sc-banner{--ar:calc(800/420)}}
 .sc-hero-row{gap:28px;padding:20px 0 4px;align-items:flex-start}
 .sc-label{margin-bottom:10px}
 .sc-h1{font-size:clamp(20px,2.7vw,32px)}
@@ -925,7 +931,7 @@ a.tab{display:block;text-decoration:none}
 .sc-note a{color:#F7C948}
 @media(max-width:560px){
   .sc-hero{padding:12px 14px 0}
-  .sc-banner{border-width:3px;box-shadow:6px 6px 0 #FF8A3D}
+  .sc-banner{--bw:3px;border-width:3px;box-shadow:6px 6px 0 #FF8A3D}
   .sc-hero-row{padding-top:14px}
   .sc-label{display:none}
   .sc-h1{font-size:18px}
@@ -939,7 +945,7 @@ a.tab{display:block;text-decoration:none}
   .sc-quick a:nth-child(4){display:none}
   .sc-strip{padding:6px 10px;font-size:8px}
 }
-@media(max-height:500px) and (orientation:landscape){.sc-banner{max-height:90px}.sc-label{display:none}}
+@media(max-height:500px) and (orientation:landscape){.sc-banner{--bh:90px}.sc-label{display:none}}
 .tabs{position:relative}
 .tabs.scrolls:not(.at-end){box-shadow:inset -28px 0 18px -14px rgba(255,138,61,.55)}
 .tabs .tab:focus-visible{outline:3px solid #F7C948;outline-offset:-3px}
@@ -955,6 +961,7 @@ a.tab{display:block;text-decoration:none}
 .ff .ff-h1{flex:1;margin:0;font:400 clamp(44px,8.4vw,88px)/.95 'Anton',sans-serif;letter-spacing:.5px;text-transform:uppercase;color:#F4EEFF}
 .ff .ff-h1 span{color:#FF8A3D}
 .ff-fan{position:relative;flex:none;width:46%;max-width:560px;aspect-ratio:560/250}
+@media(max-width:1260px){.ff-fan{margin-right:3.5%}}
 .ff-fan img{position:absolute;height:74%;width:auto;border:2px solid #120B22;box-shadow:6px 6px 0 rgba(0,0,0,.6)}
 .ff-f1{left:0;top:16%;transform:rotate(-12deg)}.ff-f2{left:19%;top:6%;transform:rotate(-4deg)}.ff-f3{left:40%;top:2%;transform:rotate(3deg)}.ff-f4{left:61%;top:9%;transform:rotate(9deg)}.ff-f5{left:80%;top:21%;transform:rotate(15deg);height:66%}
 .ff-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
@@ -1017,7 +1024,7 @@ a.tab{display:block;text-decoration:none}
 .ff-hbars{width:88%;display:flex;flex-direction:column;gap:10px}.ff-hbars span{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.ff-hbars b{font-size:26px;text-transform:uppercase}
 .ff-hbars i{display:block;height:16px;background:rgba(0,0,0,.45);border:2px solid #120B22}.ff-hbars u{display:block;height:100%;background:#F4EEFF}
 @media(max-width:899px){.ff-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ff-fan{display:none}.ff-lead{flex-wrap:wrap}.ff-lead-n{flex:1 1 55%}.ff-lead-v{flex:1 1 30%}.ff-lead-t{flex:1 1 100%;border-left:0;border-top:3px solid #120B22}}
-@media(max-width:640px){.ff{padding:22px 14px 36px}.ff-grid{grid-template-columns:minmax(0,1fr);gap:20px}.ff-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -14px 20px;padding:0 14px 4px;scrollbar-width:none}.ff-lead{box-shadow:7px 7px 0 #000;margin-bottom:20px}.ff-lead-n{padding:20px 0 16px 18px;flex:1 1 52%}.ff-lead-n p{font-size:14px}.ff-lead-v img{width:124%}.ff-lead-t{padding:18px}.ff-txt{padding:18px 18px 20px}.ff h3{font-size:25px}.ff-s3{display:none}}
+@media(max-width:640px){.ff{padding:22px 14px 36px}.ff-grid{grid-template-columns:minmax(0,1fr);gap:20px}.ff-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -14px 20px;padding:0 14px 4px;scrollbar-width:none}.ff-lead{box-shadow:7px 7px 0 #000;margin-bottom:20px}.ff-lead-n{padding:20px 0 16px 18px;flex:1 1 52%}.ff-lead-n p{font-size:14px}.ff-lead-v img{width:112%}.ff-lead-t{padding:18px}.ff-txt{padding:18px 18px 20px}.ff h3{font-size:25px}.ff-s3{display:none}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
@@ -1062,7 +1069,10 @@ a.tab{display:block;text-decoration:none}
 
 <!-- HERO -->
 <section class="sc-hero">
-  <img class="sc-banner" src="/art/banner-art.jpg" srcset="/art/banner-art-720.jpg 720w, /art/banner-art.jpg 1322w" sizes="(max-width:1240px) calc(100vw - 40px), 1160px" width="1322" height="558" alt="Gameflation banner: a pixel-art hero on a clifftop looks out at a sunset sea and a castle, under the title Gameflation" fetchpriority="high">
+  <picture>
+    <source media="(max-width:600px)" type="image/webp" srcset="/art/banner-mobile.webp" width="800" height="420">
+    <img class="sc-banner" src="/art/banner-desktop.webp" width="1600" height="440" alt="Gameflation: launch prices in today's money. Box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot, with a price sticker reading Sonic 2, USA, $54.99." fetchpriority="high">
+  </picture>
   <div class="sc-hero-row">
     <div class="sc-hero-text">
       <p class="sc-label">WERE GAMES REALLY CHEAPER?</p>
@@ -1071,7 +1081,7 @@ a.tab{display:block;text-decoration:none}
       <form class="sc-search" role="search" action="/" method="get" onsubmit="return gfHeroSearch(this)">
         <label for="heroSearch" class="sr-only">Search a game, console or handheld</label>
         <div class="sc-combo">
-          <input id="heroSearch" name="q" type="search" placeholder="Search a game, console or handheld…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="heroResults" aria-describedby="heroHelp">
+          <input id="heroSearch" name="q" type="search" placeholder="Game or system…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="heroResults" aria-describedby="heroHelp">
           <div id="heroResults" class="sc-results" role="listbox" aria-label="Search results" hidden></div>
         </div>
         <button type="submit">FIND IT</button>
@@ -1792,7 +1802,7 @@ function gfHeroSearch(f){
   });
   box.addEventListener('mousedown',function(e){e.preventDefault();});
   box.addEventListener('click',function(e){var a=e.target.closest('.sc-opt');if(!a)return;var it=gfHero.items[Number(a.dataset.i)];if(it&&!it.href){e.preventDefault();gfHeroClose();gfHeroCatalogue(it.q);}});
-  document.addEventListener('click',function(e){if(!e.target.closest('.sc-combo'))gfHeroClose();});
+  document.addEventListener('click',function(e){if(!e.target.closest('.sc-search'))gfHeroClose();/* Enter also clicks FIND IT, so the whole form counts as inside */});
 })();
 
 (function(){var t=document.querySelector('.tabs');if(!t)return;function f(){var o=t.scrollWidth-t.clientWidth>2;t.classList.toggle('scrolls',o);t.classList.toggle('at-end',!o||t.scrollLeft>=t.scrollWidth-t.clientWidth-2)}t.addEventListener('scroll',f,{passive:true});window.addEventListener('resize',f);f();})();

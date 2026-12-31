@@ -205,7 +205,8 @@ function labelTables(html, fallback) {
 }
 function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass }) {
   body = labelTables(body, title);
-  const img = image || SITE + '/art/banner-art.jpg';
+  if (!image) { image = SITE + '/art/social-card.jpg'; imageSize = [1200, 630]; imageAlt = 'Gameflation: game prices then and now, with the box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot'; }
+  const img = image;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>

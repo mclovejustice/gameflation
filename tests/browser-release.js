@@ -220,6 +220,9 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     ok(/hr-0/.test(await p.getAttribute('#heroSearch', 'aria-activedescendant') || ''), tag('arrow keys move the active option'));
     await Promise.all([p.waitForURL(/\/consoles\/playstation-5\/$/), p.keyboard.press('Enter')]);
     ok(true, tag('Enter opens the PlayStation 5 page'));
+    await p.goto(BASE + '/'); await p.focus('#heroSearch'); await p.keyboard.type('tetris'); await p.keyboard.press('ArrowDown');
+    const chosen = await p.getAttribute('#heroResults .sc-opt[aria-selected="true"]', 'href'); await p.keyboard.press('Enter'); await p.waitForTimeout(800);
+    ok(new URL(p.url()).pathname === chosen, tag('Enter opens the highlighted game, not a plain search'));
     await p.goto(BASE + '/'); await p.fill('#heroSearch', 'PlayStation 5'); await Promise.all([p.waitForURL(/playstation-5/), p.click('.sc-search button[type="submit"]')]);
     ok(/\/consoles\/playstation-5\/$/.test(p.url()), tag('FIND IT on an exact model opens it'));
     await p.goto(BASE + '/');
@@ -240,6 +243,8 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     ok(/\/handhelds\/nintendo-ds-lite\/$/.test(p.url()), tag('tapping a result opens the handheld page'));
 
     // ---------- 6. First screen, navigation, layout ----------
+    for (const w of [320, 430, 900, 1024, 1100, 1280]) for (const u of ['/', '/?tab=facts']) { p = await page({ viewport: { width: w, height: 900 } }); await p.goto(BASE + u); await p.waitForTimeout(500);
+      ok(await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), tag(`${u} fits ${w}px without sideways scrolling`)); }
     for (const [w, h] of [[1280, 760], [390, 844]]) for (const mode of ['pixel', 'smooth']) {
       p = await page({ viewport: { width: w, height: h }, hasTouch: w < 500, isMobile: w < 500 && engine === 'chromium' }, `localStorage.setItem('gfMode','${mode}')`);
       await p.goto(BASE + '/');

@@ -554,6 +554,14 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     walk(DIST);
     assert.deepStrictEqual([...bad].slice(0, 20), []);
   });
+  t('homepage banner and share picture: right files, real sizes', () => {
+    const h = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8'), g = fs.readFileSync(path.join(DIST, 'games/index.html'), 'utf8');
+    for (const f of ['banner-desktop.webp', 'banner-mobile.webp', 'social-card.jpg']) assert(fs.existsSync(path.join(DIST, 'art', f)), f);
+    assert(/<source media="\(max-width:600px\)"[^>]*banner-mobile\.webp" width="800" height="420"/.test(h) && /src="\/art\/banner-desktop\.webp" width="1600" height="440"/.test(h));
+    const j = fs.readFileSync(path.join(DIST, 'art/social-card.jpg')); let w, ht; for (let i = 2; i < j.length;) { const m = j[i + 1], n = j.readUInt16BE(i + 2); if (m >= 0xc0 && m <= 0xc2) { ht = j.readUInt16BE(i + 5); w = j.readUInt16BE(i + 7); break; } i += 2 + n; }
+    assert.deepStrictEqual([w, ht], [1200, 630]);
+    for (const x of [h, g]) assert(x.includes('og:image" content="https://gameflation.com/art/social-card.jpg"') && x.includes('og:image:width" content="1200"') && x.includes('og:image:height" content="630"') && x.includes('twitter:image" content="https://gameflation.com/art/social-card.jpg"'));
+  });
   t('no unchecked facts: games carry none, and every franchise fact has the date it was checked', () => {
     assert.deepStrictEqual(games.filter((g) => 'facts' in g).map((g) => g.id), [], 'put new facts in data/editorial.json, once checked');
     const fr = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/franchises.json'), 'utf8')), bad = [];
