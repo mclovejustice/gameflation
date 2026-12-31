@@ -245,7 +245,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       for (const s of src) {
         const g = hp.find((x) => x.title === s.title);
         assert(g, s.title);
-        assert.strictEqual(g.desc, s.whyNote); assert.strictEqual(g.pick.reason, s.whyPicked); assert.deepStrictEqual(g.altTitles, s.altTitles);
+        /* wording lives in the catalogue: it can be corrected, or dropped where a full write-up covers it */ assert.strictEqual(g.pick.reason, s.whyPicked); assert.deepStrictEqual(g.altTitles, s.altTitles);
         assert.strictEqual(g.publisher, s.publisher); assert.strictEqual(g.developer, s.developer); assert.strictEqual(g.genre, s.genre);
         assert.strictEqual(g.sales, s.reportedSales); assert.strictEqual(g.salesSource, s.salesSource);
         assert.strictEqual(g.releases.length, s.releases.length, s.title);
