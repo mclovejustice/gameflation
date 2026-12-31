@@ -109,3 +109,4 @@ Unclear or did not work as written:
 2026-12-31 04:19 | GamePro_Issue_120_July_1999 | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
 2026-12-31 04:21 | GamePro_Issue_122_September_1999 | read (US; review boxes; only four dollar boxes scan, none for games we need) | 0 | 0
 2026-12-31 04:23 | game-pro-issue-134-november-1999 | read (US; review boxes; Jet Force Gemini box prints 59.95 against our documented 49.99, left alone) | 1 | 0
+2026-12-31 04:24 | playstation-plus-48 | read (UK; review boxes are for games we do not need; price lists are shop adverts) | 0 | 0
