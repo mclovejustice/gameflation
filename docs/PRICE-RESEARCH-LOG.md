@@ -127,3 +127,4 @@ Unclear or did not work as written:
 2026-12-31 08:19 | game-pro-issue-146-november-2000 | read (US; review boxes) | 2 | 0
 2026-12-31 08:19 | playstation-plus-60 | read (UK; review boxes are for games we do not need; no price list usable) | 0 | 0
 2026-12-31 08:19 | game-pro-issue-148-january-2001 | read (US; review boxes; Hey You, Pikachu! box scans as 2549.99, unclear whether it includes the microphone, not applied, another issue needed) | 1 | 0
+2026-12-31 08:20 | game-pro-issue-149-february-2001 | read (US; review boxes) | 2 | 0

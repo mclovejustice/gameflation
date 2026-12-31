@@ -556,5 +556,29 @@
   "source": "GamePro (US) issue 148, January 2001, review",
   "url": "https://archive.org/stream/game-pro-issue-148-january-2001/GamePro%20Issue%20148%20%28January%202001%29_djvu.txt",
   "note": "Price printed in the review box, within about two months of the US launch."
+ },
+ {
+  "title": "Tomb Raider: Chronicles",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 149, February 2001, review",
+  "url": "https://archive.org/stream/game-pro-issue-149-february-2001/GamePro%20Issue%20149%20%28February%202001%29_djvu.txt",
+  "note": "Price printed in the review box, within about three months of the US launch."
+ },
+ {
+  "title": "Banjo-Tooie",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 149, February 2001, review",
+  "url": "https://archive.org/stream/game-pro-issue-149-february-2001/GamePro%20Issue%20149%20%28February%202001%29_djvu.txt",
+  "note": "Price printed in the review box, within about three months of the US launch."
  }
 ]
