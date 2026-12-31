@@ -446,5 +446,17 @@
   "source": "PlayStation Plus (UK) issue 56, A to Z game list",
   "url": "https://archive.org/stream/playstation-plus-56/Playstation%20Plus%20%2356_djvu.txt",
   "note": "Price printed in the magazine's A to Z list of games, about a month after the UK launch."
+ },
+ {
+  "title": "Kirby 64: The Crystal Shards",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 142, July 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-142-july-2000/GamePro%20Issue%20142%20%28July%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, around the US launch in June 2000."
  }
 ]
