@@ -103,6 +103,7 @@ const abs = (u) => (u && u.startsWith('/') ? SITE + encodeURI(u) : u);
 
 // ---------------------------------------------------------------------------
 // Homepage
+const MAKER_TONES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/maker-tones.json'), 'utf8')); // colour behind each maker's console photos
 const themeUi = fs.readFileSync(path.join(ROOT, 'src/css/theme-ui.css'), 'utf8');
 // Theme tokens (theme.css) and the shared interface layer (theme-ui.css) go into the homepage's own <style>.
 const template = fs.readFileSync(path.join(ROOT, 'src/index.html'), 'utf8')
@@ -113,15 +114,15 @@ const smb = GF.priceFacts(BY_ID['super-mario-bros-nes'], 'USD');
 const ex = GF.adjust(50, 'USD', 1985);
 const short = (p) => p.replace(/^([A-Z][a-z]{2})[a-z]* (\d{4})$/, '$1 $2');
 // Sunset Cartridge homepage: console grid and receipt, figures from the data (never typed in).
-const SC_CONSOLES = [['c-05', 'nes', 'NES', '#C8413A'], ['c-09', 'mega-drive', 'Mega Drive / Genesis', '#6B6B80'], ['c-11', 'game-boy', 'Game Boy', '#A9A48E'],
-  ['c-13', 'snes', 'Super Nintendo', '#7B6CC4'], ['c-20', 'playstation', 'PlayStation', '#5BC8F5'], ['c-22', 'n64', 'Nintendo 64', '#3ABF3A']];
+const SC_CONSOLES = [['c-05', 'nes', 'NES'], ['c-09', 'mega-drive', 'Mega Drive / Genesis'], ['c-11', 'game-boy', 'Game Boy'],
+  ['c-13', 'snes', 'Super Nintendo'], ['c-20', 'playstation', 'PlayStation'], ['c-22', 'n64', 'Nintendo 64']];
 const hwById = Object.fromEntries(data.hardware.map((h) => [h.id, h]));
-const scGrid = SC_CONSOLES.map(([id, slug, name, colour]) => {
+const scGrid = SC_CONSOLES.map(([id, slug, name]) => {
   const h = hwById[id];
   if (!h) throw new Error('console grid: missing hardware ' + id);
   const adj = h.origUSD ? GF.adjust(h.origUSD, 'USD', GF.hwYear(h, 'USD')) : null;
   const count = GAMES.filter((g) => (data.platforms.find((p) => p.slug === slug) || {}).key === g.platform).length;
-  return `<a class="sc-card" href="/consoles/${slug}/"><span class="strip" style="background:${colour}"></span><span class="body">`
+  return `<a class="sc-card sc-con" href="/consoles/${slug}/"><span class="sc-pic" style="--g:${MAKER_TONES.tones[h.maker] || MAKER_TONES.default}"><img src="${esc(h.img)}" alt="" width="330" height="248" loading="lazy" decoding="async"></span><span class="body">`
     + `<span class="yr">${GF.hwYear(h, 'USD')} • US</span><span class="nm">${esc(name)}</span>`
     + `<span class="pr"><span class="stk">${h.origUSD ? fmt(h.origUSD, 'USD') : 'N/A'}</span>${adj ? `<span class="now">≈ ${fmt(adj.value, 'USD')} today</span>` : ''}</span>`
     + `<span class="go">Browse ${count} games →</span></span></a>`;
@@ -177,6 +178,7 @@ const FX = require('./franchise-pages')(FX_CTX);
 for (const f of data.franchises) { const t = FX.theme(f); f.fan = FX.fanPicks(f); f.fx = { ground: t.ground, accent: t.accent, text: t.text }; }
 const gfDataJs = 'const GF_DATA=' + JSON.stringify(browserData(data)).replace(/</g, '\\u003c') + ';';
 let home = fill(template)
+  .replace('/*@@MAKER_TONES@@*/{}', () => JSON.stringify(MAKER_TONES))
   .replace('/*@@GF_DATA@@*/', () => gfDataJs)
   .replace('/*@@GF_CORE@@*/', () => coreJs)
   .replace('/*@@GF_APP@@*/', () => appJs)
@@ -517,9 +519,8 @@ function hwFacts(h, c) {
 }
 // Console photos are hotlinked; every one has a dimensioned local fallback drawn by the build.
 const FALLBACK_DIR = '/art/consoles/fallback/';
-const MAKER_TONE = { Nintendo: ['#A31D0E', '#FFD9D2'], Sega: ['#0B3F8F', '#7CC4FF'], Sony: ['#27324F', '#9DB7FF'], Microsoft: ['#0E5A1E', '#9BE56B'], Atari: ['#6B2E0C', '#F2A541'], NEC: ['#6A1B4D', '#FF9BD2'], SNK: ['#5A4A00', '#F7C948'], Mattel: ['#0E4545', '#E8C547'], Coleco: ['#12305E', '#5BC8F5'], Valve: ['#1B2838', '#66C0F4'], Bandai: ['#7A1230', '#FFB3C7'] };
 // Each maker gets its own card colour; the cut-out photo sits on it.
-function hwTone(h) { const t = MAKER_TONE[h.maker] || ['#33383A', '#FF7663']; return `--g:${t[0]};--a:${t[1]}`; }
+const hwTone = (h) => `--g:${MAKER_TONES.tones[h.maker] || MAKER_TONES.default}`;
 const hwAttrs = (h) => ` style="${hwTone(h)}" data-y="${h.year}" data-mk="${esc(h.maker)}"${h.imgCut ? '' : ' data-ph="1"'}`;
 function hwImg(h, { lazy = true, cls = 'hw-img' } = {}) {
   return `<img class="${cls}" src="${esc(h.img)}" alt="${esc(h.name)}" width="${h.imgW || 330}" height="${h.imgH || 330}" ${lazy ? 'loading="lazy" ' : ''}decoding="async" onerror="this.onerror=null;this.src='${FALLBACK_DIR}${h.id}.svg'">`;
@@ -677,7 +678,7 @@ function versusFacts(p) {
 const VERSUS_PATH = path.join(ROOT, 'data/versus-graphics.json');
 const VERSUS_DRAWN = fs.existsSync(VERSUS_PATH) ? JSON.parse(fs.readFileSync(VERSUS_PATH, 'utf8')).graphics : {};
 if (process.env.GF_VERSUS_OUT) fs.writeFileSync(process.env.GF_VERSUS_OUT, JSON.stringify(PAIRS.map(versusFacts)));
-const VERSUS_V = '?v=2'; // art is cached for 30 days: raise this when the pictures are redrawn
+const VERSUS_V = '?v=3'; // art is cached for 30 days: raise this when the pictures are redrawn
 const versusOk = (p) => { const d = VERSUS_DRAWN[p.slug]; return !!d && JSON.stringify(d) === JSON.stringify(versusFacts(p)) && fs.existsSync(path.join(ROOT, `art/versus/${p.slug}.jpg`)); };
 const versusAlt = (p) => { const v = versusFacts(p); return `${v.a.name} vs ${v.b.name}: ${v.a.now} against ${v.b.now} in ${target} money. ${v.pct === 0 ? 'About the same.' : `${v.dearer} cost ${v.pct}% more.`}`; };
 { const stale = PAIRS.filter((p) => !versusOk(p)); if (stale.length && !process.env.GF_VERSUS_OUT) console.log(`note: ${stale.length} versus graphics are out of date and hidden (${stale.map((p) => p.slug).join(', ')}). Run node scripts/versus-graphics.js`); }

@@ -57,7 +57,7 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .pain-bar-val{color:var(--btn-ink);font-weight:700}
 .gf-ui .pixel-bar-fill{background:var(--accent)}
 .wage-card.then,.wage-card.now{border-color:var(--border)}
-.gf-ui .console-art-wrap.cx,.gf-ui .hh-art,.gf-ui .hw-photo,.gf-ui .hw-duo a[style] img{background-color:var(--plate)}
+.gf-ui .console-art-wrap.cx,.gf-ui .hh-art,.gf-ui .hw-photo,.gf-ui .hw-duo a[style] img{background-color:var(--g,var(--plate))}
 .gf-ui .console-art-wrap.cx::before,.gf-ui .hh-card::before{content:none}
 .gf-ui .hh-art,.gf-ui .console-art-wrap.cx{border-bottom:1px solid var(--border)}
 .gf-ui .console-art-wrap.cx::after{background:var(--card);color:var(--text2);border:1px solid var(--border);border-radius:4px}
@@ -200,3 +200,17 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .fx .cx-hero{display:block}
 .gf-ui .wl select{min-height:40px;padding:6px 10px;background:var(--card);color:var(--text);border:1px solid var(--border-strong);border-radius:6px;font-size:14px}
 .gf-ui .wl-x{border-radius:6px}.gf-ui .wl-tag{padding-left:0;background:none}
+
+/* Homepage console cards: photo on the maker's colour, two across on phones */
+.sc-pic{display:block;position:relative;aspect-ratio:4/3;background:var(--g,var(--plate));border-bottom:1px solid var(--border);}
+.sc-pic img{position:absolute;left:8%;top:8%;width:84%;height:84%;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.gf-ui .sc-con .body{gap:6px;padding:16px 18px 18px}
+.gf-ui .sc-con .nm{font-size:19px;line-height:1.25}
+.gf-ui .sc-con .pr{gap:2px 10px;padding-top:4px}
+.gf-ui .sc-con .now{font-size:20px}.gf-ui .sc-con .stk{font-size:17px;font-weight:600}
+@media(hover:hover){.gf-ui .sc-con:hover{transform:none;border-color:var(--border-strong)}.gf-ui .sc-con:hover .nm{color:var(--accent-text)}}
+@media(max-width:560px){
+ .sc-grid:has(.sc-con){grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .gf-ui .sc-con .body{padding:12px 12px 14px;gap:4px}.gf-ui .sc-con .nm{font-size:16px}
+ .gf-ui .sc-con .pr{flex-direction:column;gap:0}.gf-ui .sc-con .stk{font-size:15px}.gf-ui .sc-con .now{font-size:18px}
+}

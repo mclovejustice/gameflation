@@ -1807,7 +1807,7 @@ function renderConsoles(){
   const countEl=document.getElementById('consoleCount');
   if(countEl) countEl.textContent=filtered.length+' consoles';
 
-  const CX_TONE={Nintendo:['#A31D0E','#FFD9D2'],Sega:['#0B3F8F','#7CC4FF'],Sony:['#27324F','#9DB7FF'],Microsoft:['#0E5A1E','#9BE56B'],Atari:['#6B2E0C','#F2A541'],NEC:['#6A1B4D','#FF9BD2'],SNK:['#5A4A00','#F7C948'],Mattel:['#0E4545','#E8C547'],Coleco:['#12305E','#5BC8F5'],Valve:['#1B2838','#66C0F4'],Bandai:['#7A1230','#FFB3C7']};
+  const CX_TONE=/*@@MAKER_TONES@@*/{};
   filtered.forEach(c=>{
     const adj2026=applyInflation(c.origUSD,'USD',(c.years&&c.years.USD)||c.year);
     const discStr=c.disc?c.disc:'present';
@@ -1818,7 +1818,7 @@ function renderConsoles(){
     const jpyStr=c.origJPY?`<div class="price-cell"><span class="price-cell-label">JPY ${(c.years&&c.years.JPY)||c.year}</span><span class="price-cell-val">¥${c.origJPY.toLocaleString()}</span></div>`:'';
     const typeBadge=c.type==='handheld'?'Handheld':'Home console';
     card.innerHTML=`
-      <div class="console-art-wrap cx${c.imgCut===false||c.id==='c-73'?' ph':''}" data-y="${c.year}" data-mk="${GF.esc(c.maker)}" style="">
+      <div class="console-art-wrap cx${c.imgCut===false||c.id==='c-73'?' ph':''}" data-y="${c.year}" data-mk="${GF.esc(c.maker)}" style="--g:${CX_TONE.tones[c.maker]||CX_TONE.default}">
         <img decoding="async" loading="lazy" src="${GF.esc(c.img)}" alt="${GF.esc(c.name)}" width="330" height="330" style="width:100%;height:100%;object-fit:contain;padding:8px" onerror="this.onerror=null;this.src='/art/consoles/fallback/${c.id}.svg'">
       </div>
       <div class="console-info">

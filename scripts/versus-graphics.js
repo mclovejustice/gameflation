@@ -17,11 +17,16 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const author = (c) => (c ? c.author.replace(/^.*Original by /, '').replace(/^Evan-Amos.*$/, 'Evan-Amos').replace(/Evan-AmosDerivative version by /, 'Evan-Amos, ').replace(/\.$/, '').split(/, (?:PNG|modified)/)[0] : '');
 const credit = (d) => { const f = (s) => author(s.credit) + (/BY/.test(s.credit.licence) ? ` (${s.credit.licence})` : ''); return 'Photos: ' + [...new Set([f(d.a), f(d.b)])].join(', '); };
 
-// Plain printed-catalogue look: the console photos do the work on warm paper, and the only colour is the dearer price.
+// Console photos on their maker's colour (data/maker-tones.json), prices on plain paper, the dearer one in red.
+const TONES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/maker-tones.json'), 'utf8'));
+const HW = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/hardware.json'), 'utf8'));
+const MAKER = Object.fromEntries((Array.isArray(HW) ? HW : HW.hardware || Object.values(HW)[0]).map((h) => [h.id, h.maker]));
+const tone = (s) => TONES.tones[MAKER[s.id]] || TONES.default;
 function html(d) {
   const side = (s, k) => {
+    const c = k === 'l' && tone(d.a) === tone(d.b) ? TONES.default : tone(s); // two of the same maker: the first goes grey
     const win = d.pct > 0 && s.name === d.dearer;
-    return `<section class="${k}${win ? ' win' : ''}"><h2><span class="fit" data-max="500">${esc(s.name)}</span></h2>
+    return `<section class="${k}${win ? ' win' : ''}" style="--c:${c}"><h2><span class="fit" data-max="500">${esc(s.name)}</span></h2>
 <div class="con"><img src="${b64(path.join(ROOT, s.img), 'image/webp')}"></div>
 <div class="price"><b>${esc(s.now)}</b><span>today<br><i>${esc(s.then)} in ${s.year}</i></span></div></section>`;
   };
@@ -29,14 +34,14 @@ function html(d) {
   return `<!doctype html><meta charset="utf-8"><style>
 ${[400, 500, 600, 700].map((w) => font('Inter', `inter/files/inter-latin-${w}-normal.woff2`, w)).join('')}${font('PS2P', 'press-start-2p/files/press-start-2p-latin-400-normal.woff2', 400)}
 *{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden;position:relative;background:#ECE9E0;color:#171819;font-family:Inter}
-section{position:absolute;top:0;bottom:78px;width:600px;padding:38px 46px 0}.l{left:0}.r{left:600px;background:#DFDBD0}
-h2{font-size:44px;line-height:54px;height:54px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
-.con{height:306px;margin-top:14px;display:flex;align-items:center;justify-content:center}
-.con img{width:100%;height:100%;max-width:470px;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(23,24,25,.28))}
-.price{display:flex;align-items:center;gap:18px;margin-top:18px}
+section{position:absolute;top:0;bottom:78px;width:600px;padding:30px 46px 0;background:linear-gradient(var(--c) 0 406px,#F1EEE6 406px)}.l{left:0}.r{left:600px}.r::before{content:'';position:absolute;left:0;top:430px;bottom:24px;width:1px;background:#C9C5B9}
+h2{color:#FFFDF6;font-size:44px;line-height:54px;height:54px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.con{height:290px;margin-top:10px;display:flex;align-items:center;justify-content:center}
+.con img{width:100%;height:100%;max-width:470px;object-fit:contain;filter:drop-shadow(0 0 1px rgba(255,255,255,.5)) drop-shadow(0 14px 16px rgba(0,0,0,.4))}
+.price{display:flex;align-items:center;gap:18px;margin-top:46px}
 .price b{font-size:98px;line-height:1;font-weight:700;letter-spacing:-.045em}.win .price b{color:#CE3425}
 .price span{font-size:26px;line-height:1.3;font-weight:600}.price i{font-style:normal;font-weight:500;color:#505456}
-.vs{position:absolute;left:600px;top:245px;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:#171819;color:#F5F5F0;display:flex;align-items:center;justify-content:center;font:400 20px PS2P;padding-left:3px}
+.vs{position:absolute;left:600px;top:225px;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:#171819;color:#F5F5F0;display:flex;align-items:center;justify-content:center;font:400 20px PS2P;padding-left:3px}
 .foot{position:absolute;left:0;right:0;bottom:0;height:78px;background:#171819;color:#F5F5F0;display:flex;align-items:center;justify-content:space-between;padding:0 46px}
 .foot b{font-size:28px;font-weight:600;letter-spacing:-.01em}.foot div{text-align:right}.foot em{font:400 16px PS2P}.foot small{display:block;font-size:12px;color:#B8B8B8;margin-top:7px}
 </style>${side(d.a, 'l')}${side(d.b, 'r')}<div class="vs">vs</div>
