@@ -32699,13 +32699,17 @@
      "currency": "GBP",
      "date": "2002-09-27",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "http://news.bbc.co.uk/sport1/hi/funny_old_game/2329687.stm",
+     "sourceType": "news",
+     "source": "BBC Sport, \"Let's play: Madden NFL 2003\", 15 October 2002",
+     "note": "Price printed with the BBC's review of the PlayStation 2 game, about two months after release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -45421,13 +45425,17 @@
      "currency": "USD",
      "date": "2004-06-29",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/mega-man-battle-network-4-hits-stores/1100-6101578",
+     "sourceType": "news",
+     "source": "GameSpot, \"Mega Man Battle Network 4 hits stores\", 29 June 2004",
+     "note": "GameSpot reported on release day that the games were in North American stores for $29.99.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -65436,13 +65444,17 @@
      "currency": "USD",
      "date": "2002-05-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "http://kraken.ignimgs.com/articles/2002/05/10/tactics-ogre-ships",
+     "sourceType": "news",
+     "source": "IGN, \"Tactics Ogre Ships\", 10 May 2002",
+     "note": "IGN reported the suggested retail price of $39.99 when the game shipped.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",

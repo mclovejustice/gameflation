@@ -994,5 +994,41 @@
   "source": "Computer and Video Games, issue 146, January 1994",
   "url": "https://archive.org/details/Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB",
   "note": "£59.99 printed in CVG's Christmas round-up of its reviews, January 1994, about three months after release."
+ },
+ {
+  "title": "Madden NFL 2003",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "BBC Sport, \"Let's play: Madden NFL 2003\", 15 October 2002",
+  "url": "http://news.bbc.co.uk/sport1/hi/funny_old_game/2329687.stm",
+  "note": "Price printed with the BBC's review of the PlayStation 2 game, about two months after release."
+ },
+ {
+  "title": "Mega Man Battle Network 4: Red Sun and Blue Moon",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "GameSpot, \"Mega Man Battle Network 4 hits stores\", 29 June 2004",
+  "url": "https://www.gamespot.com/articles/mega-man-battle-network-4-hits-stores/1100-6101578",
+  "note": "GameSpot reported on release day that the games were in North American stores for $29.99."
+ },
+ {
+  "title": "Tactics Ogre: The Knight of Lodis",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "IGN, \"Tactics Ogre Ships\", 10 May 2002",
+  "url": "http://kraken.ignimgs.com/articles/2002/05/10/tactics-ogre-ships",
+  "note": "IGN reported the suggested retail price of $39.99 when the game shipped."
  }
 ]
