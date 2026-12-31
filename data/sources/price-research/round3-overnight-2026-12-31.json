@@ -508,5 +508,17 @@
   "source": "PlayStation Plus (UK) issue 57, June 2000, review",
   "url": "https://archive.org/stream/playstation-plus-57/Playstation%20Plus%20%2357_djvu.txt",
   "note": "Price printed in the review box (pay no more than), about two months after the UK launch."
+ },
+ {
+  "title": "Tony Hawk's Pro Skater 2",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 145, October 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-145-october-2000/GamePro%20Issue%20145%20%28October%202000%29_djvu.txt",
+  "note": "Price printed in the review box, in the month the game came out or just after."
  }
 ]
