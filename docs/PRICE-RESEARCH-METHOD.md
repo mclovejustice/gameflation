@@ -26,6 +26,22 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 - Issues to read next: 64 Magazine 11 to 17, 22 to 37; Official UK PlayStation Magazine 20 to 27, 42, 48, 54, 63, 65; PlayStation Plus 24 to 60; CVG 1990 to 1999; Mean Machines 1 to 21; Mean Machines Sega; Nintendo Magazine System 22 to 45; Nintendo Game Zone 1 to 18; CVG Go! 2 to 24 for Game Boy.
 - US: Game Players and VideoGames & Computer Entertainment (1988 to 1995), Nintendo and Sony press releases (1996 on).
 
+### READ FIRST: order from 31 Dec 2026 (comes before every list below)
+
+The 1997 to 2001 PlayStation issues are down to about one new price each, while SNES, NES, Mega Drive and Game Boy still have hundreds of gaps. Read these first, then carry on with the older lists.
+
+**UK**
+1. **Nintendo Game Zone**, ids `nintendo-game-zone-01` to `-18` (no 10), issue 1 = November 1992, issue 8 = June 1993. Its games guide (pages 85 to 91 in issue 8) lists about 350 SNES, NES and Game Boy games as "Nintendo/£39.99". Issue 8 alone gave 22 prices. READ THE PAGE PICTURES, NOT THE TEXT: the titles are in display type and scan as gibberish, so matching prices from the text alone gives the wrong game. Open `https://archive.org/download/nintendo-game-zone-08/page/n88_w2000.jpg` in the cloud browser and take zoomed screenshots of each part of the page (n88 is page 89: picture number = page number minus 1). The title is ABOVE its price. Section logos mark NES, then Super NES, then Game Boy. Hold whole-pound prices such as £45, and skip "tba". Same 45-second gap. If this run has no browser tools, log "needs page pictures" and move on: it does not count as a failed try. Next: 05, 03, 01, 11, 13, 15, 17, then the rest.
+2. **CVG Go!**, ids `Computer_and_Video_Games_Go_Magazine_01` to `_24`, for Game Boy and Game Gear. Reviews end "GAME GEAR- £24.99". Run the UK checker with `--boxes`.
+3. **CVG** 1993 to 1996: `Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB`, 146, 153, 155, 168 to 181 (same id pattern), and 0191 onwards only after that. For PlayStation 2, Xbox and Game Boy Advance: `Computer_and_Video_Games_Issue_0240`, `_0246`, `_0259`, `_0271`, `_0272`, `_0273`, `_0276`, `_0277`. Untested: try one of each first.
+4. **TOTAL!** and **Nintendo Magazine System**, as listed below.
+
+**US**
+1. **GamePro 1990 to 1996** and **VideoGames & Computer Entertainment 1988 to 1993** (items 3 and 4 of the US list below).
+2. Then finish GamePro 1997 to 2003. The checker now repairs dollar signs scanned as 5 or S and marks them "[misread $]", so the 1996 to 2000 issues that gave nothing before (102, 103, 104 and similar) can be read once more.
+
+Tried on 31 Dec and rejected: CVG Complete Guide to Consoles 3 (shop adverts only), Mean Machines Sega 20 (poor scan, mostly adverts), Official UK PlayStation 2 Magazine 001 to 006 (clear prices, but every game in those months is already done).
+
 ### Reading order after the first test run (30 Dec 2026, replaces the list above)
 
 One-off review issues gave 0 to 2 prices each. Magazines with a full A to Z price directory are far better, so read those first.

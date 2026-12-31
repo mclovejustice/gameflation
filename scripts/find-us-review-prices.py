@@ -6,7 +6,8 @@ Usage: python3 scripts/find-us-review-prices.py <text or saved fetch .json/.txt>
 GamePro review boxes read "Title by Publisher ... $59.99 ... Available now". This finds a needed
 title, then "by", then the first dollar price within 260 characters. Every platform is
 checked at once, so CONFIRM THE PLATFORM from the review's section heading or the wording
-around it. Launch must be 0 to 12 months before the issue (reviews can run up to 3 months early).
+around it. A price followed by "[misread $]" had its dollar sign scanned as 5 or S: usable when the
+rest of the box is clean. Launch must be 0 to 12 months before the issue (reviews can run up to 3 months early).
 """
 import json, re, sys, html
 path, issue = sys.argv[1:3]
@@ -14,6 +15,12 @@ raw = open(path, encoding='utf-8').read()
 try: raw = json.loads(raw)['results'][0]['full_content']
 except (ValueError, KeyError, IndexError, TypeError): pass
 text = re.sub(r'\s+', ' ', html.unescape(raw))
+# Some GamePro scans read the dollar sign as 5 or S ("539.99" is $39.99, "=554.99" is $54.99).
+# Repair those, but only near "Available", "Published by" or "by", and mark them [misread $].
+def fix(m):
+    near = text[max(0, m.start()-120):m.end()+120]
+    return '$' + m.group(1) + ' [misread $]' if re.search(r'Avail|Publish|\bby\b', near) else m.group(0)
+text = re.sub(r'(?<![\d$.,])[=5S]{1,2}\s?([1-7]\d[.,]\s?9[59])\b', fix, text)
 def months(d): return int(d[:4]) * 12 + int(d[5:7])
 def words(s): return r'[\s:\-–\'’.,!]*'.join(re.escape(w) for w in re.findall(r"[A-Za-z0-9&]+", s))
 games = json.load(open('data/catalogue.json'))['games']
