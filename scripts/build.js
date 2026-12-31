@@ -729,8 +729,9 @@ const PAIRS = [['c-13', 'c-09', 'snes-vs-mega-drive', 'SNES', 'Mega Drive / Gene
 // Versus graphics (scripts/versus-graphics.js): one shareable picture per match-up. `facts` is every word and number drawn
 // on the picture; a picture is only shown while its recorded facts still match, so a price or CPI update can never leave
 // an old figure on the page. Run `node scripts/versus-graphics.js` to redraw them.
+// vsImg: the photo a finished match-up picture was drawn with, kept when the console later gets a better photo (the pictures must not change).
 function versusFacts(p) {
-  const side = (h, name) => { const y = GF.hwYear(h, 'USD'); const a = GF.adjust(h.origUSD, 'USD', y); return { id: h.id, name, year: y, then: fmt(h.origUSD, 'USD'), now: fmt(a.value, 'USD'), exact: Math.round(a.exact * 100) / 100, img: h.img, credit: h.imgCredit ? { author: h.imgCredit.author, licence: h.imgCredit.licence } : null }; };
+  const side = (h, name) => { const y = GF.hwYear(h, 'USD'); const a = GF.adjust(h.origUSD, 'USD', y); return { id: h.id, name, year: y, then: fmt(h.origUSD, 'USD'), now: fmt(a.value, 'USD'), exact: Math.round(a.exact * 100) / 100, img: h.vsImg || h.img, credit: h.imgCredit ? { author: h.imgCredit.author, licence: h.imgCredit.licence } : null }; };
   const a = side(p.a, p.na), b = side(p.b, p.nb), hi = a.exact >= b.exact ? a : b, lo = hi === a ? b : a;
   return { slug: p.slug, a, b, pct: Math.round((GF.adjust(hi === a ? p.a.origUSD : p.b.origUSD, 'USD', hi.year).exact / GF.adjust(lo === a ? p.a.origUSD : p.b.origUSD, 'USD', lo.year).exact - 1) * 100), dearer: hi.name, target };
 }
