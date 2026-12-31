@@ -11773,11 +11773,17 @@
      "date": "1998-04-01",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-116-may-1998/GamePro%20Issue%20116%20%28May%201998%29_djvu.txt",
+     "note": "Price printed in the magazine's review, around the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 116, May 1998",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -12803,12 +12809,18 @@
      "currency": "USD",
      "date": "1998-04-27",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kobe_Bryant_in_NBA_Courtside"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-116-may-1998/GamePro%20Issue%20116%20%28May%201998%29_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as April 1998.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kobe_Bryant_in_NBA_Courtside",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 116, May 1998",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",

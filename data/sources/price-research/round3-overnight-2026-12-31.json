@@ -144,5 +144,29 @@
   "source": "PlayStation Plus (UK) issue 44, spring 1999",
   "url": "https://archive.org/stream/playstation-plus-44/Playstation%20Plus%20%2344_djvu.txt",
   "note": "Price printed in the magazine's review, which gave the release as April 1999."
+ },
+ {
+  "title": "1080° Snowboarding",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 116, May 1998",
+  "url": "https://archive.org/stream/game-pro-issue-116-may-1998/GamePro%20Issue%20116%20%28May%201998%29_djvu.txt",
+  "note": "Price printed in the magazine's review, around the US launch."
+ },
+ {
+  "title": "Kobe Bryant's NBA Courtside",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 116, May 1998",
+  "url": "https://archive.org/stream/game-pro-issue-116-may-1998/GamePro%20Issue%20116%20%28May%201998%29_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as April 1998."
  }
 ]
