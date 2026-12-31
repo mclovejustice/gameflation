@@ -157,3 +157,4 @@ Unclear or did not work as written:
 2026-12-31 14:21 | gbx-2001-12-06 | read (UK; GBA DAMAGE review boxes; none for games we need) | 0 | 0
 2026-12-31 14:22 | gbx-2002-02-08 | read (UK; review boxes; none matched to a game we need, Breath of Fire box not in the scanned text) | 0 | 0
 2026-12-31 14:24 | Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB | read (UK; Christmas round-up of reviews prints prices as '£xx.xx by publisher'; very good, finder script misses these) | 5 | 0
+2026-12-31 14:25 | Computer_and_Video_Games_Issue_170_1996-01_EMAP_Images_GB | read (UK; REVIEW price boxes; priced boxes are for games we do not need or cannot be tied to one game; shop adverts rejected) | 0 | 0
