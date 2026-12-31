@@ -206,3 +206,7 @@ Unclear or did not work as written:
 2026-12-31 22:19 | super-pro-issue-13-december-1993 | experiment (UK; review boxes: Plok; a news-page price chart held until its heading is seen; removed a junk £00.00 archive line that was failing the tests) | 1 | 5
 2026-12-31 22:23 | megatech-29 | experiment (UK; new family: Game Index buyers' guide with a price per game; errors found, so doubtful ones held) | 5 | 5
 2026-12-31 22:23 | megatech25 | experiment (UK; same guide; Mortal Kombat; shop RRP column used only as a check) | 1 | 0
+2026-12-31 22:27 | game-pro-issue-26-september-1991 | read (US; review boxes; none for games we need) | 0 | 0
+2026-12-31 22:28 | mega-tech-uk-06 | read (UK; review boxes; game index has no prices yet at this date; none for games we need) | 0 | 0
+2026-12-31 22:28 | mega-tech-uk-11 | read (UK; review boxes and shop adverts; Phantasy Star II 49.99 too long after launch) | 0 | 1
+2026-12-31 22:29 | game-pro-issue-127-april-1999 | second look with word positions (US; review boxes; none for games we need) | 0 | 0
