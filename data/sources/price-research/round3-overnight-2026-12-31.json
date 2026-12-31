@@ -252,5 +252,65 @@
   "source": "GamePro (US) issue 134, November 1999, review box",
   "url": "https://archive.org/stream/game-pro-issue-134-november-1999/GamePro%20Issue%20134%20%28November%201999%29_djvu.txt",
   "note": "Price printed in the magazine's review box, about a month after the US launch."
+ },
+ {
+  "title": "Tomb Raider III",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
+  "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
+  "note": "Price printed in the magazine's list of recommended games, about a year after the UK launch."
+ },
+ {
+  "title": "Oddworld: Abe's Exoddus",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
+  "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
+  "note": "Price printed in the magazine's list of recommended games, about a year after the UK launch."
+ },
+ {
+  "title": "Crash Bandicoot: Warped",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
+  "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
+  "note": "Price printed for Crash Bandicoot 3 in the magazine's list of recommended games, about eleven months after the UK launch."
+ },
+ {
+  "title": "Metal Gear Solid",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
+  "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
+  "note": "Price printed in the magazine's list of recommended games, about nine months after the UK launch."
+ },
+ {
+  "title": "Madden NFL 2000",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 50, late 1999, review",
+  "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
+  "note": "Price printed with the magazine's review, around the UK launch."
  }
 ]
