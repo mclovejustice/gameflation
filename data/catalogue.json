@@ -66344,13 +66344,17 @@
      "currency": "USD",
      "date": "1992-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-44-march-1993/GamePro%20Issue%2044%20%28March%201993%29_djvu.txt",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 44, March 1993, Game Gear review",
+     "note": "Price printed with the magazine’s review of the Game Gear game, about three months after the US release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
