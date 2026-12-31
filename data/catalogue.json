@@ -10026,12 +10026,18 @@
      "currency": "GBP",
      "date": "1994-01-28",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Eternal_Champions"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/megatech-29",
+     "note": "Price printed in the magazine's buyers' guide to Mega Drive games, about four months after the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Eternal_Champions",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK) issue 29, May 1994, Game Index buyers' guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -10364,12 +10370,18 @@
      "currency": "GBP",
      "date": "1993-09",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gunstar_Heroes"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/megatech-29",
+     "note": "Price printed in the magazine's buyers' guide to Mega Drive games, about eight months after the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gunstar_Heroes",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK) issue 29, May 1994, Game Index buyers' guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -10580,11 +10592,17 @@
      "date": "1993-11",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Madden_NFL_%2794"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/megatech-29",
+     "note": "Price printed in the magazine's buyers' guide to Mega Drive games, about six months after the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Madden_NFL_%2794",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK) issue 29, May 1994, Game Index buyers' guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -10830,10 +10848,16 @@
      "date": "1992",
      "dateSource": "original-dataset",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/megatech25",
+     "note": "Price printed in the magazine's buyers' guide to Mega Drive games, about four months after the UK release.",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK) issue 25, January 1994, Game Index buyers' guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11903,12 +11927,18 @@
      "currency": "GBP",
      "date": "1993-11-23",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/megatech-29",
+     "note": "Price printed in the magazine's buyers' guide to Mega Drive games, about six months after the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK) issue 29, May 1994, Game Index buyers' guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -12528,12 +12558,18 @@
      "currency": "GBP",
      "date": "1993-05",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tiny_Toon_Adventures%3A_Buster%27s_Hidden_Treasure"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/megatech-29",
+     "note": "Price printed in the magazine's buyers' guide to Mega Drive games, about a year after the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tiny_Toon_Adventures%3A_Buster%27s_Hidden_Treasure",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK) issue 29, May 1994, Game Index buyers' guide",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",

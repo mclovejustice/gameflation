@@ -204,3 +204,5 @@ Unclear or did not work as written:
 2026-12-31 20:36 | playstation-plus-42 | second look; review boxes, none for games we need | 0 | 0
 2026-12-31 22:19 | super-gamer-presents-the-complete-nintendo-a-z-of-games | experiment (UK; A to Z of reviews with PRICE boxes; none for games we need) | 0 | 0
 2026-12-31 22:19 | super-pro-issue-13-december-1993 | experiment (UK; review boxes: Plok; a news-page price chart held until its heading is seen; removed a junk £00.00 archive line that was failing the tests) | 1 | 5
+2026-12-31 22:23 | megatech-29 | experiment (UK; new family: Game Index buyers' guide with a price per game; errors found, so doubtful ones held) | 5 | 5
+2026-12-31 22:23 | megatech25 | experiment (UK; same guide; Mortal Kombat; shop RRP column used only as a check) | 1 | 0
