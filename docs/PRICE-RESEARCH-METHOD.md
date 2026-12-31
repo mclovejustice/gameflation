@@ -45,6 +45,10 @@ Magazine scans are thin for these years, but articles from the time are still on
 - **BBC Sport "Let's Play" game reviews** (news.bbc.co.uk/sport2/hi/funny_old_game/game_reviews/) print "Price: £39.99" with the platform, about 2001 to 2005. Use them in the article searches.
 - **CVG Go!** issues 01 to 03 gave no usable prices (they scan as 24.00). Leave the rest until the other UK lists are done.
 
+**Noted 31 Dec, 16:13 run**
+- CVG 1994 has 'REVIEWS OUT NOW' recommendations ('TITLE / FORMAT / PUBLISHER, PRICE:') and a buyers' guide ('Title Publisher/£xx.xx'). The finder script misses or mis-pairs both: search for "/£" and "PRICE:" and read by hand (issues 153 and 155).
+- BBC Sport "Let's Play" pages still hold unused PS2 and Xbox sports prices; search by game title.
+
 **UK**
 1. **Nintendo Game Zone**, ids `nintendo-game-zone-01` to `-18` (no 10), issue 1 = November 1992, issue 8 = June 1993. Its games guide (pages 85 to 91 in issue 8) lists about 350 SNES, NES and Game Boy games as "Nintendo/£39.99". Issue 8 alone gave 22 prices. READ THE PAGE PICTURES, NOT THE TEXT: the titles are in display type and scan as gibberish, so matching prices from the text alone gives the wrong game. Open `https://archive.org/download/nintendo-game-zone-08/page/n88_w2000.jpg` in the cloud browser and take zoomed screenshots of each part of the page (n88 is page 89: picture number = page number minus 1). The title is ABOVE its price. Section logos mark NES, then Super NES, then Game Boy. Hold whole-pound prices such as £45, and skip "tba". Same 45-second gap. If this run has no browser tools, log "needs page pictures" and move on: it does not count as a failed try. Next: 05, 03, 01, 11, 13, 15, 17, then the rest.
 2. **CVG Go!**, ids `Computer_and_Video_Games_Go_Magazine_01` to `_24`, for Game Boy and Game Gear. Reviews end "GAME GEAR- £24.99". Run the UK checker with `--boxes`.
