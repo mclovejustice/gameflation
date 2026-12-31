@@ -28,9 +28,17 @@ Order: Game Gear and Game Boy first, then Mega Drive, then SNES and NES.
 
 **Console XS (UK)**, 4 items: `console-xs-01`, `console-xs-02`, `console-xs-03`, `console-xs-04`
 
-## Shopping catalogues (DO NOT APPLY YET)
+## Shopping catalogues (fallback only, agreed by Dan on 31 December 2026)
 
-These print shop prices, not list prices, so they are not covered by the current rules. Wait until Dan has decided how they are labelled.
+A catalogue shows what one shop charged, not the official price. Use one only when no list price has been found.
 
-- Argos, UK: `argos_catalogue_archive` (page pictures by year, 1974 to 2019; 2003 to 2006 are thin), plus items with text such as `argos-spring-summer-1992`, `argos-autumn-winter-1994-1995`, `argos-autumn-winter-1998-1999`, `argos-catalogue-autumn-winter-2002`. About 10 to 20 games per console.
-- US stores: The Video Game Catalog and Circular Ad Archive, `https://spritecell.com/bp3-1987` to `https://spritecell.com/bp3-2007` (page pictures of Electronics Boutique, Sears, JCPenney, Toys R Us and others; very clear). Text versions of several Sears and JCPenney Christmas books are on archive.org.
+- Entry: `"status": "shop-price"`, `"sourceType": "shop catalogue"` (or `"shop advert"`), source "Argos catalogue, Autumn/Winter 2002, page 769", note starting "£29.99 at Argos, winter 2002, about eight months after launch. This is one shop's price; the official price has not been found." The site shows it with a SHOP PRICE label. See `data/sources/price-research/round3-shops-2026-12-31.json`.
+- It fills unknown or estimated prices only. A list price found later replaces it by itself: apply the list price in the normal way.
+- Same one-year rule. No sale, "save", bundle, second-hand, Platinum, Player's Choice or budget prices. Prefer the catalogue closest to launch.
+- Look for a list price first: magazines and news articles come before catalogues.
+
+**Argos, UK.** Page pictures: `https://archive.org/download/argos_catalogue_archive/argos_catalogue_archive.zip/2002-03%2F2002-03-0769.jpg` (year folder, then page number; the number of digits differs by year, so check the listing at `https://archive.org/download/argos_catalogue_archive/argos_catalogue_archive.zip/`, saved to a file because it is long). Very clear. Good years: 1987-88 to 1991-92, 1993-94 to 2000-01, 2002-03. Few pages: 2001-02, 2003-04, 2005-06; no 2004-05. To find the games pages, use the items that also have text: `argos-spring-summer-1992`, `argos-spring-summer-1993`, `argos-autumn-winter-1994-1995`, `argos-spring-summer-1995`, `argos-autumn-winter-1995-1996`, `argos-spring-summer-1996`, `argos-spring-summer-1997`, `argos-spring-summer-1998`, `argos-autumn-winter-1998-1999`, `argos-catalogue-autumm-winter-2000`, `argos-catalogue-autumn-winter-2002`. The text mixes up titles and prices, so read the page picture before using any price. Use the archive.org 45-second gap.
+
+**US shops.** The Video Game Catalog and Circular Ad Archive, `https://spritecell.com/bp3-1987` to `https://spritecell.com/bp3-2007`: page pictures of Electronics Boutique, Sears, JCPenney, Toys R Us and others, very clear. Text versions of several Sears and JCPenney Christmas books are on archive.org (`1988-sears-christmas-wishbook-catalog`, `1991-sears-christmas-wishbook-catalog`, `1990-jcpenney-christmas-wishbook-catalog`, `1994-jcpenney-christmas-wishbook-catalog`, `1996-jcpenney-christmas-wishbook-catalog`, `toys-r-us-christmas-1994`).
+
+If the run has no browser tools, do not use the page-picture sources: log "needs page pictures".

@@ -43945,13 +43945,17 @@
      "currency": "GBP",
      "date": "2001-11-16",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/download/argos_catalogue_archive/argos_catalogue_archive.zip/2002-03%2F2002-03-0769.jpg",
+     "sourceType": "shop catalogue",
+     "source": "Argos catalogue, Autumn/Winter 2002, page 769",
+     "note": "£29.99 at Argos, winter 2002, about eight months after launch. This is one shop's price; the official price has not been found.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-shops-2026-12-31.json"
+     }
     },
     {
      "region": "JP",

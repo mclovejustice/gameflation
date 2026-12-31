@@ -22,7 +22,7 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 - Best UK source type: magazines that print a list price for every game. Full scanned text is on archive.org at `https://archive.org/stream/<id>/<file>_djvu.txt`. Fetch ONE issue per request and wait 40 seconds or more; several at once gets every request refused.
 - `64-magazine-NN` uses the file name `64 Magazine #NN_djvu.txt`. Tips pages print "Title: Publisher (£xx.xx)"; the directory at the back prints "Publisher, Reviewed, Price", but its titles and prices are in separate columns, so use an entry only when the title is unmistakable.
 - `official-uk-playstation-magazine-issue-0NN-...` review boxes print PRICE beside PUBLISHER and RELEASE DATE.
-- Not used: mail-order adverts, and list prices printed more than about a year after launch (ISS 64 fell from £64.99 to £34.99 inside six months).
+- Not used as list prices: mail-order adverts, and list prices printed more than about a year after launch (ISS 64 fell from £64.99 to £34.99 inside six months).
 - Issues to read next: 64 Magazine 11 to 17, 22 to 37; Official UK PlayStation Magazine 20 to 27, 42, 48, 54, 63, 65; PlayStation Plus 24 to 60; CVG 1990 to 1999; Mean Machines 1 to 21; Mean Machines Sega; Nintendo Magazine System 22 to 45; Nintendo Game Zone 1 to 18; CVG Go! 2 to 24 for Game Boy.
 - US: Game Players and VideoGames & Computer Entertainment (1988 to 1995), Nintendo and Sony press releases (1996 on).
 
@@ -45,6 +45,7 @@ Magazine scans are thin for these years, but articles from the time are still on
 3. **CVG** 1993 to 1996: `Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB`, 146, 153, 155, 168 to 181 (same id pattern), and 0191 onwards only after that. For PlayStation 2, Xbox and Game Boy Advance: `Computer_and_Video_Games_Issue_0240`, `_0246`, `_0259`, `_0271`, `_0272`, `_0273`, `_0276`, `_0277`. Untested: try one of each first.
 4. **Specialist UK magazines** in `docs/PRICE-SOURCES-MORE.md`: test one issue of each family, starting with GB Action, GBX, Total Game Boy and Sega Master Force. Read this list alongside items 1 to 3, one family per run.
 5. **TOTAL!** and **Nintendo Magazine System**, as listed below.
+6. **Argos catalogues**, as a fallback only, once a game has been looked for in the magazines and news articles for its year. Rules and addresses are in `docs/PRICE-SOURCES-MORE.md`. US shop catalogues work the same way.
 
 **US**
 1. **GamePro 1990 to 1996** and **VideoGames & Computer Entertainment 1988 to 1993** (items 3 and 4 of the US list below).

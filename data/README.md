@@ -54,3 +54,5 @@ Git history keeps the previous snapshot.
 `scripts/migrate-legacy.js` built these files once from the old single-file site (restore point `d0215a5`),
 followed by `node scripts/art-inventory.js --repair` (fixed three art paths). Don't re-run the migration:
 it would overwrite later edits.
+
+`shop-price` is a fallback status: what one named shop charged around launch, from its catalogue or advert. It is labelled SHOP PRICE, kept out of the ranked lists, and replaced when a list price is found.
