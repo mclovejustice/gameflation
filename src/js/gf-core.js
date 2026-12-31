@@ -66,6 +66,31 @@ var GF = (function () {
     };
   }
 
+  // When a price was printed, against its launch: one plain sentence for the source note, or '' when it can't be shown.
+  // Magazines carry a cover month, so this counts in months and says "about". Silent when the note already says it, when the
+  // source has no month, when only the launch year is known, and for reposted pages or Sega Retro's second-hand citations.
+  var MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' '), COUNT = 'zero one two three four five six seven eight nine ten eleven twelve'.split(' ');
+  function printedWhen(r) {
+    if (!r || !r.source || !/^(verified|documented|shop-price)$/.test(r.status)) return '';
+    var src = String(r.source), note = String(r.note || ''), all = src + ' ' + note, launch = String(r.date || '').match(/^(\d{4})-(\d\d)/);
+    if (!launch || /repost|republish|re-post|stamped|migration|\bpage dat|\bc\. |copyright \d|sega retro|segaretro/i.test(all + ' ' + (r.evidence || ''))) return '';
+    if (/official|publisher price|press/i.test(r.sourceType || '') || /press release|software list/i.test(src) || /database|price list/i.test(r.sourceType || '')) return '';
+    if (/(months?|weeks?|days?|year) (after|before|of|earlier|later)\b|around (the |its )?((US|UK|Japanese|European) )?(launch|time|release)|the (month|week|day) (it|the game) came out|(near|before|time of) (the )?((US|UK) )?(launch|release)|launch[- ](period|era|month|day|news)|at launch|just before it came out|predates/i.test(note)) return '';
+    var m = src.match(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?[ ,-]+((?:19|20)\d\d)\b/i), y, mo;
+    if (m) { y = +m[2]; mo = MONTHS.indexOf(m[1].toLowerCase()) + 1; }
+    else { m = src.match(/\b((?:19|20)\d\d)-(\d\d)-\d\d\b/); if (!m) return ''; y = +m[1]; mo = +m[2]; }
+    var n = (y * 12 + mo) - (+launch[1] * 12 + +launch[2]), a = Math.abs(n);
+    if (a <= 1) return 'Printed around launch.';
+    return 'Printed about ' + (COUNT[a] || a) + ' months ' + (n > 0 ? 'after' : 'before') + ' launch.';
+  }
+  // A source note with that sentence on the end, closing the note's own sentence first when it has no full stop.
+  function noteText(r, fallback) {
+    var n = String(r.note || fallback || '').trim(), p = printedWhen(r);
+    return !p ? n : (n && !/[.!?]["”’)]*$/.test(n) ? n + '. ' : n ? n + ' ' : '') + p;
+  }
+  // Inflation sums are shown to the nearest whole unit: no price index is exact to the penny.
+  function nearest(cur) { return 'to the nearest ' + (cur === 'GBP' ? 'pound' : cur === 'JPY' ? 'yen' : 'dollar'); }
+
   // ---------- search ----------
   var ROMAN = { ii: '2', iii: '3', iv: '4', v: '5', vi: '6', vii: '7', viii: '8', ix: '9', xi: '11', xii: '12', xiii: '13' };
   function norm(s) {
@@ -283,7 +308,7 @@ var GF = (function () {
   function readMarket() { try { var v = localStorage.getItem('gfMarket'); if (!v) return null; v = String(v).replace(/^"|"$/g, ''); return SYMBOL[v] ? v : null; } catch (e) { return null; } }
   function writeMarket(c) { try { if (SYMBOL[c]) localStorage.setItem('gfMarket', c); return true; } catch (e) { return false; } }
   return { STATUS: STATUS, SYMBOL: SYMBOL, FLAG: FLAG, setData: setData, readMarket: readMarket, writeMarket: writeMarket, fmtMoney: fmtMoney, adjust: adjust, hours: hours,
-    priceYear: priceYear, release: release, priceFacts: priceFacts, norm: norm, tokens: tokens, search: search,
+    printedWhen: printedWhen, noteText: noteText, nearest: nearest, priceYear: priceYear, release: release, priceFacts: priceFacts, norm: norm, tokens: tokens, search: search,
     suggest: suggest, inEra: inEra, esc: esc, hwYear: hwYear, yearOf: yearOf,
     parseMoney: parseMoney, parseYear: parseYear, PRECISION: PRECISION, slug: slug, hwUrl: hwUrl, searchHardware: searchHardware, searchAll: searchAll };
 })();

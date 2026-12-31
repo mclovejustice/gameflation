@@ -25,6 +25,8 @@ def label(r):
     k = (r.get('sourceType') or '').lower()
     if re.search(r'official|publisher price|press|archived official', k): return 'publisher price', None
     if 'database' in k or 'published japanese price list' in k: return 'later list, no print date', None
+    if re.search(r'repost|re-post|republish|stamped|site migration|page dat|copyright \d|segaretro', ' '.join(str(r.get(x) or '') for x in ('source', 'note', 'evidence')), re.I):
+        return 'print date or launch month unknown', None  # an old review on a page dated years later, or a second-hand citation: the date found isn't the print date
     w, _ = when(r); d = str(r.get('date') or '')
     if not w or len(d) < 7: return 'print date or launch month unknown', None
     a = w - (int(d[:4]) * 12 + int(d[5:7]))

@@ -118,7 +118,7 @@
       if (!r) { out.innerHTML = '<p class="gf-answer">No official index is loaded for ' + esc(y) + ' in ' + CUR[c] + ', so no figure is shown.</p>'; return; }
       out.innerHTML = '<p class="gf-answer"><b>' + fmt(a, c) + '</b> in ' + esc(y) + ' is about <b>' + fmt(r.value, c) + '</b> in ' + esc(r.targetPeriod) + ' money' +
         (h ? ', or <b>' + h.hours.toFixed(1) + ' hours</b> of work at the average hourly wage of ' + esc(y) + ' (' + s + h.wage.toFixed(2) + ').' : '. Hours of work: unavailable, no official wage figure is loaded for that year.') + '</p>' +
-        '<p class="gf-note">' + fmt(a, c) + ' × ' + r.targetIndex + ' (' + esc(r.targetPeriod) + ') ÷ ' + r.baseIndex + ' (' + esc(y) + ' annual average) = ' + s + r.exact.toFixed(2) + '. ' + esc(r.publisher) + ', ' + esc(r.series) + '.</p>' + picture(a, c, y, r, h);
+        '<p class="gf-note">' + fmt(a, c) + ' × ' + r.targetIndex + ' (' + esc(r.targetPeriod) + ') ÷ ' + r.baseIndex + ' (' + esc(y) + ' annual average) = ' + fmt(r.value, c) + ' ' + GF.nearest(c) + '. ' + esc(r.publisher) + ', ' + esc(r.series) + '.</p>' + picture(a, c, y, r, h);
     }
     // The picture: then-and-now card, a year-by-year climb with game covers riding the bars, and what that money bought.
     function picture(a, c, y, r, h) {

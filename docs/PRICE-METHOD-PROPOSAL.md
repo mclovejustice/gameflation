@@ -1,6 +1,6 @@
 # Price methodology: proposals for Dan's approval
 
-Written 31 December 2026. Nothing here has been applied to the site. Research records only: `research/price-timing.json`.
+Written 31 December 2026. **Dan's decision, 31 December 2026:** 1 yes, if not visually confusing; 4 no (keep one label); 5 yes; 6 yes, if unobtrusive. 1, 5 and 6 are built on `price-round3` and not live. The rule for the printed-when sentence is `printedWhen` in `src/js/gf-core.js`; it stays silent when a note already says it or a month is missing. The counts below are from before the correction at the end.
 
 ## What the check found (1,664 sourced prices)
 
@@ -28,3 +28,7 @@ Written 31 December 2026. Nothing here has been applied to the site. Research re
 8. **Circular sourcing.** Lists that never differ over hundreds of rows count as one source. Already in force for research.
 
 No existing price is removed or downgraded by any of this.
+
+## Correction, 31 December 2026
+
+Only 4 of the 13 UK prices in "more than a year later" really were printed that late (Onimusha: Warlords, NBA Street, Wave Race: Blue Storm, Wario Land 4). Eight were older reviews on pages reposted years afterwards, so their print date is unknown, and Light Crusader's date came from a second-hand citation. `timing.py` now files all nine as unknown.

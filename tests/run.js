@@ -379,6 +379,23 @@ t('parser: ambiguous 1,234 and 1.234 rejected with guidance in USD/GBP', () => {
 t('parser: whole yen', () => { assert.strictEqual(pm('5,800', 'JPY').value, 5800); assert.strictEqual(pm('¥5800', 'JPY').value, 5800); assert.strictEqual(pm('5800.5', 'JPY').ok, false); });
 t('parser: rejects negatives, junk, NaN, infinity, overflow, malformed grouping', () => { for (const x of ['-5', '−5', '25abc', '1.2.3', 'NaN', 'Infinity', '1e9', '99999999', '12,34,567', '1,,2', '1.', '$', '49.999']) assert.strictEqual(pm(x).ok, false, x); });
 t('parser: blank is not zero; zero is a value', () => { assert.strictEqual(pm('').blank, true); assert.strictEqual(pm('   ').blank, true); assert.strictEqual(pm('0').value, 0); });
+t('source notes say when a price was printed, once, and only when both months are known', () => {
+  const r = (o) => GF.printedWhen(Object.assign({ status: 'documented', date: '1992-12-10', note: 'Price printed in the games guide.', source: 'Nintendo Game Zone (UK) issue 8, June 1993, page 88' }, o));
+  assert.strictEqual(r({}), 'Printed about six months after launch.');
+  assert.strictEqual(r({ source: 'GamePro, January 1993' }), 'Printed around launch.');
+  assert.strictEqual(r({ source: 'Magazine, July 1992' }), 'Printed about five months before launch.');
+  assert.strictEqual(r({ note: 'Printed about six months after the UK launch.' }), '');
+  assert.strictEqual(r({ date: '1992' }), ''); assert.strictEqual(r({ source: 'Magazine issue 8' }), ''); assert.strictEqual(r({ status: 'estimated' }), '');
+  assert.strictEqual(r({ source: 'DVDfever review, reposted 18 Apr 2017' }), ''); assert.strictEqual(r({ sourceType: 'press release' }), '');
+  assert.strictEqual(GF.noteText({ status: 'documented', date: '1992-12', note: 'List price', source: 'GamePro, January 1993' }), 'List price. Printed around launch.');
+  const html = fs.readFileSync(path.join(DIST, 'games/final-fight-snes/index.html'), 'utf8');
+  assert(html.includes('Printed about six months after launch.'), 'line on the game page');
+});
+t('inflation sums show whole pounds and dollars, and the methodology page covers tax', () => {
+  const html = fs.readFileSync(path.join(DIST, 'games/final-fight-snes/index.html'), 'utf8'), m = fs.readFileSync(path.join(DIST, 'about/methodology/index.html'), 'utf8');
+  assert(/annual average\) = <b>£\d+<\/b> to the nearest pound/.test(html), 'whole pounds'); assert(!/annual average\) = [$£][\d,]+\.\d\d/.test(html), 'no pennies');
+  assert(m.includes('UK prices include VAT')); assert(!m.includes('104.01'));
+});
 t('parser: both decimal forms give identical adjusted results, never 100x apart', () => { const a = GF.adjust(pm('49.99').value, 'USD', 1997), b = GF.adjust(pm('49,99').value, 'USD', 1997); assert.strictEqual(a.exact, b.exact); });
 t('year parser: four digits within bounds', () => { assert.strictEqual(GF.parseYear('1999', 1995, 2026).value, 1999); for (const y of ['99', '1990', '2099', '19a9']) assert.strictEqual(GF.parseYear(y, 1995, 2026).ok, false, y); assert(GF.parseYear('', 1995, 2026).blank); });
 

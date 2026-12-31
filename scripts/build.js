@@ -69,7 +69,7 @@ function browserData(d) {
       const o = { region: r.region, regionName: r.regionName, currency: r.currency, date: r.date, amount: r.amount, status: r.status };
       if (r.observed) o.observed = r.observed;
       if (r.evidence) o.evidence = r.evidence;
-      if (r.note && r.note !== DEFAULT) o.note = r.note;
+      if (r.note && r.note !== DEFAULT) o.note = GF.noteText(r);
       return o;
     }) });
   });
@@ -306,11 +306,11 @@ function gamePage(g) {
     const f = GF.priceFacts(g, c);
     if (!f.adjusted) return '';
     const a = f.adjusted;
-    return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = ${GF.SYMBOL[c]}${a.exact.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})} → <b>${fmt(a.value, c)}</b>. <span class="calc-src">${esc(a.publisher)}, ${esc(a.series)}.</span></li>`;
+    return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = <b>${fmt(a.value, c)}</b> ${GF.nearest(c)}. <span class="calc-src">${esc(a.publisher)}, ${esc(a.series)}.</span></li>`;
   }).join('');
   const hoursNotes = ['USD', 'GBP'].map((c) => { const f = GF.priceFacts(g, c); return f.hours ? `<li>${c === 'USD' ? 'US' : 'UK'}: ${fmt(f.amount, c)} ÷ ${GF.SYMBOL[c]}${f.hours.wage.toFixed(2)} an hour (${f.year}) = ${f.hours.hours.toFixed(1)} hours. <span class="calc-src">${esc(f.hours.measure)} — ${esc(f.hours.publisher)}.</span></li>` : ''; }).join('');
   const srcHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'link'; } };
-  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(r.note || GF.STATUS[r.status].help)}${r.source ? ` <i>${esc(r.source)}.</i>` : ''}${r.evidence ? ` <a href="${esc(r.evidence)}" target="_blank" rel="noopener">Source: ${esc(srcHost(r.evidence))} ↗</a>` : ''}</li>`).join('');
+  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(GF.noteText(r, GF.STATUS[r.status].help))}${r.source ? ` <i>${esc(r.source)}.</i>` : ''}${r.evidence ? ` <a href="${esc(r.evidence)}" target="_blank" rel="noopener">Source: ${esc(srcHost(r.evidence))} ↗</a>` : ''}</li>`).join('');
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
@@ -441,10 +441,12 @@ function methodologyPage() {
 <h2>Evidence labels</h2>
 <ul class="gf-list">${Object.entries(GF.STATUS).map(([k, s]) => `<li><b>${esc(s.label)}:</b> ${esc(s.help)} <small>(${counts[k] || 0} territory prices)</small></li>`).join('')}</ul>
 <p>Each game is stored once per platform, with a separate record for each territory: country, currency, release date, amount, price type, evidence link and evidence label. A missing amount is never treated as zero.</p>
+<ul class="gf-list"><li><b>Tax:</b> US prices leave out sales tax, which varied by state. UK prices include VAT. Japanese prices may or may not include consumption tax; the source note says which when we know.</li>
+<li><b>When it was printed:</b> source notes say how long after launch a magazine or paper printed the price, where both months are known. Magazines are counted by cover month. A price from months later may not be the launch-day price.</li></ul>
 <h2>Inflation</h2>
 <p><b>Adjusted price = original local price × target index ÷ launch-period index</b>, always within one country's own series. When only the launch year is known, the annual average for that year is used. Results are rounded to the nearest whole unit. If the index for a year is not loaded, no adjusted figure is shown.</p>
 <ul class="gf-list">${series}</ul>
-<p class="gf-note">Arithmetic check: $49.99 × 333.952 (CPI-U, June 2026) ÷ 160.5 (1997 average) = $104.01. This tests the formula only; it does not verify a launch price.</p>
+<p class="gf-note">Arithmetic check: $49.99 × 333.952 (CPI-U, June 2026) ÷ 160.5 (1997 average) = $104 to the nearest dollar. This tests the formula only; it does not verify a launch price.</p>
 <h2>Hours of work</h2>
 <p>Hours = local launch price ÷ an official hourly wage for the same country and year. Where no wage figure is loaded, the site shows “unavailable” instead of borrowing another year.</p>
 <ul class="gf-list">${wages}</ul>
