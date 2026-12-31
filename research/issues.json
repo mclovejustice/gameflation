@@ -132,7 +132,7 @@
 "GamePro_Issue_038_September_1992": {"status": "queued", "date": "1992-09"},
 "GamePro_Issue_047_June_1993": {"status": "queued", "date": "1993-06"},
 "GamePro_Issue_055_February_1994": {"status": "fully-extracted", "date": "1994-02", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "US; review and Sega CD preview boxes; priced boxes are for games or platforms we do not need"},
-"GamePro_Issue_056_March_1994": {"status": "queued", "date": "1994-03"},
+"GamePro_Issue_056_March_1994": {"status": "partially-extracted", "date": "1994-03", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; no priced review boxes in the scanned text; only an accessory price)"},
 "GamePro_Issue_057_April_1994": {"status": "queued", "date": "1994-04"},
 "GamePro_Issue_058_May_1994": {"status": "queued", "date": "1994-05"},
 "GamePro_Issue_064_November_1994": {"status": "poor-ocr", "date": "1994-11", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 0, "note": "no usable prices (US; boxes scan badly)"},

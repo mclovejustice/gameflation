@@ -188,3 +188,4 @@ Unclear or did not work as written:
 2026-12-31 18:27 | Video_Games_Computer_Entertainment_Issue_53_June_1993 | read (US; review headers print the price after 'For the'; other priced games are not ones we need) | 1 | 0
 2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
 2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
+2026-12-31 20:18 | GamePro_Issue_056_March_1994 | read (US; no priced review boxes in the scanned text) | 0 | 0
