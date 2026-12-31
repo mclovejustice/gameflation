@@ -30,6 +30,15 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 
 The 1997 to 2001 PlayStation issues are down to about one new price each, while SNES, NES, Mega Drive and Game Boy still have hundreds of gaps. Read these first, then carry on with the older lists.
 
+**Live web pages for PlayStation 2, Xbox and Game Boy Advance (2001 to 2007), every run, before the magazines**
+
+Magazine scans are thin for these years, but articles from the time are still online and print list prices. Work through the missing and estimated PS2, Xbox and GBA games, about 15 searches per run, UK and US, with the Parallel Search web_search tool (fallback order as usual). These sites do not count towards the 45-second archive.org gap or the 8 issues.
+- US: GameSpot news, "<game> ships": "suggested retail price of $49.99". Search `site:gamespot.com <game> ships retail price`. Read each price against its platform: one article often gives different prices for console, GBA and PC.
+- UK: the Guardian's "Games watch" and "Games reviews" columns, with "Xbox, £39.99 Climax/Microsoft" under each title. Search `site:theguardian.com games <game> <year> £`. The Independent ran the same kind of column.
+- The article must date from around that region's launch, and the title and platform must match. sourceType "news".
+- Do NOT use the Wayback Machine (web.archive.org): it is blocked here. Do not go round that.
+- Official UK PlayStation 2 Magazine 2003 is on archive.org too: `Playstation2OfficialMagazineUK033` prints "PRICE: £39.99" in its review boxes. Look for other numbers with the same id pattern.
+
 **UK**
 1. **Nintendo Game Zone**, ids `nintendo-game-zone-01` to `-18` (no 10), issue 1 = November 1992, issue 8 = June 1993. Its games guide (pages 85 to 91 in issue 8) lists about 350 SNES, NES and Game Boy games as "Nintendo/£39.99". Issue 8 alone gave 22 prices. READ THE PAGE PICTURES, NOT THE TEXT: the titles are in display type and scan as gibberish, so matching prices from the text alone gives the wrong game. Open `https://archive.org/download/nintendo-game-zone-08/page/n88_w2000.jpg` in the cloud browser and take zoomed screenshots of each part of the page (n88 is page 89: picture number = page number minus 1). The title is ABOVE its price. Section logos mark NES, then Super NES, then Game Boy. Hold whole-pound prices such as £45, and skip "tba". Same 45-second gap. If this run has no browser tools, log "needs page pictures" and move on: it does not count as a failed try. Next: 05, 03, 01, 11, 13, 15, 17, then the rest.
 2. **CVG Go!**, ids `Computer_and_Video_Games_Go_Magazine_01` to `_24`, for Game Boy and Game Gear. Reviews end "GAME GEAR- £24.99". Run the UK checker with `--boxes`.

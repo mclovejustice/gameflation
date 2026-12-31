@@ -1,0 +1,26 @@
+[
+ {
+  "title": "Burnout 3: Takedown",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 26 August 2004",
+  "url": "https://www.theguardian.com/technology/2004/aug/26/games.shopping",
+  "note": "Price printed with the newspaper's review at the time of release."
+ },
+ {
+  "title": "Sudeki",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 26 August 2004",
+  "url": "https://www.theguardian.com/technology/2004/aug/26/games.shopping",
+  "note": "Price printed with the newspaper's review at the time of release."
+ }
+]

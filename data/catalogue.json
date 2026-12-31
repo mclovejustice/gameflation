@@ -48383,13 +48383,17 @@
      "currency": "GBP",
      "date": "2004-09-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/aug/26/games.shopping",
+     "sourceType": "news",
+     "source": "The Guardian, Games watch, 26 August 2004",
+     "note": "Price printed with the newspaper's review at the time of release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-news-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -63010,13 +63014,17 @@
      "currency": "GBP",
      "date": "2004-08-27",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/aug/26/games.shopping",
+     "sourceType": "news",
+     "source": "The Guardian, Games watch, 26 August 2004",
+     "note": "Price printed with the newspaper's review at the time of release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-news-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
