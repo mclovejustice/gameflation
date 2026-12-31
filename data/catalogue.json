@@ -6162,10 +6162,6 @@
    "desc": null,
    "facts": [
     {
-     "icon": "💰",
-     "text": "LTTP launched at $49.99 in 1991 and sold 4.61 million copies. Today it remains the definitive 2D Zelda entry and a frequent top pick in greatest games ever lists."
-    },
-    {
      "icon": "🩸",
      "text": "The first Mortal Kombat was censored on the Super Nintendo. For the sequel Nintendo let the blood and fatalities stay, with a warning label on the box."
     }
@@ -8688,14 +8684,6 @@
    "desc": "Animated by Disney artists. Fluid, beautiful. Arguably the best movie tie-in game ever made.",
    "facts": [
     {
-     "icon": "📦",
-     "text": "Sonic 2 sold 6 million copies — the best-selling Genesis game ever. Its two-player split-screen was a significant selling point, and Tails became a franchise staple beloved enough to star in his own games."
-    },
-    {
-     "icon": "🎮",
-     "text": "The spin dash — Sonic signature move — was introduced in Sonic 2. It was not in the original. Sega added it specifically because players kept trying to do it and expecting it to work."
-    },
-    {
      "icon": "🌴",
      "text": "Aladdin on Genesis was developed with direct involvement from Disney animators. Actual Disney animation cels were digitised as references — making it the most cinematically authentic Disney game of the era."
     },
@@ -9959,7 +9947,7 @@
    "id": "mortal-kombat-mega-drive",
    "title": "Mortal Kombat",
    "platform": "genesis",
-   "year": 1992,
+   "year": 1993,
    "aliases": [],
    "legacyIds": [
     "gen-022"
@@ -9968,11 +9956,11 @@
    "publisher": "Acclaim",
    "rating": 4,
    "sales": "4.33M",
-   "desc": "GET OVER HERE. The Genesis version kept the blood by default. Outsold the SNES version 3-to-1.",
+   "desc": "GET OVER HERE. The Genesis version kept the blood, hidden behind a code. Outsold the SNES version nearly 3-to-1.",
    "facts": [
     {
      "icon": "🩸",
-     "text": "Mortal Kombat on Genesis kept its blood by default — players entered ABACABB to unlock it on SNES. The Genesis version outsold the SNES version 3-to-1 primarily because of this."
+     "text": "The blood on the Genesis was hidden until you entered the code ABACABB, a nod to the band Genesis and their 1981 album Abacab. The SNES version swapped the blood for sweat, and the Genesis version outsold it by nearly 3-to-1."
     }
    ],
    "art": "/art/genesis/Mortal Kombat (USA).png",
@@ -9981,8 +9969,8 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1992",
-     "dateSource": "original-dataset",
+     "date": "1993-09-13",
+     "dateSource": "Wikipedia, Mortal Kombat (1992 video game)",
      "amount": 59.99,
      "status": "estimated",
      "priceType": "launch price (assumed recommended retail)",
@@ -9993,8 +9981,8 @@
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1992",
-     "dateSource": "original-dataset",
+     "date": "1993-09-13",
+     "dateSource": "Wikipedia, Mortal Kombat (1992 video game)",
      "amount": 49.99,
      "status": "estimated",
      "priceType": "launch price (assumed recommended retail)",
@@ -10005,7 +9993,7 @@
      "region": "JP",
      "regionName": "Japan",
      "currency": "JPY",
-     "date": "1992",
+     "date": "1993",
      "dateSource": "original-dataset",
      "amount": 9000,
      "status": "estimated",
@@ -10038,11 +10026,17 @@
      "currency": "USD",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 64.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $64.95. Taken from their cited source, not checked against the original scan by us.",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Game Players, September 1994, p.101",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10376,12 +10370,18 @@
      "currency": "USD",
      "date": "1990-03",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_II"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $69.95. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_II",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Computer Gaming World issue 76, p.86",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10439,12 +10439,18 @@
      "currency": "USD",
      "date": "1991-06",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III"
+     "amount": 79.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $79.95. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Computer Gaming World issue 88, p.70",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10875,12 +10881,18 @@
      "currency": "USD",
      "date": "1994-10-18",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles"
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $69.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: GamePro, November 1994, p.74",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10940,11 +10952,17 @@
      "date": "1996-11-07",
      "dateSource": "wikipedia",
      "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_3D_Blast"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $59.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_3D_Blast",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Sega press release, 12 November 1996",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10996,12 +11014,18 @@
      "currency": "USD",
      "date": "1993-11-23",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $49.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: GamePro, January 1994, p.52",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11068,11 +11092,17 @@
      "currency": "USD",
      "date": "1991",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $54.95. Taken from their cited source, not checked against the original scan by us.",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: VideoGames & Computer Entertainment, June 1991, p.32",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11206,12 +11236,18 @@
      "currency": "USD",
      "date": "1994-02-02",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3"
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $69.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: GamePro, March 1994, p.44; VideoGames, April 1994, p.62",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11220,11 +11256,17 @@
      "date": "1994-02-24",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_3",
+     "note": "Sega Retro lists the UK price as £49.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Mega, March 1994, p.29",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11885,16 +11927,7 @@
    "rating": 3,
    "sales": null,
    "desc": "Licensed Bond shooter. Solid but overshadowed by GoldenEye.",
-   "facts": [
-    {
-     "icon": "🏆",
-     "text": "Ocarina of Time holds the record for the highest-rated game ever reviewed on Metacritic — a 99/100 that has never been matched. It invented Z-targeting used in virtually every 3D action game since 1998."
-    },
-    {
-     "icon": "💰",
-     "text": "At $59.99 in 1998 — $112 today — OoT sold 7.6 million copies on a console with a limited install base, making it one of the highest attach-rate games ever made."
-    }
-   ],
+   "facts": [],
    "art": "/art/n64/007---The-World-is-Not-Enough--U-----.jpg",
    "releases": [
     {
@@ -13338,16 +13371,7 @@
    "rating": 4,
    "sales": "2.7M",
    "desc": "The friendship destroyer. 50-turn boards, brutal minigames, blisters from rotating the stick.",
-   "facts": [
-    {
-     "icon": "🕰️",
-     "text": "Majora Mask was developed in under two years using recycled Ocarina of Time assets. Director Eiji Aonuma said the pressure made it the darkest, most emotionally complex Zelda ever made."
-    },
-    {
-     "icon": "⏱️",
-     "text": "The three-day cycle — where the world resets every 72 minutes ending in apocalypse — was inspired by director Yoshiaki Koizumi interest in caring for others when time is running out. Dark for Nintendo."
-    }
-   ],
+   "facts": [],
    "art": "/art/n64/Mario-Party--U----- (1).jpg",
    "releases": [
     {
@@ -15869,16 +15893,7 @@
    "rating": 4,
    "sales": "5.06M",
    "desc": "DKC gameplay on Game Boy. Impressive pre-rendered sprites on a tiny screen.",
-   "facts": [
-    {
-     "icon": "🔗",
-     "text": "Pokemon Gold and Silver introduced the real-time clock — tracking actual time of day and day of week using an internal battery. Certain Pokemon only appeared at night; events only happened on specific days."
-    },
-    {
-     "icon": "🌍",
-     "text": "Gold and Silver secretly contain the entire Kanto region from Red and Blue as a post-game area — doubling the content. This was kept completely secret before launch."
-    }
-   ],
+   "facts": [],
    "art": "/art/gb/Donkey-Kong-Land--USA--Europe-.png",
    "releases": [
     {
@@ -16472,16 +16487,7 @@
    "rating": 2,
    "sales": "3.2M",
    "desc": "Four-player link cable tennis. Basic but a showcase for Game Boy multiplayer.",
-   "facts": [
-    {
-     "icon": "🔗",
-     "text": "Link Awakening is set on a mysterious island with no connection to Hyrule. Its story — the entire world is a dream that must be destroyed to wake the Wind Fish — is genuinely melancholic for a Nintendo game."
-    },
-    {
-     "icon": "📖",
-     "text": "Link Awakening contains deliberate cameos from Mario characters — Goombas, Chain Chomps, Wart from Mario 2. Nintendo has never explained the canonical significance."
-    }
-   ],
+   "facts": [],
    "art": "/art/gb/Tennis--World-.png",
    "releases": [
     {
@@ -17786,7 +17792,7 @@
    "id": "mortal-kombat-game-boy",
    "title": "Mortal Kombat",
    "platform": "gb",
-   "year": 1992,
+   "year": 1993,
    "aliases": [],
    "legacyIds": [
     "gb-044"
@@ -17803,8 +17809,8 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": "1992",
-     "dateSource": "original-dataset",
+     "date": "1993-09-13",
+     "dateSource": "Wikipedia, Mortal Kombat (1992 video game)",
      "amount": 24.99,
      "status": "estimated",
      "priceType": "launch price (assumed recommended retail)",
@@ -17815,8 +17821,8 @@
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": "1992",
-     "dateSource": "original-dataset",
+     "date": "1993-09-13",
+     "dateSource": "Wikipedia, Mortal Kombat (1992 video game)",
      "amount": 19.99,
      "status": "estimated",
      "priceType": "launch price (assumed recommended retail)",
@@ -17827,7 +17833,7 @@
      "region": "JP",
      "regionName": "Japan",
      "currency": "JPY",
-     "date": "1992",
+     "date": "1993",
      "dateSource": "original-dataset",
      "amount": 3200,
      "status": "estimated",
