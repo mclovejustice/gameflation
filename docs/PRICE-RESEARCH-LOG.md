@@ -197,3 +197,5 @@ Unclear or did not work as written:
 2026-12-31 20:28 | playstation-plus-36 | second look with word positions; A to Z games guide; Parappa 29.99 not used (a year after launch) | 1 | 0
 2026-12-31 20:28 | playstation-plus-38 | no archive.org item under this id | 0 | 0
 2026-12-31 20:29 | playstation-plus-37 | second look with word positions; needed A to Z prices drifted | 0 | 0
+2026-12-31 20:30 | N-Force_Issue_01_The_Lawnmower_Man_Ticket_Compos | upload holds only an insert card | 0 | 0
+2026-12-31 20:32 | sega-force-mega-1-august-1993 | read (UK; no list prices for games) | 0 | 0
