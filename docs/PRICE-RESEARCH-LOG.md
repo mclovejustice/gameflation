@@ -95,3 +95,4 @@ Unclear or did not work as written:
 2026-12-31 00:20 | playstation-plus-39 | read (UK; review boxes are for other games; price list is a shop advert; Test Drive 5 box not clearly matched) | 0 | 0
 2026-12-31 00:21 | playstation-plus-41 | read (UK; review boxes and price list; shop adverts rejected; Devil Dice box £39.99 held) | 0 | 1
 2026-12-31 00:21 | playstation-plus-42 | read (UK; review boxes; shop adverts rejected; A to Z prices drifted) | 1 | 0
+2026-12-31 02:13 | GamePro_Issue_103_Volume_09_Number_04_1997-04_IDG_Publishing_US | read (US; review boxes; only six dollar boxes scan, none for games we need) | 0 | 0
