@@ -63,6 +63,20 @@ t('no Verified/Documented price without evidence', () => games.forEach((g) => g.
 const exists = (u) => { let f = path.join(DIST, decodeURI(u.split('#')[0].split('?')[0])); if (u.endsWith('/') || !path.extname(f)) f = path.join(f, 'index.html'); return fs.existsSync(f); };
 if (fs.existsSync(path.join(DIST, 'index.html'))) {
   const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+  t('homepage tabs and console panels are not nested in each other (a missing </div> hides everything after it)', () => {
+    const at = {}; let depth = 0;
+    const html = home.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, '');
+    for (const m of html.matchAll(/<div\b[^>]*>|<\/div>/g)) {
+      if (m[0] === '</div>') { depth--; continue; }
+      const id = (m[0].match(/id="(consolePanel-[^"]+|[a-zA-Z]+Tab)"/) || [])[1];
+      if (id) at[id] = depth;
+      depth++;
+    }
+    const tabs = Object.keys(at).filter((k) => /Tab$/.test(k)), panels = Object.keys(at).filter((k) => /^consolePanel-/.test(k));
+    assert(tabs.length >= 7 && panels.length >= 14, 'tabs or panels missing');
+    assert.deepStrictEqual(tabs.filter((k) => at[k] !== at.gamesTab), []);
+    assert.deepStrictEqual(panels.filter((k) => at[k] !== at.byConsoleTab + 1), []);
+  });
   t('homepage counts agree', () => {
     assert(!/500\+|over 500/.test(home), 'stale 500+ claim');
     assert(home.includes(`id="heroGames">${games.length}<`), 'hero count');
