@@ -10038,11 +10038,17 @@
      "currency": "USD",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 64.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $64.95. Taken from their cited source, not checked against the original scan by us.",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Game Players, September 1994, p.101",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10376,12 +10382,18 @@
      "currency": "USD",
      "date": "1990-03",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_II"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $69.95. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_II",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Computer Gaming World issue 76, p.86",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10439,12 +10451,18 @@
      "currency": "USD",
      "date": "1991-06",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III"
+     "amount": 79.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $79.95. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Computer Gaming World issue 88, p.70",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10875,12 +10893,18 @@
      "currency": "USD",
      "date": "1994-10-18",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles"
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $69.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: GamePro, November 1994, p.74",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10940,11 +10964,17 @@
      "date": "1996-11-07",
      "dateSource": "wikipedia",
      "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_3D_Blast"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $59.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_3D_Blast",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Sega press release, 12 November 1996",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -10996,12 +11026,18 @@
      "currency": "USD",
      "date": "1993-11-23",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $49.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_Spinball",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: GamePro, January 1994, p.52",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11068,11 +11104,17 @@
      "currency": "USD",
      "date": "1991",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $54.95. Taken from their cited source, not checked against the original scan by us.",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: VideoGames & Computer Entertainment, June 1991, p.32",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11206,12 +11248,18 @@
      "currency": "USD",
      "date": "1994-02-02",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3"
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+     "note": "Sega Retro lists the US price as $69.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: GamePro, March 1994, p.44; VideoGames, April 1994, p.62",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11220,11 +11268,17 @@
      "date": "1994-02-24",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_3",
+     "note": "Sega Retro lists the UK price as £49.99. Taken from their cited source, not checked against the original scan by us.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Mega Drive list, citing: Mega, March 1994, p.29",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
+     }
     },
     {
      "region": "JP",

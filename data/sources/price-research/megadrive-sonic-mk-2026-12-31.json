@@ -1,0 +1,110 @@
+[
+ {
+  "title": "Sonic the Hedgehog 3",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.99,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: GamePro, March 1994, p.44; VideoGames, April 1994, p.62",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $69.99. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Sonic the Hedgehog 3",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: Mega, March 1994, p.29",
+  "url": "https://segaretro.org/Sonic_the_Hedgehog_3",
+  "note": "Sega Retro lists the UK price as £49.99. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Sonic & Knuckles",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.99,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: GamePro, November 1994, p.74",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $69.99. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Sonic the Hedgehog",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 54.95,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: VideoGames & Computer Entertainment, June 1991, p.32",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $54.95. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Sonic Spinball",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: GamePro, January 1994, p.52",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $49.99. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Sonic 3D Blast",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: Sega press release, 12 November 1996",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $59.99. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Mortal Kombat II",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 64.95,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: Game Players, September 1994, p.101",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $64.95. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Phantasy Star II",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.95,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: Computer Gaming World issue 76, p.86",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $69.95. Taken from their cited source, not checked against the original scan by us."
+ },
+ {
+  "title": "Phantasy Star III",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 79.95,
+  "status": "documented",
+  "sourceType": "magazine scan (via Sega Retro)",
+  "source": "Sega Retro Mega Drive list, citing: Computer Gaming World issue 88, p.70",
+  "url": "https://segaretro.org/List_of_Mega_Drive_games_in_the_United_States",
+  "note": "Sega Retro lists the US price as $79.95. Taken from their cited source, not checked against the original scan by us."
+ }
+]
