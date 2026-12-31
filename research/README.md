@@ -8,6 +8,13 @@ Everything here is for research. The site build never reads or publishes this fo
 | Japanese list readings for our games, accepted and held | `evidence/japan.jsonl` |
 | Reviewed entries that feed the catalogue | `data/sources/price-research/` |
 | One line per source read: yield and time | `runs.jsonl` |
+| What each daily run does | `RUNS.md` |
+| Every magazine issue: status, reader used, prices found, queue | `issues.json`, `series.json` |
+| The 100 most important games | `priority-games.json` |
+| Names and product codes for every game | `dictionary.json` (rebuilt by `dictionary.py`; edit `title-aliases.json`) |
+| How near launch each price was printed | `price-timing.json` |
+| Re-checks of published prices | `checks.jsonl` |
+| Weekly numbers | `weekly/` |
 | Page layouts | `templates/` |
 | Names magazines print for our games | `title-aliases.json` |
 | Japanese names | `japan-names.txt` |
@@ -29,15 +36,19 @@ Pages are classed CRITICAL (price guides), HIGH (reviews with prices), SECONDARY
 
 `ocr_template.py` reads titles from a saved page picture when the scan loses them (Nintendo Game Zone). Use only rows marked "both reads agree", and look at every CHECK row.
 
-## Benchmarks, 31 December 2026
+## Benchmarks, 31 December 2026: old finders against the new reader, same four issues
 
-| Test | Result |
-| --- | --- |
-| PlayStation Plus 55: 7 prices confirmed by hand earlier | 5 of 7 found; 374 prices kept (7 kept before); 1 new price the hand read missed |
-| PlayStation Plus 34: 2 confirmed by hand | 1 of 2 found; A to Z prices logged as "drifted" now sit beside their titles, though pence are often misread (.55 for .99) |
-| GamePro 41: 3 confirmed by hand | 2 of 3 found; 14 clean title and price pairs |
-| Nintendo Game Zone 08: 22 confirmed from pictures | 2 of 22 by position alone (titles do not scan), but all 7 guide pages picked out of 100 |
-| Nintendo Game Zone 08 page 89, half-page picture, Tesseract | 28 priced games on the crop; every price was right where both reads agreed; the one misread price was flagged as a single read. Titles need checking |
+| Issue | Prices already confirmed | Old finders | New reader | Both together | Prices kept: old, new |
+| --- | --- | --- | --- | --- | --- |
+| PlayStation Plus 55 | 7 | 7 | 5 | 7 | 0, 374 |
+| PlayStation Plus 34 | 2 | 2 | 1 | 2 | 0, 444 |
+| Nintendo Game Zone 8 | 22 (from pictures) | 6, buried in 1,527 lines | 1 | 6 | 0, 385 |
+| GamePro 41 | 3 | 3 | 2 | 3 | 0, 64 |
+
+Run time is seconds for both. The test favours the old finders, because they found most of the confirmed prices to begin with. The new reader found one the first read missed (Ace Combat 3). Conclusion: always run both. It is NOT shown that the new reader finds needed prices faster; it is shown that it keeps far more.
+Tesseract on half of Nintendo Game Zone page 89: 28 priced games; every price was right where both reads agreed, and the one misread price was flagged. Titles need checking by eye.
+First live pick from the queue (GamePro 74, one of two uploads): low-resolution scan, nothing usable. The `game-pro-issue-NN` uploads have paid 67 prices from 35 issues, the others 14 from 16, so the queue now prefers them.
+Product codes: 263 games have one, but only one list family prints them, so codes can't yet confirm a price across lists. T-95063 appears on two games, so never match on a code alone.
 
 So the harvester adds to the older finders and does not replace them. PaddleOCR and Docling were not tried: positions plus Tesseract covered the cases that mattered.
 

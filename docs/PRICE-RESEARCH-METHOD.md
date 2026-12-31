@@ -23,12 +23,14 @@ Full detail and benchmarks: `research/README.md`. This section says HOW to read;
 1. Fetch the issue's `_djvu.xml`, not its `_djvu.txt`. It is one request, and it gives page breaks and the position of every word, so prices that "drifted" are found beside their titles.
 2. Run `scripts/research/layout_harvest.py ... --write --text /tmp/issue.txt`. It keeps EVERY price in the archive, needed today or not.
 3. Run the older finder script on `/tmp/issue.txt` too. Each finds prices the other misses.
-4. Add a productivity line with `evidence.py log`, as well as the usual log line.
+4. Record the result: `issues.py set`, `evidence.py log`, and the usual log line.
 5. After any games are added to the catalogue, run `evidence.py match` and `evidence.py leads` before looking anywhere new.
 
-**Second look.** These were logged with drifted or missing prices and are worth reading again this way, once each: playstation-plus-31, 32, 36, 37, 39, 41, 42, 44, 45, 46, 47, 48, 49; total-issue-19-july-1993, total-issue-37-january-1995; GamePro 102, 103, 104, 127, GamePro_Issue_120, GamePro_Issue_122.
+**What to read is now decided by `python3 scripts/research/issues.py next US 4` (or UK).** It holds 1,250 issues that have readable text, and replaces every "read next" list below. Those lists stay only for their notes on how each magazine prints prices. Each run's job is in `research/RUNS.md`.
 
-**Sources before issues.** One run a day (the 10:13 run) looks only for sources that print many prices at once: publisher and distributor price lists, trade papers, annual buying guides, review indexes. Record each in `docs/PRICE-SOURCES-MORE.md` with: games covered, platforms, price type, how reliable, how hard to extract, likely number of missing prices. Sega Retro blocks automated reading: leave it.
+**A bad scan is not "no prices".** Use the right status: `poor-ocr` or `partially-extracted` when prices are there but unreadable, `no-relevant-content` only when the magazine was readable and had none. Better reading later brings the first two back by itself.
+
+Sega Retro blocks automated reading: leave it.
 
 **Lists copied from each other are one source.** Before counting two lists as agreement, compare a few hundred shared rows. If they never differ, they share an origin. Two readings of the same page are also one source.
 

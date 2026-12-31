@@ -3,3 +3,4 @@
 {"when": "2026-12-31T15:26Z", "publication": "PlayStation Plus", "id": "playstation-plus-34", "issue": "34", "pages": 132.0, "pagesWithPrices": 39.0, "candidates": 444.0, "accepted": 0.0, "corroborated": 1.0, "method": "layout"}
 {"when": "2026-12-31T15:26Z", "publication": "Nintendo Game Zone", "id": "nintendo-game-zone-08", "issue": "8", "pages": 100.0, "pagesWithPrices": 20.0, "candidates": 385.0, "accepted": 0.0, "corroborated": 2.0, "method": "layout"}
 {"when": "2026-12-31T15:26Z", "publication": "GamePro", "id": "game-pro-issue-41-december-1992", "issue": "41", "pages": 240.0, "pagesWithPrices": 30.0, "candidates": 64.0, "accepted": 0.0, "corroborated": 2.0, "method": "layout"}
+{"when": "2026-12-31T15:41Z", "publication": "GamePro", "id": "GamePro_Issue_074_September_1995", "issue": "74", "pages": 149.0, "pagesWithPrices": 10.0, "candidates": 15.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "low-resolution scan"}

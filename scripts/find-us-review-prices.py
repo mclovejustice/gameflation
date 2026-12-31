@@ -9,7 +9,9 @@ checked at once, so CONFIRM THE PLATFORM from the review's section heading or th
 around it. A price followed by "[misread $]" had its dollar sign scanned as 5 or S: usable when the
 rest of the box is clean. Launch must be 0 to 12 months before the issue (reviews can run up to 3 months early).
 """
-import json, re, sys, html
+import json, os, re, sys, html
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'research'))
+from dictionary import names as extra_names   # UK, US and scan spellings: research/title-aliases.json
 path, issue = sys.argv[1:3]
 raw = open(path, encoding='utf-8').read()
 try: raw = json.loads(raw)['results'][0]['full_content']
@@ -33,7 +35,7 @@ for g in games:
     if len(d) >= 7: age = months(issue) - months(d); ok = -3 <= age <= 12
     else: age = '?'; ok = d[:4] in (issue[:4], str(int(issue[:4]) - 1))
     if not ok: continue
-    names = [g['title']] + [a for a in g.get('aliases', []) if len(a) > 4]
+    names = list(dict.fromkeys([g['title']] + [a for a in g.get('aliases', []) + extra_names(g['id']) if len(a) > 4]))
     short = g['title'].split(':')[0].strip()
     if short != g['title'] and len(short) > 4 and short.lower() not in titles: names.append(short)
     names = [x for x in names if len(re.findall(r'[A-Za-z0-9&]', x)) > 3]
@@ -56,7 +58,7 @@ for g in games:
     if not r or r['status'] not in ('estimated', 'unknown'): continue
     d = str(r.get('date') or '')
     ok = -3 <= months(issue) - months(d) <= 12 if len(d) >= 7 else d[:4] in (issue[:4], str(int(issue[:4]) - 1))
-    n = [g['title']] + ([g['title'].split(':')[0]] if ':' in g['title'] else [])
+    n = [g['title']] + ([g['title'].split(':')[0]] if ':' in g['title'] else []) + extra_names(g['id'])
     n = [x for x in n if len(re.findall(r'[A-Za-z0-9]', x)) > 4]
     if ok and n: need.append((g, r, re.compile(r'(?<![A-Za-z0-9])(?:' + '|'.join(words(x) for x in n) + r')(?![A-Za-z0-9])', re.I)))
 boxes = [m for m in re.finditer(r'[$]\s?\d\d[.,]\s?\d\d', text) if re.search(r'Avail', text[max(0, m.start()-90):m.end()+110])]

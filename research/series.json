@@ -1,0 +1,210 @@
+{
+ "_about": "Magazine families. match = pattern on the archive.org id (first match wins). platforms = catalogue keys it covers. Used by scripts/research/issues.py.",
+ "series": [
+  {
+   "name": "Mean Machines Sega",
+   "match": "(?i)^mean[-_]machines[-_]sega",
+   "region": "UK",
+   "platforms": "genesis,sms,gg,saturn"
+  },
+  {
+   "name": "Electronic Gaming Monthly",
+   "match": "(?i)^(egm|electronic[-_]?gaming[-_]?monthly)",
+   "region": "US",
+   "platforms": "snes,nes,genesis,gb,gg,sms,ps1,n64,saturn,ps2,xbox,gba,dc,gc"
+  },
+  {
+   "name": "Game Informer",
+   "match": "(?i)^(gi|game[-_]?informer)",
+   "region": "US",
+   "platforms": "snes,nes,genesis,gb,ps1,n64,saturn,ps2,xbox,gba,dc,gc"
+  },
+  {
+   "name": "Next Generation",
+   "match": "(?i)^next[-_]?gen",
+   "region": "US",
+   "platforms": "ps1,n64,saturn,dc,ps2,snes"
+  },
+  {
+   "name": "GameFan",
+   "match": "(?i)game-?fan",
+   "region": "US",
+   "platforms": "snes,genesis,ps1,n64,saturn,dc,ps2"
+  },
+  {
+   "name": "Ultra Game Players",
+   "match": "(?i)^ultra[-_]?game[-_]?players",
+   "region": "US",
+   "platforms": "ps1,n64,saturn,snes"
+  },
+  {
+   "name": "Super Play",
+   "match": "(?i)^super[-_]?play",
+   "region": "UK",
+   "platforms": "snes"
+  },
+  {
+   "name": "N64 Magazine",
+   "match": "(?i)^n64[-_]magazine",
+   "region": "UK",
+   "platforms": "n64"
+  },
+  {
+   "name": "Nintendo Game Zone",
+   "match": "nintendo-game-zone",
+   "region": "UK",
+   "platforms": "snes,nes,gb",
+   "needs": "requires-visual"
+  },
+  {
+   "name": "CVG Go!",
+   "match": "Computer_and_Video_Games_Go_",
+   "region": "UK",
+   "platforms": "gb,gg"
+  },
+  {
+   "name": "CVG",
+   "match": "(?i)^(computer_and_video_games_issue|computer-?and-?video-?games|computerandvideogames)",
+   "region": "UK",
+   "platforms": "snes,nes,genesis,gb,gg,sms,ps1,n64,saturn,ps2,xbox,gba,dc"
+  },
+  {
+   "name": "PlayStation Plus",
+   "match": "playstation-plus",
+   "region": "UK",
+   "platforms": "ps1"
+  },
+  {
+   "name": "Official UK PlayStation 2 Magazine",
+   "match": "Playstation2OfficialMagazineUK",
+   "region": "UK",
+   "platforms": "ps2"
+  },
+  {
+   "name": "Official UK PlayStation Magazine",
+   "match": "(?i)^official[-_]uk[-_]playstation(?!.*2)",
+   "region": "UK",
+   "platforms": "ps1"
+  },
+  {
+   "name": "64 Magazine",
+   "match": "(?i)^64[-_]magazine",
+   "region": "UK",
+   "platforms": "n64"
+  },
+  {
+   "name": "TOTAL!",
+   "match": "(?i)^total[-_]?(!|issue|magazine|uk|\\d)",
+   "region": "UK",
+   "platforms": "snes,nes,gb,n64"
+  },
+  {
+   "name": "Nintendo Magazine System",
+   "match": "(?i)^(nintendo[-_]magazine[-_]system|nms)",
+   "region": "UK",
+   "platforms": "snes,nes,gb"
+  },
+  {
+   "name": "Mean Machines",
+   "match": "(?i)^mean[-_]machines[-_](issue|magazine|\\d)",
+   "region": "UK",
+   "platforms": "snes,nes,genesis,gb,sms,gg"
+  },
+  {
+   "name": "GB Action",
+   "match": "gb-action",
+   "region": "UK",
+   "platforms": "gb"
+  },
+  {
+   "name": "Total Game Boy",
+   "match": "(?i)total[-_](game[-_]boy|gbc|advance)",
+   "region": "UK",
+   "platforms": "gb,gba"
+  },
+  {
+   "name": "Planet Game Boy",
+   "match": "Planet_Game_Boy",
+   "region": "UK",
+   "platforms": "gb"
+  },
+  {
+   "name": "GBX",
+   "match": "(?i)^gbx",
+   "region": "UK",
+   "platforms": "gba"
+  },
+  {
+   "name": "Sega Force",
+   "match": "(?i)sega-?(master-)?force",
+   "region": "UK",
+   "platforms": "genesis,sms,gg"
+  },
+  {
+   "name": "Sega Pro",
+   "match": "^sega-?pro",
+   "region": "UK",
+   "platforms": "genesis,sms,gg,saturn"
+  },
+  {
+   "name": "MegaTech",
+   "match": "^mega-?tech",
+   "region": "UK",
+   "platforms": "genesis"
+  },
+  {
+   "name": "Mega Action, Mega Power and MDAG",
+   "match": "^(mega-action|mega-power|smdag|segamegadriveadvanced)",
+   "region": "UK",
+   "platforms": "genesis"
+  },
+  {
+   "name": "Super Action, Super Pro and Super Gamer",
+   "match": "^super-(action|pro|gamer)",
+   "region": "UK",
+   "platforms": "snes"
+  },
+  {
+   "name": "N-Force",
+   "match": "(?i)^n-?force",
+   "region": "UK",
+   "platforms": "snes,nes,gb"
+  },
+  {
+   "name": "Console XS",
+   "match": "console-xs",
+   "region": "UK",
+   "platforms": "snes,nes,genesis,gb,sms,gg"
+  },
+  {
+   "name": "Play (UK)",
+   "match": "^play-uk",
+   "region": "UK",
+   "platforms": "ps1"
+  },
+  {
+   "name": "GamePro (game-pro uploads)",
+   "match": "^game-pro-issue",
+   "region": "US",
+   "platforms": "snes,nes,genesis,gb,gg,sms,ps1,n64,saturn,ps2,xbox,gba,dc"
+  },
+  {
+   "name": "GamePro (other uploads)",
+   "match": "(?i)game-?_?pro",
+   "region": "US",
+   "platforms": "snes,nes,genesis,gb,gg,sms,ps1,n64,saturn,ps2,xbox,gba,dc"
+  },
+  {
+   "name": "VideoGames & Computer Entertainment",
+   "match": "(?i)^(vgce|video[-_]?games?[-_](and[-_])?computer)",
+   "region": "US",
+   "platforms": "nes,snes,genesis,sms,gb,gg"
+  },
+  {
+   "name": "Game Players",
+   "match": "(?i)^game[-_]players",
+   "region": "US",
+   "platforms": "nes,snes,genesis,gb"
+  }
+ ]
+}

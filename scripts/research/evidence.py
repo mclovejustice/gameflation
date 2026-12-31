@@ -7,6 +7,7 @@
   search <words>    look a game up
   stats             size of the archive, coverage, and yield per run
   log <key=value>   append one productivity line to research/runs.jsonl (see research/README.md)
+  check <id> <region> <right|wrong|unclear> [note=...]   record a re-check of a published price (measures accuracy)
 
 Sources: research/evidence/*.jsonl (candidates) and data/sources/price-research/*.json (reviewed entries).
 Candidates are leads. Only data/sources/price-research entries reach the catalogue, through apply-price-research.js.
@@ -81,6 +82,10 @@ def log(args):
     if 'publication' not in r: sys.exit('log needs publication=')
     open(RUNS, 'a', encoding='utf-8').write(json.dumps(r, ensure_ascii=False) + '\n')
 
+def check(a):
+    if len(a) < 3 or a[2] not in ('right', 'wrong', 'unclear') or not any(g['id'] == a[0] for g in cat()): sys.exit('check needs: <catalogue id> <US|UK|JP> <right|wrong|unclear> [note=...]')
+    open(os.path.join(ROOT, 'research/checks.jsonl'), 'a', encoding='utf-8').write(json.dumps({'when': datetime.date.today().isoformat(), 'game': a[0], 'region': a[1], 'result': a[2], 'note': ' '.join(a[3:]).replace('note=', '', 1)}, ensure_ascii=False) + '\n')
+
 if __name__ == '__main__':
     c, a = (sys.argv[1:2] or ['stats'])[0], sys.argv[2:]
     if c == 'build': build()
@@ -88,6 +93,7 @@ if __name__ == '__main__':
     elif c == 'leads': leads(*a[:1])
     elif c == 'stats': stats()
     elif c == 'log': log(a)
+    elif c == 'check': check(a)
     elif c == 'search':
         from layout_harvest import norm
         w = norm(' '.join(a)); raw = ' '.join(a)

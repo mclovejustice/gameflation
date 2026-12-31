@@ -1,0 +1,667 @@
+{
+ "_about": "Written by scripts/research/priority.py. Order = importance.",
+ "ids": [
+  "pokemon-gold-and-silver-game-boy",
+  "pokemon-red-and-blue-game-boy",
+  "super-mario-64-n64",
+  "super-mario-bros-nes",
+  "sonic-the-hedgehog-mega-drive",
+  "sonic-the-hedgehog-2-mega-drive",
+  "the-legend-of-zelda-ocarina-of-time-n64",
+  "the-legend-of-zelda-nes",
+  "the-legend-of-zelda-links-awakening-game-boy",
+  "tetris-game-boy",
+  "super-mario-land-2-6-golden-coins-game-boy",
+  "kirbys-dream-land-game-boy",
+  "mario-kart-64-n64",
+  "super-mario-bros-3-nes",
+  "metroid-nes",
+  "goldeneye-007-n64",
+  "duck-hunt-nes",
+  "mega-man-2-nes",
+  "super-smash-bros-n64",
+  "final-fantasy-vii-ps1",
+  "pokemon-yellow-game-boy",
+  "gran-turismo-ps1",
+  "disneys-aladdin-mega-drive",
+  "banjo-kazooie-n64",
+  "castlevania-nes",
+  "metal-gear-solid-ps1",
+  "tekken-3-ps1",
+  "super-mario-world-snes",
+  "street-fighter-ii-turbo-snes",
+  "chrono-trigger-snes",
+  "resident-evil-2-ps1",
+  "pokemon-firered-and-leafgreen-gba",
+  "pokemon-ruby-and-sapphire-gba",
+  "pokemon-crystal-game-boy",
+  "resident-evil-ps1",
+  "contra-nes",
+  "mega-man-x-snes",
+  "ducktales-nes",
+  "super-metroid-snes",
+  "crash-bandicoot-ps1",
+  "gran-turismo-2-ps1",
+  "final-fantasy-vi-snes",
+  "a-link-to-the-past-snes",
+  "castlevania-bloodlines-mega-drive",
+  "donkey-kong-country-snes",
+  "streets-of-rage-2-mega-drive",
+  "tony-hawks-pro-skater-ps1",
+  "crash-bandicoot-warped-ps1",
+  "final-fantasy-viii-ps1",
+  "super-mario-sunshine-gamecube",
+  "gran-turismo-4-ps2",
+  "grand-theft-auto-iii-ps2",
+  "final-fantasy-ix-ps1",
+  "halo-2-xbox",
+  "final-fantasy-x-ps2",
+  "tekken-5-ps2",
+  "crash-team-racing-ps1",
+  "spyro-the-dragon-ps1",
+  "halo-combat-evolved-xbox",
+  "final-fantasy-xii-ps2",
+  "sonic-and-knuckles-mega-drive",
+  "sonic-the-hedgehog-3-mega-drive",
+  "tekken-2-ps1",
+  "tomb-raider-ii-ps1",
+  "donkey-kong-64-n64",
+  "the-legend-of-zelda-majoras-mask-n64",
+  "contra-hard-corps-mega-drive",
+  "gunstar-heroes-mega-drive",
+  "secret-of-mana-snes",
+  "super-mario-land-game-boy",
+  "tetris-nes",
+  "tony-hawks-pro-skater-2-ps1",
+  "crash-bandicoot-2-cortex-strikes-back-ps1",
+  "zelda-ii-the-adventure-of-link-nes",
+  "kirbys-dream-land-2-game-boy",
+  "resident-evil-3-nemesis-ps1",
+  "god-of-war-ps2",
+  "gran-turismo-3-a-spec-ps2",
+  "grand-theft-auto-san-andreas-ps2",
+  "grand-theft-auto-vice-city-ps2",
+  "god-of-war-ii-ps2",
+  "kirbys-adventure-nes",
+  "tekken-4-ps2",
+  "tekken-tag-tournament-ps2",
+  "dr-mario-game-boy",
+  "super-mario-bros-2-nes",
+  "wario-land-super-mario-land-3-game-boy",
+  "metroid-prime-gamecube",
+  "diddy-kong-racing-n64",
+  "dr-mario-nes",
+  "mega-man-3-nes",
+  "silent-hill-ps1",
+  "final-fantasy-nes",
+  "street-fighter-alpha-3-ps1",
+  "harry-potter-and-the-philosophers-stone-ps1",
+  "kirby-64-the-crystal-shards-n64",
+  "driver-ps1",
+  "super-smash-bros-melee-gamecube",
+  "metroid-ii-return-of-samus-game-boy",
+  "mortal-kombat-trilogy-ps1"
+ ],
+ "why": {
+  "pokemon-gold-and-silver-game-boy": {
+   "sales": 40,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 10,
+   "write-up": 10,
+   "rating": 8
+  },
+  "pokemon-red-and-blue-game-boy": {
+   "sales": 40,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 10,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-mario-64-n64": {
+   "sales": 40,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 10,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-mario-bros-nes": {
+   "sales": 40,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 10,
+   "write-up": 10,
+   "rating": 8
+  },
+  "sonic-the-hedgehog-mega-drive": {
+   "sales": 40,
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "sonic-the-hedgehog-2-mega-drive": {
+   "sales": 34.1,
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "the-legend-of-zelda-ocarina-of-time-n64": {
+   "sales": 34.1,
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "the-legend-of-zelda-nes": {
+   "sales": 32.0,
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "the-legend-of-zelda-links-awakening-game-boy": {
+   "sales": 31.1,
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "tetris-game-boy": {
+   "sales": 40,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-mario-land-2-6-golden-coins-game-boy": {
+   "sales": 39.7,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "kirbys-dream-land-game-boy": {
+   "sales": 28.8,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 3,
+   "write-up": 10,
+   "rating": 3
+  },
+  "mario-kart-64-n64": {
+   "sales": 37.9,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-mario-bros-3-nes": {
+   "sales": 40,
+   "franchise": 12,
+   "gifts": 10,
+   "write-up": 10,
+   "rating": 8
+  },
+  "metroid-nes": {
+   "sales": 20.9,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 3,
+   "write-up": 10,
+   "rating": 8
+  },
+  "goldeneye-007-n64": {
+   "sales": 35.0,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "duck-hunt-nes": {
+   "sales": 40,
+   "homepage": 25,
+   "write-up": 10
+  },
+  "mega-man-2-nes": {
+   "sales": 14.6,
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 4,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-smash-bros-n64": {
+   "sales": 29.8,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "final-fantasy-vii-ps1": {
+   "sales": 38.1,
+   "franchise": 12,
+   "gifts": 2,
+   "write-up": 10,
+   "rating": 8
+  },
+  "pokemon-yellow-game-boy": {
+   "sales": 40,
+   "franchise": 12,
+   "gifts": 10,
+   "rating": 8
+  },
+  "gran-turismo-ps1": {
+   "sales": 39.2,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "disneys-aladdin-mega-drive": {
+   "sales": 25.5,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "banjo-kazooie-n64": {
+   "sales": 24.4,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "castlevania-nes": {
+   "sales": 11.0,
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "metal-gear-solid-ps1": {
+   "sales": 33.0,
+   "franchise": 12,
+   "gifts": 3,
+   "write-up": 10,
+   "rating": 8
+  },
+  "tekken-3-ps1": {
+   "sales": 35.4,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-mario-world-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 10,
+   "write-up": 10,
+   "rating": 8
+  },
+  "street-fighter-ii-turbo-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 9,
+   "write-up": 10,
+   "rating": 8
+  },
+  "chrono-trigger-snes": {
+   "sales": 19.9,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "resident-evil-2-ps1": {
+   "sales": 30.4,
+   "franchise": 12,
+   "gifts": 2,
+   "write-up": 10,
+   "rating": 8
+  },
+  "pokemon-firered-and-leafgreen-gba": {
+   "sales": 40,
+   "franchise": 12,
+   "gifts": 10
+  },
+  "pokemon-ruby-and-sapphire-gba": {
+   "sales": 40,
+   "franchise": 12,
+   "gifts": 10
+  },
+  "pokemon-crystal-game-boy": {
+   "sales": 31.7,
+   "franchise": 12,
+   "gifts": 10,
+   "rating": 8
+  },
+  "resident-evil-ps1": {
+   "sales": 28.6,
+   "franchise": 12,
+   "gifts": 2,
+   "write-up": 10,
+   "rating": 8
+  },
+  "contra-nes": {
+   "sales": 17.4,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "mega-man-x-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 4,
+   "write-up": 10,
+   "rating": 8
+  },
+  "ducktales-nes": {
+   "sales": 15.6,
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-metroid-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 3,
+   "write-up": 10,
+   "rating": 8
+  },
+  "crash-bandicoot-ps1": {
+   "sales": 32.6,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 3
+  },
+  "gran-turismo-2-ps1": {
+   "sales": 37.1,
+   "franchise": 12,
+   "rating": 8
+  },
+  "final-fantasy-vi-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "gifts": 2,
+   "write-up": 10,
+   "rating": 8
+  },
+  "a-link-to-the-past-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "castlevania-bloodlines-mega-drive": {
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "donkey-kong-country-snes": {
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "streets-of-rage-2-mega-drive": {
+   "homepage": 25,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "tony-hawks-pro-skater-ps1": {
+   "sales": 23.9,
+   "franchise": 12,
+   "write-up": 10,
+   "rating": 8
+  },
+  "crash-bandicoot-warped-ps1": {
+   "sales": 33.3,
+   "franchise": 12,
+   "rating": 8
+  },
+  "final-fantasy-viii-ps1": {
+   "sales": 35.9,
+   "franchise": 12,
+   "gifts": 2,
+   "rating": 3
+  },
+  "super-mario-sunshine-gamecube": {
+   "sales": 30.7,
+   "franchise": 12,
+   "gifts": 10
+  },
+  "gran-turismo-4-ps2": {
+   "sales": 40,
+   "franchise": 12
+  },
+  "grand-theft-auto-iii-ps2": {
+   "sales": 40,
+   "franchise": 12
+  },
+  "final-fantasy-ix-ps1": {
+   "sales": 29.7,
+   "franchise": 12,
+   "gifts": 2,
+   "rating": 8
+  },
+  "halo-2-xbox": {
+   "sales": 35.7,
+   "franchise": 12,
+   "gifts": 3
+  },
+  "final-fantasy-x-ps2": {
+   "sales": 35.9,
+   "franchise": 12,
+   "gifts": 2
+  },
+  "tekken-5-ps2": {
+   "sales": 37.2,
+   "franchise": 12
+  },
+  "crash-team-racing-ps1": {
+   "sales": 27.9,
+   "franchise": 12,
+   "rating": 8
+  },
+  "spyro-the-dragon-ps1": {
+   "sales": 28.0,
+   "write-up": 10,
+   "rating": 8
+  },
+  "halo-combat-evolved-xbox": {
+   "sales": 30.9,
+   "franchise": 12,
+   "gifts": 3
+  },
+  "final-fantasy-xii-ps2": {
+   "sales": 31.8,
+   "franchise": 12,
+   "gifts": 2
+  },
+  "sonic-and-knuckles-mega-drive": {
+   "sales": 25.5,
+   "franchise": 12,
+   "rating": 8
+  },
+  "sonic-the-hedgehog-3-mega-drive": {
+   "sales": 25.5,
+   "franchise": 12,
+   "rating": 8
+  },
+  "tekken-2-ps1": {
+   "sales": 30.2,
+   "franchise": 12,
+   "rating": 3
+  },
+  "tomb-raider-ii-ps1": {
+   "sales": 29.0,
+   "franchise": 12,
+   "gifts": 1,
+   "rating": 3
+  },
+  "donkey-kong-64-n64": {
+   "sales": 29.1,
+   "franchise": 12,
+   "rating": 3
+  },
+  "the-legend-of-zelda-majoras-mask-n64": {
+   "sales": 23.4,
+   "franchise": 12,
+   "rating": 8
+  },
+  "contra-hard-corps-mega-drive": {
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "gunstar-heroes-mega-drive": {
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "secret-of-mana-snes": {
+   "homepage": 25,
+   "write-up": 10,
+   "rating": 8
+  },
+  "super-mario-land-game-boy": {
+   "sales": 40,
+   "rating": 3
+  },
+  "tetris-nes": {
+   "sales": 34.9,
+   "rating": 8
+  },
+  "tony-hawks-pro-skater-2-ps1": {
+   "sales": 22.6,
+   "franchise": 12,
+   "rating": 8
+  },
+  "crash-bandicoot-2-cortex-strikes-back-ps1": {
+   "sales": 34.1,
+   "rating": 8
+  },
+  "zelda-ii-the-adventure-of-link-nes": {
+   "sales": 26.7,
+   "franchise": 12,
+   "rating": 3
+  },
+  "kirbys-dream-land-2-game-boy": {
+   "sales": 23.6,
+   "franchise": 12,
+   "gifts": 3,
+   "rating": 3
+  },
+  "resident-evil-3-nemesis-ps1": {
+   "sales": 23.9,
+   "franchise": 12,
+   "gifts": 2,
+   "rating": 3
+  },
+  "god-of-war-ps2": {
+   "sales": 27.4,
+   "franchise": 12,
+   "gifts": 1
+  },
+  "gran-turismo-3-a-spec-ps2": {
+   "sales": 40
+  },
+  "grand-theft-auto-san-andreas-ps2": {
+   "sales": 40
+  },
+  "grand-theft-auto-vice-city-ps2": {
+   "sales": 40
+  },
+  "god-of-war-ii-ps2": {
+   "sales": 26.3,
+   "franchise": 12,
+   "gifts": 1
+  },
+  "kirbys-adventure-nes": {
+   "sales": 16.1,
+   "franchise": 12,
+   "gifts": 3,
+   "rating": 8
+  },
+  "tekken-4-ps2": {
+   "sales": 26.6,
+   "franchise": 12
+  },
+  "tekken-tag-tournament-ps2": {
+   "sales": 26.6,
+   "franchise": 12
+  },
+  "dr-mario-game-boy": {
+   "sales": 29.3,
+   "rating": 8
+  },
+  "super-mario-bros-2-nes": {
+   "sales": 33.9,
+   "rating": 3
+  },
+  "wario-land-super-mario-land-3-game-boy": {
+   "sales": 28.9,
+   "rating": 8
+  },
+  "metroid-prime-gamecube": {
+   "sales": 21.4,
+   "franchise": 12,
+   "gifts": 3
+  },
+  "diddy-kong-racing-n64": {
+   "sales": 28.1,
+   "rating": 8
+  },
+  "dr-mario-nes": {
+   "sales": 28.0,
+   "rating": 8
+  },
+  "mega-man-3-nes": {
+   "sales": 11.6,
+   "franchise": 12,
+   "gifts": 4,
+   "rating": 8
+  },
+  "silent-hill-ps1": {
+   "sales": 17.4,
+   "write-up": 10,
+   "rating": 8
+  },
+  "final-fantasy-nes": {
+   "sales": 13.2,
+   "franchise": 12,
+   "gifts": 2,
+   "rating": 8
+  },
+  "street-fighter-alpha-3-ps1": {
+   "sales": 11.0,
+   "franchise": 12,
+   "gifts": 9,
+   "rating": 3
+  },
+  "harry-potter-and-the-philosophers-stone-ps1": {
+   "sales": 34.9
+  },
+  "kirby-64-the-crystal-shards-n64": {
+   "sales": 16.7,
+   "franchise": 12,
+   "gifts": 3,
+   "rating": 3
+  },
+  "driver-ps1": {
+   "sales": 31.5,
+   "rating": 3
+  },
+  "super-smash-bros-melee-gamecube": {
+   "sales": 33.8
+  },
+  "metroid-ii-return-of-samus-game-boy": {
+   "sales": 15.5,
+   "franchise": 12,
+   "gifts": 3,
+   "rating": 3
+  },
+  "mortal-kombat-trilogy-ps1": {
+   "sales": 17.5,
+   "franchise": 12,
+   "gifts": 4
+  }
+ }
+}

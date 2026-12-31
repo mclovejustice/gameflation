@@ -15,8 +15,20 @@ before a price goes in the catalogue. --write appends to research/evidence/magaz
 import argparse, collections, difflib, html, json, os, re, sys, unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 
+def pack(pages, path):
+    """Small copy of an issue's words and positions (a few hundred KB) for the private cache in Dan's Drive."""
+    import gzip
+    with gzip.open(path, 'wt', encoding='utf-8') as f: json.dump([[p['n'], p['w'], p['h'], [[s[k] for k in ('x0', 'x1', 'y0', 'y1', 'h', 'c', 't')] for s in p['S']]] for p in pages], f, ensure_ascii=False, separators=(',', ':'))
+
 def load(path):
-    t = open(path, encoding='utf-8').read()
+    """Reads a saved _djvu.xml fetch, a packed cache copy (.json.gz), or a saved Drive download of one."""
+    import base64, gzip
+    b = open(path, 'rb').read()
+    if b[:2] != b'\x1f\x8b':
+        m = re.search(rb'H4sI[A-Za-z0-9+/=]{200,}', b)
+        if m: b = base64.b64decode(m[0])
+    if b[:2] == b'\x1f\x8b': return [{'n': n, 'w': w, 'h': h, 'S': [dict(zip(('x0', 'x1', 'y0', 'y1', 'h', 'c', 't'), s)) for s in S]} for n, w, h, S in json.loads(gzip.decompress(b))]
+    t = b.decode('utf-8')
     try: t = json.loads(t)['results'][0]['full_content']
     except (ValueError, KeyError, IndexError, TypeError): pass
     pages = []
@@ -43,6 +55,8 @@ def load(path):
         W = max([int(w[1]) if w else 0] + [s['x1'] for s in S] + [1]); H = max([int(h[1]) if h else 0] + [s['y1'] for s in S] + [1])
         pages.append({'n': i, 'w': W, 'h': H, 'S': S})
     return pages
+
+VERSION = "layout-1"   # raise this (layout-2, ...) when extraction improves: issues that scanned badly are then offered again
 
 PRICE = {'UK': re.compile(r'(?<![\d.,])(?:([£E€])\s?|(2))(\d\d)(?:\s?[.,]\s?|\s)(\d\d)(?!\d)'), 'US': re.compile(r'(?<![\d.,])(?:(\$)\s?|([5S=]))(\d\d)(?:\s?[.,]\s?|\s)(\d\d)(?!\d)')}
 LABEL = re.compile(r'PRICE|C[O0]STS|B[O0]{2}STS|MORE THAN|DAMAGE|RRP', re.I)
@@ -137,8 +151,9 @@ def months(d): return int(d[:4]) * 12 + int(d[5:7])
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument('file'); a.add_argument('--id', required=True); a.add_argument('--publication', required=True); a.add_argument('--issue', default='')
-    a.add_argument('--date', required=True); a.add_argument('--region', default='UK', choices=['UK', 'US']); a.add_argument('--platforms', required=True); a.add_argument('--write', action='store_true'); a.add_argument('--pages', action='store_true'); a.add_argument('--text', help='also write plain text here, for the older finder scripts')
+    a.add_argument('--date', required=True); a.add_argument('--region', default='UK', choices=['UK', 'US']); a.add_argument('--platforms', required=True); a.add_argument('--write', action='store_true'); a.add_argument('--pages', action='store_true'); a.add_argument('--pack', help='also write a small copy for the private cache, e.g. <id>.json.gz'); a.add_argument('--text', help='also write plain text here, for the older finder scripts')
     a = a.parse_args(); pages = load(a.file); rows = harvest(pages, a.region); find = matcher(a.platforms.split(','))
+    if a.pack: pack(pages, a.pack)
     if a.text: open(a.text, 'w', encoding='utf-8').write('\n\n'.join('\n'.join(x['t'] for x in p['S']) for p in pages))
     if a.pages:
         for p in pages: print(p['n'], p['cls'], p['prices'])
