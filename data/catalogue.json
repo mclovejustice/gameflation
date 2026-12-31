@@ -18,17 +18,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "40.24M",
-   "desc": "The game that changed everything. Mario's first side-scrolling adventure.",
-   "facts": [
-    {
-     "icon": "🍄",
-     "text": "Super Mario Bros. shipped as the pack-in game with the NES in North America. Nintendo sold 40 million copies — one for nearly every console sold. It single-handedly revived the US games market after the 1983 crash."
-    },
-    {
-     "icon": "💰",
-     "text": "At $29.99 in 1985, Mario was priced below the standard NES game to maximise reach. In 2026 money that is about $96 — still cheaper than a modern AAA title."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Super Mario Bros. (USA).png",
    "releases": [
     {
@@ -86,17 +76,7 @@
    "publisher": "Nintendo",
    "rating": 3,
    "sales": "28.31M",
-   "desc": "That laughing dog. Bundled with the Zapper light gun.",
-   "facts": [
-    {
-     "icon": "🔫",
-     "text": "Duck Hunt was one of the games on sale when the NES launched in North America in 1985, and it needs the Zapper light gun to play."
-    },
-    {
-     "icon": "🦆",
-     "text": "In the one-duck mode, a second player can steer the duck with a controller plugged into port two. Many owners never found out."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Duck Hunt (USA).png",
    "releases": [
     {
@@ -156,16 +136,6 @@
    "rating": 5,
    "sales": "18M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🗺️",
-     "text": "Super Mario Bros. 3 was revealed to the world in the 1989 film The Wizard before it launched in stores. The movie was essentially a feature-length Nintendo advertisement — and it worked spectacularly."
-    },
-    {
-     "icon": "📦",
-     "text": "SMB3 launched at $44.99 on a massive 192-kilobyte cartridge — the largest NES game Nintendo had ever shipped. Each cart cost significantly more to manufacture than a standard NES game."
-    }
-   ],
    "art": "/art/nes/Super Mario Bros. 3 (USA).png",
    "releases": [
     {
@@ -223,7 +193,6 @@
    "rating": 5,
    "sales": "8M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Tetris (USA).png",
    "releases": [
     {
@@ -280,16 +249,6 @@
    "rating": 4,
    "sales": "7.46M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🎮",
-     "text": "Super Mario Bros. 2 is a reskin of a Japanese game called Doki Doki Panic. Nintendo of America rejected the real SMB2 as too difficult for Western audiences and swapped characters into a different game."
-    },
-    {
-     "icon": "🌎",
-     "text": "The original Japanese Super Mario Bros. 2 — known as The Lost Levels — was not released in the West until 1993 on the SNES. It was considered too punishing even by Nintendo own standards."
-    }
-   ],
    "art": "/art/nes/Super Mario Bros. 2 (USA).png",
    "releases": [
     {
@@ -355,13 +314,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "6.51M",
-   "desc": "Link's first quest. The gold cartridge that became iconic.",
-   "facts": [
-    {
-     "icon": "⚔️",
-     "text": "The Legend of Zelda was one of the first console games to include a battery save — allowing players to save progress without passwords. The gold cart became iconic partly because of this premium feature."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Legend of Zelda, The (USA).png",
    "releases": [
     {
@@ -418,7 +371,6 @@
    "rating": 5,
    "sales": "4.85M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Dr. Mario (USA).png",
    "releases": [
     {
@@ -476,7 +428,6 @@
    "rating": 4,
    "sales": "4.38M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Zelda II - The Adventure of Link (USA).png",
    "releases": [
     {
@@ -534,16 +485,6 @@
    "rating": 4,
    "sales": "4.16M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "💰",
-     "text": "At $49.99 in 1986 — equivalent to $155 today — Zelda was one of the priciest NES games at launch. The save battery added real cost to each unit, which Nintendo passed to consumers."
-    },
-    {
-     "icon": "🏍️",
-     "text": "Excitebike lets you build your own tracks. Saving them needed a tape recorder add-on that was only sold in Japan, so Western tracks vanished when the console was switched off."
-    }
-   ],
    "art": "/art/nes/Excitebike (USA).png",
    "releases": [
     {
@@ -600,7 +541,6 @@
    "rating": 2,
    "sales": "4.01M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Golf (USA).png",
    "releases": [
     {
@@ -657,7 +597,6 @@
    "rating": 3,
    "sales": "4M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Teenage Mutant Ninja Turtles (USA).png",
    "releases": [
     {
@@ -712,12 +651,6 @@
    "rating": 3,
    "sales": "3.5M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🥋",
-     "text": "Kung Fu is the home version of the arcade game Kung-Fu Master by Irem. Nintendo converted it and released it among the first NES games in North America."
-    }
-   ],
    "art": "/art/nes/Kung Fu (USA).png",
    "releases": [
     {
@@ -775,7 +708,6 @@
    "rating": 2,
    "sales": "3.2M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Baseball (USA).png",
    "releases": [
     {
@@ -830,7 +762,6 @@
    "rating": 5,
    "sales": "3M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Punch-Out!! (USA).png",
    "releases": [
     {
@@ -885,17 +816,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "2.73M",
-   "desc": "Samus Aran arrives. One of the greatest adventures on the NES.",
-   "facts": [
-    {
-     "icon": "👾",
-     "text": "Metroid was revolutionary for having a female protagonist — kept secret until the end. Samus gender was only revealed if you finished quickly enough. A genuine shock twist in 1987."
-    },
-    {
-     "icon": "🔋",
-     "text": "Like Zelda, Metroid shipped with a battery-backed save on its cartridge — a premium feature that contributed to its higher price point versus standard NES titles."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Metroid (USA).png",
    "releases": [
     {
@@ -953,12 +874,6 @@
    "rating": 3,
    "sales": "2.42M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🏒",
-     "text": "Ice Hockey lets you build a team from three body types. Thin players are fast but easy to knock over, heavy ones are slow and strong, and medium ones sit in between."
-    }
-   ],
    "art": "/art/nes/Ice Hockey (USA).png",
    "releases": [
     {
@@ -1016,7 +931,6 @@
    "rating": 4,
    "sales": "2.4M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Pro Wrestling (USA).png",
    "releases": [
     {
@@ -1074,7 +988,6 @@
    "rating": 2,
    "sales": "2.17M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Tennis (USA).png",
    "releases": [
     {
@@ -1131,7 +1044,6 @@
    "rating": 2,
    "sales": "2.15M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Volleyball (USA).png",
    "releases": [
     {
@@ -1189,7 +1101,6 @@
    "rating": 4,
    "sales": "2.14M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/R.C. Pro-Am (USA).png",
    "releases": [
     {
@@ -1246,13 +1157,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": "2M",
-   "desc": "Up up down down left right left right B A. The game that made the Konami Code famous.",
-   "facts": [
-    {
-     "icon": "💀",
-     "text": "Contra was brutal — until players discovered the Konami Code (up up down down left right left right B A) which granted 30 lives. The code became the most famous cheat in gaming history."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Contra (USA).png",
    "releases": [
     {
@@ -1310,7 +1215,6 @@
    "rating": 3,
    "sales": "2M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Double Dribble (USA).png",
    "releases": [
     {
@@ -1368,12 +1272,6 @@
    "rating": 2,
    "sales": "2M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "👟",
-     "text": "Duck Tales is one of the best licensed games ever made. The pogo-stick mechanic — using Scrooge cane to bounce on enemies — was invented specifically for this game and felt completely natural."
-    }
-   ],
    "art": "/art/nes/Top Gun (USA).png",
    "releases": [
     {
@@ -1431,7 +1329,6 @@
    "rating": 2,
    "sales": "1.96M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Soccer (USA).png",
    "releases": [
     {
@@ -1489,16 +1386,6 @@
    "rating": 3,
    "sales": "1.96M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "🕶️",
-     "text": "Rad Racer was made by Square, the studio behind Final Fantasy, and came with a pair of 3D glasses in the box."
-    },
-    {
-     "icon": "🎬",
-     "text": "It appears in the 1989 film The Wizard, played with the Power Glove."
-    }
-   ],
    "art": "/art/nes/Rad Racer (USA).png",
    "releases": [
     {
@@ -1556,7 +1443,6 @@
    "rating": 2,
    "sales": "1.85M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Pinball (USA).png",
    "releases": [
     {
@@ -1611,7 +1497,6 @@
    "rating": 4,
    "sales": "1.76M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Kid Icarus (USA).png",
    "releases": [
     {
@@ -1669,7 +1554,6 @@
    "rating": 3,
    "sales": "1.75M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Yoshi (USA).png",
    "releases": [
     {
@@ -1724,7 +1608,6 @@
    "rating": 5,
    "sales": "1.75M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Kirby_s Adventure (USA).png",
    "releases": [
     {
@@ -1782,13 +1665,7 @@
    "publisher": "Capcom",
    "rating": 5,
    "sales": "1.67M",
-   "desc": "Scrooge McDuck's pogo cane. One of the finest platformers on the NES.",
-   "facts": [
-    {
-     "icon": "🎵",
-     "text": "The Moon stage theme from Duck Tales is one of the most famous pieces of game music ever composed. Capcom included a full orchestral version in the 2013 remaster DuckTales: Remastered."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/DuckTales.jpg",
    "releases": [
     {
@@ -1852,7 +1729,6 @@
    "rating": 4,
    "sales": "1.64M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Ghosts _n Goblins (USA).png",
    "releases": [
     {
@@ -1910,7 +1786,6 @@
    "rating": 3,
    "sales": "1.58M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Bases Loaded (USA).png",
    "releases": [
     {
@@ -1967,7 +1842,6 @@
    "rating": 4,
    "sales": "1.53M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Tecmo Bowl (USA).png",
    "releases": [
     {
@@ -2024,17 +1898,7 @@
    "publisher": "Capcom",
    "rating": 5,
    "sales": "1.51M",
-   "desc": "The pinnacle of the Mega Man series. Eight robot masters, unforgettable music.",
-   "facts": [
-    {
-     "icon": "🤖",
-     "text": "Mega Man 2 at $39.99 in 1989 is widely considered the greatest NES game ever made. Capcom nearly cancelled the series after the original sold poorly — the sequel was made on a shoestring budget by a skeleton crew."
-    },
-    {
-     "icon": "🎵",
-     "text": "The Mega Man 2 soundtrack by Takashi Tateishi is one of the most beloved in gaming history. Flash Man theme has been covered thousands of times and performed at orchestral game music concerts worldwide."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Mega Man 2 (USA).png",
    "releases": [
     {
@@ -2092,7 +1956,6 @@
    "rating": 4,
    "sales": "1.5M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Lode Runner (USA).png",
    "releases": [
     {
@@ -2149,7 +2012,6 @@
    "rating": 3,
    "sales": "1.5M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Xevious (USA).png",
    "releases": [
     {
@@ -2205,7 +2067,6 @@
    "rating": 3,
    "sales": "1.5M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Ice Climber (USA).png",
    "releases": [
     {
@@ -2262,7 +2123,6 @@
    "rating": 4,
    "sales": "1.48M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Nintendo World Cup (USA).png",
    "releases": [
     {
@@ -2320,7 +2180,6 @@
    "rating": 2,
    "sales": "1.32M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Gyromite (USA).png",
    "releases": [
     {
@@ -2375,7 +2234,6 @@
    "rating": 5,
    "sales": "1.3M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Final Fantasy (USA).png",
    "releases": [
     {
@@ -2432,7 +2290,6 @@
    "rating": 3,
    "sales": "1.27M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Hogan_s Alley (USA).png",
    "releases": [
     {
@@ -2490,7 +2347,6 @@
    "rating": 4,
    "sales": "1.2M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Chip n Dale Rescue Rangers (USA).png",
    "releases": [
     {
@@ -2545,7 +2401,6 @@
    "rating": 5,
    "sales": "1.19M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Tecmo Super Bowl (USA).png",
    "releases": [
     {
@@ -2602,7 +2457,6 @@
    "rating": 3,
    "sales": "1.14M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Commando (USA).png",
    "releases": [
     {
@@ -2659,7 +2513,6 @@
    "rating": 4,
    "sales": "1.13M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Donkey Kong (USA).png",
    "releases": [
     {
@@ -2714,7 +2567,6 @@
    "rating": 3,
    "sales": "1.12M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Yoshi_s Cookie (USA).png",
    "releases": [
     {
@@ -2769,7 +2621,6 @@
    "rating": 3,
    "sales": "1.11M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Donkey Kong Jr. (USA).png",
    "releases": [
     {
@@ -2827,7 +2678,6 @@
    "rating": 3,
    "sales": "1.1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Popeye (USA).png",
    "releases": [
     {
@@ -2885,7 +2735,6 @@
    "rating": 5,
    "sales": "1.08M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Mega Man 3 (USA).png",
    "releases": [
     {
@@ -2949,7 +2798,6 @@
    "rating": 3,
    "sales": "1.05M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Adventure Island (USA).png",
    "releases": [
     {
@@ -3007,7 +2855,6 @@
    "rating": 2,
    "sales": "1.04M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/WWF Wrestlemania (USA).png",
    "releases": [
     {
@@ -3063,7 +2910,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/1942 (USA).png",
    "releases": [
     {
@@ -3120,7 +2966,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Bomberman (USA).png",
    "releases": [
     {
@@ -3175,7 +3020,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Gradius (USA).png",
    "releases": [
     {
@@ -3233,17 +3077,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": "1M",
-   "desc": "Simon Belmont's whip-cracking journey through Dracula's castle.",
-   "facts": [
-    {
-     "icon": "🏰",
-     "text": "Castlevania launched at $39.99 in 1987. Simon Belmont fighting Dracula established an entire franchise, a genre (Metroidvania), and a template for gothic action games that persists today."
-    },
-    {
-     "icon": "🎮",
-     "text": "The NES version of Castlevania is notably harder than the arcade original. Konami rebalanced the difficulty for home play — but players expected to be able to actually finish it."
-    }
-   ],
+   "desc": null,
    "art": "/art/nes/Castlevania (USA).png",
    "releases": [
     {
@@ -3301,7 +3135,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Fester_s Quest (USA).png",
    "releases": [
     {
@@ -3358,7 +3191,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Teenage Mutant Ninja Turtles II (USA).png",
    "releases": [
     {
@@ -3413,7 +3245,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/NES Open Tournament Golf (USA).png",
    "releases": [
     {
@@ -3483,7 +3314,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Blades of Steel (USA).png",
    "releases": [
     {
@@ -3541,7 +3371,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Skate or Die (USA).png",
    "releases": [
     {
@@ -3598,7 +3427,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Castlevania II (USA).png",
    "releases": [
     {
@@ -3656,7 +3484,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Metal Gear (USA).png",
    "releases": [
     {
@@ -3714,7 +3541,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/nes/Mike Tyson_s Punch Out!! (USA).png",
    "releases": [
     {
@@ -3772,7 +3598,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/ActRaiser (USA).png",
    "releases": [
     {
@@ -3836,7 +3661,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Aladdin (USA).png",
    "releases": [
     {
@@ -3891,7 +3715,6 @@
    "rating": 3,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Batman Returns (USA).png",
    "releases": [
     {
@@ -3949,7 +3772,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Breath of Fire (USA).png",
    "releases": [
     {
@@ -4006,7 +3828,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Breath of Fire II (USA).png",
    "releases": [
     {
@@ -4064,7 +3885,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Castlevania - Dracula X (USA).png",
    "releases": [
     {
@@ -4122,17 +3942,7 @@
    "publisher": "Square",
    "rating": 5,
    "sales": "2.5M",
-   "desc": "The greatest JRPG ever made. Time travel and a dozen endings.",
-   "facts": [
-    {
-     "icon": "⚗️",
-     "text": "Chrono Trigger was made by the Dream Team — Final Fantasy creator Hironobu Sakaguchi, Dragon Quest creator Yuji Horii, and Dragon Ball artist Akira Toriyama. The collaboration was so unprecedented it made news."
-    },
-    {
-     "icon": "💰",
-     "text": "Chrono Trigger shipped on a 32-megabit cartridge, large for the SNES, with twelve endings in the original release. It was one of the more expensive SNES games of 1995."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Chrono Trigger.png",
    "releases": [
     {
@@ -4188,7 +3998,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Contra III - The Alien Wars (USA).png",
    "releases": [
     {
@@ -4252,7 +4061,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Demon's Crest (USA).png",
    "releases": [
     {
@@ -4310,17 +4118,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 5,
    "sales": null,
-   "desc": "Pre-rendered 3D graphics that blew everyone's mind in 1994.",
-   "facts": [
-    {
-     "icon": "🦍",
-     "text": "Donkey Kong Country pre-rendered 3D graphics were kept completely secret until three weeks before launch. The SNES was supposedly dying — and suddenly it could produce near-PlayStation visuals."
-    },
-    {
-     "icon": "📊",
-     "text": "DKC sold 9 million copies — the third best-selling SNES game ever — launched in the shadow of the PlayStation and Saturn. It single-handedly extended the SNES lifecycle by two years."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Donkey Kong Country (USA).png",
    "releases": [
     {
@@ -4378,7 +4176,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Donkey Kong Country 2 - Diddy's Kong Quest (USA).png",
    "releases": [
     {
@@ -4442,7 +4239,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Donkey Kong Country 3 - Dixie Kong's Double Trouble! (USA).png",
    "releases": [
     {
@@ -4506,8 +4302,7 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
-   "art": "/art/snes/Dragon Quest V.jpg",
+   "art": "/art/snes/Dragon Quest V (Japan).jpg",
    "releases": [
     {
      "region": "US",
@@ -4562,16 +4357,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🌍",
-     "text": "EarthBound was a commercial failure in the US — Nintendo This game stinks scratch-and-sniff marketing campaign was widely mocked. It sold only 140,000 copies. Today original cartridges sell for $200+."
-    },
-    {
-     "icon": "🎮",
-     "text": "EarthBound Japanese title is Mother 2. The original Mother was cancelled for US release in 1990. An incomplete prototype was discovered in 1998 and released by fans as EarthBound Zero."
-    }
-   ],
    "art": "/art/snes/EarthBound (USA).png",
    "releases": [
     {
@@ -4628,7 +4413,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Earthworm Jim 2 (USA).png",
    "releases": [
     {
@@ -4685,7 +4469,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Earthworm Jim.png",
    "releases": [
     {
@@ -4742,16 +4525,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🏁",
-     "text": "F-Zero launched with the SNES specifically to showcase the Mode 7 scaling effect. It was essentially a technical demo that happened to also be a brilliant racing game."
-    },
-    {
-     "icon": "👤",
-     "text": "F-Zero has no two-player mode — the SNES could not handle Mode 7 at the speed required for split-screen. Nintendo made a design virtue of the limitation."
-    }
-   ],
    "art": "/art/snes/F-Zero (USA).png",
    "releases": [
     {
@@ -4825,16 +4598,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "📜",
-     "text": "Final Fantasy IV was the first FF to feature a genuine dramatic story with character deaths and moral complexity. Cecil redemption arc set the template for every JRPG that followed."
-    },
-    {
-     "icon": "💰",
-     "text": "At $59.99 in 1991 — $134 today — Square RPGs commanded premiums because of enormous cartridge sizes. FFIV shipped on a 16-megabit ROM when most games used 4-megabit."
-    }
-   ],
    "art": "/art/snes/Final Fantasy II (USA).png",
    "releases": [
     {
@@ -4893,17 +4656,7 @@
    "publisher": "Square",
    "rating": 5,
    "sales": null,
-   "desc": "Opera scene. Terra's theme. Kefka as the greatest villain in gaming.",
-   "facts": [
-    {
-     "icon": "🎭",
-     "text": "Final Fantasy VI features 14 playable characters and no single protagonist. The opera scene, Terra theme, and villain Kefka actual success in destroying the world remain genre-defining moments."
-    },
-    {
-     "icon": "💾",
-     "text": "FFVI shipped on a 24-megabit cartridge — one of the largest ever pressed for SNES. Manufacturing cost was so high that Square charged $69.99 at launch, equivalent to $148 today."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Final Fantasy VI.jpg",
    "releases": [
     {
@@ -4960,7 +4713,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Final Fight (USA).png",
    "releases": [
     {
@@ -5030,7 +4782,6 @@
    "rating": 3,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Final Fight 2 (USA).png",
    "releases": [
     {
@@ -5088,7 +4839,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Final Fight 3 (USA).png",
    "releases": [
     {
@@ -5146,7 +4896,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Gradius III (USA).png",
    "releases": [
     {
@@ -5203,7 +4952,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Illusion of Gaia (USA).png",
    "releases": [
     {
@@ -5261,7 +5009,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Ken Griffey Jr presents Major League Baseball (USA).png",
    "releases": [
     {
@@ -5317,12 +5064,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "💿",
-     "text": "The Super Nintendo version of Killer Instinct came on a black cartridge with a soundtrack CD called Killer Cuts in the box."
-    }
-   ],
    "art": "/art/snes/Killer Instinct (USA).png",
    "releases": [
     {
@@ -5379,7 +5120,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Kirby Super Star (USA).png",
    "releases": [
     {
@@ -5437,7 +5177,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Kirby's Dream Land 3 (USA).png",
    "releases": [
     {
@@ -5494,13 +5233,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": null,
-   "desc": "The definitive Zelda blueprint. Dark World, Master Sword, six sages.",
-   "facts": [
-    {
-     "icon": "⏰",
-     "text": "A Link to the Past established the top-down Zelda template that persisted for a decade. Its Light and Dark World mechanic — two parallel versions of the same map — was a genuinely new concept in 1991."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Legend of Zelda, The - A Link to the Past (USA).png",
    "releases": [
     {
@@ -5564,12 +5297,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "💽",
-     "text": "The SNES cart used a special DSP chip to reproduce the arcade experience. Despite being a technical marvel, it still had fewer colours than arcade — and still sold 6.3 million copies."
-    }
-   ],
    "art": "/art/snes/Lemmings (USA).png",
    "releases": [
     {
@@ -5633,7 +5360,6 @@
    "rating": 3,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Lion King, The (USA).png",
    "releases": [
     {
@@ -5690,7 +5416,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Lost Vikings (USA).png",
    "releases": [
     {
@@ -5747,7 +5472,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Madden '94 (USA).png",
    "releases": [
     {
@@ -5811,7 +5535,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Magical Quest Starring Mickey Mouse, The (USA).png",
    "releases": [
     {
@@ -5866,7 +5589,6 @@
    "rating": 3,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Mario Paint (USA).png",
    "releases": [
     {
@@ -5930,8 +5652,7 @@
    "publisher": "Capcom",
    "rating": 5,
    "sales": null,
-   "desc": "The reinvention of Mega Man. Wall-jumping, charge shots, perfect intro.",
-   "facts": [],
+   "desc": null,
    "art": "/art/snes/Mega Man X (USA).png",
    "releases": [
     {
@@ -5989,7 +5710,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Mega Man X2 (USA).png",
    "releases": [
     {
@@ -6047,7 +5767,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Mega Man X3 (USA).png",
    "releases": [
     {
@@ -6105,7 +5824,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Mortal Kombat (USA).png",
    "releases": [
     {
@@ -6160,12 +5878,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🩸",
-     "text": "The first Mortal Kombat was censored on the Super Nintendo. For the sequel Nintendo let the blood and fatalities stay, with a warning label on the box."
-    }
-   ],
    "art": "/art/snes/Mortal Kombat 2 (USA).png",
    "releases": [
     {
@@ -6220,7 +5932,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Mortal Kombat 3.png",
    "releases": [
     {
@@ -6277,7 +5988,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/NBA Jam - Tournament Edition (USA).png",
    "releases": [
     {
@@ -6332,7 +6042,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/NBA Jam.png",
    "releases": [
     {
@@ -6387,7 +6096,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/NHL '94 (USA).png",
    "releases": [
     {
@@ -6445,7 +6153,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Ogre Battle - The March of the Black Queen (USA).png",
    "releases": [
     {
@@ -6500,7 +6207,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Pilotwings (USA).png",
    "releases": [
     {
@@ -6570,7 +6276,6 @@
    "rating": 3,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Plok! (USA).png",
    "releases": [
     {
@@ -6628,7 +6333,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Pocky & Rocky 2 (USA).png",
    "releases": [
     {
@@ -6686,7 +6390,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Pocky & Rocky (USA).png",
    "releases": [
     {
@@ -6744,7 +6447,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Rock n' Roll Racing (USA).png",
    "releases": [
     {
@@ -6801,8 +6503,7 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
-   "art": "/art/snes/Romancing SaGa.jpg",
+   "art": "/art/snes/Romancing SaGa (Japan).jpg",
    "releases": [
     {
      "region": "US",
@@ -6857,7 +6558,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Secret of Evermore (USA).png",
    "releases": [
     {
@@ -6920,17 +6620,7 @@
    "publisher": "Square",
    "rating": 5,
    "sales": null,
-   "desc": "Real-time combat, co-op multiplayer, a soundtrack that still gives chills.",
-   "facts": [
-    {
-     "icon": "🔮",
-     "text": "Secret of Mana was designed for the SNES-CD add-on before that was cancelled. The team had to compress everything onto a cartridge in months — the rushed ending is acknowledged even by its creators."
-    },
-    {
-     "icon": "🎵",
-     "text": "Hiroki Kikuta composed the Secret of Mana soundtrack in three months after joining Square with no prior game music experience. It is now considered one of the finest game scores ever written."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Secret of Mana (USA).png",
    "releases": [
     {
@@ -6994,7 +6684,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/SimCity (USA).png",
    "releases": [
     {
@@ -7058,7 +6747,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Soul Blazer (USA).png",
    "releases": [
     {
@@ -7116,7 +6804,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Star Fox (USA).png",
    "releases": [
     {
@@ -7180,7 +6867,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Star Fox 2 (USA).png",
    "releases": [
     {
@@ -7238,8 +6924,7 @@
    "publisher": "Capcom",
    "rating": 5,
    "sales": null,
-   "desc": "The fighting game that defined a genre.",
-   "facts": [],
+   "desc": null,
    "art": "/art/snes/Street Fighter II Turbo.png",
    "releases": [
     {
@@ -7303,7 +6988,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Sunset Riders.png",
    "releases": [
     {
@@ -7360,7 +7044,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Bomberman 2 (USA).png",
    "releases": [
     {
@@ -7424,7 +7107,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Bomberman.png",
    "releases": [
     {
@@ -7482,12 +7164,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "⛓️",
-     "text": "Super Castlevania IV lets Simon swing his whip in eight directions, something no earlier game in the series allowed."
-    }
-   ],
    "art": "/art/snes/Super Castlevania IV (USA).png",
    "releases": [
     {
@@ -7551,12 +7227,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "👻",
-     "text": "To see the real ending of Super Ghouls 'n Ghosts you have to finish the whole game twice, a tradition of the series."
-    }
-   ],
    "art": "/art/snes/Super Ghouls n Ghosts.jpg",
    "releases": [
     {
@@ -7620,7 +7290,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Mario All-Stars.png",
    "releases": [
     {
@@ -7684,16 +7353,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "🚗",
-     "text": "Super Mario Kart invented the kart racing genre entirely. Nintendo Mode 7 engine allowed pseudo-3D tracks on 2D hardware — every racing game that followed for the next decade tried to replicate it."
-    },
-    {
-     "icon": "👬",
-     "text": "Super Mario Kart Battle Mode with four human players was one of the first genuinely competitive couch multiplayer experiences. Friendships were reportedly destroyed at scale."
-    }
-   ],
    "art": "/art/snes/Super Mario Kart (USA).png",
    "releases": [
     {
@@ -7757,7 +7416,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Mario RPG - Legend of the Seven Stars (USA).png",
    "releases": [
     {
@@ -7814,17 +7472,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": null,
-   "desc": "Mario's SNES debut introduced Yoshi and 96 exits.",
-   "facts": [
-    {
-     "icon": "🌍",
-     "text": "Super Mario World launched with the SNES and shipped 20 million copies — the best-selling SNES game ever. Yoshi, Koopa Troopas with shells, and the Cape Feather all debuted here."
-    },
-    {
-     "icon": "🗺️",
-     "text": "Super Mario World contains 96 exits across 72 levels. The Star Road secret area and Special Zone were designed specifically to reward completionists — a new concept in mainstream games."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Super Mario World (USA).png",
    "releases": [
     {
@@ -7885,7 +7533,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Mario World 2 - Yoshi's Island (USA).png",
    "releases": [
     {
@@ -7943,17 +7590,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": null,
-   "desc": "The definitive 2D Metroid. Atmosphere, controls, ending — perfect.",
-   "facts": [
-    {
-     "icon": "🌑",
-     "text": "Super Metroid is often cited as the greatest game ever made. Its atmospheric world-building with zero dialogue — telling the story entirely through environment — influenced every action-adventure game made since 1994."
-    },
-    {
-     "icon": "💸",
-     "text": "Super Metroid sold only 1.4 million copies at launch — a disappointment that led Nintendo to shelve the franchise for 8 years. It launched at $59.99, equivalent to $134 today."
-    }
-   ],
+   "desc": null,
    "art": "/art/snes/Super Metroid.png",
    "releases": [
     {
@@ -8011,7 +7648,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Punch-Out!! (USA).png",
    "releases": [
     {
@@ -8068,7 +7704,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super R-Type (USA).png",
    "releases": [
     {
@@ -8126,7 +7761,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Star Wars (USA).png",
    "releases": [
     {
@@ -8191,7 +7825,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Super Street Fighter II (USA).png",
    "releases": [
     {
@@ -8249,7 +7882,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Teenage Mutant Ninja Turtles IV - Turtles in Time (USA).png",
    "releases": [
     {
@@ -8313,7 +7945,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Tetris & Dr. Mario.png",
    "releases": [
     {
@@ -8370,7 +8001,6 @@
    "rating": 5,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Tetris Attack (USA).png",
    "releases": [
     {
@@ -8428,7 +8058,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Top Gear (USA).png",
    "releases": [
     {
@@ -8492,7 +8121,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/Top Gear 2 (USA).png",
    "releases": [
     {
@@ -8549,7 +8177,6 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [],
    "art": "/art/snes/UN Squadron.jpg",
    "releases": [
     {
@@ -8619,12 +8246,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Circus-themed platformer with tight controls. Part of the early 90s mascot wars.",
-   "facts": [
-    {
-     "icon": "📊",
-     "text": "At $49.99 in 1991, Sonic launched at a time when Sega priced the Genesis $30 cheaper than the SNES. The combination gave Sega 55% of the US market by 1992."
-    }
-   ],
    "art": "/art/genesis/Aero the Acro-Bat (USA).png",
    "releases": [
     {
@@ -8681,17 +8302,7 @@
    "publisher": "Virgin/Sega",
    "rating": 5,
    "sales": "4M",
-   "desc": "Animated by Disney artists. Fluid, beautiful. Arguably the best movie tie-in game ever made.",
-   "facts": [
-    {
-     "icon": "🌴",
-     "text": "Aladdin on Genesis was developed with direct involvement from Disney animators. Actual Disney animation cels were digitised as references — making it the most cinematically authentic Disney game of the era."
-    },
-    {
-     "icon": "⚔️",
-     "text": "The Genesis and SNES versions of Aladdin are completely different games by different developers. Most critics consider the Genesis version superior — its fluid animation beats the SNES version cape mechanics."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Aladdin (USA).png",
    "releases": [
     {
@@ -8738,8 +8349,7 @@
      "evidence": null,
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
     }
-   ],
-   "homeDesc": "Animated by Disney artists. The best movie tie-in game ever made."
+   ]
   },
   {
    "id": "altered-beast-mega-drive",
@@ -8754,8 +8364,7 @@
    "publisher": "Sega",
    "rating": 3,
    "sales": "1.4M",
-   "desc": "RISE FROM YOUR GRAVE. The original Genesis pack-in. Transform into a werewolf, werebear or weredragon.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Altered Beast (USA).png",
    "releases": [
     {
@@ -8818,8 +8427,7 @@
    "publisher": "Acclaim",
    "rating": 2,
    "sales": null,
-   "desc": "Digitized sprites, awkward controls. A curiosity more than a classic.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Batman Forever (USA).png",
    "releases": [
     {
@@ -8874,8 +8482,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "One of the Genesis's finest platformers. Mickey's debut on the system. Gorgeous for its time.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Castle of Illusion Starring Mickey Mouse (USA).png",
    "releases": [
     {
@@ -8939,13 +8546,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": null,
-   "desc": "The only mainline Castlevania on Genesis. Two playable characters, European settings, superb soundtrack.",
-   "facts": [
-    {
-     "icon": "🧛",
-     "text": "Bloodlines is the only Castlevania released for the Genesis. In Europe it was renamed Castlevania: The New Generation and toned down."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Castlevania - Bloodlines (USA).png",
    "releases": [
     {
@@ -8987,8 +8588,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania%3A_Bloodlines"
     }
-   ],
-   "homeDesc": "The only mainline Castlevania on Genesis. Superb soundtrack."
+   ]
   },
   {
    "id": "comix-zone-mega-drive",
@@ -9003,8 +8603,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": null,
-   "desc": "Fight enemies inside comic book panels. One of the most visually creative games on the platform.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Comix Zone (USA).png",
    "releases": [
     {
@@ -9068,17 +8667,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": null,
-   "desc": "The hardest, most chaotic Contra. Multiple endings, branching paths, four playable characters.",
-   "facts": [
-    {
-     "icon": "🦔",
-     "text": "Sonic 3 and Knuckles were originally one game that Sega split due to time and cartridge cost. Sonic and Knuckles included a passthrough port allowing both carts to connect — a bizarre but brilliant hardware solution."
-    },
-    {
-     "icon": "🎵",
-     "text": "Michael Jackson reportedly contributed to the Sonic 3 soundtrack — a claim Sega has never confirmed. Several tracks bear his compositional fingerprints and members of his team have confirmed involvement."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Contra - Hard Corps (USA).png",
    "releases": [
     {
@@ -9120,8 +8709,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Contra%3A_Hard_Corps"
     }
-   ],
-   "homeDesc": "The hardest, most chaotic Contra. Multiple endings, four characters."
+   ]
   },
   {
    "id": "earthworm-jim-mega-drive",
@@ -9136,8 +8724,7 @@
    "publisher": "Playmates",
    "rating": 4,
    "sales": null,
-   "desc": "Weird, wild, and hilarious. The Genesis version had an extra level over the SNES version.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Earthworm Jim (USA).png",
    "releases": [
     {
@@ -9193,8 +8780,7 @@
    "publisher": "Sega",
    "rating": 3,
    "sales": "1.6M",
-   "desc": "Sega's answer to Street Fighter. Dark backstory, shockingly violent finishers.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Eternal Champions (USA).png",
    "releases": [
     {
@@ -9257,8 +8843,7 @@
    "publisher": "Sega/Capcom",
    "rating": 4,
    "sales": null,
-   "desc": "Arthur loses his armour again. The Genesis port is arguably the best home version of this arcade classic.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Ghouls _n Ghosts (USA).png",
    "releases": [
     {
@@ -9321,8 +8906,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Hack and slash fantasy with rideable creatures and magic. Excellent Genesis port of the arcade classic.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Golden Axe (USA).png",
    "releases": [
     {
@@ -9385,8 +8969,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "More of the same excellence. New enemies, same brutal fun. Genesis exclusive.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Golden Axe II (USA).png",
    "releases": [
     {
@@ -9449,17 +9032,7 @@
    "publisher": "Sega",
    "rating": 3,
    "sales": null,
-   "desc": "Japan-only release that made it west via compilations. Divisive but completes the trilogy.",
-   "facts": [
-    {
-     "icon": "⚖️",
-     "text": "MK violence directly triggered the 1993 US Senate hearings on video game violence, leading to the creation of the ESRB rating system in 1994 — which changed how all games were marketed forever."
-    },
-    {
-     "icon": "📡",
-     "text": "Golden Axe III was never sold in shops in North America. It was offered there through the Sega Channel cable service instead."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Golden Axe III (Custom USA Box Art 1993 Style).png",
    "releases": [
     {
@@ -9522,17 +9095,7 @@
    "publisher": "Sega/Treasure",
    "rating": 5,
    "sales": null,
-   "desc": "Treasure's debut. Insane action, combinable weapons, boss battles that pushed the Genesis to its limits.",
-   "facts": [
-    {
-     "icon": "🌌",
-     "text": "Gunstar Heroes is widely considered the best game on the Mega Drive. Treasure debut title pushed the hardware so far beyond its limits that other developers could not figure out how it was technically possible."
-    },
-    {
-     "icon": "🎮",
-     "text": "Treasure was formed by former Konami employees who left to make games without corporate interference. Gunstar Heroes was their first game — made by a tiny team who had never shipped a product before."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Gunstar Heroes (USA).png",
    "releases": [
     {
@@ -9580,8 +9143,7 @@
       "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
      }
     }
-   ],
-   "homeDesc": "Treasure's debut. Insane action, combinable weapons."
+   ]
   },
   {
    "id": "jurassic-park-mega-drive",
@@ -9596,13 +9158,7 @@
    "publisher": "Sega",
    "rating": 3,
    "sales": null,
-   "desc": "Clever dual-gameplay letting you play as Grant or a raptor. One of the better Jurassic Park adaptations.",
-   "facts": [
-    {
-     "icon": "🦖",
-     "text": "Sega's Jurassic Park lets you play as Dr. Grant or as a velociraptor, and each has its own set of levels."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Jurassic Park (USA).png",
    "releases": [
     {
@@ -9659,7 +9215,6 @@
    "rating": 4,
    "sales": null,
    "desc": "103 levels, shape-shifting powers, brutal difficulty. A cult classic hidden in plain sight.",
-   "facts": [],
    "art": "/art/genesis/Kid Chameleon (USA).png",
    "releases": [
     {
@@ -9722,8 +9277,7 @@
    "publisher": "EA",
    "rating": 4,
    "sales": null,
-   "desc": "The game that established Madden as the go-to NFL simulation.",
-   "facts": [],
+   "desc": "EA's 1993 Madden, and one many fans of the 16-bit games still go back to.",
    "art": "/art/genesis/Madden 94 (USA).png",
    "releases": [
     {
@@ -9786,8 +9340,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Remakes of the first three Mega Man games with 16-bit graphics. Rare retail release.",
-   "facts": [],
+   "desc": "Remakes of the first three Mega Man games with 16-bit graphics. It never had a cartridge release in America.",
    "art": "/art/genesis/Mega Man - The Wily Wars (USA, from Genesis Mini).png",
    "releases": [
     {
@@ -9845,7 +9398,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Technical showcase for the Genesis. Huge levels, great music, tight controls.",
-   "facts": [],
    "art": "/art/genesis/Mega Turrican (USA).png",
    "releases": [
     {
@@ -9901,8 +9453,7 @@
    "publisher": "Sega",
    "rating": 3,
    "sales": null,
-   "desc": "IT'S MORPHIN TIME! Licensed beat-em-up that delivered exactly what fans wanted.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Mighty Morphin Power Rangers (USA).png",
    "releases": [
     {
@@ -9956,13 +9507,7 @@
    "publisher": "Acclaim",
    "rating": 4,
    "sales": "4.33M",
-   "desc": "GET OVER HERE. The Genesis version kept the blood, hidden behind a code. Outsold the SNES version nearly 3-to-1.",
-   "facts": [
-    {
-     "icon": "🩸",
-     "text": "The blood on the Genesis was hidden until you entered the code ABACABB, a nod to the band Genesis and their 1981 album Abacab. The SNES version swapped the blood for sweat, and the Genesis version outsold it by nearly 3-to-1."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Mortal Kombat (USA).png",
    "releases": [
     {
@@ -10016,8 +9561,7 @@
    "publisher": "Acclaim",
    "rating": 5,
    "sales": "1.78M",
-   "desc": "More fighters, more fatalities, more controversy. The definitive Mortal Kombat experience.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Mortal Kombat 2 (USA).png",
    "releases": [
     {
@@ -10077,8 +9621,7 @@
    "publisher": "Williams",
    "rating": 3,
    "sales": null,
-   "desc": "Run button divides the community. Klassic characters missing.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Mortal Kombat 3 (USA).png",
    "releases": [
     {
@@ -10134,8 +9677,7 @@
    "publisher": "Williams",
    "rating": 4,
    "sales": null,
-   "desc": "Added back the missing klassic fighters. The definitive MK3 experience.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Mortal Kombat 3 Ultimate (USA).png",
    "releases": [
     {
@@ -10192,7 +9734,6 @@
    "rating": 5,
    "sales": null,
    "desc": "Metallic Uniframe Super Hybrid Armor. One of the greatest vertical shooters ever made. Extremely rare.",
-   "facts": [],
    "art": "/art/genesis/MUSHA (USA).png",
    "releases": [
     {
@@ -10249,7 +9790,6 @@
    "rating": 5,
    "sales": "1.93M",
    "desc": "HE'S ON FIRE! Boomshakalaka! Two-on-two arcade basketball that defined an era.",
-   "facts": [],
    "art": "/art/genesis/NBA Jam (USA).png",
    "releases": [
     {
@@ -10304,7 +9844,6 @@
    "rating": 5,
    "sales": "1M",
    "desc": "The greatest sports game ever made according to many hockey fans. Wayne Gretzky, one-timer goal.",
-   "facts": [],
    "art": "/art/genesis/NHL _94 (USA).png",
    "releases": [
     {
@@ -10360,8 +9899,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": null,
-   "desc": "Groundbreaking sci-fi RPG. Dark story, real character death. Cost $70 at launch.",
-   "facts": [],
+   "desc": "A science-fiction role-playing game with a dark story and a death nobody forgets.",
    "art": "/art/genesis/Phantasy Star II (USA).png",
    "releases": [
     {
@@ -10430,7 +9968,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Generational saga spanning three lifetimes. Ambitious but undercooked.",
-   "facts": [],
    "art": "/art/genesis/Phantasy Star III (USA).png",
    "releases": [
     {
@@ -10499,17 +10036,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": null,
-   "desc": "The series peak. Combo attacks, manga cutscenes and an unforgettable villain.",
-   "facts": [
-    {
-     "icon": "👻",
-     "text": "Phantasy Star IV concluded one of gaming most ambitious sci-fi RPG series. Its comic book-style cutscenes presenting dialogue as manga panels were a technical and artistic innovation for their time."
-    },
-    {
-     "icon": "💰",
-     "text": "Electronic Gaming Monthly noted in its April 1995 review that Phantasy Star IV retailed for just under $100 in the United States, among the most expensive cartridges of its day. It shipped on a 24-megabit cartridge, large for the Genesis."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Phantasy Star IV (USA).png",
    "releases": [
     {
@@ -10572,7 +10099,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Sega star with stretchy arms. One of the last great Genesis platformers.",
-   "facts": [],
    "art": "/art/genesis/Ristar (USA).png",
    "releases": [
     {
@@ -10633,8 +10159,7 @@
    "publisher": "EA",
    "rating": 4,
    "sales": null,
-   "desc": "Punch your rivals off their motorcycles. Peak 90s attitude in game form.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Road Rash (USA).png",
    "releases": [
     {
@@ -10688,8 +10213,7 @@
    "publisher": "EA",
    "rating": 4,
    "sales": null,
-   "desc": "More tracks, more bikes, same brutal fun. Two-player link cable support.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Road Rash 2 (USA).png",
    "releases": [
     {
@@ -10750,7 +10274,6 @@
    "rating": 5,
    "sales": null,
    "desc": "Possum with a rocket pack. Spectacular set-pieces, tight controls. A hidden gem of the Genesis.",
-   "facts": [],
    "art": "/art/genesis/Rocket Knight Adventures (USA).png",
    "releases": [
     {
@@ -10807,8 +10330,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": null,
-   "desc": "Joe Musashi returns. The best Shinobi game. Silky smooth movement, great level design.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Shinobi III (USA).png",
    "releases": [
     {
@@ -10871,8 +10393,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": "4M",
-   "desc": "Lock-on technology let you attach it to Sonic 2 or 3. A masterpiece of game design.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Sonic & Knuckles (USA).png",
    "releases": [
     {
@@ -10941,8 +10462,7 @@
    "publisher": "Sega",
    "rating": 3,
    "sales": null,
-   "desc": "Isometric Sonic collecting flickies. Not what fans wanted but polished enough.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Sonic 3D Blast (USA).png",
    "releases": [
     {
@@ -11005,7 +10525,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": "Sonic as a pinball. Underrated and mechanically sound. Great music.",
-   "facts": [],
    "art": "/art/genesis/Sonic Spinball (USA).png",
    "releases": [
     {
@@ -11077,13 +10596,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": "15M",
-   "desc": "The blue blur that defined a console generation. Pack-in game that sold 15 million copies.",
-   "facts": [
-    {
-     "icon": "⚡",
-     "text": "Sonic the Hedgehog launched as the pack-in game with the Mega Drive in 1991, replacing Altered Beast. This single decision doubled Sega market share — Sonic was the reason millions chose a Genesis over an SNES."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Sonic the Hedgehog (USA).png",
    "releases": [
     {
@@ -11140,8 +10653,7 @@
       "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
      }
     }
-   ],
-   "homeDesc": "The blue blur arrives. Sonic vs Mario was THE console war of the early 90s."
+   ]
   },
   {
    "id": "sonic-the-hedgehog-2-mega-drive",
@@ -11157,8 +10669,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": "7.55M",
-   "desc": "Tails joins the party, the spin dash arrives. Arguably better than the original.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Sonic the Hedgehog 2 (USA).png",
    "releases": [
     {
@@ -11210,8 +10721,7 @@
       "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
      }
     }
-   ],
-   "homeDesc": "Tails joins the party. Chemical Plant Zone. The spin dash."
+   ]
   },
   {
    "id": "sonic-the-hedgehog-3-mega-drive",
@@ -11226,8 +10736,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": "4M",
-   "desc": "The first half of the Sonic 3 & Knuckles experience. Memorable soundtrack.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Sonic the Hedgehog 3 (USA).png",
    "releases": [
     {
@@ -11302,8 +10811,7 @@
    "publisher": "Capcom",
    "rating": 5,
    "sales": "1.67M",
-   "desc": "The Genesis port with Hyper Fighting mode included. Outsold every other version.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Street Fighter II_ - Special Champion Edition (USA).png",
    "releases": [
     {
@@ -11372,8 +10880,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Axel, Blaze, and Adam clean up the city. Yuzo Koshiro soundtrack is legendary.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Streets of Rage (USA).png",
    "releases": [
     {
@@ -11436,17 +10943,7 @@
    "publisher": "Sega",
    "rating": 5,
    "sales": null,
-   "desc": "The definitive beat'em up. Mr. X's army vs four fighters. Yuzo Koshiro's best work. A masterpiece.",
-   "facts": [
-    {
-     "icon": "🎵",
-     "text": "Streets of Rage 2 features a soundtrack by Yuzo Koshiro widely regarded as the greatest game music ever written. Koshiro composed it entirely on a computer using self-coded sequencing software in his bedroom."
-    },
-    {
-     "icon": "👊",
-     "text": "Streets of Rage 2 was deliberately designed to be the definitive beat-em-up. Sega gave the team full creative freedom — the result outsold every rival brawler on Genesis."
-    }
-   ],
+   "desc": null,
    "art": "/art/genesis/Streets of Rage 2 (USA).png",
    "releases": [
     {
@@ -11493,8 +10990,7 @@
       "file": "data/sources/price-research/sega-jp-megadrive-2026-12-29.json"
      }
     }
-   ],
-   "homeDesc": "The definitive beat'em up. Yuzo Koshiro's best work."
+   ]
   },
   {
    "id": "streets-of-rage-3-mega-drive",
@@ -11509,8 +11005,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Harder, faster, more complex. Censored in the west. Still one of the finest beat-em-ups ever made.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Streets of Rage 3 (USA).png",
    "releases": [
     {
@@ -11573,7 +11068,6 @@
    "rating": 5,
    "sales": null,
    "desc": "Horizontal shooter masterpiece. Stage select system, multi-speed scroll, stunning for 1990.",
-   "facts": [],
    "art": "/art/genesis/Thunder Force III (USA).png",
    "releases": [
     {
@@ -11629,8 +11123,7 @@
    "publisher": "Konami",
    "rating": 4,
    "sales": null,
-   "desc": "One of the best licensed platformers on the Genesis. Tight controls, great level design.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Tiny Toon Adventures - Buster_s Hidden Treasure (USA).png",
    "releases": [
     {
@@ -11686,8 +11179,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Two alien rappers stranded on Earth. Roguelike before roguelikes were cool. Two-player classic.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/ToeJam & Earl (USA).png",
    "releases": [
     {
@@ -11750,8 +11242,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Pre-rendered 3D style. Sega's technical showpiece for the dying Genesis era.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/Vectorman (USA).png",
    "releases": [
     {
@@ -11807,8 +11298,7 @@
    "publisher": "Sega",
    "rating": 4,
    "sales": null,
-   "desc": "Mickey and Donald in a co-op platformer. Charming, beautiful, and an underrated gem.",
-   "facts": [],
+   "desc": null,
    "art": "/art/genesis/World of Illusion Starring Mickey Mouse and Donald Duck (USA).png",
    "releases": [
     {
@@ -11872,7 +11362,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": "Required you to reset the console to finish — intentionally. One of gaming's strangest design decisions.",
-   "facts": [],
    "art": "/art/genesis/X-Men (USA).png",
    "releases": [
     {
@@ -11927,7 +11416,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Licensed Bond shooter. Solid but overshadowed by GoldenEye.",
-   "facts": [],
    "art": "/art/n64/007---The-World-is-Not-Enough--U-----.jpg",
    "releases": [
     {
@@ -11981,8 +11469,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "2.17M",
-   "desc": "Silky smooth snowboarding. HAL Laboratory at their finest.",
-   "facts": [],
+   "desc": "Nintendo's own snowboarding game, with a real sense of weight and speed.",
    "art": "/art/n64/1080-Snowboarding--JU---M2-----.jpg",
    "releases": [
     {
@@ -12046,21 +11533,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 5,
    "sales": "3.65M",
-   "desc": "Rare's 3D platformer masterpiece. Bear and bird team up to stop a witch.",
-   "facts": [
-    {
-     "icon": "📦",
-     "text": "Mario 64 launched with the N64 and sold 11.9 million copies — an extraordinary attach rate. Virtually everyone who bought an N64 on launch day bought Mario 64 with it."
-    },
-    {
-     "icon": "💛",
-     "text": "Banjo-Kazooie was Rare answer to Mario 64, and many consider it superior. Its collectathon design — jiggies, musical notes, Mumbo tokens — became its own genre template inspiring countless platformers."
-    },
-    {
-     "icon": "🐻",
-     "text": "Banjo-Kazooie voice clips — grunts and mumbles — were a deliberate choice because Rare could not afford real voice acting. The technique accidentally created one of gaming most charming audio identities."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Banjo-Kazooie--U---V1.1-----.jpg",
    "releases": [
     {
@@ -12123,13 +11596,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 5,
    "sales": "3.49M",
-   "desc": "Bigger, bolder sequel. Interconnected worlds, more moves, unforgettable moments.",
-   "facts": [
-    {
-     "icon": "🧩",
-     "text": "The worlds of Banjo-Tooie are linked to one another, so something you do in one level can open a path in another."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Banjo-Tooie--U-----.jpg",
    "releases": [
     {
@@ -12193,7 +11660,6 @@
    "rating": 3,
    "sales": null,
    "desc": "3D Bomberman adventure mode alongside the classic multiplayer.",
-   "facts": [],
    "art": "/art/n64/Bomberman-64--U-----.jpg",
    "releases": [
     {
@@ -12260,7 +11726,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Solo 3D platformer Bomberman. Divisive but underrated.",
-   "facts": [],
    "art": "/art/n64/Bomberman-Hero--U-----.jpg",
    "releases": [
     {
@@ -12317,8 +11782,7 @@
    "publisher": "Nintendo",
    "rating": 2,
    "sales": "1.49M",
-   "desc": "Arcade racer launch title. Fun but technically rough.",
-   "facts": [],
+   "desc": "A coast-to-coast arcade racer from the N64's first months. Fun but technically rough.",
    "art": "/art/n64/Cruis-n-USA--U---V1.2-----.jpg",
    "releases": [
     {
@@ -12381,7 +11845,6 @@
    "rating": 5,
    "sales": "4.88M",
    "desc": "Kart racing with planes and hovercrafts. Adventure mode, boss races — better than Mario Kart 64 say some.",
-   "facts": [],
    "art": "/art/n64/Diddy-Kong-Racing--U---M2---V1.1-----.jpg",
    "releases": [
     {
@@ -12444,17 +11907,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 4,
    "sales": "5.27M",
-   "desc": "The Expansion Pak game. Five Kongs, hundreds of collectibles.",
-   "facts": [
-    {
-     "icon": "🎮",
-     "text": "The original Smash Bros. had a $200,000 budget — tiny even by 1999 standards. HAL Laboratory made it as a passion project. Its sequel Melee had a budget 30 times larger."
-    },
-    {
-     "icon": "📦",
-     "text": "Donkey Kong 64 came bundled with the Expansion Pak, the memory upgrade it needs to run."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Donkey-Kong-64--U-----.jpg",
    "releases": [
     {
@@ -12518,7 +11971,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Brilliant motocross racer. Track editor, great physics. Slept on.",
-   "facts": [],
    "art": "/art/n64/Excitebike-64--U-----.jpg",
    "releases": [
     {
@@ -12582,7 +12034,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Licensed F1 racing. Solid sim for its time.",
-   "facts": [],
    "art": "/art/n64/F-1-World-Grand-Prix--U-----.jpg",
    "releases": [
     {
@@ -12645,13 +12096,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "1.07M",
-   "desc": "30 racers at 60fps. Death Race mode. The fastest game on N64.",
-   "facts": [
-    {
-     "icon": "🏁",
-     "text": "F-Zero X puts 30 cars on the track at 60 frames per second. Nintendo kept the speed by stripping detail out of the scenery."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/F-ZERO-X--U-----.jpg",
    "releases": [
     {
@@ -12718,17 +12163,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 5,
    "sales": "8.09M",
-   "desc": "The FPS that proved consoles could do shooters. Four-player split-screen legends were made here.",
-   "facts": [
-    {
-     "icon": "🎭",
-     "text": "GoldenEye 007 was developed by Rare with a team of mostly inexperienced programmers, many of whom had never made a game before. It reinvented the FPS for consoles and sold 8 million copies."
-    },
-    {
-     "icon": "🕹️",
-     "text": "GoldenEye four-player split-screen essentially created the console FPS deathmatch genre. The Facility bathroom became the most disputed multiplayer map in gaming history. Odd Job was considered cheating."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/GoldenEye-007--U-----.jpg",
    "releases": [
     {
@@ -12773,8 +12208,7 @@
      "evidence": null,
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
     }
-   ],
-   "homeDesc": "Four-player split-screen legends were made here. The FPS that proved consoles could do shooters."
+   ]
   },
   {
    "id": "hey-you-pikachu-n64",
@@ -12790,7 +12224,6 @@
    "rating": 2,
    "sales": "1.08M",
    "desc": "Talk to Pikachu with a microphone. A novelty that wore off quickly.",
-   "facts": [],
    "art": "/art/n64/Hey-You--Pikachu---U-----.jpg",
    "releases": [
     {
@@ -12847,7 +12280,6 @@
    "rating": 4,
    "sales": null,
    "desc": "The rival to FIFA. Many preferred ISS for its gameplay.",
-   "facts": [],
    "art": "/art/n64/International-Superstar-Soccer-64--U-----.jpg",
    "releases": [
     {
@@ -12910,13 +12342,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 4,
    "sales": "1.06M",
-   "desc": "Rare's TPS with a dark twist. Three characters, interconnected worlds.",
-   "facts": [
-    {
-     "icon": "🤖",
-     "text": "Jet Force Gemini was made by Rare. A second player can join in as Floyd, a floating robot who follows the hero."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Jet-Force-Gemini--U-----.jpg",
    "releases": [
     {
@@ -12979,7 +12405,6 @@
    "rating": 4,
    "sales": "1.87M",
    "desc": "Kirby's only N64 outing. Power combination system is brilliant.",
-   "facts": [],
    "art": "/art/n64/Kirby-64---The-Crystal-Shards--U-----.jpg",
    "releases": [
     {
@@ -13043,7 +12468,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Kobe at his peak, in a surprisingly good NBA sim.",
-   "facts": [],
    "art": "/art/n64/Kobe-Bryant-s-NBA-Courtside--U-----.jpg",
    "releases": [
     {
@@ -13108,8 +12532,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "3.36M",
-   "desc": "Three-day loop, dark themes, 24 masks. Divisive at launch, beloved today.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Legend-of-Zelda--The---Majora-s-Mask--U-----.jpg",
    "releases": [
     {
@@ -13177,8 +12600,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "7.6M",
-   "desc": "The greatest game ever made. Z-targeting, Hyrule Field, the Temple of Time. Changed everything.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Legend-of-Zelda--The---Ocarina-of-Time---Master-Quest--U---GC-----.jpg",
    "releases": [
     {
@@ -13223,8 +12645,7 @@
      "evidence": null,
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
     }
-   ],
-   "homeDesc": "The greatest game ever made. Z-targeting, Hyrule Field, the Temple of Time."
+   ]
   },
   {
    "id": "mario-golf-n64",
@@ -13239,8 +12660,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "1.42M",
-   "desc": "Camelot bring their magic to the fairway. Brilliant golf RPG.",
-   "facts": [],
+   "desc": "Camelot bring their magic to the fairway. Easy to pick up, hard to put down.",
    "art": "/art/n64/Mario-Golf--U-----.jpg",
    "releases": [
     {
@@ -13306,13 +12726,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "9.87M",
-   "desc": "Rainbow Road. Blue shells. Four-player chaos. The best-selling N64 racer.",
-   "facts": [
-    {
-     "icon": "🏎️",
-     "text": "Mario Kart 64 introduced four-player split-screen racing to the series. Its Battle Mode — last man standing — became a defining social gaming experience that kept the N64 at parties for years."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Mario-Kart-64--U-----.jpg",
    "releases": [
     {
@@ -13354,8 +12768,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Kart_64"
     }
-   ],
-   "homeDesc": "Rainbow Road. Blue shells. Four-player chaos. 9.87 million sold."
+   ]
   },
   {
    "id": "mario-party-n64",
@@ -13370,8 +12783,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "2.7M",
-   "desc": "The friendship destroyer. 50-turn boards, brutal minigames, blisters from rotating the stick.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Mario-Party--U----- (1).jpg",
    "releases": [
     {
@@ -13435,7 +12847,6 @@
    "rating": 4,
    "sales": "2.49M",
    "desc": "Themed boards, better minigames. Refined the formula significantly.",
-   "facts": [],
    "art": "/art/n64/Mario-Party-2--U-----.jpg",
    "releases": [
     {
@@ -13493,7 +12904,6 @@
    "rating": 4,
    "sales": "1.92M",
    "desc": "The last N64 Mario Party. Duel mode added. Rare and expensive today.",
-   "facts": [],
    "art": "/art/n64/Mario-Party-3--U-----.jpg",
    "releases": [
     {
@@ -13550,8 +12960,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "2.89M",
-   "desc": "Camelot perfects the formula. RPG mode, tight controls, still playable today.",
-   "facts": [],
+   "desc": "Camelot take Mario onto the court. Simple controls, and brilliant with four players.",
    "art": "/art/n64/Mario-Tennis--U-----.jpg",
    "releases": [
     {
@@ -13609,7 +13018,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Stealth action based on the film. Ambitious for its time.",
-   "facts": [],
    "art": "/art/n64/Mission-Impossible--U-----.jpg",
    "releases": [
     {
@@ -13666,7 +13074,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Classic Namco arcade games in one cartridge. Pac-Man, Galaga, Dig Dug.",
-   "facts": [],
    "art": "/art/n64/Namco-Museum-64--U-----.jpg",
    "releases": [
     {
@@ -13720,8 +13127,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "2.68M",
-   "desc": "Mario meets turn-based RPG. Charming, funny, and a genuine classic.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Paper-Mario--U-----.jpg",
    "releases": [
     {
@@ -13778,8 +13184,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 5,
    "sales": "3.2M",
-   "desc": "GoldenEye's spiritual successor. Joanna Dark, dual-wielding, incredible multiplayer bots.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Perfect-Dark--U---V1.1-----.jpg",
    "releases": [
     {
@@ -13833,8 +13238,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "1.12M",
-   "desc": "N64 launch title. Hang gliding, rocketbelt, gyrocopter — a serene showcase of the hardware.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Pilotwings-64--U-----.jpg",
    "releases": [
     {
@@ -13891,8 +13295,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "5.45M",
-   "desc": "Your Game Boy Pokémon in 3D. Stadium Cup, Gym Leader Castle. Essential with a Transfer Pak.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/Pokemon-Stadium--U---V1.1-----.jpg",
    "releases": [
     {
@@ -13950,7 +13353,6 @@
    "rating": 4,
    "sales": "3.28M",
    "desc": "All 251 Pokémon, more modes, mini-games. The definitive Stadium experience.",
-   "facts": [],
    "art": "/art/n64/Pokemon-Stadium-2--U-----.jpg",
    "releases": [
     {
@@ -14008,7 +13410,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Quirky snowboard racer with weapons. Cult classic charm.",
-   "facts": [],
    "art": "/art/n64/Snowboard-Kids--U-----.jpg",
    "releases": [
     {
@@ -14071,8 +13472,7 @@
    "publisher": "Acclaim",
    "rating": 2,
    "sales": null,
-   "desc": "South Park humour, FPS gameplay. Funny for fans, thin on substance.",
-   "facts": [],
+   "desc": null,
    "art": "/art/n64/South-Park--U-----.jpg",
    "releases": [
     {
@@ -14129,7 +13529,6 @@
    "rating": 2,
    "sales": null,
    "desc": "Kart racing in South Park. Decent licenced fun.",
-   "facts": [],
    "art": "/art/n64/South-Park-Rally--U-----.jpg",
    "releases": [
     {
@@ -14185,17 +13584,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "4M",
-   "desc": "DO A BARREL ROLL! Rumble Pak pack-in. Multiple routes, expert path. A masterclass in rail shooting.",
-   "facts": [
-    {
-     "icon": "🌌",
-     "text": "Star Fox 64 introduced the Rumble Pak — the first force-feedback accessory for a home console. Nintendo packed one in the box, making it the first game most players experienced with physical feedback."
-    },
-    {
-     "icon": "✈️",
-     "text": "Star Fox 64 branching mission structure — completing levels differently leads to different routes — was one of the first examples of meaningful player agency over narrative path in an action game."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Star-Fox-64--U---V1.1-----.jpg",
    "releases": [
     {
@@ -14258,8 +13647,7 @@
    "publisher": "LucasArts/Factor 5",
    "rating": 4,
    "sales": "3.01M",
-   "desc": "Tight starfighter action. Dogfights above Hoth, Tatooine, Endor. Great with Expansion Pak.",
-   "facts": [],
+   "desc": "Starfighter missions flown for Luke Skywalker's squadron. It looks sharper with the Expansion Pak.",
    "art": "/art/n64/Star-Wars---Rogue-Squadron--U---M3-----.jpg",
    "releases": [
     {
@@ -14313,8 +13701,7 @@
    "publisher": "LucasArts",
    "rating": 3,
    "sales": "1.5M",
-   "desc": "Launch title set between ESB and ROTJ. Hoth Battle of Echo Base opener was jaw-dropping in 1996.",
-   "facts": [],
+   "desc": "Set around The Empire Strikes Back, and it opens with the Battle of Hoth. One of the early N64 games everybody seemed to rent.",
    "art": "/art/n64/Star-Wars---Shadows-of-the-Empire--U---V1.2-----.jpg",
    "releases": [
     {
@@ -14371,7 +13758,6 @@
    "rating": 4,
    "sales": "3.12M",
    "desc": "Pod racing from The Phantom Menace. Blistering speed. One of the best racing games on N64.",
-   "facts": [],
    "art": "/art/n64/Star-Wars-Episode-I---Racer--U-----.jpg",
    "releases": [
     {
@@ -14432,13 +13818,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "11.91M",
-   "desc": "The game that invented 3D platforming. 120 stars, Bowser battles, Jolly Roger Bay. A perfect game.",
-   "facts": [
-    {
-     "icon": "🌟",
-     "text": "Super Mario 64 invented 3D platformer design from scratch. Miyamoto team had no reference points — they were solving problems nobody had solved before. The triple jump and wing cap emerged from pure experimentation."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Super-Mario-64--U-----.jpg",
    "releases": [
     {
@@ -14486,8 +13866,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_64"
     }
-   ],
-   "homeDesc": "The game that invented 3D platforming. 120 stars, Bowser battles. A perfect game."
+   ]
   },
   {
    "id": "super-smash-bros-n64",
@@ -14506,13 +13885,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "5.55M",
-   "desc": "The original crossover brawler. 12 fighters, simple controls, endless depth. A phenomenon.",
-   "facts": [
-    {
-     "icon": "👊",
-     "text": "Super Smash Bros. was developed in secret — Nintendo had serious doubts about whether a crossover fighter could work commercially. The Japan-only test sold so well they rushed a global launch."
-    }
-   ],
+   "desc": null,
    "art": "/art/n64/Super-Smash-Bros.--U-----.jpg",
    "releases": [
     {
@@ -14560,8 +13933,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Super_Smash_Bros._%28video_game%29"
     }
-   ],
-   "homeDesc": "The original crossover brawler. 12 fighters, endless depth."
+   ]
   },
   {
    "id": "tony-hawks-pro-skater-n64",
@@ -14580,7 +13952,6 @@
    "rating": 5,
    "sales": null,
    "desc": "The game that made skateboarding cool. HORSE, 2-minute runs, Goldfinger soundtrack.",
-   "facts": [],
    "art": "/art/n64/Tony-Hawk-s-Pro-Skater--U---V1.1-----.jpg",
    "releases": [
     {
@@ -14642,8 +14013,7 @@
    "publisher": "Acclaim",
    "rating": 4,
    "sales": "1.5M",
-   "desc": "N64 launch title FPS. Cerebral Bore. Foggy but impressive for 1996.",
-   "facts": [],
+   "desc": "Dinosaurs, big guns and a lot of fog. One of the first big shooters on the N64.",
    "art": "/art/n64/Turok---Dinosaur-Hunter--U---V1.2-----.jpg",
    "releases": [
     {
@@ -14697,8 +14067,7 @@
    "publisher": "Acclaim",
    "rating": 4,
    "sales": "1.5M",
-   "desc": "Bigger, bloodier, more expansive. The Cerebral Bore returns. Demanding even by modern standards.",
-   "facts": [],
+   "desc": "Bigger and bloodier than the first, and the game that introduced the Cerebral Bore.",
    "art": "/art/n64/Turok-2---Seeds-of-Evil--U-----.jpg",
    "releases": [
     {
@@ -14755,7 +14124,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Early N64 golf. Solid simulation, modest fun.",
-   "facts": [],
    "art": "/art/n64/Waialae-Country-Club---True-Golf-Classics--U---V1.0-----.jpg",
    "releases": [
     {
@@ -14818,7 +14186,6 @@
    "rating": 5,
    "sales": "2.16M",
    "desc": "Jet-ski racing with stunning water physics. Still looks good. A forgotten gem.",
-   "facts": [],
    "art": "/art/n64/Wave-Race-64--U---V1.1-----.jpg",
    "releases": [
     {
@@ -14875,8 +14242,7 @@
    "publisher": "THQ",
    "rating": 2,
    "sales": null,
-   "desc": "WCW licensed wrestling. Limited roster, basic gameplay.",
-   "facts": [],
+   "desc": "WCW wrestling from the Monday Night Wars. Not a patch on the AKI games.",
    "art": "/art/n64/WCW-Nitro--U-----.jpg",
    "releases": [
     {
@@ -14938,7 +14304,6 @@
    "rating": 4,
    "sales": "1.8M",
    "desc": "AKI's wrestling engine at its peak pre-WWF. Hollywood Hogan, nWo at full force.",
-   "facts": [],
    "art": "/art/n64/WCW-nWo-Revenge--U-----.jpg",
    "releases": [
     {
@@ -14995,7 +14360,6 @@
    "rating": 5,
    "sales": "1.5M",
    "desc": "The greatest wrestling game ever made. AKI's engine perfected. Career mode, deep customisation.",
-   "facts": [],
    "art": "/art/n64/WWF-No-Mercy--U---V1.0-----.jpg",
    "releases": [
     {
@@ -15058,7 +14422,6 @@
    "rating": 4,
    "sales": null,
    "desc": "The precursor to No Mercy. The AKI engine arrives on WWF. The Rock, Stone Cold era.",
-   "facts": [],
    "art": "/art/n64/WWF-WrestleMania-2000--U-----.jpg",
    "releases": [
     {
@@ -15122,7 +14485,6 @@
    "rating": 3,
    "sales": "2.52M",
    "desc": "Cute and short but charming. Yoshi collects fruit across storybook levels.",
-   "facts": [],
    "art": "/art/n64/Yoshi-s-Story--U---M2-----.jpg",
    "releases": [
     {
@@ -15183,8 +14545,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "31.37M",
-   "desc": "Gotta catch em all. The phenomenon that swept the world. 151 Pokémon, two versions, one obsession.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Pokemon---Red-Version--USA--Europe-.png",
    "releases": [
     {
@@ -15225,8 +14586,7 @@
      "evidence": null,
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
     }
-   ],
-   "homeDesc": "Gotta catch em all. 151 Pokémon, two versions, one obsession. 31 million sold."
+   ]
   },
   {
    "id": "pokemon-yellow-game-boy",
@@ -15242,7 +14602,6 @@
    "rating": 5,
    "sales": "14.64M",
    "desc": "Pikachu follows you like in the anime. All three starters obtainable. The definitive Gen 1 experience.",
-   "facts": [],
    "art": "/art/gb/pokemon yellow.jpeg",
    "releases": [
     {
@@ -15300,17 +14659,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "35M",
-   "desc": "The game that sold the Game Boy. Bundled in most regions. The greatest puzzle game ever made.",
-   "facts": [
-    {
-     "icon": "🟩",
-     "text": "Tetris was bundled with the Game Boy at launch and is the primary reason the Game Boy won the handheld war against the technically superior Atari Lynx and Sega Game Gear."
-    },
-    {
-     "icon": "📦",
-     "text": "Tetris on Game Boy has sold 35 million copies. Nintendo deal to secure the rights triggered an international legal dispute involving the Soviet government."
-    }
-   ],
+   "desc": null,
    "art": "/art/gb/Tetris--World---Rev-A-.png",
    "releases": [
     {
@@ -15352,8 +14701,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Tetris_%28Game_Boy_video_game%29"
     }
-   ],
-   "homeDesc": "The game that sold the Game Boy. The greatest puzzle game ever made."
+   ]
   },
   {
    "id": "pokemon-gold-and-silver-game-boy",
@@ -15372,8 +14720,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "23.1M",
-   "desc": "Two regions, day/night cycle, 251 Pokémon, the phone system. The greatest Pokémon games ever made.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/pokemon gold and silver.jpg",
    "releases": [
     {
@@ -15415,8 +14762,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver"
     }
-   ],
-   "homeDesc": "Two regions, day/night cycle, 251 Pokémon. The greatest Pokémon games ever made."
+   ]
   },
   {
    "id": "pokemon-crystal-game-boy",
@@ -15432,7 +14778,6 @@
    "rating": 5,
    "sales": "6.39M",
    "desc": "The definitive Gen 2. Suicune storyline, animated sprites, Battle Tower. Crystal is king.",
-   "facts": [],
    "art": "/art/gb/Pokémon Crystal.png",
    "releases": [
     {
@@ -15495,17 +14840,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "18.14M",
-   "desc": "Mario's first handheld adventure. Daisy, Tatanga, and the most portable plumber ever.",
-   "facts": [
-    {
-     "icon": "🎵",
-     "text": "Pokemon Red and Blue were composed by Junichi Masuda using only 4 audio channels. The limited hardware forced creative solutions that resulted in some of the most memorable tunes in gaming history."
-    },
-    {
-     "icon": "🐛",
-     "text": "The famous MissingNo glitch — found by surfing next to Cinnabar Island — was caused by the game reading uninitialized memory. Game Freak knew about it before launch and left it in because it was harmless."
-    }
-   ],
+   "desc": null,
    "art": "/art/gb/Super-Mario-Land--World---Rev-A-.png",
    "releases": [
     {
@@ -15566,8 +14901,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "11.18M",
-   "desc": "Wario debuts. Six worlds across a massive castle. A huge leap over the original.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Super-Mario-Land-2---6-Golden-Coins--USA--Europe---Rev-B-.png",
    "releases": [
     {
@@ -15615,8 +14949,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Land_2%3A_6_Golden_Coins"
     }
-   ],
-   "homeDesc": "Wario debuts. Six worlds across a massive castle."
+   ]
   },
   {
    "id": "dr-mario-game-boy",
@@ -15631,8 +14964,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "5.34M",
-   "desc": "Puzzle perfection on the go. Three viruses, four speeds, infinite replayability.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Dr.-Mario--World---Rev-A-.png",
    "releases": [
     {
@@ -15695,9 +15027,8 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "5.27M",
-   "desc": "Pinball with catching mechanics. Rumble Pak built into the cart. Genuinely great pinball.",
-   "facts": [],
-   "art": "/art/gb/Pokemon pinball.png",
+   "desc": null,
+   "art": "/art/gb/Pokemon Pinball (Game Boy Color).jpg",
    "releases": [
     {
      "region": "US",
@@ -15754,7 +15085,6 @@
    "rating": 5,
    "sales": "5.19M",
    "desc": "Wario's first solo adventure. Collecting coins, defeating bosses, multiple endings based on wealth.",
-   "facts": [],
    "art": "/art/gb/Wario-Land---Super-Mario-Land-3--World-.png",
    "releases": [
     {
@@ -15812,17 +15142,7 @@
    "publisher": "HAL/Nintendo",
    "rating": 4,
    "sales": "5.13M",
-   "desc": "Kirby's debut. No copy ability yet, but charming, accessible, and short enough to be perfect.",
-   "facts": [
-    {
-     "icon": "💤",
-     "text": "Kirby Dream Land was designed to be completable by anyone — director Masahiro Sakurai was 19 when he made it. He said the design philosophy was games should be for everyone."
-    },
-    {
-     "icon": "🎮",
-     "text": "Kirby was originally a placeholder character — a simple white blob Sakurai drew to test mechanics. The team grew so attached that it became the final design. Pink was added when Nintendo decided it needed to be cute."
-    }
-   ],
+   "desc": null,
    "art": "/art/gb/Kirby-s-Dream-Land--USA--Europe-.png",
    "releases": [
     {
@@ -15876,8 +15196,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land"
     }
-   ],
-   "homeDesc": "Kirby's debut. Charming, accessible and short enough to be perfect."
+   ]
   },
   {
    "id": "donkey-kong-land-game-boy",
@@ -15893,7 +15212,6 @@
    "rating": 4,
    "sales": "5.06M",
    "desc": "DKC gameplay on Game Boy. Impressive pre-rendered sprites on a tiny screen.",
-   "facts": [],
    "art": "/art/gb/Donkey-Kong-Land--USA--Europe-.png",
    "releases": [
     {
@@ -15954,8 +15272,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "6.08M",
-   "desc": "A dream. Koholint Island, the Wind Fish, and an ending that still hits hard. The best handheld Zelda.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Link's_Awakening.png",
    "releases": [
     {
@@ -15997,8 +15314,7 @@
      "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
      "dateEvidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link%27s_Awakening"
     }
-   ],
-   "homeDesc": "A dream. Koholint Island, the Wind Fish. The best handheld Zelda."
+   ]
   },
   {
    "id": "f-1-race-game-boy",
@@ -16013,8 +15329,7 @@
    "publisher": "Nintendo",
    "rating": 3,
    "sales": "4.95M",
-   "desc": "Four-player link cable racing. Surprisingly fun top-down F1 action.",
-   "facts": [],
+   "desc": "Four-player link cable racing with a behind-the-car view. Surprisingly fun.",
    "art": "/art/gb/F-1-Race--World-.png",
    "releases": [
     {
@@ -16072,7 +15387,6 @@
    "rating": 3,
    "sales": "4M",
    "desc": "Match falling enemies using Yoshi egg halves. Simple but addictive puzzle game.",
-   "facts": [],
    "art": "/art/gb/Mario---Yoshi--Europe-.png",
    "releases": [
     {
@@ -16135,17 +15449,7 @@
    "publisher": "Nintendo",
    "rating": 5,
    "sales": "3.71M",
-   "desc": "Far more than an arcade port. 100 levels, new moves, one of the best GB games ever made.",
-   "facts": [
-    {
-     "icon": "🦍",
-     "text": "The Game Boy Donkey Kong is not just an arcade port — it starts as one then expands into a massive 100-level puzzle-platformer. It is widely considered one of the best Game Boy games ever made."
-    },
-    {
-     "icon": "🤸",
-     "text": "DK Game Boy introduced new moves for Mario — handstands, cartwheels, somersaults — that appeared nowhere else in the Mario canon. The game invented the Mario vs Donkey Kong sub-series that ran for 20 years."
-    }
-   ],
+   "desc": null,
    "art": "/art/gb/Donkey-Kong--World---Rev-A-.png",
    "releases": [
     {
@@ -16200,7 +15504,6 @@
    "rating": 4,
    "sales": "3.42M",
    "desc": "Animal friends join Kirby. Rick, Kine and Coo. Dark Matter appears for the first time.",
-   "facts": [],
    "art": "/art/gb/Kirby-s-Dream-Land-2--USA--Europe-.png",
    "releases": [
     {
@@ -16257,8 +15560,7 @@
    "publisher": "Rare/Nintendo",
    "rating": 4,
    "sales": "3.34M",
-   "desc": "Kremland on a tiny screen. Remarkable port of DKC2's levels with new challenges.",
-   "facts": [],
+   "desc": "Diddy and Dixie on a tiny screen, based on Donkey Kong Country 2 but with its own level layouts.",
    "art": "/art/gb/Donkey-Kong-Land-2--USA--Europe-.png",
    "releases": [
     {
@@ -16316,7 +15618,6 @@
    "rating": 5,
    "sales": "3.3M",
    "desc": "Wario is invincible. Time your reactions to enemy attacks. One of the greatest GBC games.",
-   "facts": [],
    "art": "/art/gb/wario land 3.jpeg",
    "releases": [
     {
@@ -16374,7 +15675,6 @@
    "rating": 4,
    "sales": "3M",
    "desc": "Three pinball tables based on Dream Land bosses. Surprisingly deep and satisfying.",
-   "facts": [],
    "art": "/art/gb/Kirby-s-Pinball-Land--USA--Europe-.png",
    "releases": [
     {
@@ -16431,8 +15731,7 @@
    "publisher": "Nintendo",
    "rating": 2,
    "sales": "4.01M",
-   "desc": "Simple golf on the go. One of the original Game Boy launch titles.",
-   "facts": [],
+   "desc": "Simple golf on the go, and one of the first Game Boy games.",
    "art": "/art/gb/Golf--World-.png",
    "releases": [
     {
@@ -16486,8 +15785,7 @@
    "publisher": "Nintendo",
    "rating": 2,
    "sales": "3.2M",
-   "desc": "Four-player link cable tennis. Basic but a showcase for Game Boy multiplayer.",
-   "facts": [],
+   "desc": "Simple two-player tennis over the link cable, with Mario in the umpire's chair.",
    "art": "/art/gb/Tennis--World-.png",
    "releases": [
     {
@@ -16541,8 +15839,7 @@
    "publisher": "Nintendo",
    "rating": 2,
    "sales": null,
-   "desc": "Breakout clone with Mario. A launch title that was already looking dated.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Alleyway--World-.png",
    "releases": [
     {
@@ -16599,17 +15896,7 @@
    "publisher": "Nintendo",
    "rating": 4,
    "sales": "1.65M",
-   "desc": "Samus hunts Metroids on SR388. Dark, isolated, and brilliant. The hardest to find on original hardware.",
-   "facts": [
-    {
-     "icon": "🕹️",
-     "text": "Metroid II takes place on planet SR388 — the Metroid homeworld. It is the only game featuring Samus systematically hunting and exterminating an entire species. Critics noted the moral weight even in 1991."
-    },
-    {
-     "icon": "⬛",
-     "text": "Metroid II monochrome aesthetic — dark, oppressive, atmospheric — was partly forced by hardware limitations and partly intentional. It is significantly darker in tone than the original NES Metroid."
-    }
-   ],
+   "desc": null,
    "art": "/art/gb/Metroid-II---Return-of-Samus--World-.png",
    "releases": [
     {
@@ -16667,7 +15954,6 @@
    "rating": 2,
    "sales": null,
    "desc": "Simple baseball launch title. Gets the basics right on a tiny screen.",
-   "facts": [],
    "art": "/art/gb/Baseball--World-.png",
    "releases": [
     {
@@ -16722,7 +16008,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Match rows of cookies. Simple puzzle that works perfectly on the go.",
-   "facts": [],
    "art": "/art/gb/Yoshi-s-Cookie--USA--Europe-.png",
    "releases": [
     {
@@ -16780,7 +16065,6 @@
    "rating": 5,
    "sales": null,
    "desc": "Wario cannot die — he transforms. Multiple endings, hidden levels. Underrated masterpiece.",
-   "facts": [],
    "art": "/art/gb/Wario-Land-II--USA--Europe-.png",
    "releases": [
     {
@@ -16836,8 +16120,7 @@
    "publisher": "Capcom",
    "rating": 5,
    "sales": null,
-   "desc": "Scrooge McDuck's Game Boy adventure. Near-perfect port of the NES classic.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Duck-Tales--USA-.png",
    "releases": [
     {
@@ -16901,7 +16184,6 @@
    "rating": 4,
    "sales": null,
    "desc": "The first RPG on Game Boy. SaGa series in disguise. Monster recruitment, weapon degradation.",
-   "facts": [],
    "art": "/art/gb/Final-Fantasy-Legend--The--USA-.png",
    "releases": [
     {
@@ -16964,7 +16246,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Flash-based Tetris variant. Divisive follow-up to the classic.",
-   "facts": [],
    "art": "/art/gb/Tetris-2--USA-.png",
    "releases": [
     {
@@ -17022,7 +16303,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Classic Game & Watch mini-games with modern Mario skins. Brilliant nostalgia.",
-   "facts": [],
    "art": "/art/gb/Game---Watch-Gallery--USA---Rev-A-.png",
    "releases": [
     {
@@ -17079,8 +16359,7 @@
    "publisher": "Nintendo",
    "rating": 3,
    "sales": null,
-   "desc": "Vertical shoot-em-up launch title. Simple and clean.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Solar-Striker--World-.png",
    "releases": [
     {
@@ -17143,13 +16422,7 @@
    "publisher": "Nintendo",
    "rating": 3,
    "sales": null,
-   "desc": "Claim territory without touching the Qix. Addictive arcade puzzle.",
-   "facts": [
-    {
-     "icon": "🎮",
-     "text": "The Game Boy version of Qix was published by Nintendo, and Mario turns up in its cutscenes."
-    }
-   ],
+   "desc": null,
    "art": "/art/gb/Qix--World-.png",
    "releases": [
     {
@@ -17212,8 +16485,7 @@
    "publisher": "Nintendo",
    "rating": 3,
    "sales": null,
-   "desc": "Top-down RC racing. Four-player link cable. Rare's second Game Boy title.",
-   "facts": [],
+   "desc": "Radio-controlled car racing from Rare, with four-player link cable support.",
    "art": "/art/gb/Super-R.C.-Pro-Am--USA--Europe-.png",
    "releases": [
     {
@@ -17270,7 +16542,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Dixie Kong and Kiddy Kong on Game Boy. Solid end to the Land trilogy.",
-   "facts": [],
    "art": "/art/gb/Donkey-Kong-Land-III--USA--Europe---Rev-A-.png",
    "releases": [
     {
@@ -17326,8 +16597,7 @@
    "publisher": "Kemco",
    "rating": 3,
    "sales": null,
-   "desc": "Puzzle platformer collecting carrots. Surprisingly popular franchise starter.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Bugs-Bunny--The---Crazy-Castle--USA--Europe-.png",
    "releases": [
     {
@@ -17389,8 +16659,7 @@
    "publisher": "Kemco",
    "rating": 3,
    "sales": null,
-   "desc": "More Crazy Castle puzzle action. Same formula, new levels.",
-   "facts": [],
+   "desc": "More Crazy Castle puzzle action. This time you are hunting for keys.",
    "art": "/art/gb/Bugs-Bunny--The---Crazy-Castle-II--USA-.png",
    "releases": [
     {
@@ -17447,8 +16716,7 @@
    "publisher": "Capcom",
    "rating": 3,
    "sales": null,
-   "desc": "Mickey Mouse chases Pete through a hazardous world. Capcom licensed platformer.",
-   "facts": [],
+   "desc": "Pete has run off with the present Mickey bought for Minnie. Off you go.",
    "art": "/art/gb/Mickey-s-Chase--USA-.png",
    "releases": [
     {
@@ -17512,7 +16780,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Ariel's underwater adventure. Capcom's Disney series reaches the Game Boy.",
-   "facts": [],
    "art": "/art/gb/Little-Mermaid--The--USA-.png",
    "releases": [
     {
@@ -17568,8 +16835,7 @@
    "publisher": "Capcom",
    "rating": 4,
    "sales": null,
-   "desc": "Rare sequel to the classic. Scrooge returns. Harder to find than the original.",
-   "facts": [],
+   "desc": "The sequel to the classic. Scrooge returns, and it is harder to find than the original.",
    "art": "/art/gb/Duck-Tales-2--USA-.png",
    "releases": [
     {
@@ -17626,7 +16892,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Mega Man's first handheld. Four bosses from MM1, four from MM2. Rock solid.",
-   "facts": [],
    "art": "/art/gb/Megaman---Dr.-Wily-s-Revenge--USA-.png",
    "releases": [
     {
@@ -17689,8 +16954,7 @@
    "publisher": "Capcom",
    "rating": 4,
    "sales": null,
-   "desc": "Second GB Mega Man. Five stages, great boss roster.",
-   "facts": [],
+   "desc": "The second Game Boy Mega Man, with bosses borrowed from Mega Man 2 and 3 on the NES.",
    "art": "/art/gb/Megaman-II--USA-.png",
    "releases": [
     {
@@ -17746,8 +17010,7 @@
    "publisher": "Capcom",
    "rating": 3,
    "sales": null,
-   "desc": "Mickey battles enemies with a magic wand. Capcom's Disney charm on the go.",
-   "facts": [],
+   "desc": "A puzzle platformer in which Mickey has to rescue his friends from a castle.",
    "art": "/art/gb/Mickey-Mouse---Magic-Wand--USA--Europe-.png",
    "releases": [
     {
@@ -17801,8 +17064,7 @@
    "publisher": "Acclaim",
    "rating": 3,
    "sales": null,
-   "desc": "GET OVER HERE — on a tiny screen. Impressive port, limited by the hardware.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Mortal-Kombat--USA--Europe-.png",
    "releases": [
     {
@@ -17856,8 +17118,7 @@
    "publisher": "Nintendo",
    "rating": 3,
    "sales": null,
-   "desc": "Top-down Bond adventure. Stealth, gadgets, and licensed thrills on the go.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/James-Bond-007--USA--Europe-.png",
    "releases": [
     {
@@ -17911,8 +17172,7 @@
    "publisher": "Capcom",
    "rating": 3,
    "sales": null,
-   "desc": "Hadouken on four buttons. Impressive that it works at all. A technical achievement.",
-   "facts": [],
+   "desc": null,
    "art": "/art/gb/Street-Fighter-II--USA--Europe---Rev-A-.png",
    "releases": [
     {
@@ -17969,7 +17229,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Smurf platformer. Inoffensive licensed fun.",
-   "facts": [],
    "art": "/art/gb/Smurfs--The--USA--Europe---En-Fr-De---Rev-A-.png",
    "releases": [
     {
@@ -18030,7 +17289,6 @@
    "rating": 3,
    "sales": null,
    "desc": "The arcade classic on Game Boy. Multiple modes keep it fresh.",
-   "facts": [],
    "art": "/art/gb/Space-Invaders--USA-.png",
    "releases": [
     {
@@ -18085,7 +17343,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Luke Skywalker on Game Boy. Decent licensed action platformer.",
-   "facts": [],
    "art": "/art/gb/Star-Wars--USA--Europe---Rev-A-.png",
    "releases": [
     {
@@ -18146,7 +17403,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Jet ski racing on Game Boy. Four-player link cable. Precursor to the N64 classic.",
-   "facts": [],
    "art": "/art/gb/Wave-Race--USA--Europe-.png",
    "releases": [
     {
@@ -18204,17 +17460,7 @@
    "publisher": "Sony CE",
    "rating": 5,
    "sales": "10.85M",
-   "desc": "The best-selling PS1 game ever. 140 cars, 11 tracks. Defined PlayStation as the adult console.",
-   "facts": [
-    {
-     "icon": "🏎️",
-     "text": "Gran Turismo took 5 years to develop — an eternity in 1990s game development. Kazunori Yamauchi obsession with automotive accuracy was so extreme that Sony nearly cancelled the project twice."
-    },
-    {
-     "icon": "📦",
-     "text": "Gran Turismo is the best-selling PlayStation game ever with 10.85 million copies. It defined PlayStation as the adult console and established Sony dominance in the racing genre for a generation."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Gran Turismo (USA) (v1.1).png",
    "releases": [
     {
@@ -18281,17 +17527,7 @@
    "publisher": "Square / Sony CE",
    "rating": 5,
    "sales": "10.02M",
-   "desc": "Aerith. Sephiroth. Midgar. The JRPG that conquered the West and made RPGs mainstream worldwide.",
-   "facts": [
-    {
-     "icon": "🗡️",
-     "text": "FF7 development team grew to 120 people — the largest in Square history. The move to PlayStation was driven by Sony offering CD-ROM storage, which allowed pre-rendered cutscenes impossible on cartridge."
-    },
-    {
-     "icon": "🌍",
-     "text": "FF7 was the first Final Fantasy released simultaneously worldwide. Square launch transformed the JRPG from a niche import curiosity into a mainstream Western genre."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Final Fantasy VII (USA) (Disc 1).png",
    "releases": [
     {
@@ -18350,8 +17586,7 @@
    "publisher": "Sony CE",
    "rating": 5,
    "sales": "9.37M",
-   "desc": "500 cars, 27 tracks. The PS1 definitive driving experience — a technical marvel on a disc.",
-   "facts": [],
+   "desc": "Around 650 cars across two discs. A technical marvel for the console.",
    "art": "/art/ps1/Gran Turismo 2 (USA) (v1.1) (Disc 1) (Arcade Mode Disc).png",
    "releases": [
     {
@@ -18417,8 +17652,7 @@
    "publisher": "Square / Square EA",
    "rating": 4,
    "sales": "8.6M",
-   "desc": "Junction system, Gunblade, that opening FMV. Divisive but beloved — outsold FF7 on launch week.",
-   "facts": [],
+   "desc": "Junction system, Gunblade, that opening film. Divisive but beloved.",
    "art": "/art/ps1/Final Fantasy VIII (USA) (Disc 1).png",
    "releases": [
     {
@@ -18481,17 +17715,7 @@
    "publisher": "Namco / Sony CE",
    "rating": 5,
    "sales": "8.3M",
-   "desc": "The best 3D fighter of its generation. Hwoarang, Jin, Eddie. Still plays perfectly.",
-   "facts": [
-    {
-     "icon": "🥊",
-     "text": "Tekken 3 sold 8.3 million copies — the fifth best-selling PS1 game ever. Its fluid 3D combat was so far ahead of contemporaries that analysts credited it with establishing PlayStation as the dominant gaming platform."
-    },
-    {
-     "icon": "⚽",
-     "text": "Tekken 3 included a fully playable beach volleyball mini-game and Tekken Ball mode — where players hit a giant ball to damage opponents. These bonus modes consumed as much dev time as several full characters."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Tekken 3 (USA).png",
    "releases": [
     {
@@ -18554,8 +17778,7 @@
    "publisher": "Electronic Arts",
    "rating": 3,
    "sales": "8M",
-   "desc": "Licensed adaptation of the first book. Sold on brand power alone — 8 million copies worldwide.",
-   "facts": [],
+   "desc": "The game of the first book and film, with a Hagrid nobody has ever forgotten.",
    "art": "/art/ps1/Harry Potter and the Sorcerer_s Stone (USA).png",
    "releases": [
     {
@@ -18616,7 +17839,6 @@
    "rating": 5,
    "sales": "7.58M",
    "desc": "Naughty Dog perfected the formula. 25 levels, better controls. PS1's answer to Mario.",
-   "facts": [],
    "art": "/art/ps1/Crash Bandicoot 2 - Cortex Strikes Back (USA).png",
    "releases": [
     {
@@ -18679,7 +17901,6 @@
    "rating": 5,
    "sales": "7.13M",
    "desc": "Vehicles, time travel, 105% completion. The best Crash Bandicoot game by almost every measure.",
-   "facts": [],
    "art": "/art/ps1/Crash Bandicoot - Warped (USA).png",
    "releases": [
     {
@@ -18743,17 +17964,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": "7M",
-   "desc": "Tactical espionage action. Shadow Moses, Meryl, Psycho Mantis. Changed what games could be.",
-   "facts": [
-    {
-     "icon": "📻",
-     "text": "Metal Gear Solid told players to look at the back of the CD case to find Meryl codec frequency. Psycho Mantis read your memory card and commented on your other save files. Genre-defining fourth-wall breaks."
-    },
-    {
-     "icon": "🎬",
-     "text": "MGS director Hideo Kojima spent 30% of the development budget on cinematic cutscenes — unprecedented for 1998. The game sold 7 million copies and proved the investment correct."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Metal Gear Solid (USA) (v1.1) (Disc 1).png",
    "releases": [
     {
@@ -18818,17 +18029,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": "6.82M",
-   "desc": "Sony's mascot contender. Naughty Dog's technical masterpiece that launched the PS1.",
-   "facts": [
-    {
-     "icon": "🐨",
-     "text": "Crash Bandicoot was Sony deliberate attempt to create a Mario rival. Naughty Dog chose a bandicoot because no other franchise had used one. Sony ran billboards taunting Nintendo directly."
-    },
-    {
-     "icon": "💻",
-     "text": "Crash pushed the PS1 so hard that Naughty Dog invented their own compression techniques to fit the game on one disc. The team filed patents on several of their programming innovations."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Crash Bandicoot (USA).png",
    "releases": [
     {
@@ -18882,8 +18083,7 @@
    "publisher": "GT Interactive",
    "rating": 4,
    "sales": "6.27M",
-   "desc": "Pre-GTA open-world driving. Cinematic car chases, that brutal Miami level 1. Hugely ambitious for 1999.",
-   "facts": [],
+   "desc": "Cinematic car chases through four American cities, once you get past that brutal test in the car park.",
    "art": "/art/ps1/Driver - You Are the Wheelman (USA).png",
    "releases": [
     {
@@ -18948,8 +18148,7 @@
    "publisher": "Capcom / Virgin Interactive",
    "rating": 5,
    "sales": "5.77M",
-   "desc": "Leon and Claire. Raccoon City. Two full campaigns, the G-virus. Peak original RE formula.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Resident Evil 2 (Dual Shock Version) (USA) (Disc 1) (Leon Disc).png",
    "releases": [
     {
@@ -19013,7 +18212,6 @@
    "rating": 4,
    "sales": "5.7M",
    "desc": "The fighter that proved PS1 could do arcade quality at home. 25 characters, great endings.",
-   "facts": [],
    "art": "/art/ps1/Tekken 2 (USA).png",
    "releases": [
     {
@@ -19074,7 +18272,6 @@
    "rating": 5,
    "sales": "5.5M",
    "desc": "A love letter to classic Final Fantasy. Zidane, Vivi. The last PS1 Final Fantasy.",
-   "facts": [],
    "art": "/art/ps1/Final Fantasy IX (USA) (v1.1) (Disc 1).png",
    "releases": [
     {
@@ -19138,7 +18335,6 @@
    "rating": 4,
    "sales": "5.2M",
    "desc": "Lara goes to Venice and the Great Wall of China. Bigger and more cinematic than the original.",
-   "facts": [],
    "art": "/art/ps1/Tomb Raider II - Starring Lara Croft (USA) (v1.1).png",
    "releases": [
     {
@@ -19197,17 +18393,7 @@
    "publisher": "Capcom / Virgin Interactive",
    "rating": 5,
    "sales": "5.08M",
-   "desc": "The game that invented survival horror. Jill sandwich. The first zombie dog. Pre-rendered masterpiece.",
-   "facts": [
-    {
-     "icon": "🧟",
-     "text": "The original Resident Evil was inspired by a 1989 Famicom game called Sweet Home. Director Shinji Mikami borrowed its mansion setting, item management system, and door-opening loading screens directly."
-    },
-    {
-     "icon": "🎬",
-     "text": "Resident Evil infamous live-action FMV opening featuring real actors in terrible costumes was replaced with CG for international release. The original version became a beloved artifact of 90s gaming camp."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Resident Evil (USA).png",
    "releases": [
     {
@@ -19261,17 +18447,7 @@
    "publisher": "Sony CE",
    "rating": 5,
    "sales": "4.83M",
-   "desc": "Insomniac's purple dragon. Colourful open worlds, perfect controls, Stewart Copeland soundtrack.",
-   "facts": [
-    {
-     "icon": "🎵",
-     "text": "Spyro the Dragon soundtrack was composed by Stewart Copeland — drummer of The Police. Sony hired a Grammy-winning rock musician to score a children platformer, creating one of the most distinctive PS1 soundtracks."
-    },
-    {
-     "icon": "🦋",
-     "text": "Insomniac Games hid a demo of Crash Bandicoot inside Spyro the Dragon — accessible through a secret area. Finding it became a playground legend passed through word of mouth."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Spyro the Dragon (USA).png",
    "releases": [
     {
@@ -19333,8 +18509,7 @@
    "publisher": "Sony CE",
    "rating": 5,
    "sales": "4.79M",
-   "desc": "Better than Mario Kart 64, say many. Adventure mode, boosting system, brilliant track design.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/CTR - Crash Team Racing (USA).png",
    "releases": [
     {
@@ -19403,7 +18578,6 @@
    "rating": 4,
    "sales": "4.11M",
    "desc": "The seventh mainline Dragon Quest. Japan's most beloved RPG series at its PS1 peak.",
-   "facts": [],
    "art": "/art/ps1/Dragon Quest VII.png",
    "releases": [
     {
@@ -19460,7 +18634,6 @@
    "rating": 4,
    "sales": "4M",
    "desc": "Limbless platformer with a painterly art style. Famously difficult final world. Ubisoft's first icon.",
-   "facts": [],
    "art": "/art/ps1/Rayman.jpg",
    "releases": [
     {
@@ -19517,7 +18690,6 @@
    "rating": 4,
    "sales": "3.5M",
    "desc": "Rescue 99 Mudokons from a meat-processing factory. Dark, funny, brutally difficult. GameSpeak system.",
-   "facts": [],
    "art": "/art/ps1/Oddworld - Abe_s Oddysee (USA) (v1.1).png",
    "releases": [
     {
@@ -19574,8 +18746,7 @@
    "publisher": "Activision",
    "rating": 5,
    "sales": "3.5M",
-   "desc": "Two-minute runs, combo chains, Goldfinger. Changed games forever. The definitive PS1 sports game.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Tony Hawk_s Pro Skater (USA).png",
    "releases": [
     {
@@ -19647,7 +18818,6 @@
    "rating": 4,
    "sales": "3.5M",
    "desc": "S.T.A.R.S.! Nemesis pursuing Jill through a burning Raccoon City. Fear redefined.",
-   "facts": [],
    "art": "/art/ps1/Resident Evil 3 - Nemesis (USA).png",
    "releases": [
     {
@@ -19711,7 +18881,6 @@
    "rating": 4,
    "sales": "3.45M",
    "desc": "Bigger worlds, more NPCs, better mini-games. A worthy follow-up that improved on every element.",
-   "facts": [],
    "art": "/art/ps1/Spyro 2 - Ripto_s Rage (USA).png",
    "releases": [
     {
@@ -19767,8 +18936,7 @@
    "publisher": "Hasbro Interactive",
    "rating": 3,
    "sales": "3.37M",
-   "desc": "3D reimagining of the arcade classic. Sold entirely on nostalgia and massive marketing spend.",
-   "facts": [],
+   "desc": "A 3D reimagining of the arcade classic.",
    "art": "/art/ps1/Frogger (USA).png",
    "releases": [
     {
@@ -19831,7 +18999,6 @@
    "rating": 5,
    "sales": "3.28M",
    "desc": "The trilogy finale. Dragon eggs, Sheila the kangaroo. Insomniac's most ambitious PS1 title.",
-   "facts": [],
    "art": "/art/ps1/Spyro - Year of the Dragon (USA) (v1.1).png",
    "releases": [
     {
@@ -19896,7 +19063,6 @@
    "rating": 5,
    "sales": "3.15M",
    "desc": "Manual trick, Create-a-Park, Rage Against the Machine. Often called the greatest game ever made.",
-   "facts": [],
    "art": "/art/ps1/Tony Hawk_s Pro Skater 2 (USA).png",
    "releases": [
     {
@@ -19958,8 +19124,7 @@
    "publisher": "Fox Interactive",
    "rating": 3,
    "sales": "3M",
-   "desc": "Croc the crocodile saves his friends. Early 3D platformer that sold well on marketing muscle.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Croc - Legend of the Gobbos (USA).png",
    "releases": [
     {
@@ -20020,7 +19185,6 @@
    "rating": 3,
    "sales": "2.85M",
    "desc": "Bigger sequel with Chicago, Havana, Rio. Added on-foot sections that nobody asked for.",
-   "facts": [],
    "art": "/art/ps1/Driver 2 (USA) (v1.1) (Disc 1).png",
    "releases": [
     {
@@ -20077,7 +19241,6 @@
    "rating": 3,
    "sales": "2.51M",
    "desc": "Ancient Egypt card duelling. Brutally difficult and completely addictive for fans of the anime.",
-   "facts": [],
    "art": "/art/ps1/Yu-Gi-Oh! - Forbidden Memories (USA).png",
    "releases": [
     {
@@ -20135,7 +19298,6 @@
    "rating": 4,
    "sales": "2.4M",
    "desc": "Resident Evil but with dinosaurs. Regina vs the T-Rex. Terrifying and brilliantly paced.",
-   "facts": [],
    "art": "/art/ps1/Dino Crisis (USA) (v1.1).png",
    "releases": [
     {
@@ -20204,8 +19366,7 @@
    "publisher": "Namco / Sony CE",
    "rating": 3,
    "sales": "2.39M",
-   "desc": "Classic Namco arcade collection. Pac-Man, Galaga and others brought to PlayStation.",
-   "facts": [],
+   "desc": "Another Namco arcade collection, this one with Ms. Pac-Man, Galaxian and Dig Dug.",
    "art": "/art/ps1/Namco Museum Vol. 3 (USA).png",
    "releases": [
     {
@@ -20264,7 +19425,6 @@
    "rating": 4,
    "sales": "2.36M",
    "desc": "Known as Hot Shots Golf in North America. Deceptively deep golf game. Camelot at their best.",
-   "facts": [],
    "art": "/art/ps1/Everybodys Golf.png",
    "releases": [
     {
@@ -20320,17 +19480,7 @@
    "publisher": "Square / Sony CE",
    "rating": 5,
    "sales": "2.27M",
-   "desc": "The deepest strategy RPG on PS1. Ivalice, job system, the War of the Lions. A masterpiece.",
-   "facts": [
-    {
-     "icon": "🎲",
-     "text": "Final Fantasy Tactics was directed by Yasumi Matsuno, who also created Vagrant Story and FF12. Its complex political narrative — inspired by the Wars of the Roses — was unprecedented for a strategy RPG in 1997."
-    },
-    {
-     "icon": "📉",
-     "text": "FFT sold only 2.27 million copies — modest for Square. Its gameplay was considered too complex for mainstream audiences. Today it is regarded as one of the greatest strategy RPGs ever made."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Final Fantasy Tactics (USA).png",
    "releases": [
     {
@@ -20387,7 +19537,6 @@
    "rating": 3,
    "sales": "2.23M",
    "desc": "PS1 launch-era flight combat. Namco's first air ace series entry on PlayStation.",
-   "facts": [],
    "art": "/art/ps1/Air Combat (USA).png",
    "releases": [
     {
@@ -20444,8 +19593,7 @@
    "publisher": "Acclaim Entertainment",
    "rating": 3,
    "sales": "2.2M",
-   "desc": "WWE wrestling from the Attitude Era. Stone Cold Steve Austin on the cover.",
-   "facts": [],
+   "desc": "WWF wrestling from the Attitude Era, with Stone Cold Steve Austin on the cover.",
    "art": "/art/ps1/WWF War Zone (USA) (v1.1).png",
    "releases": [
     {
@@ -20509,8 +19657,7 @@
    "publisher": "Activision",
    "rating": 4,
    "sales": "2.11M",
-   "desc": "Revert move, online play on PS2. The last genuinely great entry in the original run.",
-   "facts": [],
+   "desc": "The one that added the revert, so you could keep a combo going out of a half-pipe.",
    "art": "/art/ps1/Tony Hawk_s Pro Skater 3 (USA).png",
    "releases": [
     {
@@ -20564,8 +19711,7 @@
    "publisher": "Midway / GT Interactive",
    "rating": 3,
    "sales": "2.01M",
-   "desc": "Every MK fighter in one place. Fatalities, Babalities, the works. Ultimate fan service.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Mortal Kombat Trilogy (USA) (v1.1).png",
    "releases": [
     {
@@ -20622,7 +19768,6 @@
    "rating": 3,
    "sales": "2M",
    "desc": "Japan-only horse racing management sim. Massive in Japan, completely unknown elsewhere.",
-   "facts": [],
    "art": "/art/ps1/Derby Stallion.png",
    "releases": [
     {
@@ -20676,17 +19821,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": "2M",
-   "desc": "The fog, the rust, the radio static. Harry Mason searching for his daughter. Horror redefined.",
-   "facts": [
-    {
-     "icon": "📻",
-     "text": "Silent Hill iconic static radio — crackling when enemies are near — was a practical solution. The PS1 could not render enemies at distance, so Konami invented an audio cue to warn players of what they could not see."
-    },
-    {
-     "icon": "🌫️",
-     "text": "The omnipresent fog in Silent Hill was a hardware fix — the PS1 struggled to render the town in full. Director Keiichiro Toyama turned the technical constraint into the game most iconic visual element."
-    }
-   ],
+   "desc": null,
    "art": "/art/ps1/Silent Hill (USA) (v1.1).png",
    "releases": [
     {
@@ -20749,8 +19884,7 @@
    "publisher": "Hasbro Interactive",
    "rating": 3,
    "sales": "2M",
-   "desc": "Follow-up to the surprise PS1 hit. Swamps, lily pads, more nostalgic arcade action.",
-   "facts": [],
+   "desc": "The follow-up to the PlayStation hit, and more fun than the first.",
    "art": "/art/ps1/Frogger 2 - Swampy_s Revenge (USA).png",
    "releases": [
     {
@@ -20807,7 +19941,6 @@
    "rating": 4,
    "sales": "1.94M",
    "desc": "Square's cinematic action-RPG. New York, mitochondria, Aya Brea. A unique genre hybrid.",
-   "facts": [],
    "art": "/art/ps1/Parasite Eve (USA) (Disc 1).png",
    "releases": [
     {
@@ -20864,7 +19997,6 @@
    "rating": 4,
    "sales": "1.94M",
    "desc": "The wrestling game that defined the Attitude Era. Brilliant create-a-superstar and story mode.",
-   "facts": [],
    "art": "/art/ps1/WWF Smackdown! (USA) [SLUS-00927].png",
    "releases": [
     {
@@ -20934,7 +20066,6 @@
    "rating": 4,
    "sales": "1.92M",
    "desc": "Bigger roster, deeper season mode. The definitive SmackDown game on PS1.",
-   "facts": [],
    "art": "/art/ps1/WWF SmackDown! 2 - Know Your Role (USA).png",
    "releases": [
     {
@@ -20998,7 +20129,6 @@
    "rating": 3,
    "sales": "1.9M",
    "desc": "Crash Bandicoot takes on Mario Party. Mini-game collection with the whole cast.",
-   "facts": [],
    "art": "/art/ps1/Crash Bash (USA).png",
    "releases": [
     {
@@ -21054,8 +20184,7 @@
    "publisher": "Activision",
    "rating": 4,
    "sales": "1.85M",
-   "desc": "Web-slinging through New York. Neversoft fresh off THPS. Stan Lee narrates. Brilliant fun.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Spider-Man (USA).png",
    "releases": [
     {
@@ -21115,8 +20244,7 @@
    "publisher": "Namco / Sony CE",
    "rating": 3,
    "sales": "1.82M",
-   "desc": "The first Namco Museum collection. Pac-Man, Galaga, Dig Dug. Sold to nostalgic parents everywhere.",
-   "facts": [],
+   "desc": "The first Namco Museum collection, with Pac-Man, Galaga and Pole Position.",
    "art": "/art/ps1/Namco Museum Vol. 1 (USA).png",
    "releases": [
     {
@@ -21173,8 +20301,7 @@
    "publisher": "Jaleco / JVC",
    "rating": 3,
    "sales": "1.77M",
-   "desc": "Tetris with an added puzzle mode. Solid but unremarkable — sold on the Tetris brand alone.",
-   "facts": [],
+   "desc": "Tetris with an added puzzle mode, in which you clear a path for a small professor.",
    "art": "/art/ps1/Tetris Plus (USA).png",
    "releases": [
     {
@@ -21231,8 +20358,7 @@
    "publisher": "989 Studios / Sony CE",
    "rating": 4,
    "sales": "1.75M",
-   "desc": "Gabe Logan vs the Agency. Taser kills, cinematic missions. PS1's answer to Splinter Cell.",
-   "facts": [],
+   "desc": "Gabe Logan and his alarming taser. One of the PlayStation's best stealth-action games.",
    "art": "/art/ps1/Syphon Filter (USA) (v1.1).png",
    "releases": [
     {
@@ -21301,7 +20427,6 @@
    "rating": 4,
    "sales": "1.74M",
    "desc": "Vehicular combat carnage. Calypso's wish-granting, Sweet Tooth's ice cream truck. Iconic.",
-   "facts": [],
    "art": "/art/ps1/Twisted Metal 2 (USA).png",
    "releases": [
     {
@@ -21358,7 +20483,6 @@
    "rating": 4,
    "sales": "1.73M",
    "desc": "The first Tekken. The first PS1 game to sell a million copies. Eight fighters, a revelation.",
-   "facts": [],
    "art": "/art/ps1/Tekken (USA).png",
    "releases": [
     {
@@ -21415,8 +20539,7 @@
    "publisher": "Electronic Arts",
    "rating": 3,
    "sales": "1.72M",
-   "desc": "Licensed Bond shooter. Solid movie tie-in FPS that sold on the GoldenEye halo effect.",
-   "facts": [],
+   "desc": "A Bond film tie-in played in the third person rather than through Bond's eyes.",
    "art": "/art/ps1/007 - Tomorrow Never Dies (USA).png",
    "releases": [
     {
@@ -21471,7 +20594,6 @@
    "rating": 3,
    "sales": "1.7M",
    "desc": "Official F1 game with all teams and drivers. Psygnosis' technical showcase for PS1 hardware.",
-   "facts": [],
    "art": "/art/ps1/Formula 1 (USA) [SCUS-94353].png",
    "releases": [
     {
@@ -21527,8 +20649,7 @@
    "publisher": "Electronic Arts",
    "rating": 4,
    "sales": "1.7M",
-   "desc": "Police pursuits, exotic cars, Hot Pursuit mode. The NFS entry that defined the series.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Need for Speed III - Hot Pursuit (USA).png",
    "releases": [
     {
@@ -21590,8 +20711,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": "1.68M",
-   "desc": "I gotta believe! The game that invented rhythm games. Chop Chop Master Onion. A cultural milestone.",
-   "facts": [],
+   "desc": "I gotta believe! One of the first rhythm games, and the one everybody remembers. Chop Chop Master Onion is a cultural milestone.",
    "art": "/art/ps1/Parappa the Rapper (USA) [SCUS-94183].png",
    "releases": [
     {
@@ -21649,7 +20769,6 @@
    "rating": 4,
    "sales": "1.64M",
    "desc": "Steven Spielberg's WWII FPS. Before Call of Duty, this set the template for the genre.",
-   "facts": [],
    "art": "/art/ps1/Medal of Honor (USA).png",
    "releases": [
     {
@@ -21718,8 +20837,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": "1.6M",
-   "desc": "Hot Shots Golf 2 in North America. Deeper, more polished. Camelot's best PS1 sports title.",
-   "facts": [],
+   "desc": "Hot Shots Golf 2 in North America. Clap Hanz took over from Camelot and kept what made the first one good.",
    "art": "/art/ps1/Everybodys Golf 2.png",
    "releases": [
     {
@@ -21782,8 +20900,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": "1.59M",
-   "desc": "Japan-only PS1 SRPG that spawned a series. Hugely influential on the Japanese market.",
-   "facts": [],
+   "desc": "A strategy role-playing game sold only in Japan until a collection brought it to America in 2002.",
    "art": "/art/ps1/Arc the Lad (Japan).png",
    "releases": [
     {
@@ -21838,8 +20955,7 @@
    "publisher": "EA Sports",
    "rating": 3,
    "sales": "1.5M",
-   "desc": "The annual Madden machine. Franchise mode improvements made this the definitive 99 entry.",
-   "facts": [],
+   "desc": "The Madden that introduced franchise mode, so you could run a team for years.",
    "art": "/art/ps1/Madden NFL 99 (USA).png",
    "releases": [
     {
@@ -21894,8 +21010,7 @@
    "publisher": "Sony CE",
    "rating": 3,
    "sales": "1.5M",
-   "desc": "Pixar tie-in platformer. Sold millions on the back of the film. A competent licensed game.",
-   "facts": [],
+   "desc": "A platformer based on the Pixar film.",
    "art": "/art/ps1/A Bugs Life.png",
    "releases": [
     {
@@ -21952,7 +21067,6 @@
    "rating": 3,
    "sales": "1.5M",
    "desc": "Second Bond FPS from Black Ops. Riding the post-GoldenEye 64 wave. Decent but unexceptional.",
-   "facts": [],
    "art": "/art/ps1/007 - The World Is Not Enough (USA).png",
    "releases": [
     {
@@ -22013,7 +21127,6 @@
    "rating": 4,
    "sales": "1.5M",
    "desc": "Raziel pursuing Kain through a crumbling vampire world. Dark, gothic, brilliantly written.",
-   "facts": [],
    "art": "/art/ps1/Legacy of Kain - Soul Reaver (USA).png",
    "releases": [
     {
@@ -22076,7 +21189,6 @@
    "rating": 5,
    "sales": "1.5M",
    "desc": "Yasunori Mitsuda's masterpiece score, 45 recruitable characters, two timelines. A legend.",
-   "facts": [],
    "art": "/art/ps1/Chrono Cross (USA) (Disc 1).png",
    "releases": [
     {
@@ -22131,7 +21243,6 @@
    "rating": 3,
    "sales": "1.48M",
    "desc": "Franchise mode, Create-a-Player. The annual football juggernaut keeps rolling.",
-   "facts": [],
    "art": "/art/ps1/Madden NFL 2000 (USA).png",
    "releases": [
     {
@@ -22193,7 +21304,6 @@
    "rating": 3,
    "sales": "1.47M",
    "desc": "Sony's own NFL game competing head-to-head with Madden. Strong in its era.",
-   "facts": [],
    "art": "/art/ps1/NFL GameDay 98 (USA).png",
    "releases": [
     {
@@ -22249,7 +21359,6 @@
    "rating": 4,
    "sales": "1.47M",
    "desc": "The PS1 launch title. Namco used the loading screen as a playable Galaxian game. Iconic.",
-   "facts": [],
    "art": "/art/ps1/Ridge Racer (USA).png",
    "releases": [
     {
@@ -22307,7 +21416,6 @@
    "rating": 3,
    "sales": "1.46M",
    "desc": "TV tie-in platformer for the Rugrats animated series. Surprisingly competent for a licensed game.",
-   "facts": [],
    "art": "/art/ps1/Rugrats - Search for Reptar (USA).png",
    "releases": [
     {
@@ -22369,7 +21477,6 @@
    "rating": 3,
    "sales": "1.45M",
    "desc": "Top-down open world crime before GTA3 changed everything. Still brilliant in its own right.",
-   "facts": [],
    "art": "/art/ps1/Grand Theft Auto 2 (USA).png",
    "releases": [
     {
@@ -22430,7 +21537,6 @@
    "rating": 3,
    "sales": "1.43M",
    "desc": "Third entry in Sony's snowboarding series. Refined tricks and courses over its predecessors.",
-   "facts": [],
    "art": "/art/ps1/Cool Boarders 3.png",
    "releases": [
     {
@@ -22487,8 +21593,7 @@
    "publisher": "989 Studios / Sony CE",
    "rating": 4,
    "sales": "1.42M",
-   "desc": "Bigger, longer sequel. Gabe Logan goes global. Two discs of cinematic third-person action.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Syphon Filter 2 (USA) (Disc 2).png",
    "releases": [
     {
@@ -22551,7 +21656,6 @@
    "rating": 4,
    "sales": "1.41M",
    "desc": "The game that installed dance floors in arcades worldwide. Arrow pads, Eurobeat, the mat controller.",
-   "facts": [],
    "art": "/art/ps1/Dance Dance Revolution (USA).png",
    "releases": [
     {
@@ -22605,8 +21709,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": "1.4M",
-   "desc": "First game to require the DualShock — both sticks used simultaneously. Catching monkeys with gadgets.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Ape Escape (USA).png",
    "releases": [
     {
@@ -22666,8 +21769,7 @@
    "publisher": "Electronic Arts",
    "rating": 3,
    "sales": "1.39M",
-   "desc": "Police pursuits return. The last NFS before Underground changed the series direction forever.",
-   "facts": [],
+   "desc": "Police pursuits return, and in one mode the loser hands over the car. Known as Road Challenge in Europe.",
    "art": "/art/ps1/Need for Speed - High Stakes (USA).png",
    "releases": [
     {
@@ -22736,7 +21838,6 @@
    "rating": 4,
    "sales": "1.32M",
    "desc": "Sony's answer to Final Fantasy. Four discs, cinematic additions system, epic story.",
-   "facts": [],
    "art": "/art/ps1/Legend of Dragoon, The (USA) (Disc 1).png",
    "releases": [
     {
@@ -22800,7 +21901,6 @@
    "rating": 3,
    "sales": "1.31M",
    "desc": "Pac-Man's 3D adventure for his 20th anniversary. Surprisingly decent platformer for a legacy IP.",
-   "facts": [],
    "art": "/art/ps1/Pac-Man World 20th Anniversary (USA) [SLUS-00439].png",
    "releases": [
     {
@@ -22864,7 +21964,6 @@
    "rating": 3,
    "sales": "1.31M",
    "desc": "Futuristic hover-bike racing. Sequel improved on the original's handling and course design.",
-   "facts": [],
    "art": "/art/ps1/Jet Moto 2 (USA).png",
    "releases": [
     {
@@ -22921,7 +22020,6 @@
    "rating": 3,
    "sales": "1.3M",
    "desc": "WCW's Monday Night Wars era on PS1. Hollywood Hogan, Goldberg. Decent wrestling sim.",
-   "facts": [],
    "art": "/art/ps1/WCW Nitro (USA).png",
    "releases": [
     {
@@ -22984,7 +22082,6 @@
    "rating": 3,
    "sales": "1.29M",
    "desc": "Divisive third entry. SingleTrac was gone — 989 Studios took over and fans felt the difference.",
-   "facts": [],
    "art": "/art/ps1/Twisted Metal III (USA) (v1.1).png",
    "releases": [
     {
@@ -23039,8 +22136,7 @@
    "publisher": "Takara / Sony CE",
    "rating": 3,
    "sales": "1.29M",
-   "desc": "One of the first 3D fighting games on PS1. Weapon-based combat. A landmark despite its age.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Battle Arena Toshinden (USA).png",
    "releases": [
     {
@@ -23097,8 +22193,7 @@
    "publisher": "Sony CE",
    "rating": 3,
    "sales": "1.27M",
-   "desc": "The original hover-bike racer. Launched with the PS1 and showed what the hardware could do.",
-   "facts": [],
+   "desc": "The original hover-bike racer, with magnetic poles to swing you round the corners.",
    "art": "/art/ps1/Jet Moto (USA).png",
    "releases": [
     {
@@ -23155,8 +22250,7 @@
    "publisher": "Take-Two / TalonSoft",
    "rating": 2,
    "sales": "1.27M",
-   "desc": "Military tactical shooter. Solid sales on the Spec Ops brand despite mixed reviews.",
-   "facts": [],
+   "desc": "A budget-priced military shooter.",
    "art": "/art/ps1/Spec Ops - Stealth Patrol (USA).png",
    "releases": [
     {
@@ -23212,8 +22306,7 @@
    "publisher": "EA Sports",
    "rating": 3,
    "sales": "1.25M",
-   "desc": "The annual NFL machine. Tiburon's first Madden entry set the template for years to come.",
-   "facts": [],
+   "desc": "The 1997 edition of EA's American football series.",
    "art": "/art/ps1/Madden NFL 98 (USA).png",
    "releases": [
     {
@@ -23270,7 +22363,6 @@
    "rating": 4,
    "sales": "1.23M",
    "desc": "PS1 remake of the NES classic. Five chapters, five heroes. The Dragon Quest machine keeps rolling.",
-   "facts": [],
    "art": "/art/ps1/Dragon Quest IV.png",
    "releases": [
     {
@@ -23325,8 +22417,7 @@
    "publisher": "Activision",
    "rating": 4,
    "sales": "1.23M",
-   "desc": "Ninja stealth before Metal Gear went 3D. Rikimaru and Ayame in feudal Japan. Atmosphere to spare.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Tenchu - Stealth Assassins (USA).png",
    "releases": [
     {
@@ -23384,7 +22475,6 @@
    "rating": 3,
    "sales": "1.21M",
    "desc": "Seven separate stories with different battle systems. Divisive but ambitious Square RPG.",
-   "facts": [],
    "art": "/art/ps1/SaGa Frontier (USA).png",
    "releases": [
     {
@@ -23441,7 +22531,6 @@
    "rating": 3,
    "sales": "1.21M",
    "desc": "The snowboarding game PS1 players remember. Trick system, halfpipe, night courses.",
-   "facts": [],
    "art": "/art/ps1/Cool Boarders 2 (USA).png",
    "releases": [
     {
@@ -23505,7 +22594,6 @@
    "rating": 5,
    "sales": "1.21M",
    "desc": "Giant mechs, Nietzsche, religion and memory. Square's most ambitious and controversial RPG.",
-   "facts": [],
    "art": "/art/ps1/Xenogears (USA) (Disc 1).png",
    "releases": [
     {
@@ -23562,7 +22650,6 @@
    "rating": 3,
    "sales": "1.2M",
    "desc": "More action-oriented sequel. Running and gunning through dinosaur-infested environments.",
-   "facts": [],
    "art": "/art/ps1/Dino Crisis 2 (USA).png",
    "releases": [
     {
@@ -23625,8 +22712,7 @@
    "publisher": "Hasbro Interactive",
    "rating": 3,
    "sales": "1.19M",
-   "desc": "Digital Monopoly for PlayStation. Sold entirely to families. Competent board game adaptation.",
-   "facts": [],
+   "desc": "The board game, on a disc, with nobody able to steal from the bank.",
    "art": "/art/ps1/Monopoly (USA) [SLUS-00507].png",
    "releases": [
     {
@@ -23680,8 +22766,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": "1.18M",
-   "desc": "Japan-only sequel. Larger scale, more characters, carried save data from the first game.",
-   "facts": [],
+   "desc": "A larger sequel that could carry over your save from the first game. America had to wait for the 2002 collection.",
    "art": "/art/ps1/Arc the Lad II (Japan).png",
    "releases": [
     {
@@ -23737,7 +22822,6 @@
    "rating": 3,
    "sales": "1.18M",
    "desc": "Standalone VR training missions from MGS. For hardcore fans who wanted more Snake.",
-   "facts": [],
    "art": "/art/ps1/Metal Gear Solid - VR Missions (USA).png",
    "releases": [
     {
@@ -23792,8 +22876,7 @@
    "rating": 3,
    "sales": "1.17M",
    "desc": "Japan-only roguelike spin-off. Chocobo navigates procedurally generated dungeons. Cute and charming.",
-   "facts": [],
-   "art": "/art/ps1/Chocobo_s Magical Dungeon 2 (USA) [SLUS-00814].png",
+   "art": "/art/ps1/Chocobo no Fushigi na Dungeon (Japan).jpg",
    "releases": [
     {
      "region": "US",
@@ -23848,7 +22931,6 @@
    "rating": 4,
    "sales": "1.16M",
    "desc": "Futuristic fighter combat with a cyberpunk story. The most ambitious Ace Combat on PS1.",
-   "facts": [],
    "art": "/art/ps1/Ace Combat 3 - Electrosphere (USA) [SLUS-00972].png",
    "releases": [
     {
@@ -23911,8 +22993,7 @@
    "publisher": "EA Sports",
    "rating": 3,
    "sales": "1.16M",
-   "desc": "Official NASCAR licence on PS1. Sold well to American racing fans in the Dale Earnhardt era.",
-   "facts": [],
+   "desc": "EA's officially licensed NASCAR game for 1997.",
    "art": "/art/ps1/NASCAR _98 (USA) [SLUS-00521].png",
    "releases": [
     {
@@ -23968,8 +23049,7 @@
    "publisher": "EA Sports",
    "rating": 3,
    "sales": "1.15M",
-   "desc": "The annual NBA Live machine. Michael Jordan era basketball at its PS1 finest.",
-   "facts": [],
+   "desc": "EA's 1997 basketball game.",
    "art": "/art/ps1/NBA Live 98 (USA).png",
    "releases": [
     {
@@ -24026,7 +23106,6 @@
    "rating": 3,
    "sales": "1.14M",
    "desc": "Abstract dice puzzle game. Understated gem that developed a cult following. Cheap and brilliant.",
-   "facts": [],
    "art": "/art/ps1/Devil Dice (USA) [SLUS-00672].png",
    "releases": [
     {
@@ -24084,7 +23163,6 @@
    "rating": 3,
    "sales": "1.14M",
    "desc": "Annual NASCAR follow-up. Incremental improvements over NASCAR 98.",
-   "facts": [],
    "art": "/art/ps1/NASCAR _99 Legacy (USA) [SLUS-00883].png",
    "releases": [
     {
@@ -24141,7 +23219,6 @@
    "rating": 4,
    "sales": "1.14M",
    "desc": "The Tales series arrives on PlayStation. Real-time action RPG battle system. Hugely popular in Japan.",
-   "facts": [],
    "art": "/art/ps1/Tales of Destiny (USA).png",
    "releases": [
     {
@@ -24197,8 +23274,7 @@
    "publisher": "Sony CE",
    "rating": 3,
    "sales": "1.12M",
-   "desc": "Third NFL GameDay entry. Sony's NFL franchise competing strongly in the market.",
-   "facts": [],
+   "desc": "Sony's own American football series, taking on Madden.",
    "art": "/art/ps1/NFL GameDay 99 (USA) (v1.1).png",
    "releases": [
     {
@@ -24254,7 +23330,6 @@
    "rating": 4,
    "sales": "1.11M",
    "desc": "Rolling cubes puzzle game with a haunting soundtrack. Abstract, brilliant, deeply Japanese.",
-   "facts": [],
    "art": "/art/ps1/I.Q - Intelligent Qube (USA).png",
    "releases": [
     {
@@ -24312,7 +23387,6 @@
    "rating": 3,
    "sales": "1.1M",
    "desc": "Japan-only virtual pet/companion game. Toro the cat became a PlayStation mascot in Japan.",
-   "facts": [],
    "art": "/art/ps1/Doko Demo Issyo.png",
    "releases": [
     {
@@ -24367,7 +23441,6 @@
    "rating": 3,
    "sales": "1.1M",
    "desc": "DJ rhythm game that spawned a massive arcade and PS1 series. Influential on the music game genre.",
-   "facts": [],
    "art": "/art/ps1/beatmania.png",
    "releases": [
     {
@@ -24423,7 +23496,6 @@
    "rating": 3,
    "sales": "1.1M",
    "desc": "Japan-only horse racing management sequel. Annual update to the hugely popular Derby Stallion series.",
-   "facts": [],
    "art": "/art/ps1/Derby Stallion 99.png",
    "releases": [
     {
@@ -24478,7 +23550,6 @@
    "rating": 4,
    "sales": "1.09M",
    "desc": "Massive RPG with 86 possible endings. tri-Ace's most ambitious title. A cult classic RPG.",
-   "facts": [],
    "art": "/art/ps1/Star Ocean - The Second Story (USA) (Disc 1).png",
    "releases": [
     {
@@ -24536,7 +23607,6 @@
    "rating": 4,
    "sales": "1.09M",
    "desc": "Aerial combat sequel. Namco refined the formula. Excellent mission variety and tight controls.",
-   "facts": [],
    "art": "/art/ps1/Ace Combat 2.png",
    "releases": [
     {
@@ -24600,7 +23670,6 @@
    "rating": 3,
    "sales": "1.09M",
    "desc": "Extreme sports racing. Skating, biking, rollerblading. Sony's multi-sport action title.",
-   "facts": [],
    "art": "/art/ps1/2Xtreme (USA).png",
    "releases": [
     {
@@ -24657,7 +23726,6 @@
    "rating": 4,
    "sales": "1.09M",
    "desc": "More action-oriented than the original. Neo Mitochondrial Creatures in the Nevada desert.",
-   "facts": [],
    "art": "/art/ps1/Parasite Eve II (USA) (Disc 1).png",
    "releases": [
     {
@@ -24715,7 +23783,6 @@
    "rating": 4,
    "sales": "1.08M",
    "desc": "The original vehicular combat game. Calypso's tournament, Sweet Tooth's debut. A PS1 classic.",
-   "facts": [],
    "art": "/art/ps1/Twisted Metal (USA).png",
    "releases": [
     {
@@ -24773,7 +23840,6 @@
    "rating": 3,
    "sales": "1.08M",
    "desc": "Licensed exotic cars and illegal street racing. The Test Drive series in its PS1 prime.",
-   "facts": [],
    "art": "/art/ps1/Test Drive 5 (USA).png",
    "releases": [
     {
@@ -24836,7 +23902,6 @@
    "rating": 3,
    "sales": "1.08M",
    "desc": "Fourth Twisted Metal entry. Create-a-car mode. 989 Studios continues without SingleTrac.",
-   "facts": [],
    "art": "/art/ps1/Twisted Metal 4 (USA).png",
    "releases": [
     {
@@ -24891,8 +23956,7 @@
    "publisher": "THQ",
    "rating": 3,
    "sales": "1.07M",
-   "desc": "SpongeBob's first console adventure. Sold enormous numbers on the strength of the TV show alone.",
-   "facts": [],
+   "desc": "SpongeBob's first home console game.",
    "art": "/art/ps1/SpongeBob SquarePants - SuperSponge (USA).png",
    "releases": [
     {
@@ -24947,7 +24011,6 @@
    "rating": 5,
    "sales": "1.05M",
    "desc": "The most beautiful PS1 racing game. Tearful ending, 321 car variants, Hiroshi Okubo soundtrack. Perfect.",
-   "facts": [],
    "art": "/art/ps1/Ridge Racer Type 4 (USA) [SLUS-00797].png",
    "releases": [
     {
@@ -25017,7 +24080,6 @@
    "rating": 3,
    "sales": "1.04M",
    "desc": "Japan-only train driving simulation. Massive hit in Japan — spawned a long-running series.",
-   "facts": [],
    "art": "/art/ps1/Densha de Go.png",
    "releases": [
     {
@@ -25073,7 +24135,6 @@
    "rating": 3,
    "sales": "1.03M",
    "desc": "Second DDR home release. New songs, refined timing windows. Still the mat game everyone remembers.",
-   "facts": [],
    "art": "/art/ps1/Dance Dance Revolution 2nd Remix (Japan).png",
    "releases": [
     {
@@ -25127,8 +24188,7 @@
    "publisher": "Sony CE",
    "rating": 3,
    "sales": "1M",
-   "desc": "Sony's original NFL game. The first entry in the GameDay series, launching with PS1.",
-   "facts": [],
+   "desc": "Sony's original NFL game, and the first in the GameDay series.",
    "art": "/art/ps1/NFL GameDay (USA).png",
    "releases": [
     {
@@ -25183,7 +24243,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": "Generate monsters from CDs. The CD-reading gimmick made this a PS1 exclusive by nature.",
-   "facts": [],
    "art": "/art/ps1/Monster Rancher (USA) [SLUS-00568].png",
    "releases": [
     {
@@ -25237,8 +24296,7 @@
    "publisher": "Eidos Interactive",
    "rating": 3,
    "sales": "1M",
-   "desc": "3D beat-em-up from the Tomb Raider studio. Fun four-player brawling, modest critical reception.",
-   "facts": [],
+   "desc": "A 3D beat-em-up for one or two players from the Tomb Raider studio.",
    "art": "/art/ps1/Fighting Force (USA).png",
    "releases": [
     {
@@ -25295,7 +24353,6 @@
    "rating": 4,
    "sales": "1M",
    "desc": "The rally game that changed everything. Codemasters' simulation masterpiece. Still revered today.",
-   "facts": [],
    "art": "/art/ps1/Colin McRae Rally (USA) [SCUS-94474].png",
    "releases": [
     {
@@ -25364,7 +24421,6 @@
    "rating": 2,
    "sales": "1M",
    "desc": "Japan-only budget Mahjong game. Part of D3's ultra-cheap Simple series — massive in Japan.",
-   "facts": [],
    "art": "/art/ps1/Simple 1500 Series Vol 1 The Mahjong.png",
    "releases": [
     {
@@ -25418,8 +24474,7 @@
    "publisher": "Capcom",
    "rating": 4,
    "sales": "1M",
-   "desc": "The definitive Street Fighter Alpha. Massive roster, three different gameplay modes. Arcade-perfect.",
-   "facts": [],
+   "desc": "The biggest of the Alpha games, with three fighting styles to choose from for each character.",
    "art": "/art/ps1/Street Fighter Alpha 3 (USA).png",
    "releases": [
     {
@@ -25483,7 +24538,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": "WCW wrestling spin-off. The Monday Night Wars at their peak on PS1.",
-   "facts": [],
    "art": "/art/ps1/WCW - NWO Thunder (USA) [SLUS-00779].png",
    "releases": [
     {
@@ -25546,7 +24600,6 @@
    "rating": 3,
    "sales": "1M",
    "desc": "The annual NBA Live series. Kobe Bryant era basketball. EA's basketball franchise at its PS1 peak.",
-   "facts": [],
    "art": "/art/ps1/NBA Live 2000 (USA) [SLUS-00998].png",
    "releases": [
     {
@@ -25601,8 +24654,7 @@
    "publisher": "Konami",
    "rating": 3,
    "sales": "1M",
-   "desc": "European DDR release. The last million-seller on PS1, launched when PS2 had been out two years.",
-   "facts": [],
+   "desc": "A European Dance Dance Revolution, released when the PlayStation 2 had already been out for two years.",
    "art": "/art/ps1/Dancing Stage - Party Edition (Europe).png",
    "releases": [
     {
@@ -25659,8 +24711,7 @@
    "publisher": "Konami",
    "rating": 5,
    "sales": null,
-   "desc": "What is a man? Alucard, the inverted castle, RPG levelling in a side-scroller. A perfect 10/10 game.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Castlevania - Symphony of the Night (USA).png",
    "releases": [
     {
@@ -25717,8 +24768,7 @@
    "publisher": "Rockstar Games",
    "rating": 4,
    "sales": null,
-   "desc": "Top-down open-world crime that started it all. DMA Design's chaotic sandbox. The blueprint for a dynasty.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Grand Theft Auto (USA).png",
    "releases": [
     {
@@ -25778,8 +24828,7 @@
    "publisher": "Electronic Arts",
    "rating": 3,
    "sales": null,
-   "desc": "Second HP game. Hogwarts explored more fully. Sold enormous numbers entirely on the film franchise halo.",
-   "facts": [],
+   "desc": "The second Harry Potter game, with more of Hogwarts to explore.",
    "art": "/art/ps1/Harry Potter and the Chamber of Secrets (USA) (En,Fr,Es).png",
    "releases": [
     {
@@ -25837,7 +24886,6 @@
    "rating": 4,
    "sales": null,
    "desc": "Sir Daniel Fortesque's skeletal adventure. Gallowmere, gargoyles, the Hall of Heroes. A PS1 exclusive gem.",
-   "facts": [],
    "art": "/art/ps1/MediEvil (USA).png",
    "releases": [
     {
@@ -25899,7 +24947,6 @@
    "rating": 4,
    "sales": null,
    "desc": "300 Mudokons to rescue, SoulStorm Brewery, fart possession. Bigger and darker than Oddysee.",
-   "facts": [],
    "art": "/art/ps1/Oddworld - Abe_s Exoddus (USA) (Disc 1).png",
    "releases": [
     {
@@ -25961,8 +25008,7 @@
    "publisher": "Eidos Interactive",
    "rating": 4,
    "sales": null,
-   "desc": "Lara Croft invented the 3D action-adventure template. Peru, Greece, Egypt. PS1's biggest new IP.",
-   "facts": [],
+   "desc": null,
    "art": "/art/ps1/Tomb Raider (USA) (v1.3).png",
    "releases": [
     {
@@ -26025,7 +25071,6 @@
    "rating": 3,
    "sales": null,
    "desc": "India, Nevada, London, Antarctica. Core Design pushing harder but cracks starting to show.",
-   "facts": [],
    "art": "/art/ps1/Tomb Raider III - Adventures of Lara Croft (USA).png",
    "releases": [
     {
@@ -26088,7 +25133,6 @@
    "rating": 3,
    "sales": null,
    "desc": "Four stories, four settings. Released while everyone thought Lara was dead. A farewell to the PS1 era.",
-   "facts": [],
    "art": "/art/ps1/Tomb Raider Chronicles (USA).png",
    "releases": [
     {
@@ -26151,7 +25195,6 @@
    "rating": 5,
    "sales": null,
    "desc": "Yasumi Matsuno's masterpiece. The Risk System, Break Arts, chaining combos in the Great Cathedral.",
-   "facts": [],
    "art": "/art/ps1/Vagrant Story (USA).png",
    "releases": [
     {
@@ -26214,8 +25257,7 @@
    "publisher": "Sony CE",
    "rating": 4,
    "sales": null,
-   "desc": "Anti-gravity racing that defined PlayStation's cool aesthetic. Chemical Brothers, The Prodigy, perfection.",
-   "facts": [],
+   "desc": "Anti-gravity racing with a club soundtrack. It helped make the PlayStation cool in Britain.",
    "art": "/art/ps1/WipEout (USA).png",
    "releases": [
     {
@@ -26274,7 +25316,7 @@
    "genre": "Action platformer",
    "publisher": "Capcom",
    "developer": "Capcom",
-   "desc": "Capcom's first NES game carried a $34.95 list price, well below the $40–$50 that quickly became normal for NES cartridges, and the series went on to become a collector staple.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "Capcom's first NES game carried a $34.95 list price, well below the $40–$50 that quickly became normal for NES cartridges, and the series went on to become a collector staple.",
@@ -26345,7 +25387,7 @@
    "genre": "Action platformer",
    "publisher": "Capcom",
    "developer": "Capcom",
-   "desc": "The NES game reimagines Capcom's arcade original without a jump button and adds a famous grappling arm; its Japanese title named Hitler and its notorious ending was kept in the West.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The NES game reimagines Capcom's arcade original without a jump button and adds a famous grappling arm; its Japanese title named Hitler and its notorious ending was kept in the West.",
@@ -26416,7 +25458,7 @@
    "genre": "Action platformer",
    "publisher": "Sunsoft",
    "developer": "Sunsoft",
-   "desc": "A cult favourite that mixes side-scrolling tank action with overhead on-foot sections; the Japanese version, Metafight, tells a completely different story.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A cult favourite that mixes side-scrolling tank action with overhead on-foot sections; the Japanese version, Metafight, tells a completely different story.",
@@ -26488,7 +25530,7 @@
    "genre": "Shoot 'em up",
    "publisher": "Konami",
    "developer": "Konami",
-   "desc": "Konami's two-player shoot-'em-up is remembered for alternating horizontal and vertical stages and for being one of the stronger NES arcade conversions.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Konami's two-player shoot-'em-up is remembered for alternating horizontal and vertical stages and for being one of the stronger NES arcade conversions.",
@@ -26560,7 +25602,7 @@
    "genre": "Action platformer",
    "publisher": "Tecmo",
    "developer": "Tecmo",
-   "desc": "Tecmo's cinematic ninja platformer is a defining NES cult hit; in Britain it was renamed Shadow Warriors, which makes its UK release a collector's footnote.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Tecmo's cinematic ninja platformer is a defining NES cult hit; in Britain it was renamed Shadow Warriors, which makes its UK release a collector's footnote.",
@@ -26613,16 +25655,6 @@
      "source": "Famicom Soft List, entry 420 (忍者龍剣伝)",
      "note": "Japanese list price ¥5,500 for 忍者龍剣伝, recorded under Famicom Soft List entry 420. The catalogue quotes prices before consumption tax (tax-exclusive)."
     }
-   ],
-   "facts": [
-    {
-     "icon": "🥷",
-     "text": "Ninja Gaiden was the first NES game to feature cinematic cutscenes with scrolling backgrounds and dramatic storytelling between stages. It raised the bar for narrative in action games across the entire industry."
-    },
-    {
-     "icon": "😤",
-     "text": "Ninja Gaiden final boss is infamous — if you die to the last two bosses, the game sends you back three stages. This caused widespread rage but also fuelled obsessive replaying."
-    }
    ]
   },
   {
@@ -26641,7 +25673,7 @@
    "genre": "Action role-playing",
    "publisher": "Nintendo",
    "developer": "Hudson Soft",
-   "desc": "Nintendo's NES release carried a $54.95 list price, one of the higher standard NES prices of 1989, for a demanding action RPG that has since become a cult favourite.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "Nintendo's NES release carried a $54.95 list price, one of the higher standard NES prices of 1989, for a demanding action RPG that has since become a cult favourite.",
@@ -26712,7 +25744,7 @@
    "genre": "Point-and-click adventure",
    "publisher": "Kemco-Seika",
    "developer": "ICOM Simulations / Kemco",
-   "desc": "A point-and-click adventure that brought MacVenture-style puzzle deaths to the NES and remains a cult favourite among adventure-game collectors.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A point-and-click adventure that brought MacVenture-style puzzle deaths to the NES and remains a cult favourite among adventure-game collectors.",
@@ -26783,7 +25815,7 @@
    "genre": "Action role-playing",
    "publisher": "SNK",
    "developer": "SNK",
-   "desc": "SNK's post-apocalyptic action RPG had a $59.95 list price and a battery-backed cartridge, making it unusually expensive for an NES game; fans still call it one of the system's best Zelda alternatives.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "SNK's post-apocalyptic action RPG had a $59.95 list price and a battery-backed cartridge, making it unusually expensive for an NES game; fans still call it one of the system's best Zelda alternatives.",
@@ -26998,7 +26030,7 @@
    "genre": "Beat 'em up",
    "publisher": "American Technos",
    "developer": "Technōs Japan",
-   "desc": "Technos's open-city brawler mixes fighting with shops, stats and two-player chaos, and its European release as Street Gangs makes the NES version a cult import.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Technos's open-city brawler mixes fighting with shops, stats and two-player chaos, and its European release as Street Gangs makes the NES version a cult import.",
@@ -27069,7 +26101,7 @@
    "genre": "Platformer",
    "publisher": "Capcom",
    "developer": "Capcom",
-   "desc": "Capcom's colourful platformer turns animal helpers into the core mechanic and remains a cult favourite.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Capcom's colourful platformer turns animal helpers into the core mechanic and remains a cult favourite.",
@@ -27844,7 +26876,7 @@
    "genre": "Platformer",
    "publisher": "Taito",
    "developer": "EIM",
-   "desc": "Taito's late, quirky platformer was released in small numbers and is now a collector's target.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "Taito's late, quirky platformer was released in small numbers and is now a collector's target.",
@@ -27915,7 +26947,7 @@
    "genre": "Role-playing",
    "publisher": "Nintendo",
    "developer": "Chunsoft",
-   "desc": "Nintendo's 1989 launch is inseparable from its price story: after weak initial sales, the game was given away free with a Nintendo Power subscription, one of the most famous promotions in NES history.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "Nintendo's 1989 launch is inseparable from its price story: after weak initial sales, the game was given away free with a Nintendo Power subscription, one of the most famous promotions in NES history.",
@@ -28058,7 +27090,7 @@
    "genre": "Action platformer",
    "publisher": "Konami",
    "developer": "Konami",
-   "desc": "The first Game Boy Castlevania is a short, difficult side-scroller that collectors still discuss, and it helped establish the Game Boy as a platform for third-party action games.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The first Game Boy Castlevania is a short, difficult side-scroller that collectors still discuss, and it helped establish the Game Boy as a platform for third-party action games.",
@@ -28129,7 +27161,7 @@
    "genre": "Action platformer",
    "publisher": "Capcom",
    "developer": "Capcom",
-   "desc": "Firebrand's Game Boy debut mixes platforming with RPG-style overworld exploration; it is a cult favourite and the start of its own short-lived trilogy.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Firebrand's Game Boy debut mixes platforming with RPG-style overworld exploration; it is a cult favourite and the start of its own short-lived trilogy.",
@@ -28339,7 +27371,7 @@
    "genre": "Shoot 'em up",
    "publisher": "Taxan",
    "developer": "KID",
-   "desc": "A fast, difficult shoot-'em-up from KID that is remembered for its multiple firing directions; its Game Boy port is a cult item and its Japanese title differs from the Western one.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A fast, difficult shoot-'em-up from KID that is remembered for its multiple firing directions; its Game Boy port is a cult item and its Japanese title differs from the Western one.",
@@ -28410,7 +27442,7 @@
    "genre": "Role-playing",
    "publisher": "Square",
    "developer": "Square",
-   "desc": "The second SaGa game was rebranded as a Final Fantasy title for the West; its battery-backed saves, 84-page manual and 1991 release make it a collector favourite.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "The second SaGa game was rebranded as a Final Fantasy title for the West; its battery-backed saves, 84-page manual and 1991 release make it a collector favourite.",
@@ -28629,7 +27661,7 @@
    "genre": "Run and gun",
    "publisher": "Ultra Games",
    "developer": "Konami",
-   "desc": "The first portable Contra game, released as Operation C in North America and Probotector in Europe; it is a cult run-and-gun with a tough final stage.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The first portable Contra game, released as Operation C in North America and Probotector in Europe; it is a cult run-and-gun with a tough final stage.",
@@ -28911,7 +27943,7 @@
    "genre": "Action platformer",
    "publisher": "Capcom",
    "developer": "Minakuchi Engineering",
-   "desc": "The Game Boy Bionic Commando reworks the NES game into a future setting; its grappling-arm gameplay and late 1992 release make it a cult action favourite.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The Game Boy Bionic Commando reworks the NES game into a future setting; its grappling-arm gameplay and late 1992 release make it a cult action favourite.",
@@ -28982,7 +28014,7 @@
    "genre": "Action platformer",
    "publisher": "Capcom",
    "developer": "Minakuchi Engineering",
-   "desc": "The third Game Boy Mega Man game mixes NES robot masters with original stages; it is a collector favourite and the first of the later Game Boy entries.",
+   "desc": "The third Game Boy Mega Man, with bosses borrowed from Mega Man 3 and 4 on the NES.",
    "pick": {
     "reason": "collector favourite",
     "note": "The third Game Boy Mega Man game mixes NES robot masters with original stages; it is a collector favourite and the first of the later Game Boy entries.",
@@ -29053,7 +28085,7 @@
    "genre": "Action platformer",
    "publisher": "Capcom",
    "developer": "Minakuchi Engineering",
-   "desc": "Mega Man IV added a shop and the Mega Ball weapon; its late 1993 release and Capcom polish make it a collector favourite.",
+   "desc": "Bosses from Mega Man 4 and 5, plus a shop where you can spend what you collect.",
    "pick": {
     "reason": "collector favourite",
     "note": "Mega Man IV added a shop and the Mega Ball weapon; its late 1993 release and Capcom polish make it a collector favourite.",
@@ -29195,7 +28227,7 @@
    "genre": "Action platformer",
    "publisher": "Tradewest",
    "developer": "Rare",
-   "desc": "Rare's Game Boy Battletoads is a one-player reworking of the NES game; it is a cult action title with a notorious difficulty curve.",
+   "desc": "Not a copy of the NES game, despite the name. Rare gave the Game Boy its own levels, and it is just as merciless.",
    "pick": {
     "reason": "cult classic",
     "note": "Rare's Game Boy Battletoads is a one-player reworking of the NES game; it is a cult action title with a notorious difficulty curve.",
@@ -29337,7 +28369,7 @@
    "genre": "Action puzzle",
    "publisher": "Nintendo",
    "developer": "Nintendo EAD / Pax Softnica",
-   "desc": "A clever late Game Boy action puzzle about rolling a mole through mazes; it is a cult favourite.",
+   "desc": "A puzzle game about a mole who digs under obstacles to shove a heavy ball to the exit. Shigeru Miyamoto worked on it.",
    "pick": {
     "reason": "cult classic",
     "note": "A clever late Game Boy action puzzle about rolling a mole through mazes; it is a cult favourite.",
@@ -29621,7 +28653,7 @@
    "genre": "Role-playing",
    "publisher": "Natsume",
    "developer": "Neverland",
-   "desc": "The last Lufia game and one of the final Game Boy Color RPGs; its late 2001 release and small print run make it a collector favourite.",
+   "desc": "A Game Boy Color role-playing game with parties of up to nine characters, released late in the console's life.",
    "pick": {
     "reason": "collector favourite",
     "note": "The last Lufia game and one of the final Game Boy Color RPGs; its late 2001 release and small print run make it a collector favourite.",
@@ -40142,7 +39174,7 @@
    "genre": "Psychological horror",
    "publisher": "Nintendo",
    "developer": "Silicon Knights",
-   "desc": "A horror game published by Nintendo, remembered for its sanity meter, which plays tricks on the player as well as the character.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A horror game published by Nintendo, remembered for its sanity meter, which plays tricks on the player as well as the character.",
@@ -40524,7 +39556,7 @@
    "genre": "Puzzle / party",
    "publisher": "Sega",
    "developer": "Amusement Vision",
-   "desc": "Sega's launch-day game: tilt the floor to roll a monkey in a ball to the goal, plus party mini-games.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Sega's launch-day game: tilt the floor to roll a monkey in a ball to the goal, plus party mini-games.",
@@ -41147,7 +40179,7 @@
    "genre": "Action-adventure",
    "publisher": "Nintendo",
    "developer": "Nintendo EAD",
-   "desc": "A multiplayer Zelda in which each player uses a Game Boy Advance, linked by cable, as their controller.",
+   "desc": "A Zelda built for up to four players. In multiplayer, each of you uses a Game Boy Advance as the controller.",
    "pick": {
     "reason": "notable hardware or history",
     "note": "A multiplayer Zelda in which each player uses a Game Boy Advance, linked by cable, as their controller.",
@@ -42131,7 +41163,7 @@
    "genre": "Action-adventure",
    "publisher": "Vivendi Universal Games",
    "developer": "Radical Entertainment",
-   "desc": "The open-world Simpsons driving game shipped at a $49.99 suggested retail price on PlayStation 2, Xbox and GameCube.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "The open-world Simpsons driving game shipped at a $49.99 suggested retail price on PlayStation 2, Xbox and GameCube.",
@@ -47463,7 +46495,7 @@
    "genre": "Turn-based strategy",
    "publisher": "Nintendo",
    "developer": "Intelligent Systems",
-   "desc": "The first of Nintendo's Wars strategy games to be released outside Japan.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The first of Nintendo's Wars strategy games to be released outside Japan.",
@@ -47757,7 +46789,7 @@
    "genre": "Action-adventure",
    "publisher": "Konami",
    "developer": "KCEK",
-   "desc": "A Castlevania that was available at the Game Boy Advance's launch.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "A Castlevania that was available at the Game Boy Advance's launch.",
@@ -47919,29 +46951,29 @@
      "region": "US",
      "regionName": "North America",
      "currency": "USD",
-     "date": null,
+     "date": "2004",
      "dateSource": "hand-picked research 2026-12-28",
      "amount": null,
-     "status": "not-released",
+     "status": "unknown",
      "priceType": null,
      "evidence": null,
      "sourceType": null,
      "source": null,
-     "note": "No North American release on this console is listed."
+     "note": "Released in North America in 2004. A US launch price has not been found yet."
     },
     {
      "region": "UK",
      "regionName": "United Kingdom",
      "currency": "GBP",
-     "date": null,
+     "date": "2005",
      "dateSource": "hand-picked research 2026-12-28",
      "amount": null,
-     "status": "not-released",
+     "status": "unknown",
      "priceType": null,
      "evidence": null,
      "sourceType": null,
      "source": null,
-     "note": "No European release on this console is listed."
+     "note": "Released in Europe in 2005. A UK launch price has not been found yet."
     },
     {
      "region": "JP",
@@ -48194,7 +47226,7 @@
    "genre": "Role-playing",
    "publisher": "Nintendo",
    "developer": "Brownie Brown / HAL Laboratory / Nintendo",
-   "desc": "The third game in the Mother (EarthBound) series, never officially released outside Japan.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "The third game in the Mother (EarthBound) series, never officially released outside Japan.",
@@ -49806,7 +48838,7 @@
    "genre": "Action",
    "publisher": "Microsoft Game Studios",
    "developer": "Rare",
-   "desc": "Rare's Xbox remake of Conker's Bad Fur Day, with an online multiplayer mode.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Rare's Xbox remake of Conker's Bad Fur Day, with an online multiplayer mode.",
@@ -50245,7 +49277,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sonic Team",
-   "desc": "Sonic's first full 3D adventure and the Dreamcast's best-known game.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "Sonic's first full 3D adventure and the Dreamcast's best-known game.",
@@ -50324,7 +49356,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sonic Team USA",
-   "desc": "The last Sonic game made for a Sega console.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The last Sonic game made for a Sega console.",
@@ -50557,7 +49589,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Hitmaker",
-   "desc": "Sega's arcade taxi game: grab a fare and get them there as fast as you can.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Sega's arcade taxi game: grab a fare and get them there as fast as you can.",
@@ -50715,7 +49747,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Smilebit",
-   "desc": "A cel-shaded game about skating and spraying graffiti, sold as Jet Grind Radio in North America.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A cel-shaded game about skating and spraying graffiti, sold as Jet Grind Radio in North America.",
@@ -50794,7 +49826,7 @@
    "genre": "Fighting",
    "publisher": "Namco",
    "developer": "Namco",
-   "desc": "A weapons-based fighter and North American launch game, often cited as better than its arcade original.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "A weapons-based fighter and North American launch game, often cited as better than its arcade original.",
@@ -51427,7 +50459,7 @@
    "genre": "Fighting",
    "publisher": "Sega",
    "developer": "Sega AM2 / Genki",
-   "desc": "A launch game for the Dreamcast in Japan.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "A launch game for the Dreamcast in Japan.",
@@ -51585,7 +50617,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Sega AM Annex / Smilebit",
-   "desc": "A home version of Sega's arcade rally sequel.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A home version of Sega's arcade rally sequel.",
@@ -52580,7 +51612,7 @@
    "genre": "Action-adventure",
    "publisher": "Sega",
    "developer": "Appaloosa Interactive",
-   "desc": "A 3D return for Sega's dolphin.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A 3D return for Sega's dolphin.",
@@ -52893,7 +51925,7 @@
    "genre": "Fighting",
    "publisher": "SNKJP",
    "developer": "SNK",
-   "desc": "SNK's last Fatal Fury game.",
+   "desc": "A Fatal Fury game set ten years on, with an almost entirely new cast. It had no sequel until 2025.",
    "pick": {
     "reason": "collector favourite",
     "note": "SNK's last Fatal Fury game.",
@@ -53579,7 +52611,7 @@
    "genre": "Fighting",
    "publisher": "Sega",
    "developer": "Sega AM2",
-   "desc": "The 3D fighter that launched with the Saturn in Japan.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "The 3D fighter that launched with the Saturn in Japan.",
@@ -53650,7 +52682,7 @@
    "genre": "Fighting",
    "publisher": "Sega",
    "developer": "Sega AM2",
-   "desc": "The Saturn's best-selling game in Japan.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "The Saturn's best-selling game in Japan.",
@@ -53729,7 +52761,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Sega AM2",
-   "desc": "Sega's arcade racer, converted for the Saturn's Western launch.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "Sega's arcade racer, converted for the Saturn's Western launch.",
@@ -53808,7 +52840,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Sega AM3",
-   "desc": "A home version of Sega's arcade rally game.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A home version of Sega's arcade rally game.",
@@ -53966,7 +52998,7 @@
    "genre": "Rail shooter",
    "publisher": "Sega",
    "developer": "Team Andromeda",
-   "desc": "A dragon-riding rail shooter and an early Saturn showpiece.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A dragon-riding rail shooter and an early Saturn showpiece.",
@@ -54045,7 +53077,7 @@
    "genre": "Rail shooter",
    "publisher": "Sega",
    "developer": "Team Andromeda",
-   "desc": "The prequel to Panzer Dragoon.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The prequel to Panzer Dragoon.",
@@ -54195,7 +53227,7 @@
    "genre": "Light gun shooter",
    "publisher": "Sega",
    "developer": "Sega AM2",
-   "desc": "Sega's arcade light-gun shooter.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Sega's arcade light-gun shooter.",
@@ -54353,7 +53385,7 @@
    "genre": "Beat 'em up",
    "publisher": "Sega",
    "developer": "Treasure",
-   "desc": "Treasure's side-scrolling brawler with branching story paths.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "Treasure's side-scrolling brawler with branching story paths.",
@@ -54658,7 +53690,7 @@
    "genre": "Strategy",
    "publisher": "Sega",
    "developer": "J-Force / Sega",
-   "desc": "A real-time strategy RPG with battles of up to 100 soldiers a side.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "A real-time strategy RPG with battles of up to 100 soldiers a side.",
@@ -54730,7 +53762,7 @@
    "genre": "Action",
    "publisher": "Hudson Soft",
    "developer": "Hudson Soft",
-   "desc": "A Bomberman that supports up to ten players.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "A Bomberman that supports up to ten players.",
@@ -54892,7 +53924,7 @@
    "genre": "Compilation",
    "publisher": "Sega",
    "developer": "Sonic Team",
-   "desc": "A collection of the four main Mega Drive Sonic games.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A collection of the four main Mega Drive Sonic games.",
@@ -54971,7 +54003,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A toy-soldier platformer from the Saturn's first months.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "A toy-soldier platformer from the Saturn's first months.",
@@ -55129,7 +54161,7 @@
    "genre": "Fighting",
    "publisher": "Sega",
    "developer": "Sega AM2",
-   "desc": "A crossover fighter mixing Virtua Fighter and Fighting Vipers characters.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A crossover fighter mixing Virtua Fighter and Fighting Vipers characters.",
@@ -55287,7 +54319,7 @@
    "genre": "Fighting",
    "publisher": "Sega",
    "developer": "Sega AM3",
-   "desc": "A weapons-based Sega fighter set in Tokyo.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A weapons-based Sega fighter set in Tokyo.",
@@ -55435,7 +54467,7 @@
    "genre": "Fighting",
    "publisher": "Capcom",
    "developer": "Capcom",
-   "desc": "A Japan-only Saturn port that needed the 4MB RAM cartridge.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "A Japan-only Saturn port that needed the 4MB RAM cartridge.",
@@ -55503,7 +54535,7 @@
    "genre": "Fighting",
    "publisher": "Capcom",
    "developer": "Capcom",
-   "desc": "Capcom's fighter on Saturn.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Capcom's fighter on Saturn.",
@@ -55583,7 +54615,7 @@
    "genre": "Action-adventure",
    "publisher": "Eidos Interactive",
    "developer": "Core Design",
-   "desc": "The first Tomb Raider, which reached the Saturn before the PlayStation in Europe.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "The first Tomb Raider, which reached the Saturn before the PlayStation in Europe.",
@@ -55659,7 +54691,7 @@
    "genre": "Survival horror",
    "publisher": "Capcom",
    "developer": "Nextech",
-   "desc": "The Saturn version of Capcom's survival horror game.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The Saturn version of Capcom's survival horror game.",
@@ -56112,7 +55144,7 @@
    "genre": "Action-adventure",
    "publisher": "Sega",
    "developer": "Ancient",
-   "desc": "The follow-up to the Mega Drive's Beyond Oasis.",
+   "desc": "The prequel to the Mega Drive's Beyond Oasis.",
    "pick": {
     "reason": "cult classic",
     "note": "The follow-up to the Mega Drive's Beyond Oasis.",
@@ -56183,7 +55215,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Tantalus Interactive",
-   "desc": "Sega's arcade motorbike racer.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Sega's arcade motorbike racer.",
@@ -56262,7 +55294,7 @@
    "genre": "Light gun shooter",
    "publisher": "Sega",
    "developer": "Tantalus Interactive",
-   "desc": "Sega's arcade zombie shooter on Saturn.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Sega's arcade zombie shooter on Saturn.",
@@ -56487,7 +55519,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Sonic Team",
-   "desc": "A seasonal Nights sampler disc that was given away with magazines and Saturn bundles.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "A seasonal Nights sampler disc that was given away with magazines and Saturn bundles.",
@@ -56555,7 +55587,7 @@
    "genre": "Adventure",
    "publisher": "Konami",
    "developer": "Konami",
-   "desc": "Hideo Kojima's adventure game, never officially released in English.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "Hideo Kojima's adventure game, never officially released in English.",
@@ -56630,7 +55662,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "Sega's mascot platformer before Sonic, built into many Master System II consoles.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "Sega's mascot platformer before Sonic, built into many Master System II consoles.",
@@ -56702,7 +55734,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "Alex Kidd's last Master System game, a parody of Shinobi.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Alex Kidd's last Master System game, a parody of Shinobi.",
@@ -56781,7 +55813,7 @@
    "genre": "Role-playing",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "Sega's first big role-playing game, on a four-megabit cartridge with battery save; it sold in Japan for ¥6,000, more than a typical Mark III game.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "Sega's first big role-playing game, on a four-megabit cartridge with battery save; it sold in Japan for ¥6,000, more than a typical Mark III game.",
@@ -56860,7 +55892,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "The first Wonder Boy, converted from the arcade.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The first Wonder Boy, converted from the arcade.",
@@ -56939,7 +55971,7 @@
    "genre": "Action role-playing",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "The second Wonder Boy, adding shops, gold and equipment.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The second Wonder Boy, adding shops, gold and equipment.",
@@ -57011,7 +56043,7 @@
    "genre": "Action-adventure",
    "publisher": "Sega",
    "developer": "Westone",
-   "desc": "An open, explorable adventure often named among the best Master System games.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "An open, explorable adventure often named among the best Master System games.",
@@ -57083,7 +56115,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Ancient",
-   "desc": "An 8-bit Sonic with its own levels, built into later Master System II consoles in Europe.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "An 8-bit Sonic with its own levels, built into later Master System II consoles in Europe.",
@@ -57231,7 +56263,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Aspect",
-   "desc": "An 8-bit Sonic in which Tails is playable.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "An 8-bit Sonic in which Tails is playable.",
@@ -57382,7 +56414,7 @@
    "genre": "Beat 'em up",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "An 8-bit conversion of Sega's fantasy brawler.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "An 8-bit conversion of Sega's fantasy brawler.",
@@ -57454,7 +56486,7 @@
    "genre": "Action-adventure",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A top-down adventure in the style of The Legend of Zelda.",
+   "desc": null,
    "pick": {
     "reason": "collector favourite",
     "note": "A top-down adventure in the style of The Legend of Zelda.",
@@ -57601,7 +56633,7 @@
    "genre": "Rail shooter",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A conversion of Sega's arcade shooter.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "A conversion of Sega's arcade shooter.",
@@ -57680,7 +56712,7 @@
    "genre": "Flight action",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A conversion of Sega's arcade jet fighter game.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A conversion of Sega's arcade jet fighter game.",
@@ -57826,7 +56858,7 @@
    "genre": "Shoot 'em up",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A colourful shooter starring the ship Opa-Opa.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A colourful shooter starring the ship Opa-Opa.",
@@ -58045,7 +57077,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Vic Tokai",
-   "desc": "A platformer in which you switch between four animals.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A platformer in which you switch between four animals.",
@@ -58268,7 +57300,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A Mickey Mouse sequel made for 8-bit systems.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A Mickey Mouse sequel made for 8-bit systems.",
@@ -58408,7 +57440,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "SIMS",
-   "desc": "A Victorian horror action game in the style of Castlevania.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A Victorian horror action game in the style of Castlevania.",
@@ -58550,7 +57582,7 @@
    "genre": "Beat 'em up",
    "publisher": "Sega",
    "developer": "Sega / Arc System Works",
-   "desc": "The arcade brawler, with two-player co-operative play.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The arcade brawler, with two-player co-operative play.",
@@ -58701,7 +57733,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A samurai action game set in old Japan.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A samurai action game set in old Japan.",
@@ -58776,7 +57808,7 @@
    "genre": "Beat 'em up",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A martial-arts brawler that was a Fist of the North Star game in Japan.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A martial-arts brawler that was a Fist of the North Star game in Japan.",
@@ -58848,7 +57880,7 @@
    "genre": "Sports",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "Skateboarding, surfing and four other events.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Skateboarding, surfing and four other events.",
@@ -58924,7 +57956,7 @@
    "genre": "Light gun shooter",
    "publisher": "Sega",
    "developer": "Taito",
-   "desc": "Taito's arcade shooter, playable with the Light Phaser.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Taito's arcade shooter, playable with the Light Phaser.",
@@ -58996,7 +58028,7 @@
    "genre": "Beat 'em up",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A late 8-bit version of Sega's brawler, released in Europe and Brazil.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A late 8-bit version of Sega's brawler, released in Europe and Brazil.",
@@ -59068,7 +58100,7 @@
    "genre": "Platformer",
    "publisher": "Domark",
    "developer": "The Kremlin",
-   "desc": "A conversion of Jordan Mechner's platformer.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A conversion of Jordan Mechner's platformer.",
@@ -59215,7 +58247,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "An early top-down ninja action game.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "An early top-down ninja action game.",
@@ -59287,7 +58319,7 @@
    "genre": "Platformer",
    "publisher": "Sega",
    "developer": "Taito",
-   "desc": "A conversion of Taito's arcade game.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A conversion of Taito's arcade game.",
@@ -59362,7 +58394,7 @@
    "genre": "Puzzle",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A puzzle game with a level editor and battery save.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A puzzle game with a level editor and battery save.",
@@ -59437,7 +58469,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "A side-scrolling action game.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "A side-scrolling action game.",
@@ -59509,7 +58541,7 @@
    "genre": "Fighting",
    "publisher": "Arena Entertainment",
    "developer": "Probe Software",
-   "desc": "An 8-bit version of the arcade fighter.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "An 8-bit version of the arcade fighter.",
@@ -59721,7 +58753,7 @@
    "genre": "Action-adventure",
    "publisher": "Sega",
    "developer": "Novotrade",
-   "desc": "A dolphin, a missing pod and a surprisingly dark science-fiction story. Beautiful and famously hard.",
+   "desc": null,
    "pick": {
     "reason": "one of a kind",
     "note": "A dolphin, a missing pod and a surprisingly dark science-fiction story. Beautiful and famously hard.",
@@ -59933,7 +58965,7 @@
    "genre": "Platformer",
    "publisher": "Playmates Interactive",
    "developer": "Shiny Entertainment",
-   "desc": "Stranger and more varied than the first, with a new idea on almost every level.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "Stranger and more varied than the first, with a new idea on almost every level.",
@@ -60357,7 +59389,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "The game that showed what the new console could do, with a Yuzo Koshiro soundtrack.",
+   "desc": null,
    "pick": {
     "reason": "early showpiece",
     "note": "The game that showed what the new console could do, with a Yuzo Koshiro soundtrack.",
@@ -60637,7 +59669,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Sega AM2",
-   "desc": "3D polygons on a Genesis, thanks to an extra chip in the cartridge that pushed the price to about $100.",
+   "desc": null,
    "pick": {
     "reason": "most expensive cartridge",
     "note": "3D polygons on a Genesis, thanks to an extra chip in the cartridge that pushed the price to about $100.",
@@ -60849,7 +59881,7 @@
    "genre": "Action",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "Michael Jackson rescues children with dance moves, to chip-tune versions of his hits.",
+   "desc": null,
    "pick": {
     "reason": "pop-culture oddity",
     "note": "Michael Jackson rescues children with dance moves, to chip-tune versions of his hits.",
@@ -61061,7 +60093,7 @@
    "genre": "Shoot 'em up",
    "publisher": "Electronic Arts",
    "developer": "High Score Productions",
-   "desc": "The Strike series moves to Washington and the jungle, with more vehicles to fly.",
+   "desc": null,
    "pick": {
     "reason": "hit sequel",
     "note": "The Strike series moves to Washington and the jungle, with more vehicles to fly.",
@@ -61197,7 +60229,7 @@
    "genre": "Action-adventure",
    "publisher": "Virgin Games",
    "developer": "Delphine Software / Interplay",
-   "desc": "Another World under its American title. A physicist, an alien planet and no on-screen display at all.",
+   "desc": null,
    "pick": {
     "reason": "cinematic classic",
     "note": "Another World under its American title. A physicist, an alien planet and no on-screen display at all.",
@@ -61401,7 +60433,7 @@
    "genre": "Action",
    "publisher": "Namco",
    "developer": "Now Production",
-   "desc": "A gory horror brawler that arrived with a parental warning on the box.",
+   "desc": null,
    "pick": {
     "reason": "horror classic",
     "note": "A gory horror brawler that arrived with a parental warning on the box.",
@@ -61813,7 +60845,7 @@
    "genre": "Shoot 'em up",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "One of the games on sale with the console on day one in the United States.",
+   "desc": null,
    "pick": {
     "reason": "launch title",
     "note": "One of the games on sale with the console on day one in the United States.",
@@ -61885,7 +60917,7 @@
    "genre": "Racing",
    "publisher": "Sega",
    "developer": "Sega",
-   "desc": "The arcade motorbike racer, with an added career mode for the home version.",
+   "desc": null,
    "pick": {
     "reason": "launch-era title",
     "note": "The arcade motorbike racer, with an added career mode for the home version.",
@@ -62677,7 +61709,7 @@
    "genre": "Action",
    "publisher": "Microsoft Game Studios",
    "developer": "Rare",
-   "desc": "The first game Rare released after Microsoft bought the studio.",
+   "desc": null,
    "pick": {
     "reason": "Rare's Xbox debut",
     "note": "The first game Rare released after Microsoft bought the studio.",
@@ -63925,7 +62957,7 @@
    "genre": "Action-adventure",
    "publisher": "Vivendi Universal Games",
    "developer": "Radical Entertainment",
-   "desc": "Grand Theft Auto in Springfield, and the best-loved Simpsons game.",
+   "desc": null,
    "pick": {
     "reason": "huge seller",
     "note": "Grand Theft Auto in Springfield, and the best-loved Simpsons game.",
@@ -64065,7 +63097,7 @@
    "genre": "Action-adventure",
    "publisher": "Eidos Interactive",
    "developer": "Traveller's Tales",
-   "desc": "The game that began two decades of Lego games.",
+   "desc": "The first Lego Star Wars, and the start of a very long run of Lego film games.",
    "pick": {
     "reason": "series starter",
     "note": "The game that began two decades of Lego games.",
@@ -65425,7 +64457,7 @@
    "genre": "Strategy RPG",
    "publisher": "Atlus",
    "developer": "Quest",
-   "desc": "A side story to the Super Famicom strategy classic, from the studio whose staff went on to Final Fantasy Tactics.",
+   "desc": "A side story to the Super Famicom strategy classic Tactics Ogre.",
    "pick": {
     "reason": "cult classic",
     "note": "A side story to the Super Famicom strategy classic, from the studio whose staff went on to Final Fantasy Tactics.",
@@ -67612,7 +66644,7 @@
    "genre": "Fighting",
    "publisher": "Arena Entertainment",
    "developer": "Probe Software",
-   "desc": "Released on Mortal Monday, 13 September 1993. The blood was hidden behind a code.",
+   "desc": null,
    "pick": {
     "reason": "notable hardware or history",
     "note": "Released on Mortal Monday, 13 September 1993. The blood was hidden behind a code.",
@@ -67683,7 +66715,7 @@
    "genre": "Fighting",
    "publisher": "Acclaim",
    "developer": "Probe Software",
-   "desc": "The arcade sequel squeezed onto the handheld with a smaller line-up of fighters.",
+   "desc": null,
    "pick": {
     "reason": "cult classic",
     "note": "The arcade sequel squeezed onto the handheld with a smaller line-up of fighters.",
@@ -69254,7 +68286,7 @@
    "genre": "Compilation",
    "publisher": "Active Enterprises",
    "developer": "Active Enterprises",
-   "desc": "52 games on one unlicensed cartridge, with the $199 price printed on the front of the box.",
+   "desc": null,
    "pick": {
     "reason": "price story",
     "note": "52 games on one unlicensed cartridge, with the $199 price printed on the front of the box.",

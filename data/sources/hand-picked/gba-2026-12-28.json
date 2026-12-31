@@ -314,25 +314,25 @@
   "releases": [
    {
     "region": "US",
-    "date": null,
+    "date": "2004",
     "currency": "USD",
     "amount": null,
-    "status": "not-released",
+    "status": "unknown",
     "sourceType": null,
     "source": null,
     "url": null,
-    "note": "No North American release on this console is listed."
+    "note": "Released in North America in 2004. A US launch price has not been found yet."
    },
    {
     "region": "UK",
-    "date": null,
+    "date": "2005",
     "currency": "GBP",
     "amount": null,
-    "status": "not-released",
+    "status": "unknown",
     "sourceType": null,
     "source": null,
     "url": null,
-    "note": "No European release on this console is listed."
+    "note": "Released in Europe in 2005. A UK launch price has not been found yet."
    },
    {
     "region": "JP",

@@ -221,6 +221,15 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     const first = (s) => data.franchises.find((f) => f.slug === s).games[0];
     assert.strictEqual(first('street-fighter').year, 1987); assert.strictEqual(first('fire-emblem').year, 1990);
   });
+  t('franchise cards: one block of text each, and no two paragraphs on a card tell the same story', () => {
+    const STOP = new Set('with from that this they their them were have been which when into would could first game games than then also only after before made make more most other some what there about over'.split(' ')), bad = [];
+    const words = (x) => new Set((x.replace(/<[^>]+>/g, ' ').toLowerCase().match(/[a-z0-9']{4,}/g) || []).filter((w) => !STOP.has(w)));
+    for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8');
+      h.split('<li class="fx-g">').slice(1).forEach((c, i) => { c = c.split('</li>')[0]; const p = (c.match(/<p class="fx-g-story">[\s\S]*?<\/p>/g) || []);
+        if (/fx-g-fact/.test(c) || p.length > 2) bad.push(`${f.slug}: ${f.games[i].title} has stacked blocks`);
+        if (p.length === 2) { const a = words(p[0]), b = words(p[1]), n = [...a].filter((w) => b.has(w)); if (n.length / Math.min(a.size, b.size) > 0.22) bad.push(`${f.slug}: ${f.games[i].title} repeats (${n.join(' ')})`); } }); }
+    assert.deepStrictEqual(bad, []);
+  });
   t('franchise pages: one h1, chart on the page, game cards for every entry, no holder text', () => { for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'); const txt = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' '); assert.strictEqual((h.match(/<h1[\s>]/g) || []).length, 1, f.slug); assert(h.includes('class="fx-chart'), f.slug + ' chart'); assert.strictEqual((h.match(/<li class="fx-g">/g) || []).length, f.games.length, f.slug + ' cards'); assert(!/\[[A-Za-z][^\]]{6,}\]|goes here|lorem ipsum|undefined|NaN|[$£¥]0(?![\d.,])/.test(txt), f.slug + ' holder text'); assert(!h.includes('OPEN THE CHART'), f.slug); } });
   t('franchise index: a preview card for every franchise', () => { const h = fs.readFileSync(path.join(DIST, 'franchises/index.html'), 'utf8'); assert.strictEqual((h.match(/class="fx-card"/g) || []).length, data.franchises.length); });
   t('sitemap URLs all exist', () => locs.forEach((u) => assert(exists(u), u)));
@@ -236,7 +245,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       for (const s of src) {
         const g = hp.find((x) => x.title === s.title);
         assert(g, s.title);
-        assert.strictEqual(g.desc, s.whyNote); assert.strictEqual(g.pick.reason, s.whyPicked); assert.deepStrictEqual(g.altTitles, s.altTitles);
+        /* wording lives in the catalogue: it can be corrected, or dropped where a full write-up covers it */ assert.strictEqual(g.pick.reason, s.whyPicked); assert.deepStrictEqual(g.altTitles, s.altTitles);
         assert.strictEqual(g.publisher, s.publisher); assert.strictEqual(g.developer, s.developer); assert.strictEqual(g.genre, s.genre);
         assert.strictEqual(g.sales, s.reportedSales); assert.strictEqual(g.salesSource, s.salesSource);
         assert.strictEqual(g.releases.length, s.releases.length, s.title);
@@ -545,15 +554,25 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     walk(DIST);
     assert.deepStrictEqual([...bad].slice(0, 20), []);
   });
-  t('facts sit on the game they describe (no fact names another catalogue game without naming its own)', () => {
-    const nm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    const titles = [...new Set(games.map((g) => g.title.split(':')[0]))].filter((x) => x.length >= 4).map((o) => [o, nm(o), new RegExp('\\b' + nm(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b')]), bad = [];
-    for (const g of games) for (const f of g.facts || []) {
-      const x = nm(f.text), gt = nm(g.title), own = gt.split(/[ :]/)[0];
-      if (own.length > 2 && x.includes(own)) continue;
-      const hit = titles.find(([, n, re]) => !gt.includes(n) && re.test(x));
-      if (hit) bad.push(`${g.id} <- ${hit[0]}`);
-    }
+  t('homepage banner and share picture: right files, real sizes', () => {
+    const h = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8'), g = fs.readFileSync(path.join(DIST, 'games/index.html'), 'utf8');
+    for (const f of ['banner-desktop.webp', 'banner-mobile.webp', 'social-card.jpg']) assert(fs.existsSync(path.join(DIST, 'art', f)), f);
+    assert(/<source media="\(max-width:600px\)"[^>]*banner-mobile\.webp" width="800" height="420"/.test(h) && /src="\/art\/banner-desktop\.webp" width="1600" height="440"/.test(h));
+    const j = fs.readFileSync(path.join(DIST, 'art/social-card.jpg')); let w, ht; for (let i = 2; i < j.length;) { const m = j[i + 1], n = j.readUInt16BE(i + 2); if (m >= 0xc0 && m <= 0xc2) { ht = j.readUInt16BE(i + 5); w = j.readUInt16BE(i + 7); break; } i += 2 + n; }
+    assert.deepStrictEqual([w, ht], [1200, 630]);
+    for (const x of [h, g]) assert(x.includes('og:image" content="https://gameflation.com/art/social-card.jpg"') && x.includes('og:image:width" content="1200"') && x.includes('og:image:height" content="630"') && x.includes('twitter:image" content="https://gameflation.com/art/social-card.jpg"'));
+  });
+  t('no unchecked facts: games carry none, and every franchise fact has the date it was checked', () => {
+    assert.deepStrictEqual(games.filter((g) => 'facts' in g).map((g) => g.id), [], 'put new facts in data/editorial.json, once checked');
+    const fr = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/franchises.json'), 'utf8')), bad = [];
+    for (const f of fr) for (const x of f.facts || []) if (!/^\d{4}-\d{2}-\d{2}$/.test(x.checked || '')) bad.push(`${f.slug}: ${x.text.slice(0, 60)}`);
+    assert.deepStrictEqual(bad, []);
+  });
+  t('game pages: the short lead never repeats the write-up under it', () => {
+    const stop = new Set('with from that this they their them were have been which when into game games first than then also only after before made make more most other some what there about over still your ever best'.split(' '));
+    const W = (x) => new Set((x.replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").toLowerCase().match(/[a-z0-9']{4,}/g) || []).filter((w) => !stop.has(w))), bad = [];
+    for (const g of games) { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8'), m = h.match(/<p class="gf-about-lead">([\s\S]*?)<\/p>([\s\S]*?)<\/section>/); if (!m) continue;
+      const a = W(m[1]), b = W(m[2]), o = [...a].filter((w) => b.has(w)).length / Math.max(1, a.size); if (o >= 0.5 && a.size > 3) bad.push(`${g.id} ${o.toFixed(2)}`); }
     assert.deepStrictEqual(bad, []);
   });
   t('card text: pluralised counts, no invented years', () => {

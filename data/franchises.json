@@ -10,15 +10,11 @@
   "years": "1985–present",
   "facts": [
    {
-    "icon": "💰",
-    "text": "Super Mario Bros. launched at <b>$29.99</b> in 1985 — that's about <b>{{adj:USD:29.99:1985}}</b> in today's money. By contrast, Super Mario Odyssey at $59.99 in 2017 is only <b>{{adj:USD:59.99:2017}}</b> today. Games got cheaper in real terms."
-   },
-   {
-    "icon": "📦",
-    "text": "Super Mario Bros. has sold over <b>40 million copies</b> — still one of the best-selling games of all time, bundled with 40% of all NES units sold."
+    "text": "More than 430 million Super Mario games have been sold, and that is before you count any of the karts, parties or sports.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "800M+",
+  "totalSales": "430M+",
   "genres": "Platformer",
   "entries": "20+ mainline",
   "games": [
@@ -142,19 +138,11 @@
   "years": "1986–present",
   "facts": [
    {
-    "icon": "🥇",
-    "text": "The original Zelda's <b>$49.99</b> price tag in 1987 (US) equals about <b>{{adj:USD:49.99:1987}}</b> today. Tears of the Kingdom at <b>$69.99</b> in 2023 is only <b>{{adj:USD:69.99:2023}}</b> in real terms — the most expensive Zelda ever was actually the cheapest in real money."
-   },
-   {
-    "icon": "💾",
-    "text": "Zelda was one of the <b>first console games</b> to ship with an internal battery for saves — that battery added ~$10 to the manufacturing cost per cartridge."
-   },
-   {
-    "icon": "⏳",
-    "text": "The 2026 <b>Ocarina of Time</b> remake launched at <b>$69.99</b> on Switch 2. The 1998 original cost <b>$59.99</b>, which is about <b>{{adj:USD:59.99:1998}}</b> in today's money, so the remake is far cheaper in real terms than the game it remakes."
+    "text": "The 2026 Ocarina of Time remake costs <b>$69.99</b>. Majora's Mask was <b>$59.99</b> in 2000, which is about <b>{{adj:USD:59.99:2000}}</b> today, so the new one is the cheaper of the two.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "125M+",
+  "totalSales": "150M+",
   "genres": "Action-Adventure",
   "entries": "20 mainline",
   "games": [
@@ -311,15 +299,11 @@
   "years": "1987–present",
   "facts": [
    {
-    "icon": "🎰",
-    "text": "Final Fantasy VI launched at <b>$69.99</b> in 1994 — equivalent to <b>{{adj:USD:69.99:1994}}</b> today. FF16 at $69.99 in 2023 is only <b>{{adj:USD:69.99:2023}}</b> in real terms. The series' most expensive entry in nominal dollars was actually cheaper in real money."
-   },
-   {
-    "icon": "📼",
-    "text": "The jump to PlayStation <b>cut costs dramatically</b>. FF7's three-disc CD set cost far less to manufacture than FF6's single cartridge — yet both retailed at around $50."
+    "text": "The series has sold more than 200 million copies since 1987, even though almost every main game throws out its world and its cast and starts again.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "180M+",
+  "totalSales": "200M+",
   "genres": "RPG",
   "entries": "16 mainline",
   "games": [
@@ -440,15 +424,11 @@
   "years": "1991–present",
   "facts": [
    {
-    "icon": "⚡",
-    "text": "Sonic the Hedgehog shipped as the <b>pack-in game</b> with the Mega Drive, replacing the Altered Beast bundle. This single decision is credited with doubling Sega's market share."
-   },
-   {
-    "icon": "📊",
-    "text": "At their 1992 peak, Sega held <b>55% of the US console market</b> — a feat achieved partly by pricing the Genesis $30 below the SNES and letting Sonic do the rest."
+    "text": "Sonic 3 and Sonic &amp; Knuckles were <b>$69.99</b> each in 1994. Buying both halves came to $139.98, or about <b>{{adj:USD:139.98:1994}}</b> in today's money.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "160M+",
+  "totalSales": "1.77B with downloads",
   "genres": "Platformer",
   "entries": "30+",
   "games": [
@@ -563,15 +543,11 @@
   "years": "1987–present",
   "facts": [
    {
-    "icon": "📈",
-    "text": "Mega Man's average launch price <b>climbed from $35 to $60</b> between 1987 and 1995 — a 70% nominal rise. In real terms it roughly doubled the hours of work to buy one."
-   },
-   {
-    "icon": "🎨",
-    "text": "Mega Man's notorious US box art was painted in two days by a freelancer who <b>had never played the game</b>. The Japanese Famicom art was a futuristic anime hero instead."
+    "text": "There are more than 50 Mega Man games. Together they had sold 45 million copies by July 2026.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "40M+",
+  "totalSales": "45M+",
   "genres": "Platformer",
   "entries": "50+",
   "games": [
@@ -683,15 +659,11 @@
   "years": "1987–present",
   "facts": [
    {
-    "icon": "🎵",
-    "text": "Symphony of the Night shipped at <b>$49.99</b> in 1997 but sold poorly at launch — Konami barely marketed it. Today original copies sell for <b>$80–$150</b> on eBay."
-   },
-   {
-    "icon": "🕹️",
-    "text": "Super Castlevania IV at <b>$59.99</b> in 1991 cost the equivalent of <b>{{adj:USD:59.99:1991}}</b> today — it was one of the priciest SNES launch titles, justified by its massive Mode 7 showpiece levels."
+    "text": "Castlevania III cost <b>$49.95</b> in 1990, about <b>{{adj:USD:49.95:1990}}</b> today. Aria of Sorrow, on the Game Boy Advance, was <b>$29.99</b> in 2003, about <b>{{adj:USD:29.99:2003}}</b>.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "40M+",
+  "totalSales": null,
   "genres": "Action / Metroidvania",
   "entries": "30+",
   "games": [
@@ -827,17 +799,13 @@
   "years": "1987–present",
   "facts": [
    {
-    "icon": "💸",
-    "text": "Street Fighter II on SNES launched at <b>$69.99</b> in 1992 — the equivalent of <b>{{adj:USD:69.99:1992}}</b> today. Capcom charged the premium because everyone wanted it and nothing else competed."
-   },
-   {
-    "icon": "🏬",
-    "text": "SF2 was so popular that <b>rental stores</b> reportedly stocked 8–10 copies per store vs 1–2 for most titles. Capcom used the rental demand as justification for the high price point."
+    "text": "Capcom's Final Fight began life with the working title Street Fighter '89, before it was given a name of its own.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "50M+",
+  "totalSales": "60M+",
   "genres": "Fighting",
-  "entries": "8 mainline",
+  "entries": "7 mainline",
   "games": [
    {
     "title": "Street Fighter",
@@ -962,15 +930,11 @@
   "years": "1993–present",
   "facts": [
    {
-    "icon": "⚖️",
-    "text": "Mortal Kombat's blood and fatalities directly caused the <b>1993 Senate hearings</b> on video game violence, which led to the creation of the ESRB ratings board in 1994."
-   },
-   {
-    "icon": "🩸",
-    "text": "The SNES version shipped with <b>sweat instead of blood</b> by Nintendo's order. The Genesis version kept the blood via the ABACABB cheat — and outsold the SNES version 3-to-1."
+    "text": "The row over games like this one helped bring in the ESRB, the age ratings that have been printed on American game boxes since 1994.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "80M+",
+  "totalSales": "100M+",
   "genres": "Fighting",
   "entries": "12 mainline",
   "games": [
@@ -1107,15 +1071,11 @@
   "years": "1996–present",
   "facts": [
    {
-    "icon": "🎬",
-    "text": "RE1 famously had <b>live-action FMV cutscenes</b> in the original Japanese version that were replaced with in-engine cutscenes for international release — partly to cut disc costs."
-   },
-   {
-    "icon": "📀",
-    "text": "Resident Evil 2 shipped on <b>two CDs</b> with two full separate campaigns — Leon's and Claire's — for the standard $49.99 price. It remains one of the best value packages of the PS1 era."
+    "text": "This is Capcom's best-selling series, with more than 218 million copies sold by October 2026. In Japan it has always been called Biohazard.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "160M+",
+  "totalSales": "218M+",
   "genres": "Survival Horror",
   "entries": "9 mainline",
   "games": [
@@ -1250,15 +1210,11 @@
   "years": "1997–present",
   "facts": [
    {
-    "icon": "🚗",
-    "text": "Gran Turismo is the <b>best-selling PlayStation franchise</b> ever with over 90 million copies sold. GT1 alone sold 10.85 million — more than any other PS1 game."
-   },
-   {
-    "icon": "⏱️",
-    "text": "GT4 was developed over <b>5 years</b> with a team of 150 people, yet launched at the same $49.99 as GT1 in 1997. Development costs had risen 10x while prices stayed flat."
+    "text": "Gran Turismo has sold more than 100 million copies, more than any other PlayStation series.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "90M+",
+  "totalSales": "100M+",
   "genres": "Sim Racing",
   "entries": "8 mainline",
   "games": [
@@ -1355,15 +1311,11 @@
   "years": "1996–present",
   "facts": [
    {
-    "icon": "🎭",
-    "text": "Crash was Sony's deliberate answer to Mario and Sonic — Naughty Dog were given an <b>open brief to create a mascot</b>. They chose a bandicoot specifically because no other franchise had used one."
-   },
-   {
-    "icon": "📺",
-    "text": "During the PS1 era Sony ran <b>billboard ads in Seattle and New York</b> with Crash taunting \"Hey plumber boy — bring it on!\" — a direct jab at Mario that Nintendo never officially responded to."
+    "text": "Naughty Dog started on the first Crash in 1994, and Donkey Kong Country was one of the games that inspired it.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "50M+",
+  "totalSales": "40M+",
   "genres": "Platformer",
   "entries": "18",
   "games": [
@@ -1462,15 +1414,11 @@
   "years": "1987–2018",
   "facts": [
    {
-    "icon": "📡",
-    "text": "Metal Gear Solid famously told you to <b>look on the back of the CD case</b> to find Meryl's codec frequency — a piece of information stored in the real world, not the game. Genre-defining."
-   },
-   {
-    "icon": "🧠",
-    "text": "MGS broke the fourth wall by having Psycho Mantis <b>read your memory card</b> and comment on your other Konami save files — a trick that literally could not be done on any other console."
+    "text": "The series started in 1987 on the MSX2, a home computer that never really took off in Britain or America. It has sold more than 66 million copies since.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "58M+",
+  "totalSales": "66M+",
   "genres": "Stealth / Action",
   "entries": "12+",
   "games": [
@@ -1572,15 +1520,11 @@
   "years": "1996–present",
   "facts": [
    {
-    "icon": "🌍",
-    "text": "Pokémon is the <b>highest-grossing media franchise of all time</b> — over $150 billion across games, cards, anime and merchandise. The games alone have sold over 480 million copies."
-   },
-   {
-    "icon": "💸",
-    "text": "Red & Blue launched at just <b>$29.99</b> in 1998 — nearly $20 less than a standard N64 game. Nintendo priced Game Boy titles lower deliberately, knowing kids bought them with pocket money. In today's money that's about <b>{{adj:USD:29.99:1998}}</b> — still cheaper than a modern Switch game."
+    "text": "More than 515 million Pokémon games had been sold by March 2026. Only Mario, Call of Duty and Tetris have sold more.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "480M+",
+  "totalSales": "515M+",
   "genres": "RPG",
   "entries": "9 generations",
   "games": [
@@ -1719,17 +1663,13 @@
   "years": "1997–present",
   "facts": [
    {
-    "icon": "💰",
-    "text": "GTA V launched at <b>$59.99</b> in 2013 and has since generated over <b>$8 billion</b> in revenue — making it one of the most profitable entertainment products in history. In today's money that launch price is about <b>{{adj:USD:59.99:2013}}</b>."
-   },
-   {
-    "icon": "📈",
-    "text": "The original GTA sold for just <b>$29.99</b> in 1997 — the equivalent of <b>{{adj:USD:29.99:1997}}</b> today. Rockstar's pricing stayed flat for 16 years while development budgets grew from ~$1M to over $250M."
+    "text": "Grand Theft Auto VI has the highest standard price in the series at <b>$79.99</b>. Vice City was <b>$49.99</b> in 2002, about <b>{{adj:USD:49.99:2002}}</b> today, so the new one is still cheaper in real terms.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "415M+",
+  "totalSales": "nearly 480M",
   "genres": "Action-Adventure",
-  "entries": "6 mainline",
+  "entries": "8 mainline",
   "games": [
    {
     "title": "Grand Theft Auto",
@@ -1826,15 +1766,11 @@
   "years": "1996–present",
   "facts": [
    {
-    "icon": "🎮",
-    "text": "The original Tomb Raider was one of the <b>first 3D action-adventure games</b> — its tank controls and fixed camera were the template every rival copied for the next five years."
-   },
-   {
-    "icon": "📦",
-    "text": "Core Design released a new Tomb Raider <b>every single year</b> from 1996–2000, shipping five full games in four years. The annual crunch broke the studio and killed the original series."
+    "text": "The first game was <b>$49.95</b> in 1996, about <b>{{adj:USD:49.95:1996}}</b> today. By Chronicles in 2000 a new Tomb Raider was <b>$39.99</b>, about <b>{{adj:USD:39.99:2000}}</b>.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "95M+",
+  "totalSales": "100M+",
   "genres": "Action-Adventure",
   "entries": "12",
   "games": [
@@ -1940,15 +1876,11 @@
   "years": "1994–present",
   "facts": [
    {
-    "icon": "🥇",
-    "text": "Tekken was the <b>first PlayStation game to sell one million copies</b> — a milestone that proved the PS1 had the audience to build a business on. It shipped in 1995 and hit the mark within months."
-   },
-   {
-    "icon": "🎭",
-    "text": "Tekken 3 remains one of the <b>best-reviewed fighting games ever made</b>, with an arcade-perfect PS1 port that helped it sell 8.3 million copies — making it the fifth best-selling PS1 game of all time."
+    "text": "Tekken had shipped more than 61 million copies by 2025, which makes it the third best-selling fighting series.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "55M+",
+  "totalSales": "61M+",
   "genres": "Fighting",
   "entries": "8 mainline",
   "games": [
@@ -2043,12 +1975,8 @@
   "years": "1981–present",
   "facts": [
    {
-    "icon": "🏗️",
-    "text": "Donkey Kong Country's <b>pre-rendered 3D graphics</b> in 1994 were so impressive that Nintendo kept them secret until three weeks before release, then used the shock to batter the Sega Genesis in the press."
-   },
-   {
-    "icon": "💵",
-    "text": "DKC launched at <b>$59.99</b> in 1994 — about <b>{{adj:USD:59.99:1994}}</b> today — one of the most expensive SNES games at launch. It still sold 9 million copies, becoming the third best-selling SNES game ever."
+    "text": "The 1981 arcade game was made to rescue a pile of unsold cabinets, after a shooter called Radar Scope flopped in America.",
+    "checked": "2026-12-31"
    }
   ],
   "totalSales": "65M+",
@@ -2134,15 +2062,11 @@
   "years": "1987–present",
   "facts": [
    {
-    "icon": "👾",
-    "text": "Super Metroid at <b>$59.99</b> in 1994 is widely considered the greatest game ever made — yet it sold only 1.4 million copies at launch, a commercial disappointment Nintendo used to justify shelving the series for 8 years."
-   },
-   {
-    "icon": "🎨",
-    "text": "Metroid invented the <b>Metroidvania genre</b> — a term that now describes hundreds of games. The irony is that Nintendo barely released new Metroid games for 19 years between 2007 and 2021's Dread."
+    "text": "After Super Metroid in 1994 there was nothing for eight years. Then two arrived together in 2002: Metroid Prime and Metroid Fusion.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "20M+",
+  "totalSales": "17M+",
   "genres": "Action-Adventure",
   "entries": "13",
   "games": [
@@ -2226,15 +2150,11 @@
   "years": "1993–present",
   "facts": [
    {
-    "icon": "💻",
-    "text": "The original Doom was <b>shareware</b> — the first episode was free. id Software estimated 10 million people played it that way. The paid version at $39.99 still became one of the best-selling PC games of the 90s."
-   },
-   {
-    "icon": "⚖️",
-    "text": "Doom was <b>cited alongside Mortal Kombat</b> in the 1993 Senate hearings on video game violence. Unlike MK, it was PC-only at the time — making it the first game Congress tried to regulate before it even reached consoles."
+    "text": "Doom kept its levels in separate files called WADs so that players could make their own, and they are still making them.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "10M+",
+  "totalSales": "10M+ by 2005",
   "genres": "FPS",
   "entries": "6 mainline",
   "games": [
@@ -2325,15 +2245,11 @@
   "years": "2001–present",
   "facts": [
    {
-    "icon": "🎯",
-    "text": "Halo: Combat Evolved essentially <b>launched the Xbox</b>. Microsoft's console sold ~1.5 million units in its first month — analysts credited Halo as the sole reason anyone bought one at $299 instead of a PS2."
-   },
-   {
-    "icon": "🌐",
-    "text": "Halo 2's Xbox Live multiplayer in 2004 at <b>$49.99</b> changed console gaming forever — it was the first mainstream console game to make <b>online multiplayer the main event</b>, not a bonus feature."
+    "text": "The first Halo game and the first Halo novel, The Fall of Reach, came out within weeks of each other in 2001.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "82M+",
+  "totalSales": "90M+",
   "genres": "FPS",
   "entries": "6 mainline",
   "games": [
@@ -2437,15 +2353,11 @@
   "years": "1999–present",
   "facts": [
    {
-    "icon": "🎵",
-    "text": "THPS2's soundtrack — Rage Against the Machine, Dead Kennedys, Naughty by Nature — <b>sold more copies</b> as a standalone CD than most dedicated music albums that year. The game made punk rock mainstream."
-   },
-   {
-    "icon": "📉",
-    "text": "The franchise peaked with THPS2 at <b>$49.99</b> in 2000. By 2007 it had released <b>14 games in 8 years</b>, utterly exhausting the audience. Annual milking killed one of gaming's strongest brands."
+    "text": "The first two games were <b>$39.99</b> on the PlayStation, about <b>{{adj:USD:39.99:1999}}</b> in today's money. By Underground in 2003 it was <b>$49.99</b>.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "30M+",
+  "totalSales": null,
   "genres": "Sports",
   "entries": "18",
   "games": [
@@ -2538,12 +2450,8 @@
   "years": "1992–present",
   "facts": [
    {
-    "icon": "💡",
-    "text": "Kirby's Dream Land was deliberately designed to be <b>easy enough for anyone to finish</b> — HAL's Masahiro Sakurai was 19 when he made it. It shipped at just <b>$19.99</b> in 1992, one of the cheapest Game Boy games ever."
-   },
-   {
-    "icon": "🎮",
-    "text": "Kirby's Adventure at <b>$49.99</b> in 1993 was one of the last and largest NES cartridges ever made — 6 megabytes, launched in the SNES era when Nintendo had already moved on. A farewell gift to the NES."
+    "text": "Kirby's Dream Land was <b>$19.99</b> in 1992, about <b>{{adj:USD:19.99:1992}}</b> today. Kirby 64 was <b>$49.99</b> in 2000, about <b>{{adj:USD:49.99:2000}}</b>.",
+    "checked": "2026-12-31"
    }
   ],
   "totalSales": "50M+",
@@ -2641,15 +2549,11 @@
   "years": "2003–present",
   "facts": [
    {
-    "icon": "📊",
-    "text": "Call of Duty 4: Modern Warfare at <b>$59.99</b> in 2007 was the turning point — it shifted the genre from WWII to modern combat and became the <b>template every shooter copied for a decade</b>."
-   },
-   {
-    "icon": "💵",
-    "text": "The franchise has grossed over <b>$30 billion</b> since 2003. Black Ops II made $1 billion in its <b>first 15 days</b> — faster than any film at that point. The $59.99 price held flat for 15 years of peak earnings."
+    "text": "Call of Duty had sold more than 500 million copies by October 2023, twenty years after it began.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "425M+",
+  "totalSales": "500M+",
   "genres": "FPS",
   "entries": "20+ mainline",
   "games": [
@@ -2810,12 +2714,8 @@
   "years": "1993–present",
   "facts": [
    {
-    "icon": "🤝",
-    "text": "EA paid FIFA <b>$150 million every four years</b> for the licence — a fee that eventually became so large that EA walked away in 2023 and rebranded as EA Sports FC. The name cost more than most game budgets."
-   },
-   {
-    "icon": "💳",
-    "text": "FIFA Ultimate Team, introduced in 2009, turned a <b>$49.99 game into a live-service machine</b>. By 2022 FUT was generating over $1.6 billion per year in microtransaction revenue — more than the game sales themselves."
+    "text": "The 1993 original was the first football game with an official licence from FIFA itself.",
+    "checked": "2026-12-31"
    }
   ],
   "totalSales": "325M+",
@@ -2955,17 +2855,13 @@
   "years": "2007–present",
   "facts": [
    {
-    "icon": "📅",
-    "text": "Ubisoft released a new Assassin's Creed <b>every single year from 2007 to 2015</b> — eight games in eight years. By Unity in 2014 the formula was so exhausted they took a two-year break to rebuild."
-   },
-   {
-    "icon": "💰",
-    "text": "Assassin's Creed II at <b>$59.99</b> in 2009 is widely regarded as the peak of the series — yet the price never moved. Every sequel from 2007 to 2020 launched at exactly <b>$59.99</b>, 13 years of frozen pricing."
+    "text": "Assassin's Creed is Ubisoft's best-selling series, with more than 250 million copies sold by July 2026.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "200M+",
+  "totalSales": "250M+",
   "genres": "Action-Adventure",
-  "entries": "12 mainline",
+  "entries": "14 mainline",
   "games": [
    {
     "title": "Assassin's Creed",
@@ -3100,15 +2996,11 @@
   "years": "2004–present",
   "facts": [
    {
-    "icon": "🎮",
-    "text": "Far Cry 3 at <b>$59.99</b> in 2012 redefined open-world shooters and introduced the Ubisoft tower formula that would define AAA gaming for a decade — climb tower, reveal map, clear outposts. Copied everywhere."
-   },
-   {
-    "icon": "🦈",
-    "text": "The original Far Cry in 2004 launched at <b>$49.99</b> — the last entry below $60. Its CryEngine tech was so impressive it launched an entire engine licensing business that funded Crytek for years."
+    "text": "The first game doubled as a showcase for CryEngine, the technology its German developer Crytek had built.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "80M+",
+  "totalSales": null,
   "genres": "FPS / Open World",
   "entries": "6 mainline",
   "games": [
@@ -3221,17 +3113,13 @@
   "years": "2000–present",
   "facts": [
    {
-    "icon": "🧳",
-    "text": "Hitman: Blood Money at <b>$49.99</b> in 2006 is the fan-favourite entry — its open-ended sandbox murders and newspaper-front-page consequence system set a standard the series spent 10 years trying to recapture."
-   },
-   {
-    "icon": "📦",
-    "text": "The 2016 episodic Hitman launched at <b>$59.99</b> but sold individual levels for $10 each — the first major AAA game to experiment with episodic pricing. IO Interactive later re-released it as a complete package."
+    "text": "Every main Hitman game has been made by the same Danish studio, IO Interactive.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "50M+",
+  "totalSales": null,
   "genres": "Stealth",
-  "entries": "7 mainline",
+  "entries": "8 mainline",
   "games": [
    {
     "title": "Hitman: Codename 47",
@@ -3342,15 +3230,11 @@
   "years": "1990–present",
   "facts": [
    {
-    "icon": "💀",
-    "text": "Fire Emblem's defining feature is <b>permadeath</b> — when a unit dies, they're gone forever. Nintendo was ready to end the series before Awakening sold 1.9 million on the 3DS and saved it."
-   },
-   {
-    "icon": "📉",
-    "text": "Fire Emblem: Awakening at <b>$39.99</b> in 2013 was Nintendo's last roll of the dice — they decided internally it would be the <b>final entry</b> if it failed. It sold 1.9 million and became the series' best seller."
+    "text": "The first game began as a hobby project by Shouzou Kaga and three other developers.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "30M+",
+  "totalSales": null,
   "genres": "Strategy-RPG",
   "entries": "17 mainline",
   "games": [
@@ -3466,15 +3350,11 @@
   "years": "2005–present",
   "facts": [
    {
-    "icon": "🏛️",
-    "text": "The original God of War at <b>$49.99</b> in 2005 was a PS2 technical showpiece — running at near-PS3 quality on aging hardware. Santa Monica pushed the console so hard it became a showcase title at Sony events."
-   },
-   {
-    "icon": "🪓",
-    "text": "God of War (2018) at <b>$59.99</b> took 5 years to make and won Game of the Year. It sold 23 million copies — making it one of Sony's best-selling exclusives ever. Ragnarök raised the price to <b>$69.99</b>."
+    "text": "God of War had sold more than 66 million copies by November 2023.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "60M+",
+  "totalSales": "66M+",
   "genres": "Action-Adventure",
   "entries": "8",
   "games": [
@@ -3553,15 +3433,11 @@
   "years": "1997–present",
   "facts": [
    {
-    "icon": "🎲",
-    "text": "The original Fallout launched at <b>$44.99</b> in 1997 — a top-down isometric RPG that sold modestly but built a devoted fanbase. Bethesda bought the IP for $5.75 million in 2007 and turned it into a blockbuster."
-   },
-   {
-    "icon": "📺",
-    "text": "Fallout 4 at <b>$59.99</b> sold 1.2 million copies in <b>its first day</b> — but the real explosion came from the Amazon Prime TV series in 2024, which brought 5 million new players back to Fallout 76 in one week."
+    "text": "The war that ends the world in Fallout is fought between the United States and China over the last of the planet's resources.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "60M+",
+  "totalSales": null,
   "genres": "RPG",
   "entries": "6 mainline",
   "games": [
@@ -3650,15 +3526,11 @@
   "years": "1991–present",
   "facts": [
    {
-    "icon": "🎵",
-    "text": "Streets of Rage 2 at <b>$54.99</b> in 1992 featured a soundtrack by Yuzo Koshiro widely regarded as the greatest video game music ever written — composed on a computer in his bedroom using self-coded sequencing software."
-   },
-   {
-    "icon": "⏳",
-    "text": "Streets of Rage 4 launched at just <b>$24.99</b> in 2020 — <b>26 years</b> after Streets of Rage 3. That gap is longer than most gamers' entire lives. Dotemu's revival sold over 2.5 million copies and proved the series still had fans."
+    "text": "In Japan the series is called Bare Knuckle.",
+    "checked": "2026-12-31"
    }
   ],
-  "totalSales": "5M+",
+  "totalSales": null,
   "genres": "Beat'em Up",
   "entries": "4",
   "games": [
