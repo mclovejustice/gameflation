@@ -67,3 +67,5 @@ Tried and not useful: Game Players Encyclopedia of Nintendo Games (no prices), G
 40 Game Gear games are in the catalogue. Japanese prices are complete; most US and all UK prices are missing. GamePro reviews carry a "Game Gear Game ProFile" heading, so check for that before using a price: the same title often has a dearer Genesis version. For the UK, try Mean Machines Sega, Sega Power and CVG review boxes. Sega Retro blocks automated reading, so do not use it.
 
 GamePro 1997 (noted 31 Dec 2026): issues 102, 103 and 104 gave no usable prices because few review boxes scan. Read `game-pro-issue-116-may-1998` onwards first; come back to issues 105 to 110 after that.
+
+GamePro 2000 (noted 31 Dec 2026, issues 137 to 143): the scan often reads the dollar sign as 5 ("539.99" is $39.99), and the finder script skips those boxes. Search the text for "Published by" and read each box by eye. Earlier GamePro issues that gave very few boxes may be worth a second look for the same reason.
