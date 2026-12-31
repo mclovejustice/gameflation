@@ -848,5 +848,53 @@
   "source": "GBX, issue 1, July 2001",
   "url": "https://archive.org/details/gbx-2001-07-01",
   "note": "£29.99 printed in GBX's review box, July 2001, around the time of release."
+ },
+ {
+  "title": "World Soccer: Winning Eleven 6 International",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, 24 October 2002",
+  "url": "https://www.theguardian.com/sport/2002/oct/24/thegear.greghowson",
+  "note": "£39.99 printed with the newspaper's review of Pro Evolution Soccer 2 (the UK name), around the time of the UK release."
+ },
+ {
+  "title": "World Soccer: Winning Eleven 7 International",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Top Games for Christmas, 11 December 2003",
+  "url": "https://www.theguardian.com/technology/2003/dec/11/games.shopping",
+  "note": "£39.99 printed for Pro Evolution Soccer 3 (the UK name) in the newspaper's PlayStation 2 Christmas guide, about two months after the UK release."
+ },
+ {
+  "title": "World Soccer: Winning Eleven 8 International",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "BBC Sport, game review of Pro Evolution Soccer 4, 2004",
+  "url": "http://news.bbc.co.uk/sport2/hi/funny_old_game/game_reviews/4098293.stm",
+  "note": "£39.99 printed with BBC Sport's review of Pro Evolution Soccer 4 (the UK name), dated December 2004, about two months after the UK release."
+ },
+ {
+  "title": "Winning Eleven: Pro Evolution Soccer 2007",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games, 2 November 2006",
+  "url": "https://www.theguardian.com/technology/2006/nov/02/games.guardianweeklytechnologysection",
+  "note": "£39.99 printed with the newspaper's review of Pro Evolution Soccer 6 (the UK name), about a week after the UK release."
  }
 ]
