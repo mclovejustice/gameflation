@@ -223,6 +223,7 @@
   if (SORT) SORT.addEventListener('change', function () { try { root.localStorage.setItem('gfStoreSort', SORT.value); } catch (e) {} run(true); });
   var qt; Q.addEventListener('input', function () { clearTimeout(qt); qt = setTimeout(function () { run(true); }, 120); });
   $('#rsReset').addEventListener('click', function () { reset(); run(true); });
+  var goBtn = $('#rsGo'); if (goBtn) goBtn.addEventListener('click', function () { run(true); var n = cnt ? cnt.textContent.replace(/\s+/g, ' ').trim() : ''; toast(n ? 'Filters applied: ' + n : 'Filters applied'); var top = $('#rsCount') || $('#rsTop'); if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   doc.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('[data-set]'); if (!t) return;
     e.preventDefault(); var kv = t.getAttribute('data-set').split('='), same = F[kv[0]] && F[kv[0]].value === kv[1];

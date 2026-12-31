@@ -441,3 +441,6 @@
 .gf-page .rs-cpage .rs-h{color:var(--fx-text);border-bottom-color:var(--fx-accent)}.gf-page .rs-cpage a.rs-col{background:var(--fx-panel);border-color:var(--fx-line);color:var(--fx-text)}.rs-cpage .rs-col b{color:var(--fx-accent)}
 .rs-cpage .rs-cart img{border-color:var(--fx-accent);object-position:center}.rs-cpage .rs-faq h3{color:var(--fx-accent)}.rs-cpage .rs-faq p,.rs-cpage .gf-note,.rs-cpage .rs-sub{color:var(--fx-muted)}
 .gf-page .rs-cpage .rs-byfr-l a{background:var(--fx-panel);border-color:var(--fx-accent);color:var(--fx-text)}.rs-cpage .rs-byfr-l a span{color:var(--fx-accent)}.gf-page .rs-cpage .rs-more a,.gf-page .rs-cpage .gf-crumbs a{color:var(--fx-accent)}
+
+.gf-page .rs-go{background:var(--accent);min-width:72px}
+.gf-page .rs-clear{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.25)}
