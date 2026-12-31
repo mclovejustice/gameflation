@@ -690,5 +690,17 @@
   "note": "The magazine's review prints a price, but the pence are not readable in the scan.",
   "heldAmount": 24,
   "heldReason": "Scanned as £24.001; pence unclear, needs the page picture or another issue."
+ },
+ {
+  "title": "DuckTales",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US), February 1990, review heading",
+  "url": "https://archive.org/stream/vgce_90-02/vgce_90-02_djvu.txt",
+  "note": "Price printed with the magazine's review, about four months after the US launch."
  }
 ]
