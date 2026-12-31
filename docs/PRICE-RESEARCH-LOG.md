@@ -105,3 +105,4 @@ Unclear or did not work as written:
 2026-12-31 02:16 | playstation-plus-47 | read (UK; review boxes are for other games; price lists are shop adverts) | 0 | 0
 2026-12-31 02:18 | game-pro-issue-126-march-1999_202308 | read (US; review boxes; shop price list at the back rejected) | 1 | 0
 2026-12-31 04:15 | game-pro-issue-127-april-1999 | read (US; review boxes; only three dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 04:17 | game-pro-issue-128-may-1999 | read (US; review boxes; sweepstakes values rejected) | 3 | 0
