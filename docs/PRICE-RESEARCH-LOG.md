@@ -167,3 +167,8 @@ Unclear or did not work as written:
 2026-12-31 16:23 | game-pro-issue-44-march-1993 | read (US; review boxes; other priced games are not needed or already sourced) | 1 | 0
 2026-12-31 16:24 | Computer_and_Video_Games_Issue_168_1995-11_EMAP_Images_GB | read (UK; review price panels; other panels are for games we do not need; adverts rejected) | 0 | 1
 2026-12-31 16:25 | game-pro-issue-21-april-1991 | read (US; review boxes are for games we do not need) | 0 | 0
+2026-12-31 17:27 | Japanese software lists (Nintendo, Sega, and four compilers) | complete tables for SFC, PS1, N64, FC, GB, MD, GBA, GC, Xbox; a price needs an official list or two unrelated families; details in research/README.md | 349 | 27
+2026-12-31 17:27 | playstation-plus-55 | second look with word positions; all 374 prices archived; Ace Combat 3 checked on the page picture | 1 | 0
+2026-12-31 17:27 | playstation-plus-34 | second look with word positions; 444 prices archived; A to Z prices recovered but pence misread | 0 | 0
+2026-12-31 17:27 | nintendo-game-zone-08 | second look with word positions; 385 prices archived; titles still need pictures | 0 | 0
+2026-12-31 17:27 | game-pro-issue-41-december-1992 | second look with word positions; 64 prices archived | 0 | 0

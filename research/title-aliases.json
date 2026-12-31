@@ -1,0 +1,120 @@
+{
+ "_about": "Names a magazine may print for a catalogue game. Key = catalogue id. Used by scripts/research only; the site never reads this file.",
+ "contra-iii-the-alien-wars-snes": [
+  "Super Probotector",
+  "Super Probotector Alien Rebels"
+ ],
+ "a-link-to-the-past-snes": [
+  "Legend of Zelda A Link to the Past",
+  "Zelda 3",
+  "Zelda A Link to the Past",
+  "Zelda III"
+ ],
+ "tmnt-iv-turtles-in-time-snes": [
+  "Teenage Mutant Hero Turtles IV",
+  "Turtles IV",
+  "Turtles in Time"
+ ],
+ "star-fox-snes": [
+  "Star Wing",
+  "Starwing"
+ ],
+ "super-ghouls-n-ghosts-snes": [
+  "Super Ghosts n Ghouls",
+  "Super Ghouls n Ghosts"
+ ],
+ "super-mario-world-snes": [
+  "Super Mario 4",
+  "Super Mario World"
+ ],
+ "simcity-snes": [
+  "Sim City",
+  "Super Sim City"
+ ],
+ "super-castlevania-iv-snes": [
+  "Castlevania IV",
+  "Super Castlevania 4"
+ ],
+ "legacy-of-kain-soul-reaver-ps1": [
+  "Soul Reaver"
+ ],
+ "tomb-raider-ii-ps1": [
+  "Tomb Raider 2"
+ ],
+ "star-fox-64-n64": [
+  "Lylat Wars"
+ ],
+ "nes-open-tournament-golf-nes": [
+  "NES Open",
+  "NES Open Golf"
+ ],
+ "kirbys-dream-land-game-boy": [
+  "Kirby",
+  "Kirby's Dreamland"
+ ],
+ "super-mario-land-2-6-golden-coins-game-boy": [
+  "Mario Land 2",
+  "Super Mario Land 2"
+ ],
+ "mega-man-dr-wilys-revenge-game-boy": [
+  "Mega Man",
+  "Megaman"
+ ],
+ "final-fantasy-adventure-game-boy": [
+  "Mystic Quest"
+ ],
+ "mario-and-yoshi-game-boy": [
+  "Mario and Yoshi",
+  "Yoshi"
+ ],
+ "mickeys-dangerous-chase-game-boy": [
+  "Mickey's Chase"
+ ],
+ "colin-mcrae-rally-ps1": [
+  "Colin McRae"
+ ],
+ "tenchu-stealth-assassins-ps1": [
+  "Tenchu"
+ ],
+ "contra-nes": [
+  "Gryzor",
+  "Probotector"
+ ],
+ "teenage-mutant-ninja-turtles-nes": [
+  "Teenage Mutant Hero Turtles"
+ ],
+ "tmnt-ii-the-arcade-game-nes": [
+  "Teenage Mutant Hero Turtles II",
+  "Turtles II"
+ ],
+ "everybodys-golf-ps1": [
+  "Everybody's Golf",
+  "Hot Shots Golf"
+ ],
+ "twisted-metal-2-ps1": [
+  "Twisted Metal 2 World Tour",
+  "Twisted Metal World Tour"
+ ],
+ "croc-legend-of-the-gobbos-ps1": [
+  "Croc"
+ ],
+ "oddworld-abes-oddysee-ps1": [
+  "Abe's Oddysee",
+  "Oddworld"
+ ],
+ "oddworld-abes-exoddus-ps1": [
+  "Abe's Exoddus"
+ ],
+ "contra-hard-corps-mega-drive": [
+  "Probotector"
+ ],
+ "castlevania-bloodlines-mega-drive": [
+  "Castlevania the New Generation"
+ ],
+ "final-fantasy-vii-ps1": [
+  "Final Fantasy 7"
+ ],
+ "battle-arena-toshinden-ps1": [
+  "Toshinden"
+ ]
+}

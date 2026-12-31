@@ -1,0 +1,9 @@
+{
+ "publication": "PlayStation Plus",
+ "era": "issues 31 to 61 (1998 to 2000)",
+ "section": "A to Z / Essential 101",
+ "region": "UK",
+ "priceLine": "PRICE £39.99 | PLAYERS (issue 55), or price alone at the right of the title row (issues 31 to 49)",
+ "titleLine": "directly above, or same row",
+ "notes": "Handled inside layout_harvest.py. £19.99 rows are usually Platinum re-releases: never use them as launch prices."
+}

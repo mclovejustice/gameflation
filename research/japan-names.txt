@@ -1,0 +1,490 @@
+nes|Super Mario Bros.|スーパーマリオブラザーズ
+nes|Duck Hunt|ダックハント
+nes|Super Mario Bros. 3|スーパーマリオブラザーズ3
+nes|Tetris|テトリス
+nes|Super Mario Bros. 2|スーパーマリオUSA
+nes|Dr. Mario|ドクターマリオ
+nes|Excitebike|エキサイトバイク
+nes|Golf|ゴルフ
+nes|Teenage Mutant Ninja Turtles|激亀忍者伝
+nes|Kung Fu|スパルタンX
+nes|Baseball|ベースボール
+nes|Punch-Out!!|パンチアウト!!
+nes|Mike Tyson's Punch-Out!!|マイクタイソン・パンチアウト!!
+nes|Tennis|テニス
+nes|Contra|魂斗羅
+nes|Top Gun|トップガン
+nes|Soccer|サッカー
+nes|Rad Racer|ハイウェイスター
+nes|Pinball|ピンボール
+nes|Yoshi|ヨッシーのたまご
+nes|Kirby's Adventure|星のカービィ 夢の泉の物語
+nes|DuckTales|わんぱくダック夢冒険
+nes|Ghosts 'n Goblins|魔界村
+nes|Bases Loaded|燃えろ!!プロ野球
+nes|Tecmo Bowl|テクモボウル
+nes|Mega Man 2|ロックマン2
+nes|Mega Man 3|ロックマン3
+nes|Lode Runner|ロードランナー
+nes|Xevious|ゼビウス
+nes|Ice Climber|アイスクライマー
+nes|Nintendo World Cup|熱血高校ドッジボール部 サッカー編
+nes|Gyromite|ジャイロ
+nes|Final Fantasy|ファイナルファンタジー
+nes|Hogan's Alley|ホーガンズアレイ
+nes|Chip 'n Dale: Rescue Rangers|チップとデールの大作戦
+nes|Tecmo Super Bowl|テクモスーパーボウル
+nes|Commando|戦場の狼
+nes|Donkey Kong|ドンキーコング
+nes|Yoshi's Cookie|ヨッシーのクッキー
+nes|Donkey Kong Jr.|ドンキーコングJR.
+nes|Popeye|ポパイ
+nes|Adventure Island|高橋名人の冒険島
+nes|1942|1942
+nes|Bomberman|ボンバーマン
+nes|Gradius|グラディウス
+nes|TMNT II: The Arcade Game|T.M.N.T.
+nes|NES Open Tournament Golf|マリオオープンゴルフ
+nes|Metal Gear|メタルギア
+snes|Actraiser|アクトレイザー
+snes|Aladdin|アラジン
+snes|Batman Returns|バットマンリターンズ
+snes|Breath of Fire|ブレスオブファイア
+snes|Breath of Fire II|ブレスオブファイアII
+snes|Castlevania: Dracula X|悪魔城ドラキュラXX
+snes|Chrono Trigger|クロノトリガー
+snes|Contra III: The Alien Wars|魂斗羅スピリッツ
+snes|Demon's Crest|デモンズブレイゾン
+snes|Donkey Kong Country|スーパードンキーコング
+snes|Donkey Kong Country 2|スーパードンキーコング2
+snes|Donkey Kong Country 3|スーパードンキーコング3
+snes|Dragon Quest V|ドラゴンクエストV
+snes|Earthbound|MOTHER2
+snes|F-Zero|F-ZERO
+snes|Final Fantasy IV|ファイナルファンタジーIV
+snes|Final Fantasy VI|ファイナルファンタジーVI
+snes|Final Fight|ファイナルファイト
+snes|Final Fight 2|ファイナルファイト2
+snes|Final Fight 3|ファイナルファイトタフ
+snes|Gradius III|グラディウスIII
+snes|Illusion of Gaia|ガイア幻想紀
+snes|Kirby Super Star|星のカービィスーパーデラックス
+snes|Kirby's Dream Land 3|星のカービィ3
+snes|A Link to the Past|ゼルダの伝説神々のトライフォース
+snes|Lemmings|レミングス
+snes|The Lion King|ライオンキング
+snes|The Lost Vikings|バイキングの大迷惑
+snes|The Magical Quest|ミッキーのマジカルアドベンチャー
+snes|Mario Paint|マリオペイント
+snes|Mega Man X|ロックマンX
+snes|Mega Man X2|ロックマンX2
+snes|Mega Man X3|ロックマンX3
+snes|Mortal Kombat|モータルコンバット
+snes|Mortal Kombat II|モータルコンバットII
+snes|NBA Jam Tournament Edition|NBA JAMトーナメントエディション
+snes|NBA Jam|NBA JAM
+snes|Madden NFL 94|NFLプロフットボール'94
+snes|NHL 94|NHLプロホッケー'94
+snes|Ogre Battle|伝説のオウガバトル
+snes|Pilotwings|パイロットウイングス
+snes|Pocky & Rocky 2|奇々怪界月夜草子
+snes|Pocky & Rocky|奇々怪界謎の黒マント
+snes|Rock n Roll Racing|ロックンロールレーシング
+snes|Romancing SaGa|ロマンシングサ・ガ
+snes|Secret of Mana|聖剣伝説2
+snes|SimCity|シムシティー
+snes|Soul Blazer|ソウルブレイダー
+snes|Star Fox|スターフォックス
+snes|Street Fighter II Turbo|ストリートファイターIIターボ
+snes|Super Bomberman 2|スーパーボンバーマン2
+snes|Super Bomberman|スーパーボンバーマン
+snes|Super Castlevania IV|悪魔城ドラキュラ
+snes|Super Ghouls 'n Ghosts|超魔界村
+snes|Super Mario All-Stars|スーパーマリオコレクション
+snes|Super Mario Kart|スーパーマリオカート
+snes|Super Mario RPG|スーパーマリオRPG
+snes|Super Mario World|スーパーマリオワールド
+snes|Super Mario World 2: Yoshi's Island|ヨッシーアイランド
+snes|Super Metroid|スーパーメトロイド
+snes|Super R-Type|スーパーR-TYPE
+snes|Super Star Wars|スーパースターウォーズ
+snes|Super Street Fighter II|スーパーストリートファイターII
+snes|TMNT IV: Turtles in Time|T.M.N.T.タートルズインタイム
+snes|TMNT IV: Turtles in Time|ティーンエイジミュータントニンジャタートルズタートルズインタイム
+snes|Tetris Attack|パネルでポン
+snes|Top Gear|トップレーサー
+snes|Top Gear 2|トップレーサー2
+snes|UN Squadron|エリア88
+genesis|Disney's Aladdin|アラジン
+genesis|Batman Forever|バットマンフォーエヴァー
+genesis|Castlevania: Bloodlines|バンパイアキラー
+genesis|Contra: Hard Corps|魂斗羅ザ・ハードコア
+genesis|Jurassic Park|ジュラシックパーク
+genesis|Madden NFL 94|NFLプロフットボール'94
+genesis|Mega Man: The Wily Wars|ロックマンメガワールド
+genesis|Mortal Kombat|モータルコンバット
+genesis|Mortal Kombat II|モータルコンバットII
+genesis|MUSHA|武者アレスタ
+genesis|NBA Jam|NBA JAM
+genesis|NHL 94|NHLプロホッケー'94
+genesis|Road Rash|ロードラッシュ
+genesis|Road Rash II|ロードラッシュII
+genesis|Rocket Knight Adventures|ロケットナイトアドベンチャーズ
+genesis|Street Fighter II: Special Champion Edition|ストリートファイターIIダッシュプラス
+genesis|Thunder Force III|サンダーフォースIII
+genesis|Tiny Toon Adventures: Buster's Hidden Treasure|タイニートゥーンアドベンチャーズ
+genesis|World of Illusion|アイラブミッキー&ドナルド
+genesis|The Lion King|ライオンキング
+genesis|After Burner II|アフターバーナーII
+genesis|Desert Strike: Return to the Gulf|デザートストライク
+genesis|Jungle Strike|ジャングルストライク
+genesis|Flashback: The Quest for Identity|フラッシュバック
+genesis|Splatterhouse 2|スプラッターハウスPART2
+n64|1080° Snowboarding|テン・エイティスノーボーディング
+n64|1080° Snowboarding|1080
+n64|Banjo-Kazooie|バンジョーとカズーイの大冒険
+n64|Banjo-Tooie|バンジョーとカズーイの大冒険2
+n64|Bomberman 64|爆ボンバーマン
+n64|Bomberman Hero|ボンバーマンヒーロー
+n64|Diddy Kong Racing|ディディーコングレーシング
+n64|Donkey Kong 64|ドンキーコング64
+n64|Excitebike 64|エキサイトバイク64
+n64|F-1 World Grand Prix|F-1World Grand Prix
+n64|F-Zero X|F-ZERO X
+n64|GoldenEye 007|ゴールデン・アイ007
+n64|Hey You, Pikachu!|ピカチュウげんきでちゅう
+n64|International Superstar Soccer 64|実況Jリーグパーフェクトストライカー
+n64|Jet Force Gemini|スターツインズ
+n64|Kirby 64: The Crystal Shards|星のカービィ64
+n64|The Legend of Zelda: Majora's Mask|ゼルダの伝説ムジュラの仮面
+n64|The Legend of Zelda: Ocarina of Time|ゼルダの伝説時のオカリナ
+n64|Mario Golf|マリオゴルフ64
+n64|Mario Kart 64|マリオカート64
+n64|Mario Party|マリオパーティ
+n64|Mario Party 2|マリオパーティ2
+n64|Mario Party 3|マリオパーティ3
+n64|Mario Tennis|マリオテニス64
+n64|Mission: Impossible|ミッション：インポッシブル
+n64|Namco Museum 64|ナムコミュージアム64
+n64|Paper Mario|マリオストーリー
+n64|Perfect Dark|パーフェクトダーク
+n64|Pilotwings 64|パイロットウイングス64
+n64|Pokémon Stadium|ポケモンスタジアム2
+n64|Pokémon Stadium 2|ポケモンスタジアム金銀
+n64|Snowboard Kids|スノボキッズ
+n64|Star Fox 64|スターフォックス64
+n64|Star Wars: Rogue Squadron|スター・ウォーズ出撃！ローグ中隊
+n64|Star Wars: Shadows of the Empire|スター・ウォーズ帝国の影
+n64|Star Wars Episode I: Racer|スター・ウォーズエピソード1レーサー
+n64|Super Mario 64|スーパーマリオ64
+n64|Super Smash Bros.|ニンテンドウオールスター！大乱闘スマッシュブラザーズ
+n64|Turok: Dinosaur Hunter|時空戦士テュロック
+n64|Turok 2: Seeds of Evil|バイオレンスキラー
+n64|Waialae Country Club: True Golf Classics|ワイアラエの奇蹟
+n64|Wave Race 64|ウエーブレース64
+n64|WCW/nWo Revenge|バーチャルプロレスリング2
+n64|WWF WrestleMania 2000|レッスルマニア2000
+n64|Yoshi's Story|ヨッシーストーリー
+gb|Pokémon Yellow|ポケットモンスターピカチュウ
+gb|Tetris|テトリス
+gb|Pokémon Gold & Silver|ポケットモンスター金
+gb|Pokémon Crystal|ポケットモンスタークリスタル
+gb|Super Mario Land|スーパーマリオランド
+gb|Super Mario Land 2: 6 Golden Coins|スーパーマリオランド2
+gb|Dr. Mario|ドクターマリオ
+gb|Pokémon Pinball|ポケモンピンボール
+gb|Wario Land: Super Mario Land 3|スーパーマリオランド3
+gb|Kirby's Dream Land|星のカービィ
+gb|Donkey Kong Land|スーパードンキーコングGB
+gb|The Legend of Zelda: Link's Awakening|ゼルダの伝説夢をみる島
+gb|F-1 Race|F1レース
+gb|Mario & Yoshi|ヨッシーのたまご
+gb|Donkey Kong|ドンキーコング
+gb|Kirby's Dream Land 2|星のカービィ2
+gb|Donkey Kong Land 2|ドンキーコングランド
+gb|Wario Land 3|ワリオランド3
+gb|Kirby's Pinball Land|カービィのピンボール
+gb|Golf|ゴルフ
+gb|Tennis|テニス
+gb|Alleyway|アレイウェイ
+gb|Metroid II: Return of Samus|メトロイドII
+gb|Baseball|ベースボール
+gb|Yoshi's Cookie|ヨッシーのクッキー
+gb|Wario Land II|ワリオランド2
+gb|DuckTales|ダックテイルズ
+gb|The Final Fantasy Legend|魔界塔士サ・ガ
+gb|Tetris 2|テトリスフラッシュ
+gb|Game & Watch Gallery|ゲームボーイギャラリー
+gb|Solar Striker|ソーラーストライカー
+gb|Qix|クイックス
+gb|The Bugs Bunny Crazy Castle|ロジャーラビット
+gb|The Bugs Bunny Crazy Castle 2|ミッキーマウス
+gb|The Little Mermaid|リトルマーメイド
+gb|DuckTales 2|ダックテイルズ2
+gb|Mega Man: Dr. Wily's Revenge|ロックマンワールド
+gb|Mega Man II|ロックマンワールド2
+gb|Mortal Kombat|モータルコンバット
+gb|Street Fighter II|ストリートファイターII
+gb|Space Invaders|スペースインベーダー
+ps1|Gran Turismo|グランツーリスモ
+ps1|Final Fantasy VII|ファイナルファンタジーVII
+ps1|Gran Turismo 2|グランツーリスモ2
+ps1|Final Fantasy VIII|ファイナルファンタジーVIII
+ps1|Tekken 3|鉄拳3
+ps1|Harry Potter and the Philosopher's Stone|ハリー・ポッターと賢者の石
+ps1|Harry Potter and the Chamber of Secrets|ハリー・ポッターと秘密の部屋
+ps1|Crash Bandicoot 2: Cortex Strikes Back|クラッシュ・バンディクー2
+ps1|Crash Bandicoot: Warped|クラッシュ・バンディクー3
+ps1|Metal Gear Solid|メタルギアソリッド
+ps1|Crash Bandicoot|クラッシュ・バンディクー
+ps1|Driver|ドライバー潜入!カーチェイス大作戦
+ps1|Resident Evil 2|バイオハザード2
+ps1|Tekken 2|鉄拳2
+ps1|Final Fantasy IX|ファイナルファンタジーIX
+ps1|Tomb Raider II|トゥームレイダー2
+ps1|Resident Evil|バイオハザード
+ps1|Spyro the Dragon|スパイロ・ザ・ドラゴン
+ps1|Crash Team Racing|クラッシュ・バンディクーレーシング
+ps1|Dragon Quest VII|ドラゴンクエストVII
+ps1|Rayman|レイマン
+ps1|Oddworld: Abe's Oddysee|エイブ・ア・ゴーゴー
+ps1|Tony Hawk's Pro Skater|トニー・ホークプロスケーター
+ps1|Tony Hawk's Pro Skater|トニーホークのプロスケーター
+ps1|Resident Evil 3: Nemesis|バイオハザード3
+ps1|Spyro 2: Ripto's Rage|スパイロ×スパークス
+ps1|Frogger|フロッガー
+ps1|Croc: Legend of the Gobbos|クロック!パウパウアイランド
+ps1|Yu-Gi-Oh! Forbidden Memories|遊☆戯☆王真デュエルモンスターズ
+ps1|Dino Crisis|ディノクライシス
+ps1|Dino Crisis 2|ディノクライシス2
+ps1|Namco Museum Vol. 3|ナムコミュージアムVOL.3
+ps1|Namco Museum Vol. 1|ナムコミュージアムVOL.1
+ps1|Everybody's Golf|みんなのGOLF
+ps1|Everybody's Golf 2|みんなのGOLF2
+ps1|Final Fantasy Tactics|ファイナルファンタジータクティクス
+ps1|Air Combat|エースコンバット
+ps1|Ace Combat 2|エースコンバット2
+ps1|Ace Combat 3: Electrosphere|エースコンバット3
+ps1|Mortal Kombat Trilogy|モータルコンバットトリロジー
+ps1|Derby Stallion|ダービースタリオン
+ps1|Derby Stallion 99|ダービースタリオン99
+ps1|Silent Hill|サイレントヒル
+ps1|Parasite Eve|パラサイト・イヴ
+ps1|Parasite Eve II|パラサイト・イヴII
+ps1|WWF SmackDown!|エキサイティングプロレス
+ps1|WWF SmackDown! 2: Know Your Role|エキサイティングプロレス2
+ps1|Crash Bash|クラッシュ・バンディクーカーニバル
+ps1|Tetris Plus|テトリスプラス
+ps1|Syphon Filter|サイフォンフィルター
+ps1|Twisted Metal 2|ツイステッドメタルEX
+ps1|Twisted Metal|ツイステッドメタル
+ps1|Tekken|鉄拳
+ps1|Formula 1|フォーミュラ・ワン
+ps1|PaRappa the Rapper|パラッパラッパー
+ps1|Medal of Honor|メダル・オブ・オナー
+ps1|Arc the Lad|アークザラッド
+ps1|Arc the Lad II|アークザラッドII
+ps1|A Bug's Life|バグズ・ライフ
+ps1|Legacy of Kain: Soul Reaver|ソウルリーバー
+ps1|Chrono Cross|クロノ・クロス
+ps1|Ridge Racer|リッジレーサー
+ps1|Grand Theft Auto 2|グランド・セフト・オート2
+ps1|Grand Theft Auto|グランド・セフト・オート
+ps1|Cool Boarders 2|クールボーダーズ2
+ps1|Cool Boarders 3|クールボーダーズ3
+ps1|Dance Dance Revolution|Dance Dance Revolution
+ps1|Dance Dance Revolution|ダンスダンスレボリューション
+ps1|Dance Dance Revolution 2nd ReMix|Dance Dance Revolution 2ndReMIX
+ps1|Dance Dance Revolution 2nd ReMix|ダンスダンスレボリューション2ndReMIX
+ps1|Ape Escape|サルゲッチュ
+ps1|Need for Speed: High Stakes|オーバードライビンIV
+ps1|Need for Speed III: Hot Pursuit|オーバードライビンIII
+ps1|The Legend of Dragoon|レジェンドオブドラグーン
+ps1|Pac-Man World|パックマンワールド
+ps1|Battle Arena Toshinden|闘神伝
+ps1|Jet Moto|ジェットモト
+ps1|Jet Moto 2|ジェットモト2
+ps1|Dragon Quest IV|ドラゴンクエストIV
+ps1|Tenchu: Stealth Assassins|立体忍者活劇天誅
+ps1|SaGa Frontier|サガフロンティア
+ps1|Xenogears|ゼノギアス
+ps1|Metal Gear Solid: VR Missions|メタルギアソリッドインテグラル
+ps1|Chocobo's Mysterious Dungeon|チョコボの不思議なダンジョン
+ps1|Devil Dice|XI
+ps1|Tales of Destiny|テイルズオブデスティニー
+ps1|I.Q.: Intelligent Qube|I.Q
+ps1|Doko Demo Issyo|どこでもいっしょ
+ps1|beatmania|beatmania
+ps1|beatmania|ビートマニア
+ps1|Star Ocean: The Second Story|スターオーシャンセカンドストーリー
+ps1|R4: Ridge Racer Type 4|R4リッジレーサータイプフォー
+ps1|Densha de Go!|電車でGO!
+ps1|Monster Rancher|モンスターファーム
+ps1|Fighting Force|ファイティングフォース
+ps1|Colin McRae Rally|コリンマクレーザ・ラリー
+ps1|Simple 1500 Series Vol. 1: The Mahjong|THE麻雀
+ps1|Street Fighter Alpha 3|ストリートファイターZERO3
+ps1|Dancing Stage Party Edition|Dancing Stage Party Edition
+ps1|Castlevania: Symphony of the Night|月下の夜想曲
+ps1|Medievil|メディーバル
+ps1|Medievil|メディイーヴィル
+ps1|Oddworld: Abe's Exoddus|エイブ'99
+ps1|Tomb Raider|トゥームレイダース
+ps1|Tomb Raider III|トゥームレイダー3
+ps1|Vagrant Story|ベイグラントストーリー
+ps1|Wipeout|ワイプアウト
+gba|Namco Museum|ナムコミュージアム
+gba|Pac-Man Collection|パックマンコレクション
+gba|Classic NES Series: Super Mario Bros.|ファミコンミニスーパーマリオブラザーズ
+gba|Final Fantasy Tactics Advance|ファイナルファンタジータクティクスアドバンス
+gba|Kingdom Hearts: Chain of Memories|キングダムハーツチェインオブメモリーズ
+gba|Mega Man Battle Network 4: Red Sun and Blue Moon|ロックマンエグゼ4
+gba|Castlevania: Aria of Sorrow|暁月の円舞曲
+gba|Castlevania: Circle of the Moon|悪魔城ドラキュラサークルオブザムーン
+gba|Astro Boy: Omega Factor|鉄腕アトム
+gba|Final Fantasy VI Advance|ファイナルファンタジーVIアドバンス
+gba|Final Fantasy IV Advance|ファイナルファンタジーIVアドバンス
+gba|Final Fantasy V Advance|ファイナルファンタジーVアドバンス
+gba|Mega Man Zero 2|ロックマンゼロ2
+gba|Final Fantasy I & II: Dawn of Souls|ファイナルファンタジーI・IIアドバンス
+gba|Fire Emblem: The Sacred Stones|ファイアーエムブレム聖魔の光石
+gba|Mega Man Battle Network 2|ロックマンエグゼ2
+gba|Mega Man Battle Network|バトルネットワークロックマンエグゼ
+gba|Mega Man Zero|ロックマンゼロ
+gba|Donkey Kong Country 2|スーパードンキーコング2
+gba|Boktai: The Sun Is in Your Hand|ボクらの太陽
+gba|Sword of Mana|新約聖剣伝説
+gba|Harvest Moon: Friends of Mineral Town|牧場物語ミネラルタウンのなかまたち
+gba|WarioWare: Twisted!|まわるメイドインワリオ
+gba|Tactics Ogre: The Knight of Lodis|タクティクスオウガ外伝
+gba|Mario Tennis: Power Tour|マリオテニスアドバンス
+gba|Drill Dozer|スクリューブレイカー
+gba|Mario Party Advance|マリオパーティアドバンス
+gba|Breath of Fire|ブレスオブファイア
+gba|Riviera: The Promised Land|リヴィエラ
+xbox|Halo 2|Halo2
+xbox|Halo: Combat Evolved|Halo
+xbox|Fable|Fable
+xbox|Tom Clancy's Splinter Cell|スプリンターセル
+xbox|Dead or Alive 3|デッドオアアライブ3
+xbox|Dead or Alive 3|DEADORALIVE3
+xbox|Counter-Strike|カウンターストライク
+xbox|Ninja Gaiden|NINJAGAIDEN
+xbox|Ninja Gaiden Black|NINJAGAIDENBlack
+xbox|Project Gotham Racing|プロジェクトゴッサム
+xbox|Project Gotham Racing 2|プロジェクトゴッサムワールドストリートレーサー2
+xbox|Forza Motorsport|ForzaMotorsport
+xbox|Jade Empire|ジェイドエンパイア
+xbox|MechAssault|メックアサルト
+xbox|Crimson Skies: High Road to Revenge|クリムゾンスカイ
+xbox|Steel Battalion|鉄騎
+xbox|Blinx: The Time Sweeper|ブリンクスザタイムスイーパー
+xbox|Otogi: Myth of Demons|O・TO・GI
+xbox|Soulcalibur II|ソウルキャリバーII
+xbox|Phantom Dust|ファントムダスト
+xbox|Dead or Alive Xtreme Beach Volleyball|エクストリームビーチバレーボール
+genesis|NHL 94|NHLプロホッケー94
+genesis|Tiny Toon Adventures: Buster's Hidden Treasure|タイニートゥーンアドベンチャー
+gb|Super Mario Land 2: 6 Golden Coins|6つの金貨
+gb|Metroid II: Return of Samus|RETURN OF SAMUS
+gb|DuckTales|ダックテイル
+gb|The Final Fantasy Legend|Sa・Ga
+gb|The Bugs Bunny Crazy Castle|ミッキーマウス
+gb|The Bugs Bunny Crazy Castle 2|ミッキーマウスII
+gb|Street Fighter II|ストリートファイター2
+gb|Mickey's Dangerous Chase|ミッキーズチェイス
+gb|Donkey Kong Land III|ドンキーコングGB
+gb|Wave Race|ウェーブレース
+n64|Namco Museum 64|ナムコミュージアム
+ps1|Parasite Eve II|PARASITE EVE II
+ps1|Parasite Eve II|パラサイト・イヴ2
+ps1|Medal of Honor|メダルオブオナー
+ps1|Legacy of Kain: Soul Reaver|レガシーオブケイン
+ps1|Grand Theft Auto 2|グランドセフトオート2
+ps1|Pac-Man World|パックマンワールド20th
+ps1|R4: Ridge Racer Type 4|リッジレーサーTYPE4
+ps1|R4: Ridge Racer Type 4|R4 -RIDGE RACER TYPE 4-
+ps1|Fighting Force|フォース・オブ
+ps1|Devil Dice|XI[sai]
+ps1|Wipeout|WIPEOUT
+gba|Castlevania: Circle of the Moon|悪魔城ドラキュラ
+gba|Final Fantasy VI Advance|ファイナルファンタジーVI
+gba|Final Fantasy IV Advance|ファイナルファンタジーIV
+gba|Final Fantasy V Advance|ファイナルファンタジーV
+gba|Final Fantasy I & II: Dawn of Souls|ファイナルファンタジーI
+gba|Classic NES Series: Super Mario Bros.|スーパーマリオブラザーズ
+gba|Pac-Man Collection|パックマン
+xbox|Forza Motorsport|フォルツァ
+xbox|Fable|フェイブル
+xbox|Project Gotham Racing 2|プロジェクトゴッサム
+xbox|Blinx: The Time Sweeper|ブリンクス
+xbox|Dead or Alive Xtreme Beach Volleyball|DEAD OR ALIVE Xtreme
+xbox|Dead or Alive Xtreme Beach Volleyball|デッドオアアライブエクストリーム
+xbox|Sudeki|スデキ
+xbox|MechAssault 2: Lone Wolf|メックアサルト2
+xbox|Otogi 2: Immortal Warriors|O・TO・GI
+xbox|Tom Clancy's Splinter Cell: Chaos Theory|カオスセオリー
+xbox|Tom Clancy's Ghost Recon|ゴーストリコン
+xbox|Star Wars: Battlefront|バトルフロント
+xbox|Amped: Freestyle Snowboarding|天空
+xbox|Conker: Live & Reloaded|コンカー
+xbox|Voodoo Vince|ブードゥー
+xbox|RalliSport Challenge 2|ラリースポーツ
+xbox|Grand Theft Auto: Double Pack|グランド・セフト・オート
+gc|Resident Evil 4|バイオハザード4
+gc|Resident Evil|バイオハザード
+gc|Resident Evil Zero|バイオハザード0
+gc|Star Wars Rogue Squadron II: Rogue Leader|ローグスコードロンII
+gc|Star Wars Rogue Squadron II: Rogue Leader|ローグリーダー
+gc|Soulcalibur II|ソウルキャリバーII
+gc|Viewtiful Joe|ビューティフルジョー
+gc|Viewtiful Joe 2|ビューティフルジョー2
+gc|Tales of Symphonia|テイルズオブシンフォニア
+gc|Metal Gear Solid: The Twin Snakes|ツインスネーク
+gc|Star Wars Rogue Squadron III: Rebel Strike|ローグスコードロンIII
+gc|Star Wars Rogue Squadron III: Rebel Strike|レベルストライク
+gc|Skies of Arcadia Legends|エターナルアルカディア
+gc|Ikaruga|斑鳩
+gc|Killer7|killer7
+gc|Baten Kaitos: Eternal Wings and the Lost Ocean|バテン・カイトス
+gc|Tony Hawk's Pro Skater 3|トニーホーク
+gc|SSX Tricky|SSXトリッキー
+gc|Harvest Moon: A Wonderful Life|ワンダフルライフ
+genesis|Rocket Knight Adventures|ロケットナイト
+genesis|Street Fighter II: Special Champion Edition|ストリートファイターⅡ
+gb|The Bugs Bunny Crazy Castle 2|ミッキーマウス2
+gb|Super Mario Land 2: 6 Golden Coins|SUPER MARIO LAND 2
+gb|Kirby's Dream Land|KIRBY
+gb|Metroid II: Return of Samus|METROID
+gb|Yoshi's Cookie|YOSHI'S COOKIE
+ps1|Driver|DRIVERドライバー
+ps1|Rayman|RAYMAN
+ps1|Tony Hawk's Pro Skater|TONY HAWK'S PRO SKATER
+ps1|Spyro 2: Ripto's Rage|SpyroxSparks
+ps1|Dino Crisis|DINO CRISIS
+ps1|Dino Crisis 2|DINO CRISIS2
+ps1|Namco Museum Vol. 3|ナムコミュージアム3
+ps1|Twisted Metal 2|Twisted Metal EX
+ps1|Twisted Metal|Twisted Metal
+ps1|Formula 1|Formula 1
+ps1|Need for Speed: High Stakes|オーバードライビン4
+ps1|Need for Speed III: Hot Pursuit|オーバードライビン3
+ps1|Jet Moto|JetMoto
+ps1|Metal Gear Solid: VR Missions|メタルギアソリッドINTEGRAL
+ps1|Tales of Destiny|テイルズオブディスティニー
+ps1|Medievil|MediEvil
+ps1|Tomb Raider III|トゥームレイダーIII
+ps1|Dance Dance Revolution 2nd ReMix|Dance Dance Revolution 2nd
+gba|Final Fantasy VI Advance|FINAL FANTASY VI ADVANCE
+gba|Final Fantasy IV Advance|FINAL FANTASY IV ADVANCE
+gba|Final Fantasy V Advance|FINAL FANTASY V ADVANCE
+gba|Final Fantasy I & II: Dawn of Souls|FINAL FANTASY I・II ADVANCE
+gc|Soulcalibur II|ソウルキャリバー2
+gc|Star Wars Rogue Squadron III: Rebel Strike|ローグスコードロン3
+gc|Star Wars Rogue Squadron II: Rogue Leader|ローグスコードロン2
+gc|Killer7|キラー7
+gc|Ikaruga|いかるが
+xbox|Amped: Freestyle Snowboarding|TENKU
+n64|Star Fox 64|スターフォックス６４
+xbox|Dead or Alive Xtreme Beach Volleyball|デッドオアアライブXtreme
+xbox|Sudeki|Sudeki

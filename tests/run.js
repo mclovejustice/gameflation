@@ -254,6 +254,14 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       bs.forEach((g) => { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ''); assert(!/[$£¥]0(?![\d.,])|[$£¥]0\.00|\bfree\b/i.test(h), g.id); assert(!h.includes('Hand-picked for Gameflation'), g.id); });
     });
   }
+  // Evidence archive (research/): every line parses, has its key fields, and points at a real game if it points at one.
+  t('evidence archive: every candidate is complete and points at a real game', () => {
+    const dir = path.join(__dirname, '..', 'research/evidence'); const ids = new Set(games.map((g) => g.id));
+    for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.jsonl')) : []) fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(Boolean).forEach((l, i) => {
+      const e = JSON.parse(l); assert(e.src && e.printed && e.amount > 0 && e.currency && e.region && ['candidate', 'accepted', 'held'].includes(e.state), `${f}:${i + 1}`); if (e.match) assert(ids.has(e.match), `${f}:${i + 1} ${e.match}`);
+    });
+    assert(!fs.existsSync(path.join(DIST, 'research')), 'research must stay out of the built site');
+  });
   // Price-research files: every sourced entry is in the catalogue exactly, every filled release points back to its file
   const prDir = path.join(__dirname, '..', 'data/sources/price-research');
   for (const f of fs.existsSync(prDir) ? fs.readdirSync(prDir).filter((x) => x.endsWith('.json')) : []) {

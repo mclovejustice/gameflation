@@ -16,6 +16,24 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 
 4\. Save source URL, date, exact edition, territory and price type. Keep advertised prices separate from official RRPs. Follow Gameflation’s evidence labels. If text searches fail, search existing OCR for a whole batch and inspect only matching pages. Leave unresolved prices flagged.
 
+## START HERE (31 Dec 2026, evening): how each issue is read now
+
+Full detail and benchmarks: `research/README.md`. This section says HOW to read; the lists below say WHAT to read.
+
+1. Fetch the issue's `_djvu.xml`, not its `_djvu.txt`. It is one request, and it gives page breaks and the position of every word, so prices that "drifted" are found beside their titles.
+2. Run `scripts/research/layout_harvest.py ... --write --text /tmp/issue.txt`. It keeps EVERY price in the archive, needed today or not.
+3. Run the older finder script on `/tmp/issue.txt` too. Each finds prices the other misses.
+4. Add a productivity line with `evidence.py log`, as well as the usual log line.
+5. After any games are added to the catalogue, run `evidence.py match` and `evidence.py leads` before looking anywhere new.
+
+**Second look.** These were logged with drifted or missing prices and are worth reading again this way, once each: playstation-plus-31, 32, 36, 37, 39, 41, 42, 44, 45, 46, 47, 48, 49; total-issue-19-july-1993, total-issue-37-january-1995; GamePro 102, 103, 104, 127, GamePro_Issue_120, GamePro_Issue_122.
+
+**Sources before issues.** One run a day (the 10:13 run) looks only for sources that print many prices at once: publisher and distributor price lists, trade papers, annual buying guides, review indexes. Record each in `docs/PRICE-SOURCES-MORE.md` with: games covered, platforms, price type, how reliable, how hard to extract, likely number of missing prices. Sega Retro blocks automated reading: leave it.
+
+**Lists copied from each other are one source.** Before counting two lists as agreement, compare a few hundred shared rows. If they never differ, they share an origin. Two readings of the same page are also one source.
+
+**Japan is done from complete lists** (349 prices on 31 December). Only the held games are left: `evidence.py leads JP`.
+
 ## Round 3 (30 Dec 2026): estimated prices, most famous games first
 
 - Working order: featured games, then by sales. Both US and UK.
