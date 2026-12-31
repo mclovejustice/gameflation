@@ -484,5 +484,17 @@
   "source": "GamePro (US) issue 143, August 2000, review",
   "url": "https://archive.org/stream/game-pro-issue-143-august-2000/GamePro%20Issue%20143%20%28August%202000%29_djvu.txt",
   "note": "The two figures in the scan disagree, so the estimate is left unchanged."
+ },
+ {
+  "title": "Spider-Man",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 42.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 144, September 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-144-september-2000/GamePro%20Issue%20144%20%28September%202000%29_djvu.txt",
+  "note": "Price printed in the review box, in the month the game came out or just after."
  }
 ]
