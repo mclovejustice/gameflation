@@ -99,3 +99,4 @@ Unclear or did not work as written:
 2026-12-31 02:14 | GamePro_Issue_104_Volume_09_Number_05_1997-05_IDG_Publishing_US | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
 2026-12-31 02:14 | playstation-plus-44 | read (UK; review boxes; shop advert lists rejected) | 1 | 0
 2026-12-31 02:15 | game-pro-issue-116-may-1998 | read (US; review boxes; other boxes are for games we do not need, adverts and accessories) | 2 | 0
+2026-12-31 02:15 | playstation-plus-45 | read (UK; review boxes are for other games or a Platinum re-release; price lists are shop adverts) | 0 | 0
