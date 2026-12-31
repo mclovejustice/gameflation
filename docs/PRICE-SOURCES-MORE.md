@@ -69,3 +69,23 @@ Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write
 
 ### Leads to check in the magazine itself
 A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: GoldenEye 007 $69.95 (108), Star Fox 64 $79.95 (106), Wave Race 64 $64.95 (99), Super Mario 64 $66.99 (97), Killer Instinct Gold $79.99 (101), Ocarina of Time $59.99 (124).
+
+
+## Hunting grounds (SOURCES runs: take the one tried longest ago, then update its line)
+
+Ideas, not proven sources. The usual rules decide what counts as a price.
+
+| Ground | Region | Last tried | Result |
+| --- | --- | --- | --- |
+| Newspaper review columns: papers listed above as "Not read yet" | US | never | |
+| Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | never | |
+| Trade papers: CTW, MCV | UK | never | |
+| Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
+| Publisher catalogues, leaflets packed in game boxes, order forms (Nintendo, Sega, Capcom, Konami, Acclaim, EA) | US and UK | never | |
+| Press releases and news wires: Business Wire, PR Newswire, UPI, launch news on publishers' own sites | US and UK | never | |
+| Press kits on old CD-ROMs and bulletin boards (discmaster.textfiles.com), other years | US and UK | never | |
+| Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | never | |
+| Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | never | |
+| Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | never | |
+| Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |
+| Collectors' sites that name the page a price was printed on (leads only) | US and UK | never | |
