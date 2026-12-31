@@ -25,6 +25,7 @@ Only King Daniel's own yes in a chat changes WAITING to APPROVED. If he asks for
 - Don't repeat the one-line description that already sits above it.
 
 ## His notes
+- 31 December 2026, going live: no push before 13 January 2027, when his Netlify credits reset, so don't ask about one before then (this replaces "every seventh day, or when 200 or more are waiting"). On the 13 January run, ask him for one big push: every description waiting, plus the new prices waiting on branch `price-round3`. After that, ask once a week. If he says yes, merge both branches into the latest main, build and test with 0 failed, and push once. He can still ask for a push sooner at any time.
 
 ## To fix
 
