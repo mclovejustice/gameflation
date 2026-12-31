@@ -184,3 +184,5 @@ Unclear or did not work as written:
 2026-12-31 18:21 | GamePro_Issue_055_February_1994 | read (US; review and Sega CD preview boxes; priced boxes are for games or platforms we do not need) | 0 | 0
 2026-12-31 18:23 | playstation-plus-issue-24-september-1997 | read (UK; A to Z games guide; scan confuses 9 and 5, so 44.95 rows held; Resident Evil held, 13 months) | 2 | 4
 2026-12-31 18:25 | Mean_Machines_Issue_12_1991-09_EMAP_Images_GB | read (UK; review boxes; Road Rash box lost its last digit and is held; other boxes are for games we do not need) | 0 | 0
+2026-12-31 18:26 | nms23 | read (UK; review boxes; priced boxes are for games we do not need; Donkey Kong Game Boy box prints 24.99, ours is already sourced) | 0 | 0
+2026-12-31 18:27 | Video_Games_Computer_Entertainment_Issue_53_June_1993 | read (US; review headers print the price after 'For the'; other priced games are not ones we need) | 1 | 0

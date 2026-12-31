@@ -1284,5 +1284,17 @@
   "source": "Mean Machines (UK) issue 12, September 1991",
   "url": "https://archive.org/details/Mean_Machines_Issue_12_1991-09_EMAP_Images_GB",
   "note": "A printed figure was found but is not yet certain enough to use."
+ },
+ {
+  "title": "Land of Illusion Starring Mickey Mouse",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 53, June 1993",
+  "url": "https://archive.org/details/Video_Games_Computer_Entertainment_Issue_53_June_1993",
+  "note": "Price printed in the magazine's review of the Game Gear version, about a month after the US launch."
  }
 ]

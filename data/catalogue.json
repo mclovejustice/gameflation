@@ -69553,13 +69553,17 @@
      "currency": "USD",
      "date": "1993-05",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Video_Games_Computer_Entertainment_Issue_53_June_1993",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 53, June 1993",
+     "note": "Price printed in the magazine's review of the Game Gear version, about a month after the US launch.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
