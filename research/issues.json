@@ -695,7 +695,7 @@
 "game-players-issue-88-september-1996": {"status": "queued", "date": "1996-09"},
 "game-players-january-1995": {"status": "queued", "date": "1995-01"},
 "game-players-june-1991": {"status": "queued", "date": "1991-06"},
-"game-pro-issue-039-october-1992": {"status": "queued", "date": "1992-10", "alt": "GamePro_Issue_039_October_1992"},
+"game-pro-issue-039-october-1992": {"status": "fully-extracted", "date": "1992-10", "alt": "GamePro_Issue_039_October_1992", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review boxes; priced boxes are for games or platforms we do not need)"},
 "game-pro-issue-080-march-1996": {"status": "queued", "date": "1996-03", "alt": "GamePro_Issue_090_Volume_08_Number_03_1996-03_IDG_Publishing_US"},
 "game-pro-issue-1-may-1989-600dpi": {"status": "queued", "date": "1989-05"},
 "game-pro-issue-1-may-june-1989": {"status": "queued", "date": "1989-06", "alt": "GamePro_Issue_001_May-June_1989"},
