@@ -757,7 +757,7 @@ body.scroll-locked{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 .ev-row{grid-column:1/-1;display:flex;justify-content:flex-end;padding-top:2px}
 .ev-chip{display:inline-block;font-family:var(--font-main);font-size:6px;letter-spacing:1px;padding:3px 5px;border:1px solid currentColor;border-radius:var(--radius);margin:2px 0 6px;line-height:1.3;white-space:nowrap}
 .mode-smooth .ev-chip{font-family:'Inter',sans-serif;font-size:10px;font-weight:600;letter-spacing:.3px}
-.ev-verified{color:var(--green)}.ev-documented{color:var(--sky)}.ev-estimated{color:var(--yellow)}.ev-chip.ev-estimated{display:none}.ev-unknown{color:var(--text3)}.ev-not-released{color:#ff8a80}
+.ev-verified{color:var(--green)}.ev-documented{color:var(--sky)}.ev-shop-price{color:var(--yellow)}.ev-estimated{color:var(--yellow)}.ev-chip.ev-estimated{display:none}.ev-unknown{color:var(--text3)}.ev-not-released{color:#ff8a80}
 .price-missing{display:block;font-size:var(--font-size-small);color:var(--text3);line-height:1.6;margin-top:4px}
 .mode-smooth .price-missing{font-family:'Inter',sans-serif;font-size:12px}
 .price-2026 small{font-size:.7em;opacity:.8;display:block}
@@ -1041,7 +1041,7 @@ a.tab{display:block;text-decoration:none}
     </div>
     <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
   </div>
-  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/?tab=charts" onclick="return gfNavTab('charts')">Charts</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/years/">Years</a><a href="/retro-store/">Gift store</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
+  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/?tab=charts" onclick="return gfNavTab('charts')">Charts</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/?tab=explainer" onclick="return gfNavTab('explainer')">How it works</a><a href="/years/">Years</a><a href="/retro-store/">Gift store</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
   <!-- Mobile hamburger nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="tab" onclick="switchTab('games',this);closeMobileNav()">🎮 GAMES</button>
@@ -1103,11 +1103,6 @@ a.tab{display:block;text-decoration:none}
 <div class="tabs">
   <button class="tab active" onclick="switchTab('games',this)">🎮 GAMES</button>
   <button class="tab" onclick="switchTab('byConsole',this)">🕹️ GAMES BY CONSOLE</button>
-  <button class="tab" onclick="switchTab('consoles',this)">📺 CONSOLES</button>
-  <button class="tab" onclick="switchTab('charts',this)">📊 CHARTS</button>
-  <button class="tab" onclick="switchTab('franchises',this)">🏆 FRANCHISES</button>
-  <button class="tab" onclick="switchTab('facts',this)">💡 FUN FACTS</button>
-  <button class="tab" onclick="switchTab('explainer',this)">❓ HOW IT WORKS</button>
 </div>
 
 <div class="controls" id="controls">
@@ -1169,7 +1164,6 @@ a.tab{display:block;text-decoration:none}
     <button class="sub-tab" onclick="switchConsole('saturn',this)">🪐 SATURN</button>
     <button class="sub-tab" onclick="switchConsole('sms',this)">🔴 MASTER SYSTEM</button>
     <button class="sub-tab" onclick="switchConsole('gg',this)">🔋 GAME GEAR</button>
-    <span class="sub-tab-coming">MORE SOON...</span>
   </div>
 
   <!-- NES sub-panel -->
@@ -1190,12 +1184,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('nes','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('nes','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('nes','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('nes','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('nes','title',this)">A–Z</button>
-    </div>
-    <div style="background:#1a0500;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">🟢 Art served from /art/nes/</span>
     </div>
     <div class="main">
       <div id="nesGrid" class="games-grid"></div>
@@ -1203,7 +1192,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">NES IN DB: <span id="nesFooterCount">88</span></div>
       <div class="stat-item">FULL LIBRARY: <span>677</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
   <!-- SNES sub-panel -->
@@ -1221,19 +1209,13 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('snes','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('snes','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('snes','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('snes','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('snes','title',this)">A–Z</button>
-    </div>
-    <div style="background:#1a0500;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">🟢 Art served from /art/snes/</span>
     </div>
     <div class="main">
       <div id="snesGrid" class="games-grid"></div>
     </div>
     <div class="footer-stats">
-      <div class="stat-item">SNES IN DB: <span>80</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
+      <div class="stat-item">SNES IN DB: <span>79</span></div>
     </div>
   </div>
 
@@ -1252,18 +1234,13 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('genesis','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('genesis','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('genesis','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('genesis','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('genesis','title',this)">A–Z</button>
-    </div>
-    <div style="background:#001a00;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-
     </div>
     <div class="main">
       <div id="genesisGrid" class="games-grid"></div>
     </div>
     <div class="footer-stats">
-      <div class="stat-item">MEGA DRIVE IN DB: <span>52</span></div>
+      <div class="stat-item">MEGA DRIVE IN DB: <span>88</span></div>
       <div class="stat-item">INCLUDES: <span>ALL BEST SELLERS + CLASSICS</span></div>
     </div>
   </div>
@@ -1283,12 +1260,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('n64','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('n64','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('n64','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('n64','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('n64','title',this)">A–Z</button>
-    </div>
-    <div style="background:#001a00;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/n64/</span>
     </div>
     <div class="main">
       <div id="n64Grid" class="games-grid"></div>
@@ -1313,12 +1285,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('gb','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('gb','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('gb','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('gb','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('gb','title',this)">A–Z</button>
-    </div>
-    <div style="background:#001a00;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gb/</span>
     </div>
     <div class="main">
       <div id="gbGrid" class="games-grid"></div>
@@ -1343,12 +1310,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('ps1','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('ps1','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('ps1','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('ps1','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('ps1','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/ps1/</span>
     </div>
     <div class="main">
       <div id="ps1Grid" class="games-grid"></div>
@@ -1356,7 +1318,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">PS1 IN DB: <span>133</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~7,900</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1375,12 +1336,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('ps2','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('ps2','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('ps2','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('ps2','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('ps2','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/ps2/</span>
     </div>
     <div class="main">
       <div id="ps2Grid" class="games-grid"></div>
@@ -1388,7 +1344,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">PS2 IN DB: <span>100</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~4,000</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1407,12 +1362,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('gc','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('gc','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('gc','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('gc','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('gc','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gc/</span>
     </div>
     <div class="main">
       <div id="gcGrid" class="games-grid"></div>
@@ -1420,7 +1370,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">GAMECUBE IN DB: <span>75</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~650</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1440,20 +1389,14 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('gba','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('gba','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('gba','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('gba','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('gba','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gba/</span>
     </div>
     <div class="main">
       <div id="gbaGrid" class="games-grid"></div>
     </div>
     <div class="footer-stats">
-      <div class="stat-item">GAME BOY ADVANCE IN DB: <span>51</span></div>
+      <div class="stat-item">GAME BOY ADVANCE IN DB: <span>76</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~1,500</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1472,20 +1415,14 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('xbox','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('xbox','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('xbox','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('xbox','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('xbox','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/xbox/</span>
     </div>
     <div class="main">
       <div id="xboxGrid" class="games-grid"></div>
     </div>
     <div class="footer-stats">
-      <div class="stat-item">XBOX IN DB: <span>48</span></div>
+      <div class="stat-item">XBOX IN DB: <span>80</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~1,000</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1504,12 +1441,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('dc','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('dc','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('dc','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('dc','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('dc','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/dc/</span>
     </div>
     <div class="main">
       <div id="dcGrid" class="games-grid"></div>
@@ -1517,7 +1449,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">DREAMCAST IN DB: <span>43</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~620</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1536,12 +1467,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('saturn','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('saturn','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('saturn','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('saturn','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('saturn','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/saturn/</span>
     </div>
     <div class="main">
       <div id="saturnGrid" class="games-grid"></div>
@@ -1549,7 +1475,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">SATURN IN DB: <span>40</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~1,100</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 
@@ -1568,12 +1493,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('sms','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('sms','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('sms','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('sms','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('sms','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/sms/</span>
     </div>
     <div class="main">
       <div id="smsGrid" class="games-grid"></div>
@@ -1581,8 +1501,8 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">MASTER SYSTEM IN DB: <span>40</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~320</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
+  </div>
 
   <!-- Game Gear sub-panel -->
   <div id="consolePanel-gg" class="console-panel">
@@ -1599,12 +1519,7 @@ a.tab{display:block;text-decoration:none}
       <button class="sort-btn active" onclick="sortGames('gg','year',this)">YEAR</button>
       <button class="sort-btn" onclick="sortGames('gg','price',this)">PRICE</button>
       <button class="sort-btn" onclick="sortGames('gg','rating',this)">RATING</button>
-      <button class="sort-btn" onclick="sortGames('gg','inflation',this)">INFLATION ×</button>
       <button class="sort-btn" onclick="sortGames('gg','title',this)">A–Z</button>
-    </div>
-    <div style="background:#000a1a;border-bottom:1px solid var(--border2);padding:8px 16px;display:flex;align-items:center;gap:8px">
-      <span style="font-size:var(--font-size-small);color:var(--accent)">🖼️ ART:</span>
-      <span style="font-size:var(--font-size-small);color:var(--text3)">Art served from /art/gg/</span>
     </div>
     <div class="main">
       <div id="ggGrid" class="games-grid"></div>
@@ -1612,7 +1527,6 @@ a.tab{display:block;text-decoration:none}
     <div class="footer-stats">
       <div class="stat-item">GAME GEAR IN DB: <span>40</span></div>
       <div class="stat-item">FULL LIBRARY: <span>~365</span></div>
-      <div class="stat-item">ART: <span>PENDING</span></div>
     </div>
   </div>
 </div>
@@ -1821,7 +1735,7 @@ function gfSetMode(m){
 function toggleTheme(){gfSetMode(document.body.classList.contains('mode-pixel')?'smooth':'pixel')}
 (function(){var m=document.body.classList.contains('mode-smooth')?'smooth':'pixel';document.querySelectorAll('.gf-mode-btn').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')})})();
 // Top-menu links to homepage tabs: switch in place instead of reloading.
-function gfNavTab(t){var b=document.querySelector('.tabs .tab[onclick*="switchTab(\''+t+'\'"]');if(!b||typeof switchTab!=='function')return true;switchTab(t,b);try{history.pushState({tab:t},'','/?tab='+t);}catch(e){}gfShowTabContent(true);return false;}
+function gfNavTab(t){var b=document.querySelector('.mobile-nav .tab[onclick*="switchTab(\''+t+'\'"]');if(!b||typeof switchTab!=='function')return true;switchTab(t,b);try{history.pushState({tab:t},'','/?tab='+t);}catch(e){}gfShowTabContent(true);return false;}
 // ── Hero search: consoles, handhelds and games together ─────────
 // Exact models and aliases lead (PS5, Switch 2, Mega Drive); games follow. Each result goes to its
 // canonical page. Enter with no choice opens the top exact match, otherwise filters the catalogue below.

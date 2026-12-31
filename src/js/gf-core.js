@@ -9,6 +9,7 @@ var GF = (function () {
   var STATUS = {
     'verified':     { label: 'Verified',     short: 'VERIFIED',     help: 'Backed by contemporary evidence such as an advert, catalogue or price list from the time.' },
     'documented':   { label: 'Documented',   short: 'DOCUMENTED',   help: 'Taken from a reliable secondary source that cites the period.' },
+    'shop-price':   { label: 'Shop price',   short: 'SHOP PRICE',   help: 'What a named shop charged around launch, from its own catalogue or advert. The official price may have been different.' },
     'estimated':    { label: 'Estimated',    short: 'ESTIMATED',    help: 'A typical launch price for the platform and era, not yet checked against evidence.' },
     'unknown':      { label: 'Unknown',      short: 'UNKNOWN',      help: 'No price evidence yet, so no figure is shown.' },
     'not-released': { label: 'Not released', short: 'NOT RELEASED', help: 'There was no official release in this market.' }

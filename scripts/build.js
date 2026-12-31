@@ -585,7 +585,7 @@ const calcPics = (() => {
     if (!top[g.year]) top[g.year] = { t: g.title, a: g.art, u };
     for (const c of ['USD', 'GBP', 'JPY']) {
       const f = GF.priceFacts(g, c);
-      if (f.amount == null || f.status === 'estimated' || !f.year) continue;
+      if (f.amount == null || f.status === 'estimated' || f.status === 'shop-price' || !f.year) continue;
       const l = buy[c][f.year] || (buy[c][f.year] = []);
       if (l.length < 4 && !l.some((x) => x.t === g.title)) l.push({ t: g.title, a: g.art, u, p: fmt(f.amount, c) });
     }
