@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Streets of Rage",
+    "platform": "genesis",
+    "region": "US",
+    "currency": "USD",
+    "amount": 49.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "GamePro (US) issue 27, October 1991, review box",
+    "url": "https://archive.org/details/game-pro-issue-27-october-1991",
+    "note": "Price printed in the magazine's review box (by Sega, \"$49.95, Available now\") in the year of the game's US launch."
+  }
+]

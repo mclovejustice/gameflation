@@ -40,3 +40,5 @@
 {"when": "2026-12-31T20:28Z", "publication": "MegaTech", "id": "mega-tech-uk-06", "issue": "6", "pages": 84.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "no needed game among priced review boxes"}
 {"when": "2026-12-31T20:28Z", "publication": "MegaTech", "id": "mega-tech-uk-11", "issue": "11", "pages": 84.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "no needed game within a year of launch"}
 {"when": "2026-12-31T20:29Z", "publication": "GamePro", "id": "game-pro-issue-127-april-1999", "issue": "127", "pages": 141.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "no needed game among readable boxes"}
+{"when": "2026-12-31T22:19Z", "publication": "GamePro", "id": "game-pro-issue-4-november-1989", "issue": "4", "pages": 101.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "no game list prices printed"}
+{"when": "2026-12-31T22:19Z", "publication": "GamePro", "id": "game-pro-issue-27-october-1991", "issue": "27", "pages": 109.0, "accepted": 1.0, "requests": 2.0, "method": "layout+text", "reason": "other boxes are for games we do not need"}
