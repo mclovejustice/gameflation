@@ -121,3 +121,4 @@ Unclear or did not work as written:
 2026-12-31 06:24 | game-pro-issue-142-july-2000 | read (US; review boxes; other boxes are for games we do not need) | 1 | 0
 2026-12-31 06:25 | game-pro-issue-143-august-2000 | read (US; review boxes; Spec Ops: Stealth Patrol held, text says 9.99 and box scans as 559.99) | 1 | 1
 2026-12-31 08:16 | game-pro-issue-144-september-2000 | read (US; review boxes; Chrono Cross: a $39.99 RPG box with no title or publisher line is probably its own, not applied, another issue needed) | 1 | 0
+2026-12-31 08:17 | playstation-plus-57 | read (UK; review boxes; shop adverts rejected) | 1 | 0
