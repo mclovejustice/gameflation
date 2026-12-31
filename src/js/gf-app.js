@@ -196,7 +196,7 @@ function openCatalogueModal(game) {
         </div>
       </div>
     </div>
-    ${game.desc ? `<p class="modal-desc">${GF.esc(game.desc)}</p>` : ''}
+    ${game.desc && !game.noLead ? `<p class="modal-desc">${GF.esc(game.desc)}</p>` : ''}
     ${game.story ? `<p class="modal-story">${GF.esc(game.story)}</p>` : ''}
     <div class="price-breakdown">
       <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>

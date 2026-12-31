@@ -38,6 +38,15 @@ for (const [kind, entries] of [['games', HISTORY.games], ['hardware', HISTORY.ha
     for (const s of e.source) if (!HISTORY.sources[s]) { console.error('BUILD FAILED — history.json: unknown source ' + s + ' on ' + id); process.exit(1); }
   }
 }
+const ABOUT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/about.json'), 'utf8')).games;
+// The short bold line above a write-up is dropped when the write-up already says the same thing.
+const LEAD_STOP = new Set('with from that this they their them were have been which when into game games first than then also only after before made make more most other some what there about over still your ever best'.split(' '));
+const leadWords = (x) => new Set((String(x).toLowerCase().match(/[a-z0-9']{4,}/g) || []).filter((w) => !LEAD_STOP.has(w)));
+function leadRepeats(g) {
+  const text = [...(ABOUT[g.id] || [EDITORIAL[g.id] || '']), ...(HISTORY.games[g.id] && !ABOUT[g.id] ? HISTORY.games[g.id].text : [])].join(' ');
+  if (!g.desc || !text.trim()) return false;
+  const a = leadWords(g.desc), b = leadWords(text); return [...a].filter((w) => b.has(w)).length / Math.max(1, a.size) >= 0.34;
+}
 GF.setData(browserData(data));
 
 const esc = GF.esc;
@@ -47,7 +56,6 @@ const BY_ID = Object.fromEntries(GAMES.map((g) => [g.id, g]));
 const YEARS = [...new Set(GAMES.map((g) => g.year))].sort((a, b) => a - b);
 const target = data.cpi.USD.target.period;
 const fmt = GF.fmtMoney;
-const ABOUT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/about.json'), 'utf8')).games;
 function storyBlock(e, bare, text) {
   if (!e) return '';
   const src = (id) => (typeof HISTORY.sources[id] === 'string' ? { title: HISTORY.sources[id], channel: 'Gaming Historian', handle: 'GamingHistorian' } : HISTORY.sources[id]);
@@ -65,6 +73,7 @@ function browserData(d) {
   const DEFAULT = Object.keys(noteCount).sort((a, b) => noteCount[b] - noteCount[a])[0] || '';
   const games = d.catalogue.games.map((g) => {
     const { facts, homeDesc, releaseEvidence, pick, altTitles, salesSource, ...rest } = g;
+    if (rest.story && leadRepeats(g)) rest.noLead = 1;
     return Object.assign(rest, { releases: g.releases.map((r) => {
       const o = { region: r.region, regionName: r.regionName, currency: r.currency, date: r.date, amount: r.amount, status: r.status };
       if (r.observed) o.observed = r.observed;
@@ -337,7 +346,7 @@ function gamePage(g) {
   </div></details>
   ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="gf-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
-  ${g.desc || g.story || HISTORY.games[g.id] ? `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>` : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
+  ${g.desc || g.story || HISTORY.games[g.id] ? `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>` : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
   <p class="gf-actions">${addToChildhood([g.id], 'ADD TO MY CHILDHOOD LIST')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">

@@ -554,15 +554,17 @@ t('hardware destinations: hubs for library consoles, own pages for the rest', ()
     walk(DIST);
     assert.deepStrictEqual([...bad].slice(0, 20), []);
   });
-  t('facts sit on the game they describe (no fact names another catalogue game without naming its own)', () => {
-    const nm = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    const titles = [...new Set(games.map((g) => g.title.split(':')[0]))].filter((x) => x.length >= 4).map((o) => [o, nm(o), new RegExp('\\b' + nm(o).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b')]), bad = [];
-    for (const g of games) for (const f of g.facts || []) {
-      const x = nm(f.text), gt = nm(g.title), own = gt.split(/[ :]/)[0];
-      if (own.length > 2 && x.includes(own)) continue;
-      const hit = titles.find(([, n, re]) => !gt.includes(n) && re.test(x));
-      if (hit) bad.push(`${g.id} <- ${hit[0]}`);
-    }
+  t('no unchecked facts: games carry none, and every franchise fact has the date it was checked', () => {
+    assert.deepStrictEqual(games.filter((g) => 'facts' in g).map((g) => g.id), [], 'put new facts in data/editorial.json, once checked');
+    const fr = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/franchises.json'), 'utf8')), bad = [];
+    for (const f of fr) for (const x of f.facts || []) if (!/^\d{4}-\d{2}-\d{2}$/.test(x.checked || '')) bad.push(`${f.slug}: ${x.text.slice(0, 60)}`);
+    assert.deepStrictEqual(bad, []);
+  });
+  t('game pages: the short lead never repeats the write-up under it', () => {
+    const stop = new Set('with from that this they their them were have been which when into game games first than then also only after before made make more most other some what there about over still your ever best'.split(' '));
+    const W = (x) => new Set((x.replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").toLowerCase().match(/[a-z0-9']{4,}/g) || []).filter((w) => !stop.has(w))), bad = [];
+    for (const g of games) { const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8'), m = h.match(/<p class="gf-about-lead">([\s\S]*?)<\/p>([\s\S]*?)<\/section>/); if (!m) continue;
+      const a = W(m[1]), b = W(m[2]), o = [...a].filter((w) => b.has(w)).length / Math.max(1, a.size); if (o >= 0.5 && a.size > 3) bad.push(`${g.id} ${o.toFixed(2)}`); }
     assert.deepStrictEqual(bad, []);
   });
   t('card text: pluralised counts, no invented years', () => {

@@ -2439,7 +2439,7 @@ function renderFranchiseCards(list){
           <div class="franchise-meta-pills">
             <span class="franchise-pill" style="border-color:${fr.color2}44;color:var(--text)">${fr.genres}</span>
             <span class="franchise-pill">${fr.entries} entries</span>
-            <span class="franchise-pill" style="color:var(--green)">${fr.totalSales}</span>
+            ${fr.totalSales?`<span class="franchise-pill" style="color:var(--green)">${fr.totalSales}</span>`:''}
           </div>
         </div>
         <span class="fr-chev" aria-hidden="true">+</span>
@@ -2475,10 +2475,10 @@ function renderFranchiseCards(list){
           <div class="franchise-stat-val">$${avgAdj}</div>
           <div class="franchise-stat-lbl">2026 AVG</div>
         </div>
-        <div class="franchise-stat">
+        ${fr.totalSales?`<div class="franchise-stat">
           <div class="franchise-stat-val">${fr.totalSales}</div>
           <div class="franchise-stat-lbl">SOLD</div>
-        </div>
+        </div>`:''}
         <div class="franchise-stat">
           <div class="franchise-stat-val">${fr.entries}</div>
           <div class="franchise-stat-lbl">ENTRIES</div>
@@ -2548,7 +2548,7 @@ function openFranchiseModal(fr){
         <div class="fr-hero-name">${fr.name}</div>
         <div class="fr-hero-sub">${fr.maker} · ${fr.years} · ${fr.genres}</div>
         <div class="fr-hero-pills">
-          <span class="franchise-pill" style="color:var(--green)">${fr.totalSales} sold</span>
+          ${fr.totalSales?`<span class="franchise-pill" style="color:var(--green)">${fr.totalSales} sold</span>`:''}
           <span class="franchise-pill">${fr.entries} entries</span>
           <span class="franchise-pill" style="color:var(--accent)">avg launch $${avgNom}</span>
           <span class="franchise-pill" style="color:var(--sky)">avg 2026 $${avgAdj}</span>
@@ -2724,7 +2724,7 @@ function shareFranchise(){
 function shareFranchiseCard(name,avgNom,avgAdj,sales){
   const base=window.location.origin+window.location.pathname;
   const url=`${base}?tab=franchises&franchise=${encodeURIComponent(name)}`;
-  const text=`${name} — avg launch price $${avgNom}, worth $${avgAdj} in today's money. ${sales} copies sold. 🎮 Check out the full price history on Gameflation!`;
+  const text=`${name} — avg launch price $${avgNom}, worth $${avgAdj} in today's money.${sales&&sales!=='null'?` ${sales} copies sold.`:''} 🎮 Check out the full price history on Gameflation!`;
   const shareData={title:`${name} — Gameflation`,text,url};
   const fallback=()=>{
     navigator.clipboard.writeText(`${text}\n${url}`).then(()=>{
@@ -2842,38 +2842,35 @@ const CONSOLE_PRICE_HISTORY={
 
 const FUN_FACTS=[
   {icon:"💾",title:"Why cartridges cost so much",category:"TECHNOLOGY",color:"#7F77DD",
-   fact:"A ROM cartridge in the early 90s cost publishers $10-15 per unit to manufacture — before a single penny of development, marketing, or retailer margin. CD-ROMs cost under $1 to press. When the PlayStation arrived in 1995 with CD games, it immediately undercut Nintendo and Sega on retail price by $10-20 per title.",
-   impact:"The PS1 era halved the manufacturing cost of games overnight."},
-  {icon:"📉",title:"Games are cheaper now than ever — in real terms",category:"INFLATION",color:"#1D9E75",
-   fact:"A standard NES game in 1990 cost $49.99. Adjusted for inflation, that is about {{adj:USD:49.99:1990}} in today's money. A standard PS5 game at $69.99 is genuinely cheaper in real purchasing power than an SNES cartridge was in 1992. The reason it does not feel that way is because wages have grown slower than we remember.",
-   impact:"You would need to spend about {{adj:USD:49.99:1990}} today to match what a $49.99 game cost in 1990."},
+   fact:"A cartridge is a circuit board full of memory chips, and the bigger the game, the more chips the publisher had to buy before selling a single copy. A CD is a disc of pressed plastic that costs very little however full it is. That is a large part of why PlayStation games could be sold for less than Nintendo 64 games.",
+   impact:"Big cartridge games carried big prices."},
+  {icon:"📉",title:"Games are cheaper than they were in 1990, in real terms",category:"INFLATION",color:"#1D9E75",
+   fact:"A $49.99 NES game in 1990 works out at about {{adj:USD:49.99:1990}} in today's money. A new PlayStation 5 game at $69.99 costs less than that, even though the number on the box is bigger.",
+   impact:"A $49.99 game in 1990 would need to be about {{adj:USD:49.99:1990}} today to cost the same."},
   {icon:"🏭",title:"The great Japanese price premium",category:"REGIONAL",color:"#EF9F27",
-   fact:"Japanese games frequently cost ¥8,800-¥11,400 at launch. At 1992 exchange rates, that is $70-$90 — significantly more than the US price for the same game. Dragon Quest V cost ¥9,600 in Japan in 1992 — equivalent to $75 USD at the time.",
-   impact:"Japanese gamers paid 40-60% more than American gamers for the same title."},
+   fact:"Dragon Quest V was ¥9,600 on the Super Famicom in 1992, which was about $76 at that year's average exchange rate. Final Fantasy VI was ¥11,400 in 1994, or about $112.",
+   impact:"The biggest Japanese releases cost more than most American players were paying."},
   {icon:"🔋",title:"The Phantasy Star IV anomaly",category:"PRICING",color:"#E24B4A",
    fact:"Phantasy Star IV reached the USA in February 1995 priced at just under $100, according to Electronic Gaming Monthly's review at the time. That made it one of the most expensive cartridges of the 16-bit era. It shipped on a 24-megabit cartridge, large for the Genesis. $100 in 1995 is about {{adj:USD:100:1995}} in today's money.",
    impact:"A bigger cartridge meant a bigger price."},
-  {icon:"🎮",title:"The Konami Code saved Contra",category:"CULTURE",color:"#534AB7",
-   fact:"Contra cost $39.99 at launch in 1988 — about {{adj:USD:39.99:1988}} in today's money. It was genuinely hard, and many players struggled to get value from their purchase. The Konami Code (30 lives cheat) was deliberately left in the US version to make it more accessible and reduce returns. It became the most famous cheat code in history.",
-   impact:"A cheat code became a marketing strategy."},
+  {icon:"🎮",title:"The cheat code that was never meant to be found",category:"CULTURE",color:"#534AB7",
+   fact:"Kazuhisa Hashimoto was converting Gradius to the NES and found it too hard to test, so he gave himself a code that switched on all the power-ups. It was still in there when the game shipped. Konami reused it in Contra, where it gives you 30 lives, and that is where most people learned it.",
+   impact:"The most famous cheat in games started as a tester's shortcut."},
   {icon:"⏱️",title:"Hours worked: then vs now",category:"WAGES",color:"#D85A30",
-   fact:"Average hourly earnings of US production and nonsupervisory workers were {{wage:USD:1990}} in 1990 (BLS), so a $49.99 SNES game cost {{hours:USD:49.99:1990}} of work. In November 2026 the same BLS measure was $32.86 an hour, so a $69.99 game takes about 2.1 hours. Despite games feeling more expensive, they take far less of a worker's time.",
+   fact:"Average hourly earnings of US production and nonsupervisory workers were {{wage:USD:1990}} in 1990 (BLS), so a $49.99 NES game cost {{hours:USD:49.99:1990}} of work. In November 2026 the same BLS measure was $32.86 an hour, so a $69.99 game takes about 2.1 hours. Despite games feeling more expensive, they take far less of a worker's time.",
    impact:"Measured in hours of work, a full-price game costs less than half what it did in 1990."},
-  {icon:"📦",title:"The rental economy Nintendo hated",category:"INDUSTRY",color:"#0F6E56",
-   fact:"In the late 80s and early 90s, video rental stores like Blockbuster were renting NES games for $2-3 per night. Nintendo tried to ban this, arguing it damaged sales. The courts sided with rental stores. Publishers actually priced games higher partly to compensate for expected rental cannibalization of sales.",
-   impact:"Blockbuster may have added $5-10 to the price of every NES game."},
-  {icon:"🌊",title:"The PlayStation price war that broke Sega",category:"HISTORY",color:"#185FA5",
-   fact:"When Sony launched the PlayStation at E3 1995, they announced a $299 price — $100 less than the Sega Saturn which had surprise-launched at $399 just days earlier. Sony simply held up a sign saying $299. Sega burned retailer relationships and the price gap proved fatal. The Saturn never recovered.",
-   impact:"A $100 price difference ended one of gaming greatest console makers."},
-  {icon:"🇬🇧",title:"Why UK gamers paid so much more",category:"REGIONAL",color:"#AFA9EC",
-   fact:"British gamers consistently paid 30-50% more than Americans for the same games throughout the 8-bit and 16-bit era. A SNES game costing $49.99 in the USA often retailed for £49.99 in the UK — effectively double the price at 1992 exchange rates. High import duties, distribution costs, and smaller market size all contributed.",
-   impact:"UK gamers were paying American prices — in pounds."},
-  {icon:"📱",title:"The streaming effect on perceived value",category:"MODERN",color:"#639922",
-   fact:"Xbox Game Pass ($15/month) gives access to hundreds of games. If you play just two games a month via Game Pass, you are paying $7.50 per game — a fraction of the $69.99 launch price. This subscription model has fundamentally changed how consumers perceive game value, making $70 launches feel more expensive by comparison even though real-term prices are lower.",
-   impact:"Subscriptions have reset our expectations of what games should cost."},
-  {icon:"🥇",title:"The cartridge scarcity premium",category:"COLLECTING",color:"#BA7517",
-   fact:"Little Samson for NES launched at $54.99 in 1992. Today a complete-in-box copy sells for $2,000-4,000 on eBay. The game sold poorly at launch — Taito was already winding down NES support — meaning very few cartridges were manufactured. Adjusted for inflation the launch price was about {{adj:USD:54.99:1992}}, but scarcity has added an enormous collector premium.",
-   impact:"Low sales at launch = high prices 30 years later."},
+  {icon:"📦",title:"The rental shops Nintendo hated",category:"INDUSTRY",color:"#0F6E56",
+   fact:"Nintendo of America fought hard against shops renting out its games. It could not stop the rentals, but in 1989 it took Blockbuster to court for photocopying the instruction manuals that went out with them.",
+   impact:"Blockbuster had to stop copying the manuals. The rentals carried on."},
+  {icon:"🌊",title:"Three words that sank the Saturn",category:"HISTORY",color:"#185FA5",
+   fact:"At the E3 show in May 1995 Sega announced that the Saturn was on sale that very day, for $399. Later the same day Sony's Steve Race walked on stage, said 299, and walked off again. The PlayStation was a hundred dollars cheaper, and it went on to outsell the Saturn many times over.",
+   impact:"One number was the whole speech."},
+  {icon:"🇬🇧",title:"British players paid more",category:"REGIONAL",color:"#AFA9EC",
+   fact:"A pound was worth about $1.77 on average in 1992, so a £49.99 game in Britain cost the equivalent of about $88. The same sort of game was often $49.99 to $59.99 in America, although American prices do not include sales tax and British ones include VAT.",
+   impact:"The numbers looked the same. The money was not."},
+  {icon:"🥇",title:"The most expensive game in our catalogue",category:"COLLECTING",color:"#BA7517",
+   fact:"Action 52 squeezed 52 games onto one unlicensed NES cartridge and asked $199 for it in 1992. The price is printed on the front of the box. That is about {{adj:USD:199:1992}} in today's money.",
+   impact:"That works out at under four dollars a game, and most of them were not worth it."},
   {icon:"🔄",title:"Why $70 became the new standard",category:"MODERN",color:"#888780",
    fact:"Games were $60 from 2005 to 2020 — fifteen years with no price increase, despite significant inflation. Publishers absorbed rising development costs through DLC and microtransactions. When Take-Two raised NBA 2K21 to $70 for PS5 in 2020, others followed. In today's money, $70 in 2020 is about {{adj:USD:70:2020}}, while $60 in 2005 is about {{adj:USD:60:2005}}.",
    impact:"The jump to $70 was publishers catching up on 15 years of frozen prices."},
@@ -2890,11 +2887,10 @@ const FF_LOOK=[
   {g:'#0B5745',a:'#5FD9B5',v:'ticket'},
   {g:'#0F3F70',a:'#7CC4FF',v:'war',wide:1},
   {g:'#4A4494',a:'#C9C3FA',v:'tags'},
-  {g:'#3F6412',a:'#B6E36A',v:'pass'},
   {g:'#6B4209',a:'#F2B95C',v:'samson'},
   {g:'#4A4840',a:'#F7C948',v:'step',wide:1},
 ];
-const FF_ORDER=[3,2,4,5,7,0,10,8,6,11,9];
+const FF_ORDER=[3,2,4,5,7,0,9,8,6,10];
 const ffArt=(path,alt,cls)=>`<img class="ff-cover ${cls||''}" src="${encodeURI(path)}" alt="${alt}" loading="lazy" decoding="async">`;
 function ffVisual(v){
   const adj=(a,y)=>gfTok('{{adj:USD:'+a+':'+y+'}}');
@@ -2907,12 +2903,11 @@ function ffVisual(v){
     return `<div class="ff-hours">${row('1990 · $49.99 game',then,'')}${row('Today · $69.99 game',now,'ff-hot')}<small>Each block = one hour of work</small></div>`;
   }
   if(v==='war') return `<div class="ff-bars"><div><img src="/art/consoles/c-20.webp" alt="PlayStation" loading="lazy"><b class="ff-hot">$299</b><i style="height:84px" class="ff-hotbg"></i><small>PlayStation</small></div><div><img src="/art/consoles/c-18.webp" alt="Sega Saturn" loading="lazy"><b>$399</b><i style="height:112px"></i><small>Saturn</small></div></div>`;
-  if(v==='cartcd') return `<div class="ff-row ff-end"><div class="ff-col"><div class="ff-cart"><b>$10–15</b><i></i></div><small>Cartridge</small></div><b class="ff-vs">VS</b><div class="ff-col"><div class="ff-cd"><b>UNDER<br>$1</b></div><small>CD-ROM</small></div></div>`;
-  if(v==='samson') return `<div class="ff-row">${ffArt('/art/nes/Little Samson (USA).png','Little Samson box art','ff-tr')}<div class="ff-col ff-left"><small>1992</small><b class="ff-mid">$54.99</b><b class="ff-hot ff-mid">↓</b><small>Today, boxed</small><b class="ff-hot ff-big">$2,000+</b></div></div>`;
+  if(v==='cartcd') return `<div class="ff-row ff-end"><div class="ff-col"><div class="ff-cart"><b>CHIPS</b><i></i></div><small>Cartridge</small></div><b class="ff-vs">VS</b><div class="ff-col"><div class="ff-cd"><b>PLASTIC</b></div><small>CD-ROM</small></div></div>`;
+  if(v==='samson') return `<div class="ff-row">${ffArt('/art/nes/Action 52 (USA).png','Action 52 box art','ff-tr')}<div class="ff-col ff-left"><small>1992</small><b class="ff-mid">$199</b><b class="ff-hot ff-mid">↓</b><small>Now</small><b class="ff-hot ff-big">${adj(199,1992)}</b></div></div>`;
   if(v==='tags') return `<div class="ff-row"><div class="ff-tag ff-tl"><small>USA</small><b>$49.99</b></div><b class="ff-vs">=</b><div class="ff-tag ff-tr ff-tag2"><small>UK</small><b>£49.99</b></div></div>`;
-  if(v==='ticket') return `<div class="ff-ticket"><div><small>Game rental</small><b>$2–3</b><small>per night</small></div><span>ADMIT ONE</span></div>`;
+  if(v==='ticket') return `<div class="ff-ticket"><div><small>Nintendo v</small><b>1989</b><small>Blockbuster</small></div><span>ADMIT ONE</span></div>`;
   if(v==='step') return `<svg class="ff-step" viewBox="0 0 300 150" role="img" aria-label="Game prices held at $60 from 2005 to 2020, then stepped to $70"><line x1="10" y1="128" x2="290" y2="128" stroke="#F4EEFF" stroke-width="2"/><polyline points="18,96 226,96 226,50 290,50" fill="none" stroke="#000" stroke-width="9"/><polyline points="14,92 222,92 222,46 286,46" fill="none" stroke="#F7C948" stroke-width="9"/><text x="14" y="80" fill="#F4EEFF" font-family="Anton, sans-serif" font-size="26">$60</text><text x="232" y="34" fill="#F7C948" font-family="Anton, sans-serif" font-size="26">$70</text><text x="14" y="146" fill="#F4EEFF" font-family="Space Mono, monospace" font-size="11">2005</text><text x="204" y="146" fill="#F4EEFF" font-family="Space Mono, monospace" font-size="11">2020</text><text x="62" y="114" fill="#F4EEFF" font-family="Space Mono, monospace" font-size="10">15 YEARS, NO CHANGE</text></svg>`;
-  if(v==='pass') return `<div class="ff-hbars"><div><span><small>Full-price launch</small><b>$69.99</b></span><i><u style="width:100%"></u></i></div><div><span><small>Game Pass, 2 games a month</small><b class="ff-hot">$7.50 each</b></span><i><u class="ff-hotbg" style="width:11%"></u></i></div></div>`;
   return '';
 }
 function renderFacts(){

@@ -79,7 +79,7 @@ module.exports = function makeFranchisePages(ctx) {
     const img = cover(g, 'fx-g-art', true) || ((e.art && artOk(e.art)) ? `<img class="fx-g-art" src="${esc(encodeURI(e.art))}" alt="${esc(e.title)} cover art" width="${e.artW || 480}" height="${e.artH || 480}" loading="lazy" decoding="async">` : '');
     const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : `<span>${e.priceLabel ? esc(e.priceLabel) : 'US price not found yet'}</span>`;
     // One block of text per card, so nothing is said twice: the merged write-up (about.json) when there is one, else the
-    // editorial paragraph followed by the video story, else whichever of story, short description or fact exists.
+    // editorial paragraph followed by the video story, else whichever of story or short description exists.
     // Entries without a catalogue page carry their own text in franchises.json; `video` is a key in history.json sources.
     if (e.video && !HISTORY.sources[e.video]) throw new Error(`franchises.json: unknown video ${e.video} on ${e.title}`);
     const hist = g && HISTORY.games[g.id], merged = g && ABOUT[g.id], ed = g && EDITORIAL[g.id];
@@ -89,7 +89,6 @@ module.exports = function makeFranchisePages(ctx) {
     else if (hist) { paras = [ed, hist.text[0]]; more = hist.text.length > 1; }
     else paras = [ed || g.desc || ''];
     paras = paras.filter(Boolean).map(esc);
-    if (!paras.length && g && Array.isArray(g.facts) && g.facts[0]) paras = [fillAdj(g.facts[0].text)];
     if (more) paras[paras.length - 1] += ` <a href="/games/${g.id}/">Read the rest</a>`;
     const vids = hist ? hist.source : (!g && e.video ? [e.video] : []), src = (id) => HISTORY.sources[id];
     const credit = vids.length ? `<span class="fx-credit">Research: ${vids.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(src(id).title || src(id))}”</a>`).join(' and ')} by ${esc([...new Set(vids.map((id) => src(id).channel || 'Gaming Historian'))].join(' and '))}</span>` : '';
@@ -107,12 +106,12 @@ ${g ? `<a class="fx-g-more" href="/games/${g.id}/">Full price history</a>` : ''}
     const facts = (f.facts || []).map((x) => fillAdj(x.text));
     const words = f.name.split(' '); const last = words.pop();
     const stats = [
-      first ? [money(first.usd), `first game, ${first.year}`, false] : null,
+      first ? [money(first.usd), `${first === list[0] ? 'first game' : 'first with a price'}, ${first.year}`, false] : null,
       first && first.adj ? [round(first.adj), "in today's money", true] : null,
       [String(f.games.length), 'games charted', false],
       f.totalSales && f.totalSales !== 'null' ? [esc(f.totalSales), 'copies sold (reported)', false] : null,
     ].filter(Boolean).map(([v, l, hot]) => `<div class="fx-stat${hot ? ' fx-hot' : ''}"><b>${v}</b><span>${l}</span></div>`).join('');
-    const lede = `${f.games.length} ${esc(f.name)} games from ${list[0].year} to ${list[list.length - 1].year}, each with its US launch price and what that comes to in ${esc(target)} money.${dear && first && dear !== first ? ` The dearest in real terms was ${esc(dear.title)} (${dear.year}) at ${round(dear.adj)}.` : ''}`;
+    const lede = `${f.games.length} ${esc(f.name)} games from ${list[0].year} to ${list[list.length - 1].year}, each with its US launch price and what that comes to in ${esc(target)} money.${dear && first && dear !== first ? ` Going by the prices listed here, the dearest in real terms was ${esc(dear.title)} (${dear.year}) at ${round(dear.adj)}.` : ''}`;
     const decades = [...new Set(list.map((e) => Math.floor(e.year / 10) * 10))];
     const more = alsoInCatalogue(f, list);
     const body = `<div class="fx" style="${t.css}">
