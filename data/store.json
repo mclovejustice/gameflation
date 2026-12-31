@@ -4632,7 +4632,28 @@
    "shop": "amazon",
    "source": "https://www.target.com/p/-/A-83694430",
    "img": "https://trade.paladone.com/media/catalog/product/cache/69c0a09679fbdb2f559aa2de35a8ba66/p/p/pp14753nn_super_mario_princess_peach_heat_change_mug_lifestyle_800_x_800_1.jpg",
-   "imgSource": "trade.paladone.com product page: Princess Peach Heat Change Mug"
+   "imgSource": "trade.paladone.com product page: Princess Peach Heat Change Mug",
+   "asin": "B0F8R76PS7",
+   "asinTitle": "Princess Peach Heat Change Mug - Officially Licensed Nintendo Product"
+  },
+  {
+   "id": "mario-mushroom-salt-pepper",
+   "name": "Super Mario mushroom salt and pepper shakers",
+   "maker": "Paladone",
+   "why": "A pair of Super Mushrooms for the dinner table, one for salt and one for pepper.",
+   "band": "a",
+   "section": "small",
+   "fan": "nintendo",
+   "glyph": "mug",
+   "search": "Paladone Super Mario Mushroom Salt and Pepper Shakers",
+   "type": "Homeware",
+   "franchise": "Super Mario",
+   "shop": "amazon",
+   "source": "https://www.target.com/p/-/A-83694430",
+   "asin": "B0D6C326V3",
+   "asinTitle": "Super Mario Mushroom Salt & Pepper Shakers - Officially Licensed",
+   "img": "https://trade.paladone.com/media/catalog/product/cache/69c0a09679fbdb2f559aa2de35a8ba66/p/p/pp13410nn_super_mario_mushroom_salt_and_pepper_lifestyle_800_x_800_1.jpg",
+   "imgSource": "trade.paladone.com product page: Mushroom Salt and Pepper"
   },
   {
    "id": "minecraft-nether-heat-mug",
@@ -5622,7 +5643,7 @@
   {
    "id": "mario-40oz-tumbler",
    "name": "Mario icon 40oz metal tumbler",
-   "maker": "Officially licensed Nintendo",
+   "maker": "Pyramid America",
    "why": "A big insulated travel tumbler in Mario red.",
    "band": "a",
    "section": "small",
@@ -5636,7 +5657,9 @@
    "shop": "amazon",
    "source": "https://www.toynk.com/collections/super-mario-bros",
    "img": "https://www.toynk.com/cdn/shop/files/PYR-MBWS0007-C-1.jpg?v=1732252295",
-   "imgSource": "www.toynk.com: Super Mario Bros. Mario Icon Metal Travel Tumbler | Holds 40 Ounces"
+   "imgSource": "www.toynk.com: Super Mario Bros. Mario Icon Metal Travel Tumbler | Holds 40 Ounces",
+   "asin": "B0DNGDQPGB",
+   "asinTitle": "Pyramid America Super Mario Icon 40oz Red Tumbler, Stainless Steel Cup"
   },
   {
    "id": "mario-yoshi-tumbler",

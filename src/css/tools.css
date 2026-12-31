@@ -442,14 +442,13 @@
 .rs-cpage .rs-cart img{border-color:var(--fx-accent);object-position:center}.rs-cpage .rs-faq h3{color:var(--fx-accent)}.rs-cpage .rs-faq p,.rs-cpage .gf-note,.rs-cpage .rs-sub{color:var(--fx-muted)}
 .gf-page .rs-cpage .rs-byfr-l a{background:var(--fx-panel);border-color:var(--fx-accent);color:var(--fx-text)}.rs-cpage .rs-byfr-l a span{color:var(--fx-accent)}.gf-page .rs-cpage .rs-more a,.gf-page .rs-cpage .gf-crumbs a{color:var(--fx-accent)}
 
-<<<<<<< HEAD
 /* Store: type-your-own budget box, and the price label moved clear of the wishlist heart. */
 .rs-max{display:flex;align-items:center;min-height:44px;background:var(--bg);border:2px solid var(--border2);color:var(--text)}
 .rs-max>span{padding:0 2px 0 12px;font-weight:700;color:var(--accent)}
 .rs-max input{flex:1;min-width:0;width:100%;min-height:40px;border:0;background:transparent;color:inherit;font:inherit;font-size:16px;padding:0 10px 0 4px}
 .rs-max input:focus{outline:0}.rs-max:focus-within{outline:3px solid #5BC8F5;outline-offset:1px}
 .rs-c .rs-band{right:auto;left:-6px;transform:rotate(-4deg)}
-=======
 .gf-page .rs-go{background:var(--accent);min-width:72px}
 .gf-page .rs-clear{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.25)}
->>>>>>> aa767b5 (Store: Go button on the filters; Game Boy, PlayStation and Oregon Trail gifts get exact Amazon pages and Dan's photos; Tetris, Fortnite and Princess Peach heat-change mugs added; Xbox heat-change mug removed [skip netlify])
+
+body:has(.rs-mbar) .gf-top{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
