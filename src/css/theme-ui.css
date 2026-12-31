@@ -216,8 +216,8 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .tp-duo{width:128px;height:100px}
 .tp-duo img{position:absolute;height:auto;filter:drop-shadow(0 4px 5px rgba(0,0,0,.35))}
 .tp-duo .tp-a{width:94px;left:0;top:2px}.tp-duo .tp-b{width:98px;right:0;bottom:0}
-.tp-calc{right:24px;width:82px;transform:rotate(9deg);filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}.tp-calc svg{display:block;width:100%;height:auto}
-@media(max-width:380px){.gf-ui .sc-tools .sc-card .yr,.gf-ui .sc-tools .sc-card .nm{padding-right:116px}.tp{right:10px}.gf-ui .tp-rec{right:14px}.tp-calc{right:18px}}
+.tp-coin{width:122px;top:12px;right:12px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.35))}.tp-coin svg{display:block;width:100%;height:auto}
+@media(max-width:380px){.gf-ui .sc-tools .sc-card .yr,.gf-ui .sc-tools .sc-card .nm{padding-right:116px}.tp{right:10px}.gf-ui .tp-rec{right:14px}.tp-coin{width:112px;right:8px}}
 
 /* Gift store: series buttons with a product picture. The box size is fixed, so a slow or missing picture moves nothing. */
 .gf-ui .rs-frs .rs-fr-t{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:118px;min-height:152px;padding:10px 12px;font-size:14px;line-height:1.25}
@@ -273,3 +273,14 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .sc-pic{overflow:hidden}.sc-pic img{z-index:2}
 .gf-ui .hh-art img,.gf-ui .console-art-wrap.cx img,.gf-ui .hw-photo img,.sc-pic img{filter:drop-shadow(7px 7px 0 rgba(0,0,0,.55))}
 @media(max-width:600px){.gf-ui .hh-card::before,.sc-pic::before{font-size:68px}.gf-ui .hh-art img,.sc-pic img{filter:drop-shadow(5px 5px 0 rgba(0,0,0,.55))}}
+
+/* "About the game": a card in the console maker's colour, with the dots and faded year of the console cards, in both themes */
+.gf-ui .gf-main .gf-about{position:relative;overflow:hidden;margin:26px 0;padding:22px 20px 18px;border-radius:6px;color:#fff;background:var(--g) radial-gradient(rgba(255,255,255,.09) 1.5px,transparent 1.7px) 0 0/14px 14px}
+.gf-ui .gf-about::before{content:attr(data-y);position:absolute;right:10px;top:-4px;font:400 84px/1 'Anton',Impact,sans-serif;color:rgba(255,255,255,.12);pointer-events:none}
+.gf-ui .gf-main .gf-about>*{position:relative}
+.gf-ui .gf-main .gf-about h2{margin-top:0;color:#fff}
+.gf-ui .gf-main .gf-about p,.gf-ui .gf-main .gf-about .gf-about-lead,.gf-ui .gf-main .gf-about .gf-note,.gf-ui .gf-main .gf-about figcaption,.gf-ui .gf-main .gf-about a{color:#fff}
+.gf-ui .gf-about .gf-note{border-top:1px solid rgba(255,255,255,.28);padding-top:10px}
+.gf-ui .gf-about>:last-child{margin-bottom:0}
+.gf-ui .gf-about a:focus-visible{outline-color:#fff}
+@media(min-width:700px){.gf-ui .gf-main .gf-about{padding:28px 30px 24px}.gf-ui .gf-about::before{font-size:130px}}

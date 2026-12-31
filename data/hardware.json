@@ -1092,7 +1092,7 @@
   "origGBP": 99,
   "origJPY": 15000,
   "units": "154M",
-  "img": "/art/consoles/c-31.webp",
+  "img": "/art/consoles/c-31-original.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DS",
   "desc": "Dual screens, touch interface, wireless play. Second best-selling console ever at 154 million. Brain Training sold to everyone's parents.",
   "priceStatus": {
@@ -1112,12 +1112,13 @@
   ],
   "imgCut": true,
   "imgW": 560,
-  "imgH": 466,
+  "imgH": 508,
   "imgCredit": {
    "author": "Evan-Amos",
    "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png"
-  }
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.png"
+  },
+  "vsImg": "/art/consoles/c-31.webp"
  },
  {
   "id": "c-32",
