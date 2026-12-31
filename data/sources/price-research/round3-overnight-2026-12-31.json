@@ -910,5 +910,29 @@
   "note": "Searched: one review box needs confirming.",
   "heldAmount": 69.95,
   "heldReason": "The review box scans as $69.95, well above usual Super NES prices; needs a second source."
+ },
+ {
+  "title": "Sonic the Hedgehog 2",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 54.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 42, January 1993",
+  "url": "https://archive.org/details/game-pro-issue-42-january-1993",
+  "note": "$54.99 printed in GamePro's review box, January 1993, about two months after the US release."
+ },
+ {
+  "title": "Road Rash II",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 42, January 1993",
+  "url": "https://archive.org/details/game-pro-issue-42-january-1993",
+  "note": "$49.95 printed in GamePro's review box, January 1993, about the time of release."
  }
 ]
