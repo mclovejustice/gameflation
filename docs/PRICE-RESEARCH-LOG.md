@@ -202,3 +202,5 @@ Unclear or did not work as written:
 2026-12-31 20:33 | GamePro_Issue_106_Volume_09_Number_07_1997-07_IDG_Publishing_US | scan yields almost no prices; held Star Fox 64 price not checked | 0 | 0
 2026-12-31 20:35 | game-pro-issue-039-october-1992 | read (US; review boxes; none for games we need) | 0 | 0
 2026-12-31 20:36 | playstation-plus-42 | second look; review boxes, none for games we need | 0 | 0
+2026-12-31 22:19 | super-gamer-presents-the-complete-nintendo-a-z-of-games | experiment (UK; A to Z of reviews with PRICE boxes; none for games we need) | 0 | 0
+2026-12-31 22:19 | super-pro-issue-13-december-1993 | experiment (UK; review boxes: Plok; a news-page price chart held until its heading is seen; removed a junk £00.00 archive line that was failing the tests) | 1 | 5

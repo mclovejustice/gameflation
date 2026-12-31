@@ -7148,12 +7148,18 @@
      "currency": "GBP",
      "date": "1993-12-01",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Plok%21"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/super-pro-issue-13-december-1993",
+     "note": "Price printed in the review's information box, in the issue dated the month of the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Plok%21",
+     "sourceType": "magazine",
+     "source": "Super Pro (UK) issue 13, December 1993, review box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
