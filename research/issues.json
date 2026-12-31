@@ -1347,7 +1347,7 @@
 "vgce_91-12": {"status": "no-relevant-content", "date": "1991-12", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review headings are for games we do not need; price lists are shop adverts)"},
 "vgce_92-03": {"status": "queued", "date": "1992-03"},
 "vgce_92-05": {"status": "fully-extracted", "date": "1992-05", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headers 'For the ... ($price)'; none for games we need; Desert Strike Genesis 49.95 agrees with ours)"},
-"vgce_92-06": {"status": "queued", "date": "1992-06"},
+"vgce_92-06": {"status": "fully-extracted", "date": "1992-06", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 3.0, "minutes": 6.0, "note": "read (US; review headers; priced games are not ones we need; Splatterhouse 2 54.95 agrees with ours; one server error, retry worked)"},
 "vgce_92-07": {"status": "queued", "date": "1992-07"},
 "vgce_92-10": {"status": "queued", "date": "1992-10"},
 "vgce_92-12": {"status": "queued", "date": "1992-12"},
