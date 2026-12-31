@@ -203,3 +203,6 @@ See docs/AUDIT-REPORT.md, docs/AUDIT-PROGRESS.md, docs/audit-date-corrections.cs
 * Franchise pages keep their own colours in both themes (`.fx` remaps the tokens to `--fx-*`).
 * Browser tests: `node tests/browser-theme.js` (themes, persistence, 11 widths, AA contrast).
 * Price sources that disagree, kept at the live figure until checked: Sonic & Knuckles US, Sonic 3 UK, The G.G. Shinobi II UK, Lemmings Game Gear UK (see `supersededBy` in the research files).
+
+## Visual touches branch (31 December 2026, not live)
+Branch `visual-touches`: pictures on the three homepage tools, product pictures on the gift store series buttons, handheld photo tiles in the childhood calculator, source notes printed as receipts (`sourceReceipt` in scripts/build.js), and the original colours back on the fun facts tiles. Gameplay screenshots are a trial only: docs/gameplay-screenshots.md.

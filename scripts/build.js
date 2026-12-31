@@ -135,6 +135,7 @@ const scReceipt = `<div class="sc-receipt-wrap"><div class="sc-sticker" aria-hid
   + `<p class="s">US CPI-U • adjusted to ${esc(short(target))}</p></a></div>`;
 const fill = (html) => html
   .replace(/\{\{CONSOLE_GRID\}\}/g, scGrid)
+  .replace('{{TOOL_RECEIPT}}', () => toolPics().receipt).replace('{{TOOL_PAIR}}', () => toolPics().pair).replace('{{TOOL_CALC}}', () => toolPics().calc)
   .replace(/\{\{RECEIPT\}\}/g, scReceipt)
   .replace(/\{\{STORE_PROMO\}\}/g, () => require('./store-page')({ esc, ROOT }).promo())
   .replace(/\{\{YEAR_LINKS\}\}/g, () => YEARS.map((y) => `<a href="/years/${y}/">${y}</a>`).join(''))
@@ -312,6 +313,64 @@ function fullSetBlock(g) {
   <p class="gf-note">Each price is adjusted from its own year. The total is rounded once at the end, so it can differ by a dollar from the lines above. How the cartridges work together: ${s.sources.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join('; ')}.</p></section>`;
 }
 // Game pages
+// ---------- small pictures on the three homepage tools ----------
+// Decoration only: hidden from screen readers. The NES figures on the receipt come from the data, so they never go stale.
+function toolPics() {
+  const by = (id) => data.hardware.find((h) => h.id === id), nes = by('c-05'), snes = by('c-13'), gen = by('c-09');
+  const today = Math.round(GF.adjust(nes.origUSD, 'USD', nes.year).value);
+  const pic = (h, c) => `<img class="${c}" src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" loading="lazy" decoding="async" onerror="this.remove()">`;
+  const keys = [0, 1, 2, 3].map((y) => [0, 1, 2, 3].map((x) => `<rect x="${13 + x * 20}" y="${45 + y * 17}" width="15" height="12" rx="2.5" fill="${x === 3 ? '#FF7A52' : '#3A3E40'}"/>`).join('')).join('');
+  return {
+    receipt: `<span class="tp tp-rec" aria-hidden="true"><span class="tp-paper"><span>GAMEFLATION</span><span>NES ${nes.origUSD.toFixed(2)}</span><span>TODAY $${today}</span></span></span>`,
+    pair: `<span class="tp tp-duo" aria-hidden="true">${pic(snes, 'tp-a')}${pic(gen, 'tp-b')}</span>`,
+    calc: `<span class="tp tp-calc" aria-hidden="true"><svg viewBox="0 0 100 124" focusable="false"><rect x="2" y="6" width="96" height="116" rx="9" fill="#A9A698"/><rect x="2" y="2" width="96" height="115" rx="9" fill="#DEDBCF"/><rect x="11" y="11" width="78" height="26" rx="3" fill="#A9B78E"/><text x="84" y="30" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" font-size="18" fill="#171819">199.00</text>${keys}</svg></span>`,
+  };
+}
+// ---------- gameplay screenshot in "About the game" (trial, see docs/gameplay-screenshots.md) ----------
+// data/gameplay.json lists pictures by game id. Only entries marked "cleared": true are ever published.
+// GAMEPLAY_PREVIEW=1 shows the rest on a local build so the layout can be judged. No entry, or a picture that fails, leaves no gap.
+const GAMEPLAY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/gameplay.json'), 'utf8')).games;
+function withShot(g, p, html) {
+  const x = GAMEPLAY[g.id];
+  if (!x || !(x.cleared === true || process.env.GAMEPLAY_PREVIEW === '1')) return html;
+  const fig = `<figure class="gf-shot"><img src="${esc(x.img)}" alt="${esc(x.alt)}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>${esc(g.title)} · ${esc(p.name)}, ${g.year}${x.credit ? ` · ${esc(x.credit)}` : ''}</figcaption></figure>`;
+  const lead = html.indexOf('gf-about-lead'), at = html.indexOf('</p>', html.indexOf('<p>', lead < 0 ? 0 : lead));
+  return at < 0 ? html : html.slice(0, at + 4) + fig + html.slice(at + 4);
+}
+// ---------- source receipts ----------
+// Every citation is printed like a till receipt. Nothing in the record is dropped: the source string is only re-spaced,
+// and the note keeps all its wording apart from Sega Retro's stock sentence, whose caveat is restated in full.
+const srcHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'link'; } };
+const RECEIPT_REGION = { US: 'US', UK: 'UK', JP: 'Japan' };
+// "GamePro, November 1994, p.74" → "GamePro · November 1994 · p. 74". Commas inside quotes, brackets, dates and company names stay.
+function citeLine(src) {
+  const out = []; let cur = '', depth = 0, quote = false;
+  const s = String(src || '').replace(/\bp\.(?=\d)/g, 'p. ');
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (ch === '"') quote = !quote; else if (/[([“‘]/.test(ch)) depth++; else if (/[)\]”’]/.test(ch) && depth) depth--;
+    if (ch === "'" && (/[\s,(]/.test(s[i - 1] || ' ') ? /'(?=[,\s(;.:)]|$)/.test(s.slice(i + 1)) && !quote : false)) { const end = s.slice(i + 1).search(/'(?=[,\s(;.:)]|$)/); cur += s.slice(i, i + end + 2); i += end + 1; continue; }
+    const next = s.slice(i + 1);
+    if (ch === ',' && !depth && !quote && /^\s/.test(next) && !/^\s+(Ltd|Inc|LLC)\b/.test(next) && !(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}$/i.test(cur) && /^\s+\d{4}\b/.test(next))) { out.push(cur.trim()); cur = ''; continue; }
+    cur += ch;
+  }
+  out.push(cur.trim());
+  return out.filter(Boolean).join(' · ');
+}
+function receiptText(r) {
+  const note = GF.noteText(r, GF.STATUS[r.status].help), m = note.match(/^Sega Retro lists the (?:US|UK|JP|EU|Japanese) (RRP|price|recommended price) as [£$¥][\d,.]*\d((?:, | \()[^.]*)?\.\s*([\s\S]*?)\s*Taken from their cited source, not checked against the original( scan)? by us\.\s*([\s\S]*)$/);
+  let cite = String(r.source || ''), via = '';
+  const c = cite.match(/^(Sega Retro[^,]*), citing: ([\s\S]+)$/);
+  if (c) { cite = c[2]; via = c[1]; }
+  if (!m || !via) return { cite: citeLine(r.source), note };
+  const what = /^(press release)/i.test(cite) ? 'release' : /^archived/i.test(cite) ? 'page' : /^scan/i.test(cite) ? 'scan' : 'page';
+  return { cite: citeLine(cite), note: `Cited by Sega Retro${via.length > 10 ? ` (${via.slice(10).trim()})` : ''}${m[1] === 'price' ? '' : ' as the recommended retail price (RRP)'}${m[2] || ''}. ${m[3] ? m[3] + ' ' : ''}Original ${what} not checked by Gameflation.${m[5] ? ' ' + m[5] : ''}` };
+}
+function sourceReceipt(g, r) {
+  const t = receiptText(r), region = RECEIPT_REGION[r.region] || r.regionName;
+  const amount = r.amount != null ? fmt(r.amount, r.currency) : r.status === 'not-released' ? 'Not released' : 'Not found yet';
+  return `<li><div class="sr"><p class="sr-top">${esc(region)} price <span aria-hidden="true">/</span> ${esc(GF.STATUS[r.status].label)}</p><p class="sr-row"><b>${esc(g.title)}</b> <b class="sr-amt">${amount}</b></p><div class="sr-body">${t.cite ? `<p>${esc(t.cite)}</p>` : ''}<p>${esc(t.note)}</p></div></div>${r.evidence ? `<a href="${esc(r.evidence)}" target="_blank" rel="noopener">Source: ${esc(srcHost(r.evidence))} ↗</a>` : ''}</li>`;
+}
 function gamePage(g) {
   const p = PLAT[g.platform];
   const h = headline(g);
@@ -342,8 +401,7 @@ function gamePage(g) {
     return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = <b>${fmt(a.value, c)}</b> ${GF.nearest(c)}. <span class="calc-src">${esc(a.publisher)}, ${esc(a.series)}.</span></li>`;
   }).join('');
   const hoursNotes = ['USD', 'GBP'].map((c) => { const f = GF.priceFacts(g, c); return f.hours ? `<li>${c === 'USD' ? 'US' : 'UK'}: ${fmt(f.amount, c)} ÷ ${GF.SYMBOL[c]}${f.hours.wage.toFixed(2)} an hour (${f.year}) = ${f.hours.hours.toFixed(1)} hours. <span class="calc-src">${esc(f.hours.measure)} — ${esc(f.hours.publisher)}.</span></li>` : ''; }).join('');
-  const srcHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'link'; } };
-  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => `<li><b>${esc(r.regionName)}:</b> ${esc(GF.noteText(r, GF.STATUS[r.status].help))}${r.source ? ` <i>${esc(r.source)}.</i>` : ''}${r.evidence ? ` <a href="${esc(r.evidence)}" target="_blank" rel="noopener">Source: ${esc(srcHost(r.evidence))} ↗</a>` : ''}</li>`).join('');
+  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => sourceReceipt(g, r)).join('');
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
@@ -369,9 +427,9 @@ function gamePage(g) {
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
   <p class="gf-note">Official price indexes are compared as annual averages, so the average for the year of the price is used whatever the exact release date, and the result is rounded to the nearest whole unit. <a href="/about/methodology/">Full methodology</a>.</p>
   </div></details>
-  ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="gf-list">${evidence}</ul></details>` : ''}
+  ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="sr-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
-  ${g.desc || g.story || HISTORY.games[g.id] ? `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>` : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
+  ${g.desc || g.story || HISTORY.games[g.id] ? withShot(g, p, `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>`) : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
   <p class="gf-actions">${addToChildhood([g.id], 'Add to my childhood list')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">
@@ -749,7 +807,7 @@ function childhoodPage() {
   <label>Where you grew up <select id="kidCur"><option value="USD">United States ($)</option><option value="GBP">United Kingdom (£)</option><option value="JPY">Japan (¥)</option></select></label>
 </form>
 <div class="tl-pick"><label for="kidAdd">Add a console or game</label><input id="kidAdd" type="search" placeholder="e.g. Game Boy, Tetris, Final Fantasy VII" autocomplete="off"><ul class="tl-results" id="kidList" hidden></ul></div>
-<div class="kid-quick" id="kidQuick"><span class="tl-lab">Quick add a handheld:</span>${['c-11', 'c-23', 'c-27', 'c-59', 'c-14', 'c-31', 'c-61', 'c-32', 'c-36', 'c-42', 'c-47'].map((id) => `<button type="button" class="kid-chip" data-add="${id}">${esc(HW_BY[id].name)}</button>`).join('')}<a class="kid-chip" href="/handhelds/">All handhelds →</a></div>
+<div class="kid-quick" id="kidQuick" role="group" aria-labelledby="kidQuickLab"><span class="tl-lab" id="kidQuickLab">Quick add a handheld:</span>${['c-11', 'c-23', 'c-27', 'c-59', 'c-14', 'c-31', 'c-61', 'c-32', 'c-36', 'c-42', 'c-47'].map((id) => `<button type="button" class="kid-chip kid-tile" data-add="${id}"><span class="kid-pic"><img src="${esc(HW_BY[id].img)}" alt="" width="${HW_BY[id].imgW}" height="${HW_BY[id].imgH}" decoding="async" onerror="this.parentNode.remove()"></span><span>${esc(HW_BY[id].name)}</span></button>`).join('')}<a class="kid-chip kid-tile kid-all" href="/handhelds/">All handhelds&nbsp;→</a></div>
 <ul class="tl-items" id="kidItems"><li class="tl-none">Nothing added yet. Start with the console that was under the telly.</li></ul>
 <dialog id="kidShareDlg" class="kid-dlg" aria-labelledby="kidShareTitle"><form method="dialog" class="kid-dlg-in" onsubmit="return false">
   <h2 id="kidShareTitle">Share your childhood cost</h2>

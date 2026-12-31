@@ -423,6 +423,30 @@ t('parser: ambiguous 1,234 and 1.234 rejected with guidance in USD/GBP', () => {
 t('parser: whole yen', () => { assert.strictEqual(pm('5,800', 'JPY').value, 5800); assert.strictEqual(pm('¥5800', 'JPY').value, 5800); assert.strictEqual(pm('5800.5', 'JPY').ok, false); });
 t('parser: rejects negatives, junk, NaN, infinity, overflow, malformed grouping', () => { for (const x of ['-5', '−5', '25abc', '1.2.3', 'NaN', 'Infinity', '1e9', '99999999', '12,34,567', '1,,2', '1.', '$', '49.999']) assert.strictEqual(pm(x).ok, false, x); });
 t('parser: blank is not zero; zero is a value', () => { assert.strictEqual(pm('').blank, true); assert.strictEqual(pm('   ').blank, true); assert.strictEqual(pm('0').value, 0); });
+t('every source note is a receipt that keeps its link, amount and "not checked" caveat', () => {
+  let n = 0;
+  for (const g of require('../data/catalogue.json').games) {
+    const cites = g.releases.filter((r) => r.evidence || r.status !== 'estimated'); if (!cites.length) continue;
+    const f = path.join(__dirname, '../dist/games', g.id, 'index.html'); if (!fs.existsSync(f)) continue;
+    const box = (fs.readFileSync(f, 'utf8').match(/<details class="gf-src">[\s\S]*?<\/details>/) || [''])[0], lis = box.match(/<li>[\s\S]*?<\/li>/g) || [];
+    assert.strictEqual(lis.length, cites.length, g.id);
+    cites.forEach((r, i) => {
+      n++; if (r.evidence) assert(lis[i].includes('target="_blank"') && lis[i].includes('Source: '), g.id);
+      if (/not checked against the original/.test(r.note || '')) assert(/not checked (by Gameflation|against the original)/.test(lis[i]), g.id);
+    });
+  }
+  assert(n > 2000, String(n));
+});
+t('no gameplay screenshot is published unless it is marked cleared', () => {
+  for (const [id, x] of Object.entries(require('../data/gameplay.json').games)) {
+    const f = path.join(__dirname, '../dist/games', id, 'index.html');
+    if (x.cleared !== true) assert(!fs.readFileSync(f, 'utf8').includes('gf-shot'), id);
+  }
+});
+t('local series pictures in the gift store exist', () => {
+  const h = fs.readFileSync(path.join(__dirname, '../dist/retro-store/index.html'), 'utf8'), l = [...h.matchAll(/rs-fr-p"><img src="(\/[^"]+)"/g)];
+  assert(l.length >= 10); for (const m of l) assert(fs.existsSync(path.join(__dirname, '../dist', m[1])), m[1]);
+});
 t('source notes say when a price was printed, once, and only when both months are known', () => {
   const r = (o) => GF.printedWhen(Object.assign({ status: 'documented', date: '1992-12-10', note: 'Price printed in the games guide.', source: 'Nintendo Game Zone (UK) issue 8, June 1993, page 88' }, o));
   assert.strictEqual(r({}), 'Printed about six months after launch.');

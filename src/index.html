@@ -986,9 +986,9 @@ a.tab{display:block;text-decoration:none}
 <section class="sc-consoles sc-tools" aria-labelledby="workItOut">
   <div class="sc-sec-head"><h2 id="workItOut" class="sc-h2">Work it out</h2><span class="sc-note">Free tools • no sign-up</span></div>
   <div class="sc-grid">
-    <a class="sc-card" href="/what-did-your-childhood-cost/"><span class="strip" style="background:#F7C948"></span><span class="body"><span class="yr">Add it all up</span><span class="nm">What did your childhood cost?</span><span class="ds">Add the consoles and games you had. Get the total in today's money and a receipt to share.</span><span class="go">Start your receipt →</span></span></a>
-    <a class="sc-card" href="/compare/"><span class="strip" style="background:#FF8A3D"></span><span class="body"><span class="yr">Settle it</span><span class="nm">Compare two</span><span class="ds">Any two games or consoles side by side. SNES vs Switch 2, PlayStation vs PS5.</span><span class="go">Pick two →</span></span></a>
-    <a class="sc-card" href="/video-game-inflation-calculator/"><span class="strip" style="background:#5BC8F5"></span><span class="body"><span class="yr">Any price, any year</span><span class="nm">Inflation calculator</span><span class="ds">Type what you paid and when. See today's money and the hours of work.</span><span class="go">Open the calculator →</span></span></a>
+    <a class="sc-card" href="/what-did-your-childhood-cost/"><span class="strip" style="background:#F7C948"></span>{{TOOL_RECEIPT}}<span class="body"><span class="yr">Add it all up</span><span class="nm">What did your childhood cost?</span><span class="ds">Add the consoles and games you had. Get the total in today's money and a receipt to share.</span><span class="go">Start your receipt →</span></span></a>
+    <a class="sc-card" href="/compare/"><span class="strip" style="background:#FF8A3D"></span>{{TOOL_PAIR}}<span class="body"><span class="yr">Settle it</span><span class="nm">Compare two</span><span class="ds">Any two games or consoles side by side. SNES vs Switch 2, PlayStation vs PS5.</span><span class="go">Pick two →</span></span></a>
+    <a class="sc-card" href="/video-game-inflation-calculator/"><span class="strip" style="background:#5BC8F5"></span>{{TOOL_CALC}}<span class="body"><span class="yr">Any price, any year</span><span class="nm">Inflation calculator</span><span class="ds">Type what you paid and when. See today's money and the hours of work.</span><span class="go">Open the calculator →</span></span></a>
   </div>
   {{STORE_PROMO}}
   <nav class="sc-years" aria-label="Browse by year"><span class="sc-note">Browse by year</span>{{YEAR_LINKS}}</nav>
@@ -2771,17 +2771,17 @@ const FUN_FACTS=[
 
 // How each fact is drawn: ground colour, accent, picture type, and whether it runs wide on desktop.
 const FF_LOOK=[
-  {g:'#2A2D2E',a:'#FF7663',v:'cartcd'},
-  {g:'#2A2D2E',a:'#FF7663',v:'lead'},
-  {g:'#2A2D2E',a:'#FF7663',v:'jp'},
-  {g:'#2A2D2E',a:'#FF7663',v:'ps4',wide:1},
-  {g:'#2A2D2E',a:'#FF7663',v:'contra'},
-  {g:'#2A2D2E',a:'#FF7663',v:'hours',wide:1},
-  {g:'#2A2D2E',a:'#FF7663',v:'ticket'},
-  {g:'#2A2D2E',a:'#FF7663',v:'war',wide:1},
-  {g:'#2A2D2E',a:'#FF7663',v:'tags'},
-  {g:'#2A2D2E',a:'#FF7663',v:'samson'},
-  {g:'#2A2D2E',a:'#FF7663',v:'step',wide:1},
+  {g:'#3B3690',a:'#B4AEF5',v:'cartcd'},
+  {g:'#FF8A3D',a:'#120B22',v:'lead'},
+  {g:'#7A4A06',a:'#F7C36B',v:'jp'},
+  {g:'#8E1F1E',a:'#FF8E8D',v:'ps4',wide:1},
+  {g:'#35307F',a:'#B4AEF5',v:'contra'},
+  {g:'#8A3214',a:'#FFB199',v:'hours',wide:1},
+  {g:'#0B5745',a:'#5FD9B5',v:'ticket'},
+  {g:'#0F3F70',a:'#7CC4FF',v:'war',wide:1},
+  {g:'#4A4494',a:'#C9C3FA',v:'tags'},
+  {g:'#6B4209',a:'#F2B95C',v:'samson'},
+  {g:'#4A4840',a:'#F7C948',v:'step',wide:1},
 ];
 const FF_ORDER=[3,2,4,5,7,0,9,8,6,10];
 const ffArt=(path,alt,cls)=>`<img class="ff-cover ${cls||''}" src="${encodeURI(path)}" alt="${alt}" loading="lazy" decoding="async">`;

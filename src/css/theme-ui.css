@@ -105,18 +105,21 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .vs-grid a,.gf-cards a,.gc,.fr-grid a,.hh-card,.tl-row,.cc-shelf a,.cx-pod,.cc-top,.cc-chart,.ff-card,.ff-lead,.rs-c a,.wl-it,.hmb{border-radius:6px}
 .vs-grid a,.gc,.hh-card,.rs-c a,.ff-card,.sc-card,.cc-shelf a{overflow:hidden}
 
-/* Fun facts: quiet cards, dark illustration plates in both themes */
+/* Fun facts: each tile keeps its own colour in both themes; the text side follows the theme */
 .gf-ui .ff .ff-h1{font-size:clamp(30px,5.4vw,56px);line-height:1.08;letter-spacing:-.02em}
-.gf-ui .ff-vis{background-color:#2A2D2E;border-color:var(--border)}
-.gf-ui .ff-card{--a:#FF7663}.gf-ui .ff-cat,.gf-ui .ff-txt .ff-cat{color:var(--text3)}
-.gf-ui .ff-lead{background:var(--card);color:var(--text);border:1px solid var(--border)}
-.gf-ui .ff-lead-t{background:none;border-color:var(--border)}
-.gf-ui .ff-lead-n b{color:var(--accent-text)}
-.gf-ui .ff-lead .ff-impact,.gf-ui .ff-impact{background:var(--bg2);color:var(--text)!important}
-.gf-ui .ff-stick,.gf-ui .ff-ticket,.gf-ui .ff-cart b{background:#FFFDF6;color:#171819}
-.gf-ui .ff-s2,.gf-ui .ff-keys .ff-btn{background:#FF624D;color:#171819}
-.gf-ui .ff-tag2{background:#D9D7CE}
-.gf-ui .ff-cd{background:conic-gradient(#C9CCCD,#EDEEEA,#9BA0A2,#C9CCCD,#EDEEEA,#C9CCCD)}
+.gf-ui .ff-vis,.gf-ui .ff-lead{background-image:radial-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.7px);background-size:14px 14px}
+.gf-ui .ff-vis{background-color:var(--g)}
+.gf-ui .ff-card .ff-cat,.gf-ui .ff-txt .ff-cat{color:var(--a);font-weight:700}
+[data-theme="light"] .gf-ui .ff-card .ff-cat{color:var(--g)}
+.gf-ui .ff-card .ff-txt .ff-impact{background:var(--bg2);color:var(--text)!important;border:0;border-left:4px solid var(--a)}
+[data-theme="light"] .gf-ui .ff-card .ff-txt .ff-impact{border-left-color:var(--g)}
+.gf-ui .ff-lead{background-color:#FF8A3D;color:#171819;border:1px solid #171819}
+.gf-ui .ff-lead-t{background:none;border-color:#171819}
+.gf-ui .ff-lead-n b,.gf-ui .ff-lead .ff-cat{color:#171819}
+.gf-ui .ff-lead .ff-lead-t .ff-impact{background:#171819;color:#F5F5F0!important;border:0}
+.gf-ui .ff-stick,.gf-ui .ff-tag,.gf-ui .ff-ticket,.gf-ui .ff-cart,.gf-ui .ff-cd,.gf-ui .ff-cover{box-shadow:4px 4px 0 rgba(0,0,0,.45)}
+.gf-ui .ff-keys .ff-btn{background:#C9302F}
+.gf-ui .ff-tag{padding:12px 11px 10px}.gf-ui .ff-tag b{font-size:29px}.gf-ui .ff-row:has(.ff-tag){gap:10px}
 
 /* Gift store */
 .gf-ui .rs-h,.gf-ui .gf-main .rs-h{font-size:clamp(20px,2.8vw,26px);font-weight:700;border-bottom:1px solid var(--border)}
@@ -187,7 +190,7 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .note-box,.gf-ui .franchise-fact,.gf-ui .fr-fact,.gf-ui .ff-impact{border:0;border-left:2px solid var(--border-strong);border-radius:0;background:var(--bg2)}
 .gf-ui .formula .eq,.gf-ui .formula .op{color:var(--accent-text)}
 .gf-ui .game-card,.gf-ui .console-card,.gf-ui .franchise-card,.gf-ui .game-card:hover,.gf-ui .console-card:hover,.gf-ui .franchise-card:hover{box-shadow:none;transform:none}
-.gf-ui .ff-vis{border-width:0 0 1px}
+.gf-ui .ff-vis{border-width:0 0 1px;border-color:#171819}
 @media(min-width:900px){.gf-ui .ff-wide-card .ff-vis{border-width:0 1px 0 0}}
 @media(max-width:700px){.gf-ui.gf-page .cx-hero{margin-bottom:14px}.gf-ui.gf-page .rs-top{margin-top:0}}
 .gf-ui .hw-photo{border:1px solid var(--border);border-radius:6px}
@@ -200,3 +203,53 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .fx .cx-hero{display:block}
 .gf-ui .wl select{min-height:40px;padding:6px 10px;background:var(--card);color:var(--text);border:1px solid var(--border-strong);border-radius:6px;font-size:14px}
 .gf-ui .wl-x{border-radius:6px}.gf-ui .wl-tag{padding-left:0;background:none}
+
+/* Homepage tools: a small picture in the corner of each card */
+.gf-ui .sc-tools .sc-card{position:relative}
+.gf-ui .sc-tools .sc-card .yr,.gf-ui .sc-tools .sc-card .nm{padding-right:128px}
+.gf-ui .sc-tools .sc-card .nm{min-height:3.36em}
+.tp{position:absolute;top:14px;right:14px;pointer-events:none}
+.gf-ui .tp-rec{right:20px;width:104px;transform:rotate(7deg);filter:drop-shadow(0 3px 5px rgba(0,0,0,.4))}
+.gf-ui .tp-paper{display:block;padding:9px 8px 15px;background:#FFFDF6;color:#171819;font:700 11px/1 ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace;text-align:center;clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,83% 92%,75% 100%,67% 92%,58% 100%,50% 92%,42% 100%,33% 92%,25% 100%,17% 92%,8% 100%,0 92%)}
+[data-theme="light"] .gf-ui .tp-paper{background:#F3ECDC}
+.tp-paper span{display:block;padding:6px 0;white-space:nowrap}
+.tp-paper span+span{border-top:1.5px dashed #171819}
+.tp-duo{width:128px;height:100px}
+.tp-duo img{position:absolute;height:auto;filter:drop-shadow(0 4px 5px rgba(0,0,0,.35))}
+.tp-duo .tp-a{width:94px;left:0;top:2px}.tp-duo .tp-b{width:98px;right:0;bottom:0}
+.tp-calc{right:24px;width:82px;transform:rotate(9deg);filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}.tp-calc svg{display:block;width:100%;height:auto}
+@media(max-width:380px){.gf-ui .sc-tools .sc-card .yr,.gf-ui .sc-tools .sc-card .nm{padding-right:116px}.tp{right:10px}.gf-ui .tp-rec{right:14px}.tp-calc{right:18px}}
+
+/* Gift store: series buttons with a product picture. The box size is fixed, so a slow or missing picture moves nothing. */
+.gf-ui .rs-frs .rs-fr-t{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:118px;min-height:152px;padding:10px 12px;font-size:14px;line-height:1.25}
+.rs-fr-p{display:block;width:88px;height:88px;margin-bottom:4px;border-radius:6px;background:#fff;overflow:hidden}
+.rs-fr-p img{display:block;width:100%;height:100%;object-fit:contain}
+.gf-ui .rs-frs .rs-fr-t b{margin:0}.rs-fr-t i{font-style:normal}
+
+/* Childhood calculator: handhelds as photo tiles */
+.gf-ui .kid-quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.gf-ui .kid-quick[hidden]{display:none}
+.kid-quick .tl-lab{grid-column:1/-1}
+.gf-ui .kid-tile{flex-direction:column;justify-content:center;gap:6px;min-height:126px;padding:10px 6px;font-size:13px;line-height:1.25;text-align:center}
+.kid-pic{display:grid;place-items:center;width:100%;height:68px}
+.kid-pic img{display:block;max-width:86%;max-height:68px;width:auto;height:auto;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
+@media(min-width:620px){.gf-ui .kid-quick{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:900px){.gf-ui .kid-quick{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* Source notes as till receipts: paper in both themes */
+.sr-list{list-style:none;margin:0;padding:16px;display:grid;gap:18px}
+@media(min-width:860px){.sr-list{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.sr{background:#F6F1E6;color:#171819;border:1px solid #DDD5C4;border-radius:4px;padding:14px 16px;margin-bottom:8px;overflow-wrap:anywhere}
+.gf-ui .sr p{margin:0;color:#171819}
+.gf-ui .sr .sr-top{font:700 12.5px/1.4 ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.sr-top span{margin:0 .7em}
+.sr-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 14px;margin:10px 0!important;padding:9px 0;border:dashed #8B8473;border-width:1px 0;font-size:16px;line-height:1.35}
+.sr-row b{color:#171819}.sr-amt{margin-left:auto;white-space:nowrap}
+.sr-body{font-size:14px;line-height:1.5}.sr-body p+p{margin-top:4px!important}
+.sr-list a{font-size:15px;overflow-wrap:anywhere;display:inline-block;padding:4px 0}
+@media print{.sr{break-inside:avoid}}
+
+/* Gameplay screenshot inside "About the game" */
+.gf-shot{margin:14px 0 18px;max-width:560px}
+.gf-shot img{display:block;width:100%;height:auto;border-radius:6px;image-rendering:pixelated}
+.gf-ui .gf-shot figcaption{margin-top:8px;font-size:14px;color:var(--text3)}
