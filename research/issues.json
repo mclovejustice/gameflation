@@ -159,7 +159,7 @@
 "GamePro_Issue_104_Volume_09_Number_05_1997-05_IDG_Publishing_US": {"status": "poor-ocr", "date": "1997-05", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; only five dollar boxes scan, none for games we need)"},
 "GamePro_Issue_105_April_1998": {"status": "queued", "date": "1998-04"},
 "GamePro_Issue_105_Volume_09_Number_06_1997-06_IDG_Publishing_US": {"status": "queued", "date": "1997-06"},
-"GamePro_Issue_106_Volume_09_Number_07_1997-07_IDG_Publishing_US": {"status": "queued", "date": "1997-07"},
+"GamePro_Issue_106_Volume_09_Number_07_1997-07_IDG_Publishing_US": {"status": "poor-ocr", "date": "1997-07", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; scan yields almost no prices; held Star Fox 64 price could not be checked, needs page pictures)"},
 "GamePro_Issue_107_Volume_09_Number_08_1997-08_IDG_Publishing_US": {"status": "queued", "date": "1997-08"},
 "GamePro_Issue_108_July_1998": {"status": "queued", "date": "1998-07"},
 "GamePro_Issue_108_Volume_09_Number_09_1997-09_IDG_Publishing_US": {"status": "queued", "date": "1997-09"},
