@@ -140,3 +140,4 @@ Unclear or did not work as written:
 2026-12-31 10:27 | gb-action-21 | read (UK; review price boxes are for games we do not need; price lists are shop adverts) | 0 | 0
 2026-12-31 10:27 | nintendo-game-zone-05 | needs page pictures (no browser in this run; not a failed try) | 0 | 0
 2026-12-31 12:15 | game-pro-issue-30-january-1992 | read (US; review boxes) | 4 | 0
+2026-12-31 12:16 | web search (6 search calls + Guardian pages) | searched: Jet Set Radio Future, Doom 3, Psychonauts, Stranger's Wrath, Splinter Cell Chaos Theory, The Warriors, Full Spectrum Warrior (Guardian prints £35/£45 for Xbox, PC, order unclear, not used), Sonic Heroes, Advance Wars 1 and 2, Golden Sun 2, Sonic Advance 2, Fire Emblem, Hot Shots Golf 3, ATV Offroad Fury 2, Agent Under Fire, Crash Wrath of Cortex, Harvest Moon, Drill Dozer, WarioWare Twisted, Mario Golf, Pokemon Mystery Dungeon, Pokemon Emerald, Metroid Zero Mission, FF Tactics Advance: no usable list price | 0 | 0
