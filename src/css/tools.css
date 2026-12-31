@@ -448,3 +448,7 @@
 .rs-max input{flex:1;min-width:0;width:100%;min-height:40px;border:0;background:transparent;color:inherit;font:inherit;font-size:16px;padding:0 10px 0 4px}
 .rs-max input:focus{outline:0}.rs-max:focus-within{outline:3px solid #5BC8F5;outline-offset:1px}
 .rs-c .rs-band{right:auto;left:-6px;transform:rotate(-4deg)}
+.gf-page .rs-go{background:var(--accent);min-width:72px}
+.gf-page .rs-clear{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.25)}
+
+body:has(.rs-mbar) .gf-top{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
