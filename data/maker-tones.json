@@ -1,8 +1,17 @@
 {
- "_about": "Background colour behind each maker's console photos: console and handheld cards, hardware pages and the match-up pictures. No purple or yellow.",
- "default": "#4A5154",
+ "_about": "Background colour behind each maker's console photos on the console and handheld cards. Daniel's approved colours: leave as they are.",
+ "default": "#33383A",
  "tones": {
-  "Nintendo": "#B3261E", "Sega": "#1450A3", "Sony": "#3F5680", "Microsoft": "#1D7436", "Atari": "#A34E1B", "NEC": "#1F6B66", "SNK": "#2B6C80",
-  "Mattel": "#17635F", "Coleco": "#1F4F8A", "Valve": "#2F5870", "Bandai": "#A3284A", "Asus": "#8C2F2B", "Lenovo": "#9A4522"
+  "Nintendo": "#A31D0E",
+  "Sega": "#0B3F8F",
+  "Sony": "#27324F",
+  "Microsoft": "#0E5A1E",
+  "Atari": "#6B2E0C",
+  "NEC": "#6A1B4D",
+  "SNK": "#5A4A00",
+  "Mattel": "#0E4545",
+  "Coleco": "#12305E",
+  "Valve": "#1B2838",
+  "Bandai": "#7A1230"
  }
 }
