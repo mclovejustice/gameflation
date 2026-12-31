@@ -45,6 +45,7 @@ Magazine scans are thin for these years, but articles from the time are still on
 2. **CVG Go!**, ids `Computer_and_Video_Games_Go_Magazine_01` to `_24`, for Game Boy and Game Gear. Reviews end "GAME GEAR- £24.99". Run the UK checker with `--boxes`.
 3. **CVG** 1993 to 1996: `Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB`, 146, 153, 155, 168 to 181 (same id pattern), and 0191 onwards only after that. For PlayStation 2, Xbox and Game Boy Advance: `Computer_and_Video_Games_Issue_0240`, `_0246`, `_0259`, `_0271`, `_0272`, `_0273`, `_0276`, `_0277`. Untested: try one of each first.
 4. **Specialist UK magazines** in `docs/PRICE-SOURCES-MORE.md`: test one issue of each family, starting with GB Action, GBX, Total Game Boy and Sega Master Force. Read this list alongside items 1 to 3, one family per run.
+   GB Action tested 31 Dec (issue 10, March 1993): scanned text prints clear "PRICE • £24.99 / RELEASE DATE" review boxes. Keep it, and read the 1994 issues first (most Game Boy gaps launched then). Match each box to the review on the same page.
 5. **TOTAL!** and **Nintendo Magazine System**, as listed below.
 6. **Argos catalogues**, as a fallback only, once a game has been looked for in the magazines and news articles for its year. Rules and addresses are in `docs/PRICE-SOURCES-MORE.md`. US shop catalogues work the same way.
 

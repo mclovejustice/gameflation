@@ -136,3 +136,4 @@ Unclear or did not work as written:
 2026-12-31 10:22 | Computer_and_Video_Games_Go_Magazine_02 | read (UK; review prices scan as 24.00 or 24.0C, unclear; no needed game among them) | 0 | 0
 2026-12-31 10:23 | vgce_89-04 | read (US; review headings are for games we do not need) | 0 | 0
 2026-12-31 10:24 | vgce_90-02 | read (US; review headings; other headings are for games we do not need) | 1 | 0
+2026-12-31 10:26 | gb-action-10-march-1993 | read (UK; clear review price boxes, but all for games we do not need) | 0 | 0
