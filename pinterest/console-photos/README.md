@@ -1,0 +1,52 @@
+# Console photos cleared for Pinterest
+
+Public domain or CC0 only. Upscaled copies of the photos in art/consoles.
+
+- c-01.png: Atari 2600, Evan-Amos, public domain, https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png
+- c-03.png: Atari 5200, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Atari-5200-4-Port-wController-L.jpg
+- c-04.png: ColecoVision, Evan-Amos, public domain, https://commons.wikimedia.org/wiki/File:ColecoVision-wController-L.jpg
+- c-05.png: Nintendo Entertainment System, Evan-Amos, public domain, https://commons.wikimedia.org/wiki/File:NES-Console-Set.png
+- c-07.png: Sega Master System, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.png
+- c-08.png: Atari Lynx, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Atari-Lynx-Handheld-Angled.jpg
+- c-10.png: TurboGrafx-16, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:TurboGrafx16-Console-Set.png
+- c-11.png: Game Boy, Transfrom JPEG version and remove white background. Original by Evan-Amos., Public domain, https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png
+- c-14.png: Sega Game Gear, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Game-Gear-Handheld.jpg
+- c-15.png: TurboExpress, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:NEC-TurboExpress-Upright-FL.png
+- c-18.png: Sega Saturn, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Sega-Saturn-Console-Set-Mk1.png
+- c-19.png: Virtual Boy, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Virtual-Boy-Set.png
+- c-20.png: PlayStation, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png
+- c-21.png: Sega Nomad, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Sega-Nomad-Front.png
+- c-22.png: Nintendo 64, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg
+- c-23.png: Game Boy Color, Evan-Amos, modified by Gunnar.offel, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png
+- c-24.png: Neo Geo Pocket Color, Evan-Amos, CC0, https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Color-Blue-Left.png
+- c-26.png: PlayStation 2, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-Console-FL.jpg
+- c-27.png: Game Boy Advance, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png
+- c-28.png: GameCube, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg
+- c-29.png: Xbox, Remove white background. Original by Evan-Amos., Public domain, https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png
+- c-30.png: Nokia N-Gage, Evan-Amos, CC0, https://commons.wikimedia.org/wiki/File:Nokia-NGage-LL.png
+- c-31.png: Nintendo DS, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png
+- c-32.png: PlayStation Portable, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Psp-1000.jpg
+- c-33.png: Xbox 360, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-360-Pro-Flat-wController-L.png
+- c-34.png: Wii, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Wii-Console.png
+- c-35.png: PlayStation 3, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-CECHA01-wController-L.png
+- c-36.png: Nintendo 3DS, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png
+- c-37.png: PlayStation Vita, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.png
+- c-39.png: PlayStation 4, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Sony-PlayStation-4-wController.jpg
+- c-40.png: Xbox One, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Xbox-One-Console-wController-FL.jpg
+- c-41.png: Nintendo Switch, Evan-Amos, modified by Gunnar.offel, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png
+- c-45.png: PlayStation 5, Howardcorn33, CC0, https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png
+- c-48.png: Nintendo Switch (OLED), Evan-Amos, modified by Gunnar.offel, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png
+- c-49.png: PlayStation 5 Pro, Howardcorn33, CC0, https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png
+- c-51.png: Microvision, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Milton-Bradley-Microvision-Handheld-FL.jpg
+- c-53.png: Game Boy Pocket, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Game-Boy-Pocket-FL.png
+- c-54.png: Game Boy Light, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Game-Boy-Light-FL.png
+- c-55.png: Game.com, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Tiger-Game-Com-FL.jpg
+- c-56.png: Neo Geo Pocket, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Neo-Geo-Pocket-Anthra-Left.jpg
+- c-57.png: WonderSwan, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:WonderSwan-Black-Left.jpg
+- c-58.png: WonderSwan Color, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:WonderSwan-Color-Blue-Left.jpg
+- c-61.png: Nintendo DS Lite, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png
+- c-64.png: Nintendo 3DS XL, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-3DS-XL-angled.png
+- c-65.png: Nintendo 2DS, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Nintendo-2DS-angle.png
+- c-66.png: New Nintendo 3DS, Philip Terry Graham, CC0, https://commons.wikimedia.org/wiki/File:New_Nintendo_3DS.png
+- c-68.png: New Nintendo 2DS XL, LBDCOM12, CC0, https://commons.wikimedia.org/wiki/File:New_Nintendo_2ds_XL.png
+- c-69.png: PSP Go, Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:PSP-Go-FL.jpg
