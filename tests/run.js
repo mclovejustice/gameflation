@@ -200,7 +200,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       const d = drawn[slug], answer = (h.match(/class="gf-answer">([\s\S]*?)<\/p>/) || [])[1];
       ['', '-small'].forEach((x) => assert(fs.existsSync(path.join(DIST, `art/versus/${slug}${x}.jpg`)), slug + x));
       [d.a.now, d.b.now, d.a.then, d.b.then].forEach((m) => assert(answer.replace(/ class="now"/g, '').includes(`<b>${m}</b>`), `${slug}: ${m}`));
-      assert(h.includes(`property="og:image" content="https://gameflation.com/art/versus/${slug}.jpg"`), slug + ' share picture');
+      assert(h.includes(`property="og:image" content="https://gameflation.com/art/versus/${slug}.jpg?v=2"`), slug + ' share picture');
     });
   });
   t('console match-ups: at least 10, both sides priced', () => { assert(pairs.length >= 10); pairs.forEach((u) => { const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); assert(/class="gf-answer"/.test(h) && !/NaN|undefined|N\/A|>null</.test(h.replace(/<script[\s\S]*?<\/script>/g, '')), u); }); });

@@ -677,15 +677,16 @@ function versusFacts(p) {
 const VERSUS_PATH = path.join(ROOT, 'data/versus-graphics.json');
 const VERSUS_DRAWN = fs.existsSync(VERSUS_PATH) ? JSON.parse(fs.readFileSync(VERSUS_PATH, 'utf8')).graphics : {};
 if (process.env.GF_VERSUS_OUT) fs.writeFileSync(process.env.GF_VERSUS_OUT, JSON.stringify(PAIRS.map(versusFacts)));
+const VERSUS_V = '?v=2'; // art is cached for 30 days: raise this when the pictures are redrawn
 const versusOk = (p) => { const d = VERSUS_DRAWN[p.slug]; return !!d && JSON.stringify(d) === JSON.stringify(versusFacts(p)) && fs.existsSync(path.join(ROOT, `art/versus/${p.slug}.jpg`)); };
 const versusAlt = (p) => { const v = versusFacts(p); return `${v.a.name} vs ${v.b.name}: ${v.a.now} against ${v.b.now} in ${target} money. ${v.pct === 0 ? 'About the same.' : `${v.dearer} cost ${v.pct}% more.`}`; };
 { const stale = PAIRS.filter((p) => !versusOk(p)); if (stale.length && !process.env.GF_VERSUS_OUT) console.log(`note: ${stale.length} versus graphics are out of date and hidden (${stale.map((p) => p.slug).join(', ')}). Run node scripts/versus-graphics.js`); }
 function versusFigure(p) {
   if (!versusOk(p)) return '';
-  const src = `/art/versus/${p.slug}.jpg`;
+  const src = `/art/versus/${p.slug}.jpg${VERSUS_V}`;
   return `<figure class="vs-fig"><img src="${src}" width="1200" height="630" alt="${esc(versusAlt(p))}" fetchpriority="high">
 <figcaption class="gf-actions"><button type="button" class="share-btn" data-vs="${src}" data-text="${esc(versusAlt(p))}" onclick="gfShareVs(this)">Share this picture</button> <a class="share-btn" href="${src}" download="gameflation-${p.slug}.jpg">Download it</a></figcaption></figure>
-<script>function gfShareVs(b){var u=location.origin+location.pathname,t=b.dataset.text,link=function(){gfShare(t,u)};if(!navigator.canShare||!window.File)return link();fetch(b.dataset.vs).then(function(r){return r.blob()}).then(function(x){var d={files:[new File([x],b.dataset.vs.split('/').pop(),{type:'image/jpeg'})],text:t+' '+u};if(!navigator.canShare(d))return link();navigator.share(d).catch(function(e){if(e&&e.name!=='AbortError')link()})}).catch(link)}</script>`;
+<script>function gfShareVs(b){var u=location.origin+location.pathname,t=b.dataset.text,link=function(){gfShare(t,u)};if(!navigator.canShare||!window.File)return link();fetch(b.dataset.vs).then(function(r){return r.blob()}).then(function(x){var d={files:[new File([x],b.dataset.vs.split('/').pop().split('?')[0],{type:'image/jpeg'})],text:t+' '+u};if(!navigator.canShare(d))return link();navigator.share(d).catch(function(e){if(e&&e.name!=='AbortError')link()})}).catch(link)}</script>`;
 }
 function pairPage(p) {
   const url = `/compare/${p.slug}/`, trail = [['Home', '/'], ['Compare', '/compare/'], [`${p.na} vs ${p.nb}`, url]];
@@ -716,7 +717,7 @@ ${versusOk(p) ? '' : `<div class="hw-duo">${[p.a, p.b].map((h) => `<a href="${hw
 ${p.a.type === 'handheld' || p.b.type === 'handheld' ? '<p class="gf-note">Every handheld, from the Microvision to the Steam Deck: <a href="/handhelds/">what would your first handheld cost today?</a></p>' : ''}
 <h2>More match-ups</h2><ul class="gf-links">${PAIRS.filter((x) => x !== p).sort((x, y) => ((y.a.type === p.a.type) - (x.a.type === p.a.type))).map((x) => `<li><a href="/compare/${x.slug}/">${esc(x.na)} vs ${esc(x.nb)}</a></li>`).join('')}</ul>`;
   return shell({ title: `${p.na} vs ${p.nb} launch price, adjusted for inflation | Gameflation`, description: `${p.a.name} (${p.a.year}, ${fmt(A.amt, 'USD')}) against ${p.b.name} (${p.b.year}, ${fmt(B.amt, 'USD')}): what each console's US launch price comes to in today's money, and the hours of work it took.`, canonical: url, body,
-    ...(versusOk(p) ? { image: `${SITE}/art/versus/${p.slug}.jpg`, imageSize: [1200, 630], imageAlt: versusAlt(p) } : {}),
+    ...(versusOk(p) ? { image: `${SITE}/art/versus/${p.slug}.jpg${VERSUS_V}`, imageSize: [1200, 630], imageAlt: versusAlt(p) } : {}),
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] } });
 }
 function comparePage() {
@@ -734,7 +735,7 @@ function comparePage() {
 </form>
 <div id="cmpOut" aria-live="polite"><noscript><p class="gf-note">The picker needs JavaScript. The match-ups below work without it.</p></noscript></div>
 <h2>Classic console match-ups</h2>
-<ul class="vs-grid">${PAIRS.map((p) => `<li><a href="/compare/${p.slug}/">${versusOk(p) ? `<img src="/art/versus/${p.slug}-small.jpg" width="480" height="252" loading="lazy" decoding="async" alt="">` : ''}<span>${esc(p.na)} vs ${esc(p.nb)}</span></a></li>`).join('')}</ul>
+<ul class="vs-grid">${PAIRS.map((p) => `<li><a href="/compare/${p.slug}/">${versusOk(p) ? `<img src="/art/versus/${p.slug}-small.jpg${VERSUS_V}" width="480" height="252" loading="lazy" decoding="async" alt="">` : ''}<span>${esc(p.na)} vs ${esc(p.nb)}</span></a></li>`).join('')}</ul>
 <h2>More to work out</h2>${TOOL_CARDS}`;
   return shell({ title: 'Compare game and console launch prices side by side | Gameflation', description: `Compare any two of ${GAMES.length} games and ${HW.length} consoles: launch price, today's money and hours of work, for the US, UK or Japan.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail)] }, scripts: dataScript });
