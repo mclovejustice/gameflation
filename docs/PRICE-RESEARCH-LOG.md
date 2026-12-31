@@ -187,3 +187,4 @@ Unclear or did not work as written:
 2026-12-31 18:26 | nms23 | read (UK; review boxes; priced boxes are for games we do not need; Donkey Kong Game Boy box prints 24.99, ours is already sourced) | 0 | 0
 2026-12-31 18:27 | Video_Games_Computer_Entertainment_Issue_53_June_1993 | read (US; review headers print the price after 'For the'; other priced games are not ones we need) | 1 | 0
 2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
+2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0

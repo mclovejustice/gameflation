@@ -790,7 +790,7 @@
 "game-pro-issue-29-december-1991": {"status": "fully-extracted", "date": "1991-12", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 4, "note": "read (US; review boxes)"},
 "game-pro-issue-3-september-october-1989-600dpi": {"status": "queued", "date": "1989-10"},
 "game-pro-issue-30-january-1992": {"status": "fully-extracted", "date": "1992-01", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 4, "note": "read (US; review boxes)"},
-"game-pro-issue-35-june-1992": {"status": "queued", "date": "1992-06", "alt": "GamePro_Issue_035_June_1992"},
+"game-pro-issue-35-june-1992": {"status": "fully-extracted", "date": "1992-06", "alt": "GamePro_Issue_035_June_1992", "last": "2026-12-31", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 4.0, "note": "read (US; review boxes; TMNT IV SNES taken)"},
 "game-pro-issue-36-july-1992": {"status": "no-relevant-content", "date": "1992-07", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; priced boxes are for games we do not need; the Prince of Persia box is the NES version)"},
 "game-pro-issue-4-november-1989": {"status": "queued", "date": "1989-11", "alt": "GamePro_Issue_004_November_1989"},
 "game-pro-issue-40-november-1992": {"status": "fully-extracted", "date": "1992-11", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (US; review boxes)"},
