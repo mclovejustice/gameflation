@@ -138,3 +138,4 @@ Unclear or did not work as written:
 2026-12-31 10:24 | vgce_90-02 | read (US; review headings; other headings are for games we do not need) | 1 | 0
 2026-12-31 10:26 | gb-action-10-march-1993 | read (UK; clear review price boxes, but all for games we do not need) | 0 | 0
 2026-12-31 10:27 | gb-action-21 | read (UK; review price boxes are for games we do not need; price lists are shop adverts) | 0 | 0
+2026-12-31 10:27 | nintendo-game-zone-05 | needs page pictures (no browser in this run; not a failed try) | 0 | 0
