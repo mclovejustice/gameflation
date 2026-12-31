@@ -1078,5 +1078,55 @@
   "source": "Computer and Video Games (UK) issue 153, August 1994, buying recommendations",
   "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB/Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB_djvu.txt",
   "note": "Price printed by the magazine, a few months after the UK release."
+ },
+ {
+  "title": "Gradius III",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+  "url": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+  "note": "Price printed in the magazine’s list of coming Super NES games, about a month after the US release."
+ },
+ {
+  "title": "Super Ghouls 'n Ghosts",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+  "url": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+  "note": "Price printed in the magazine’s list of coming Super NES games, about a month before the US release."
+ },
+ {
+  "title": "Super R-Type",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+  "url": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+  "note": "Price printed in the magazine’s Super NES preview (as “R-Type II”), about the time of release. GamePro’s November 1991 review printed the same price."
+ },
+ {
+  "title": "A Link to the Past",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+  "url": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+  "note": "The magazine listed $49.95 (as “Zelda III”) about seven months before the US release.",
+  "heldAmount": 49.95,
+  "heldReason": "Printed as a pre-release listing with a September 1991 date; the game came out in April 1992."
  }
 ]

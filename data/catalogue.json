@@ -5155,12 +5155,18 @@
      "currency": "USD",
      "date": "1991-08-23",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gradius_III"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+     "note": "Price printed in the magazine’s list of coming Super NES games, about a month after the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gradius_III",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -7569,12 +7575,18 @@
      "currency": "USD",
      "date": "1991-11-28",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+     "note": "Price printed in the magazine’s list of coming Super NES games, about a month before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Ghouls_%27n_Ghosts",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -8087,12 +8099,18 @@
      "currency": "USD",
      "date": "1991-09",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_R-Type"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/vgce_91-10/VG%26CE-October-1991_djvu.txt",
+     "note": "Price printed in the magazine’s Super NES preview (as “R-Type II”), about the time of release. GamePro’s November 1991 review printed the same price.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_R-Type",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 33, October 1991, Super NES preview",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
