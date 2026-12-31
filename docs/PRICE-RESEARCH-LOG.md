@@ -158,3 +158,31 @@ Unclear or did not work as written:
 2026-12-31 14:22 | gbx-2002-02-08 | read (UK; review boxes; none matched to a game we need, Breath of Fire box not in the scanned text) | 0 | 0
 2026-12-31 14:24 | Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB | read (UK; Christmas round-up of reviews prints prices as '£xx.xx by publisher'; very good, finder script misses these) | 5 | 0
 2026-12-31 14:25 | Computer_and_Video_Games_Issue_170_1996-01_EMAP_Images_GB | read (UK; REVIEW price boxes; priced boxes are for games we do not need or cannot be tied to one game; shop adverts rejected) | 0 | 0
+2026-12-31 16:14 | web search (15 searches + article pages) | searched: BBC Sport reviews (Madden, NBA Live, ESPN, PES, SmackDown, Spider-Man 2, Lego Star Wars, Fable, Doom 3, Forza, Ninja Gaiden, NFS), Sonic Mega Collection Plus, Hot Shots Fore, Finding Nemo, Frogger's Adventures, Mega Man BN 2/4 and Zero, Breath of Fire, Tactics Ogre, Ninja Five-O, Harvest Moon, NBA Street, Simpsons Road Rage, Midnight Club, Otogi 2, Kingdom Under Fire, ToeJam & Earl III, DBZ Budokai, Dynasty Warriors 4, SOCOM II, Ratchet & Clank, WarioWare Twisted, Drill Dozer, Mario Party Advance, FF IV-VI Advance. BBC Sport 'Let's Play' pages are a good UK source for sports games and are not all used yet | 3 | 0
+2026-12-31 16:17 | Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB | read (UK; review prices are not in the scanned text; only shop adverts) | 0 | 0
+2026-12-31 16:18 | game-pro-issue-36-july-1992 | read (US; review boxes; priced boxes are for games we do not need; the Prince of Persia box is the NES version) | 0 | 0
+2026-12-31 16:19 | Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB | read (UK; 'REVIEWS OUT NOW' recommendations print 'TITLE / FORMAT / PUBLISHER PRICE:'; the finder script pairs these wrongly, read by hand) | 4 | 0
+2026-12-31 16:22 | vgce_91-10 | read (US; Super NES preview list prints launch prices; other review headings are for games we do not need) | 3 | 1
+2026-12-31 16:23 | Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB | read (UK; buyers' guide prints 'Title Publisher/£xx.xx'; other priced games are not needed) | 1 | 0
+2026-12-31 16:23 | game-pro-issue-44-march-1993 | read (US; review boxes; other priced games are not needed or already sourced) | 1 | 0
+2026-12-31 16:24 | Computer_and_Video_Games_Issue_168_1995-11_EMAP_Images_GB | read (UK; review price panels; other panels are for games we do not need; adverts rejected) | 0 | 1
+2026-12-31 16:25 | game-pro-issue-21-april-1991 | read (US; review boxes are for games we do not need) | 0 | 0
+2026-12-31 17:27 | Japanese software lists (Nintendo, Sega, and four compilers) | complete tables for SFC, PS1, N64, FC, GB, MD, GBA, GC, Xbox; a price needs an official list or two unrelated families; details in research/README.md | 349 | 27
+2026-12-31 17:27 | playstation-plus-55 | second look with word positions; all 374 prices archived; Ace Combat 3 checked on the page picture | 1 | 0
+2026-12-31 17:27 | playstation-plus-34 | second look with word positions; 444 prices archived; A to Z prices recovered but pence misread | 0 | 0
+2026-12-31 17:27 | nintendo-game-zone-08 | second look with word positions; 385 prices archived; titles still need pictures | 0 | 0
+2026-12-31 17:27 | game-pro-issue-41-december-1992 | second look with word positions; 64 prices archived | 0 | 0
+2026-12-31 18:00 | Digitiser Teletext archive, all consoles | first and last screens read by eye; 8 imports and 3 double prices held; Super Metroid £49.99 disagrees with CVG £64.99 | 37 | 17
+2026-12-31 18:00 | US newspapers: LA Times, Associated Press, Spokesman-Review, New York Daily News | price boxes and headlines read as text | 33 | 3
+2026-12-31 18:10 | Nintendo 1995 press kit, UPI, WIRED, GameSpot | official and news prices; Ocarina of Time held ($70, $69 and $59.99 disagree) | 8 | 3
+2026-12-31 18:17 | game-pro-issue-63-october-1994 | read (US; review boxes; priced boxes are for games or platforms we do not need; the Dynamite Headdy box is the Genesis version) | 0 | 0
+2026-12-31 18:21 | game-pro-issue-50-september-1993 | read (US; review boxes read by hand, the older finder missed both; Super Bomberman 69.95 is a bundle with Super Multitap, not used) | 2 | 0
+2026-12-31 18:17 | Video_Games_Computer_Entertainment_Issue_54_July_1993 | read (US; review headers print 'For the Super NES ($49.95)', a format both finders miss: search for 'For the'; none for games we need) | 0 | 0
+2026-12-31 18:18 | Computer_and_Video_Games_Issue_192_1997-11_EMAP_Images_GB | read (UK; only shop adverts, no list prices) | 0 | 0
+2026-12-31 18:18 | nintendo-magazine-system-uk-24-september-1994 | read (UK; review boxes; Sparkster 49.99 and the other priced boxes are for games we do not list) | 0 | 0
+2026-12-31 18:20 | game-pro-issue-51-october-1993_202310 | read (US; review boxes; none for games we need; DuckTales 2 box says price not available) | 0 | 0
+2026-12-31 18:21 | GamePro_Issue_055_February_1994 | read (US; review and Sega CD preview boxes; priced boxes are for games or platforms we do not need) | 0 | 0
+2026-12-31 18:23 | playstation-plus-issue-24-september-1997 | read (UK; A to Z games guide; scan confuses 9 and 5, so 44.95 rows held; Resident Evil held, 13 months) | 2 | 4
+2026-12-31 18:25 | Mean_Machines_Issue_12_1991-09_EMAP_Images_GB | read (UK; review boxes; Road Rash box lost its last digit and is held; other boxes are for games we do not need) | 0 | 0
+2026-12-31 18:26 | nms23 | read (UK; review boxes; priced boxes are for games we do not need; Donkey Kong Game Boy box prints 24.99, ours is already sourced) | 0 | 0
+2026-12-31 18:27 | Video_Games_Computer_Entertainment_Issue_53_June_1993 | read (US; review headers print the price after 'For the'; other priced games are not ones we need) | 1 | 0

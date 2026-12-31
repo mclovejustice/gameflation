@@ -9,7 +9,9 @@ read in context before it is used. PlayStation Plus directory entries (price, th
 "Company") are marked DIRECTORY; anything else is marked CHECK (often a shop advert).
 Scans often misread the pound sign as 2 or E, so 244.99 is shown as 44.99 with MISREAD.
 """
-import json, re, sys, html
+import json, os, re, sys, html
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'research'))
+from dictionary import names as extra_names   # UK, US and scan spellings: research/title-aliases.json
 path, platform, issue = sys.argv[1:4]
 region = next((a for a in sys.argv[4:] if not a.startswith('--')), 'UK')
 raw = open(path, encoding='utf-8').read()
@@ -29,7 +31,7 @@ for g in games:
     if len(d) >= 7: age = months(issue) - months(d); ok = -2 <= age <= 12
     else: age = '?'; ok = d[:4] in (issue[:4], str(int(issue[:4]) - 1))
     if not ok: continue
-    names = [g['title']] + [a for a in g.get('aliases', []) if len(a) > 4]
+    names = list(dict.fromkeys([g['title']] + [a for a in g.get('aliases', []) + extra_names(g['id']) if len(a) > 4]))
     short = g['title'].split(':')[0].strip()
     if short != g['title'] and len(short) > 4 and short.lower() not in titles: names.append(short)
     found = False
@@ -63,7 +65,7 @@ if region == 'UK':
             d = str(r.get('date') or '')
             if len(d) >= 7 and not -3 <= months(issue) - months(d) <= 12: continue
             if len(d) < 7 and d[:4] not in (issue[:4], str(int(issue[:4]) - 1)): continue
-            for name in [g['title'], g['title'].split(':')[0]]:
+            for name in [g['title'], g['title'].split(':')[0]] + extra_names(g['id']):
                 w = re.findall(r'[A-Za-z0-9&]+', name)
                 if len(''.join(w)) > 3 and re.search(r'(?<![A-Za-z0-9])' + r"[^A-Za-z0-9]*".join(map(re.escape, w)) + r'(?![A-Za-z0-9])', body, re.I):
                     print(f"REVIEW | {g['title']} | launch {d} | ours {r['amount']} {r['status']} | printed {b.group(1)} | ...{text[max(0, b.start()-60):b.end()+230]}"); break

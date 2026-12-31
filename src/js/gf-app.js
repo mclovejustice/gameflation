@@ -159,7 +159,7 @@ function gfCalcDetails(game) {
     const f = GF.priceFacts(game, c);
     if (f.amount == null || !f.adjusted) return '';
     const a = f.adjusted;
-    return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${GF.esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = ${GF.SYMBOL[c]}${a.exact.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}, rounded to ${fmt(a.value, c)}. <span class="calc-src">${GF.esc(a.publisher)}: ${GF.esc(a.series)}.</span></li>`;
+    return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${GF.esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = ${fmt(a.value, c)} ${GF.nearest(c)}. <span class="calc-src">${GF.esc(a.publisher)}: ${GF.esc(a.series)}.</span></li>`;
   }).filter(Boolean).join('');
   const notes = (game.releases || []).filter(r => r.status !== 'estimated' || r.evidence).map(r =>
     `<li><b>${r.currency}:</b> ${GF.esc(r.note || '')}${r.evidence ? ` <a href="${GF.esc(r.evidence)}" target="_blank" rel="noopener">Source</a>` : ''}</li>`).join('');

@@ -33,7 +33,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro release table, citing: GamePro, March 1993, p.163",
   "url": "https://segaretro.org/Sonic_the_Hedgehog_2_(8-bit)",
-  "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2026-12-31.json"
  },
  {
   "title": "Sonic the Hedgehog 2",
@@ -57,7 +58,8 @@
   "sourceType": "magazine review",
   "source": "Sega Zone (UK) issue 15, January 1994, p.79",
   "url": "https://segaretro.org/index.php?title=File:SegaZone_UK_15.pdf&page=79",
-  "note": "£29.99 printed in the magazine's Game Gear review. Sega Pro (February 1994) printed £27.99."
+  "note": "£29.99 printed in the magazine's Game Gear review. Sega Pro (February 1994) printed £27.99.",
+  "supersededBy": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
  },
  {
   "title": "Sonic the Hedgehog: Triple Trouble",

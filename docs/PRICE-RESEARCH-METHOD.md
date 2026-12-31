@@ -16,6 +16,26 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 
 4\. Save source URL, date, exact edition, territory and price type. Keep advertised prices separate from official RRPs. Follow Gameflation’s evidence labels. If text searches fail, search existing OCR for a whole batch and inspect only matching pages. Leave unresolved prices flagged.
 
+## START HERE (31 Dec 2026, evening): how each issue is read now
+
+Full detail and benchmarks: `research/README.md`. This section says HOW to read; the lists below say WHAT to read.
+
+1. Fetch the issue's `_djvu.xml`, not its `_djvu.txt`. It is one request, and it gives page breaks and the position of every word, so prices that "drifted" are found beside their titles.
+2. Run `scripts/research/layout_harvest.py ... --write --text /tmp/issue.txt`. It keeps EVERY price in the archive, needed today or not.
+3. Run the older finder script on `/tmp/issue.txt` too. Each finds prices the other misses.
+4. Record the result: `issues.py set`, `evidence.py log`, and the usual log line.
+5. After any games are added to the catalogue, run `evidence.py match` and `evidence.py leads` before looking anywhere new.
+
+**What to read is now decided by `python3 scripts/research/issues.py next US 4` (or UK).** It holds 1,250 issues that have readable text, and replaces every "read next" list below. Those lists stay only for their notes on how each magazine prints prices. Each run's job is in `research/RUNS.md`.
+
+**A bad scan is not "no prices".** Use the right status: `poor-ocr` or `partially-extracted` when prices are there but unreadable, `no-relevant-content` only when the magazine was readable and had none. Better reading later brings the first two back by itself.
+
+Sega Retro blocks automated reading: leave it.
+
+**Lists copied from each other are one source.** Before counting two lists as agreement, compare a few hundred shared rows. If they never differ, they share an origin. Two readings of the same page are also one source.
+
+**Japan is done from complete lists** (349 prices on 31 December). Only the held games are left: `evidence.py leads JP`.
+
 ## Round 3 (30 Dec 2026): estimated prices, most famous games first
 
 - Working order: featured games, then by sales. Both US and UK.
@@ -44,6 +64,10 @@ Magazine scans are thin for these years, but articles from the time are still on
 - **CVG Christmas round-ups are very good.** Issue 146 (January 1994) reprints its reviews with "£32.99 by SEGA" and "REVIEWED: AUGUST ISSUE" under each, and gave 5 prices. The finder script misses this format: search the text for "REVIEWED:". Try the January issue of other years.
 - **BBC Sport "Let's Play" game reviews** (news.bbc.co.uk/sport2/hi/funny_old_game/game_reviews/) print "Price: £39.99" with the platform, about 2001 to 2005. Use them in the article searches.
 - **CVG Go!** issues 01 to 03 gave no usable prices (they scan as 24.00). Leave the rest until the other UK lists are done.
+
+**Noted 31 Dec, 16:13 run**
+- CVG 1994 has 'REVIEWS OUT NOW' recommendations ('TITLE / FORMAT / PUBLISHER, PRICE:') and a buyers' guide ('Title Publisher/£xx.xx'). The finder script misses or mis-pairs both: search for "/£" and "PRICE:" and read by hand (issues 153 and 155).
+- BBC Sport "Let's Play" pages still hold unused PS2 and Xbox sports prices; search by game title.
 
 **UK**
 1. **Nintendo Game Zone**, ids `nintendo-game-zone-01` to `-18` (no 10), issue 1 = November 1992, issue 8 = June 1993. Its games guide (pages 85 to 91 in issue 8) lists about 350 SNES, NES and Game Boy games as "Nintendo/£39.99". Issue 8 alone gave 22 prices. READ THE PAGE PICTURES, NOT THE TEXT: the titles are in display type and scan as gibberish, so matching prices from the text alone gives the wrong game. Open `https://archive.org/download/nintendo-game-zone-08/page/n88_w2000.jpg` in the cloud browser and take zoomed screenshots of each part of the page (n88 is page 89: picture number = page number minus 1). The title is ABOVE its price. Section logos mark NES, then Super NES, then Game Boy. Hold whole-pound prices such as £45, and skip "tba". Same 45-second gap. If this run has no browser tools, log "needs page pictures" and move on: it does not count as a failed try. Next: 05, 03, 01, 11, 13, 15, 17, then the rest.

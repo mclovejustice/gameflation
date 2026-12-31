@@ -1,0 +1,11 @@
+{
+ "publication": "GamePro",
+ "era": "1990-01 to 2001-12",
+ "section": "reviews (ProFile box)",
+ "region": "US",
+ "priceLine": "price alone, foot of box",
+ "titleLine": "Title by Publisher",
+ "anchor": "Graphics / Sound / Control / FunFactor",
+ "maxTitleGapPages": 0.17,
+ "notes": "Handled inside layout_harvest.py; no picture needed. The box does not print the platform: take it from the review's section heading."
+}

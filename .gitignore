@@ -1,2 +1,5 @@
 dist/
 node_modules/
+research/evidence.sqlite
+__pycache__/
+research/weekly/board/
