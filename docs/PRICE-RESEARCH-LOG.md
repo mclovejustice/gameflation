@@ -165,3 +165,4 @@ Unclear or did not work as written:
 2026-12-31 16:22 | vgce_91-10 | read (US; Super NES preview list prints launch prices; other review headings are for games we do not need) | 3 | 1
 2026-12-31 16:23 | Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB | read (UK; buyers' guide prints 'Title Publisher/£xx.xx'; other priced games are not needed) | 1 | 0
 2026-12-31 16:23 | game-pro-issue-44-march-1993 | read (US; review boxes; other priced games are not needed or already sourced) | 1 | 0
+2026-12-31 16:24 | Computer_and_Video_Games_Issue_168_1995-11_EMAP_Images_GB | read (UK; review price panels; other panels are for games we do not need; adverts rejected) | 0 | 1
