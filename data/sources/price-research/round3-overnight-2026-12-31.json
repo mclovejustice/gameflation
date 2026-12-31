@@ -398,5 +398,43 @@
   "source": "GamePro (US) issue 139, April 2000, review",
   "url": "https://archive.org/stream/game-pro-issue-139-april-2000/GamePro%20Issue%20139%20%28April%202000%29_djvu.txt",
   "note": "Price printed in the magazine's review box, about two months after the US launch."
+ },
+ {
+  "title": "Excitebike 64",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 141, June 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-141-june-2000/GamePro%20Issue%20141%20%28June%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, about a month after the US launch."
+ },
+ {
+  "title": "Vagrant Story",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 141, June 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-141-june-2000/GamePro%20Issue%20141%20%28June%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, around the US launch in May 2000."
+ },
+ {
+  "title": "Perfect Dark",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "heldAmount": 69.95,
+  "heldReason": "The magazine's review box prints 69.95, but the Los Angeles Times (15 June 2000) gave the price as 60 dollars.",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 141, June 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-141-june-2000/GamePro%20Issue%20141%20%28June%202000%29_djvu.txt",
+  "note": "Two contemporary sources disagree on the price, so the estimate is left unchanged."
  }
 ]

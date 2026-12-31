@@ -116,3 +116,4 @@ Unclear or did not work as written:
 2026-12-31 06:17 | playstation-plus-53 | read (UK; Essential 101 A to Z list; only needed game is Resident Evil 3, its 39.99 held until another issue confirms) | 0 | 1
 2026-12-31 06:19 | game-pro-issue-139-april-2000 | read (US; review boxes) | 5 | 0
 2026-12-31 06:20 | playstation-plus-54 | read (UK; A to Z list; Resident Evil 3 price box still cannot be matched with certainty, stays held; nothing else needed) | 0 | 0
+2026-12-31 06:21 | game-pro-issue-141-june-2000 | read (US; review boxes; Perfect Dark box prints 69.95 but LA Times June 2000 says 60, held) | 2 | 1
