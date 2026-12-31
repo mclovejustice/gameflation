@@ -192,5 +192,17 @@
   "source": "GamePro (US) issue 111, October 1998",
   "url": "https://archive.org/stream/GamePro_Issue_111_October_1998/GamePro_Issue_111_October_1998_djvu.txt",
   "note": "Price printed in the magazine's review, about three months after the US launch."
+ },
+ {
+  "title": "Syphon Filter",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 126, March 1999",
+  "url": "https://archive.org/stream/game-pro-issue-126-march-1999_202308/GamePro%20Issue%20126%20%28March%201999%29_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as February 1999."
  }
 ]

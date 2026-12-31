@@ -103,3 +103,4 @@ Unclear or did not work as written:
 2026-12-31 02:15 | GamePro_Issue_111_October_1998 | read (US; review boxes; only eight dollar boxes scan) | 1 | 0
 2026-12-31 02:16 | GamePro_Issue_111_October_1998 | second pass: price for a title the scan spells 'FI World Grand Prix' | 1 | 0
 2026-12-31 02:16 | playstation-plus-47 | read (UK; review boxes are for other games; price lists are shop adverts) | 0 | 0
+2026-12-31 02:18 | game-pro-issue-126-march-1999_202308 | read (US; review boxes; shop price list at the back rejected) | 1 | 0
