@@ -210,5 +210,10 @@ Unclear or did not work as written:
 2026-12-31 22:28 | mega-tech-uk-06 | read (UK; review boxes; game index has no prices yet at this date; none for games we need) | 0 | 0
 2026-12-31 22:28 | mega-tech-uk-11 | read (UK; review boxes and shop adverts; Phantasy Star II 49.99 too long after launch) | 0 | 1
 2026-12-31 22:29 | game-pro-issue-127-april-1999 | second look with word positions (US; review boxes; none for games we need) | 0 | 0
-2027-01-01 02:19 | game-pro-issue-4-november-1989 | read (US; no game list prices printed) | 0 | 0
-2027-01-01 02:19 | game-pro-issue-27-october-1991 | read (US; review boxes; Streets of Rage) | 1 | 0
+2027-01-01 00:19 | game-pro-issue-4-november-1989 | read (US; no game list prices printed) | 0 | 0
+2027-01-01 00:19 | game-pro-issue-27-october-1991 | read (US; review boxes; Streets of Rage) | 1 | 0
+2027-01-01 00:20 | GamePro_Issue_064_November_1994 | second look (US; boxes scan badly; none for games we need) | 0 | 0
+2027-01-01 00:20 | egm-2-issue-03-september-1994 | read (US; shop adverts only) | 0 | 0
+2027-01-01 00:20 | Computer_and_Video_Games_Issue_189_1997-08_EMAP_Images_GB | read (UK; no list prices) | 0 | 0
+2027-01-01 00:20 | N-Force_Issue_02_6th_International_Computer_Show_Advert_Coupon | upload holds only a coupon | 0 | 0
+2027-01-01 00:20 | nintendo-game-zone-01 and -02 | needs page pictures | 0 | 0
