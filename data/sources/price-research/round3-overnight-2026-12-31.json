@@ -312,5 +312,17 @@
   "source": "PlayStation Plus (UK) issue 50, late 1999, review",
   "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
   "note": "Price printed with the magazine's review, around the UK launch."
+ },
+ {
+  "title": "Grand Theft Auto 2",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 51, late 1999, review box",
+  "url": "https://archive.org/stream/playstation-plus-51/Playstation%20Plus%20%2351_djvu.txt",
+  "note": "Price printed in the magazine's review box, around the UK launch."
  }
 ]
