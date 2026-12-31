@@ -1128,5 +1128,17 @@
   "note": "The magazine listed $49.95 (as “Zelda III”) about seven months before the US release.",
   "heldAmount": 49.95,
   "heldReason": "Printed as a pre-release listing with a September 1991 date; the game came out in April 1992."
+ },
+ {
+  "title": "Sonic the Hedgehog 3",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 155, October 1994, buyers’ guide",
+  "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB/Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB_djvu.txt",
+  "note": "Price printed in the magazine’s buyers’ guide, about eight months after the UK release."
  }
 ]

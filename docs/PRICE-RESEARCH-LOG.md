@@ -163,3 +163,4 @@ Unclear or did not work as written:
 2026-12-31 16:18 | game-pro-issue-36-july-1992 | read (US; review boxes; priced boxes are for games we do not need; the Prince of Persia box is the NES version) | 0 | 0
 2026-12-31 16:19 | Computer_and_Video_Games_Issue_153_1994-08_EMAP_Images_GB | read (UK; 'REVIEWS OUT NOW' recommendations print 'TITLE / FORMAT / PUBLISHER PRICE:'; the finder script pairs these wrongly, read by hand) | 4 | 0
 2026-12-31 16:22 | vgce_91-10 | read (US; Super NES preview list prints launch prices; other review headings are for games we do not need) | 3 | 1
+2026-12-31 16:23 | Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB | read (UK; buyers' guide prints 'Title Publisher/£xx.xx'; other priced games are not needed) | 1 | 0
