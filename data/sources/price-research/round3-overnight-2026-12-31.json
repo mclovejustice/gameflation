@@ -750,5 +750,79 @@
   "source": "GamePro, issue 30, January 1992",
   "url": "https://archive.org/details/game-pro-issue-30-january-1992",
   "note": "$39.95 printed in GamePro's review box, about four months after launch."
+ },
+ {
+  "title": "Disney's Aladdin",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 52, November 1993",
+  "url": "https://archive.org/details/game-pro-issue-52-november-1993",
+  "note": "$59.99 printed in GamePro's review box, November 1993, around the time of release."
+ },
+ {
+  "title": "Street Fighter II: Special Champion Edition",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 52, November 1993",
+  "url": "https://archive.org/details/game-pro-issue-52-november-1993",
+  "note": "$69.95 printed in GamePro's review box, November 1993, around the time of release."
+ },
+ {
+  "title": "Madden NFL 94",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 52, November 1993",
+  "url": "https://archive.org/details/game-pro-issue-52-november-1993",
+  "note": "$59.95 printed in GamePro's review box, November 1993, around the time of release."
+ },
+ {
+  "title": "Madden NFL 94",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 52, November 1993",
+  "url": "https://archive.org/details/game-pro-issue-52-november-1993",
+  "note": "$59.95 printed in GamePro's review box, November 1993, around the time of release."
+ },
+ {
+  "title": "Sonic Chaos",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 52, November 1993",
+  "url": "https://archive.org/details/game-pro-issue-52-november-1993",
+  "note": "$39.99 printed in GamePro's review box, November 1993, around the time of release."
+ },
+ {
+  "title": "Mega Man IV",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 52, November 1993",
+  "url": "https://archive.org/details/game-pro-issue-52-november-1993",
+  "note": "Searched: the review box price is unclear.",
+  "heldAmount": 21.5,
+  "heldReason": "The review box scans as $21.50, an unusual price that needs a second source."
  }
 ]

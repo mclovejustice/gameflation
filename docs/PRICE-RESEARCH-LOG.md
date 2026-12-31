@@ -144,3 +144,4 @@ Unclear or did not work as written:
 2026-12-31 12:17 | Computer_and_Video_Games_Go_Magazine_03 | read (UK; review prices scan as 24.00 and are unclear, none for games we need; price lists are shop adverts) | 0 | 0
 2026-12-31 12:19 | vgce_91-12 | read (US; review headings are for games we do not need; price lists are shop adverts) | 0 | 0
 2026-12-31 12:21 | total-issue-19-july-1993 | read (UK; review price boxes are not in the scanned text; only adverts) | 0 | 0
+2026-12-31 12:22 | game-pro-issue-52-november-1993 | read (US; review boxes; Zombies $49.95 box is Addams Family and was rejected; Mega Man IV box scans as $21.50, held) | 5 | 1

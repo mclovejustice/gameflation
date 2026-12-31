@@ -5756,12 +5756,18 @@
      "currency": "USD",
      "date": "1993-11-19",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Madden_NFL_%2794"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-52-november-1993",
+     "note": "$59.95 printed in GamePro's review box, November 1993, around the time of release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Madden_NFL_%2794",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 52, November 1993",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -8688,12 +8694,18 @@
      "currency": "USD",
      "date": "1993-10-19",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_%28Genesis_video_game%29"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-52-november-1993",
+     "note": "$59.99 printed in GamePro's review box, November 1993, around the time of release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_%28Genesis_video_game%29",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 52, November 1993",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -9714,12 +9726,18 @@
      "currency": "USD",
      "date": "1993-11-19",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Madden_NFL_%2794"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-52-november-1993",
+     "note": "$59.95 printed in GamePro's review box, November 1993, around the time of release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Madden_NFL_%2794",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 52, November 1993",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -11222,12 +11240,18 @@
      "currency": "USD",
      "date": "1993-09",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-52-november-1993",
+     "note": "$69.95 printed in GamePro's review box, November 1993, around the time of release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II%3A_Champion_Edition",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 52, November 1993",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66281,13 +66305,17 @@
      "currency": "USD",
      "date": "1993-11-23",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-52-november-1993",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 52, November 1993",
+     "note": "$39.99 printed in GamePro's review box, November 1993, around the time of release.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
