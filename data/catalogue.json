@@ -22330,11 +22330,17 @@
      "date": "1999-04-02",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_High_Stakes"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-44/Playstation%20Plus%20%2344_djvu.txt",
+     "note": "Price printed in the magazine's review, which gave the release as April 1999.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_High_Stakes",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 44, spring 1999",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",

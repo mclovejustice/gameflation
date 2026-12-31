@@ -132,5 +132,17 @@
   "source": "PlayStation Plus (UK) issue 42, spring 1999",
   "url": "https://archive.org/stream/playstation-plus-42/Playstation%20Plus%20%2342_djvu.txt",
   "note": "Price printed in the magazine's review, which gave the release as February 1999."
+ },
+ {
+  "title": "Need for Speed: High Stakes",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 44, spring 1999",
+  "url": "https://archive.org/stream/playstation-plus-44/Playstation%20Plus%20%2344_djvu.txt",
+  "note": "Price printed in the magazine's review, which gave the release as April 1999."
  }
 ]
