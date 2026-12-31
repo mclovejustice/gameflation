@@ -229,3 +229,6 @@ Unclear or did not work as written:
 2027-01-01 00:30 | nintendo-game-zone-03 and -04 | needs page pictures | 0 | 0
 2027-01-01 00:31 | Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB | read (UK; shop adverts only) | 0 | 0
 2027-01-01 00:31 | Computer_and_Video_Games_Issue_214_1999-09_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 00:35 | mega-tech-26 | read (UK; buyers guide repeats issue 29; held prices stay held) | 0 | 0
+2027-01-01 00:35 | Total_Game_Boy_Issue_01 | read (UK; new family; review PRICE boxes; none for games we need) | 0 | 0
+2027-01-01 00:35 | playstation-plus-52 | second look; nothing new | 0 | 0
