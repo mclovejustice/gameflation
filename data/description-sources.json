@@ -1,0 +1,5 @@
+{
+ "_about": "Where each description written by the daily job came from. For checking; not shown on the site. games: id -> list of {url, supports}. skipped: id -> reason.",
+ "games": {},
+ "skipped": {}
+}
