@@ -1166,5 +1166,29 @@
   "note": "A £44.99 review panel sits beside the start of the Rayman review but cannot be matched to it with certainty.",
   "heldAmount": 44.99,
   "heldReason": "The scanned text does not show whether the price panel belongs to Rayman or to the PC review before it."
+ },
+ {
+  "title": "Jurassic Park",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 54.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 50, September 1993",
+  "url": "https://archive.org/stream/game-pro-issue-50-september-1993/GamePro%20Issue%2050%20%28September%201993%29_djvu.txt",
+  "note": "Price printed in the magazine's review of the Genesis version, about a month after the US launch."
+ },
+ {
+  "title": "Rock n Roll Racing",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 50, September 1993",
+  "url": "https://archive.org/stream/game-pro-issue-50-september-1993/GamePro%20Issue%2050%20%28September%201993%29_djvu.txt",
+  "note": "Price printed in the magazine's review of the Super NES version, about three months after the US launch."
  }
 ]

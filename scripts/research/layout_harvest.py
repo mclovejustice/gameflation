@@ -139,7 +139,7 @@ def matcher(platforms):
     N += [(norm(g['title'].split(':')[0]), g) for g in games if ':' in g['title'] and len(norm(g['title'].split(':')[0])) > 5 and norm(g['title'].split(':')[0]) not in full]
     def find(printed):
         q = norm(printed)
-        if len(q) < 3: return None, 0
+        if len(q) < 3 or not N: return None, 0
         o = ocr(q); score = lambda x: max(difflib.SequenceMatcher(None, q, x[0]).ratio(), difflib.SequenceMatcher(None, o, ocr(x[0])).ratio() - .02)
         best = max(N, key=score); r = score(best)
         tail = lambda z: (re.findall(r'\d+$', z) or [''])[0]

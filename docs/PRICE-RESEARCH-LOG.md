@@ -175,3 +175,5 @@ Unclear or did not work as written:
 2026-12-31 18:00 | Digitiser Teletext archive, all consoles | first and last screens read by eye; 8 imports and 3 double prices held; Super Metroid £49.99 disagrees with CVG £64.99 | 37 | 17
 2026-12-31 18:00 | US newspapers: LA Times, Associated Press, Spokesman-Review, New York Daily News | price boxes and headlines read as text | 33 | 3
 2026-12-31 18:10 | Nintendo 1995 press kit, UPI, WIRED, GameSpot | official and news prices; Ocarina of Time held ($70, $69 and $59.99 disagree) | 8 | 3
+2026-12-31 18:17 | game-pro-issue-63-october-1994 | read (US; review boxes; priced boxes are for games or platforms we do not need; the Dynamite Headdy box is the Genesis version) | 0 | 0
+2026-12-31 18:21 | game-pro-issue-50-september-1993 | read (US; review boxes read by hand, the older finder missed both; Super Bomberman 69.95 is a bundle with Super Multitap, not used) | 2 | 0
