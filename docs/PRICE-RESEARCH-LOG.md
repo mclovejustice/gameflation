@@ -123,3 +123,4 @@ Unclear or did not work as written:
 2026-12-31 08:16 | game-pro-issue-144-september-2000 | read (US; review boxes; Chrono Cross: a $39.99 RPG box with no title or publisher line is probably its own, not applied, another issue needed) | 1 | 0
 2026-12-31 08:17 | playstation-plus-57 | read (UK; review boxes; shop adverts rejected) | 1 | 0
 2026-12-31 08:18 | game-pro-issue-145-october-2000 | read (US; review boxes; release-list price pages at the back rejected as a shop advert) | 1 | 0
+2026-12-31 08:18 | playstation-plus-59 | read (UK; review boxes are for games we do not need; price lists are shop adverts) | 0 | 0
