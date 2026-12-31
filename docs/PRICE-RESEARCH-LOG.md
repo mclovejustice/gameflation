@@ -189,3 +189,4 @@ Unclear or did not work as written:
 2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
 2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
 2026-12-31 20:18 | GamePro_Issue_056_March_1994 | read (US; no priced review boxes in the scanned text) | 0 | 0
+2026-12-31 20:19 | vgce_92-05 | read (US; review headers; none needed; Desert Strike 49.95 agrees) | 0 | 0
