@@ -168,5 +168,17 @@
   "source": "GamePro (US) issue 116, May 1998",
   "url": "https://archive.org/stream/game-pro-issue-116-may-1998/GamePro%20Issue%20116%20%28May%201998%29_djvu.txt",
   "note": "Price printed in the magazine's review, which gave the release as April 1998."
+ },
+ {
+  "title": "Waialae Country Club: True Golf Classics",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 111, October 1998",
+  "url": "https://archive.org/stream/GamePro_Issue_111_October_1998/GamePro_Issue_111_October_1998_djvu.txt",
+  "note": "Price printed in the magazine's review, about three months after the US launch."
  }
 ]

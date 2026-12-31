@@ -100,3 +100,4 @@ Unclear or did not work as written:
 2026-12-31 02:14 | playstation-plus-44 | read (UK; review boxes; shop advert lists rejected) | 1 | 0
 2026-12-31 02:15 | game-pro-issue-116-may-1998 | read (US; review boxes; other boxes are for games we do not need, adverts and accessories) | 2 | 0
 2026-12-31 02:15 | playstation-plus-45 | read (UK; review boxes are for other games or a Platinum re-release; price lists are shop adverts) | 0 | 0
+2026-12-31 02:15 | GamePro_Issue_111_October_1998 | read (US; review boxes; only eight dollar boxes scan) | 1 | 0

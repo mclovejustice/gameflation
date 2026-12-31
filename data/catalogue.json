@@ -14525,11 +14525,17 @@
      "date": "1998-07-27",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Waialae_Country_Club%3A_True_Golf_Classics"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/GamePro_Issue_111_October_1998/GamePro_Issue_111_October_1998_djvu.txt",
+     "note": "Price printed in the magazine's review, about three months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Waialae_Country_Club%3A_True_Golf_Classics",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 111, October 1998",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
