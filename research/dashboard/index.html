@@ -1,0 +1,66 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.gp{display:grid;gap:var(--cds-gap-xl);max-width:920px;margin:0 auto;font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.gp-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-xs)}
+.gp-lead{margin:0;font-size:var(--cds-font-size-body);color:var(--color-fg-muted);line-height:1.5}
+.gp-lead b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.gp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.gp-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.gp-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.15;font-variant-numeric:tabular-nums;display:block}
+.gp-small{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 0;line-height:1.4}
+.gp-h{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.gp-bars{display:grid;gap:var(--cds-gap-sm);margin-top:var(--cds-gap-md);min-height:120px}
+.gp-row{display:grid;grid-template-columns:minmax(84px,150px) minmax(0,1fr) 84px;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption)}
+.gp-track{position:relative;height:16px;background:var(--cds-chart-grid);border-radius:3px}
+.gp-fill{position:absolute;inset:0 auto 0 0;border-radius:3px}
+.gp-mark{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--cds-chart-reference)}
+.gp-num{text-align:right;font-variant-numeric:tabular-nums}
+.gp-wrap{overflow-x:auto;margin-top:var(--cds-gap-md)}
+.gp-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption)}
+.gp-table th{text-align:left;color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);padding:6px 10px 6px 0;border-bottom:1px solid var(--color-border-line)}
+.gp-table td{padding:6px 10px 6px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.gp-table .r{text-align:right;font-variant-numeric:tabular-nums}
+.gp-btn{margin-top:var(--cds-gap-sm);font:inherit;font-size:var(--cds-font-size-caption);background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px 12px;color:var(--color-fg);cursor:pointer}
+.gp-hist{min-height:150px;position:relative;margin-top:var(--cds-gap-md)}
+</style>
+<div class="gp">
+<header>
+<h1 class="gp-title" id="top">Launch prices: how far we've got</h1>
+<p class="gp-lead"><b data-draw="sourced" data-source="summary" data-field="sourced" data-row="0">—</b> of <b data-draw="total" data-source="summary" data-field="total" data-row="0">—</b> prices have a real source. <b data-draw="to70" data-source="summary" data-field="to70" data-row="0">—</b> more gets us to 70%, and <b data-draw="to80" data-source="summary" data-field="to80" data-row="0">—</b> to 80%. These are the research figures; the live site gets them at the next big push.</p>
+</header>
+<section class="gp-cards" aria-label="Headline figures">
+<div class="gp-card" id="card-all" data-embeddable><span class="gp-big"><span data-draw="percent" data-source="summary" data-field="percent" data-row="0">—</span>%</span><p class="gp-small">of all prices sourced</p></div>
+<div class="gp-card" id="card-new" data-embeddable><span class="gp-big" data-draw="new" data-source="summary" data-field="new" data-row="0">—</span><p class="gp-small" data-draw="newnote"></p></div>
+<div class="gp-card" id="card-famous" data-embeddable><span class="gp-big"><span data-draw="famousPercent" data-source="summary" data-field="famousPercent" data-row="0">—</span>%</span><p class="gp-small">of the top 100 games' prices sourced. <span data-draw="famousDone" data-source="summary" data-field="famousDone" data-row="0">—</span> games finished</p></div>
+<div class="gp-card" id="card-waiting" data-embeddable><span class="gp-big" data-draw="waiting" data-source="summary" data-field="waiting" data-row="0">—</span><p class="gp-small">magazines still to read. <span data-draw="evidence" data-source="summary" data-field="evidence" data-row="0">—</span> prices kept as evidence</p></div>
+</section>
+<section class="gp-card" id="regions" data-embeddable><h2 class="gp-h">By country</h2><p class="gp-small">Share of prices with a real source. The lines mark 70% and 80%.</p><div class="gp-bars" data-draw="regions" data-source="regions"></div></section>
+<section class="gp-card" id="platforms" data-embeddable><h2 class="gp-h">By console, most gaps first</h2><p class="gp-small">The number on the right is prices still missing.</p><div class="gp-bars" data-draw="platforms" data-source="platforms"></div></section>
+<section class="gp-card" id="history" data-embeddable><h2 class="gp-h">Week by week</h2><div class="gp-hist" data-draw="history" data-source="history"></div></section>
+<section class="gp-card" id="famous"><h2 class="gp-h">Famous games still missing prices</h2><p class="gp-small">In order of importance, going by sales, homepage picks, franchises and gifts. No traffic figures are used, because we don't have any on file.</p><div class="gp-wrap"><table class="gp-table" data-source="famous" data-row-key="rank"><thead><tr><th data-field="game">Game</th><th data-field="platform">Console</th><th data-field="missing">Missing</th></tr></thead><tbody data-draw="famousrows"></tbody></table></div><button type="button" class="gp-btn" data-more>Show all or fewer</button></section>
+<section class="gp-card" id="sources"><h2 class="gp-h">Which magazines pay</h2><p class="gp-small">Prices accepted from each, best return first.</p><div class="gp-wrap"><table class="gp-table" data-source="sources" data-row-key="source"><thead><tr><th data-field="source">Magazine</th><th class="r" data-field="prices">Prices</th><th class="r" data-field="issues">Issues</th><th class="r" data-field="perIssue">Per issue</th></tr></thead><tbody data-draw="sourcerows"></tbody></table></div></section>
+<section class="gp-card" id="speed" data-embeddable><h2 class="gp-h">Speed and accuracy</h2><p class="gp-lead">Prices found per hour: <b data-draw="perHour" data-source="summary" data-field="perHour" data-row="0">—</b>. Prices found per page fetched: <b data-draw="perRequest" data-source="summary" data-field="perRequest" data-row="0">—</b>. Published prices re-checked: <b data-draw="checked" data-source="summary" data-field="checked" data-row="0">—</b>, of which <b data-draw="right" data-source="summary" data-field="right" data-row="0">—</b> were right.</p><p class="gp-small">A dash means it hasn't been measured yet. AI credits can't be seen from here, so cost is counted in fetches.</p></section>
+</div>
+<script>
+const f=d3.format(',');const one=()=>dash.data('summary').data[0];
+for(const k of ['sourced','total','to70','to80','percent','new','famousPercent','famousDone','waiting','evidence','perHour','perRequest','checked','right'])dash.draw(k,el=>{const r=one();const v=r&&r[k];el.textContent=v==null?'—':k==='percent'?v.toFixed(1):Number.isInteger(v)?f(v):String(v)});
+const day=s=>d3.utcFormat('%-d %b')(new Date(s+'T00:00:00Z'));
+dash.draw('newnote',el=>{const r=one();el.textContent=!r?'':r.since?`new since ${day(r.since)}: ${f(r.estimates)} replaced guesses, ${f(r.unknowns)} filled blanks`:'new prices this week. Counting starts now'});
+function bars(el,id,name,marks){const s=dash.data(id);el.replaceChildren();if(s.status!=='ok'){el.textContent=s.status==='error'?'These figures failed to load.':'';return}
+for(const r of s.data){const row=document.createElement('div');row.className='gp-row';const a=document.createElement('span');a.textContent=r[name];const t=document.createElement('div');t.className='gp-track';t.setAttribute('role','img');t.setAttribute('aria-label',`${r[name]}: ${r.sourced} of ${r.total} sourced, ${r.percent}%`);const b=document.createElement('div');b.className='gp-fill';b.style.width=r.percent+'%';b.style.background=dash.colors[0];t.append(b);if(marks)for(const m of [70,80]){const l=document.createElement('div');l.className='gp-mark';l.style.left=m+'%';t.append(l)}
+const n=document.createElement('span');n.className='gp-num';n.textContent=marks?`${Math.round(r.percent)}% (${f(r.sourced)})`:`${Math.round(r.percent)}% · ${f(r.missing)}`;row.append(a,t,n);el.append(row)}}
+dash.draw('regions',el=>bars(el,'regions','region',true));dash.draw('platforms',el=>bars(el,'platforms','platform',false));
+dash.draw('history',el=>{const s=dash.data('history');el.replaceChildren();if(s.status!=='ok')return;const D=s.data.map(d=>({...d,t:new Date(d.date+'T00:00:00Z')}));if(D.length<2){const p=document.createElement('p');p.className='gp-small';p.textContent=D.length?`The first point is ${D[0].percent}% on ${day(D[0].date)}. The line starts with next week's report.`:'No weeks recorded yet.';el.append(p);return}
+const w=el.clientWidth,h=170,m={l:38,r:44,t:12,b:24};const x=d3.scaleUtc(d3.extent(D,d=>d.t),[m.l,w-m.r]),y=d3.scaleLinear([Math.max(0,d3.min(D,d=>d.percent)-5),Math.max(80,d3.max(D,d=>d.percent))],[h-m.b,m.t]);
+const g=d3.select(el).append('svg').attr('width',w).attr('height',h).attr('role','img').attr('aria-label',`Sourced prices rose from ${D[0].percent}% to ${D[D.length-1].percent}%`);
+for(const v of [70,80]){g.append('line').attr('x1',m.l).attr('x2',w-m.r).attr('y1',y(v)).attr('y2',y(v)).style('stroke','var(--cds-chart-reference)').style('stroke-dasharray','3 3');g.append('text').attr('x',2).attr('y',y(v)+4).style('font-size','12px').style('fill','var(--cds-text-secondary)').text(v+'%')}
+g.append('path').datum(D).attr('d',d3.line(d=>x(d.t),d=>y(d.percent))).style('fill','none').style('stroke',dash.colors[0]).style('stroke-width',2);
+const tip=d3.select(el).append('div').style('position','absolute').style('display','none').style('padding','6px 8px').style('font-size','12px').style('background','var(--cds-surface-popover)').style('border','1px solid var(--cds-border)').style('border-radius','6px').style('pointer-events','none');
+g.selectAll('circle').data(D).join('circle').attr('cx',d=>x(d.t)).attr('cy',d=>y(d.percent)).attr('r',5).style('fill',dash.colors[0]).on('pointerenter',(e,d)=>tip.style('display','block').style('left',Math.min(x(d.t),w-150)+'px').style('top',Math.max(0,y(d.percent)-40)+'px').text(`${day(d.date)}: ${d.percent}% (${f(d.sourced)})`)).on('pointerleave',()=>tip.style('display','none'));
+const L=D[D.length-1];g.append('text').attr('x',x(L.t)+8).attr('y',y(L.percent)+4).style('font-size','12px').style('fill','var(--color-fg)').text(L.percent+'%');for(const d of [D[0],L])g.append('text').attr('x',x(d.t)).attr('y',h-6).attr('text-anchor',d===L?'end':'start').style('font-size','12px').style('fill','var(--cds-text-secondary)').text(day(d.date))});
+let all=false;function rows(el,id,key,cols,n){const s=dash.data(id);el.replaceChildren();if(s.status!=='ok')return;for(const r of s.data.slice(0,n)){const tr=document.createElement('tr');tr.dataset.key=r[key];for(const [c,k] of cols){const td=document.createElement('td');if(k)td.className=k;td.textContent=r[c];tr.append(td)}el.append(tr)}}
+dash.draw('famousrows',el=>rows(el,'famous','rank',[['game'],['platform'],['missing']],all?999:12));
+dash.draw('sourcerows',el=>rows(el,'sources','source',[['source'],['prices','r'],['issues','r'],['perIssue','r']],99));
+document.querySelectorAll('[data-more]').forEach(b=>b.addEventListener('click',()=>{all=!all;dash.draw('famousrows')}));
+</script>

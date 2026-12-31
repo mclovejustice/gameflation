@@ -39,3 +39,9 @@ Folder "Gameflation price research cache" in Dan's Drive, id `11ZPGNs11eK9hkqc7S
 
 ## No idle waiting
 Archive.org needs 45 seconds between requests, one at a time. Ask for the next issue while you process and check the last one, instead of sleeping. Never shorten the gap.
+
+## Weekly report (its own scheduled task, not one of the 12 runs)
+Dan's private dashboard is the Claude artifact "Gameflation price research" (`e02b37ec-395f-4ae4-996f-b3d755ec45aa`).
+1. `python3 scripts/research/dashboard.py --write` writes `research/weekly/<date>.json`, `latest.md`, and the six dashboard files in `research/weekly/board/` (not committed).
+2. Upload those six with the artifact tool `upload_asset`, then `python3 scripts/research/dashboard.py datasets summary=<url> history=<url> regions=<url> platforms=<url> sources=<url> famous=<url>`.
+3. Write each `research/weekly/board/docs/<name>.json` over `datasets/<name>` with `db_write_files`, op `update`, passing the current version from `db_get`. The page itself (`research/dashboard/index.html`) does not change.
