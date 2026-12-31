@@ -177,3 +177,6 @@ Unclear or did not work as written:
 2026-12-31 18:10 | Nintendo 1995 press kit, UPI, WIRED, GameSpot | official and news prices; Ocarina of Time held ($70, $69 and $59.99 disagree) | 8 | 3
 2026-12-31 18:17 | game-pro-issue-63-october-1994 | read (US; review boxes; priced boxes are for games or platforms we do not need; the Dynamite Headdy box is the Genesis version) | 0 | 0
 2026-12-31 18:21 | game-pro-issue-50-september-1993 | read (US; review boxes read by hand, the older finder missed both; Super Bomberman 69.95 is a bundle with Super Multitap, not used) | 2 | 0
+2026-12-31 18:17 | Video_Games_Computer_Entertainment_Issue_54_July_1993 | read (US; review headers print 'For the Super NES ($49.95)', a format both finders miss: search for 'For the'; none for games we need) | 0 | 0
+2026-12-31 18:18 | Computer_and_Video_Games_Issue_192_1997-11_EMAP_Images_GB | read (UK; only shop adverts, no list prices) | 0 | 0
+2026-12-31 18:18 | nintendo-magazine-system-uk-24-september-1994 | read (UK; review boxes; Sparkster 49.99 and the other priced boxes are for games we do not list) | 0 | 0
