@@ -107,3 +107,4 @@ Unclear or did not work as written:
 2026-12-31 04:15 | game-pro-issue-127-april-1999 | read (US; review boxes; only three dollar boxes scan, none for games we need) | 0 | 0
 2026-12-31 04:17 | game-pro-issue-128-may-1999 | read (US; review boxes; sweepstakes values rejected) | 3 | 0
 2026-12-31 04:19 | GamePro_Issue_120_July_1999 | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 04:21 | GamePro_Issue_122_September_1999 | read (US; review boxes; only four dollar boxes scan, none for games we need) | 0 | 0
