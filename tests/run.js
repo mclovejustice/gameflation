@@ -199,7 +199,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       if (!h.includes('class="vs-fig"')) return; // out of date: hidden by the build until redrawn
       const d = drawn[slug], answer = (h.match(/class="gf-answer">([\s\S]*?)<\/p>/) || [])[1];
       ['', '-small'].forEach((x) => assert(fs.existsSync(path.join(DIST, `art/versus/${slug}${x}.jpg`)), slug + x));
-      [d.a.now, d.b.now, d.a.then, d.b.then].forEach((m) => assert(answer.includes(`<b>${m}</b>`), `${slug}: ${m}`));
+      [d.a.now, d.b.now, d.a.then, d.b.then].forEach((m) => assert(answer.replace(/ class="now"/g, '').includes(`<b>${m}</b>`), `${slug}: ${m}`));
       assert(h.includes(`property="og:image" content="https://gameflation.com/art/versus/${slug}.jpg"`), slug + ' share picture');
     });
   });

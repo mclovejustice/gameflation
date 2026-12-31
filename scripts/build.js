@@ -103,7 +103,10 @@ const abs = (u) => (u && u.startsWith('/') ? SITE + encodeURI(u) : u);
 
 // ---------------------------------------------------------------------------
 // Homepage
-const template = fs.readFileSync(path.join(ROOT, 'src/index.html'), 'utf8');
+const themeUi = fs.readFileSync(path.join(ROOT, 'src/css/theme-ui.css'), 'utf8');
+// Theme tokens (theme.css) and the shared interface layer (theme-ui.css) go into the homepage's own <style>.
+const template = fs.readFileSync(path.join(ROOT, 'src/index.html'), 'utf8')
+  .replace('/*@@THEME@@*/', () => fs.readFileSync(path.join(ROOT, 'src/css/theme.css'), 'utf8')).replace('/*@@THEME_UI@@*/', () => themeUi);
 const coreJs = fs.readFileSync(path.join(ROOT, 'src/js/gf-core.js'), 'utf8').replace(/\nif \(typeof module[^\n]*\n?$/, '\n');
 const appJs = fs.readFileSync(path.join(ROOT, 'src/js/gf-app.js'), 'utf8');
 const smb = GF.priceFacts(BY_ID['super-mario-bros-nes'], 'USD');
@@ -121,7 +124,7 @@ const scGrid = SC_CONSOLES.map(([id, slug, name, colour]) => {
   return `<a class="sc-card" href="/consoles/${slug}/"><span class="strip" style="background:${colour}"></span><span class="body">`
     + `<span class="yr">${GF.hwYear(h, 'USD')} • US</span><span class="nm">${esc(name)}</span>`
     + `<span class="pr"><span class="stk">${h.origUSD ? fmt(h.origUSD, 'USD') : 'N/A'}</span>${adj ? `<span class="now">≈ ${fmt(adj.value, 'USD')} today</span>` : ''}</span>`
-    + `<span class="go">BROWSE ${count} GAMES →</span></span></a>`;
+    + `<span class="go">Browse ${count} games →</span></span></a>`;
 }).join('');
 const scPs = hwById['c-20'];
 const scPsAdj = GF.adjust(scPs.origUSD, 'USD', scPs.year);
@@ -181,7 +184,7 @@ let home = fill(template)
 if (/\{\{[A-Z_]+\}\}|@@GF_|@@NOSCRIPT/.test(home)) throw new Error('unfilled placeholder in homepage');
 fs.rmSync(DIST, { recursive: true, force: true });
 write('index.html', home);
-write('assets/site.css', fill(css));
+write('assets/site.css', fill(css.replace(themeUi, () => ''))); // pages.css ends with the interface layer
 
 // ---------------------------------------------------------------------------
 // Shared page shell for generated pages
@@ -216,7 +219,8 @@ function shell({ title, description, canonical, image, imageAlt, body, jsonld, r
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${robots || 'index, follow'}">
 ${canonical ? `<link rel="canonical" href="${SITE}${canonical}">` : ''}
-<meta name="theme-color" content="#f7c948">
+<meta name="theme-color" content="#171819">
+<script>try{if(localStorage.getItem('gfTheme')==='light'){document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name=theme-color]').content='#F8F7F2'}}catch(e){}</script>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -233,25 +237,25 @@ ${imageAlt ? `<meta property="og:image:alt" content="${esc(imageAlt)}">` : ''}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/pages.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
 </head>
-<body class="mode-pixel gf-page"><script>try{if(localStorage.getItem('gfMode')==='smooth')document.body.className='mode-smooth gf-page'}catch(e){}</script>
+<body class="gf-ui gf-page">
 <div class="sc-strip">THE REAL COST OF GAMING • NES TO XBOX</div>
 <header class="gf-head"><a class="gf-logo" href="/">GAME<span>FLATION</span></a>
-<div class="gf-mode" role="group" aria-label="Text style"><button type="button" class="gf-mode-btn" data-mode="pixel" aria-pressed="true" onclick="gfSetMode('pixel')">8-BIT</button><button type="button" class="gf-mode-btn" data-mode="smooth" aria-pressed="false" onclick="gfSetMode('smooth')">NORMAL</button></div></header>
+<button type="button" class="gf-theme" id="gfTheme" aria-label="Switch to light mode" title="Switch to light mode" onclick="gfToggleTheme()"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z"/></svg></button></header>
 ${nav(canonical, section)}
 <main class="${mainClass || 'gf-main'}">
 ${body}
 </main>
 <footer class="gf-foot">Prices adjusted with official indices to ${esc(target)} (US: BLS CPI-U · UK: ONS CPI) — <a href="/about/methodology/">methodology and sources</a>. Gameflation is an independent fan site.</footer>
 <script>
-function gfSetMode(m){var b=document.body;b.classList.toggle('mode-pixel',m==='pixel');b.classList.toggle('mode-smooth',m!=='pixel');document.querySelectorAll('.gf-mode-btn').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.mode===m?'true':'false')});try{localStorage.setItem('gfMode',m)}catch(e){}}
-function gfToggle(){gfSetMode(document.body.classList.contains('mode-pixel')?'smooth':'pixel')}
-gfSetMode(document.body.classList.contains('mode-smooth')?'smooth':'pixel');
+function gfThemeLabel(){var l=document.documentElement.getAttribute('data-theme')==='light',b=document.getElementById('gfTheme'),t=l?'Switch to dark mode':'Switch to light mode',m=document.querySelector('meta[name=theme-color]');if(b){b.setAttribute('aria-label',t);b.title=t}if(m)m.content=l?'#F8F7F2':'#171819'}
+function gfToggleTheme(){var r=document.documentElement,l=r.getAttribute('data-theme')!=='light';if(l)r.setAttribute('data-theme','light');else r.removeAttribute('data-theme');try{localStorage.setItem('gfTheme',l?'light':'dark')}catch(e){}gfThemeLabel();document.dispatchEvent(new Event('gfthemechange'))}
+gfThemeLabel();
 (function(){function cue(w,inner){var f=function(){var o=inner.scrollWidth-inner.clientWidth>2;w.classList.toggle('scrolls',o);w.classList.toggle('at-end',!o||inner.scrollLeft>=inner.scrollWidth-inner.clientWidth-2)};inner.addEventListener('scroll',f,{passive:true});window.addEventListener('resize',f);f()}
 var n=document.querySelector('.gf-nav'),c=n&&n.querySelector('[aria-current]');if(n){cue(n.parentNode,n);if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=Math.max(0,c.offsetLeft-n.clientWidth/2+c.offsetWidth/2)}
 document.querySelectorAll('.gf-table-wrap').forEach(function(w){cue(w,w)})})();
@@ -328,7 +332,7 @@ function gamePage(g) {
     ? `<p class="gf-answer">` + (h.observedLater
         ? `<b>${esc(g.title)}</b> launched ${whereOf(h.release)} in ${relYear}. A ${h.year} source prices it at <b>${fmt(h.amount, h.cur)}</b>${evTag}, the earliest price we have evidence for.`
         : `<b>${esc(g.title)}</b> launched ${whereOf(h.release)} in ${relYear} at <b>${fmt(h.amount, h.cur)}</b>${evTag}.`) +
-      (h.adjusted ? ` That is about <b>${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` + (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.')
+      (h.adjusted ? ` That is about <b class="now">${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` + (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.')
         : (h.hours ? ` That was <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '')) + `</p>`
     : `<p class="gf-answer">We have not found the ${g.releases.some((r) => r.currency === 'USD' && r.status !== 'not-released') ? 'US' : 'UK'} launch price for <b>${esc(g.title)}</b> yet.${g.releases.some((r) => r.currency === 'JPY' && r.amount != null) ? ' The Japanese launch price is in the table below.' : ''}</p>`;
   const calc = ['USD', 'GBP', 'JPY'].map((c) => {
@@ -354,10 +358,10 @@ function gamePage(g) {
       <h1>${esc(g.title)}</h1>
       <p class="gf-sub">${esc(p.fullName)} · ${g.year}${g.publisher ? ' · ' + esc(g.publisher) : ''}${g.genre ? ' · ' + esc(g.genre) : ''}</p>
       ${answer}
-      <p class="gf-actions"><button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">📤 SHARE</button> <a class="share-btn" href="/consoles/${p.slug}/">ALL ${esc(p.name.toUpperCase())} GAMES</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
+      <p class="gf-actions"><button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">Share</button> <a class="share-btn" href="/consoles/${p.slug}/">All ${esc(p.name)} games</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
     </div>
   </div>
-  <h2>Launch prices by territory</h2>
+  <h2 class="px">Launch prices by territory</h2>
   <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
   ${fullSetBlock(g)}
@@ -368,7 +372,7 @@ function gamePage(g) {
   ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="gf-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
   ${g.desc || g.story || HISTORY.games[g.id] ? `<section class="gf-story gf-about"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>` : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
-  <p class="gf-actions">${addToChildhood([g.id], 'ADD TO MY CHILDHOOD LIST')}</p>
+  <p class="gf-actions">${addToChildhood([g.id], 'Add to my childhood list')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">
     <li>All <a href="/consoles/${p.slug}/">${esc(p.name)} games</a></li>
@@ -434,8 +438,8 @@ function consolePage(p) {
   const years = list.map((g) => g.year);
   const body = `${crumbs(trail)}
 <h1>${esc(p.fullName)} game prices</h1>
-<p class="gf-answer">${list.length} ${esc(p.name)} games from ${Math.min(...years)} to ${Math.max(...years)}. ${usd.length ? `The average US launch price ${usd.length < list.length ? `across the ${usd.length} game${usd.length === 1 ? '' : 's'} priced so far` : 'in the catalogue'} is <b>${fmt(Math.round(avgNom * 100) / 100, 'USD')}</b>${avgAdj != null ? `, about <b>${fmt(Math.round(avgAdj), 'USD')}</b> in ${esc(target)} money` : ''}.` : 'US launch prices for these games are still being sourced.'}</p>
-<p class="gf-actions"><a class="share-btn" href="/?tab=byConsole&amp;console=${p.key}">BROWSE WITH FILTERS</a></p>
+<p class="gf-answer">${list.length} ${esc(p.name)} games from ${Math.min(...years)} to ${Math.max(...years)}. ${usd.length ? `The average US launch price ${usd.length < list.length ? `across the ${usd.length} game${usd.length === 1 ? '' : 's'} priced so far` : 'in the catalogue'} is <b>${fmt(Math.round(avgNom * 100) / 100, 'USD')}</b>${avgAdj != null ? `, about <b class="now">${fmt(Math.round(avgAdj), 'USD')}</b> in ${esc(target)} money` : ''}.` : 'US launch prices for these games are still being sourced.'}</p>
+<p class="gf-actions"><a class="share-btn" href="/?tab=byConsole&amp;console=${p.key}">Browse with filters</a></p>
 ${hubHardware(p)}
 ${gameCards(list)}
 <p class="gf-note">Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
@@ -490,7 +494,7 @@ function methodologyPage() {
 }
 function notFoundPage() {
   return shell({ title: 'Game over — page not found | Gameflation', description: 'This page does not exist.', robots: 'noindex', body: `<div class="gf-404"><h1>GAME OVER</h1><p class="gf-answer">That page isn't in the cartridge. Try a search instead:</p>
-<form action="/" method="get" class="gf-search"><label class="sr-only" for="q404">Search games</label><input id="q404" class="pixel-input" type="search" name="q" placeholder="SEARCH ${GAMES.length} GAMES..."><button class="share-btn" type="submit">SEARCH</button></form>
+<form action="/" method="get" class="gf-search"><label class="sr-only" for="q404">Search games</label><input id="q404" class="pixel-input" type="search" name="q" placeholder="SEARCH ${GAMES.length} GAMES..."><button class="share-btn" type="submit">Search</button></form>
 <p><a href="/">Back to the homepage</a> · <a href="/games/">All games</a></p></div>` });
 }
 
@@ -515,7 +519,7 @@ function hwFacts(h, c) {
 const FALLBACK_DIR = '/art/consoles/fallback/';
 const MAKER_TONE = { Nintendo: ['#A31D0E', '#FFD9D2'], Sega: ['#0B3F8F', '#7CC4FF'], Sony: ['#27324F', '#9DB7FF'], Microsoft: ['#0E5A1E', '#9BE56B'], Atari: ['#6B2E0C', '#F2A541'], NEC: ['#6A1B4D', '#FF9BD2'], SNK: ['#5A4A00', '#F7C948'], Mattel: ['#0E4545', '#E8C547'], Coleco: ['#12305E', '#5BC8F5'], Valve: ['#1B2838', '#66C0F4'], Bandai: ['#7A1230', '#FFB3C7'] };
 // Each maker gets its own card colour; the cut-out photo sits on it.
-function hwTone(h) { const t = MAKER_TONE[h.maker] || ['#3A2A6B', '#FF8A3D']; return `--g:${t[0]};--a:${t[1]}`; }
+function hwTone(h) { const t = MAKER_TONE[h.maker] || ['#33383A', '#FF7663']; return `--g:${t[0]};--a:${t[1]}`; }
 const hwAttrs = (h) => ` style="${hwTone(h)}" data-y="${h.year}" data-mk="${esc(h.maker)}"${h.imgCut ? '' : ' data-ph="1"'}`;
 function hwImg(h, { lazy = true, cls = 'hw-img' } = {}) {
   return `<img class="${cls}" src="${esc(h.img)}" alt="${esc(h.name)}" width="${h.imgW || 330}" height="${h.imgH || 330}" ${lazy ? 'loading="lazy" ' : ''}decoding="async" onerror="this.onerror=null;this.src='${FALLBACK_DIR}${h.id}.svg'">`;
@@ -524,10 +528,10 @@ function fallbackSvg(h) {
   const words = h.name.toUpperCase().split(' '), lines = [];
   for (const w of words) { if (lines.length && (lines[lines.length - 1] + ' ' + w).length <= 14) lines[lines.length - 1] += ' ' + w; else lines.push(w); }
   const y0 = 165 - (lines.length - 1) * 14;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="330" height="330" viewBox="0 0 330 330" role="img" aria-label="${esc(h.name)} (photo unavailable)"><rect width="330" height="330" fill="#2A1C4A"/><rect x="12" y="12" width="306" height="306" fill="none" stroke="#4B3577" stroke-width="4"/><rect x="0" y="0" width="330" height="10" fill="${h.type === 'handheld' ? '#5BC8F5' : '#FF8A3D'}"/>`
-    + `<text x="165" y="70" fill="#CFC2E8" font-family="monospace" font-size="16" text-anchor="middle">${h.type === 'handheld' ? 'HANDHELD' : 'CONSOLE'} · ${h.year}</text>`
-    + lines.map((l, i) => `<text x="165" y="${y0 + i * 28}" fill="#F6EEFF" font-family="monospace" font-weight="bold" font-size="24" text-anchor="middle">${esc(l)}</text>`).join('')
-    + `<text x="165" y="280" fill="#F7C948" font-family="monospace" font-size="14" text-anchor="middle">${esc(h.maker.toUpperCase())}</text></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="330" height="330" viewBox="0 0 330 330" role="img" aria-label="${esc(h.name)} (photo unavailable)"><rect width="330" height="330" fill="#3A3E40"/><rect x="12" y="12" width="306" height="306" fill="none" stroke="#484B4D" stroke-width="4"/><rect x="0" y="0" width="330" height="10" fill="${h.type === 'handheld' ? '#5BC8F5' : '#FF8A3D'}"/>`
+    + `<text x="165" y="70" fill="#D5D6D2" font-family="monospace" font-size="16" text-anchor="middle">${h.type === 'handheld' ? 'HANDHELD' : 'CONSOLE'} · ${h.year}</text>`
+    + lines.map((l, i) => `<text x="165" y="${y0 + i * 28}" fill="#F5F5F0" font-family="monospace" font-weight="bold" font-size="24" text-anchor="middle">${esc(l)}</text>`).join('')
+    + `<text x="165" y="280" fill="#D5D6D2" font-family="monospace" font-size="14" text-anchor="middle">${esc(h.maker.toUpperCase())}</text></svg>`;
 }
 function hwTable(list) {
   return `<div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Console</th><th scope="col">Year</th><th scope="col">US launch price</th><th scope="col">Today</th></tr></thead><tbody>${list.map((h) => {
@@ -566,13 +570,13 @@ function hwHeadline(h) {
 }
 const HANDHELDS = HW.filter((h) => h.type === 'handheld').sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 const HYBRIDS = HW.filter((h) => h.hybrid).sort((a, b) => a.year - b.year);
-const addToChildhood = (ids, label) => `<a class="share-btn" href="/what-did-your-childhood-cost/?add=${ids.map(encodeURIComponent).join(',')}">＋ ${label || 'ADD TO MY CHILDHOOD LIST'}</a>`;
+const addToChildhood = (ids, label) => `<a class="share-btn" href="/what-did-your-childhood-cost/?add=${ids.map(encodeURIComponent).join(',')}">＋ ${label || 'Add to my childhood list'}</a>`;
 // Year index tiles: the year set large on its decade's colour, that year's two biggest games, and any console launched then.
 const DECADE_TONE = { 198: ['#A31D0E', '#FFD9D2'], 199: ['#0B3F8F', '#7CC4FF'], 200: ['#0E5A1E', '#9BE56B'], 201: ['#5A2A82', '#E0B6FF'] };
 function yearTiles() {
   const salesNum = (g) => { const m = /([\d.]+)\s*([MK])?/i.exec(g.sales || ''); return m ? parseFloat(m[1]) * (/k/i.test(m[2] || '') ? 0.001 : 1) : 0; };
   return `<ul class="yt-grid">${YEARS.map((y, i) => {
-    const games = GAMES.filter((g) => g.year === y), t = DECADE_TONE[Math.floor(y / 10)] || ['#3A2A6B', '#FF8A3D'];
+    const games = GAMES.filter((g) => g.year === y), t = DECADE_TONE[Math.floor(y / 10)] || ['#33383A', '#FF7663'];
     const top = games.filter((g) => g.art).sort((a, b) => (b.rating || 0) - (a.rating || 0) || salesNum(b) - salesNum(a) || a.title.localeCompare(b.title)).filter((g, k, l) => l.findIndex((x) => x.title === g.title) === k).slice(0, 2);
     const hw = HW.filter((h) => h.year === y && h.imgCut).sort((a, b) => (a.type === 'handheld') - (b.type === 'handheld'))[0];
     const n = HW.filter((h) => h.year === y).length;
@@ -590,12 +594,12 @@ function yearPage(y) {
   const i = YEARS.indexOf(y), prev = YEARS[i - 1], next = YEARS[i + 1];
   const body = `${crumbs(trail)}
 <h1>Video game prices in ${y}</h1>
-<p class="gf-answer">${list.length} game${list.length === 1 ? '' : 's'} in the catalogue ${list.length === 1 ? 'was' : 'were'} released in ${y}.${usd.length ? ` The average US launch price was <b>${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')}</b>, about <b>${fmt(Math.round(avg(usd.map((f) => f.adjusted.exact))), 'USD')}</b> in ${esc(target)} money.` : ''}${one ? ` $1 in ${y} buys what $${one.factor.toFixed(2)} does now${oneUk ? `, and £1 what £${oneUk.factor.toFixed(2)} does` : ''}.` : ''}</p>
+<p class="gf-answer">${list.length} game${list.length === 1 ? '' : 's'} in the catalogue ${list.length === 1 ? 'was' : 'were'} released in ${y}.${usd.length ? ` The average US launch price was <b>${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')}</b>, about <b class="now">${fmt(Math.round(avg(usd.map((f) => f.adjusted.exact))), 'USD')}</b> in ${esc(target)} money.` : ''}${one ? ` $1 in ${y} buys what $${one.factor.toFixed(2)} does now${oneUk ? `, and £1 what £${oneUk.factor.toFixed(2)} does` : ''}.` : ''}</p>
 ${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwCards(hw, true)}${hw.some((h) => h.type === 'handheld') ? `<p class="gf-note">Handhelds side by side: <a href="/handhelds/">what would your first handheld cost today?</a></p>` : ''}` : ''}
 <h2>Games released in ${y}</h2>
 ${gameCards(list)}
 <p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
-<p class="gf-pager">${prev ? `<a class="share-btn" href="/years/${prev}/">← ${prev}</a>` : '<span></span>'}<a class="share-btn" href="/years/">ALL YEARS</a>${next ? `<a class="share-btn" href="/years/${next}/">${next} →</a>` : '<span></span>'}</p>`;
+<p class="gf-pager">${prev ? `<a class="share-btn" href="/years/${prev}/">← ${prev}</a>` : '<span></span>'}<a class="share-btn" href="/years/">All years</a>${next ? `<a class="share-btn" href="/years/${next}/">${next} →</a>` : '<span></span>'}</p>`;
   return shell({ title: `Video game prices in ${y}: what games cost then and now | Gameflation`, description: `What ${list.length} games released in ${y} cost at launch${usd.length ? `, on average ${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')} in the US,` : ''} and what that comes to in today's money. NES to PlayStation, adjusted with official price indices.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `Video game prices in ${y}`, url: SITE + url }] } });
 }
@@ -680,7 +684,7 @@ function versusFigure(p) {
   if (!versusOk(p)) return '';
   const src = `/art/versus/${p.slug}.jpg`;
   return `<figure class="vs-fig"><img src="${src}" width="1200" height="630" alt="${esc(versusAlt(p))}" fetchpriority="high">
-<figcaption class="gf-actions"><button type="button" class="share-btn" data-vs="${src}" data-text="${esc(versusAlt(p))}" onclick="gfShareVs(this)">SHARE THIS PICTURE</button> <a class="share-btn" href="${src}" download="gameflation-${p.slug}.jpg">DOWNLOAD IT</a></figcaption></figure>
+<figcaption class="gf-actions"><button type="button" class="share-btn" data-vs="${src}" data-text="${esc(versusAlt(p))}" onclick="gfShareVs(this)">Share this picture</button> <a class="share-btn" href="${src}" download="gameflation-${p.slug}.jpg">Download it</a></figcaption></figure>
 <script>function gfShareVs(b){var u=location.origin+location.pathname,t=b.dataset.text,link=function(){gfShare(t,u)};if(!navigator.canShare||!window.File)return link();fetch(b.dataset.vs).then(function(r){return r.blob()}).then(function(x){var d={files:[new File([x],b.dataset.vs.split('/').pop(),{type:'image/jpeg'})],text:t+' '+u};if(!navigator.canShare(d))return link();navigator.share(d).catch(function(e){if(e&&e.name!=='AbortError')link()})}).catch(link)}</script>`;
 }
 function pairPage(p) {
@@ -695,7 +699,7 @@ function pairPage(p) {
   const body = `${crumbs(trail)}
 <h1>${esc(p.na)} vs ${esc(p.nb)}: which cost more at launch?</h1>
 ${versusFigure(p)}
-<p class="gf-answer">The ${esc(p.a.name)} launched in the US in ${GF.hwYear(p.a, 'USD')} at <b>${fmt(A.amt, 'USD')}</b>, about <b>${fmt(A.adj.value, 'USD')}</b> today. The ${esc(p.b.name)} launched in ${GF.hwYear(p.b, 'USD')} at <b>${fmt(B.amt, 'USD')}</b>, about <b>${fmt(B.adj.value, 'USD')}</b> today. ${verdict}</p>
+<p class="gf-answer">The ${esc(p.a.name)} launched in the US in ${GF.hwYear(p.a, 'USD')} at <b>${fmt(A.amt, 'USD')}</b>, about <b class="now">${fmt(A.adj.value, 'USD')}</b> today. The ${esc(p.b.name)} launched in ${GF.hwYear(p.b, 'USD')} at <b>${fmt(B.amt, 'USD')}</b>, about <b class="now">${fmt(B.adj.value, 'USD')}</b> today. ${verdict}</p>
 <div class="gf-table-wrap"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">United States</th><th scope="col">${hwName(p.a)}</th><th scope="col">${hwName(p.b)}</th></tr></thead><tbody>
 ${row('US launch year', (h) => GF.hwYear(h, 'USD'))}
 ${row('US launch price', (h) => fmt(h.origUSD, 'USD'))}
@@ -708,7 +712,7 @@ ${[p.a, p.b].every((h) => /\d/.test(String(h.units || ''))) ? row('Reported life
 </tbody></table></div>
 <p class="gf-note">Both sides use the same market, the same kind of price (console launch price) and the same target month. Launch bundles differed from console to console and are not adjusted for. Hours of work show “unavailable” where no official wage figure is loaded for that year. Console launch prices are the typical US launch price. <a href="/about/methodology/">Methodology</a>.</p>
 ${versusOk(p) ? '' : `<div class="hw-duo">${[p.a, p.b].map((h) => `<a href="${hwUrl(h)}"${hwAttrs(h)}>${hwImg(h, { lazy: false })}<span>${esc(h.name)}</span></a>`).join('')}</div>`}
-<p class="gf-actions"><a class="share-btn" href="/compare/?a=${p.a.id}&amp;b=${p.b.id}&amp;m=USD">COMPARE IN ANOTHER COUNTRY OR AT YOUR OWN PAY</a> ${addToChildhood([p.a.id, p.b.id], 'I HAD ONE OF THESE')}</p>
+<p class="gf-actions"><a class="share-btn" href="/compare/?a=${p.a.id}&amp;b=${p.b.id}&amp;m=USD">Compare in another country or at your own pay</a> ${addToChildhood([p.a.id, p.b.id], 'I had one of these')}</p>
 ${p.a.type === 'handheld' || p.b.type === 'handheld' ? '<p class="gf-note">Every handheld, from the Microvision to the Steam Deck: <a href="/handhelds/">what would your first handheld cost today?</a></p>' : ''}
 <h2>More match-ups</h2><ul class="gf-links">${PAIRS.filter((x) => x !== p).sort((x, y) => ((y.a.type === p.a.type) - (x.a.type === p.a.type))).map((x) => `<li><a href="/compare/${x.slug}/">${esc(x.na)} vs ${esc(x.nb)}</a></li>`).join('')}</ul>`;
   return shell({ title: `${p.na} vs ${p.nb} launch price, adjusted for inflation | Gameflation`, description: `${p.a.name} (${p.a.year}, ${fmt(A.amt, 'USD')}) against ${p.b.name} (${p.b.year}, ${fmt(B.amt, 'USD')}): what each console's US launch price comes to in today's money, and the hours of work it took.`, canonical: url, body,
@@ -753,7 +757,7 @@ function childhoodPage() {
   <img id="kidCardImg" class="kid-card-img" alt="" width="1200" height="630">
   <p class="gf-note" id="kidReveal"></p>
   <label class="kid-check"><input type="checkbox" id="kidShowTotal"> Show my total in the link preview</label>
-  <div class="gf-actions"><button type="button" class="share-btn" id="kidShareFile">📤 SHARE IMAGE</button><button type="button" class="share-btn" id="kidSaveCard">⬇ DOWNLOAD IMAGE</button><button type="button" class="share-btn" id="kidCopyLink">🔗 COPY LINK</button><button type="button" class="share-btn" id="kidShareClose">CLOSE</button></div>
+  <div class="gf-actions"><button type="button" class="share-btn" id="kidShareFile">Share image</button><button type="button" class="share-btn" id="kidSaveCard">⬇ Download image</button><button type="button" class="share-btn" id="kidCopyLink">Copy link</button><button type="button" class="share-btn" id="kidShareClose">Close</button></div>
   <p class="gf-note" id="kidShareMsg" role="status"></p>
 </form></dialog>
 <div id="kidOut" aria-live="polite"><noscript><p class="gf-note">This tool needs JavaScript. You can still look up any game from the <a href="/games/">A–Z list</a>.</p></noscript></div>
@@ -784,7 +788,7 @@ function hwAnswer(h) {
   const f = hwHeadline(h);
   if (!f) return `<p class="gf-answer">We don't have launch-price evidence for the <b>${esc(h.name)}</b> yet.</p>`;
   return `<p class="gf-answer">The <b>${esc(h.name)}</b> launched in ${f.cur === 'USD' ? 'the US' : f.cur === 'GBP' ? 'the UK' : 'Japan'} in ${f.year} at <b>${fmt(f.amt, f.cur)}</b>.`
-    + (f.adj ? ` That is about <b>${fmt(f.adj.value, f.cur)}</b> in ${esc(f.adj.targetPeriod)} money` : '')
+    + (f.adj ? ` That is about <b class="now">${fmt(f.adj.value, f.cur)}</b> in ${esc(f.adj.targetPeriod)} money` : '')
     + (f.hrs ? `, or <b>${f.hrs.hours.toFixed(1)} hours</b> of work at the average ${MARKET_ADJ[f.cur]} hourly wage of the time.` : '.') + '</p>';
 }
 function hwBlock(h, heading) {
@@ -807,7 +811,7 @@ function hwPage(h) {
 <h1>${esc(h.name)} price: then and now</h1>
 <p class="gf-sub">${esc(h.maker)} · ${hand ? 'Handheld' : h.hybrid ? 'Hybrid console (plays on a TV or in the hand)' : 'Home console'} · ${h.year}${h.disc ? '–' + h.disc : ''}${h.units && /\d/.test(h.units) ? ' · ' + esc(h.units) + ' sold (reported)' : ''}</p>
 ${hwAnswer(h)}
-<p class="gf-actions">${addToChildhood([h.id])} <a class="share-btn" href="/compare/?a=${h.id}&amp;m=${f ? f.cur : 'USD'}">COMPARE IT</a></p>
+<p class="gf-actions">${addToChildhood([h.id])} <a class="share-btn" href="/compare/?a=${h.id}&amp;m=${f ? f.cur : 'USD'}">Compare it</a></p>
 </div></div>
 <p>${esc(h.desc)}</p>
 ${storyBlock(HISTORY.hardware[h.id])}
@@ -827,7 +831,7 @@ ${h.imgCredit ? `<p class="img-credit gf-note">Photo: <a href="${esc(h.imgCredit
 // Platform hubs carry their console's price block too (the hub is that console's canonical page).
 function hubHardware(p) {
   const h = HW_BY[p.console];
-  return `<div class="hw-top hw-hub"><div class="hw-photo"${hwAttrs(h)}>${hwImg(h, { lazy: false })}</div><div><h2>The ${esc(h.name)} itself</h2>${hwAnswer(h)}<p class="gf-actions">${addToChildhood([h.id])}${h.type === 'handheld' ? ' <a class="share-btn" href="/handhelds/">ALL HANDHELDS</a>' : ''}</p></div></div>${hwBlock(h, `${esc(h.name)} launch price by country`)}${storyBlock(HISTORY.hardware[h.id])}<h2>${esc(p.fullName)} games</h2>`;
+  return `<div class="hw-top hw-hub"><div class="hw-photo"${hwAttrs(h)}>${hwImg(h, { lazy: false })}</div><div><h2>The ${esc(h.name)} itself</h2>${hwAnswer(h)}<p class="gf-actions">${addToChildhood([h.id])}${h.type === 'handheld' ? ' <a class="share-btn" href="/handhelds/">All handhelds</a>' : ''}</p></div></div>${hwBlock(h, `${esc(h.name)} launch price by country`)}${storyBlock(HISTORY.hardware[h.id])}<h2>${esc(p.fullName)} games</h2>`;
 }
 
 // /handhelds/: chronological gallery, sortable by year, today's cost and hours, per market.
@@ -851,7 +855,7 @@ function handheldsPage() {
   const body = `${crumbs(trail)}
 <div class="cx-hero"><div class="cx-hero-t"><p class="cx-kicker">${HANDHELDS.length} handhelds · ${HANDHELDS[0].year} to today</p>
 <h1>What would your first handheld cost today?</h1>
-<p class="gf-answer">${HANDHELDS.length} handhelds from ${HANDHELDS[0].year} to ${HANDHELDS[HANDHELDS.length - 1].year}, each with its launch price, today's money and the hours of work it took. The original Game Boy cost <b>${fmt(gb.amt, 'USD')}</b> in ${gb.year}, about <b>${fmt(gb.adj.value, 'USD')}</b> in ${esc(target)} money. In today's money the dearest US launch here is the <b>${esc(dear.h.name)}</b> (${fmt(dear.f.adj.value, 'USD')}) and the cheapest the <b>${esc(cheap.h.name)}</b> (${fmt(cheap.f.adj.value, 'USD')}).</p></div><div class="cx-pile" aria-hidden="true">${['c-11', 'c-27', 'c-32', 'c-14', 'c-41'].map((id) => HW_BY[id]).filter((h) => h && h.imgCut).map((h, i) => `<img class="cx-p${i + 1}" src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" decoding="async">`).join('')}</div></div>
+<p class="gf-answer">${HANDHELDS.length} handhelds from ${HANDHELDS[0].year} to ${HANDHELDS[HANDHELDS.length - 1].year}, each with its launch price, today's money and the hours of work it took. The original Game Boy cost <b>${fmt(gb.amt, 'USD')}</b> in ${gb.year}, about <b class="now">${fmt(gb.adj.value, 'USD')}</b> in ${esc(target)} money. In today's money the dearest US launch here is the <b>${esc(dear.h.name)}</b> (${fmt(dear.f.adj.value, 'USD')}) and the cheapest the <b>${esc(cheap.h.name)}</b> (${fmt(cheap.f.adj.value, 'USD')}).</p></div><div class="cx-pile" aria-hidden="true">${['c-11', 'c-27', 'c-32', 'c-14', 'c-41'].map((id) => HW_BY[id]).filter((h) => h && h.imgCut).map((h, i) => `<img class="cx-p${i + 1}" src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" decoding="async">`).join('')}</div></div>
 ${hwPodium(HANDHELDS, `The three dearest handheld launches, in today's money`)}
 <div class="hh-tools" id="hhTools" hidden>
   <div class="hh-seg" role="group" aria-label="Country"><span class="hh-lab">Country</span><button type="button" data-m="USD" aria-pressed="true">US $</button><button type="button" data-m="GBP" aria-pressed="false">UK £</button><button type="button" data-m="JPY" aria-pressed="false">Japan ¥</button></div>
@@ -915,7 +919,7 @@ if (!only.length) {
   write('assets/gf-wishlist.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-wishlist.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
-write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8'));
+write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi);
 const today = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);

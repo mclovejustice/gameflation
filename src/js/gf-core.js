@@ -7,12 +7,12 @@ var GF = (function () {
   var D = (typeof GF_DATA !== 'undefined') ? GF_DATA : null;
 
   var STATUS = {
-    'verified':     { label: 'Verified',     short: 'VERIFIED',     help: 'Backed by contemporary evidence such as an advert, catalogue or price list from the time.' },
-    'documented':   { label: 'Documented',   short: 'DOCUMENTED',   help: 'Taken from a reliable secondary source that cites the period.' },
-    'shop-price':   { label: 'Shop price',   short: 'SHOP PRICE',   help: 'What a named shop charged around launch, from its own catalogue or advert. The official price may have been different.' },
-    'estimated':    { label: 'Estimated',    short: 'ESTIMATED',    help: 'A typical launch price for the platform and era, not yet checked against evidence.' },
-    'unknown':      { label: 'Unknown',      short: 'UNKNOWN',      help: 'No price evidence yet, so no figure is shown.' },
-    'not-released': { label: 'Not released', short: 'NOT RELEASED', help: 'There was no official release in this market.' }
+    'verified':     { label: 'Verified',     short: 'Verified',     help: 'Backed by contemporary evidence such as an advert, catalogue or price list from the time.' },
+    'documented':   { label: 'Documented',   short: 'Documented',   help: 'Taken from a reliable secondary source that cites the period.' },
+    'shop-price':   { label: 'Shop price',   short: 'Shop price',   help: 'What a named shop charged around launch, from its own catalogue or advert. The official price may have been different.' },
+    'estimated':    { label: 'Estimated',    short: 'Estimated',    help: 'A typical launch price for the platform and era, not yet checked against evidence.' },
+    'unknown':      { label: 'Unknown',      short: 'Unknown',      help: 'No price evidence yet, so no figure is shown.' },
+    'not-released': { label: 'Not released', short: 'Not released', help: 'There was no official release in this market.' }
   };
   var SYMBOL = { USD: '$', GBP: '£', JPY: '¥' };
   var FLAG = { USD: '🇺🇸', GBP: '🇬🇧', JPY: '🇯🇵' };

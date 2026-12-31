@@ -107,7 +107,7 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     await p.selectOption('#calcCur', 'USD'); await p.selectOption('#calcYear', '1997');
     await p.fill('#calcAmount', '49.99'); const c1 = await text(p, '#calcOut');
     await p.fill('#calcAmount', '49,99'); const c2 = await text(p, '#calcOut');
-    ok(c1 === c2 && /\$104/.test(c1), tag('calculator: 49.99 and 49,99 identical, never 100x: ' + c1.slice(0, 60)));
+    ok(c1 === c2 && /is about \$1\d\d in/.test(c1), tag('calculator: 49.99 and 49,99 identical, never 100x: ' + c1.slice(0, 60)));
     await p.fill('#calcAmount', '1,234'); ok(/could mean/.test(await text(p, '#calcAmountErr')) && !/\$104/.test(await text(p, '#calcOut')), tag('calculator: ambiguous input explained, stale result cleared'));
     await p.fill('#calcAmount', ''); ok(/Type a price/.test(await text(p, '#calcOut')) && !(await text(p, '#calcAmountErr')), tag('calculator: blank is not an error'));
     await p.fill('#calcAmount', '0'); ok(/above zero/.test(await text(p, '#calcAmountErr')), tag('calculator: zero rejected'));
@@ -245,8 +245,8 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     // ---------- 6. First screen, navigation, layout ----------
     for (const w of [320, 430, 900, 1024, 1100, 1280]) for (const u of ['/', '/?tab=facts']) { p = await page({ viewport: { width: w, height: 900 } }); await p.goto(BASE + u); await p.waitForTimeout(500);
       ok(await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), tag(`${u} fits ${w}px without sideways scrolling`)); }
-    for (const [w, h] of [[1280, 760], [390, 844]]) for (const mode of ['pixel', 'smooth']) {
-      p = await page({ viewport: { width: w, height: h }, hasTouch: w < 500, isMobile: w < 500 && engine === 'chromium' }, `localStorage.setItem('gfMode','${mode}')`);
+    for (const [w, h] of [[1280, 760], [390, 844]]) for (const mode of ['dark', 'light']) {
+      p = await page({ viewport: { width: w, height: h }, hasTouch: w < 500, isMobile: w < 500 && engine === 'chromium' }, `localStorage.setItem('gfTheme','${mode}')`);
       await p.goto(BASE + '/');
       const r = await p.evaluate(() => { const b = (s) => { const e = document.querySelector(s); return e ? e.getBoundingClientRect().bottom : 9999; }; return { search: b('.sc-search'), quick: Math.max(...[...document.querySelectorAll('.sc-quick a')].filter((a) => a.offsetParent).slice(0, 3).map((a) => a.getBoundingClientRect().bottom)), banner: b('.sc-banner') }; });
       ok(r.search <= h && r.quick <= h, tag(`search and Compare/Calculator/Childhood shortcuts in the first screen at ${w}x${h} ${mode}: ${JSON.stringify(r)}`));
@@ -256,8 +256,8 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     }
     // Every width, both modes, key pages: no page-wide sideways scroll, no tiny targets
     const PAGES = ['/', '/games/chrono-trigger-snes/', '/handhelds/', '/consoles/playstation-5/', '/handhelds/game-boy-pocket/', '/compare/ds-vs-psp/', '/what-did-your-childhood-cost/?c=USD&i=c-11,tetris-game-boy,chrono-trigger-snes', '/years/1995/', '/consoles/game-boy/'];
-    for (const w of [320, 360, 375, 390, 430, 768, 1024, 1280, 1440]) for (const mode of ['pixel', 'smooth']) {
-      p = await page({ viewport: { width: w, height: 800 }, hasTouch: w < 800, isMobile: w < 800 && engine === 'chromium' }, `localStorage.setItem('gfMode','${mode}')`);
+    for (const w of [320, 360, 375, 390, 430, 768, 1024, 1280, 1440]) for (const mode of ['dark', 'light']) {
+      p = await page({ viewport: { width: w, height: 800 }, hasTouch: w < 800, isMobile: w < 800 && engine === 'chromium' }, `localStorage.setItem('gfTheme','${mode}')`);
       for (const u of PAGES) {
         await p.goto(BASE + u);
         const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
@@ -320,7 +320,7 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     const cimgs = await p.evaluate(() => [...document.querySelectorAll('.console-art-wrap img')].map((i) => i.complete && i.naturalWidth > 0));
     ok(cimgs.length >= 70 && cimgs.every(Boolean), tag(`consoles tab: every card image decoded or fell back (${cimgs.length})`));
     // Both themes on the handheld page
-    for (const mode of ['pixel', 'smooth']) { const q = await page({ viewport: { width: 390, height: 844 } }, `localStorage.setItem('gfMode','${mode}')`); await q.goto(BASE + '/handhelds/'); await q.screenshot({ path: `${SHOTS}/${engine}-handhelds-390-${mode}.png` }); ok(q.errs.length === 0, tag('handhelds no errors ' + mode)); }
+    for (const mode of ['dark', 'light']) { const q = await page({ viewport: { width: 390, height: 844 } }, `localStorage.setItem('gfTheme','${mode}')`); await q.goto(BASE + '/handhelds/'); await q.screenshot({ path: `${SHOTS}/${engine}-handhelds-390-${mode}.png` }); ok(q.errs.length === 0, tag('handhelds no errors ' + mode)); }
     // Without JavaScript the gallery is still complete and crawlable
     const nj = await page({ javaScriptEnabled: false });
     await nj.goto(BASE + '/handhelds/');

@@ -194,3 +194,12 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 
 ## 29 Dec 2026: audit remediation (branch audit-remediation, PR open, not merged)
 See docs/AUDIT-REPORT.md, docs/AUDIT-PROGRESS.md, docs/audit-date-corrections.csv, docs/audit-unresolved.csv. Key code: `resolveFranchisePrices` (build.js), `GF.readMarket/writeMarket`, `priceFacts().releaseYear/observedLater`, `data/date-exceptions.json`. Catalogue is now 974 games (SNES "Super Street Fighter II Turbo" never existed; URL redirects).
+
+## 31 Dec 2026 — Charcoal redesign with light mode (branch `gameflation-charcoal-redesign`)
+
+* **Rollback:** the site before this release is commit `50ae47fc68008fc9ba32264eb636c82b7b08b893`, kept as branch `backup/before-redesign-2026-12-31` (and zipped in Daniel's Drive, Claude and Chat > Gameflation).
+* Colours, fonts and radii come from `src/css/theme.css` (dark by default, `data-theme="light"` on `<html>`). `src/css/theme-ui.css` is the shared interface layer, loaded last. The 8-bit/normal switch and `gfMode` are retired; the sun/moon button stores `gfTheme`.
+* Fonts: Inter for everything functional, Press Start 2P for the wordmark and game titles, VT323 for receipts. No emoji in menus, buttons or headings.
+* Franchise pages keep their own colours in both themes (`.fx` remaps the tokens to `--fx-*`).
+* Browser tests: `node tests/browser-theme.js` (themes, persistence, 11 widths, AA contrast).
+* Price sources that disagree, kept at the live figure until checked: Sonic & Knuckles US, Sonic 3 UK, The G.G. Shinobi II UK, Lemmings Game Gear UK (see `supersededBy` in the research files).

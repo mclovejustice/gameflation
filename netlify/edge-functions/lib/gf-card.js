@@ -90,32 +90,32 @@ function rng(seed) { let x = seed || 1; return () => ((x = (x * 1103515245 + 123
 export function drawCard(t, W, H) {
   const c = canvas(W, H), { rect, text, fit } = c, portrait = H > W;
   // Arcade sky: banded night gradient, stars, a striped sunset sun and a neon grid floor.
-  const sky = ['#0B0618', '#120A24', '#1A0F33', '#231542', '#2E1A52', '#3B1F5E', '#4B2466', '#5E2A6B'];
+  const sky = ['#121314', '#151617', '#18191A', '#1B1D1E', '#1F2122', '#232526', '#27292B', '#2B2E2F'];
   const horizon = Math.round(H * (portrait ? 0.3 : 0.66));
   for (let i = 0; i < sky.length; i++) rect(0, Math.floor(horizon * i / sky.length), W, Math.ceil(horizon / sky.length) + 1, sky[i]);
   const r = rng(W * 7 + H);
-  for (let i = 0; i < (portrait ? 160 : 140); i++) { const sx = Math.floor(r() * W / 4) * 4, sy = Math.floor(r() * horizon * 0.8 / 4) * 4, big = r() > 0.85; rect(sx, sy, big ? 8 : 4, big ? 8 : 4, r() > 0.5 ? '#F6EEFF' : '#F7C948', big ? 1 : 0.7); }
+  for (let i = 0; i < (portrait ? 160 : 140); i++) { const sx = Math.floor(r() * W / 4) * 4, sy = Math.floor(r() * horizon * 0.8 / 4) * 4, big = r() > 0.85; rect(sx, sy, big ? 8 : 4, big ? 8 : 4, r() > 0.5 ? '#F4EFE6' : '#FFB09F', big ? 1 : 0.7); }
   const sunR = Math.round(portrait ? W * 0.2 : H * 0.3), scx = Math.round(portrait ? W / 2 : W - 150), scy = horizon;
-  const sunCols = ['#F7C948', '#FFB347', '#FF8A3D', '#FF6B4A', '#E8475C', '#C8336E'];
+  const sunCols = ['#FFB09F', '#FF9A86', '#FF624D', '#F0523E', '#DB4433', '#B83528'];
   for (let y = scy - sunR; y < scy; y += 4) {
     const dy = scy - y, half = Math.sqrt(Math.max(0, sunR * sunR - dy * dy)), k = 1 - dy / sunR;
     const col = sunCols[Math.min(sunCols.length - 1, Math.floor(k * sunCols.length))];
     const gap = k > 0.45 && Math.floor((y - (scy - sunR)) / 4) % Math.max(2, Math.round(6 - k * 4)) === 0;
     if (!gap) rect(scx - half, y, half * 2, 4, col);
   }
-  rect(0, horizon, W, H - horizon, '#140B26');
-  rect(0, horizon, W, 4, '#FF8A3D');
-  for (let k = 1; k < 12; k++) { const y = horizon + Math.round((H - horizon) * Math.pow(k / 11, 1.8)); rect(0, y, W, 3, '#FF8A3D', 0.55); }
+  rect(0, horizon, W, H - horizon, '#151617');
+  rect(0, horizon, W, 4, '#FF624D');
+  for (let k = 1; k < 12; k++) { const y = horizon + Math.round((H - horizon) * Math.pow(k / 11, 1.8)); rect(0, y, W, 3, '#FF624D', 0.55); }
   for (let k = -12; k <= 12; k++) {
     const xb = scx + k * (W / 9);
-    for (let y = horizon; y < H; y += 3) { const f = (y - horizon) / (H - horizon); rect(scx + (xb - scx) * f - 1, y, 3, 3, '#FF8A3D', 0.55); }
+    for (let y = horizon; y < H; y += 3) { const f = (y - horizon) / (H - horizon); rect(scx + (xb - scx) * f - 1, y, 3, 3, '#FF624D', 0.55); }
   }
   // Scanlines over the artwork
   for (let y = 0; y < H; y += 6) rect(0, y, W, 2, '#000000', 0.18);
 
   // The receipt, sized to its contents: drawn once to measure, then for real.
   const RW = portrait ? Math.round(W * 0.76) : 600, pad = portrait ? 46 : 36, zig = portrait ? 18 : 14;
-  const paper = '#F6EEFF', ink = '#1C1233', orange = '#FF8A3D', accent = '#C8413A';
+  const paper = '#F4EFE6', ink = '#171819', orange = '#FF624D', accent = '#CE3425';
   const inner = RW - pad * 2, cx = W / 2, RX = Math.round((W - RW) / 2);
   const gapL = portrait ? 34 : 16, gapS = portrait ? 22 : 12;
   function content(y0, draw) {
@@ -123,7 +123,7 @@ export function drawCard(t, W, H) {
     const T = (str, s, col) => { if (draw) text(str, cx, y, s, col, 'center'); y += 7 * s; };
     const dashed = () => { if (draw) for (let x = RX + pad; x < RX + RW - pad; x += 16) rect(x, y, 9, 3, ink); y += 3; };
     const ws = fit('GAMEFLATION', inner, portrait ? 9 : 6), ww = c.tw('GAMEFLATION', ws), wx = Math.round(cx - ww / 2), sh = Math.max(2, Math.round(ws / 3));
-    if (draw) { text('GAME', wx + sh, y + sh, ws, '#B3A6D4'); text('FLATION', wx + 24 * ws + sh, y + sh, ws, accent); text('GAME', wx, y, ws, ink); text('FLATION', wx + 24 * ws, y, ws, orange); }
+    if (draw) { text('GAME', wx + sh, y + sh, ws, '#CFC9BD'); text('FLATION', wx + 24 * ws + sh, y + sh, ws, accent); text('GAME', wx, y, ws, ink); text('FLATION', wx + 24 * ws, y, ws, orange); }
     y += 7 * ws + sh + gapL; dashed(); y += gapL;
     T(t.title, fit(t.title, inner, portrait ? 5 : 4), ink); y += gapS;
     const bs = fit(t.big, inner, portrait ? 20 : 13), bsh = Math.max(2, Math.round(bs / 4));
@@ -132,7 +132,7 @@ export function drawCard(t, W, H) {
     T(t.sub, fit(t.sub, inner, portrait ? 4 : 3), ink); y += gapL;
     dashed(); y += gapL;
     if (t.line) { T(t.line, fit(t.line, inner, portrait ? 4 : 3), ink); y += gapS; }
-    if (t.then) { T(t.then, fit(t.then, inner, portrait ? 3 : 2), '#4B3577'); y += gapS; }
+    if (t.then) { T(t.then, fit(t.then, inner, portrait ? 3 : 2), '#505456'); y += gapS; }
     dashed(); y += gapL;
     T(t.ask, fit(t.ask, inner, portrait ? 4 : 3), accent); y += gapS - 2;
     T(t.site, fit(t.site, inner, portrait ? 5 : 3), ink); y += gapS;

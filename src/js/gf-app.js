@@ -63,7 +63,7 @@ function gfHeadline(game) {
 function gfPriceCell(game, cur) {
   const f = GF.priceFacts(game, cur);
   const label = `${cur} ${f.year || ''}`.trim();
-  const val = f.status === 'not-released' ? 'NOT RELEASED' : (f.amount == null ? 'N/A' : fmt(f.amount, cur));
+  const val = f.status === 'not-released' ? 'Not released' : (f.amount == null ? 'N/A' : fmt(f.amount, cur));
   return `<div class="price-cell"><span class="price-cell-label">${label}</span><span class="price-cell-val">${val}</span></div>`;
 }
 function gfCardHTML(game) {
@@ -72,15 +72,15 @@ function gfCardHTML(game) {
   const head = gfHeadline(game);
   const us = GF.priceFacts(game, 'USD').hours, uk = GF.priceFacts(game, 'GBP').hours;
   const hw = [us ? `🇺🇸${us.hours.toFixed(1)}h` : '', uk ? `🇬🇧${uk.hours.toFixed(1)}h` : ''].filter(Boolean).join(' ');
-  return `<div class="card-overlay">VIEW ▶</div>
+  return `<div class="card-overlay">View ▶</div>
     <div class="box-art-wrap">${gfArtHTML(game)}<div class="console-badge">${GF.esc(p.name)} · ${game.year}</div></div>
     <div class="card-info">
       <div class="card-title"><a class="card-link" href="/games/${game.id}/" onclick="event.preventDefault()">${GF.esc(game.title)}</a></div>
       <div class="card-year"><span style="color:var(--text3)">${stars}</span></div>
       <div class="price-table-mini">
         ${gfPriceCell(game, 'USD')}${gfPriceCell(game, 'GBP')}
-        ${head && head.adjusted ? `<div class="price-cell adjusted"><span class="price-cell-label">🪙 TODAY ${tooltipHTML(head.amount, head.year, head.cur)}</span><span class="price-cell-val">${fmt(head.adjusted.value, head.cur)}</span></div>` : ''}
-        ${hw ? `<div class="hours-cell"><span class="hours-cell-label">⏱ HRS TO BUY</span><span class="hours-cell-vals">${hw}</span></div>` : ''}
+        ${head && head.adjusted ? `<div class="price-cell adjusted"><span class="price-cell-label">Today ${tooltipHTML(head.amount, head.year, head.cur)}</span><span class="price-cell-val">${fmt(head.adjusted.value, head.cur)}</span></div>` : ''}
+        ${hw ? `<div class="hours-cell"><span class="hours-cell-label">Hrs to buy</span><span class="hours-cell-vals">${hw}</span></div>` : ''}
         <div class="ev-row">${head ? evChip(head.status) : evChip('unknown')}</div>
       </div>
     </div>`;
@@ -89,7 +89,7 @@ function gfRenderGrid(gridId, games, emptyHTML) {
   const grid = document.getElementById(gridId);
   if (!grid) return;
   grid.innerHTML = '';
-  if (!games.length) { grid.innerHTML = emptyHTML || '<div class="no-results">NO GAMES FOUND — GAME OVER</div>'; return; }
+  if (!games.length) { grid.innerHTML = emptyHTML || '<div class="no-results">No games found</div>'; return; }
   const frag = document.createDocumentFragment();
   games.forEach(game => {
     const card = document.createElement('div');
@@ -163,7 +163,7 @@ function gfCalcDetails(game) {
   }).filter(Boolean).join('');
   const notes = (game.releases || []).filter(r => r.status !== 'estimated' || r.evidence).map(r =>
     `<li><b>${r.currency}:</b> ${GF.esc(r.note || '')}${r.evidence ? ` <a href="${GF.esc(r.evidence)}" target="_blank" rel="noopener">Source</a>` : ''}</li>`).join('');
-  return `<details class="calc-details"><summary>HOW THIS IS CALCULATED</summary><ul>${rows || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}</ul>
+  return `<details class="calc-details"><summary>How this is calculated</summary><ul>${rows || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}</ul>
     <p>Only the year is known for most launches, so the launch year's annual average index is used. Launch prices are the typical price for the platform and year unless a source is shown.</p>${notes ? `<ul>${notes}</ul>` : ''}
     <p><a href="/about/methodology/">Methodology and sources</a></p></details>`;
 }
@@ -183,15 +183,15 @@ function openCatalogueModal(game) {
       <div class="modal-box-art">${gfArtHTML(game, true)}</div>
       <div class="modal-info">
         <h2>${GF.esc(game.title)}</h2>
-        <div class="info-row"><span class="info-label">CONSOLE</span><span class="info-val">${GF.esc(p.name)}</span></div>
-        <div class="info-row"><span class="info-label">RELEASED</span><span class="info-val">${GF.esc(rel || game.year)}</span></div>
-        ${game.genre ? `<div class="info-row"><span class="info-label">GENRE</span><span class="info-val">${GF.esc(game.genre)}</span></div>` : ''}
-        ${game.publisher ? `<div class="info-row"><span class="info-label">PUBLISHER</span><span class="info-val">${GF.esc(game.publisher)}</span></div>` : ''}
-        ${game.sales ? `<div class="info-row"><span class="info-label">SALES</span><span class="info-val">${GF.esc(game.sales)}</span></div>` : ''}
-        <div class="info-row"><span class="info-label">RATING</span><span class="info-val" style="color:var(--accent)">${stars}</span></div>
-        <div class="info-row modal-actions"><button class="share-btn" onclick="shareGameById('${game.id}')">📤 SHARE THIS GAME</button><a class="share-btn" href="/games/${game.id}/">OPEN FULL PAGE</a></div>
+        <div class="info-row"><span class="info-label">Console</span><span class="info-val">${GF.esc(p.name)}</span></div>
+        <div class="info-row"><span class="info-label">Released</span><span class="info-val">${GF.esc(rel || game.year)}</span></div>
+        ${game.genre ? `<div class="info-row"><span class="info-label">Genre</span><span class="info-val">${GF.esc(game.genre)}</span></div>` : ''}
+        ${game.publisher ? `<div class="info-row"><span class="info-label">Publisher</span><span class="info-val">${GF.esc(game.publisher)}</span></div>` : ''}
+        ${game.sales ? `<div class="info-row"><span class="info-label">Sales</span><span class="info-val">${GF.esc(game.sales)}</span></div>` : ''}
+        <div class="info-row"><span class="info-label">Rating</span><span class="info-val" style="color:var(--accent)">${stars}</span></div>
+        <div class="info-row modal-actions"><button class="share-btn" onclick="shareGameById('${game.id}')">Share this game</button><a class="share-btn" href="/games/${game.id}/">Open full page</a></div>
         <div class="hours-block">
-          <div class="hours-block-title">⏱ HOURS WORKED TO BUY AT LAUNCH</div>
+          <div class="hours-block-title">Hours worked to buy at launch</div>
           <div class="hours-cols">${gfHoursCol(game, 'USD')}${gfHoursCol(game, 'GBP')}</div>
         </div>
       </div>
@@ -199,7 +199,7 @@ function openCatalogueModal(game) {
     ${game.desc && !game.noLead ? `<p class="modal-desc">${GF.esc(game.desc)}</p>` : ''}
     ${game.story ? `<p class="modal-story">${GF.esc(game.story)}</p>` : ''}
     <div class="price-breakdown">
-      <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>
+      <div class="price-breakdown-header">Launch price vs today'S MONEY</div>
       <div class="price-grid">${gfPriceCol(game, 'USD')}${gfPriceCol(game, 'GBP')}${gfPriceCol(game, 'JPY')}</div>
     </div>
     ${gfCalcDetails(game)}`;
@@ -209,10 +209,10 @@ function openCatalogueModal(game) {
 function gfShareText(game) {
   const p = GF_PLAT[game.platform];
   const h = gfHeadline(game);
-  if (!h) return `${game.title} (${p.name}, ${game.year}) on Gameflation 🎮`;
+  if (!h) return `${game.title} (${p.name}, ${game.year}) on Gameflation `;
   const adj = h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : '';
   const label = '';
-  return `${game.title} (${p.name}, ${h.year}) launched at ${fmt(h.amount, h.cur)}${label}${adj}! 🎮`;
+  return `${game.title} (${p.name}, ${h.year}) launched at ${fmt(h.amount, h.cur)}${label}${adj}! `;
 }
 function gfShare(title, text, url) {
   const shareData = { title, text, url };
@@ -232,7 +232,7 @@ function shareGameById(id) {
 function shareGame(title, consoleName, year, usd, id) {
   const g = (id && gameIndex[String(id)]) || null;
   if (g) return shareGameById(g.id);
-  gfShare(`${title} — Gameflation`, `${title} (${consoleName}, ${year}) on Gameflation 🎮`, window.location.href);
+  gfShare(`${title} — Gameflation`, `${title} (${consoleName}, ${year}) on Gameflation `, window.location.href);
 }
 
 // ── Deep links: canonical ids, old library ids (nes-001), old homepage ids (12) ──
@@ -297,11 +297,11 @@ function filterGames() {
     gfRenderGrid('gamesGrid', GAMES);
   } else {
     filteredGames = GF.search(q, { platform, era }).map(g => GF_LEGACY_BY_ID[g.id]);
-    gfSetMeta(`<b>${filteredGames.length}</b> result${filteredGames.length === 1 ? '' : 's'} · <b>${GF_TOTAL}</b> games in the catalogue <button class="reset-btn" onclick="resetSearch()">RESET</button>`);
+    gfSetMeta(`<b>${filteredGames.length}</b> result${filteredGames.length === 1 ? '' : 's'} · <b>${GF_TOTAL}</b> games in the catalogue <button class="reset-btn" onclick="resetSearch()">Reset</button>`);
     let empty = '';
     if (!filteredGames.length) {
       const sug = GF.suggest(q, 3);
-      empty = `<div class="no-results">NO GAMES FOUND${q ? ` FOR “${GF.esc(q)}”` : ''}<br><br>${sug.length ? 'Did you mean ' + sug.map(g => `<button class="suggest-btn" onclick="document.getElementById('searchInput').value=this.textContent;filterGames()">${GF.esc(g.title)}</button>`).join(' ') + '?<br><br>' : ''}<button class="reset-btn" onclick="resetSearch()">RESET SEARCH AND FILTERS</button></div>`;
+      empty = `<div class="no-results">No games found${q ? ` FOR “${GF.esc(q)}”` : ''}<br><br>${sug.length ? 'Did you mean ' + sug.map(g => `<button class="suggest-btn" onclick="document.getElementById('searchInput').value=this.textContent;filterGames()">${GF.esc(g.title)}</button>`).join(' ') + '?<br><br>' : ''}<button class="reset-btn" onclick="resetSearch()">Reset search and filters</button></div>`;
     }
     gfRenderGrid('gamesGrid', filteredGames, empty);
   }
@@ -329,7 +329,7 @@ function doCalc() {
   const cur = document.getElementById('calcCur').value;
   const sym = GF.SYMBOL[cur];
   const lbl = document.getElementById('calcResLbl');
-  if (lbl) lbl.textContent = (GF_DATA.cpi[cur].target.period + ' EQUIVALENT').toUpperCase();
+  if (lbl) lbl.textContent = (GF_DATA.cpi[cur].target.period + ' equivalent');
   const inp = document.getElementById('calcAmt'), parsed = GF.parseMoney(inp.value, cur);
   const bad = parsed.blank ? 'Type a price to see what it comes to today.' : parsed.ok === false ? parsed.error : !(parsed.value > 0) ? 'Type a price above zero.' : '';
   inp.setAttribute('aria-invalid', bad && !parsed.blank ? 'true' : 'false');
@@ -371,19 +371,19 @@ function openConsoleModal(c) {
     ${c.imgCredit ? `<p class="img-credit">Photo: <a href="${GF.esc(c.imgCredit.source)}" target="_blank" rel="noopener">${GF.esc(c.imgCredit.author)}</a>, ${GF.esc(c.imgCredit.licence)}, via Wikimedia Commons</p>` : ''}
     <div class="modal-info" style="margin-bottom:14px">
       <h2>${GF.esc(c.name)}</h2>
-      <div class="info-row"><span class="info-label">MAKER</span><span class="info-val">${GF.esc(c.maker)}</span></div>
-      <div class="info-row"><span class="info-label">TYPE</span><span class="info-val">${c.type === 'handheld' ? '🎯 Handheld' : '🏠 Home console'}</span></div>
-      <div class="info-row"><span class="info-label">LAUNCHED</span><span class="info-val">${c.year}</span></div>
-      <div class="info-row"><span class="info-label">DISCONTINUED</span><span class="info-val">${discStr}</span></div>
-      ${c.units && c.units !== 'null' ? `<div class="info-row"><span class="info-label">UNITS SOLD</span><span class="info-val">${GF.esc(c.units)}</span></div>` : ''}
+      <div class="info-row"><span class="info-label">Maker</span><span class="info-val">${GF.esc(c.maker)}</span></div>
+      <div class="info-row"><span class="info-label">Type</span><span class="info-val">${c.type === 'handheld' ? 'Handheld' : 'Home console'}</span></div>
+      <div class="info-row"><span class="info-label">Launched</span><span class="info-val">${c.year}</span></div>
+      <div class="info-row"><span class="info-label">Discontinued</span><span class="info-val">${discStr}</span></div>
+      ${c.units && c.units !== 'null' ? `<div class="info-row"><span class="info-label">Units sold</span><span class="info-val">${GF.esc(c.units)}</span></div>` : ''}
     </div>
     <p class="modal-desc">${GF.esc(c.desc)}</p>
     <div class="price-breakdown">
-      <div class="price-breakdown-header">💰 LAUNCH PRICE vs TODAY'S MONEY</div>
+      <div class="price-breakdown-header">Launch price vs today'S MONEY</div>
       <div class="price-grid">${col('USD', c.origUSD)}${col('GBP', c.origGBP)}${col('JPY', c.origJPY)}</div>
     </div>
-    <p class="gf-actions" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><a class="share-btn" href="${GF.hwUrl(c)}">OPEN FULL PAGE</a> <a class="share-btn" href="/what-did-your-childhood-cost/?add=${c.id}">＋ ADD TO MY CHILDHOOD LIST</a></p>
-    <div class="inflation-note">📊 Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. ${c.priceNote ? GF.esc(c.priceNote) + ' ' : ''}${c.priceSource ? `Launch prices checked against <a href="${GF.esc(c.priceSource)}" target="_blank" rel="noopener">Wikipedia</a>${c.priceChecked ? ' on ' + GF.esc(c.priceChecked) : ''}; any figure it does not give is our best typical price. ` : 'Launch prices are typical prices for the platform and year. '}<a href="/about/methodology/">Methodology</a></div>`;
+    <p class="gf-actions" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><a class="share-btn" href="${GF.hwUrl(c)}">Open full page</a> <a class="share-btn" href="/what-did-your-childhood-cost/?add=${c.id}">＋ Add to my childhood list</a></p>
+    <div class="inflation-note">Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. ${c.priceNote ? GF.esc(c.priceNote) + ' ' : ''}${c.priceSource ? `Launch prices checked against <a href="${GF.esc(c.priceSource)}" target="_blank" rel="noopener">Wikipedia</a>${c.priceChecked ? ' on ' + GF.esc(c.priceChecked) : ''}; any figure it does not give is our best typical price. ` : 'Launch prices are typical prices for the platform and year. '}<a href="/about/methodology/">Methodology</a></div>`;
 }
 
 // ── Charts: every figure computed from the catalogue and the index snapshots ──
@@ -393,8 +393,10 @@ function gfUsdRows() {
 }
 function initFunCharts() {
   if (typeof Chart === 'undefined') return; // chart library not loaded (offline or blocked): the tab shows its fallback note
-  const gridColor = 'rgba(136,135,128,0.15)';
-  const textColor = '#888780';
+  const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const gridColor = tok('--border'), textColor = tok('--text3'), C1 = tok('--chart-1'), C2 = tok('--chart-2'), C3 = tok('--chart-3');
+  document.querySelectorAll('#chartsTab canvas, canvas[id^="chart-"]').forEach(c => { const old = Chart.getChart(c); if (old) old.destroy(); });
+  Chart.defaults.font.family = "'Inter',sans-serif";
   const rows = gfUsdRows();
   const r0 = v => v == null ? null : Math.round(v);
   const r1 = v => v == null ? null : Math.round(v * 10) / 10;
@@ -404,8 +406,8 @@ function initFunCharts() {
   new Chart(document.getElementById('chart-decade'), {
     type: 'bar',
     data: { labels: decades.map(d => d + 's'), datasets: [
-      { label: 'Nominal', data: decades.map(d => r0(gfAvg(rows.filter(r => Math.floor(r.year / 10) * 10 === d).map(r => r.usd)))), backgroundColor: '#7F77DD', borderRadius: 4, order: 2 },
-      { label: GF_TARGET + ' value', data: decades.map(d => r0(gfAvg(rows.filter(r => Math.floor(r.year / 10) * 10 === d).map(r => r.adj)))), type: 'line', borderColor: '#1D9E75', borderWidth: 2.5, borderDash: [6, 3], pointRadius: 5, pointBackgroundColor: '#1D9E75', fill: false, tension: 0.3, order: 1 }
+      { label: 'Nominal', data: decades.map(d => r0(gfAvg(rows.filter(r => Math.floor(r.year / 10) * 10 === d).map(r => r.usd)))), backgroundColor: C1, borderRadius: 4, order: 2 },
+      { label: GF_TARGET + ' value', data: decades.map(d => r0(gfAvg(rows.filter(r => Math.floor(r.year / 10) * 10 === d).map(r => r.adj)))), type: 'line', borderColor: C2, borderWidth: 2.5, borderDash: [6, 3], pointRadius: 5, pointBackgroundColor: C2, fill: false, tension: 0.3, order: 1 }
     ] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.dataset.label + ': $' + c.parsed.y } } }, scales: { x: { ticks: { color: textColor }, grid: { display: false } }, y: { beginAtZero: true, ticks: { color: textColor, callback: v => '$' + v }, grid: { color: gridColor } } } }
   });
@@ -416,8 +418,8 @@ function initFunCharts() {
   new Chart(document.getElementById('chart-hours'), {
     type: 'line',
     data: { labels: years.map(String), datasets: [
-      { label: 'USA', data: years.map(y => r1(gfAvg(rows.filter(r => r.year === y).map(r => r.hrs)))), borderColor: '#E24B4A', backgroundColor: 'rgba(226,75,74,0.08)', borderWidth: 2.5, pointRadius: 3, pointBackgroundColor: '#E24B4A', fill: true, tension: 0.3, spanGaps: true },
-      { label: 'UK', data: years.map(y => r1(gfAvg(ukRows.filter(f => f.year === y).map(f => f.hours.hours)))), borderColor: '#378ADD', backgroundColor: 'rgba(55,138,221,0.06)', borderWidth: 2.5, pointRadius: 3, pointBackgroundColor: '#378ADD', fill: true, tension: 0.3, spanGaps: true }
+      { label: 'USA', data: years.map(y => r1(gfAvg(rows.filter(r => r.year === y).map(r => r.hrs)))), borderColor: C2, backgroundColor: 'transparent', borderWidth: 2.5, pointRadius: 3, pointBackgroundColor: C2, fill: true, tension: 0.3, spanGaps: true },
+      { label: 'UK', data: years.map(y => r1(gfAvg(ukRows.filter(f => f.year === y).map(f => f.hours.hours)))), borderColor: C3, backgroundColor: 'transparent', borderWidth: 2.5, pointRadius: 3, pointBackgroundColor: C3, fill: true, tension: 0.3, spanGaps: true }
     ] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.dataset.label + ': ' + c.parsed.y.toFixed(1) + 'h' } } }, scales: { x: { ticks: { color: textColor }, grid: { display: false } }, y: { beginAtZero: true, ticks: { color: textColor }, grid: { color: gridColor } } } }
   });
@@ -426,21 +428,21 @@ function initFunCharts() {
   const byKey = (fn, min) => { const m = {}; rows.forEach(r => { const k = fn(r.g); if (k) (m[k] = m[k] || []).push(r.usd); }); return Object.entries(m).filter(([, v]) => v.length >= min).map(([k, v]) => ({ k, v: r0(gfAvg(v)), n: v.length })).sort((a, b) => b.v - a.v); };
   const genreData = byKey(g => g.genre, 5).slice(0, 15);
   new Chart(document.getElementById('chart-genre'), {
-    type: 'bar', data: { labels: genreData.map(d => d.k), datasets: [{ data: genreData.map(d => d.v), backgroundColor: '#5DCAA5', borderRadius: 3 }] },
+    type: 'bar', data: { labels: genreData.map(d => d.k), datasets: [{ data: genreData.map(d => d.v), backgroundColor: C1, borderRadius: 3 }] },
     options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => 'avg $' + c.parsed.x + ' (' + genreData[c.dataIndex].n + ' games)' } } }, scales: { x: { beginAtZero: true, ticks: { color: textColor, callback: v => '$' + v }, grid: { color: gridColor } }, y: { ticks: { color: textColor, font: { size: 11 } }, grid: { display: false } } } }
   });
 
   // Chart 4: by publisher (publishers with 6+ priced games)
   const pubData = byKey(g => g.publisher, 6).slice(0, 10);
   new Chart(document.getElementById('chart-publisher'), {
-    type: 'bar', data: { labels: pubData.map(d => d.k), datasets: [{ data: pubData.map(d => d.v), backgroundColor: pubData.map((_, i) => `hsl(${200 + i * 15},60%,55%)`), borderRadius: 4 }] },
+    type: 'bar', data: { labels: pubData.map(d => d.k), datasets: [{ data: pubData.map(d => d.v), backgroundColor: C1, borderRadius: 4 }] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => 'avg $' + c.parsed.y + ' (' + pubData[c.dataIndex].n + ' games)' } } }, scales: { x: { ticks: { color: textColor, maxRotation: 35 }, grid: { display: false } }, y: { beginAtZero: true, ticks: { color: textColor, callback: v => '$' + v }, grid: { color: gridColor } } } }
   });
 
   // Chart 5: most expensive in today's money
   const expensive = rows.filter(r => r.adj != null).sort((a, b) => b.adj - a.adj).slice(0, 12);
   new Chart(document.getElementById('chart-expensive'), {
-    type: 'bar', data: { labels: expensive.map(r => `${r.g.title} (${GF_PLAT[r.g.platform].name})`), datasets: [{ data: expensive.map(r => r0(r.adj)), backgroundColor: '#D85A30', borderRadius: 3 }] },
+    type: 'bar', data: { labels: expensive.map(r => `${r.g.title} (${GF_PLAT[r.g.platform].name})`), datasets: [{ data: expensive.map(r => r0(r.adj)), backgroundColor: C2, borderRadius: 3 }] },
     options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => '$' + c.parsed.x + ' in ' + GF_TARGET + ' money (launch $' + expensive[c.dataIndex].usd + ', ' + expensive[c.dataIndex].year + ')' } } }, scales: { x: { beginAtZero: true, ticks: { color: textColor, callback: v => '$' + v }, grid: { color: gridColor } }, y: { ticks: { color: textColor, font: { size: 11 } }, grid: { display: false } } } }
   });
 
@@ -448,8 +450,8 @@ function initFunCharts() {
   const perPlat = GF_PLATFORMS.map(p => { const rr = rows.filter(r => r.g.platform === p.key); return { name: p.name, nom: r0(gfAvg(rr.map(r => r.usd))), adj: r0(gfAvg(rr.map(r => r.adj))) }; });
   new Chart(document.getElementById('chart-console'), {
     type: 'bar', data: { labels: perPlat.map(d => d.name), datasets: [
-      { label: 'Nominal', data: perPlat.map(d => d.nom), backgroundColor: '#7F77DD', borderRadius: 4 },
-      { label: GF_TARGET + ' adjusted', data: perPlat.map(d => d.adj), backgroundColor: '#EF9F27', borderRadius: 4 }] },
+      { label: 'Nominal', data: perPlat.map(d => d.nom), backgroundColor: C1, borderRadius: 4 },
+      { label: GF_TARGET + ' adjusted', data: perPlat.map(d => d.adj), backgroundColor: C2, borderRadius: 4 }] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.dataset.label + ': $' + c.parsed.y } } }, scales: { x: { ticks: { color: textColor }, grid: { display: false } }, y: { beginAtZero: true, ticks: { color: textColor, callback: v => '$' + v }, grid: { color: gridColor } } } }
   });
 
@@ -457,14 +459,14 @@ function initFunCharts() {
   const hwMatch = { nes: /^(NES|Nintendo Entertainment System)/, snes: /^(SNES|Super Nintendo)/, genesis: /(Genesis|Mega Drive)/, n64: /(N64|Nintendo 64)/, gb: /^Game Boy$/, ps1: /^PlayStation$/, ps2: /^PlayStation 2$/, gc: /^GameCube$/, gba: /^Game Boy Advance$/, xbox: /^Xbox$/, dc: /Dreamcast/, saturn: /Saturn/, sms: /Master System/, gg: /Game Gear/ };
   const ratioData = GF_PLATFORMS.map(p => { const hw = CONSOLES.find(c => hwMatch[p.key].test(c.name)); const avg = gfAvg(rows.filter(r => r.g.platform === p.key).map(r => r.usd)); return hw && hw.origUSD && avg ? { name: p.name, ratio: +(hw.origUSD / avg).toFixed(1), hw: hw.origUSD, avg: avg } : null; }).filter(Boolean).sort((a, b) => b.ratio - a.ratio);
   new Chart(document.getElementById('chart-ratio'), {
-    type: 'bar', data: { labels: ratioData.map(d => d.name), datasets: [{ data: ratioData.map(d => d.ratio), backgroundColor: ratioData.map(d => d.ratio > 6 ? '#E24B4A' : d.ratio > 4 ? '#EF9F27' : '#1D9E75'), borderRadius: 3 }] },
+    type: 'bar', data: { labels: ratioData.map(d => d.name), datasets: [{ data: ratioData.map(d => d.ratio), backgroundColor: C1, borderRadius: 3 }] },
     options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.parsed.x.toFixed(1) + ' games ($' + ratioData[c.dataIndex].hw + ' console ÷ $' + ratioData[c.dataIndex].avg.toFixed(2) + ' average game)' } } }, scales: { x: { beginAtZero: true, ticks: { color: textColor }, grid: { color: gridColor } }, y: { ticks: { color: textColor, font: { size: 11 } }, grid: { display: false } } } }
   });
 
   // Chart 8: scatter
   const minY = Math.min(...rows.map(r => r.year)), maxY = Math.max(...rows.map(r => r.year));
   new Chart(document.getElementById('chart-scatter'), {
-    type: 'scatter', data: { datasets: [{ label: 'Game', data: rows.map(r => ({ x: r.year, y: r.usd })), backgroundColor: 'rgba(127,119,221,0.4)', pointRadius: 4, pointHoverRadius: 6 }] },
+    type: 'scatter', data: { datasets: [{ label: 'Game', data: rows.map(r => ({ x: r.year, y: r.usd })), backgroundColor: C1 + '88', pointRadius: 4, pointHoverRadius: 6 }] },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => '$' + c.parsed.y + ' (' + c.parsed.x + ')' } } }, scales: { x: { type: 'linear', min: minY - 1, max: maxY + 1, ticks: { color: textColor, callback: v => v }, grid: { color: gridColor } }, y: { beginAtZero: true, ticks: { color: textColor, callback: v => '$' + v }, grid: { color: gridColor } } } }
   });
 
@@ -472,9 +474,9 @@ function initFunCharts() {
   const fiftyYears = [1985, 1990, 1995, 2000].filter(y => rows.some(r => r.year === y));
   new Chart(document.getElementById('chart-fifty'), {
     type: 'bar', data: { labels: fiftyYears.map(String), datasets: [
-      { label: 'Games you could buy', data: fiftyYears.map(y => r1(50 / gfAvg(rows.filter(r => r.year === y).map(r => r.usd)))), backgroundColor: '#9FE1CB', borderRadius: 4, yAxisID: 'y' },
-      { label: '$50 worth today', data: fiftyYears.map(y => applyInflation(50, 'USD', y)), backgroundColor: 'rgba(239,159,39,0.7)', borderRadius: 4, yAxisID: 'y2', type: 'bar' }] },
-    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.datasetIndex === 0 ? c.parsed.y.toFixed(1) + ' games' : '$' + c.parsed.y + ' in ' + GF_TARGET } } }, scales: { x: { ticks: { color: textColor }, grid: { display: false } }, y: { beginAtZero: true, position: 'left', ticks: { color: '#1D9E75', callback: v => v + ' games' }, grid: { color: gridColor } }, y2: { beginAtZero: true, position: 'right', ticks: { color: '#EF9F27', callback: v => '$' + v }, grid: { display: false } } } }
+      { label: 'Games you could buy', data: fiftyYears.map(y => r1(50 / gfAvg(rows.filter(r => r.year === y).map(r => r.usd)))), backgroundColor: C1, borderRadius: 4, yAxisID: 'y' },
+      { label: '$50 worth today', data: fiftyYears.map(y => applyInflation(50, 'USD', y)), backgroundColor: C2, borderRadius: 4, yAxisID: 'y2', type: 'bar' }] },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.datasetIndex === 0 ? c.parsed.y.toFixed(1) + ' games' : '$' + c.parsed.y + ' in ' + GF_TARGET } } }, scales: { x: { ticks: { color: textColor }, grid: { display: false } }, y: { beginAtZero: true, position: 'left', ticks: { color: C2, callback: v => v + ' games' }, grid: { color: gridColor } }, y2: { beginAtZero: true, position: 'right', ticks: { color: C2, callback: v => '$' + v }, grid: { display: false } } } }
   });
 }
 

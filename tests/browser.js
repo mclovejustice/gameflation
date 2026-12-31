@@ -92,12 +92,12 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
     for (const mode of ['first', 'toggled']) {
       const p = await newPage({ viewport: { width: w, height: h } });
       await p.goto(BASE + '/?q=zelda'); await p.waitForTimeout(400);
-      if (mode === 'toggled') await p.evaluate(() => toggleTheme());
+      if (mode === 'toggled') await p.evaluate(() => gfToggleTheme());
       const over = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       ok(over <= 1, `no sideways scroll on homepage at ${w}px (${mode}): ${over}`);
       await p.screenshot({ path: `${SHOTS}/home-${w}-${mode}.png` });
       await p.goto(BASE + '/games/the-legend-of-zelda-nes/'); await p.waitForTimeout(300);
-      if (mode === 'toggled') await p.evaluate(() => gfToggle());
+      if (mode === 'toggled') await p.evaluate(() => gfToggleTheme());
       const over2 = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       ok(over2 <= 1, `no sideways scroll on game page at ${w}px (${mode}): ${over2}`);
       await p.screenshot({ path: `${SHOTS}/game-${w}-${mode}.png`, fullPage: true });

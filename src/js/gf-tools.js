@@ -116,7 +116,7 @@
       fieldError(amt, '');
       var a = p.value, r = GF.adjust(a, c, y), h = GF.hours(a, c, y);
       if (!r) { out.innerHTML = '<p class="gf-answer">No official index is loaded for ' + esc(y) + ' in ' + CUR[c] + ', so no figure is shown.</p>'; return; }
-      out.innerHTML = '<p class="gf-answer"><b>' + fmt(a, c) + '</b> in ' + esc(y) + ' is about <b>' + fmt(r.value, c) + '</b> in ' + esc(r.targetPeriod) + ' money' +
+      out.innerHTML = '<p class="gf-answer"><b>' + fmt(a, c) + '</b> in ' + esc(y) + ' is about <b class="now">' + fmt(r.value, c) + '</b> in ' + esc(r.targetPeriod) + ' money' +
         (h ? ', or <b>' + h.hours.toFixed(1) + ' hours</b> of work at the average hourly wage of ' + esc(y) + ' (' + s + h.wage.toFixed(2) + ').' : '. Hours of work: unavailable, no official wage figure is loaded for that year.') + '</p>' +
         '<p class="gf-note">' + fmt(a, c) + ' × ' + r.targetIndex + ' (' + esc(r.targetPeriod) + ') ÷ ' + r.baseIndex + ' (' + esc(y) + ' annual average) = ' + fmt(r.value, c) + ' ' + GF.nearest(c) + '. ' + esc(r.publisher) + ', ' + esc(r.series) + '.</p>' + picture(a, c, y, r, h);
     }
@@ -178,7 +178,7 @@
         verdict = pct === 0 ? 'In today’s money the two cost about the same.' : '<b>' + esc(label(hi)) + '</b> cost about <b>' + pct + '% more</b> than ' + esc(label(lo)) + ' in today’s money (' + esc(fa.adjusted.targetPeriod) + ').';
       } else verdict = 'There isn’t a fair answer in ' + CUR[c] + ' yet: at least one side has no launch price there or no official index for its year. Try another country.';
       out.innerHTML = '<p class="gf-answer">' + verdict + '</p><div class="gf-table-wrap" role="region" tabindex="0" aria-label="Comparison (table)"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">' + CUR[c] + '</th><th scope="col">' + esc(label(side.a)) + '</th><th scope="col">' + esc(label(side.b)) + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-        '<p class="gf-actions"><button type="button" class="share-btn" id="cmpShare">📤 SHARE THIS COMPARISON</button> <a class="share-btn" href="/what-did-your-childhood-cost/?add=' + encodeURIComponent(side.a.id) + ',' + encodeURIComponent(side.b.id) + '&amp;c=' + c + '">＋ ADD BOTH TO MY CHILDHOOD LIST</a> <span id="cmpToast" class="gf-toast" hidden>Link copied</span></p>' +
+        '<p class="gf-actions"><button type="button" class="share-btn" id="cmpShare">Share this comparison</button> <a class="share-btn" href="/what-did-your-childhood-cost/?add=' + encodeURIComponent(side.a.id) + ',' + encodeURIComponent(side.b.id) + '&amp;c=' + c + '">＋ Add both to my childhood list</a> <span id="cmpToast" class="gf-toast" hidden>Link copied</span></p>' +
         '<p class="gf-note">Your hourly pay is only used on this screen. It is not saved and is not part of the shared link.</p>';
       try { history.replaceState(null, '', url()); } catch (e) {}
     }
@@ -318,14 +318,14 @@
       if (!storageOk) h += '<div class="kid-msg kid-warn">Your browser isn’t letting this page save, so your list will be lost when you close the tab. Download your receipt to keep it.</div>';
       if (linkError) h += '<div class="kid-msg kid-warn" role="alert"><b>' + esc(linkError) + '</b> Your own list is unchanged. <button type="button" class="share-btn" data-act="dismiss">OK</button></div>';
       if (preview) {
-        h += '<div class="kid-shared" role="region" aria-label="Shared collection"><p class="kid-shared-h">👀 Viewing a shared collection</p><p>This is someone else’s list of ' + plural(preview.rows.length, 'item') + ' in ' + CUR[preview.cur] + ' prices. It is a preview: nothing here changes your own list' + (own.rows.length ? ' of ' + plural(own.rows.length, 'item') : '') + '.' + (preview.skipped ? ' ' + plural(preview.skipped, 'item') + ' in the link ' + (preview.skipped === 1 ? 'wasn’t' : 'weren’t') + ' recognised and ' + (preview.skipped === 1 ? 'was' : 'were') + ' left out.' : '') + '</p>' +
-          '<div class="gf-actions"><button type="button" class="share-btn" data-act="merge">＋ ADD TO MINE</button><button type="button" class="share-btn" data-act="replace">REPLACE MINE</button><button type="button" class="share-btn" data-act="mine">BACK TO MINE</button></div><div id="kidConfirm"></div></div>';
+        h += '<div class="kid-shared" role="region" aria-label="Shared collection"><p class="kid-shared-h">Viewing a shared collection</p><p>This is someone else’s list of ' + plural(preview.rows.length, 'item') + ' in ' + CUR[preview.cur] + ' prices. It is a preview: nothing here changes your own list' + (own.rows.length ? ' of ' + plural(own.rows.length, 'item') : '') + '.' + (preview.skipped ? ' ' + plural(preview.skipped, 'item') + ' in the link ' + (preview.skipped === 1 ? 'wasn’t' : 'weren’t') + ' recognised and ' + (preview.skipped === 1 ? 'was' : 'were') + ' left out.' : '') + '</p>' +
+          '<div class="gf-actions"><button type="button" class="share-btn" data-act="merge">＋ Add to mine</button><button type="button" class="share-btn" data-act="replace">Replace mine</button><button type="button" class="share-btn" data-act="mine">Back to mine</button></div><div id="kidConfirm"></div></div>';
       }
       if (!preview && own.pending && own.pending.length) {
         h += '<div class="kid-msg" role="region" aria-label="Prices from an older version"><p><b>We found prices you typed in an older version of this page:</b> ' + own.pending.slice(0, 6).map(function (p) { return esc(BY[p.id].name) + ' ' + esc(p.paid || '—') + (p.year ? ' (' + esc(p.year) + ')' : ''); }).join('; ') + (own.pending.length > 6 ? '…' : '') + '. That version didn’t record which money they were in. Which was it?</p><div class="gf-actions">' +
-          Object.keys(CUR).map(function (c) { return '<button type="button" class="share-btn" data-pending="' + c + '">' + GF.SYMBOL[c] + ' ' + MONEY[c].toUpperCase() + '</button>'; }).join('') + '<button type="button" class="share-btn" data-pending="drop">DISCARD THEM</button></div></div>';
+          Object.keys(CUR).map(function (c) { return '<button type="button" class="share-btn" data-pending="' + c + '">' + GF.SYMBOL[c] + ' ' + MONEY[c].toUpperCase() + '</button>'; }).join('') + '<button type="button" class="share-btn" data-pending="drop">Discard them</button></div></div>';
       }
-      if (notice) h += '<div class="kid-msg kid-ok" role="status">' + esc(notice) + (undo ? ' <button type="button" class="share-btn" data-act="undo">UNDO</button>' : '') + '</div>';
+      if (notice) h += '<div class="kid-msg kid-ok" role="status">' + esc(notice) + (undo ? ' <button type="button" class="share-btn" data-act="undo">Undo</button>' : '') + '</div>';
       return h;
     }
     function confirmBox(html) { var el = $('kidConfirm'); if (!el) return; el.innerHTML = html ? '<div class="kid-confirm" role="alertdialog" aria-labelledby="kidConfirmText"><p id="kidConfirmText">' + html + '</p></div>' : ''; var b = el.querySelector('button'); if (b) b.focus(); }
@@ -344,7 +344,7 @@
         var f = l.launch;
         if (l.mode === 'bundled') return l.host ? 'Came in the box with the ' + esc(l.host.name) + ', so it is counted once, with the console.' : '<b class="tl-warn">Not counted yet:</b> it came in the box, but no console it came with is on the list.';
         var price = l.amount === null ? (f.status === 'not-released' ? 'Not released in ' + IN[c] + '. Left out of the total.' : 'No ' + ADJ[c] + ' price yet. Left out of the total.') : fmt(l.amount, c) + ' in ' + l.year + (l.adjusted ? ' → <b>' + fmt(l.adjusted.value, c) + '</b> today' : ' → no official index for that year');
-        return price + ' ' + (l.memory ? '<span class="ev-chip ev-unknown" title="The price you remember paying. Not a verified launch price.">YOUR MEMORY</span>' : l.amount !== null ? chip(l.status) : '');
+        return price + ' ' + (l.memory ? '<span class="ev-chip ev-unknown" title="The price you remember paying. Not a verified launch price.">Your memory</span>' : l.amount !== null ? chip(l.status) : '');
       }
       function otherMem(r) { return Object.keys(r.mem).filter(function (k) { return k !== c && r.mem[k] && r.mem[k].paid; }).map(function (k) { return GF.SYMBOL[k] + esc(r.mem[k].paid) + (r.mem[k].year ? ' (' + esc(r.mem[k].year) + ')' : '') + ' for ' + CUR[k]; }); }
       function bundleHelp(l, n) {
@@ -352,7 +352,7 @@
         var opts = compatible(l.item).map(function (id) { return BY[id]; }).filter(Boolean);
         return '<div class="kid-bundle" role="group" aria-label="Pick the console it came with"><p>Which console did ' + esc(l.item.name) + ' come with? Add it and the game is counted once, with the console.</p><div class="gf-actions">' +
           opts.map(function (h) { return '<button type="button" class="share-btn" data-host="' + n + '" data-hw="' + h.id + '">＋ ' + esc(h.name) + '</button>'; }).join('') +
-          '<button type="button" class="share-btn" data-unbundle="' + n + '">UNDO: I BOUGHT IT</button></div></div>';
+          '<button type="button" class="share-btn" data-unbundle="' + n + '">Undo: I bought it</button></div></div>';
       }
       if (keepRows && listEl.querySelectorAll('.tl-row').length === lines.length) lines.forEach(function (l, n) {
         listEl.querySelector('[data-price="' + n + '"]').innerHTML = priceHtml(l);
@@ -378,18 +378,18 @@
       last.all = all; last.tp = tp; last.sum = summary(lines, all, c);
       if (!all.adjusted) {
         out.innerHTML = '<h2>Your total</h2><p class="gf-answer tl-partial"><b>Nothing to total yet.</b> ' + (waiting.length && waiting.length === lines.length ? 'Every item came in the box, so add the console they came with.' : all.priced ? 'None of the items has an official index for its year in ' + CUR[c] + '.' : 'None of the items has a ' + ADJ[c] + ' launch price. Try another country, or type the price you remember.') + (all.gaps.length ? ' Left out: ' + all.gaps.map(esc).join('; ') + '.' : '') + '</p>' +
-          (!ro ? '<p class="gf-actions"><button type="button" class="share-btn" id="kidClear">START AGAIN</button></p>' : '');
+          (!ro ? '<p class="gf-actions"><button type="button" class="share-btn" id="kidClear">Start again</button></p>' : '');
         return last;
       }
       function tr(name, t) { return t.n ? '<tr><th scope="row">' + name + ' <small>(' + t.n + ')</small></th><td>' + (t.priced ? fmt(Math.round(t.then * 100) / 100, c) : '—') + '</td><td>' + (t.adjusted ? '<b>' + fmt(Math.round(t.now), c) + '</b>' : '—') + '</td><td>' + (t.timed ? t.hours.toFixed(1) + 'h' + (t.timed < t.n ? '*' : '') : 'unavailable') + '</td></tr>' : ''; }
       var partial = all.gaps.length || waiting.length ? '<p class="gf-answer tl-partial"><b>Partial total.</b> ' + all.adjusted + ' of ' + (all.n + waiting.length) + ' items have a figure.' + (all.gaps.length ? ' Left out: ' + all.gaps.map(esc).join('; ') + '.' : '') + (waiting.length ? ' Waiting for their console: ' + waiting.map(function (l) { return esc(l.item.name); }).join(', ') + '.' : '') + '</p>' : '';
       out.innerHTML = '<h2>' + (ro ? 'Their total' : 'Your total') + '</h2>' +
-        '<p class="gf-answer">' + (ro ? 'This childhood' : 'Your childhood') + ' cost about <b>' + fmt(Math.round(all.now), c) + '</b> in ' + esc(tp) + ' money' + (partial ? ' so far' : '') + '. At the time it was ' + fmt(Math.round(all.then * 100) / 100, c) + '.</p>' + partial +
+        '<p class="gf-answer">' + (ro ? 'This childhood' : 'Your childhood') + ' cost about <b class="now">' + fmt(Math.round(all.now), c) + '</b> in ' + esc(tp) + ' money' + (partial ? ' so far' : '') + '. At the time it was ' + fmt(Math.round(all.then * 100) / 100, c) + '.</p>' + partial +
         '<div class="gf-table-wrap" role="region" tabindex="0" aria-label="Your total (table)"><table class="gf-table tl-fit"><thead><tr><th scope="col">' + CUR[c] + '</th><th scope="col">Paid at the time</th><th scope="col">In ' + esc(tp) + ' money</th><th scope="col">Hours of work</th></tr></thead><tbody>' +
         tr('Bought yourself', mine) + tr('Gifts', gifts) + tr('Everything', all) + '</tbody></table></div>' +
         '<p class="gf-note">Each item is adjusted from its own year, then added up. ' + (boxed.length ? plural(boxed.length, 'game') + ' that came in the box ' + (boxed.length > 1 ? 'are' : 'is') + ' counted once, with the console. ' : '') + (all.timed < all.n ? '* Hours cover only the ' + plural(all.timed, 'item') + ' with an official wage figure for that year. ' : '') + 'Prices you typed are your memory, not verified launch prices.</p>' +
-        (ro ? '<p class="gf-actions"><button type="button" class="share-btn" data-act="merge">＋ ADD TO MINE</button><button type="button" class="share-btn" data-act="mine">BACK TO MINE</button></p>' :
-        '<p class="gf-actions"><button type="button" class="share-btn tl-big" id="kidCard">🎟 MAKE MY SHARE CARD</button> <button type="button" class="share-btn" id="kidReceipt">🧾 DOWNLOAD FULL RECEIPT</button> <button type="button" class="share-btn" id="kidShare">📤 SHARE MY LIST</button> <button type="button" class="share-btn" id="kidClear">START AGAIN</button> <span id="kidToast" class="gf-toast" hidden>Link copied</span></p>' +
+        (ro ? '<p class="gf-actions"><button type="button" class="share-btn" data-act="merge">＋ Add to mine</button><button type="button" class="share-btn" data-act="mine">Back to mine</button></p>' :
+        '<p class="gf-actions"><button type="button" class="share-btn tl-big" id="kidCard">Make my share card</button> <button type="button" class="share-btn" id="kidReceipt">Download full receipt</button> <button type="button" class="share-btn" id="kidShare">Share my list</button> <button type="button" class="share-btn" id="kidClear">Start again</button> <span id="kidToast" class="gf-toast" hidden>Link copied</span></p>' +
         '<p class="gf-note">A shared link carries only the list of games and consoles and the country. The prices and years you typed stay on this device.</p>') +
         '<p class="tl-cta">What did your childhood cost?</p>';
       return last;
@@ -417,10 +417,10 @@
       var h = '';
       if (curDiff) h += 'This list was made with <b>' + CUR[preview.cur] + '</b> prices and yours uses <b>' + CUR[own.cur] + '</b>. The items will join your ' + CUR[own.cur] + ' list at ' + ADJ[own.cur] + ' prices; no money is converted, and your remembered prices are untouched. ';
       if (conflicts.length) h += 'These are on both lists, recorded differently:</p><ul class="kid-conf">' + conflicts.map(function (r) { var m = own.rows.filter(function (x) { return x.id === r.id; })[0], w = { bought: 'bought', gift: 'a gift', bundled: 'in the box' }; return '<li>' + esc(BY[r.id].name) + ': <label><input type="radio" name="kc-' + esc(r.id) + '" value="mine" checked> keep mine (' + w[m.mode] + ')</label> <label><input type="radio" name="kc-' + esc(r.id) + '" value="theirs"> use theirs (' + w[r.mode] + ')</label></li>'; }).join('') + '</ul><p>';
-      confirmBox(h + '</p><div class="gf-actions"><button type="button" class="share-btn" data-act="merge-go">ADD THEM</button><button type="button" class="share-btn" data-act="cancel">CANCEL</button></div><p>');
+      confirmBox(h + '</p><div class="gf-actions"><button type="button" class="share-btn" data-act="merge-go">Add them</button><button type="button" class="share-btn" data-act="cancel">Cancel</button></div><p>');
     }
     function startReplace() {
-      confirmBox('Replace your list' + (own.rows.length ? ' of ' + plural(own.rows.length, 'item') : '') + ' with this one? Your current list' + (own.rows.some(function (r) { return Object.keys(r.mem).length; }) ? ', including the prices you typed,' : '') + ' is kept as a backup so you can undo this.</p><div class="gf-actions"><button type="button" class="share-btn" data-act="replace-go">REPLACE MY LIST</button><button type="button" class="share-btn" data-act="cancel">CANCEL</button></div><p>');
+      confirmBox('Replace your list' + (own.rows.length ? ' of ' + plural(own.rows.length, 'item') : '') + ' with this one? Your current list' + (own.rows.some(function (r) { return Object.keys(r.mem).length; }) ? ', including the prices you typed,' : '') + ' is kept as a backup so you can undo this.</p><div class="gf-actions"><button type="button" class="share-btn" data-act="replace-go">Replace my list</button><button type="button" class="share-btn" data-act="cancel">Cancel</button></div><p>');
     }
     function restoreBackup() { var b = load(BACKUP); if (!Array.isArray(b) || !b[0]) return; var m = migrate(b[0].list); if (!m) return; own = m; save(BACKUP, b.slice(1)); persist(); notice = 'Your previous list is back.'; undo = null; render(); }
 
@@ -478,8 +478,8 @@
     // Detailed receipt (every line), drawn with the site fonts where they have loaded.
     function receipt() {
       var r = render(); if (!r || !r.all || !r.all.adjusted) return;
-      var c = r.cur, W = 720, pad = 36, lh = 30, pixel = document.body.classList.contains('mode-pixel');
-      var body = (pixel ? '24px "VT323"' : '15px "Space Mono"') + ', monospace', head = (pixel ? '15px "Press Start 2P"' : 'bold 20px "Space Mono"') + ', monospace';
+      var c = r.cur, W = 720, pad = 36, lh = 30;
+      var body = '24px "VT323"' + ', monospace', head = '15px "Press Start 2P"' + ', monospace';
       var rows = r.lines.map(function (l) { return [label(l.item).toUpperCase() + ' ' + (l.year || ''), l.mode === 'bundled' ? (l.host ? 'IN THE BOX' : 'NOT COUNTED') : l.amount === null ? 'NO PRICE' : fmt(l.amount, c) + (l.mode === 'gift' ? ' GIFT' : '')]; });
       var counts = {}; r.lines.forEach(function (l) { if (l.counted && l.amount !== null) counts[l.status] = (counts[l.status] || 0) + 1; });
       var ev = Object.keys(counts).filter(function (k) { return k !== 'estimated'; }).map(function (k) { return counts[k] + ' ' + (k === 'memory' ? 'from memory' : (GF.STATUS[k] || GF.STATUS.unknown).label.toLowerCase()); }).join(' · ') || 'launch prices';
@@ -487,25 +487,24 @@
       try {
         var cv = document.createElement('canvas'); cv.width = W; cv.height = H;
         var x = cv.getContext('2d'), y = pad + 10;
-        x.fillStyle = '#1C1233'; x.fillRect(0, 0, W, H);
-        x.fillStyle = '#FF8A3D'; x.fillRect(30, 30, W - 44, H - 44);
-        x.fillStyle = '#F6EEFF'; x.fillRect(18, 18, W - 44, H - 44);
-        x.fillStyle = '#1C1233'; x.textBaseline = 'top';
+        x.fillStyle = '#171819'; x.fillRect(0, 0, W, H);
+        x.fillStyle = '#F4EFE6'; x.fillRect(18, 18, W - 36, H - 36);
+        x.fillStyle = '#171819'; x.textBaseline = 'top';
         var centre = function (t, f) { x.font = f; x.textAlign = 'center'; x.fillText(t, (W - 8) / 2, y); y += lh; };
         var pair = function (a, b, f) { x.font = f || body; var max = W - 8 - pad * 2 - x.measureText(b).width - 16; while (a.length > 4 && x.measureText(a).width > max) a = a.slice(0, -2); x.textAlign = 'left'; x.fillText(a, pad + 4, y); x.textAlign = 'right'; x.fillText(b, W - 26 - pad, y); y += lh; };
-        var rule = function () { x.save(); x.setLineDash([8, 6]); x.lineWidth = 2; x.strokeStyle = '#1C1233'; x.beginPath(); x.moveTo(pad + 4, y + 8); x.lineTo(W - 26 - pad, y + 8); x.stroke(); x.restore(); y += lh - 8; };
+        var rule = function () { x.save(); x.setLineDash([8, 6]); x.lineWidth = 2; x.strokeStyle = '#171819'; x.beginPath(); x.moveTo(pad + 4, y + 8); x.lineTo(W - 26 - pad, y + 8); x.stroke(); x.restore(); y += lh - 8; };
         centre('GAMEFLATION STORES', head); y += 4;
         centre('WHAT MY CHILDHOOD COST', body);
         centre(CUR[c].toUpperCase(), body); rule();
         rows.forEach(function (p) { pair(p[0], p[1]); }); rule();
         pair('PAID AT THE TIME', r.all.priced ? fmt(Math.round(r.all.then * 100) / 100, c) : 'N/A');
-        pair('IN ' + r.tp.toUpperCase() + ' MONEY', '≈ ' + fmt(Math.round(r.all.now), c), pixel ? '28px "VT323", monospace' : 'bold 17px "Space Mono", monospace');
+        pair('IN ' + r.tp.toUpperCase() + ' MONEY', '≈ ' + fmt(Math.round(r.all.now), c), '28px "VT323", monospace');
         pair('HOURS OF WORK', r.all.timed ? r.all.hours.toFixed(1) + 'H' + (r.all.timed < r.all.n ? ' (PART)' : '') : 'UNAVAILABLE');
         if (r.all.gaps.length) centre('PARTIAL TOTAL: ' + r.all.adjusted + ' OF ' + r.all.n + ' ITEMS', body);
         rule();
         centre(ev.toUpperCase(), body);
         centre('GAMEFLATION.COM', body); y += 4;
-        centre('WHAT DID YOUR CHILDHOOD COST?', pixel ? '12px "Press Start 2P", monospace' : 'bold 16px "Space Mono", monospace');
+        centre('WHAT DID YOUR CHILDHOOD COST?', '12px "Press Start 2P", monospace');
         cv.toBlob(function (b) { if (b) download(b, 'gameflation-childhood-receipt.png'); else { notice = 'This browser couldn’t make the receipt image.'; render(); } }, 'image/png');
       } catch (e) { notice = 'This browser couldn’t make the receipt image.'; render(); }
     }
@@ -563,7 +562,7 @@
       }
       if (t.id === 'kidClear' && !preview) { if (!own.rows.length) return; backup('clear'); own.rows = []; own.pending = []; persist(); notice = 'List cleared.'; undo = 'clear'; render(); }
       if (t.id === 'kidShare' || t.id === 'kidCard') openShare();
-      if (t.id === 'kidReceipt') { if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('24px "VT323"'), document.fonts.load('15px "Press Start 2P"'), document.fonts.load('15px "Space Mono"')]).then(receipt, receipt); else receipt(); }
+      if (t.id === 'kidReceipt') { if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('24px "VT323"'), document.fonts.load('15px "Press Start 2P"')]).then(receipt, receipt); else receipt(); }
     });
     window.addEventListener('popstate', function () { if (preview && !new URLSearchParams(location.search).get('i')) exitPreview(''); });
     render();

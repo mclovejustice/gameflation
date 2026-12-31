@@ -22,7 +22,7 @@ module.exports = function makeFranchisePages(ctx) {
     const ground = hslHex(hue, sat, 0.085), panel = hslHex(hue, sat * 0.9, 0.14), line = hslHex(hue, sat * 0.8, 0.26);
     let l = Math.max(acc[2], 0.5), accent = hslHex(acc[0], acc[1], l);
     while (contrast(accent, ground) < 5 && l < 0.9) { l += 0.03; accent = hslHex(acc[0], acc[1], l); }
-    const ink = lum(accent) > 0.36 ? '#14100c' : '#ffffff';
+    const ink = lum(accent) > 0.18 ? '#14100c' : '#ffffff';
     const text = '#F4EFE6', muted = hslHex(hue, 0.12, 0.74), soft = hslHex(acc[0], Math.min(acc[1], 0.9), Math.max(l, 0.74));
     return { ground, panel, line, accent, ink, text, muted, soft, css: `--fx-ground:${ground};--fx-panel:${panel};--fx-line:${line};--fx-accent:${accent};--fx-ink:${ink};--fx-text:${text};--fx-muted:${muted};--fx-soft:${soft}` };
   }
