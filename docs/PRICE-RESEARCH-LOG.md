@@ -134,3 +134,4 @@ Unclear or did not work as written:
 2026-12-31 10:19 | game-pro-issue-7-february-1990 | read (US; review boxes are for games we do not need) | 0 | 0
 2026-12-31 10:21 | Computer_and_Video_Games_Go_Magazine_01 | read (UK; Game Boy and Game Gear review prices; Out Run GG scans as 24.001, held; Punisher GB not in catalogue) | 0 | 1
 2026-12-31 10:22 | Computer_and_Video_Games_Go_Magazine_02 | read (UK; review prices scan as 24.00 or 24.0C, unclear; no needed game among them) | 0 | 0
+2026-12-31 10:23 | vgce_89-04 | read (US; review headings are for games we do not need) | 0 | 0
