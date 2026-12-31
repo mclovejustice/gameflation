@@ -824,5 +824,17 @@
   "note": "Searched: the review box price is unclear.",
   "heldAmount": 21.5,
   "heldReason": "The review box scans as $21.50, an unusual price that needs a second source."
+ },
+ {
+  "title": "Super Star Wars",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 54.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 40, November 1992",
+  "url": "https://archive.org/details/game-pro-issue-40-november-1992",
+  "note": "$54.95 printed in GamePro's review box, November 1992, around the time of release."
  }
 ]
