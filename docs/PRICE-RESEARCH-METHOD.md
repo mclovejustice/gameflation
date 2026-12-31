@@ -36,6 +36,7 @@ Magazine scans are thin for these years, but articles from the time are still on
 - US: GameSpot news, "<game> ships": "suggested retail price of $49.99". Search `site:gamespot.com <game> ships retail price`. Read each price against its platform: one article often gives different prices for console, GBA and PC.
 - UK: the Guardian's "Games watch" and "Games reviews" columns, with "Xbox, £39.99 Climax/Microsoft" under each title. Search `site:theguardian.com games <game> <year> £`. The Independent ran the same kind of column.
 - The article must date from around that region's launch, and the title and platform must match. sourceType "news".
+- Best single source found (31 Dec): the Guardian's Games watch columns, listed at `https://www.theguardian.com/games/series/gameswatch` (fetch with Parallel web_fetch, full content; pages 2 and 3 of the list gave network errors, so find older columns by search). Each game has its platform and price under the title. Columns read are linked in the research files and log.
 - Do NOT use the Wayback Machine (web.archive.org): it is blocked here. Do not go round that.
 - Official UK PlayStation 2 Magazine 2003 is on archive.org too: `Playstation2OfficialMagazineUK033` prints "PRICE: £39.99" in its review boxes. Look for other numbers with the same id pattern.
 

@@ -580,5 +580,89 @@
   "source": "GamePro (US) issue 149, February 2001, review",
   "url": "https://archive.org/stream/game-pro-issue-149-february-2001/GamePro%20Issue%20149%20%28February%202001%29_djvu.txt",
   "note": "Price printed in the review box, within about three months of the US launch."
+ },
+ {
+  "title": "God of War",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 30 June 2005",
+  "url": "https://www.theguardian.com/technology/2005/jun/30/games.onlinesupplement",
+  "note": "Price printed with the newspaper's review, about a week before the UK release."
+ },
+ {
+  "title": "Metal Gear Solid 3: Snake Eater",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 17 March 2005",
+  "url": "https://www.theguardian.com/technology/2005/mar/17/games.onlinesupplement",
+  "note": "Price printed with the newspaper's review, about two weeks after the UK release."
+ },
+ {
+  "title": "Driver 3",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, 17 June 2004",
+  "url": "https://www.theguardian.com/technology/2004/jun/17/games.shopping1",
+  "note": "Price printed with the newspaper's review at the time of release."
+ },
+ {
+  "title": "MechAssault 2: Lone Wolf",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 13 January 2005",
+  "url": "https://www.theguardian.com/technology/2005/jan/13/games.onlinesupplement",
+  "note": "Price printed with the newspaper's review, a few weeks before the UK release."
+ },
+ {
+  "title": "Call of Duty: Finest Hour",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 9 December 2004",
+  "url": "https://www.theguardian.com/technology/2004/dec/09/games.onlinesupplement",
+  "note": "Price printed with the newspaper's review, about a week after the UK release."
+ },
+ {
+  "title": "Panzer Dragoon Orta",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Guardian, Games watch, 24 April 2003",
+  "url": "https://www.theguardian.com/technology/2003/apr/24/games.onlinesupplement",
+  "note": "Price printed with the newspaper's review, about a month after the UK release."
+ },
+ {
+  "title": "Star Wars: Republic Commando",
+  "platform": "xbox",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "GameSpot, 9 February 2005",
+  "url": "https://www.gamespot.com/articles/star-wars-republic-commando-infiltrates-factory/1100-6118308",
+  "note": "Retail price given in the news report, about three weeks before the US release."
  }
 ]
