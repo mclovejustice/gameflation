@@ -232,3 +232,9 @@ Unclear or did not work as written:
 2027-01-01 00:35 | mega-tech-26 | read (UK; buyers guide repeats issue 29; held prices stay held) | 0 | 0
 2027-01-01 00:35 | Total_Game_Boy_Issue_01 | read (UK; new family; review PRICE boxes; none for games we need) | 0 | 0
 2027-01-01 00:35 | playstation-plus-52 | second look; nothing new | 0 | 0
+2027-01-01 00:39 | game-pro-issue-3-september-october-1989-600dpi | read (US; no game list prices) | 0 | 0
+2027-01-01 00:39 | game-pro-issue-74-september-1995 | read (US; none needed; Rayman box is the Jaguar version) | 0 | 0
+2027-01-01 00:39 | GamePro_Issue_108_July_1998 | read (US; boxes scan badly) | 0 | 0
+2027-01-01 00:39 | ultra-game-players-issue-111-june-1998 | read (US; new family; reviews print no prices) | 0 | 0
+2027-01-01 00:39 | Computer_and_Video_Games_Issue_199_1998-06_EMAP_Images_GB | read (UK; none needed) | 0 | 0
+2027-01-01 00:39 | Computer_and_Video_Games_Issue_198_1998-05_EMAP_Images_GB | read (UK; Wario Land II review price unreadable) | 0 | 0
