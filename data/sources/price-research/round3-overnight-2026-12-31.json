@@ -1308,5 +1308,17 @@
   "source": "GamePro (US) issue 35, June 1992",
   "url": "https://archive.org/stream/game-pro-issue-35-june-1992/GamePro%20Issue%2035%20%28June%201992%29_djvu.txt",
   "note": "Price printed in the magazine's review of the Super NES version, in an issue dated two months before the listed US release month; the review box says it is available now."
+ },
+ {
+  "title": "Tetris Plus",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "PlayStation Plus (UK) issue 32, 1998",
+  "url": "https://archive.org/stream/playstation-plus-32/Playstation%20Plus%20%2332_djvu.txt",
+  "note": "List price printed in the magazine's A to Z of PlayStation games, about seven months after the UK launch."
  }
 ]
