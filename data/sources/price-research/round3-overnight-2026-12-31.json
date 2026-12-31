@@ -458,5 +458,31 @@
   "source": "GamePro (US) issue 142, July 2000, review",
   "url": "https://archive.org/stream/game-pro-issue-142-july-2000/GamePro%20Issue%20142%20%28July%202000%29_djvu.txt",
   "note": "Price printed in the magazine's review box, around the US launch in June 2000."
+ },
+ {
+  "title": "The Legend of Dragoon",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 143, August 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-143-august-2000/GamePro%20Issue%20143%20%28August%202000%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, around the US launch in June 2000."
+ },
+ {
+  "title": "Spec Ops: Stealth Patrol",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "heldAmount": 9.99,
+  "heldReason": "The review text mentions a 9.99 price tag, but the scanned price box for the same review reads 559.99, so the figure needs a second source.",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 143, August 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-143-august-2000/GamePro%20Issue%20143%20%28August%202000%29_djvu.txt",
+  "note": "The two figures in the scan disagree, so the estimate is left unchanged."
  }
 ]
