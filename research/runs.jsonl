@@ -49,3 +49,6 @@
 {"when": "2026-12-31T22:23Z", "publication": "GamePro", "id": "game-pro-issue-46-may-1993", "issue": "46", "pages": 181.0, "accepted": 2.0, "requests": 1.0, "method": "layout+text", "reason": "other boxes not needed"}
 {"when": "2026-12-31T22:23Z", "publication": "GamePro", "id": "game-pro-issue-10-may-1990", "issue": "10", "pages": 105.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "none needed"}
 {"when": "2026-12-31T22:23Z", "publication": "GamePro", "id": "GamePro_Issue_057_April_1994", "issue": "57", "pages": 173.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "bad scan"}
+{"when": "2026-12-31T22:27Z", "publication": "Game Informer", "id": "game-informer-issue-65-september-1998", "issue": "65", "pages": 77.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "reviews print no prices"}
+{"when": "2026-12-31T22:27Z", "publication": "Planet Game Boy", "id": "Planet_Game_Boy_Autumn_2000", "pages": 85.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "no list prices"}
+{"when": "2026-12-31T22:27Z", "publication": "PlayStation Plus", "id": "playstation-plus-50", "issue": "50", "pages": 120.0, "accepted": 0.0, "requests": 2.0, "conflicts": 1.0, "method": "layout", "reason": "Devil Dice disagrees with launch review"}

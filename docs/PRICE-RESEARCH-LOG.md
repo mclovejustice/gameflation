@@ -220,3 +220,6 @@ Unclear or did not work as written:
 2027-01-01 00:23 | game-pro-issue-46-may-1993 | read (US; review boxes; Batman Returns, X-Men) | 2 | 0
 2027-01-01 00:23 | game-pro-issue-10-may-1990 | read (US; none needed) | 0 | 0
 2027-01-01 00:23 | GamePro_Issue_057_April_1994 | read (US; boxes scan badly) | 0 | 0
+2027-01-01 00:27 | game-informer-issue-65-september-1998 | read (US; reviews print no prices) | 0 | 0
+2027-01-01 00:27 | Planet_Game_Boy_Autumn_2000 | read (UK; new family; no list prices) | 0 | 0
+2027-01-01 00:27 | playstation-plus-50 | second look; Devil Dice 34.99 differs from the launch review 39.99, both left out | 0 | 1
