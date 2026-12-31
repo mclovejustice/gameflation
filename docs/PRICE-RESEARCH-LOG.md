@@ -148,3 +148,13 @@ Unclear or did not work as written:
 2026-12-31 12:24 | game-pro-issue-40-november-1992 | read (US; review boxes) | 1 | 0
 2026-12-31 12:26 | gbx-02 | read (UK; GBA review boxes scan well as DAMAGE:.£xx.xx, but none for games we need; worth reading more GBX) | 0 | 0
 2026-12-31 12:27 | gbx-2001-07-01 | read (UK; DAMAGE:.£xx.xx review boxes; GBX is a good GBA source for 2001 to 2002) | 1 | 0
+2026-12-31 14:15 | web search (15 searches + article pages) | searched: Resident Evil 4, Lego Star Wars, Ace Combat 5, Munch's Oddysee, Gunvalkyrie, Fuzion Frenzy, Pandora Tomorrow, SSX 3, DOA Xtreme, KOTOR II, Mega Man Zero 2, Mario Party Advance, Sacred Stones, DKC2, The Getaway, Spider-Man, Virtua Fighter 4, Hot Shots Golf 3, Pokemon FireRed, Incredibles, Mario Tennis, Sword of Mana, FF IV/V/VI Advance, Drill Dozer, Christmas guides, SOCOM II, DBZ Budokai, SmackDown, PES 2 to 6, Simpsons Road Rage and Hit & Run, Call of Duty 2, NFS Most Wanted, Prince of Persia, Beyond Good & Evil, Sonic Heroes, Namco Museum, Crash Wrath of Cortex, NBA Street. BBC Sport 'Let's Play' game reviews (news.bbc.co.uk/sport2/hi/funny_old_game/game_reviews) print UK prices: search them next run. KOTOR and Max Payne 2 in the 2003 Christmas guide are PC, not used | 4 | 0
+2026-12-31 14:16 | game-pro-issue-28-november-1991 | read (US; review boxes; Super R-Type box prints 69.95, held for a second source) | 0 | 1
+2026-12-31 14:17 | game-pro-issue-42-january-1993 | read (US; review boxes; Prince of Persia box is the Turbo CD version) | 2 | 0
+2026-12-31 14:17 | game-pro-issue-54-january-1994 | read (US; review boxes; priced boxes are for games we do not need) | 0 | 0
+2026-12-31 14:18 | game-pro-issue-65-december-1994 | no text (item holds no scan files) | 0 | 0
+2026-12-31 14:19 | game-pro-issue-48-july-1993 | read (US; review boxes; priced boxes are for games we do not need) | 0 | 0
+2026-12-31 14:21 | gbx-2001-12-06 | read (UK; GBA DAMAGE review boxes; none for games we need) | 0 | 0
+2026-12-31 14:22 | gbx-2002-02-08 | read (UK; review boxes; none matched to a game we need, Breath of Fire box not in the scanned text) | 0 | 0
+2026-12-31 14:24 | Computer_and_Video_Games_Issue_146_1994-01_EMAP_Images_GB | read (UK; Christmas round-up of reviews prints prices as '£xx.xx by publisher'; very good, finder script misses these) | 5 | 0
+2026-12-31 14:25 | Computer_and_Video_Games_Issue_170_1996-01_EMAP_Images_GB | read (UK; REVIEW price boxes; priced boxes are for games we do not need or cannot be tied to one game; shop adverts rejected) | 0 | 0
