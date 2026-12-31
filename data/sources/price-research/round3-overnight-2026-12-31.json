@@ -240,5 +240,17 @@
   "source": "GamePro (US) issue 128, May 1999, review box",
   "url": "https://archive.org/stream/game-pro-issue-128-may-1999/GamePro%20Issue%20128%20%28May%201999%29_djvu.txt",
   "note": "Price printed in the magazine's review box, about three months after the US launch."
+ },
+ {
+  "title": "Pac-Man World",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 134, November 1999, review box",
+  "url": "https://archive.org/stream/game-pro-issue-134-november-1999/GamePro%20Issue%20134%20%28November%201999%29_djvu.txt",
+  "note": "Price printed in the magazine's review box, about a month after the US launch."
  }
 ]

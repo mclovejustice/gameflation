@@ -108,3 +108,4 @@ Unclear or did not work as written:
 2026-12-31 04:17 | game-pro-issue-128-may-1999 | read (US; review boxes; sweepstakes values rejected) | 3 | 0
 2026-12-31 04:19 | GamePro_Issue_120_July_1999 | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
 2026-12-31 04:21 | GamePro_Issue_122_September_1999 | read (US; review boxes; only four dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 04:23 | game-pro-issue-134-november-1999 | read (US; review boxes; Jet Force Gemini box prints 59.95 against our documented 49.99, left alone) | 1 | 0
