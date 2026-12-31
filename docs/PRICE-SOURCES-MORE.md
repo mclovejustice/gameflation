@@ -61,5 +61,11 @@ Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write
 - **New York Daily News**, 1997: "PRODUCT INFO ... Price". Two found so far.
 - Not read yet: LA Times columns named in the "Next week" lines (Ocarina of Time and Tomb Raider III, about 14 December 1998; Metal Gear Solid, late 1998), The Spokesman-Review 1995 to 1999, Deseret News, Orlando Sentinel.
 
+### Press kits and news agencies (official prices)
+- **UPI Archives** (upi.com/Archives): company statements with "suggested retail price", 1988 to 1995. Star Fox came from here; its Sonic 2 prices match ours exactly. Search "UPI Archives" with Nintendo of America or Sega of America.
+- **Bulletin-board press kits on discmaster.textfiles.com**: Nintendo of America's May 1995 E3 lists print an MSRP for every first-party Super NES and Game Boy game. Its two price lists are used; its third-party list has no prices. Search the site for other years and for Sega, Sony and Konami.
+- **GameSpot and WIRED**: launch news and reviews with prices. GameSpot dates are often wrong on the page (it shows 2006): go by the story. Its top-ten tables show average selling prices, not list prices: don't use those.
+- whattheslab.com's 2026 SNES guide names the page behind each price. Leads only; still to confirm: Street Fighter II Turbo $69.95 (VideoGames 56, page 44), Super Mario RPG $74.95.
+
 ### Leads to check in the magazine itself
 A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: GoldenEye 007 $69.95 (108), Star Fox 64 $79.95 (106), Wave Race 64 $64.95 (99), Super Mario 64 $66.99 (97), Killer Instinct Gold $79.99 (101), Ocarina of Time $59.99 (124).

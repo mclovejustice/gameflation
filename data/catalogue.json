@@ -4904,12 +4904,18 @@
      "currency": "USD",
      "date": "1995-06-05",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/EarthBound"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://discmaster.textfiles.com/file/11208/Grand%20Slam%203.iso/017/e3news2.arj/SNES95.HTM",
+     "note": "Nintendo of America's own release list for its May 1995 E3 press kit gives a suggested retail price of $69.95. The box included a 120-page player's guide.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/EarthBound",
+     "sourceType": "press release",
+     "source": "Nintendo of America, second-half 1995 releases list, E3 press kit, May 1995",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -5727,12 +5733,18 @@
      "currency": "USD",
      "date": "1995-08-30",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Killer_Instinct_%281994_video_game%29"
+     "amount": 74.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://discmaster.textfiles.com/file/11208/Grand%20Slam%203.iso/017/e3news2.arj/SNES95.HTM",
+     "note": "Nintendo of America's own release list for its May 1995 E3 press kit gives a suggested retail price of $74.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Killer_Instinct_%281994_video_game%29",
+     "sourceType": "press release",
+     "source": "Nintendo of America, second-half 1995 releases list, E3 press kit, May 1995",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -7705,12 +7717,18 @@
      "currency": "USD",
      "date": "1993-03-23",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Fox_%281993_video_game%29"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.upi.com/Archives/1993/01/08/Nintendo-announces-record-1992-sales/8149726469200",
+     "note": "UPI reported on 8 January 1993, two months before launch, that Nintendo would release Star Fox at a suggested retail price of $59.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Fox_%281993_video_game%29",
+     "sourceType": "newspaper report",
+     "source": "UPI, 8 January 1993, \"Nintendo announces record 1992 sales\"",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -13664,11 +13682,17 @@
      "currency": "USD",
      "date": "1997",
      "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.wired.com/1998/02/street-cred-live-and-let-die/",
+     "note": "The WIRED review in its February 1998 issue, six months after launch, listed the price as $69.95.",
+     "sourceType": "magazine review",
+     "source": "WIRED, February 1998, Street Cred review by Scott Taves",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16571,11 +16595,17 @@
      "date": "2000-10-15",
      "dateSource": "wikipedia",
      "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/pokemon-sets-sales-record-again/1100-2643751",
+     "note": "GameSpot reported just after launch, in October 2000, that each cartridge cost $29.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+     "sourceType": "news report",
+     "source": "GameSpot, October 2000, \"Pokemon Sets Sales Record, Again\"",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -17147,12 +17177,18 @@
      "currency": "USD",
      "date": "1995-06-26",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Land"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://discmaster.textfiles.com/file/11208/Grand%20Slam%203.iso/017/e3news2.arj/DMG95.HTM",
+     "note": "Nintendo of America's own release list for its May 1995 E3 press kit gives a suggested retail price of $34.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Land",
+     "sourceType": "press release",
+     "source": "Nintendo of America, second-half 1995 releases list, E3 press kit, May 1995",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -17496,12 +17532,18 @@
      "currency": "USD",
      "date": "1995-05-01",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_2"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://discmaster.textfiles.com/file/11208/Grand%20Slam%203.iso/017/e3news2.arj/DMG95.HTM",
+     "note": "Nintendo of America's own release list for its May 1995 E3 press kit gives a suggested retail price of $29.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_2",
+     "sourceType": "press release",
+     "source": "Nintendo of America, second-half 1995 releases list, E3 press kit, May 1995",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -19349,12 +19391,18 @@
      "currency": "USD",
      "date": "1995-09",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://discmaster.textfiles.com/file/11208/Grand%20Slam%203.iso/017/e3news2.arj/DMG95.HTM",
+     "note": "Nintendo of America's own release list for its May 1995 E3 press kit gives a suggested retail price of $29.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+     "sourceType": "press release",
+     "source": "Nintendo of America, second-half 1995 releases list, E3 press kit, May 1995",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/press-kits-news-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
