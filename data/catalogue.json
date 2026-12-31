@@ -20709,12 +20709,18 @@
      "currency": "USD",
      "date": "2000-11-20",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_SmackDown%21_2%3A_Know_Your_Role"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/game-pro-issue-148-january-2001/GamePro%20Issue%20148%20%28January%202001%29_djvu.txt",
+     "note": "Price printed in the review box, within about two months of the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_SmackDown%21_2%3A_Know_Your_Role",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 148, January 2001, review",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
