@@ -183,3 +183,4 @@ Unclear or did not work as written:
 2026-12-31 18:20 | game-pro-issue-51-october-1993_202310 | read (US; review boxes; none for games we need; DuckTales 2 box says price not available) | 0 | 0
 2026-12-31 18:21 | GamePro_Issue_055_February_1994 | read (US; review and Sega CD preview boxes; priced boxes are for games or platforms we do not need) | 0 | 0
 2026-12-31 18:23 | playstation-plus-issue-24-september-1997 | read (UK; A to Z games guide; scan confuses 9 and 5, so 44.95 rows held; Resident Evil held, 13 months) | 2 | 4
+2026-12-31 18:25 | Mean_Machines_Issue_12_1991-09_EMAP_Images_GB | read (UK; review boxes; Road Rash box lost its last digit and is held; other boxes are for games we do not need) | 0 | 0

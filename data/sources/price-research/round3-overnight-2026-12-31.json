@@ -1270,5 +1270,19 @@
   "heldAmount": 49.99,
   "heldReason": "Printed about 13 months after the UK launch, outside the one-year rule.",
   "note": "A printed figure was found but is not yet certain enough to use."
+ },
+ {
+  "title": "Road Rash",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": null,
+  "status": "unknown",
+  "heldAmount": 39.99,
+  "heldReason": "The review box scans as 39.9, with the last digit missing. Check the page picture or another issue.",
+  "sourceType": "magazine",
+  "source": "Mean Machines (UK) issue 12, September 1991",
+  "url": "https://archive.org/details/Mean_Machines_Issue_12_1991-09_EMAP_Images_GB",
+  "note": "A printed figure was found but is not yet certain enough to use."
  }
 ]
