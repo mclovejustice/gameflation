@@ -3,7 +3,7 @@
 // Nothing is invented here and no placeholder text is ever written: a block with no data is left out.
 module.exports = function makeFranchisePages(ctx) {
   const fs = require('fs'), path = require('path');
-  const { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT, recs } = ctx;
+  const { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, ABOUT, target, ROOT, recs } = ctx;
   // crumbs, crumbsLd and shell are read from ctx when a page is built (they are defined later in build.js)
   const crumbs = (...a) => ctx.crumbs(...a), crumbsLd = (...a) => ctx.crumbsLd(...a), shell = (...a) => ctx.shell(...a);
   const seenArt = {};
@@ -78,17 +78,24 @@ module.exports = function makeFranchisePages(ctx) {
     const g = e.g;
     const img = cover(g, 'fx-g-art', true) || ((e.art && artOk(e.art)) ? `<img class="fx-g-art" src="${esc(encodeURI(e.art))}" alt="${esc(e.title)} cover art" width="${e.artW || 480}" height="${e.artH || 480}" loading="lazy" decoding="async">` : '');
     const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : `<span>${e.priceLabel ? esc(e.priceLabel) : 'US price not found yet'}</span>`;
-    const story = g ? (EDITORIAL[g.id] || g.desc || '') : (e.text || '');
+    // One block of text per card, so nothing is said twice: the merged write-up (about.json) when there is one, else the
+    // editorial paragraph followed by the video story, else whichever of story, short description or fact exists.
     // Entries without a catalogue page carry their own text in franchises.json; `video` is a key in history.json sources.
     if (e.video && !HISTORY.sources[e.video]) throw new Error(`franchises.json: unknown video ${e.video} on ${e.title}`);
-    const vid = !g && e.video ? HISTORY.sources[e.video] : null;
-    const fact = g && Array.isArray(g.facts) && g.facts[0] ? fillAdj(g.facts[0].text) : '';
-    const hist = g && HISTORY.games[g.id];
+    const hist = g && HISTORY.games[g.id], merged = g && ABOUT[g.id], ed = g && EDITORIAL[g.id];
+    let paras = [], more = false;
+    if (!g) paras = [e.text];
+    else if (merged) { paras = merged.slice(0, 1); more = merged.length > 1; }
+    else if (hist) { paras = [ed, hist.text[0]]; more = hist.text.length > 1; }
+    else paras = [ed || g.desc || ''];
+    paras = paras.filter(Boolean).map(esc);
+    if (!paras.length && g && Array.isArray(g.facts) && g.facts[0]) paras = [fillAdj(g.facts[0].text)];
+    if (more) paras[paras.length - 1] += ` <a href="/games/${g.id}/">Read the rest</a>`;
+    const vids = hist ? hist.source : (!g && e.video ? [e.video] : []), src = (id) => HISTORY.sources[id];
+    const credit = vids.length ? `<span class="fx-credit">Research: ${vids.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(src(id).title || src(id))}”</a>`).join(' and ')} by ${esc([...new Set(vids.map((id) => src(id).channel || 'Gaming Historian'))].join(' and '))}</span>` : '';
     const name = g ? `<a href="/games/${g.id}/">${esc(e.title)}</a>` : esc(e.title);
     return `<li class="fx-g"><div class="fx-g-top">${img || `<span class="fx-g-year" aria-hidden="true">${e.year}</span>`}<div class="fx-g-head"><span class="fx-chip">${e.year}</span><h3>${name}</h3>${g ? `<span class="fx-g-plat">${esc(PLAT[g.platform].name)}</span>` : ''}<span class="fx-g-price">${price}</span></div></div>
-${story ? `<p class="fx-g-story">${esc(story)}</p>` : ''}${vid ? `<span class="fx-credit">Research: <a href="https://www.youtube.com/watch?v=${esc(e.video)}" rel="noopener">“${esc(vid.title || vid)}”</a> by ${esc(vid.channel || 'Gaming Historian')}</span>` : ''}
-${fact ? `<div class="fx-g-fact"><span class="fx-tag">Did you know</span>${fact}</div>` : ''}
-${hist ? `<div class="fx-g-fact"><span class="fx-tag">The story behind it</span>${esc(hist.text[0])} <a href="/games/${g.id}/">Read the rest</a><span class="fx-credit">Research: ${hist.source.map((id) => `<a href="https://www.youtube.com/watch?v=${esc(id)}" rel="noopener">“${esc(HISTORY.sources[id].title || HISTORY.sources[id])}”</a>`).join(' and ')} by ${esc(HISTORY.sources[hist.source[0]].channel || 'Gaming Historian')}</span></div>` : ''}
+${paras.map((t) => `<p class="fx-g-story">${t}</p>`).join('')}${credit}
 ${g ? `<a class="fx-g-more" href="/games/${g.id}/">Full price history</a>` : ''}</li>`;
   }
 

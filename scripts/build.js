@@ -160,7 +160,7 @@ function resolveFranchisePrices(franchises, byId) {
 }
 resolveFranchisePrices(data.franchises, BY_ID);
 // Franchise pages module; also gives each franchise its three-cover preview for the homepage cards
-const FX_CTX = { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, target, ROOT, recs: (o) => STORE.recs(o) };
+const FX_CTX = { GF, fmt, esc, data, GAMES, BY_ID, PLAT, EDITORIAL, HISTORY, ABOUT, target, ROOT, recs: (o) => STORE.recs(o) };
 const FX = require('./franchise-pages')(FX_CTX);
 for (const f of data.franchises) { const t = FX.theme(f); f.fan = FX.fanPicks(f); f.fx = { ground: t.ground, accent: t.accent, text: t.text }; }
 const gfDataJs = 'const GF_DATA=' + JSON.stringify(browserData(data)).replace(/</g, '\\u003c') + ';';

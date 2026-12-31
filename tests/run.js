@@ -221,6 +221,15 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     const first = (s) => data.franchises.find((f) => f.slug === s).games[0];
     assert.strictEqual(first('street-fighter').year, 1987); assert.strictEqual(first('fire-emblem').year, 1990);
   });
+  t('franchise cards: one block of text each, and no two paragraphs on a card tell the same story', () => {
+    const STOP = new Set('with from that this they their them were have been which when into would could first game games than then also only after before made make more most other some what there about over'.split(' ')), bad = [];
+    const words = (x) => new Set((x.replace(/<[^>]+>/g, ' ').toLowerCase().match(/[a-z0-9']{4,}/g) || []).filter((w) => !STOP.has(w)));
+    for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8');
+      h.split('<li class="fx-g">').slice(1).forEach((c, i) => { c = c.split('</li>')[0]; const p = (c.match(/<p class="fx-g-story">[\s\S]*?<\/p>/g) || []);
+        if (/fx-g-fact/.test(c) || p.length > 2) bad.push(`${f.slug}: ${f.games[i].title} has stacked blocks`);
+        if (p.length === 2) { const a = words(p[0]), b = words(p[1]), n = [...a].filter((w) => b.has(w)); if (n.length / Math.min(a.size, b.size) > 0.22) bad.push(`${f.slug}: ${f.games[i].title} repeats (${n.join(' ')})`); } }); }
+    assert.deepStrictEqual(bad, []);
+  });
   t('franchise pages: one h1, chart on the page, game cards for every entry, no holder text', () => { for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'); const txt = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' '); assert.strictEqual((h.match(/<h1[\s>]/g) || []).length, 1, f.slug); assert(h.includes('class="fx-chart'), f.slug + ' chart'); assert.strictEqual((h.match(/<li class="fx-g">/g) || []).length, f.games.length, f.slug + ' cards'); assert(!/\[[A-Za-z][^\]]{6,}\]|goes here|lorem ipsum|undefined|NaN|[$£¥]0(?![\d.,])/.test(txt), f.slug + ' holder text'); assert(!h.includes('OPEN THE CHART'), f.slug); } });
   t('franchise index: a preview card for every franchise', () => { const h = fs.readFileSync(path.join(DIST, 'franchises/index.html'), 'utf8'); assert.strictEqual((h.match(/class="fx-card"/g) || []).length, data.franchises.length); });
   t('sitemap URLs all exist', () => locs.forEach((u) => assert(exists(u), u)));

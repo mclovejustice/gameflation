@@ -536,10 +536,6 @@
    "desc": null,
    "facts": [
     {
-     "icon": "💰",
-     "text": "At $49.99 in 1986 — equivalent to $155 today — Zelda was one of the priciest NES games at launch. The save battery added real cost to each unit, which Nintendo passed to consumers."
-    },
-    {
      "icon": "🏍️",
      "text": "Excitebike lets you build your own tracks. Saving them needed a tape recorder add-on that was only sold in Japan, so Western tracks vanished when the console was switched off."
     }
@@ -1368,12 +1364,7 @@
    "rating": 2,
    "sales": "2M",
    "desc": null,
-   "facts": [
-    {
-     "icon": "👟",
-     "text": "Duck Tales is one of the best licensed games ever made. The pogo-stick mechanic — using Scrooge cane to bounce on enemies — was invented specifically for this game and felt completely natural."
-    }
-   ],
+   "facts": [],
    "art": "/art/nes/Top Gun (USA).png",
    "releases": [
     {
@@ -5564,12 +5555,7 @@
    "rating": 4,
    "sales": null,
    "desc": null,
-   "facts": [
-    {
-     "icon": "💽",
-     "text": "The SNES cart used a special DSP chip to reproduce the arcade experience. Despite being a technical marvel, it still had fewer colours than arcade — and still sold 6.3 million copies."
-    }
-   ],
+   "facts": [],
    "art": "/art/snes/Lemmings (USA).png",
    "releases": [
     {
@@ -8619,12 +8605,7 @@
    "rating": 3,
    "sales": null,
    "desc": "Circus-themed platformer with tight controls. Part of the early 90s mascot wars.",
-   "facts": [
-    {
-     "icon": "📊",
-     "text": "At $49.99 in 1991, Sonic launched at a time when Sega priced the Genesis $30 cheaper than the SNES. The combination gave Sega 55% of the US market by 1992."
-    }
-   ],
+   "facts": [],
    "art": "/art/genesis/Aero the Acro-Bat (USA).png",
    "releases": [
     {
@@ -9069,16 +9050,7 @@
    "rating": 5,
    "sales": null,
    "desc": "The hardest, most chaotic Contra. Multiple endings, branching paths, four playable characters.",
-   "facts": [
-    {
-     "icon": "🦔",
-     "text": "Sonic 3 and Knuckles were originally one game that Sega split due to time and cartridge cost. Sonic and Knuckles included a passthrough port allowing both carts to connect — a bizarre but brilliant hardware solution."
-    },
-    {
-     "icon": "🎵",
-     "text": "Michael Jackson reportedly contributed to the Sonic 3 soundtrack — a claim Sega has never confirmed. Several tracks bear his compositional fingerprints and members of his team have confirmed involvement."
-    }
-   ],
+   "facts": [],
    "art": "/art/genesis/Contra - Hard Corps (USA).png",
    "releases": [
     {
@@ -9451,10 +9423,6 @@
    "sales": null,
    "desc": "Japan-only release that made it west via compilations. Divisive but completes the trilogy.",
    "facts": [
-    {
-     "icon": "⚖️",
-     "text": "MK violence directly triggered the 1993 US Senate hearings on video game violence, leading to the creation of the ESRB rating system in 1994 — which changed how all games were marketed forever."
-    },
     {
      "icon": "📡",
      "text": "Golden Axe III was never sold in shops in North America. It was offered there through the Sega Channel cable service instead."
@@ -12049,10 +12017,6 @@
    "desc": "Rare's 3D platformer masterpiece. Bear and bird team up to stop a witch.",
    "facts": [
     {
-     "icon": "📦",
-     "text": "Mario 64 launched with the N64 and sold 11.9 million copies — an extraordinary attach rate. Virtually everyone who bought an N64 on launch day bought Mario 64 with it."
-    },
-    {
      "icon": "💛",
      "text": "Banjo-Kazooie was Rare answer to Mario 64, and many consider it superior. Its collectathon design — jiggies, musical notes, Mumbo tokens — became its own genre template inspiring countless platformers."
     },
@@ -12446,10 +12410,6 @@
    "sales": "5.27M",
    "desc": "The Expansion Pak game. Five Kongs, hundreds of collectibles.",
    "facts": [
-    {
-     "icon": "🎮",
-     "text": "The original Smash Bros. had a $200,000 budget — tiny even by 1999 standards. HAL Laboratory made it as a passion project. Its sequel Melee had a budget 30 times larger."
-    },
     {
      "icon": "📦",
      "text": "Donkey Kong 64 came bundled with the Expansion Pak, the memory upgrade it needs to run."
@@ -15496,16 +15456,7 @@
    "rating": 4,
    "sales": "18.14M",
    "desc": "Mario's first handheld adventure. Daisy, Tatanga, and the most portable plumber ever.",
-   "facts": [
-    {
-     "icon": "🎵",
-     "text": "Pokemon Red and Blue were composed by Junichi Masuda using only 4 audio channels. The limited hardware forced creative solutions that resulted in some of the most memorable tunes in gaming history."
-    },
-    {
-     "icon": "🐛",
-     "text": "The famous MissingNo glitch — found by surfing next to Cinnabar Island — was caused by the game reading uninitialized memory. Game Freak knew about it before launch and left it in because it was harmless."
-    }
-   ],
+   "facts": [],
    "art": "/art/gb/Super-Mario-Land--World---Rev-A-.png",
    "releases": [
     {
