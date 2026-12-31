@@ -3422,12 +3422,18 @@
      "currency": "USD",
      "date": "1991-09-29",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/NES_Open_Tournament_Golf"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-30-january-1992",
+     "note": "$39.95 printed in GamePro's review box, about four months after launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/NES_Open_Tournament_Golf",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 30, January 1992",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -4754,12 +4760,18 @@
      "currency": "USD",
      "date": "1991",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/F-Zero_%28video_game%29"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-30-january-1992",
+     "note": "$49.95 printed in GamePro's review box, about five months after launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/F-Zero_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 30, January 1992",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -6495,12 +6507,18 @@
      "currency": "USD",
      "date": "1991-08-23",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pilotwings_%28video_game%29"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-30-january-1992",
+     "note": "$49.95 printed in GamePro's review box, about five months after launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pilotwings_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 30, January 1992",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -6983,12 +7001,18 @@
      "currency": "USD",
      "date": "1991-08-23",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-30-january-1992",
+     "note": "$49.95 printed in GamePro's review box, about five months after launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 30, January 1992",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "UK",

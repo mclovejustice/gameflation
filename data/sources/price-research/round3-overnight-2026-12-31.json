@@ -702,5 +702,53 @@
   "source": "VideoGames & Computer Entertainment (US), February 1990, review heading",
   "url": "https://archive.org/stream/vgce_90-02/vgce_90-02_djvu.txt",
   "note": "Price printed with the magazine's review, about four months after the US launch."
+ },
+ {
+  "title": "F-Zero",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 30, January 1992",
+  "url": "https://archive.org/details/game-pro-issue-30-january-1992",
+  "note": "$49.95 printed in GamePro's review box, about five months after launch."
+ },
+ {
+  "title": "Pilotwings",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 30, January 1992",
+  "url": "https://archive.org/details/game-pro-issue-30-january-1992",
+  "note": "$49.95 printed in GamePro's review box, about five months after launch."
+ },
+ {
+  "title": "SimCity",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 30, January 1992",
+  "url": "https://archive.org/details/game-pro-issue-30-january-1992",
+  "note": "$49.95 printed in GamePro's review box, about five months after launch."
+ },
+ {
+  "title": "NES Open Tournament Golf",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.95,
+  "status": "documented",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 30, January 1992",
+  "url": "https://archive.org/details/game-pro-issue-30-january-1992",
+  "note": "$39.95 printed in GamePro's review box, about four months after launch."
  }
 ]
