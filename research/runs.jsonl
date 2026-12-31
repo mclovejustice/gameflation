@@ -46,3 +46,6 @@
 {"when": "2026-12-31T22:20Z", "publication": "Electronic Gaming Monthly 2", "id": "egm-2-issue-03-september-1994", "issue": "3", "pages": 197.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "shop adverts only"}
 {"when": "2026-12-31T22:20Z", "publication": "CVG", "id": "Computer_and_Video_Games_Issue_189_1997-08_EMAP_Images_GB", "issue": "189", "pages": 116.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "no list prices"}
 {"when": "2026-12-31T22:20Z", "publication": "N-Force", "id": "N-Force_Issue_02_6th_International_Computer_Show_Advert_Coupon", "issue": "2", "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "upload holds only a coupon"}
+{"when": "2026-12-31T22:23Z", "publication": "GamePro", "id": "game-pro-issue-46-may-1993", "issue": "46", "pages": 181.0, "accepted": 2.0, "requests": 1.0, "method": "layout+text", "reason": "other boxes not needed"}
+{"when": "2026-12-31T22:23Z", "publication": "GamePro", "id": "game-pro-issue-10-may-1990", "issue": "10", "pages": 105.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "none needed"}
+{"when": "2026-12-31T22:23Z", "publication": "GamePro", "id": "GamePro_Issue_057_April_1994", "issue": "57", "pages": 173.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "bad scan"}

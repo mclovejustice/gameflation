@@ -217,3 +217,6 @@ Unclear or did not work as written:
 2027-01-01 00:20 | Computer_and_Video_Games_Issue_189_1997-08_EMAP_Images_GB | read (UK; no list prices) | 0 | 0
 2027-01-01 00:20 | N-Force_Issue_02_6th_International_Computer_Show_Advert_Coupon | upload holds only a coupon | 0 | 0
 2027-01-01 00:20 | nintendo-game-zone-01 and -02 | needs page pictures | 0 | 0
+2027-01-01 00:23 | game-pro-issue-46-may-1993 | read (US; review boxes; Batman Returns, X-Men) | 2 | 0
+2027-01-01 00:23 | game-pro-issue-10-may-1990 | read (US; none needed) | 0 | 0
+2027-01-01 00:23 | GamePro_Issue_057_April_1994 | read (US; boxes scan badly) | 0 | 0

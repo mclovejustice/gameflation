@@ -4140,12 +4140,18 @@
      "currency": "USD",
      "date": "1993-04",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Batman_Returns_%28SNES_video_game%29"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-46-may-1993",
+     "note": "Price printed in the magazine's review box (by Konami, \"$59.95, Available April\") within about a month of the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Batman_Returns_%28SNES_video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 46, May 1993, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -12805,11 +12811,17 @@
      "currency": "USD",
      "date": "1993",
      "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 54.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-46-may-1993",
+     "note": "Price printed in the magazine's review box (by Sega, \"$54.99, Available April\") around the game's US launch.",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 46, May 1993, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
