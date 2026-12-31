@@ -520,5 +520,29 @@
   "source": "GamePro (US) issue 145, October 2000, review",
   "url": "https://archive.org/stream/game-pro-issue-145-october-2000/GamePro%20Issue%20145%20%28October%202000%29_djvu.txt",
   "note": "Price printed in the review box, in the month the game came out or just after."
+ },
+ {
+  "title": "Tekken Tag Tournament",
+  "platform": "ps2",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 146, November 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-146-november-2000/GamePro%20Issue%20146%20%28November%202000%29_djvu.txt",
+  "note": "Price printed in the review box, around the time of the US launch of the PlayStation 2."
+ },
+ {
+  "title": "Dino Crisis 2",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 146, November 2000, review",
+  "url": "https://archive.org/stream/game-pro-issue-146-november-2000/GamePro%20Issue%20146%20%28November%202000%29_djvu.txt",
+  "note": "Price printed in the review box, within about two months of the US launch."
  }
 ]
