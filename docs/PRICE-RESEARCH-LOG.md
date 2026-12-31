@@ -172,3 +172,5 @@ Unclear or did not work as written:
 2026-12-31 17:27 | playstation-plus-34 | second look with word positions; 444 prices archived; A to Z prices recovered but pence misread | 0 | 0
 2026-12-31 17:27 | nintendo-game-zone-08 | second look with word positions; 385 prices archived; titles still need pictures | 0 | 0
 2026-12-31 17:27 | game-pro-issue-41-december-1992 | second look with word positions; 64 prices archived | 0 | 0
+2026-12-31 18:00 | Digitiser Teletext archive, all consoles | first and last screens read by eye; 8 imports and 3 double prices held; Super Metroid £49.99 disagrees with CVG £64.99 | 37 | 17
+2026-12-31 18:00 | US newspapers: LA Times, Associated Press, Spokesman-Review, New York Daily News | price boxes and headlines read as text | 33 | 3

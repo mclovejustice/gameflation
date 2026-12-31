@@ -42,3 +42,24 @@ A catalogue shows what one shop charged, not the official price. Use one only wh
 **US shops.** The Video Game Catalog and Circular Ad Archive, `https://spritecell.com/bp3-1987` to `https://spritecell.com/bp3-2007`: page pictures of Electronics Boutique, Sears, JCPenney, Toys R Us and others, very clear. Text versions of several Sears and JCPenney Christmas books are on archive.org (`1988-sears-christmas-wishbook-catalog`, `1991-sears-christmas-wishbook-catalog`, `1990-jcpenney-christmas-wishbook-catalog`, `1994-jcpenney-christmas-wishbook-catalog`, `1996-jcpenney-christmas-wishbook-catalog`, `toys-r-us-christmas-1994`).
 
 If the run has no browser tools, do not use the page-picture sources: log "needs page pictures".
+
+## Teletext and US newspapers (added 31 December 2026, from ChatGPT's brief, checked at source)
+
+### Digitiser on Teletext (UK), kept by Super Page 58: DONE for the current catalogue
+https://www.superpage58.com/digitiser-video-game-reviews-archive.htm lists 2,851 reviews; each page links to pictures of the original screens.
+- Prices are printed from January 1993 to about October 1996. Reviews from November 1996 on have none. From 1995 they are in whole pounds (£45 for £44.99).
+- **Read the LAST screen as well as the first.** The last one says who sells it: "£49.99 by Nintendo" is a UK price, "£59.99 (import)" is not. The first screen never says. 8 of the prices checked were imports, and 3 reviews print two different prices. Early 1993 reviews have no last box.
+- The pictures open in the cloud browser at 1000 x 900. Small ones sit in the middle of the window. Dates in the index can be repeats: go by the date on the screen.
+- Every gap it can fill (all consoles) was tried on 31 December. Use it again only for games added to the catalogue later. Reviews with only typed text (Rayman, Ristar, Comix Zone, Secret of Evermore) have lost their prices.
+
+### US newspaper columns: KEEP GOING (SOURCES US run)
+Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write`). Find articles with Parallel Search, save the results to files, fetch up to 20 articles in one call. No archive.org, no scans.
+- **Los Angeles Times, Aaron Curtiss.** "Essentials" boxes April 1998 to June 2000, then whole-dollar boxes to 2002. Reviews before 1998 have no prices. Two prices with two platforms go in the printed order. Where we already had a sourced price, 11 of 17 agree within five cents and 6 differ by $5 to $10, so keep the other source and note the difference.
+- **Don't use its November 2000 gift guide or 5 October 2000 column for launch prices**: Tetris DX is $25 there and $29.95 in the 1999 review; Tony Hawk 2 is $35 in one and $50 in the other.
+- **Associated Press, William Schiffmann**, in the LA Times "OC High" pages, 1993 to 1995: price in the headline ("For Super NES by Playmates, $69.99"). Exactly the SNES and Genesis years we lack. Search "OC HIGH" with the game's name.
+- **Knight Ridder, Roy Bassave**, in The Spokesman-Review, 1996 to 1997: "Estimated selling price". Not a list price: use it as a lead.
+- **New York Daily News**, 1997: "PRODUCT INFO ... Price". Two found so far.
+- Not read yet: LA Times columns named in the "Next week" lines (Ocarina of Time and Tomb Raider III, about 14 December 1998; Metal Gear Solid, late 1998), The Spokesman-Review 1995 to 1999, Deseret News, Orlando Sentinel.
+
+### Leads to check in the magazine itself
+A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: GoldenEye 007 $69.95 (108), Star Fox 64 $79.95 (106), Wave Race 64 $64.95 (99), Super Mario 64 $66.99 (97), Killer Instinct Gold $79.99 (101), Ocarina of Time $59.99 (124).

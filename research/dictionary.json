@@ -778,7 +778,7 @@
 "star-wars-republic-commando-xbox": {"platform": "xbox", "names": ["Star Wars: Republic Commando"]},
 "star-wars-rogue-squadron-ii-rogue-leader-gamecube": {"platform": "gc", "names": ["Star Wars Rogue Squadron II: Rogue Leader"], "japanese": ["ローグスコードロンII", "ローグリーダー", "ローグスコードロン2", "スター・ウォーズ ローグ スコードロンII STAR WARS ROGUE SQUADRON II", "スター・ウォーズ ローグ スコードロン2"], "codes": ["DOL-P-GSWJ"]},
 "star-wars-rogue-squadron-iii-rebel-strike-gamecube": {"platform": "gc", "names": ["Star Wars Rogue Squadron III: Rebel Strike"], "japanese": ["ローグスコードロンIII", "レベルストライク", "ローグスコードロン3", "スター・ウォーズ ローグ スコードロンIII STAR WARS ROGUE SQUADRON III", "スター・ウォーズ ローグ スコードロン3"], "codes": ["DOL-P-GWXJ"]},
-"star-wars-rogue-squadron-n64": {"platform": "n64", "names": ["Star Wars: Rogue Squadron"], "japanese": ["スター・ウォーズ出撃！ローグ中隊", "スターウォーズ 出撃！ローグ中隊", "スターウォーズ 出撃!ローグ中隊", "スター・ウォーズ 出撃！ローグ中隊"]},
+"star-wars-rogue-squadron-n64": {"platform": "n64", "names": ["Star Wars: Rogue Squadron", "Rogue Squadron"], "japanese": ["スター・ウォーズ出撃！ローグ中隊", "スターウォーズ 出撃！ローグ中隊", "スターウォーズ 出撃!ローグ中隊", "スター・ウォーズ 出撃！ローグ中隊"]},
 "star-wars-shadows-of-the-empire-n64": {"platform": "n64", "names": ["Star Wars: Shadows of the Empire"], "japanese": ["スター・ウォーズ帝国の影", "スターウォーズ 帝国の影", "スター・ウォーズ 帝国の影"]},
 "startropics-nes": {"platform": "nes", "names": ["StarTropics"]},
 "steel-battalion-xbox": {"platform": "xbox", "names": ["Steel Battalion"], "japanese": ["鉄騎"]},

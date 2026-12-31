@@ -1836,12 +1836,18 @@
      "currency": "GBP",
      "date": "1993-09-12",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Adventure"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-kirbys-adventure-nintendo-nes-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £29.99 \"by Nintendo\" in its review of 16 August 1993, just before it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Adventure",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 16 August 1993, review of Kirby's Adventure",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -4079,11 +4085,17 @@
      "currency": "GBP",
      "date": "1993",
      "dateSource": "original-dataset",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-aladdin-nintendo-snes-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £49.99 \"by Capcom\" in its review of 17 November 1993. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 17 November 1993, review of Aladdin",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -4599,12 +4611,18 @@
      "currency": "USD",
      "date": "1994-11-21",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1994-10-15-ca-50485-story.html",
+     "note": "A Los Angeles Times report of 15 October 1994, five weeks before launch, said Donkey Kong Country and Sonic & Knuckles would each sell for $69.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+     "sourceType": "newspaper report",
+     "source": "Los Angeles Times, 15 October 1994",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -4612,12 +4630,18 @@
      "currency": "GBP",
      "date": "1994-11-18",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-donkey-kong-country-nintendo-snes-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £59.99 \"by Nintendo\" in its review, first shown on 16 November 1994, two days before the game came out, and repeated on 26 December. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 26 December 1994, review of Donkey Kong Country",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -4682,12 +4706,18 @@
      "currency": "GBP",
      "date": "1995-12-14",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2"
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-donkey-kong-country-2-nintendo-snes-1996.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £50 \"by Nintendo\" in its review of 18 January 1996, the month after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 18 January 1996, review of Donkey Kong Country 2",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -4950,12 +4980,18 @@
      "currency": "GBP",
      "date": "1996-01-25",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Earthworm_Jim_2"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-earthworm-jim-2-nintendo-snes-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Virgin\" in its review of 15 December 1995, just before it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Earthworm_Jim_2",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 15 December 1995, review of Earthworm Jim 2",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -4994,12 +5030,18 @@
      "currency": "USD",
      "date": "1994-10",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29"
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1994-11-04-ls-58664-story.html",
+     "note": "Associated Press review of 4 November 1994, the month after it came out, listed the price as $69.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Associated Press, 4 November 1994, review by William Schiffmann, printed in the Los Angeles Times",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -5698,12 +5740,18 @@
      "currency": "GBP",
      "date": "1995-09-21",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Killer_Instinct_%281994_video_game%29"
+     "amount": 60,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-killer-instinct-nintendo-snes-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £60 \"by Nintendo\" in its review of 3 November 1995, two months after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Killer_Instinct_%281994_video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 3 November 1995, review of Killer Instinct",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -6034,11 +6082,17 @@
      "date": "1994-11-11",
      "dateSource": "wikipedia",
      "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/The_Lion_King_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-the-lion-king-nintendo-snes-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £44.99 \"by Virgin\" in its review of 15 November 1994, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/The_Lion_King_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 15 November 1994, review of The Lion King",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -6419,12 +6473,18 @@
      "currency": "GBP",
      "date": "1995-11-18",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man_X2"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-mega-man-x2-nintendo-snes-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Capcom/Marubeni\" in its review of 15 November 1995, just before it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man_X2",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 15 November 1995, review of Mega Man X2",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -6534,11 +6594,17 @@
      "currency": "USD",
      "date": "1993",
      "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 74.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1993-10-21-vw-48151-story.html",
+     "note": "Associated Press review of 21 October 1993 listed the price as $74.99. The review gives a price for each version.",
+     "sourceType": "newspaper review",
+     "source": "Associated Press, 21 October 1993, review by William Schiffmann, printed in the Los Angeles Times",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -6616,11 +6682,17 @@
      "currency": "GBP",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-mortal-kombat-2-nintendo-snes-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £49.99 \"by Acclaim\" in its review of 1 September 1994. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 1 September 1994, review of Mortal Kombat II",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -6734,11 +6806,17 @@
      "currency": "GBP",
      "date": "1995",
      "dateSource": "original-dataset",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-nba-jam-tournament-edition-nintendo-snes-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £50 \"by Acclaim\" in its review of 7 March 1995. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 7 March 1995, review of NBA Jam Tournament Edition",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -6795,11 +6873,17 @@
      "currency": "GBP",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 54.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-nba-jam-nintendo-snes-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £54.99 \"by Acclaim\" in its review of 15 March 1994. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 15 March 1994, review of NBA Jam",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -8607,12 +8691,18 @@
      "currency": "GBP",
      "date": "1995-02-10",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Punch-Out%21%21"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-super-punch-out-nintendo-snes-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Nintendo\" in its review of 28 February 1995, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Punch-Out%21%21",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 28 February 1995, review of Super Punch-Out!!",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -9125,10 +9215,16 @@
      "date": "1993",
      "dateSource": "original-dataset",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-top-gear-2-nintendo-snes-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £49.99 \"by Marubeni\" in its review of 4 January 1994. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 4 January 1994, review of Top Gear 2",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -9255,12 +9351,18 @@
      "currency": "USD",
      "date": "1993-10",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Aero_the_Acro-Bat"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1993-11-25-vw-60601-story.html",
+     "note": "Associated Press review of 25 November 1993, the month after it came out, listed the price as $49.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Aero_the_Acro-Bat",
+     "sourceType": "newspaper review",
+     "source": "Associated Press, 25 November 1993, review by William Schiffmann, printed in the Los Angeles Times",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -9476,11 +9578,17 @@
      "currency": "GBP",
      "date": "1995",
      "dateSource": "original-dataset",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 55,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-batman-forever-sega-mega-drive-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £55 \"by Acclaim\" in its review of 13 September 1995. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 13 September 1995, review of Batman Forever",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -9609,12 +9717,18 @@
      "currency": "GBP",
      "date": "1994-03-20",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania%3A_Bloodlines"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-castlevania-sega-mega-drive-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £44.99 \"by Konami\" in its review of 21 March 1994, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania%3A_Bloodlines",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 21 March 1994, review of Castlevania: Bloodlines (as \"Castlevania\")",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -9814,11 +9928,17 @@
      "date": "1994-11",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-earthworm-jim-sega-mega-drive-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £49.99 \"by Virgin\" in its review of 22 November 1994, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Earthworm_Jim_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 22 November 1994, review of Earthworm Jim",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -10279,11 +10399,17 @@
      "date": "1993-09-10",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Jurassic_Park_%28Genesis_video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-jurassic-park-sega-mega-drive-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £49.99 \"by Sega\" in its review of 17 August 1993, just before it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Jurassic_Park_%28Genesis_video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 17 August 1993, review of Jurassic Park",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -10475,12 +10601,18 @@
      "currency": "GBP",
      "date": "1995-04",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man%3A_The_Wily_Wars"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-mega-man-the-wily-wars-sega-mega-drive-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Capcom\" in its review of 21 July 1995, three months after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man%3A_The_Wily_Wars",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 21 July 1995, review of Mega Man: The Wily Wars",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -10710,11 +10842,17 @@
      "currency": "GBP",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-mortal-kombat-2-sega-mega-drive-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £49.99 \"by Acclaim\" in its review of 1 September 1994. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 1 September 1994, review of Mortal Kombat II",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11010,12 +11148,18 @@
      "currency": "GBP",
      "date": "1993-10",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/NHL_%2794"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-nhl-hockey-94-sega-mega-drive-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £44.99 \"by Electronic Arts\" in its review of 18 October 1993, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/NHL_%2794",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 18 October 1993, review of NHL 94",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11394,11 +11538,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "original-dataset",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-road-rash-2-sega-mega-drive-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £34.99 in its review of 30 January 1993. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 30 January 1993, review of Road Rash II",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -11571,12 +11721,18 @@
      "currency": "USD",
      "date": "1994-10-18",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1994-10-15-ca-50485-story.html",
+     "note": "A Los Angeles Times report of 15 October 1994, three days before launch, said Sonic & Knuckles and Donkey Kong Country would each sell for $69.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles",
+     "sourceType": "newspaper report",
+     "source": "Los Angeles Times, 15 October 1994",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -12577,11 +12733,17 @@
      "currency": "GBP",
      "date": "1993",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-x-men-sega-mega-drive-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £44.99 \"by Sega\" in its review of 8 April 1993. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 8 April 1993, review of X-Men",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -12768,12 +12930,18 @@
      "currency": "USD",
      "date": "1998-06-29",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Banjo-Kazooie_%28video_game%29"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-jul-20-fi-5419-story.html",
+     "note": "Los Angeles Times review of 20 July 1998, the month after it came out, listed the price as $59.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Banjo-Kazooie_%28video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 20 July 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -12986,12 +13154,18 @@
      "currency": "USD",
      "date": "1998-08-31",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Bomberman_Hero"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-oct-05-fi-29448-story.html",
+     "note": "Los Angeles Times review of 5 October 1998, two months after it came out, listed the price as $59.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Bomberman_Hero",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 5 October 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -14330,12 +14504,18 @@
      "currency": "USD",
      "date": "2001-05-07",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_3"
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2001-may-31-tt-4766-story.html",
+     "note": "Los Angeles Times review of 31 May 2001, the month it came out, listed the price as $50. The paper printed whole dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_3",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 31 May 2001, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -14458,12 +14638,18 @@
      "currency": "USD",
      "date": "1998-07-16",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_%281998_video_game%29"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-aug-17-fi-13907-story.html",
+     "note": "Los Angeles Times review of 17 August 1998, the month after it came out, listed the price as $59.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_%281998_video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 17 August 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -14570,12 +14756,18 @@
      "currency": "USD",
      "date": "2001-02-05",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29"
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2001-mar-01-tt-31607-story.html",
+     "note": "Los Angeles Times review of 1 March 2001, the month after it came out, listed the price as $50. The paper printed whole dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 1 March 2001, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -14634,11 +14826,17 @@
      "currency": "USD",
      "date": "2000",
      "dateSource": "original-dataset",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 60,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2000-jun-15-fi-41078-story.html",
+     "note": "Los Angeles Times review of 15 June 2000 listed the price as $60. The paper printed whole dollars.",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 15 June 2000, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -14957,12 +15155,18 @@
      "currency": "USD",
      "date": "1998-12-21",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/South_Park_%28video_game%29"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-feb-01-fi-3681-story.html",
+     "note": "Los Angeles Times review of 1 February 1999, two months after it came out, listed the price as $59.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/South_Park_%28video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 1 February 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -15150,11 +15354,17 @@
      "currency": "USD",
      "date": "1998",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-dec-21-fi-56148-story.html",
+     "note": "Los Angeles Times review of 21 December 1998 listed the price as $59.95. The PC version was listed separately at $39.95.",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 21 December 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -15274,12 +15484,18 @@
      "currency": "USD",
      "date": "1999-05-18",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I%3A_Racer"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-may-31-fi-42770-story.html",
+     "note": "Los Angeles Times review of 31 May 1999, the month it came out, listed the price as $59.95. The PC version was listed separately at $39.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I%3A_Racer",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 31 May 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -15347,12 +15563,18 @@
      "currency": "USD",
      "date": "1996-09-29",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_64"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.spokesman.com/stories/1996/sep/03/new-nintendo-system-enters-video-game-fray",
+     "note": "The Spokesman-Review of 3 September 1996, four weeks before launch, gave the price of Super Mario 64 as $69.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_64",
+     "sourceType": "newspaper report",
+     "source": "The Spokesman-Review, 3 September 1996",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -15625,12 +15847,18 @@
      "currency": "USD",
      "date": "1998-12-10",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-feb-01-fi-3681-story.html",
+     "note": "Los Angeles Times review of 1 February 1999, two months after it came out, listed the price as $59.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 1 February 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16135,12 +16363,18 @@
      "currency": "USD",
      "date": "1998-09-28",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow"
+     "amount": 22.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-oct-26-fi-36267-story.html",
+     "note": "Los Angeles Times review of 26 October 1998, the month after it came out, listed the price as $22.95. It covers both versions with one price.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 26 October 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16683,12 +16917,18 @@
      "currency": "USD",
      "date": "1999-06-28",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-aug-12-fi-64967-story.html",
+     "note": "Los Angeles Times review of 12 August 1999, two months after it came out, listed the price as $29.95. The review names the Game Boy Color; it is the same cartridge.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 12 August 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -16920,12 +17160,18 @@
      "currency": "GBP",
      "date": "1995-08-24",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Land"
+     "amount": 25,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-donkey-kong-land-nintendo-game-boy-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £25 \"by Nintendo\" in its review of 3 November 1995, three months after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Land",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 3 November 1995, review of Donkey Kong Land",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -17195,11 +17441,17 @@
      "currency": "GBP",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 26.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-donkey-kong-nintendo-game-boy-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £26.99 \"by Nintendo\" in its review of 9 September 1994. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 9 September 1994, review of Donkey Kong",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -17449,12 +17701,18 @@
      "currency": "GBP",
      "date": "1993-12-01",
      "dateSource": "wikipedia",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Pinball_Land"
+     "amount": 27.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-kirbys-pinball-land-nintendo-game-boy-1994.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £27.99 \"by Nintendo\" in its review of 22 March 1994, three months after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kirby%27s_Pinball_Land",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 22 March 1994, review of Kirby's Pinball Land",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -18963,11 +19221,17 @@
      "currency": "USD",
      "date": "1992",
      "dateSource": "original-dataset",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1993-10-21-vw-48151-story.html",
+     "note": "Associated Press review of 21 October 1993 listed the price as $34.99. The review gives a price for each version.",
+     "sourceType": "newspaper review",
+     "source": "Associated Press, 21 October 1993, review by William Schiffmann, printed in the Los Angeles Times",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -18975,11 +19239,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-mortal-kombat-nintendo-game-boy-1993.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £24.99 \"by Acclaim\" in its review of 20 September 1993. Screen kept by Super Page 58.",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 20 September 1993, review of Mortal Kombat",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -19388,11 +19658,17 @@
      "date": "1998-05-12",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-jun-22-fi-62396-story.html",
+     "note": "Los Angeles Times review of 22 June 1998, the month after it came out, listed the price as $49.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_%281997_video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 22 June 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -19471,11 +19747,17 @@
      "date": "1997-09-07",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nydailynews.com/1997/09/07/flash-fantasy-on-a-role",
+     "note": "The New York Daily News review of 7 September 1997, launch day, listed the price as $49.99 for the three-disc game.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+     "sourceType": "newspaper report",
+     "source": "New York Daily News, 7 September 1997",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -19536,12 +19818,18 @@
      "currency": "USD",
      "date": "1999-12-16",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_2"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2000-jan-06-fi-51238-story.html",
+     "note": "Los Angeles Times review of 6 January 2000, the month after it came out, listed the price as $39.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Gran_Turismo_2",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 6 January 2000, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -20271,12 +20559,18 @@
      "currency": "GBP",
      "date": "1996-10-02",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tekken_2"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-tekken-2-sony-playstation-1996.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Namco/Sony\" in its review of 4 October 1996, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tekken_2",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 4 October 1996, review of Tekken 2",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -20540,12 +20834,18 @@
      "currency": "USD",
      "date": "1998-09-09",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro_the_Dragon"
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-nov-09-fi-40876-story.html",
+     "note": "Los Angeles Times review of 9 November 1998, two months after it came out, listed the price as $44.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro_the_Dragon",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 9 November 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -20952,12 +21252,18 @@
      "currency": "USD",
      "date": "1999-11-11",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-dec-02-fi-39644-story.html",
+     "note": "Los Angeles Times review of 2 December 1999, the month after it came out, listed the price as $39.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 2 December 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -21022,12 +21328,18 @@
      "currency": "USD",
      "date": "1999-11-02",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro_2%3A_Ripto%27s_Rage%21"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-dec-30-fi-48859-story.html",
+     "note": "Los Angeles Times review of 30 December 1999, the month after it came out, listed the price as $39.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Spyro_2%3A_Ripto%27s_Rage%21",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 30 December 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -21810,12 +22122,18 @@
      "currency": "USD",
      "date": "1998-07-24",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_War_Zone"
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-aug-31-fi-18158-story.html",
+     "note": "Los Angeles Times review of 31 August 1998, the month after it came out, listed the price as $44.95. The Nintendo 64 version was listed separately at $59.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_War_Zone",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 31 August 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -22178,12 +22496,18 @@
      "currency": "USD",
      "date": "1998-09-10",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Parasite_Eve_%28video_game%29"
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-nov-02-fi-38599-story.html",
+     "note": "Los Angeles Times review of 2 November 1998, two months after it came out, listed the price as $44.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Parasite_Eve_%28video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 2 November 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -22524,12 +22848,18 @@
      "currency": "GBP",
      "date": "1996-08-17",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Namco_Museum_Vol._1"
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-namco-museum-volume-1-sony-playstation-1996.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £35 \"by Namco/Sony\" in its review of 30 August 1996, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Namco_Museum_Vol._1",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 30 August 1996, review of Namco Museum Vol. 1",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -22790,12 +23120,18 @@
      "currency": "GBP",
      "date": "1995-11-07",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tekken_%28video_game%29"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-tekken-sony-playstation-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Sony/Namco\" in its review of 7 November 1995, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tekken_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 7 November 1995, review of Tekken",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -22909,12 +23245,18 @@
      "currency": "GBP",
      "date": "1996-09-13",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Formula_1_%28video_game%29"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-formula-1-sony-playstation-1996.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Psygnosis\" in its review of 17 September 1996, the month it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Formula_1_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 17 September 1996, review of Formula 1",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -23897,12 +24239,18 @@
      "currency": "USD",
      "date": "1998-10-27",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Cool_Boarders_3"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-feb-15-fi-8339-story.html",
+     "note": "Los Angeles Times review of 15 February 1999, four months after it came out, listed the price as $39.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Cool_Boarders_3",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 15 February 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -26345,12 +26693,18 @@
      "currency": "GBP",
      "date": "1996-01-16",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Twisted_Metal_%281995_video_game%29"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-twisted-metal-sony-playstation-1996.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Sony\" in its review of 2 February 1996, the month after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Twisted_Metal_%281995_video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 2 February 1996, review of Twisted Metal",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -26818,11 +27172,17 @@
      "currency": "USD",
      "date": "1997",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1998-apr-20-fi-41130-story.html",
+     "note": "Los Angeles Times review of 20 April 1998 listed the price as $39.95.",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 20 April 1998, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -27576,12 +27936,18 @@
      "currency": "USD",
      "date": "1998-11-25",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Oddworld%3A_Abe%27s_Exoddus"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-jan-04-fi-60199-story.html",
+     "note": "Los Angeles Times review of 4 January 1999, two months after it came out, listed the price as $39.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Oddworld%3A_Abe%27s_Exoddus",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 4 January 1999, review by Aaron Curtiss, price box",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -27929,12 +28295,18 @@
      "currency": "GBP",
      "date": "1995-09-29",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Wipeout_%28video_game%29"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-wipeout-sony-playstation-1995.htm",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £45 \"by Sony Interactive\" in its review of 24 October 1995, the month after it came out. Screen kept by Super Page 58.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Wipeout_%28video_game%29",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 24 October 1995, review of Wipeout",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -31766,13 +32138,17 @@
      "currency": "USD",
      "date": "2001-04-09",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A contemporary US launch price was not located."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2001-apr-19-tt-52824-story.html",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 19 April 2001, review by Aaron Curtiss, price box",
+     "note": "Los Angeles Times review of 19 April 2001, the month it came out, listed the price as $35. The paper printed whole dollars.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -33286,13 +33662,17 @@
      "currency": "USD",
      "date": "2001-12-04",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2001-dec-20-tt-games20-story.html",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 20 December 2001, review by Aaron Curtiss, price box",
+     "note": "Los Angeles Times review of 20 December 2001, the month it came out, listed the price as $50. The paper printed whole dollars.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -61422,13 +61802,17 @@
      "currency": "GBP",
      "date": "1993-09-13",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-mortal-kombat-sega-master-system-1993.htm",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 24 September 1993, review of Mortal Kombat",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £29.99 \"by Acclaim\" in its review of 24 September 1993, the month it came out. Screen kept by Super Page 58.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68391,13 +68775,17 @@
      "currency": "GBP",
      "date": "1993-11-23",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-sonic-chaos-sega-game-gear-1993.htm",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 7 December 1993, review of Sonic Chaos",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £29.99 \"by Sega\" in its review of 7 December 1993, the month after it came out. Screen kept by Super Page 58.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68961,13 +69349,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-shinobi-2-silent-fury-sega-game-gear-1993.htm",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 18 January 1993, review of The G.G. Shinobi II: The Silent Fury",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £24.99 in its review of 18 January 1993. Screen kept by Super Page 58.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -69519,13 +69911,17 @@
      "currency": "USD",
      "date": "1993-09-13",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1993-10-21-vw-48151-story.html",
+     "sourceType": "newspaper review",
+     "source": "Associated Press, 21 October 1993, review by William Schiffmann, printed in the Los Angeles Times",
+     "note": "Associated Press review of 21 October 1993, the month after it came out, listed the price as $44.99. The review gives a price for each version.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -70034,13 +70430,17 @@
      "currency": "GBP",
      "date": "1992-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-lemmings-sega-game-gear-1993.htm",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 29 January 1993, review of Lemmings",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £24.99 in its review of 29 January 1993, the month after it came out. Screen kept by Super Page 58.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -70393,13 +70793,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.superpage58.com/digitiser-video-game-reviews-archive-batman-returns-sega-game-gear-1993.htm",
+     "sourceType": "magazine review",
+     "source": "Digitiser, Teletext, 25 January 1993, review of Batman Returns",
+     "note": "Digitiser, the games pages on Teletext, gave the price as £24.99 in its review of 25 January 1993. Screen kept by Super Page 58.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/teletext-newspapers-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
