@@ -96,3 +96,4 @@ Unclear or did not work as written:
 2026-12-31 00:21 | playstation-plus-41 | read (UK; review boxes and price list; shop adverts rejected; Devil Dice box £39.99 held) | 0 | 1
 2026-12-31 00:21 | playstation-plus-42 | read (UK; review boxes; shop adverts rejected; A to Z prices drifted) | 1 | 0
 2026-12-31 02:13 | GamePro_Issue_103_Volume_09_Number_04_1997-04_IDG_Publishing_US | read (US; review boxes; only six dollar boxes scan, none for games we need) | 0 | 0
+2026-12-31 02:14 | GamePro_Issue_104_Volume_09_Number_05_1997-05_IDG_Publishing_US | read (US; review boxes; only five dollar boxes scan, none for games we need) | 0 | 0
