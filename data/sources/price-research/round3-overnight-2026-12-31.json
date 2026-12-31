@@ -676,5 +676,19 @@
   "source": "VideoGames & Computer Entertainment (US), January/February 1989, review heading",
   "url": "https://archive.org/stream/vgce_02/vgce_02_djvu.txt",
   "note": "Price printed with the magazine's review, about three months after the US launch."
+ },
+ {
+  "title": "Out Run",
+  "platform": "gg",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": null,
+  "status": "unknown",
+  "sourceType": "magazine",
+  "source": "CVG Go! (UK) issue 1, November 1991, review",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Go_Magazine_01",
+  "note": "The magazine's review prints a price, but the pence are not readable in the scan.",
+  "heldAmount": 24,
+  "heldReason": "Scanned as £24.001; pence unclear, needs the page picture or another issue."
  }
 ]
