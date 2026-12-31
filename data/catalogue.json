@@ -66920,13 +66920,17 @@
      "currency": "USD",
      "date": "1991-06",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, September 1991, p.46",
+     "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -66934,13 +66938,17 @@
      "currency": "GBP",
      "date": "1991",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, July 1991, p.97; Sega Power, July 1991, p.20",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -66991,13 +66999,17 @@
      "currency": "USD",
      "date": "1992-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, April 1993, p.150",
+     "note": "Sega Retro lists the US Game Gear price as $34.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67005,13 +67017,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, February 1993 (Go! issue 16), p.20; Sega Zone, March 1993, p.17",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67076,13 +67092,17 @@
      "currency": "GBP",
      "date": "1991",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, July 1991, p.97; Sega Power, October 1991, p.38",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67133,13 +67153,17 @@
      "currency": "USD",
      "date": "1993-05",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, June 1993, p.138",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67147,13 +67171,17 @@
      "currency": "GBP",
      "date": "1993",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 32.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Force Mega, January 1994, p.75; Computer & Video Games, June 1993 (Go! issue 20), p.24",
+     "note": "Sega Retro lists the UK Game Gear price as £32.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67204,13 +67232,17 @@
      "currency": "USD",
      "date": "1995-01",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, March 1995, p.125",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67218,13 +67250,17 @@
      "currency": "GBP",
      "date": "1995-02",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, February 1995, p.85",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67275,13 +67311,17 @@
      "currency": "USD",
      "date": "1991-10",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, March 1992, p.72; VideoGames & Computer Entertainment, March 1992, p.64",
+     "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67289,13 +67329,17 @@
      "currency": "GBP",
      "date": "1991-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Force, February 1992, p.79; Sega Power, July 1991, p.20",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67346,13 +67390,17 @@
      "currency": "USD",
      "date": "1993",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, February 1994, p.156",
+     "note": "Sega Retro lists the US Game Gear price as $34.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67360,13 +67408,17 @@
      "currency": "GBP",
      "date": "1994-01",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Magazine, January 1994, p.116",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67431,13 +67483,17 @@
      "currency": "GBP",
      "date": "1992-10-18",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 26.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, December 1992 (Go! issue 14), p.22",
+     "note": "Sega Retro lists the UK Game Gear price as £26.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67488,13 +67544,17 @@
      "currency": "USD",
      "date": "1993-08",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, August 1993, p.140",
+     "note": "Sega Retro lists the US Game Gear price as $34.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67634,13 +67694,17 @@
      "currency": "USD",
      "date": "1994-09-09",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Game Players, September 1994, p.102",
+     "note": "Sega Retro lists the US Game Gear price as $44.95. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -67648,13 +67712,17 @@
      "currency": "GBP",
      "date": "1994-09-09",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, October 1994, p.101",
+     "note": "Sega Retro lists the UK Game Gear price as £34.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67719,13 +67787,17 @@
      "currency": "GBP",
      "date": "1991-06",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: ACE, September 1991, p.74; Raze, September 1991, p.16",
+     "note": "Sega Retro lists the UK Game Gear price as £19.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67790,13 +67862,17 @@
      "currency": "GBP",
      "date": "1991",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Raze, September 1991, p.16 and p.77",
+     "note": "Sega Retro lists the UK Game Gear price as £19.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67861,13 +67937,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, June 1992 (Go! issue 8), p.22",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -67932,13 +68012,17 @@
      "currency": "GBP",
      "date": "1991",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: ACE, January 1992, p.104; Computer & Video Games, November 1991, p.83",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68007,13 +68091,17 @@
      "currency": "GBP",
      "date": "1991-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Pro, March 1992, p.59; Sega Power, July 1991, p.20",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68078,13 +68166,17 @@
      "currency": "GBP",
      "date": "1992-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Force, December 1992, p.72",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68135,13 +68227,17 @@
      "currency": "USD",
      "date": "1993-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, December 1993, p.229",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -68437,13 +68533,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Force, February 1993, p.47; Sega Pro, Christmas 1992, p.31",
+     "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68494,13 +68594,17 @@
      "currency": "USD",
      "date": "1993-10",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, December 1993, p.231",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -68508,13 +68612,17 @@
      "currency": "GBP",
      "date": "1993-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, December 1993, p.100",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68565,13 +68673,17 @@
      "currency": "USD",
      "date": "1994-05",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Game Players, May 1994, p.66",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -68650,13 +68762,17 @@
      "currency": "GBP",
      "date": "1994-11-04",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Magazine, January 1995, p.113",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68779,13 +68895,17 @@
      "currency": "USD",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: VideoGames & Computer Entertainment, November 1992, p.87",
+     "note": "Sega Retro lists the US Game Gear price as $34.95. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -68793,13 +68913,17 @@
      "currency": "GBP",
      "date": "1992",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Computer & Video Games, September 1992 (Go! issue 11), p.12",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68932,13 +69056,17 @@
      "currency": "GBP",
      "date": "1994-10",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Mean Machines Sega, April 1995, p.36",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -68989,13 +69117,17 @@
      "currency": "USD",
      "date": "1995-02-16",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: GamePro, March 1995, p.125; Game Players, May 1995, p.63",
+     "note": "Sega Retro lists the US Game Gear price as $39.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "UK",
@@ -69003,13 +69135,17 @@
      "currency": "GBP",
      "date": "1995-01",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Mean Machines Sega, March 1995, p.86",
+     "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -69071,13 +69207,17 @@
      "currency": "GBP",
      "date": "1994-03",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 27.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
+     "sourceType": "magazine scan (via Sega Retro)",
+     "source": "Sega Retro Game Gear list, citing: Sega Force Mega, January 1994, p.74; Computer & Video Games, October 1994, p.106",
+     "note": "Sega Retro lists the UK Game Gear price as £27.99. Taken from their cited source, not checked against the original scan by us.",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
