@@ -20,7 +20,7 @@ function blow(glyph) {
   const g = (k, x, y, s, r) => `<g transform="translate(${x} ${y}) rotate(${r})">${glyph[k].replace('<svg ', `<svg x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" `)}</g>`;
   const S = `stroke="${INK}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"`, SKIN = '#F2B48A', SHADE = '#DE9468', HAIR = '#5A3320';
   const puff = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#FFFDF6" fill-opacity=".92"/>`;
-  return `<svg viewBox="0 0 520 300" focusable="false">
+  return `<svg viewBox="0 -42 520 342" focusable="false">
 <path d="M8 300c2-44 34-66 74-66h34c42 0 66 24 70 66z" fill="#2F6FB5" ${S}/><path d="M66 236l32 30 34-30" fill="none" ${S}/>
 <path d="M76 196v42c14 16 34 16 48 0v-42z" fill="${SHADE}" ${S}/>
 <path d="M44 128c0-50 34-84 78-84 40 0 66 26 70 62l3 14c10 6 16 13 14 20-1 5-8 7-14 7 3 6 8 8 12 10 5 3 5 9 0 12-3 2-7 3-10 3 0 24-20 42-50 42-62 0-103-30-103-86z" fill="${SKIN}" ${S}/>
