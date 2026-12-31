@@ -152,3 +152,4 @@ Unclear or did not work as written:
 2026-12-31 14:16 | game-pro-issue-28-november-1991 | read (US; review boxes; Super R-Type box prints 69.95, held for a second source) | 0 | 1
 2026-12-31 14:17 | game-pro-issue-42-january-1993 | read (US; review boxes; Prince of Persia box is the Turbo CD version) | 2 | 0
 2026-12-31 14:17 | game-pro-issue-54-january-1994 | read (US; review boxes; priced boxes are for games we do not need) | 0 | 0
+2026-12-31 14:18 | game-pro-issue-65-december-1994 | no text (item holds no scan files) | 0 | 0
