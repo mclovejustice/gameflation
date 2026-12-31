@@ -19429,12 +19429,18 @@
      "currency": "GBP",
      "date": "2000-02-21",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-56/Playstation%20Plus%20%2356_djvu.txt",
+     "note": "Price printed in the magazine's A to Z list of games, about three months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 56, A to Z game list",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
@@ -20641,11 +20647,17 @@
      "date": "2000-04-14",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_SmackDown%21_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/stream/playstation-plus-56/Playstation%20Plus%20%2356_djvu.txt",
+     "note": "Price printed in the magazine's A to Z list of games, about a month after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WWF_SmackDown%21_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "PlayStation Plus (UK) issue 56, A to Z game list",
+     "priceResearch": {
+      "researched": "2026-12-31",
+      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+     }
     },
     {
      "region": "JP",
