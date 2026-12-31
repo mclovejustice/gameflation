@@ -15008,12 +15008,18 @@
      "currency": "GBP",
      "date": "1997-03-01",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pilotwings_64"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+     "note": "Price printed in the magazine's Christmas buyers' guide beside its March issue review, about nine months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pilotwings_64",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -15536,12 +15542,18 @@
      "currency": "GBP",
      "date": "1997-03-01",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Wars%3A_Shadows_of_the_Empire_%28video_game%29"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+     "note": "Price printed in the magazine's Christmas buyers' guide beside its March issue review, about nine months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Wars%3A_Shadows_of_the_Empire_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -15900,11 +15912,17 @@
      "currency": "GBP",
      "date": "1997",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 69.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+     "note": "Price printed in the magazine's Christmas buyers' guide beside its March issue review, about nine months after the UK launch.",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -16094,12 +16112,18 @@
      "currency": "GBP",
      "date": "1997-04-29",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Wave_Race_64"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+     "note": "Price printed in the magazine's Christmas buyers' guide beside its June issue review, about seven months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Wave_Race_64",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

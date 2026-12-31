@@ -223,3 +223,7 @@ Unclear or did not work as written:
 2027-01-01 00:27 | game-informer-issue-65-september-1998 | read (US; reviews print no prices) | 0 | 0
 2027-01-01 00:27 | Planet_Game_Boy_Autumn_2000 | read (UK; new family; no list prices) | 0 | 0
 2027-01-01 00:27 | playstation-plus-50 | second look; Devil Dice 34.99 differs from the launch review 39.99, both left out | 0 | 1
+2027-01-01 00:30 | Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB | read (UK; Christmas buyers' guide: N64 review prices). VERIFY: Super Mario 64 UK is sourced at 49.99 from after the price cut; this guide prints 59.99 for its March review | 4 | 0
+2027-01-01 00:30 | game-pro-issue-9-april-1990 | read (US; none needed) | 0 | 0
+2027-01-01 00:30 | game-pro-issue-23-june-1991 | read (US; none needed) | 0 | 0
+2027-01-01 00:30 | nintendo-game-zone-03 and -04 | needs page pictures | 0 | 0

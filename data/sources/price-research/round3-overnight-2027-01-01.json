@@ -34,5 +34,53 @@
     "source": "GamePro (US) issue 46, May 1993, review box",
     "url": "https://archive.org/details/game-pro-issue-46-may-1993",
     "note": "Price printed in the magazine's review box (by Sega, \"$54.99, Available April\") around the game's US launch."
+  },
+  {
+    "title": "Turok: Dinosaur Hunter",
+    "platform": "n64",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 69.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+    "url": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+    "note": "Price printed in the magazine's Christmas buyers' guide beside its March issue review, about nine months after the UK launch."
+  },
+  {
+    "title": "Star Wars: Shadows of the Empire",
+    "platform": "n64",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 59.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+    "url": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+    "note": "Price printed in the magazine's Christmas buyers' guide beside its March issue review, about nine months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices."
+  },
+  {
+    "title": "Pilotwings 64",
+    "platform": "n64",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 59.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+    "url": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+    "note": "Price printed in the magazine's Christmas buyers' guide beside its March issue review, about nine months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices."
+  },
+  {
+    "title": "Wave Race 64",
+    "platform": "n64",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 59.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
+    "url": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
+    "note": "Price printed in the magazine's Christmas buyers' guide beside its June issue review, about seven months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices."
   }
 ]
