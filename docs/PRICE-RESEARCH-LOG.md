@@ -125,3 +125,4 @@ Unclear or did not work as written:
 2026-12-31 08:18 | game-pro-issue-145-october-2000 | read (US; review boxes; release-list price pages at the back rejected as a shop advert) | 1 | 0
 2026-12-31 08:18 | playstation-plus-59 | read (UK; review boxes are for games we do not need; price lists are shop adverts) | 0 | 0
 2026-12-31 08:19 | game-pro-issue-146-november-2000 | read (US; review boxes) | 2 | 0
+2026-12-31 08:19 | playstation-plus-60 | read (UK; review boxes are for games we do not need; no price list usable) | 0 | 0
