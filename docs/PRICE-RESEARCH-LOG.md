@@ -146,3 +146,4 @@ Unclear or did not work as written:
 2026-12-31 12:21 | total-issue-19-july-1993 | read (UK; review price boxes are not in the scanned text; only adverts) | 0 | 0
 2026-12-31 12:22 | game-pro-issue-52-november-1993 | read (US; review boxes; Zombies $49.95 box is Addams Family and was rejected; Mega Man IV box scans as $21.50, held) | 5 | 1
 2026-12-31 12:24 | game-pro-issue-40-november-1992 | read (US; review boxes) | 1 | 0
+2026-12-31 12:26 | gbx-02 | read (UK; GBA review boxes scan well as DAMAGE:.£xx.xx, but none for games we need; worth reading more GBX) | 0 | 0
