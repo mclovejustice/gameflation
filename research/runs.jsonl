@@ -55,3 +55,5 @@
 {"when": "2026-12-31T22:30Z", "publication": "CVG", "id": "Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB", "issue": "193", "pages": 132.0, "accepted": 4.0, "requests": 1.0, "method": "text", "reason": "other guide prices unclear or not needed"}
 {"when": "2026-12-31T22:30Z", "publication": "GamePro", "id": "game-pro-issue-9-april-1990", "issue": "9", "pages": 109.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "none needed"}
 {"when": "2026-12-31T22:30Z", "publication": "GamePro", "id": "game-pro-issue-23-june-1991", "issue": "23", "pages": 106.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "none needed"}
+{"when": "2026-12-31T22:31Z", "publication": "CVG", "id": "Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB", "issue": "141", "pages": 116.0, "accepted": 0.0, "requests": 1.0, "method": "layout+text", "reason": "shop adverts only"}
+{"when": "2026-12-31T22:31Z", "publication": "CVG", "id": "Computer_and_Video_Games_Issue_214_1999-09_EMAP_Images_GB", "issue": "214", "pages": 102.0, "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "priced games not needed"}
