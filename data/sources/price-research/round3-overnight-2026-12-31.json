@@ -896,5 +896,19 @@
   "source": "The Guardian, Games, 2 November 2006",
   "url": "https://www.theguardian.com/technology/2006/nov/02/games.guardianweeklytechnologysection",
   "note": "£39.99 printed with the newspaper's review of Pro Evolution Soccer 6 (the UK name), about a week after the UK release."
+ },
+ {
+  "title": "Super R-Type",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "sourceType": "magazine review",
+  "source": "GamePro, issue 28, November 1991",
+  "url": "https://archive.org/details/game-pro-issue-28-november-1991",
+  "note": "Searched: one review box needs confirming.",
+  "heldAmount": 69.95,
+  "heldReason": "The review box scans as $69.95, well above usual Super NES prices; needs a second source."
  }
 ]
