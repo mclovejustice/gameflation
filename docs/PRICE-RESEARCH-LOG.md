@@ -263,3 +263,8 @@ Unclear or did not work as written:
 2027-01-01 04:55 | vgce_90-06 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 04:57 | vgce_90-08 | read (US; review headings; Golden Axe on Master System) | 1 | 0
 2027-01-01 06:16 | game-pro-issue-43-february-1993 | read (US; review boxes; Streets of Rage 2, Super Mario Land 2) | 2 | 0
+2027-01-01 06:18 | game-pro-issue-8-march-1990 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 06:19 | GamePro_Issue_058_May_1994 | read (US; few boxes scan; none for games we need) | 0 | 0
+2027-01-01 06:19 | nintendo-game-zone-06 | needs page pictures | 0 | 0
+2027-01-01 06:19 | nintendo-game-zone-07 | needs page pictures | 0 | 0
+2027-01-01 06:20 | playstation-plus-vol-1-issue-1 | read (UK, Oct 1995; only shop advert prices) | 0 | 0
