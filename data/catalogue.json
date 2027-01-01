@@ -39910,13 +39910,17 @@
      "currency": "USD",
      "date": "2003-01-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-174-march-2003",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 174, March 2003, review box",
+     "note": "Price printed with the magazine's review ($49.99) within about two months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -67180,13 +67184,17 @@
      "currency": "USD",
      "date": "2003-01-22",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-174-march-2003",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 174, March 2003, review box",
+     "note": "Price printed in the magazine's review box (by Tecmo, $49.99) within about two months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",

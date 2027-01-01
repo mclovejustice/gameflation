@@ -378,3 +378,4 @@ Unclear or did not work as written:
 2027-01-01 18:30 | Computer_and_Video_Games_Issue_179_1996-10_EMAP_Images_GB | read (UK; few list prices; none for prices we need) | 0 | 0
 2027-01-01 18:31 | Computer_and_Video_Games_Issue_173_1996-04_EMAP_Images_GB | read (UK; adverts mostly; none for prices we need) | 0 | 0
 2027-01-01 18:32 | game-pro-issue-171-december-2002 | read (US; holiday issue; TimeSplitters 2 box is the PS2 review, not GameCube) | 0 | 0
+2027-01-01 18:34 | game-pro-issue-174-march-2003 | read (US; review boxes; Devil May Cry 2, Dead or Alive Xtreme Beach Volleyball) | 2 | 0
