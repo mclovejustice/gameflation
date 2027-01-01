@@ -1158,7 +1158,7 @@
 "nms-14": {"status": "queued", "date": "1993-11"},
 "nms-21": {"status": "queued", "date": "1994-06"},
 "nms-29": {"status": "queued", "date": "1995-02"},
-"nms-31": {"status": "queued", "date": "1995-04"},
+"nms-31": {"status": "partially-extracted", "date": "1995-04", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 3.0, "note": "Review boxes mostly print TBA; shop advert prices not used"},
 "nms-34": {"status": "queued", "date": "1995-07"},
 "nms-35": {"status": "queued", "date": "1995-08"},
 "nms-38": {"status": "queued", "date": "1995-11"},

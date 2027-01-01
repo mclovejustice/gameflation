@@ -305,3 +305,4 @@ Unclear or did not work as written:
 2027-01-01 12:32 | game-pro-issue-20-march-1991 | read (US; review boxes; Mickey's Dangerous Chase GB) | 1 | 0
 2027-01-01 12:34 | Computer_and_Video_Games_Issue_194_1998-01_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
 2027-01-01 12:35 | Computer_and_Video_Games_Issue_195_1998-02_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
+2027-01-01 12:36 | nms-31 | read (UK; review boxes mostly TBA; shop adverts not used) | 0 | 0
