@@ -1328,7 +1328,7 @@
 "total-issue-22": {"status": "queued", "date": "1993-10"},
 "total-issue-28-april-1994": {"status": "queued", "date": "1994-04"},
 "total-issue-33-september-1994": {"status": "queued", "date": "1994-09"},
-"total-issue-37-january-1995": {"status": "partially-extracted", "date": "1995-01", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 0, "note": "sampled only, review boxes still to be read"},
+"total-issue-37-january-1995": {"status": "fully-extracted", "date": "1995-01", "tool": "layout-1", "last": "2027-01-01", "tries": 2, "accepted": 0, "note": "second look with layout reader: review boxes read (UK); needed games appear only in shop adverts", "again": "layout-1", "requests": 2.0, "minutes": 5.0},
 "total-issue-52-april-1996": {"status": "queued", "date": "1996-04"},
 "total-issue-56-august-1996": {"status": "queued", "date": "1996-08"},
 "ultra-game-players-issue-091-december-1996": {"status": "queued", "date": "1996-12"},
