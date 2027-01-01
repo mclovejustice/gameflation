@@ -199,12 +199,18 @@
      "currency": "GBP",
      "date": "1991-08-29",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 10 months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -464,12 +470,18 @@
      "currency": "GBP",
      "date": "1991-06-27",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dr._Mario"
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about a year after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dr._Mario",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -2423,11 +2435,17 @@
      "date": "1991-06-27",
      "dateSource": "wikipedia",
      "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Nintendo_World_Cup"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about a year after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Nintendo_World_Cup",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -10546,11 +10564,17 @@
      "date": "1992-05",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Chameleon"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 1 month after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Chameleon",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -11364,12 +11388,18 @@
      "currency": "GBP",
      "date": "1991-10",
      "dateSource": "wikipedia",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "note": "No launch price recorded for this territory yet.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 8 months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Phantasy_Star_III",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -12657,12 +12687,18 @@
      "currency": "GBP",
      "date": "1991-11-18",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/ToeJam_%26_Earl"
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 7 months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/ToeJam_%26_Earl",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -17467,12 +17503,18 @@
      "currency": "GBP",
      "date": "1991-10-10",
      "dateSource": "wikipedia",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/F1_Race"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 8 months after the UK launch. The listing says the price includes the four-player adaptor sold with the game.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/F1_Race",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -18789,12 +18831,18 @@
      "currency": "GBP",
      "date": "1992-04-23",
      "dateSource": "wikipedia",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_R.C._Pro-Am"
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 2 months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_R.C._Pro-Am",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -28727,13 +28775,17 @@
      "currency": "GBP",
      "date": "1992-03",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "The UK release was covered by Mean Machines in March 1992; no launch price was found. Some databases list a 1991 European/PAL release."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 3 months after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -29023,13 +29075,17 @@
      "currency": "GBP",
      "date": "1991-05-30",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL release dated 30 May 1991; a UK launch price was not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about a year after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -29590,13 +29646,17 @@
      "currency": "GBP",
      "date": "1991-07-25",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "European PAL release dated 25 July 1991; a UK launch price was not located."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 11 months after the UK launch. It is listed under the European name Blue Shadow.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -60847,13 +60907,17 @@
      "currency": "GBP",
      "date": "1992-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 3 months after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -63224,13 +63288,17 @@
      "currency": "GBP",
      "date": "1991-12-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Sega Retro lists £39.99 for UK but gives no citation, so not used."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 6 months after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -68839,13 +68907,17 @@
      "currency": "GBP",
      "date": "1991-11-18",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 7 months after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -69859,13 +69931,17 @@
      "currency": "GBP",
      "date": "1991-11",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 24.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 7 months after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -70293,13 +70369,17 @@
      "currency": "GBP",
      "date": "1991-06",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price has not been found yet."
+     "amount": 19.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/console-xs-01",
+     "sourceType": "magazine",
+     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about a year after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

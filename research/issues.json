@@ -425,7 +425,7 @@
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_90_July_1996": {"status": "queued", "date": "1996-07"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_91_August_1996": {"status": "queued", "date": "1996-08"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_92_September_1996": {"status": "queued", "date": "1996-09"},
-"console-xs-01": {"status": "queued", "date": null},
+"console-xs-01": {"status": "fully-extracted", "date": "1992-06", "last": "2027-01-01", "tries": 1, "accepted": 16, "tool": "layout-1", "requests": 2.0, "minutes": 5.0, "note": "June/July 1992; full A to Z guide with UK prices for Mega Drive, Master System, Game Gear, NES and Game Boy; imports unpriced; last pages are shop adverts"},
 "console-xs-02": {"status": "queued", "date": null},
 "console-xs-03": {"status": "queued", "date": null},
 "console-xs-04": {"status": "queued", "date": null},

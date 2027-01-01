@@ -270,3 +270,4 @@ Unclear or did not work as written:
 2027-01-01 06:20 | playstation-plus-vol-1-issue-1 | read (UK, Oct 1995; only shop advert prices) | 0 | 0
 2027-01-01 06:21 | Computer_and_Video_Games_Issue_215_1999-10_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
 2027-01-01 06:22 | game-pro-issue-1-may-june-1989 | read (US; no game list prices) | 0 | 0
+2027-01-01 06:25 | console-xs-01 | read (UK, June/July 1992; full software guide with list prices); disagrees with two verified prices, left as they are: Ninja Gaiden NES 34.99 vs 39.99, Castlevania: The Adventure 24.99 vs 19.99 | 16 | 0
