@@ -357,3 +357,4 @@ Unclear or did not work as written:
 2027-01-01 16:18 | search: Guardian and Independent game reviews (UK, role=sources) | new source found; 51 pages read, 182 prices archived | 11 | 5
 2027-01-01 16:20 | search: more Guardian and Independent reviews (UK, role=sources) | 26 more pages read, 74 prices archived | 3 | 0
 2027-01-01 16:31 | game-pro-issue-164-may-2002 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 16:31 | Computer_and_Video_Games_Issue_185_1997-04_EMAP_Images_GB | read (UK; adverts only; none for games we need) | 0 | 0
