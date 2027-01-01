@@ -837,7 +837,7 @@
 "game-pro-issue-197-february-2005": {"status": "queued", "date": "2005-02"},
 "game-pro-issue-198-march-2005": {"status": "queued", "date": "2005-03"},
 "game-pro-issue-199-april-2005": {"status": "queued", "date": "2005-04"},
-"game-pro-issue-20-march-1991": {"status": "fully-extracted", "date": "1991-03", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read"},
+"game-pro-issue-20-march-1991": {"status": "fully-extracted", "date": "1991-03", "last": "2027-01-01", "tries": 2, "accepted": 1, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; Mickey's Dangerous Chase (GB) $29.95"},
 "game-pro-issue-200-may-2005": {"status": "queued", "date": "2005-05"},
 "game-pro-issue-201-june-2005": {"status": "queued", "date": "2005-06"},
 "game-pro-issue-205-october-2005": {"status": "queued", "date": "2005-10"},
