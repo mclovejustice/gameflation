@@ -368,3 +368,5 @@ Unclear or did not work as written:
 2027-01-01 18:19 | Computer_and_Video_Games_Issue_169_1995-12_EMAP_Images_GB | read (UK; 67 catalogue matches, none for prices we need) | 0 | 0
 2027-01-01 18:19 | Computer_and_Video_Games_Issue_178_1996-09_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
 2027-01-01 18:21 | Playstation2OfficialMagazineUK033 | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:22 | Computer_and_Video_Games_Issue_171_1996-02_EMAP_Images_GB | read (UK; 34 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:23 | Computer_and_Video_Games_Issue_172_1996-03_EMAP_Images_GB | read (UK; 33 catalogue matches, none for prices we need) | 0 | 0
