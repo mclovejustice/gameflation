@@ -7784,6 +7784,83 @@
    ]
   },
   {
+   "id": "street-fighter-ii-snes",
+   "title": "Street Fighter II",
+   "platform": "snes",
+   "year": 1992,
+   "aliases": [
+    "SF2",
+    "SFII",
+    "Street Fighter 2",
+    "Street Fighter II: The World Warrior"
+   ],
+   "genre": "Fighting",
+   "publisher": "Capcom",
+   "rating": 5,
+   "sales": "6.3M",
+   "desc": null,
+   "art": "/art/snes/Street Fighter II (USA).webp",
+   "releases": [
+    {
+     "region": "US",
+     "regionName": "North America",
+     "currency": "USD",
+     "date": "1992-07-15",
+     "dateSource": "wikipedia",
+     "amount": 74.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.vault1541.com/2022/11/1992-electronics-boutique-holiday.html",
+     "note": "$74.99 in Electronics Boutique's 1992 holiday catalog, a few months after release. Wikipedia gives the same retail price. Shops varied: the same chain's August 1992 catalog had it at $77.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+     "sourceType": "contemporary shop catalogue",
+     "source": "Electronics Boutique holiday catalog, 1992 (scan at Vault 1541)",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/street-fighter-ii-2027-01-01.json"
+     }
+    },
+    {
+     "region": "UK",
+     "regionName": "United Kingdom",
+     "currency": "GBP",
+     "date": "1992-10",
+     "dateSource": "wikipedia",
+     "amount": 64.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.computinghistory.org.uk/det/39432/Street%20Fighter%20II/",
+     "note": "The museum's entry for the game gives the UK launch price as £64.99. This is a later record, not an advert from the time.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+     "sourceType": "museum catalogue entry",
+     "source": "The Centre for Computing History, Cambridge",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/street-fighter-ii-2027-01-01.json"
+     }
+    },
+    {
+     "region": "JP",
+     "regionName": "Japan",
+     "currency": "JPY",
+     "date": "1992-06-10",
+     "dateSource": "wikipedia",
+     "amount": 9800,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "http://tk-nz.game.coocan.jp/gamedatabase/software/DB_NTC2_SFC1992.html",
+     "note": "¥9,800 in a Japanese software list. This is a later database, not an advert or price list from the time.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+     "sourceType": "retro game database",
+     "source": "GAME Data Room: ストリートファイターII STREET FIGHTER II The World Warrior",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/street-fighter-ii-2027-01-01.json"
+     }
+    }
+   ]
+  },
+  {
    "id": "street-fighter-ii-turbo-snes",
    "title": "Street Fighter II Turbo",
    "platform": "snes",

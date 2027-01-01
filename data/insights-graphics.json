@@ -2,12 +2,12 @@
  "note": "Written by scripts/insights-graphics.js. Do not edit.",
  "graphics": {
   "prices-over-time": {
-   "hash": "891d1b10d64d5321",
+   "hash": "234d906e03cf48e3",
    "w": 1080,
    "h": 1252
   },
   "prices-by-decade": {
-   "hash": "25b1e2a6320838cb",
+   "hash": "cf8266d0fb714bc9",
    "w": 1080,
    "h": 1077
   },
@@ -27,17 +27,17 @@
    "h": 951
   },
   "prices-by-console": {
-   "hash": "97db208a6678d58a",
+   "hash": "34592a1ee5680d51",
    "w": 1080,
    "h": 1108
   },
   "prices-by-genre": {
-   "hash": "51f0670e9097b730",
+   "hash": "7b63add54ccfdb08",
    "w": 1080,
    "h": 1268
   },
   "prices-by-publisher": {
-   "hash": "5652835186811b5e",
+   "hash": "416aff077d850403",
    "w": 1080,
    "h": 1102
   },
@@ -47,7 +47,7 @@
    "h": 1006
   },
   "hours-of-work": {
-   "hash": "1642054ea470d568",
+   "hash": "60ddba601c80b3b3",
    "w": 1080,
    "h": 694
   },
@@ -62,17 +62,17 @@
    "h": 1222
   },
   "cost-of-getting-started": {
-   "hash": "bc7fcfa1eab0e14f",
+   "hash": "7c91c2be32d187c0",
    "w": 1080,
    "h": 1112
   },
   "most-affordable-generation": {
-   "hash": "faef45d320d0bef9",
+   "hash": "26a6c64870864231",
    "w": 1080,
    "h": 933
   },
   "card": {
-   "hash": "891d1b10d64d5321",
+   "hash": "234d906e03cf48e3",
    "w": 1200,
    "h": 630
   }

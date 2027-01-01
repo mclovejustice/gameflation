@@ -2118,6 +2118,23 @@
    "checksum": "95ba682d3bceadd1"
   },
   {
+   "id": "street-fighter-ii-snes",
+   "title": "Street Fighter II",
+   "platform": "snes",
+   "asset": "/art/snes/Street Fighter II (USA).webp",
+   "status": "reused",
+   "reason": null,
+   "source": "libretro-thumbnails: Street Fighter II (USA), SNES",
+   "licence": "not recorded — needs rights review before reuse outside the site",
+   "credit": null,
+   "lastAttempt": "2026-12-31",
+   "type": "png",
+   "width": 480,
+   "height": 341,
+   "bytes": 71554,
+   "checksum": "534f6dc015007834"
+  },
+  {
    "id": "street-fighter-ii-turbo-snes",
    "title": "Street Fighter II Turbo",
    "platform": "snes",
