@@ -15079,12 +15079,18 @@
      "currency": "GBP",
      "date": "2000-11-03",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Tennis"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2000/nov/09/onlinesupplement8",
+     "note": "Price printed with the newspaper's review (\"£44.99 Camelot/Nintendo\"), in the week after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Tennis",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 9 November 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -15267,12 +15273,18 @@
      "currency": "GBP",
      "date": "2001-10-05",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2001/nov/01/games.shopping",
+     "note": "Price printed with the newspaper's review (\"Nintendo £49.99 N64\"), about four weeks after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 1 November 2001",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -16917,11 +16929,17 @@
      "date": "1999-10-05",
      "dateSource": "wikipedia",
      "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/1999/sep/30/onlinesupplement15",
+     "note": "Price printed with the newspaper's review (\"Game Boy Colour £24.99 Nintendo\"), a few days before the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 30 September 1999",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -17488,12 +17506,18 @@
      "currency": "GBP",
      "date": "2000-10-06",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball"
+     "amount": 26.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-reviews-637863.html",
+     "note": "Price printed with the newspaper's review (\"Nintendo, £26.99\"), in the week of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games Reviews\", 2 October 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -18208,11 +18232,17 @@
      "date": "2000-04-14",
      "dateSource": "wikipedia",
      "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Wario_Land_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2000/may/25/onlinesupplement5",
+     "note": "Price printed with the newspaper's review (\"Game Boy Color £24.99 Nintendo\"), about six weeks after the UK launch. The Independent of 21 May 2000 printed the same price.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Wario_Land_3",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 25 May 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -20389,12 +20419,18 @@
      "currency": "GBP",
      "date": "1997-11-17",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.the-independent.com/life-style/console-review-final-fantasy-vii-sony-playstation-1288471.html",
+     "note": "Price printed at the end of the newspaper's review (\"On release, pounds 44.99\"), about a month after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+     "sourceType": "newspaper",
+     "source": "The Independent, console review, 13 December 1997",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -22180,12 +22216,18 @@
      "currency": "GBP",
      "date": "2000-09-29",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-reviews-701332.html",
+     "note": "Price printed with the newspaper's PlayStation review (\"Activision, £29.99\"), just before the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games Reviews\", 10 September 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -23428,11 +23470,17 @@
      "currency": "GBP",
      "date": "2000",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-reviews-637863.html",
+     "note": "Price printed with the newspaper's PlayStation review (\"Activision, £29.99\"), around the UK launch.",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games Reviews\", 2 October 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -26122,12 +26170,18 @@
      "currency": "GBP",
      "date": "2000-11-24",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_2"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2000/nov/30/shopping.christmas2000",
+     "note": "Price printed with the newspaper's review (\"Sony PlayStation £29.99 Capcom/Virgin\"), in the week after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_2",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 30 November 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -34670,13 +34724,17 @@
      "currency": "GBP",
      "date": "2002-11-08",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/video-games-ratchet-clank-dancing-stage-party-edition-yoshi-s-island-127298.html",
+     "sourceType": "newspaper",
+     "source": "The Independent, video games reviews, 11 November 2002",
+     "note": "Price printed with the newspaper's review (\"PS2 (SCEE) £39.99\"), in the week of the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -67072,13 +67130,17 @@
      "currency": "GBP",
      "date": "2003-03-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-dead-or-alive-xtreme-beach-volleyball-the-legend-of-zelda-a-link-to-the-past-steel-battalion-devil-may-cry-2-592553.html",
+     "sourceType": "newspaper",
+     "source": "The Independent, games reviews, 29 March 2003",
+     "note": "Price printed with the newspaper's Xbox review (£39.99), at the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
