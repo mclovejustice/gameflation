@@ -248,3 +248,4 @@ Unclear or did not work as written:
 2027-01-01 04:28 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_60_Jan_1994 | read (US; few product info boxes scan; none for games we need) | 0 | 0
 2027-01-01 04:30 | vgce_92-12 | read (US; review headings; Sonic 2 heading confirms 54.99; none for games we need) | 0 | 0
 2027-01-01 04:30 | vgce_93-01 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:31 | vgce_93-02 | read (US; review headings; none for games we need) | 0 | 0
