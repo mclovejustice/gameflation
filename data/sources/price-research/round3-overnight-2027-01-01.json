@@ -384,5 +384,29 @@
     "source": "Console XS (UK), issue 1, June/July 1992, software guide",
     "url": "https://archive.org/details/console-xs-01",
     "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about 2 months after the UK launch."
+  },
+  {
+    "title": "Twisted Metal 2",
+    "platform": "ps1",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 44.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "PlayStation Plus (UK), volume 2 issue 6, early 1997, information box beside the article",
+    "url": "https://archive.org/details/playstation-plus-vol-2-issue-6",
+    "note": "Price printed in the box beside the magazine's article on the game (Sony, release March), around the time of the UK launch."
+  },
+  {
+    "title": "Jet Moto",
+    "platform": "ps1",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 44.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "PlayStation Plus (UK), volume 2 issue 6, early 1997, information box beside the article",
+    "url": "https://archive.org/details/playstation-plus-vol-2-issue-6",
+    "note": "Price printed in the box beside the magazine's article on the game, listed under its European name Jet Rider (Sony, release March), around the time of the UK launch."
   }
 ]

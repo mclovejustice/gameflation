@@ -274,3 +274,5 @@ Unclear or did not work as written:
 2027-01-01 06:27 | console-xs-02 | read (UK; no price guide; adverts only or games not needed) | 0 | 0
 2027-01-01 06:27 | console-xs-03 | read (UK; no price guide; adverts only or games not needed) | 0 | 0
 2027-01-01 06:28 | console-xs-04 | read (UK, Christmas 1992; no price guide) | 0 | 0
+2027-01-01 06:29 | game-pro-issue-78-january-1996 | read (US; none for games we need) | 0 | 0
+2027-01-01 06:30 | playstation-plus-vol-2-issue-6 | read (UK, early 1997; article boxes print list prices) | 2 | 0
