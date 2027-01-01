@@ -2,6 +2,24 @@
  "_about": "Magazine families. match = pattern on the archive.org id (first match wins). platforms = catalogue keys it covers. Used by scripts/research/issues.py.",
  "series": [
   {
+   "name": "The Games Machine",
+   "match": "(?i)^thegamesmachine",
+   "region": "UK",
+   "platforms": "nes,sms,genesis,gb"
+  },
+  {
+   "name": "Computer Entertainer",
+   "match": "(?i)^computer[-_]entertainer",
+   "region": "US",
+   "platforms": "nes,sms,genesis,gb,gg"
+  },
+  {
+   "name": "VideoGames (L.F.P.)",
+   "match": "(?i)^video[-_]games[-_]the[-_]ultimate",
+   "region": "US",
+   "platforms": "snes,nes,genesis,gb,gg"
+  },
+  {
    "name": "Mean Machines Sega",
    "match": "(?i)^mean[-_]machines[-_]sega",
    "region": "UK",
@@ -146,6 +164,7 @@
    "region": "UK",
    "platforms": "genesis,sms,gg,saturn"
   },
+  {"name": "MEGA", "match": "^mega-issue-", "region": "UK", "platforms": "genesis"},
   {
    "name": "MegaTech",
    "match": "^mega-?tech",

@@ -31,6 +31,15 @@
   },
   "Pokémon": {
    "Lighting": "Paladone and Etsy pages would not load on 29 Dec; not yet researched"
+  },
+  "Kirby": {
+   "Drinkware": "No Kirby mug or light found in stock on 1 Jan 2027 (Paladone shop did not load)"
+  },
+  "Crash Bandicoot": {
+   "Lights": "Paladone Aku Aku icon light discontinued; nothing non-figure in stock (1 Jan 2027)"
+  },
+  "Portal": {
+   "All": "Every official Portal item found was discontinued or sold out (1 Jan 2027)"
   }
  },
  "passes": [
@@ -61,6 +70,10 @@
   {
    "date": "2026-12-29",
    "what": "Figures pass from live store listings: Jada Street Fighter line, NECA TMNT arcade sets, Bring Arts Cloud, Dark Horse and Weta Lara Croft, Youtooz Crash, McFarlane Doom, figma Samus, Jada Mega Man, Jakks Mario. Marketplace-only listings (Temu, AliExpress, eBay) were used to confirm a product exists, never for its price band. Found nothing suitable in stock for Castlevania or Mortal Kombat figures."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Monthly gift research, January 2027: 60 gifts added (1316 to 1376). Franchise gaps (Banjo-Kazooie, Spyro, The Elder Scrolls, Stardew Valley, Tekken, Half-Life, GoldenEye 007, Castlevania, Metroid and Kirby plush, Fallout and Doom drinkware), vinyl soundtracks (Music went from 1 to 9), the January 2027 LEGO Super Mario minifigure sets, Divoom pixel displays and new hardware. Every gift was read on a maker or retailer page that day. Amazon pages would not load, so no product codes were added. Matrix, backlog and rejected list are in Drive: Claude and Chat > Gameflation > Monthly Gift Research. Same-day follow-up in a real browser: all 60 pictures opened (six swapped for better photos), every Fangamer, Laced Records, Youtooz and 8BitDo item confirmed on sale or on pre-order, none removed, and seven held-back gifts added (1376 to 1383). Amazon product codes still not checked."
   }
  ]
 }

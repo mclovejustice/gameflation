@@ -1,6 +1,6 @@
 # What each of the 12 daily runs does (Sofia time)
 
-One scheduled task, one run at a time, so runs never compete. Roles come from the hour the run starts. If a role has nothing to do, do an EXTRACT run.
+One scheduled task, one run at a time, so runs never compete. **Start every run with `python3 scripts/research/role.py` and do the role it prints.** It reads the table below by the hour, and changes three slots when the magazines dry up (see "When the magazines dry up"). If a role has nothing to do, do an EXTRACT run.
 
 | Start | Role | Why this many |
 | --- | --- | --- |
@@ -14,11 +14,19 @@ One scheduled task, one run at a time, so runs never compete. Roles come from th
 
 ChatGPT's plan had 3 runs a day on Japanese sources. Japan reached 83% on 31 December from complete lists, so that time goes to the UK and US.
 
+## When the magazines dry up
+Dan's rule, 31 December 2026: there must always be a hunt for new sources, and it grows when we need it.
+- When the last 30 magazine issues give fewer than 15 prices, 02:13, 12:13 and 20:13 stop reading magazines and hunt for sources, US, UK, US. With the two fixed SOURCES runs that makes five hunts a day.
+- When a source run brings in 10 prices or more, those three slots finish that source first. When it is used up and the magazines are still dry, they go back to hunting.
+- This only works if runs are logged properly: **every SOURCES run adds `role=sources` to its `evidence.py log` line, one line per source tested, `accepted=0` when it gave nothing.** EXPERIMENT runs add `role=experiment`.
+
 ## EXTRACT
 `python3 scripts/research/issues.py next US 4`, then `next UK 4`. Read them in that order. The list already weighs what each series has paid, how many missing prices the issue could fill, top-100 games, and one exploration pick in four. Don't read an issue it doesn't offer.
 
 ## SOURCES
-Find things that print many prices at once: publisher catalogues, distributor and trade price lists, trade papers (Playthings, Leisure Line, CTW, MCV), annual buying guides, encyclopaedias, review indexes with prices, release schedules. Up to 20 searches. Test the best one or two. **US runs start with the newspaper columns** in `docs/PRICE-SOURCES-MORE.md`: 53 articles gave 33 prices with no scans. Record each in `docs/PRICE-SOURCES-MORE.md`: address, games, platforms, region, price type, reliability, access, how hard to extract, likely missing prices filled, overlap. Extract a good one whole. Five runs in a row with nothing: say so in this file and make that slot EXTRACT.
+Find things that print many prices at once: publisher catalogues, distributor and trade price lists, trade papers (Playthings, Leisure Line, CTW, MCV), annual buying guides, encyclopaedias, review indexes with prices, release schedules. Up to 20 searches. Test the best one or two. **US runs start with the newspaper columns** in `docs/PRICE-SOURCES-MORE.md`: 53 articles gave 33 prices with no scans. Record each in `docs/PRICE-SOURCES-MORE.md`: address, games, platforms, region, price type, reliability, access, how hard to extract, likely missing prices filled, overlap. Extract a good one whole. Log it with `role=sources`.
+
+**Change the hunting ground each time.** First read "Hunting grounds" at the end of `docs/PRICE-SOURCES-MORE.md`, take the one tried longest ago (never tried comes first) and update its line when you finish. Never repeat a search that is already listed as empty. Nothing found five times running means new ground is needed, not fewer hunts: add two new ideas to the list. A new magazine family goes into the register with `issues.py`, so the EXTRACT runs pick it up.
 
 ## SECOND LOOK
 `python3 scripts/research/issues.py retry 8`. Use the private cache first (below). Try the other upload of the same issue if the register has an `alt`. If position reading still fails and the series is known to print prices, open the price pages as pictures.

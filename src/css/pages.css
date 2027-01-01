@@ -19,6 +19,7 @@
 .gf-crumbs a{color:var(--text2)}
 .gf-sub{color:var(--text3);margin:0 0 12px}
 .gf-answer{font-size:17px;color:var(--text);background:var(--price-bg);border:1px solid var(--border);border-left:1px solid var(--border-strong);padding:12px 14px;border-radius:var(--radius);margin:10px 0}
+h2.gf-q{font-size:18px;line-height:1.35;margin:14px 0 0;text-transform:none;letter-spacing:0;border:0;padding:0}
 .gf-answer b{color:var(--text)}
 .gf-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
 .gf-toast{font-size:12px;color:var(--green)}

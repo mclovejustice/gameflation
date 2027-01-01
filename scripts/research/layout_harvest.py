@@ -122,7 +122,9 @@ def harvest(pages, region):
             last = 0
             for m in PRICE[region].finditer(s['t']):
                 t, how = titled(p, s, s['t'][last:m.start()]); last = m.end()
-                pence = m[4]; clean = bool(m[1] and m[1] != 'E') and pence in ('99', '95', '00', '50', '49')
+                pence = m[4]
+                if not float(f'{m[3]}.{pence}'): continue  # £00.00 is a scan artefact, not a price
+                clean = bool(m[1] and m[1] != 'E') and pence in ('99', '95', '00', '50', '49')
                 out.append({'printed': re.sub(r'\s+', ' ', t).strip()[:90], 'amount': float(f'{m[3]}.{pence}'), 'raw': m[0].strip(), 'scanPage': p['n'], 'cls': k, 'how': how,
                             'conf': 'high' if clean and k in ('CRITICAL', 'HIGH') and 'biggest' not in how else 'medium' if clean else 'low', 'ctx': s['t'][:160]})
     return out

@@ -186,3 +186,110 @@ Unclear or did not work as written:
 2026-12-31 18:25 | Mean_Machines_Issue_12_1991-09_EMAP_Images_GB | read (UK; review boxes; Road Rash box lost its last digit and is held; other boxes are for games we do not need) | 0 | 0
 2026-12-31 18:26 | nms23 | read (UK; review boxes; priced boxes are for games we do not need; Donkey Kong Game Boy box prints 24.99, ours is already sourced) | 0 | 0
 2026-12-31 18:27 | Video_Games_Computer_Entertainment_Issue_53_June_1993 | read (US; review headers print the price after 'For the'; other priced games are not ones we need) | 1 | 0
+2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
+2026-12-31 20:17 | game-pro-issue-35-june-1992 | read (US; review boxes) | 1 | 0
+2026-12-31 20:18 | GamePro_Issue_056_March_1994 | read (US; no priced review boxes in the scanned text) | 0 | 0
+2026-12-31 20:19 | vgce_92-05 | read (US; review headers; none needed; Desert Strike 49.95 agrees) | 0 | 0
+2026-12-31 20:23 | vgce_92-06 | read (US; review headers; none needed; Splatterhouse 2 54.95 agrees) | 0 | 0
+2026-12-31 20:24 | Computer_and_Video_Games_Issue_190_1997-09_EMAP_Images_GB | read (UK; few list prices; a passing GoldenEye 59.99 remark, ours is sourced at 49.99, left) | 0 | 0
+2026-12-31 20:25 | sega-pro-issue-036-september-1994 | read (UK; only shop adverts in the scanned text) | 0 | 0
+2026-12-31 20:27 | playstation-plus-32 | second look with word positions; A to Z games guide | 1 | 0
+2026-12-31 20:28 | playstation-plus-36 | second look with word positions; A to Z games guide; Parappa 29.99 not used (a year after launch) | 1 | 0
+2026-12-31 20:28 | playstation-plus-38 | no archive.org item under this id | 0 | 0
+2026-12-31 20:29 | playstation-plus-37 | second look with word positions; needed A to Z prices drifted | 0 | 0
+2026-12-31 20:30 | N-Force_Issue_01_The_Lawnmower_Man_Ticket_Compos | upload holds only an insert card | 0 | 0
+2026-12-31 20:32 | sega-force-mega-1-august-1993 | read (UK; no list prices for games) | 0 | 0
+2026-12-31 20:33 | GamePro_Issue_106_Volume_09_Number_07_1997-07_IDG_Publishing_US | scan yields almost no prices; held Star Fox 64 price not checked | 0 | 0
+2026-12-31 20:35 | game-pro-issue-039-october-1992 | read (US; review boxes; none for games we need) | 0 | 0
+2026-12-31 20:36 | playstation-plus-42 | second look; review boxes, none for games we need | 0 | 0
+2026-12-31 22:19 | super-gamer-presents-the-complete-nintendo-a-z-of-games | experiment (UK; A to Z of reviews with PRICE boxes; none for games we need) | 0 | 0
+2026-12-31 22:19 | super-pro-issue-13-december-1993 | experiment (UK; review boxes: Plok; a news-page price chart held until its heading is seen; removed a junk £00.00 archive line that was failing the tests) | 1 | 5
+2026-12-31 22:23 | megatech-29 | experiment (UK; new family: Game Index buyers' guide with a price per game; errors found, so doubtful ones held) | 5 | 5
+2026-12-31 22:23 | megatech25 | experiment (UK; same guide; Mortal Kombat; shop RRP column used only as a check) | 1 | 0
+2026-12-31 22:27 | game-pro-issue-26-september-1991 | read (US; review boxes; none for games we need) | 0 | 0
+2026-12-31 22:28 | mega-tech-uk-06 | read (UK; review boxes; game index has no prices yet at this date; none for games we need) | 0 | 0
+2026-12-31 22:28 | mega-tech-uk-11 | read (UK; review boxes and shop adverts; Phantasy Star II 49.99 too long after launch) | 0 | 1
+2026-12-31 22:29 | game-pro-issue-127-april-1999 | second look with word positions (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 00:19 | game-pro-issue-4-november-1989 | read (US; no game list prices printed) | 0 | 0
+2027-01-01 00:19 | game-pro-issue-27-october-1991 | read (US; review boxes; Streets of Rage) | 1 | 0
+2027-01-01 00:20 | GamePro_Issue_064_November_1994 | second look (US; boxes scan badly; none for games we need) | 0 | 0
+2027-01-01 00:20 | egm-2-issue-03-september-1994 | read (US; shop adverts only) | 0 | 0
+2027-01-01 00:20 | Computer_and_Video_Games_Issue_189_1997-08_EMAP_Images_GB | read (UK; no list prices) | 0 | 0
+2027-01-01 00:20 | N-Force_Issue_02_6th_International_Computer_Show_Advert_Coupon | upload holds only a coupon | 0 | 0
+2027-01-01 00:20 | nintendo-game-zone-01 and -02 | needs page pictures | 0 | 0
+2027-01-01 00:23 | game-pro-issue-46-may-1993 | read (US; review boxes; Batman Returns, X-Men) | 2 | 0
+2027-01-01 00:23 | game-pro-issue-10-may-1990 | read (US; none needed) | 0 | 0
+2027-01-01 00:23 | GamePro_Issue_057_April_1994 | read (US; boxes scan badly) | 0 | 0
+2027-01-01 00:27 | game-informer-issue-65-september-1998 | read (US; reviews print no prices) | 0 | 0
+2027-01-01 00:27 | Planet_Game_Boy_Autumn_2000 | read (UK; new family; no list prices) | 0 | 0
+2027-01-01 00:27 | playstation-plus-50 | second look; Devil Dice 34.99 differs from the launch review 39.99, both left out | 0 | 1
+2027-01-01 00:30 | Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB | read (UK; Christmas buyers' guide: N64 review prices). VERIFY: Super Mario 64 UK is sourced at 49.99 from after the price cut; this guide prints 59.99 for its March review | 4 | 0
+2027-01-01 00:30 | game-pro-issue-9-april-1990 | read (US; none needed) | 0 | 0
+2027-01-01 00:30 | game-pro-issue-23-june-1991 | read (US; none needed) | 0 | 0
+2027-01-01 00:30 | nintendo-game-zone-03 and -04 | needs page pictures | 0 | 0
+2027-01-01 00:31 | Computer_and_Video_Games_Issue_141_1993-08_EMAP_Images_GB | read (UK; shop adverts only) | 0 | 0
+2027-01-01 00:31 | Computer_and_Video_Games_Issue_214_1999-09_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 00:35 | mega-tech-26 | read (UK; buyers guide repeats issue 29; held prices stay held) | 0 | 0
+2027-01-01 00:35 | Total_Game_Boy_Issue_01 | read (UK; new family; review PRICE boxes; none for games we need) | 0 | 0
+2027-01-01 00:35 | playstation-plus-52 | second look; nothing new | 0 | 0
+2027-01-01 00:39 | game-pro-issue-3-september-october-1989-600dpi | read (US; no game list prices) | 0 | 0
+2027-01-01 00:39 | game-pro-issue-74-september-1995 | read (US; none needed; Rayman box is the Jaguar version) | 0 | 0
+2027-01-01 00:39 | GamePro_Issue_108_July_1998 | read (US; boxes scan badly) | 0 | 0
+2027-01-01 00:39 | ultra-game-players-issue-111-june-1998 | read (US; new family; reviews print no prices) | 0 | 0
+2027-01-01 00:39 | Computer_and_Video_Games_Issue_199_1998-06_EMAP_Images_GB | read (UK; none needed) | 0 | 0
+2027-01-01 00:39 | Computer_and_Video_Games_Issue_198_1998-05_EMAP_Images_GB | read (UK; Wario Land II review price unreadable) | 0 | 0
+2027-01-01 02:21 | web search (US newspaper columns: LA Times/AP, Chicago Tribune, Deseret News, Orlando Sentinel, Sun-Sentinel, Spokesman-Review) | source hunt; new readings archived, nothing for a missing price. 1080 Snowboarding: LA Times 6 April 1998 prints 59.99, ours is sourced at 49.99, left. Mortal Kombat Genesis stays held | 0 | 0
+2027-01-01 04:20 | total-issue-37-january-1995 | second look (UK; review boxes; needed games only in shop adverts) | 0 | 0
+2027-01-01 04:21 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_56_Sept_1993 | read (US; review headings; Street Fighter II Turbo) | 1 | 0
+2027-01-01 04:23 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_57_Oct_1993 | read (US; product info boxes; Super Bomberman held as a possible adapter bundle; Lost Vikings box is the PC version) | 0 | 1
+2027-01-01 04:25 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_61_February_1994 | read (US; few product info boxes scan; none for games we need) | 0 | 0
+2027-01-01 04:27 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_59_Dec_1993 | read (US; few product info boxes scan; none for games we need) | 0 | 0
+2027-01-01 04:28 | video-games-the-ultimate-gaming-magazine-issue-69-october-1994 | read (US; review prices not in the scanned text) | 0 | 0
+2027-01-01 04:28 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_60_Jan_1994 | read (US; few product info boxes scan; none for games we need) | 0 | 0
+2027-01-01 04:30 | vgce_92-12 | read (US; review headings; Sonic 2 heading confirms 54.99; none for games we need) | 0 | 0
+2027-01-01 04:30 | vgce_93-01 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:31 | vgce_93-02 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:34 | vgce_92-07 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:39 | Video_Games_Computer_Entertainment_Issue_52_May_1993 | read (US; review headings; Pocky & Rocky) | 1 | 0
+2027-01-01 04:41 | video-games-computer-entertainment-april-1993 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:43 | video-games-computer-entertainment-march-1993 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:44 | vgce_91-09 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:46 | vgce_91-11 | read (US; review headings; Mega Man: Dr. Wily's Revenge) | 1 | 0
+2027-01-01 04:47 | vgce_90-11 | read (US; review headings; Final Fantasy) | 1 | 0
+2027-01-01 04:50 | vgce_90-09 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:51 | video-games-computer-entertainment-april-1990 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:53 | video-games-computer-entertainment-issue-12-january-1990 | read (US; only two review headings with prices scan; none for games we need) | 0 | 0
+2027-01-01 04:54 | vgce_92-03 | read (US; review headings; The Lucky Dime Caper) | 1 | 0
+2027-01-01 04:55 | vgce_90-06 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:57 | vgce_90-08 | read (US; review headings; Golden Axe on Master System) | 1 | 0
+2027-01-01 06:16 | game-pro-issue-43-february-1993 | read (US; review boxes; Streets of Rage 2, Super Mario Land 2) | 2 | 0
+2027-01-01 06:18 | game-pro-issue-8-march-1990 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 06:19 | GamePro_Issue_058_May_1994 | read (US; few boxes scan; none for games we need) | 0 | 0
+2027-01-01 06:19 | nintendo-game-zone-06 | needs page pictures | 0 | 0
+2027-01-01 06:19 | nintendo-game-zone-07 | needs page pictures | 0 | 0
+2027-01-01 06:20 | playstation-plus-vol-1-issue-1 | read (UK, Oct 1995; only shop advert prices) | 0 | 0
+2027-01-01 06:21 | Computer_and_Video_Games_Issue_215_1999-10_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 06:22 | game-pro-issue-1-may-june-1989 | read (US; no game list prices) | 0 | 0
+2027-01-01 06:25 | console-xs-01 | read (UK, June/July 1992; full software guide with list prices); disagrees with two verified prices, left as they are: Ninja Gaiden NES 34.99 vs 39.99, Castlevania: The Adventure 24.99 vs 19.99 | 16 | 0
+2027-01-01 06:27 | console-xs-02 | read (UK; no price guide; adverts only or games not needed) | 0 | 0
+2027-01-01 06:27 | console-xs-03 | read (UK; no price guide; adverts only or games not needed) | 0 | 0
+2027-01-01 06:28 | console-xs-04 | read (UK, Christmas 1992; no price guide) | 0 | 0
+2027-01-01 06:29 | game-pro-issue-78-january-1996 | read (US; none for games we need) | 0 | 0
+2027-01-01 06:30 | playstation-plus-vol-2-issue-6 | read (UK, early 1997; article boxes print list prices) | 2 | 0
+2027-01-01 06:31 | mega-tech-27 | read (UK, early 1994; Game Index with prices) | 2 | 0
+2027-01-01 06:33 | mega-tech-36-1994-12 | read (UK; price index; NBA Jam £44.99 there not used) | 0 | 0
+2027-01-01 06:33 | mega-issue-22-july-1994 | read (UK; chart with prices; NBA Jam) | 1 | 0
+2027-01-01 06:35 | mega-issue-10-july-1993 | read (UK; chart with prices) | 2 | 0
+2027-01-01 06:37 | mega-issue-27-december-1994 | read (UK; chart with prices) | 2 | 0
+2027-01-01 06:37 | mega-issue-30-march-1995 | read (UK; chart with prices; none for games we need) | 0 | 0
+2027-01-01 06:38 | mega-issue-17-february-1994 | read (UK; chart with prices; Aladdin) | 1 | 0
+2027-01-01 06:39 | nintendo-magazine-system-uk-25-october-1994 | read (UK; prices not readable) | 0 | 0
+2027-01-01 06:46 | search | archive leads checked after this run's reading; Road Rash (Mega Drive) confirmed by Console XS with the Mean Machines review for timing | 1 | 0
+2027-01-01 08:30 | computer-entertainer (42 issues, 1986 to 1989) | US newsletter; game reviews print "(MSR $xx.xx)". PDF text from ataricompendium.com (some files answered with a bot check and were taken from archive.org instead) | 42 | 9 (approximate prices)
+2027-01-01 08:30 | thegamesmachine-02 | read (UK, Dec 1987; review boxes print the cartridge price; page 125 is mail order) | 1 | 0
+2027-01-01 08:31 | famous: pokemon-gold-and-silver UK, pokemon-red-and-blue UK and JP, super-mario-bros-nes US and UK, sonic-the-hedgehog US, ocarina-of-time US, the-legend-of-zelda US and JP | SMB US and UK and Zelda US found; others: no new list price (Ocarina of Time still disagrees) | 0 | 0
+2027-01-01 08:43 | computer-entertainer (11 issues) | harvested from archive.org into the research archive; no new prices to apply | 0 | 0
+2027-01-01 10:25 | search (GameSpot and IGN launch news, US) | new source: list prices in news stories; Diddy Kong Racing, ISS64, Yoshi's Story, Snowboard Kids, Pokémon Stadium, Driver 2, Max Payne 2 Xbox; Chrono Cross held (rounded) | 7 | 1
+2027-01-01 10:26 | game-pro-issue-79-february-1996 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 10:26 | game-pro-issue-080-march-1996 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 10:26 | computer-entertainer-8-9 | read (US; review MSR lines; none for games we need) | 0 | 0
