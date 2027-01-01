@@ -225,7 +225,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert(withPicks > 300, 'only ' + withPicks + ' game pages carry gift picks');
     const fr = (u) => picks(read(u)).map((i) => [].concat(i.franchise || []));
     assert(fr('games/the-legend-of-zelda-ocarina-of-time-n64').every((f) => f.includes('Zelda')));
-    assert(fr('games/tetris-game-boy').every((f) => f.includes('Tetris')));
+    assert(fr('games/tetris-game-boy').slice(0, -1).every((f) => f.includes('Tetris')));
     assert(fr('franchises/sonic-the-hedgehog').every((f) => f.includes('Sonic')));
     const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
     assert((home.match(/href="\/retro-store\/"/g) || []).length >= 2, 'homepage does not link to the store from the menu and the phone menu');
@@ -451,6 +451,46 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     const art = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => (e.isDirectory() ? art(path.join(d, e.name)) : check(path.join(d, e.name))));
     art(path.join(DIST, 'art')); ['banner.jpg', 'banner.png', 'favicon.png', 'apple-touch-icon.png', 'og/childhood-card.png'].forEach((f) => check(path.join(DIST, f)));
     assert.deepStrictEqual(bad.slice(0, 10), []);
+  });
+  t('my childhood: both hardware lists match the catalogue, in launch order, each with a picture', () => {
+    const h = pageOf('/what-did-your-childhood-cost/'), part = (n) => h.slice(h.indexOf(`id="kidP${n}"`), h.indexOf(`id="kidP${n + 1}"`)), ids = (x) => [...x.matchAll(/class="kid-t" data-id="([^"]+)"/g)].map((m) => m[1]), year = (id) => data.hardware.find((x) => x.id === id).year;
+    for (const [n, want] of [[0, data.hardware.filter((x) => x.type !== 'handheld')], [1, data.hardware.filter((x) => x.type === 'handheld')]]) {
+      const got = ids(part(n)); assert.strictEqual(got.length, want.length); assert.deepStrictEqual([...got].sort(), want.map((x) => x.id).sort());
+      for (let i = 1; i < got.length; i++) assert(year(got[i]) >= year(got[i - 1]), got[i]); assert.strictEqual((part(n).match(/class="kid-i"/g) || []).length, got.length);
+    }
+    for (const x of data.hardware) assert(fs.existsSync(path.join(DIST, decodeURI(x.img))), x.name + ' picture');
+    assert(!/<details class="kid-p"[^>]* open/.test(h), 'a picker starts open'); assert(/<h1>What did your <em>childhood cost\?<\/em><\/h1>/.test(h));
+  });
+  {
+    const vm = require('vm'), A = (f) => fs.readFileSync(path.join(DIST, 'assets', f), 'utf8');
+    const fresh = (seed) => { const m = Object.assign({}, seed), ls = { getItem: (k) => (k in m ? m[k] : null), setItem: (k, v) => { m[k] = String(v); }, removeItem: (k) => { delete m[k]; } }, c = { localStorage: ls, URLSearchParams, Date, console, document: { readyState: 'complete', body: {}, getElementById: () => null, querySelectorAll: () => [], addEventListener() {} }, addEventListener() {} }; c.window = c; vm.createContext(c); vm.runInContext(A('gf-data.js') + '\n' + A('gf-collection.js') + '\n' + A('gf-tools.js') + '\nthis.K=GFKid;this.G=GF;', c); return { K: c.K, T: c.GFTools, G: c.G, m }; };
+    const X = fresh(), row = (id, mode, mem) => ({ id, mode: mode || 'bought', mem: mem || {} }), J = (x) => JSON.parse(JSON.stringify(x));
+    t('my childhood: each item is adjusted from its own year, and the three parts add up to the total', () => {
+      const b = X.T.bill([row('c-13'), row('c-11'), row('super-metroid-snes'), row('final-fantasy-vii-ps1')], 'USD'), one = (a, y) => a * data.cpi.USD.target.value / data.cpi.USD.annual[y];
+      const f = (id) => GF.priceFacts(byId[id], 'USD'), sm = f('super-metroid-snes'), ff = f('final-fantasy-vii-ps1');
+      assert.strictEqual(b.total, Math.round(one(199, 1991) + one(89.99, 1989) + one(sm.amount, sm.year) + one(ff.amount, ff.year))); assert.strictEqual(b.now[0] + b.now[1] + b.now[2], b.total); assert.deepStrictEqual(J(b.count), [1, 1, 2]);
+    });
+    t('my childhood: the same item is never counted twice', () => { const o = X.K.read(); assert(X.K.addTo(o, 'c-11')); assert(!X.K.addTo(o, 'c-11')); assert.strictEqual(o.rows.length, 1); assert.strictEqual(X.T.bill([row('c-11'), row('c-11')], 'USD').lines.length, 1); });
+    t('my childhood: a boxed game is counted once with its console, waits without it, and is never assumed', () => {
+      const alone = X.T.bill([row('c-11')], 'USD').total, both = X.T.bill([row('c-11'), row('tetris-game-boy', 'bundled')], 'USD'); assert.strictEqual(both.total, alone); assert.strictEqual(both.boxed.length, 1);
+      assert.strictEqual(X.T.bill([row('tetris-game-boy', 'bundled')], 'USD').waiting.length, 1); assert(X.T.bill([row('c-11'), row('tetris-game-boy')], 'USD').total > alone, 'Tetris was assumed to be in the box');
+    });
+    t('my childhood: a missing price makes a named gap, never a zero', () => { const b = X.T.bill([row('c-13'), row('chrono-trigger-snes')], 'GBP'); assert.strictEqual(b.all.adjusted, 1); assert(/Chrono Trigger/.test(b.all.gaps.join())); });
+    t('my childhood: saved lists from both versions survive a button press on another page', () => {
+      const v2 = fresh({ gfChildhood: JSON.stringify({ v: 2, cur: 'GBP', rows: [row('c-11', 'gift', { GBP: { paid: '60', year: '1991' } })], pending: [] }) }); v2.K.toggle(['c-13']); let s = JSON.parse(v2.m.gfChildhood); assert.strictEqual(s.cur, 'GBP'); assert.deepStrictEqual(s.rows[0], row('c-11', 'gift', { GBP: { paid: '60', year: '1991' } })); assert.strictEqual(s.rows.length, 2);
+      v2.K.toggle(['c-11']); v2.K.toggle(['c-11']); s = JSON.parse(v2.m.gfChildhood); assert.strictEqual(s.rows[1].mem.GBP.paid, '60'); assert.strictEqual(s.rows[1].mode, 'gift');
+      const v1 = fresh({ gfChildhood: JSON.stringify({ cur: 'USD', rows: [{ id: 'c-11', mode: 'bought', paid: '25', year: '1999' }] }) }); v1.K.toggle(['c-13']); s = JSON.parse(v1.m.gfChildhood); assert.strictEqual(s.v, 2); assert.deepStrictEqual(s.pending, [{ id: 'c-11', paid: '25', year: '1999' }]); assert(JSON.parse(v1.m.gfChildhoodBackup)[0].list.rows[0].paid === '25');
+    });
+    t('my childhood: a shared link round-trips, and a full list still fits in one', () => { const rows = games.slice(0, 150).map((g) => row(g.id)), q = 'c=USD&i=' + X.T.shareParam(rows), r = X.T.parseShared(q); assert(!r.error, r.error); assert.strictEqual(r.rows.length, 150); assert.strictEqual(X.T.parseShared('i=c-05,super-mario-bros-nes.b,tetris-game-boy.g,c-05').rows.length, 3); });
+    t('my childhood: search by full title reaches every game, and every game is in its console group', () => { const miss = games.filter((g) => !X.G.searchAll(g.title, 5000).games.some((x) => x.id === g.id)).map((g) => g.id); assert.deepStrictEqual(miss, []); assert.strictEqual(data.platforms.reduce((n, p) => n + X.T.popular(p.key).length, 0), games.length); });
+    t('my childhood: consoles you had come first in the game list, with no console needed', () => { assert.deepStrictEqual(J(X.T.owned([row('c-13'), row('c-22')])), ['snes', 'n64']); assert.deepStrictEqual(J(X.T.owned([])), []); });
+  }
+  t('every Game Boy game page shows the framed Game Boy', () => { for (const g of games.filter((x) => x.platform === 'gb')) assert(pageOf('/games/' + g.id + '/').includes('https://www.gridstudio.cc/products/game-boy'), g.id); assert(pageOf('/consoles/game-boy/').includes('gridstudio.cc/products/game-boy')); });
+  t('my childhood: one menu entry with a count, and add buttons on every game and hardware page', () => {
+    for (const u of ['/', '/games/chrono-trigger-snes/', '/consoles/playstation-5/', '/handhelds/game-boy-pocket/', '/consoles/game-boy/']) { const h = pageOf(u), nav = h.slice(h.indexOf('<nav class="' + (u === '/' ? 'sc-nav' : 'gf-nav')), h.indexOf('</nav>', h.indexOf('<nav class="' + (u === '/' ? 'sc-nav' : 'gf-nav')))); assert.strictEqual((nav.match(/what-did-your-childhood-cost/g) || []).length, 1, u); assert(/My Childhood<b class="kid-n" data-kid-n hidden>/.test(nav), u); assert(h.includes('/assets/gf-collection.js'), u); }
+    for (const f of walk(DIST)) for (const m of fs.readFileSync(f, 'utf8').matchAll(/<a [^>]*\?add=[^>]*>/g)) assert(/data-kid=/.test(m[0]), f + ' has an add link that leaves the page');
+    for (const g of games) assert(pageOf('/games/' + g.id + '/').includes(`data-kid="${g.id}"`), g.id);
+    for (const x of data.hardware) assert(pageOf(GF.hwUrl(x)).includes(`data-kid="${x.id}"`), x.name);
   });
   t('childhood page: static share card is the default preview, canonical is the base tool', () => { const h = pageOf('/what-did-your-childhood-cost/'); assert(h.includes('<meta property="og:image" content="https://gameflation.com/og/childhood-card.png">') && h.includes('content="1200"') && h.includes('<link rel="canonical" href="https://gameflation.com/what-did-your-childhood-cost/">')); });
 }

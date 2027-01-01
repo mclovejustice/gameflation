@@ -191,11 +191,11 @@ write('assets/site.css', fill(css.replace(themeUi, () => ''))); // pages.css end
 
 // ---------------------------------------------------------------------------
 // Shared page shell for generated pages
-const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/insights/', 'Insights'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'Childhood cost'], ['/about/methodology/', 'Methodology']];
+const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/insights/', 'Insights'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'My Childhood'], ['/about/methodology/', 'Methodology']];
 // The current section is marked, and the bar shows a scroll cue on phones.
 function nav(canonical, section) {
   const here = section || (canonical ? NAV_LINKS.filter(([u]) => u !== '/' && canonical.startsWith(u)).sort((a, b) => b[0].length - a[0].length).map(([u]) => u)[0] : null);
-  return `<div class="gf-nav-wrap"><nav class="gf-nav" aria-label="Main">${NAV_LINKS.map(([u, n]) => `<a href="${u}"${u === here ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav></div>`;
+  return `<div class="gf-nav-wrap"><nav class="gf-nav" aria-label="Main">${NAV_LINKS.map(([u, n]) => `<a href="${u}"${u === here ? ' aria-current="page"' : ''}>${n}${n === 'My Childhood' ? '<b class="kid-n" data-kid-n hidden></b>' : ''}</a>`).join('')}</nav></div>`;
 }
 // Every data table scrolls inside a labelled region with its first column kept visible.
 function labelTables(html, fallback) {
@@ -265,6 +265,7 @@ var n=document.querySelector('.gf-nav'),c=n&&n.querySelector('[aria-current]');i
 document.querySelectorAll('.gf-table-wrap').forEach(function(w){cue(w,w)})})();
 function gfShare(t,u){var d={title:t,text:t,url:u};if(navigator.share){navigator.share(d).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t+'\\n'+u).then(function(){var e=document.getElementById('gfToast');if(e){e.hidden=false;setTimeout(function(){e.hidden=true},2000)}})}else{prompt('Copy this link:',u)}}
 </script>
+<script src="/assets/gf-collection.js" defer></script>
 ${scripts || ''}
 <style>.gf-top{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#FF8A3D;color:#120B22;border:2px solid #120B22;border-radius:0;box-shadow:4px 4px 0 #120B22;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .18s,transform .18s,visibility .18s;-webkit-tap-highlight-color:transparent}.gf-top.on{opacity:1;visibility:visible;transform:none}.gf-top:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #120B22}.gf-top:focus-visible{outline:3px solid #F7C948;outline-offset:2px}.gf-top svg{width:22px;height:22px;display:block}body.scroll-locked .gf-top{display:none}@media(prefers-reduced-motion:reduce){.gf-top{transition:none}}@media print{.gf-top{display:none}}</style>
 <button type="button" class="gf-top" id="gfTop" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 13h6v7h6v-7h6z" fill="currentColor"/></svg></button>
@@ -434,7 +435,7 @@ function gamePage(g) {
       <p class="gf-sub">${esc(p.fullName)} · ${g.year}${g.publisher ? ' · ' + esc(g.publisher) : ''}${g.genre ? ' · ' + esc(g.genre) : ''}</p>
       <h2 class="gf-q">${esc(question)}</h2>
       ${answer}${dearest(g)}
-      <p class="gf-actions"><button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">Share</button> <a class="share-btn" href="/consoles/${p.slug}/">All ${esc(p.name)} games</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
+      <p class="gf-actions">${addToChildhood([g.id], g.title)} <button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">Share</button> <a class="share-btn" href="/consoles/${p.slug}/">All ${esc(p.name)} games</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
     </div>
   </div>
   <h2 class="px">Launch prices by territory</h2>
@@ -449,7 +450,6 @@ ${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.na
   ${evidence ? `<details class="gf-src"><summary><h2>Source notes</h2><span class="gf-src-n">${(evidence.match(/<li/g) || []).length} ${(evidence.match(/<li/g) || []).length === 1 ? 'note' : 'notes'}</span></summary><ul class="sr-list">${evidence}</ul></details>` : ''}
   ${g.layer === 'hand-picked' ? `<p class="gf-note gf-pick">Hand-picked for Gameflation: ${esc(g.pick.reason)}. Not one of the console's best-sellers, but a game worth knowing.</p>` : ''}
   ${g.desc || g.story || HISTORY.games[g.id] ? withShot(g, p, `<section class="gf-story gf-about" style="${aboutTone(p)}" data-y="${g.year}"><h2>About the game</h2>${g.desc && !leadRepeats(g) ? `<p class="gf-about-lead">${esc(g.desc)}</p>` : ''}${g.story && !ABOUT[g.id] ? `<p>${esc(g.story)}</p>` : ''}${HISTORY.games[g.id] ? storyBlock(HISTORY.games[g.id], true, ABOUT[g.id]) : ''}${g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : ''}</section>`) : (g.sales ? `<p class="gf-note">Reported sales: ${esc(g.sales)}.</p>` : '')}
-  <p class="gf-actions">${addToChildhood([g.id], 'Add to my childhood list')}</p>
   <h2>Explore more</h2>
   <ul class="gf-list">
     <li>All <a href="/consoles/${p.slug}/">${esc(p.name)} games</a></li>
@@ -635,7 +635,7 @@ function hwCards(list, extra) {
     const price = f.amt != null ? `<span class="hh-l">${fmt(f.amt, 'USD')} in ${f.year}</span>${f.adj ? `<span class="hh-t">≈ <b>${fmt(f.adj.value, 'USD')}</b> today</span>` : ''}${f.hrs ? `<span class="hh-h">${f.hrs.hours.toFixed(1)} hours of work</span>` : ''}`
       : `<span class="hh-l">${f.status === 'not-released' ? 'Not released in the US' : 'No US price yet'}</span>`;
     const lib = hub ? `<span class="hh-h">Browse ${GAMES.filter((g) => (data.platforms.find((p) => p.console === h.id) || {}).key === g.platform).length} games →</span>` : '';
-    return `<li class="hh-card"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}${h.type === 'handheld' ? ' · handheld' : h.hybrid ? ' · hybrid' : ''}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${price}${lib}</span></a>${extra ? `<a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a>` : ''}</li>`;
+    return `<li class="hh-card"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}${h.type === 'handheld' ? ' · handheld' : h.hybrid ? ' · hybrid' : ''}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${price}${lib}</span></a>${extra ? `<a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" data-kid="${h.id}" data-kid-name="${esc(h.name)}" aria-label="Add to My Childhood: ${esc(h.name)}">+ My Childhood</a>` : ''}</li>`;
   }).join('')}</ul>`;
 }
 // The first market (US, then UK, then Japan) with a price and an index: the headline figure.
@@ -646,7 +646,7 @@ function hwHeadline(h) {
 }
 const HANDHELDS = HW.filter((h) => h.type === 'handheld').sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 const HYBRIDS = HW.filter((h) => h.hybrid).sort((a, b) => a.year - b.year);
-const addToChildhood = (ids, label) => `<a class="share-btn" href="/what-did-your-childhood-cost/?add=${ids.map(encodeURIComponent).join(',')}">＋ ${label || 'Add to my childhood list'}</a>`;
+const addToChildhood = (ids, name) => `<a class="share-btn kid-add" href="/what-did-your-childhood-cost/?add=${ids.map(encodeURIComponent).join(',')}" data-kid="${ids.join(',')}"${name ? ` data-kid-name="${esc(name)}"` : ''}>+ My Childhood</a>`;
 // Year index tiles: the year set large on its decade's colour, that year's two biggest games, and any console launched then.
 const DECADE_TONE = { 198: ['#A31D0E', '#FFD9D2'], 199: ['#0B3F8F', '#7CC4FF'], 200: ['#0E5A1E', '#9BE56B'], 201: ['#5A2A82', '#E0B6FF'] };
 function yearTiles() {
@@ -822,30 +822,44 @@ function comparePage() {
 }
 function childhoodPage() {
   const url = '/what-did-your-childhood-cost/', trail = [['Home', '/'], ['What did your childhood cost?', url]];
+  const tile = (h) => { const f = hwFacts(h, 'USD'); return `<button type="button" class="kid-t" data-id="${h.id}" aria-pressed="false"><span class="kid-tp">${hwImg(h, { cls: 'kid-i' }).replace(/alt="[^"]*"/, 'alt=""')}</span><b>${esc(h.name)}</b><i>${f.amt != null ? fmt(f.amt, 'USD') : f.status === 'not-released' ? 'Not sold in the US' : 'No price yet'}</i></button>`; };
+  const byYear = (l) => [...l].sort((a, b) => a.year - b.year || a.name.localeCompare(b.name)), homes = byYear(HW.filter((h) => h.type !== 'handheld')), hands = byYear(HW.filter((h) => h.type === 'handheld'));
+  const mana = BY_ID['super-mario-world-snes'] || GAMES.find((g) => g.platform === 'snes');
+  const row = (n, title, img, sub, inner) => `<details class="kid-p" id="kidP${n}"><summary>${img}<span class="kid-pt"><b>${title}</b><span id="kidN${n}">${sub}</span></span></summary>${inner}</details>`;
+  const thumb = (h) => `<img src="${esc(h.img)}" alt="" width="${h.imgW}" height="${h.imgH}" decoding="async">`;
   const body = `${crumbs(trail)}
-<h1>What did your childhood cost?</h1>
-<p class="gf-answer">Add the consoles and games you remember having. Gameflation adds them up at their launch prices, then shows the total in ${esc(target)} money and the hours of work it took.</p>
+<div class="kid-app">
+<div class="kid-head"><h1>What did your <em>childhood cost?</em></h1><label class="kid-cur"><span class="sr-only">Prices from</span><select id="kidCur"><option value="USD">US $</option><option value="GBP">UK £</option><option value="JPY">Japan ¥</option></select></label></div>
+<p class="kid-intro">Tap what you had growing up. We’ll do the maths.</p>
 <div id="kidBanner" class="kid-banner" aria-live="polite"></div>
-<form class="tl-form" onsubmit="return false">
-  <label>Where you grew up <select id="kidCur"><option value="USD">United States ($)</option><option value="GBP">United Kingdom (£)</option><option value="JPY">Japan (¥)</option></select></label>
-</form>
-<div class="tl-pick"><label for="kidAdd">Add a console or game</label><input id="kidAdd" type="search" placeholder="e.g. Game Boy, Tetris, Final Fantasy VII" autocomplete="off"><ul class="tl-results" id="kidList" hidden></ul></div>
-<div class="kid-quick" id="kidQuick" role="group" aria-labelledby="kidQuickLab"><span class="tl-lab" id="kidQuickLab">Quick add a handheld:</span>${['c-11', 'c-23', 'c-27', 'c-59', 'c-14', 'c-31', 'c-61', 'c-32', 'c-36', 'c-42', 'c-47'].map((id) => `<button type="button" class="kid-chip kid-tile" data-add="${id}"><span class="kid-pic"><img src="${esc(HW_BY[id].img)}" alt="" width="${HW_BY[id].imgW}" height="${HW_BY[id].imgH}" decoding="async" onerror="this.parentNode.remove()"></span><span>${esc(HW_BY[id].name)}</span></button>`).join('')}<a class="kid-chip kid-tile kid-all" href="/handhelds/">All handhelds&nbsp;→</a></div>
-<ul class="tl-items" id="kidItems"><li class="tl-none">Nothing added yet. Start with the console that was under the telly.</li></ul>
+<noscript><p class="gf-note">This tool needs JavaScript. You can still look up any game from the <a href="/games/">A–Z list</a>.</p></noscript>
+<div id="kidPick">
+${row(0, 'Quick add a console', thumb(HW_BY['c-13']), `Tap to browse ${homes.length} consoles`, `<div class="kid-grid">${homes.map(tile).join('')}</div>`)}
+${row(1, 'Quick add a handheld', thumb(HW_BY['c-11']), `Tap to browse ${hands.length} handhelds`, `<div class="kid-grid">${hands.map(tile).join('')}</div>`)}
+${row(2, 'Quick add games', `<img src="${esc(encodeURI(mana.art))}" alt="" width="63" height="53" decoding="async">`, `Tap to browse ${GAMES.length} games`, `<div class="kid-gs"><label class="kid-q"><span class="sr-only">Search every game and console</span><input id="kidAdd" type="search" placeholder="Search all ${GAMES.length} games" autocomplete="off" enterkeyhint="search"></label><div id="kidList" hidden></div><div id="kidGroups"></div></div>`)}
+</div>
+<section id="kidOut" class="kid-bill" aria-label="Your total"></section>
+<p id="kidLive" class="sr-only" role="status"></p>
+<div class="kid-acts" id="kidActs"></div>
+<div id="kidNote"></div>
+<ul class="kid-shelf" id="kidShelf" aria-label="On the list"></ul>
+<p class="gf-note" id="kidFoot"></p>
+<details class="kid-edit" id="kidEdit" hidden><summary>Gifts, boxed games and prices you remember</summary><ul class="tl-items" id="kidItems"></ul></details>
+<button type="button" class="kid-float" id="kidFloat" hidden></button>
 <dialog id="kidShareDlg" class="kid-dlg" aria-labelledby="kidShareTitle"><form method="dialog" class="kid-dlg-in" onsubmit="return false">
-  <h2 id="kidShareTitle">Share your childhood cost</h2>
+  <h2 id="kidShareTitle">Share my total</h2>
   <div class="kid-dlg-fmt" role="group" aria-label="Card shape"><button type="button" data-fmt="wide" aria-pressed="true">Landscape 1200×630</button><button type="button" data-fmt="tall" aria-pressed="false">Portrait 1080×1350</button></div>
   <img id="kidCardImg" class="kid-card-img" alt="" width="1200" height="630">
-  <p class="gf-note" id="kidReveal"></p>
   <label class="kid-check"><input type="checkbox" id="kidShowTotal"> Show my total in the link preview</label>
-  <div class="gf-actions"><button type="button" class="share-btn" id="kidShareFile">Share image</button><button type="button" class="share-btn" id="kidSaveCard">⬇ Download image</button><button type="button" class="share-btn" id="kidCopyLink">Copy link</button><button type="button" class="share-btn" id="kidShareClose">Close</button></div>
+  <p class="gf-note" id="kidReveal"></p>
+  <div class="gf-actions"><button type="button" class="share-btn kid-go" id="kidShareFile">Share</button><button type="button" class="share-btn" id="kidSaveCard">Download image</button><button type="button" class="share-btn" id="kidCopyLink">Copy link</button><button type="button" class="share-btn" id="kidReceipt">Download full receipt</button><button type="button" class="share-btn" id="kidShareClose">Close</button></div>
   <p class="gf-note" id="kidShareMsg" role="status"></p>
 </form></dialog>
-<div id="kidOut" aria-live="polite"><noscript><p class="gf-note">This tool needs JavaScript. You can still look up any game from the <a href="/games/">A–Z list</a>.</p></noscript></div>
+</div>
 <h2>How it works</h2>
-<ul class="gf-list"><li>Each item starts at its launch price for your country. If you remember paying something else, type that and the year; it is then labelled as your memory.</li>
+<ul class="gf-list"><li>Each item starts at its launch price for your country. If you remember paying something else, open “Gifts, boxed games and prices you remember” and type it in; it is then labelled as your memory.</li>
 <li>Every item is adjusted from its own year before the figures are added up. Currencies are never mixed.</li>
-<li>A game that came in the box with a console is counted once, with the console. Gifts are totalled separately from what you bought yourself.</li>
+<li>A game that came in the box with a console is counted once, with the console. We never assume that: you say which games came in the box.</li>
 <li>If an item has no price or no official index for its year, the total is labelled partial and the gap is listed.</li>
 <li>Prices you remember are kept per country: a $25 you typed for the US list stays a dollar price and comes back when you switch back to the US.</li>
 <li>Your list is kept on this device only. A shared link carries the list of items, never the prices or years you typed. Opening someone else's link shows their list as a preview; your own list is only changed if you choose to add or replace.</li></ul>
@@ -925,7 +939,7 @@ function handheldCard(h) {
   const u = m.USD;
   const line = (x, c) => x.l ? `<span class="hh-l">${x.l} in ${x.y}</span>${x.t ? `<span class="hh-t">≈ <b>${x.t}</b> today</span>` : '<span class="hh-t">No index for that year</span>'}<span class="hh-h">${x.h != null ? x.h.toFixed(1) + ' hours of work' : 'Hours: no wage figure'}</span>`
     : `<span class="hh-l">${x.s === 'not-released' ? 'Not released in the ' + (c === 'USD' ? 'US' : c === 'GBP' ? 'UK' : 'Japan') : 'No ' + (c === 'USD' ? 'US' : c === 'GBP' ? 'UK' : 'Japanese') + ' price yet'}</span>`;
-  return `<li class="hh-card" id="hh-${h.id}" data-id="${h.id}" data-year="${h.year}" data-m="${esc(JSON.stringify(m))}"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${line(u, 'USD')}</span></a><a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" aria-label="Add the ${esc(h.name)} to my childhood list">＋ I had one</a></li>`;
+  return `<li class="hh-card" id="hh-${h.id}" data-id="${h.id}" data-year="${h.year}" data-m="${esc(JSON.stringify(m))}"${hwAttrs(h)}><a class="hh-link" href="${hwUrl(h)}"><span class="hh-art">${hwImg(h)}</span><span class="hh-yr">${h.year} · ${esc(h.maker)}</span><span class="hh-nm">${esc(h.name)}</span><span class="hh-p">${line(u, 'USD')}</span></a><a class="hh-add" href="/what-did-your-childhood-cost/?add=${h.id}" data-kid="${h.id}" data-kid-name="${esc(h.name)}" aria-label="Add to My Childhood: ${esc(h.name)}">+ My Childhood</a></li>`;
 }
 function handheldsPage() {
   const url = '/handhelds/', trail = [['Home', '/'], ['Handhelds', url]];
@@ -997,12 +1011,13 @@ if (!only.length) {
   write('assets/gf-handhelds.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-handhelds.js'), 'utf8'));
   write('assets/gf-core.js', coreJs);
   write('assets/gf-data.js', gfDataJs + '\n' + coreJs);
+  write('assets/gf-collection.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-collection.js'), 'utf8').replace(/\nif \(typeof module[^\n]*\n?$/, '\n'));
   write('assets/gf-tools.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-tools.js'), 'utf8'));
   write('assets/gf-store.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-store.js'), 'utf8'));
   write('assets/gf-wishlist.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-wishlist.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
-write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi);
+write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/childhood.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi);
 const today = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);

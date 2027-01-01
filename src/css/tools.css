@@ -147,11 +147,7 @@
 .tl-kept{margin:8px 0 0}
 .kid-bundle{margin-top:10px;padding:10px;border:1px dashed var(--border-strong);background:var(--price-bg)}
 .kid-bundle p{margin:0 0 4px}
-.kid-quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
 .tl-lab{font-size:13px;font-weight:600;color:var(--text2)}
-.kid-chip{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid var(--border);background:var(--card);color:var(--text);font:600 14px 'Inter',sans-serif;cursor:pointer;text-decoration:none;border-radius:var(--radius)}
-.kid-chip:hover,.kid-chip:focus-visible{border-color:var(--accent);color:var(--accent-text)}
-.kid-chip:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 .kid-dlg{max-width:min(720px,94vw);width:100%;padding:0;border:1px solid var(--border-strong);background:var(--bg);color:var(--text);box-shadow:none}
 .kid-dlg::backdrop{background:rgba(8,4,20,.8)}
 .kid-dlg-in{padding:16px;font-family:'Inter',sans-serif}

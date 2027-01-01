@@ -1,5 +1,5 @@
 // Gameflation tools: inflation calculator, side-by-side compare, "What did your childhood cost?".
-// Needs GF (gf-core.js) and GF_DATA; the childhood page also loads GFCard (gf-card.js).
+// Needs GF (gf-core.js) and GF_DATA; the childhood page also loads GFKid (gf-collection.js) and GFCard (gf-card.js).
 // Every figure goes through GF.adjust / GF.hours, the same calculation the rest of the site uses,
 // and every money box goes through GF.parseMoney. Nothing typed here leaves the browser.
 (function () {
@@ -178,7 +178,7 @@
         verdict = pct === 0 ? 'In today’s money the two cost about the same.' : '<b>' + esc(label(hi)) + '</b> cost about <b>' + pct + '% more</b> than ' + esc(label(lo)) + ' in today’s money (' + esc(fa.adjusted.targetPeriod) + ').';
       } else verdict = 'There isn’t a fair answer in ' + CUR[c] + ' yet: at least one side has no launch price there or no official index for its year. Try another country.';
       out.innerHTML = '<p class="gf-answer">' + verdict + '</p><div class="gf-table-wrap" role="region" tabindex="0" aria-label="Comparison (table)"><table class="gf-table tl-cmp tl-fit"><thead><tr><th scope="col">' + CUR[c] + '</th><th scope="col">' + esc(label(side.a)) + '</th><th scope="col">' + esc(label(side.b)) + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-        '<p class="gf-actions"><button type="button" class="share-btn" id="cmpShare">Share this comparison</button> <a class="share-btn" href="/what-did-your-childhood-cost/?add=' + encodeURIComponent(side.a.id) + ',' + encodeURIComponent(side.b.id) + '&amp;c=' + c + '">＋ Add both to my childhood list</a> <span id="cmpToast" class="gf-toast" hidden>Link copied</span></p>' +
+        '<p class="gf-actions"><button type="button" class="share-btn" id="cmpShare">Share this comparison</button> <a class="share-btn" href="/what-did-your-childhood-cost/?add=' + encodeURIComponent(side.a.id) + ',' + encodeURIComponent(side.b.id) + '&amp;c=' + c + '" data-kid="' + esc(side.a.id) + ',' + esc(side.b.id) + '">+ My Childhood</a> <span id="cmpToast" class="gf-toast" hidden>Link copied</span></p>' +
         '<p class="gf-note">Your hourly pay is only used on this screen. It is not saved and is not part of the shared link.</p>';
       try { history.replaceState(null, '', url()); } catch (e) {}
     }
@@ -201,7 +201,7 @@
   // Remembered prices belong to one item in one market: switching country never relabels $25 as £25.
   // A shared link (?i=…) is a read-only preview and never touches the saved list.
   var MODES = ['bought', 'gift', 'bundled'];
-  var LINK_MAX = 4000, ROWS_MAX = 60;
+  var LINK_MAX = 6000, ROWS_MAX = 150;
   function compatible(i) { return i.kind === 'game' ? ((plat[i.game.platform] || {}).compat || []) : []; }
   function cleanRows(rows) {
     var seen = {}, out = [];
@@ -220,11 +220,11 @@
   // aside until the owner says which money they were in.
   function migrate(saved) {
     if (!saved || typeof saved !== 'object') return null;
-    if (saved.v === 2) return { v: 2, cur: CUR[saved.cur] ? saved.cur : 'USD', rows: cleanRows(saved.rows), pending: Array.isArray(saved.pending) ? saved.pending.filter(function (p) { return p && BY[p.id]; }).slice(0, ROWS_MAX) : [] };
+    if (saved.v === 2) return { v: 2, cur: CUR[saved.cur] ? saved.cur : 'USD', rows: cleanRows(saved.rows), pending: Array.isArray(saved.pending) ? saved.pending.filter(function (p) { return p && BY[p.id]; }).slice(0, ROWS_MAX) : [], kept: saved.kept && typeof saved.kept === 'object' ? saved.kept : {} };
     if (!Array.isArray(saved.rows)) return null;
     var rows = cleanRows(saved.rows.map(function (r) { return r && { id: r.id, mode: r.mode }; }));
     var pending = saved.rows.filter(function (r) { return r && BY[r.id] && (r.paid || r.year); }).map(function (r) { return { id: r.id, paid: String(r.paid || '').slice(0, 24), year: String(r.year || '').slice(0, 4) }; });
-    return { v: 2, cur: CUR[saved.cur] ? saved.cur : 'USD', rows: rows, pending: pending, migratedFrom: 1 };
+    return { v: 2, cur: CUR[saved.cur] ? saved.cur : 'USD', rows: rows, pending: pending, kept: {}, migratedFrom: 1 };
   }
   // ?i=id,id.g,id.b  (g = gift, b = came in the box). Untrusted: bounded, validated, deduplicated.
   function parseShared(q) {
@@ -283,16 +283,41 @@
       usesMemory: lines.some(function (l) { return l.counted && l.memory; }) };
   }
 
+  // ---- what the picker and the bill need, with no page involved so the tests can call it ----
+  var GROUPS = ['Consoles', 'Handhelds', 'Games'];
+  function groupOf(i) { return i.kind === 'game' ? 2 : i.hw.type === 'handheld' ? 1 : 0; }
+  function sales(g) { var m = /([\d.]+)\s*([MK])?/i.exec(g.sales || ''); return m ? parseFloat(m[1]) * (/k/i.test(m[2] || '') ? 0.001 : 1) : 0; }
+  // Best sellers first, then our own rating, then the alphabet, so the order never shuffles.
+  function popular(key) { return D.games.filter(function (g) { return g.platform === key; }).sort(function (a, b) { return sales(b) - sales(a) || (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title); }).map(function (g) { return BY[g.id]; }); }
+  function ownedPlatforms(rows) {
+    var ids = rows.map(function (r) { return r.id; });
+    var own = (D.platforms || []).filter(function (p) { return ids.indexOf(p.console) >= 0 || (p.compat || []).some(function (x) { return ids.indexOf(x) >= 0; }); });
+    return own.sort(function (a, b) { return (ids.indexOf(b.console) >= 0) - (ids.indexOf(a.console) >= 0) || BY[a.console].year - BY[b.console].year; });
+  }
+  // Rounded parts that always add up to the rounded total.
+  function parts(vals) {
+    var sum = Math.round(vals.reduce(function (a, b) { return a + b; }, 0)), out = vals.map(Math.floor), left = sum - out.reduce(function (a, b) { return a + b; }, 0);
+    vals.map(function (v, i) { return [v - out[i], i]; }).sort(function (a, b) { return b[0] - a[0]; }).slice(0, left).forEach(function (x) { out[x[1]]++; });
+    return out;
+  }
+  function bill(rows, cur) {
+    var lines = rows.map(function (r) { return lineFor(r, cur, rows); }), by = [0, 1, 2].map(function (g) { return lines.filter(function (l) { return groupOf(l.item) === g; }); });
+    var t = by.map(total), now = parts(t.map(function (x) { return x.now; })), all = total(lines);
+    return { lines: lines, all: all, now: now, total: now[0] + now[1] + now[2], count: by.map(function (x) { return x.length; }), priced: t.map(function (x) { return x.adjusted; }),
+      waiting: lines.filter(function (l) { return l.mode === 'bundled' && !l.host; }), boxed: lines.filter(function (l) { return l.mode === 'bundled' && l.host; }) };
+  }
+
   function initChildhood() {
     var curSel = $('kidCur'), listEl = $('kidItems'), out = $('kidOut'), banner = $('kidBanner');
     items();
     var q = new URLSearchParams(location.search), stored = load(KEY);
-    var own = migrate(stored) || { v: 2, cur: market() || 'USD', rows: [], pending: [] };
-    var preview = null, linkError = null, notice = '', undo = null, last = null;
-    function persist() { var o = { v: 2, cur: own.cur, rows: own.rows, pending: own.pending || [] }; save(KEY, o); }
+    var own = migrate(stored) || { v: 2, cur: market() || 'USD', rows: [], pending: [], kept: {} };
+    if (market() && stored && stored.v === 2) own.cur = market();
+    var preview = null, linkError = null, notice = '', low = false, undo = null, last = null;
+    function persist() { var o = { v: 2, cur: own.cur, rows: own.rows, pending: own.pending || [], kept: own.kept || {} }; save(KEY, o); GFKid.refresh(); }
     function backup(reason) {
       var b = load(BACKUP); b = Array.isArray(b) ? b : [];
-      b.unshift({ at: new Date().toISOString(), reason: reason, list: { v: 2, cur: own.cur, rows: own.rows, pending: own.pending || [] } });
+      b.unshift({ at: new Date().toISOString(), reason: reason, list: { v: 2, cur: own.cur, rows: own.rows, pending: own.pending || [], kept: own.kept || {} } });
       save(BACKUP, b.slice(0, 3));
     }
     function view() { return preview || own; }
@@ -306,7 +331,7 @@
       var add = String(q.get('add')).slice(0, 400).split(',').filter(function (id) { return /^[a-z0-9-]{1,80}$/.test(id) && BY[id]; });
       var added = [];
       if (!own.rows.length && CUR[q.get('c')]) own.cur = q.get('c');
-      add.forEach(function (id) { if (!own.rows.some(function (r) { return r.id === id; }) && own.rows.length < ROWS_MAX) { own.rows.push({ id: id, mode: 'bought', mem: {} }); added.push(label(BY[id])); } });
+      add.forEach(function (id) { if (GFKid.addTo(own, id)) added.push(label(BY[id])); });
       notice = added.length ? 'Added ' + added.join(' and ') + ' to your list.' : add.length ? 'Already on your list.' : 'That item isn’t in our catalogue.';
       persist(); cleanUrl();
     }
@@ -325,21 +350,116 @@
         h += '<div class="kid-msg" role="region" aria-label="Prices from an older version"><p><b>We found prices you typed in an older version of this page:</b> ' + own.pending.slice(0, 6).map(function (p) { return esc(BY[p.id].name) + ' ' + esc(p.paid || '—') + (p.year ? ' (' + esc(p.year) + ')' : ''); }).join('; ') + (own.pending.length > 6 ? '…' : '') + '. That version didn’t record which money they were in. Which was it?</p><div class="gf-actions">' +
           Object.keys(CUR).map(function (c) { return '<button type="button" class="share-btn" data-pending="' + c + '">' + GF.SYMBOL[c] + ' ' + MONEY[c].toUpperCase() + '</button>'; }).join('') + '<button type="button" class="share-btn" data-pending="drop">Discard them</button></div></div>';
       }
-      if (notice) h += '<div class="kid-msg kid-ok" role="status">' + esc(notice) + (undo ? ' <button type="button" class="share-btn" data-act="undo">Undo</button>' : '') + '</div>';
+      if (notice && !low) h += noteHtml();
       return h;
+    }
+    function noteHtml() {
+      return '<div class="kid-msg kid-ok" role="status">' + esc(notice) + (undo ? ' <button type="button" class="share-btn" data-act="undo">Undo</button>' : '') + '</div>';
     }
     function confirmBox(html) { var el = $('kidConfirm'); if (!el) return; el.innerHTML = html ? '<div class="kid-confirm" role="alertdialog" aria-labelledby="kidConfirmText"><p id="kidConfirmText">' + html + '</p></div>' : ''; var b = el.querySelector('button'); if (b) b.focus(); }
 
-    // --- the list ---
+    // --- the pictures you tap ---
+    var gamesBox = $('kidGroups'), results = $('kidList'), search = $('kidAdd'), shown = {}, opened = {}, ownedKey = null, found = 12;
+    function pic(i) { return i.kind === 'game' ? i.game.art : i.hw.img; }
+    function rowOf(id) { return view().rows.filter(function (r) { return r.id === id; })[0]; }
+    function tileHtml(i, sys) {
+      return '<button type="button" class="kid-t" data-id="' + esc(i.id) + '" aria-pressed="false"><span class="kid-tp"><img src="' + esc(encodeURI(pic(i))) + '" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;' + (i.kind === 'game' ? 'this.remove()' : 'this.src=\'/art/consoles/fallback/' + esc(i.id) + '.svg\'') + '"></span><b>' + esc(i.name) + '</b>' + (sys ? '<small>' + esc(i.kind === 'game' ? i.sys : kindLabel(i)) + '</small>' : '') + '<i></i></button>';
+    }
+    function paintTiles() {
+      var c = view().cur, on = {}; last.bill.lines.forEach(function (l) { on[l.item.id] = l; });
+      document.querySelectorAll('.kid-t').forEach(function (b) {
+        var i = BY[b.dataset.id], l = on[i.id], f = l ? null : facts(i, c), a = l ? l.amount : f.amount, st = l ? l.launch.status : f.status;
+        b.setAttribute('aria-pressed', String(!!l));
+        b.lastElementChild.textContent = l && l.mode === 'bundled' ? 'In the box' : a !== null && a !== undefined ? fmt(a, c) : st === 'not-released' ? 'Not sold in ' + IN[c] : 'No price yet';
+      });
+    }
+    function plats(list) {
+      return list.map(function (p) {
+        var n = D.games.filter(function (g) { return g.platform === p.key; }).length, open = opened[p.key];
+        return '<details class="kid-g" data-plat="' + p.key + '"' + (open ? ' open' : '') + '><summary><img src="' + esc(BY[p.console].hw.img) + '" alt="" loading="lazy" decoding="async"><span><b>' + esc(p.name) + '</b><small data-pn="' + p.key + '">' + n + ' games</small></span></summary><div class="kid-gb">' + (open ? platGames(p.key) : '') + '</div></details>';
+      }).join('');
+    }
+    function platGames(key) {
+      var l = popular(key), n = shown[key] || 12;
+      return '<div class="kid-grid">' + l.slice(0, n).map(function (i) { return tileHtml(i); }).join('') + '</div>' + (l.length > n ? '<button type="button" class="kid-more" data-more="' + key + '">Show more <small>' + (l.length - n) + ' left</small></button>' : '');
+    }
+    // Consoles you ticked come first. This is only rebuilt when that changes, so an open group stays put while you tap.
+    function paintGroups() {
+      if (!$('kidP2').open || preview) return;
+      var own2 = ownedPlatforms(own.rows), key = own2.map(function (p) { return p.key; }).join();
+      if (key !== ownedKey) {
+        if (own2.length && !Object.keys(opened).some(function (k) { return opened[k]; })) opened[own2[0].key] = true;
+        ownedKey = key;
+        var rest = D.platforms.filter(function (p) { return own2.indexOf(p) < 0; }).sort(function (a, b) { return BY[a.console].year - BY[b.console].year; });
+        var none = own.rows.map(function (r) { return BY[r.id]; }).filter(function (i) { return i.kind === 'console' && !D.platforms.some(function (p) { return p.console === i.id || (p.compat || []).indexOf(i.id) >= 0; }); });
+        gamesBox.innerHTML = (own2.length ? '<p class="kid-gh">For the consoles you had</p>' + plats(own2) + (rest.length ? '<details class="kid-rest"' + (opened.rest ? ' open' : '') + '><summary>Browse other consoles</summary>' + plats(rest) + '</details>' : '') : '<p class="kid-gh">Pick a console to see its games</p>' + plats(rest)) +
+          (none.length ? '<p class="gf-note">We don’t have game lists for the ' + none.slice(0, 4).map(function (i) { return esc(i.name); }).join(', ') + (none.length > 4 ? ' and others' : '') + ' yet.</p>' : '');
+      }
+      D.platforms.forEach(function (p) {
+        var el = gamesBox.querySelector('[data-pn="' + p.key + '"]'); if (!el) return;
+        var n = D.games.filter(function (g) { return g.platform === p.key; }).length, k = own.rows.filter(function (r) { return BY[r.id].kind === 'game' && BY[r.id].game.platform === p.key; }).length;
+        el.textContent = n + ' games' + (k ? ' · ' + k + ' selected' : '');
+      });
+    }
+    function paintSearch() {
+      var q2 = search.value.trim(); gamesBox.hidden = !!q2; results.hidden = !q2;
+      if (!q2) { results.innerHTML = ''; return; }
+      var r = GF.searchAll(q2, 5000), hw = r.hardware.map(function (h) { return BY[h.id]; }), gs = r.games.map(function (g) { return BY[g.id]; }), l = r.hardwareFirst ? hw.concat(gs) : gs.concat(hw);
+      results.innerHTML = l.length ? '<p class="kid-gh" role="status">' + plural(l.length, 'match', 'matches') + '</p><div class="kid-grid">' + l.slice(0, found).map(function (i) { return tileHtml(i, true); }).join('') + '</div>' + (l.length > found ? '<button type="button" class="kid-more" data-more="?">Show more <small>' + (l.length - found) + ' left</small></button>' : '') : '<p class="tl-none" role="status">Nothing found. Try a shorter name, or a console such as SNES.</p>';
+    }
+    function paintHeads() {
+      var B = last.bill, c = view().cur, HWN = [D.hardware.filter(function (h) { return h.type !== 'handheld'; }).length + ' consoles', D.hardware.filter(function (h) { return h.type === 'handheld'; }).length + ' handhelds', D.games.length + ' games'];
+      [0, 1, 2].forEach(function (g) {
+        $('kidN' + g).textContent = B.count[g] ? B.count[g] + ' selected · ' + (B.priced[g] ? fmt(B.now[g], c) + ' today' : B.lines.some(function (l) { return groupOf(l.item) === g && l.mode === 'bundled'; }) ? 'in the box' : 'no price yet') : 'Tap to browse ' + HWN[g];
+        $('kidP' + g).classList.toggle('has', B.count[g] > 0);
+      });
+    }
+
+    // --- the bill ---
+    function monthOf(c) { return (GF.adjust(1, c, Object.keys(D.cpi[c].annual)[0]) || {}).targetPeriod || 'today'; }
+    function paintBill() {
+      var v = view(), c = v.cur, ro = !!preview, B = last.bill, all = B.all, tp = last.tp, name = ro ? 'Their gaming childhood' : 'My gaming childhood';
+      var gaps = all.gaps.length || B.waiting.length ? '<p class="kid-gap"><b>Partial total.</b> ' + all.adjusted + ' of ' + (all.n + B.waiting.length) + ' items have a figure.' + (all.gaps.length ? ' Left out: ' + all.gaps.slice(0, 6).map(esc).join('; ') + (all.gaps.length > 6 ? ' and ' + (all.gaps.length - 6) + ' more' : '') + '.' : '') + (B.waiting.length ? ' Waiting for their console: ' + B.waiting.map(function (l) { return esc(l.item.name); }).join(', ') + '.' : '') + '</p>' : '';
+      if (!v.rows.length) { out.innerHTML = '<div class="kid-paper kid-empty"><p class="kid-k">' + name + '</p><p class="kid-sum">' + fmt(0, c) + '</p><p>Nothing here yet. Start with the console that was under the telly.</p></div>'; return; }
+      if (!all.adjusted) {
+        out.innerHTML = '<div class="kid-paper"><p class="kid-k">' + name + '</p><p><b>Nothing to total yet.</b> ' + (B.waiting.length && B.waiting.length === B.lines.length ? 'Every item came in the box, so add the console they came with.' : all.priced ? 'None of the items has an official index for its year in ' + CUR[c] + '.' : 'None of the items has a ' + ADJ[c] + ' launch price. Try another country, or type the price you remember.') + (all.gaps.length ? ' Left out: ' + all.gaps.map(esc).join('; ') + '.' : '') + '</p></div>';
+        return;
+      }
+      var art = B.lines.filter(function (l) { return pic(l.item); }).sort(function (a, b) { return (b.adjusted ? b.adjusted.exact : 0) - (a.adjusted ? a.adjusted.exact : 0); }), img = function (l) { return '<img src="' + esc(encodeURI(pic(l.item))) + '" alt="' + esc(l.item.name) + '" decoding="async" onerror="this.remove()">'; };
+      var thumbs = art.slice(1, 8);
+      out.innerHTML = '<div class="kid-paper"><div class="kid-top"><div><p class="kid-k">' + name + '</p><p class="kid-sum">' + fmt(B.total, c) + '</p><p class="kid-per">in ' + esc(tp) + ' money' + (gaps ? ', so far' : '') + '</p></div>' + (art[0] ? '<div class="kid-hero">' + img(art[0]) + '</div>' : '') + '</div>' +
+        '<div class="kid-bar" role="img" aria-label="' + GROUPS.map(function (g, i) { return g + ' ' + fmt(B.now[i], c); }).join(', ') + '">' + B.now.map(function (n, g) { return n ? '<i class="kc' + g + '" style="width:' + (n / B.total * 100).toFixed(2) + '%"></i>' : ''; }).join('') + '</div>' +
+        '<dl class="kid-leg">' + GROUPS.map(function (g, i) { return '<div><dt><i class="kc' + i + '"></i>' + g + '</dt><dd>' + fmt(B.now[i], c) + '</dd></div>'; }).join('') + '</dl>' +
+        (thumbs.length ? '<div class="kid-thumbs">' + thumbs.map(img).join('') + (art.length > 8 ? '<span>+' + (art.length - 8) + '</span>' : '') + '</div>' : '') + gaps +
+        (B.boxed.length ? '<p class="kid-gap">' + plural(B.boxed.length, 'game') + ' that came in the box ' + (B.boxed.length > 1 ? 'are' : 'is') + ' counted once, with the console.</p>' : '') + (last.sum.usesMemory ? '<p class="kid-gap">Includes prices ' + (ro ? 'someone' : 'you') + ' remembered.</p>' : '') +
+        '</div><div class="kid-strip"><p><span>At launch</span><b>' + fmt(Math.round(all.then * 100) / 100, c) + '</b></p>' + (all.timed ? '<p><span>Hours of work</span><b>' + Math.round(all.hours) + (all.timed < all.n ? '*' : '') + '</b></p>' : '') + '<p><span>On the list</span><b>' + plural(v.rows.length, 'item') + '</b></p></div>';
+    }
+    function paintUnder() {
+      var v = view(), ro = !!preview, ready = last.bill.all.adjusted > 0;
+      $('kidNote').innerHTML = notice && low ? noteHtml() : '';
+      $('kidActs').innerHTML = ro ? '<button type="button" class="share-btn" data-act="merge">Add to mine</button><button type="button" class="share-btn" data-act="mine">Back to mine</button>' : v.rows.length ? '<button type="button" class="kid-clear" id="kidClear">Clear all</button>' + (ready ? '<button type="button" class="kid-share" id="kidCard">Share my total</button>' : '') : '';
+      $('kidShelf').innerHTML = v.rows.map(function (r) { var i = BY[r.id], n = esc(label(i)); return '<li>' + (ro ? '<span>' + n + '</span>' : '<button type="button" data-off="' + esc(r.id) + '" aria-label="Remove ' + n + '">' + esc(i.name) + ' <em aria-hidden="true">×</em></button>') + '</li>'; }).join('');
+      $('kidEdit').hidden = !v.rows.length;
+      var a = last.bill.all;
+      $('kidFoot').innerHTML = v.rows.length ? 'Each item is adjusted from its own year, then added up. ' + (a.timed && a.timed < a.n ? '* Hours cover only the ' + plural(a.timed, 'item') + ' with an official wage figure for that year. ' : '') + 'A shared link carries only your list and the country. Prices and years you type stay on this device.' : '';
+      $('kidLive').textContent = v.rows.length ? plural(v.rows.length, 'item') + ', ' + (ready ? fmt(last.bill.total, v.cur) + ' today' : 'no total yet') : 'List empty';
+      $('kidFloat').innerHTML = ready ? '<b>' + fmt(last.bill.total, v.cur) + '</b> today · See total ↓' : ''; float();
+    }
+    function float() { $('kidFloat').hidden = !(last && last.bill.all.adjusted) || out.getBoundingClientRect().top < innerHeight - 70; }
+
+    // --- details for anyone who wants them: gifts, boxed games, remembered prices ---
     function render(keepRows) {
       var v = view(), c = v.cur, s = GF.SYMBOL[c], ro = !!preview;
       curSel.value = c;
-      banner.innerHTML = bannerHtml();
+      if (!keepRows) banner.innerHTML = bannerHtml();
       document.body.classList.toggle('kid-previewing', ro);
-      ['kidAdd', 'kidQuick'].forEach(function (id) { var el = $(id); if (el) (el.closest('.tl-pick') || el).hidden = ro; });
-      var lines = v.rows.map(function (r) { return lineFor(r, c, v.rows); });
-      last = { lines: lines, cur: c };
-      if (!v.rows.length) { listEl.innerHTML = '<li class="tl-none">Nothing added yet. Start with the console that was under the telly.</li>'; out.innerHTML = ''; return last; }
+      $('kidPick').hidden = ro;
+      var B = bill(v.rows, c), lines = B.lines;
+      last = { lines: lines, cur: c, bill: B, all: B.all, tp: monthOf(c), sum: summary(lines, B.all, c) };
+      last.sum.now = B.total;
+      if (!ro) { paintGroups(); paintHeads(); paintTiles(); }
+      paintBill(); paintUnder();
+      if (!$('kidEdit').open) { listEl.innerHTML = ''; return last; }
       function priceHtml(l) {
         var f = l.launch;
         if (l.mode === 'bundled') return l.host ? 'Came in the box with the ' + esc(l.host.name) + ', so it is counted once, with the console.' : '<b class="tl-warn">Not counted yet:</b> it came in the box, but no console it came with is on the list.';
@@ -371,32 +491,11 @@
           bundleHelp(l, n) + '</li>';
       }).join('');
       if (!(keepRows && listEl.querySelectorAll('.tl-row').length === lines.length)) lines.forEach(function (l, n) { var p = listEl.querySelector('[data-paid="' + n + '"]'), y = listEl.querySelector('[data-year="' + n + '"]'); if (p) fieldError(p, l.paidErr); if (y) fieldError(y, l.yearErr); });
-      var counted = lines.filter(function (l) { return l.counted; });
-      var all = total(lines), mine = total(counted.filter(function (l) { return l.mode === 'bought'; })), gifts = total(counted.filter(function (l) { return l.mode === 'gift'; }));
-      var tp = (GF.adjust(1, c, Object.keys(D.cpi[c].annual)[0]) || {}).targetPeriod || 'today';
-      var waiting = lines.filter(function (l) { return l.mode === 'bundled' && !l.host; }), boxed = lines.filter(function (l) { return l.mode === 'bundled' && l.host; });
-      last.all = all; last.tp = tp; last.sum = summary(lines, all, c);
-      if (!all.adjusted) {
-        out.innerHTML = '<h2>Your total</h2><p class="gf-answer tl-partial"><b>Nothing to total yet.</b> ' + (waiting.length && waiting.length === lines.length ? 'Every item came in the box, so add the console they came with.' : all.priced ? 'None of the items has an official index for its year in ' + CUR[c] + '.' : 'None of the items has a ' + ADJ[c] + ' launch price. Try another country, or type the price you remember.') + (all.gaps.length ? ' Left out: ' + all.gaps.map(esc).join('; ') + '.' : '') + '</p>' +
-          (!ro ? '<p class="gf-actions"><button type="button" class="share-btn" id="kidClear">Start again</button></p>' : '');
-        return last;
-      }
-      function tr(name, t) { return t.n ? '<tr><th scope="row">' + name + ' <small>(' + t.n + ')</small></th><td>' + (t.priced ? fmt(Math.round(t.then * 100) / 100, c) : '—') + '</td><td>' + (t.adjusted ? '<b>' + fmt(Math.round(t.now), c) + '</b>' : '—') + '</td><td>' + (t.timed ? t.hours.toFixed(1) + 'h' + (t.timed < t.n ? '*' : '') : 'unavailable') + '</td></tr>' : ''; }
-      var partial = all.gaps.length || waiting.length ? '<p class="gf-answer tl-partial"><b>Partial total.</b> ' + all.adjusted + ' of ' + (all.n + waiting.length) + ' items have a figure.' + (all.gaps.length ? ' Left out: ' + all.gaps.map(esc).join('; ') + '.' : '') + (waiting.length ? ' Waiting for their console: ' + waiting.map(function (l) { return esc(l.item.name); }).join(', ') + '.' : '') + '</p>' : '';
-      out.innerHTML = '<h2>' + (ro ? 'Their total' : 'Your total') + '</h2>' +
-        '<p class="gf-answer">' + (ro ? 'This childhood' : 'Your childhood') + ' cost about <b class="now">' + fmt(Math.round(all.now), c) + '</b> in ' + esc(tp) + ' money' + (partial ? ' so far' : '') + '. At the time it was ' + fmt(Math.round(all.then * 100) / 100, c) + '.</p>' + partial +
-        '<div class="gf-table-wrap" role="region" tabindex="0" aria-label="Your total (table)"><table class="gf-table tl-fit"><thead><tr><th scope="col">' + CUR[c] + '</th><th scope="col">Paid at the time</th><th scope="col">In ' + esc(tp) + ' money</th><th scope="col">Hours of work</th></tr></thead><tbody>' +
-        tr('Bought yourself', mine) + tr('Gifts', gifts) + tr('Everything', all) + '</tbody></table></div>' +
-        '<p class="gf-note">Each item is adjusted from its own year, then added up. ' + (boxed.length ? plural(boxed.length, 'game') + ' that came in the box ' + (boxed.length > 1 ? 'are' : 'is') + ' counted once, with the console. ' : '') + (all.timed < all.n ? '* Hours cover only the ' + plural(all.timed, 'item') + ' with an official wage figure for that year. ' : '') + 'Prices you typed are your memory, not verified launch prices.</p>' +
-        (ro ? '<p class="gf-actions"><button type="button" class="share-btn" data-act="merge">＋ Add to mine</button><button type="button" class="share-btn" data-act="mine">Back to mine</button></p>' :
-        '<p class="gf-actions"><button type="button" class="share-btn tl-big" id="kidCard">Make my share card</button> <button type="button" class="share-btn" id="kidReceipt">Download full receipt</button> <button type="button" class="share-btn" id="kidShare">Share my list</button> <button type="button" class="share-btn" id="kidClear">Start again</button> <span id="kidToast" class="gf-toast" hidden>Link copied</span></p>' +
-        '<p class="gf-note">A shared link carries only the list of games and consoles and the country. The prices and years you typed stay on this device.</p>') +
-        '<p class="tl-cta">What did your childhood cost?</p>';
       return last;
     }
 
     // --- actions ---
-    function exitPreview(msg, withUndo) { preview = null; linkError = null; notice = msg || ''; undo = withUndo || null; cleanUrl(); render(); banner.scrollIntoView && banner.scrollIntoView({ block: 'nearest' }); }
+    function exitPreview(msg, withUndo) { preview = null; low = false; ownedKey = null; linkError = null; notice = msg || ''; undo = withUndo || null; cleanUrl(); render(); banner.scrollIntoView && banner.scrollIntoView({ block: 'nearest' }); }
     function doMerge(choices) {
       backup('add');
       var before = own.rows.length, kept = 0;
@@ -404,7 +503,7 @@
       preview.rows.forEach(function (r) {
         var mine = own.rows.filter(function (x) { return x.id === r.id; })[0];
         if (mine) { kept++; if (choices && choices[r.id] === 'theirs') mine.mode = r.mode; return; }
-        if (own.rows.length < ROWS_MAX) own.rows.push({ id: r.id, mode: r.mode, mem: {} });
+        if (GFKid.addTo(own, r.id)) own.rows[own.rows.length - 1].mode = r.mode;
       });
       persist();
       var n = own.rows.length - before;
@@ -422,7 +521,7 @@
     function startReplace() {
       confirmBox('Replace your list' + (own.rows.length ? ' of ' + plural(own.rows.length, 'item') : '') + ' with this one? Your current list' + (own.rows.some(function (r) { return Object.keys(r.mem).length; }) ? ', including the prices you typed,' : '') + ' is kept as a backup so you can undo this.</p><div class="gf-actions"><button type="button" class="share-btn" data-act="replace-go">Replace my list</button><button type="button" class="share-btn" data-act="cancel">Cancel</button></div><p>');
     }
-    function restoreBackup() { var b = load(BACKUP); if (!Array.isArray(b) || !b[0]) return; var m = migrate(b[0].list); if (!m) return; own = m; save(BACKUP, b.slice(1)); persist(); notice = 'Your previous list is back.'; undo = null; render(); }
+    function restoreBackup() { var b = load(BACKUP); if (!Array.isArray(b) || !b[0]) return; var m = migrate(b[0].list); if (!m) return; own = m; save(BACKUP, b.slice(1)); persist(); notice = 'Your previous list is back.'; undo = null; ownedKey = null; render(); }
 
     // --- share card and link ---
     var dlg = $('kidShareDlg'), fmtSel = 'wide', cardBlob = null;
@@ -510,7 +609,27 @@
     }
 
     // --- events ---
-    picker($('kidAdd'), $('kidList'), function (i) { if (preview) return; if (!own.rows.some(function (r) { return r.id === i.id; })) { if (own.rows.length >= ROWS_MAX) { notice = 'The list holds up to ' + ROWS_MAX + ' items.'; } else { own.rows.push({ id: i.id, mode: 'bought', mem: {} }); notice = ''; } } else notice = label(i) + ' is already on your list.'; undo = null; persist(); render(); });
+    function toggleItem(id) {
+      if (preview || !BY[id]) return;
+      low = true; undo = null; notice = '';
+      if (rowOf(id)) GFKid.dropFrom(own, id); else if (!GFKid.addTo(own, id)) notice = 'The list holds up to ' + ROWS_MAX + ' items.';
+      persist(); render();
+    }
+    search.addEventListener('input', function () { found = 12; paintSearch(); paintTiles(); });
+    search.addEventListener('keydown', function (e) { if (e.key === 'Escape' && search.value) { search.value = ''; paintSearch(); } });
+    document.addEventListener('toggle', function (e) {
+      var d = e.target; if (!d.matches || !d.matches('details')) return;
+      if (d.id === 'kidP2' && d.open) { paintGroups(); paintTiles(); }
+      if (d.id === 'kidEdit') render();
+      if (d.className === 'kid-rest') opened.rest = d.open;
+      if (d.dataset.plat) { opened[d.dataset.plat] = d.open; if (d.open && !d.querySelector('.kid-t')) { d.lastElementChild.innerHTML = platGames(d.dataset.plat); paintTiles(); } }
+      float();
+    }, true);
+    var tick = 0; window.addEventListener('scroll', function () { if (!tick) tick = requestAnimationFrame(function () { tick = 0; float(); }); }, { passive: true }); window.addEventListener('resize', float);
+    // Another tab, or a page you went back to, may have changed the list.
+    function reread() { var m = migrate(load(KEY)) || { v: 2, cur: own.cur, rows: [], pending: [], kept: {} }; if (market()) m.cur = market(); own = m; if (!preview) { notice = ''; undo = null; render(); } }
+    window.addEventListener('storage', function (e) { if (!e.key || e.key === KEY || e.key === 'gfMarket') reread(); });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) reread(); });
     curSel.addEventListener('change', function () {
       var from = view().cur, to = curSel.value, v = view();
       v.cur = to;
@@ -518,7 +637,7 @@
         rememberMarket(to); persist();
         var kept = own.rows.filter(function (r) { return r.mem[from] && r.mem[from].paid; }).length, back = own.rows.filter(function (r) { return r.mem[to] && r.mem[to].paid; }).length;
         notice = kept ? 'Now showing ' + ADJ[to] + ' prices. The ' + plural(kept, 'price') + ' you typed in ' + MONEY[from] + ' ' + (kept === 1 ? 'is' : 'are') + ' kept with the ' + CUR[from] + ' list, not relabelled, and come back when you switch back.' + (back ? ' Your prices in ' + MONEY[to] + ' are back.' : '') : back ? 'Your prices in ' + MONEY[to] + ' are back.' : '';
-        undo = null;
+        undo = null; low = false;
       }
       render();
     });
@@ -542,9 +661,16 @@
     document.addEventListener('click', function (e) {
       var t = e.target.closest('button, a'); if (!t) return;
       var d = t.dataset;
-      if (d.del !== undefined && !preview) { var gone = own.rows.splice(Number(d.del), 1)[0]; notice = 'Removed ' + label(BY[gone.id]) + '.'; undo = null; persist(); render(); return; }
-      if (d.add !== undefined && !preview) { if (!own.rows.some(function (r) { return r.id === d.add; })) { own.rows.push({ id: d.add, mode: 'bought', mem: {} }); notice = 'Added ' + label(BY[d.add]) + '.'; } else notice = label(BY[d.add]) + ' is already on your list.'; undo = null; persist(); render(); return; }
-      if (d.host !== undefined && !preview) { if (!own.rows.some(function (r) { return r.id === d.hw; })) own.rows.push({ id: d.hw, mode: 'bought', mem: {} }); notice = 'Added ' + BY[d.hw].name + '. The game is counted with it.'; persist(); render(); return; }
+      if (t.classList.contains('kid-t')) return toggleItem(d.id);
+      if (d.off) { toggleItem(d.off); var nx = $('kidShelf').querySelector('button') || $('kidP0').querySelector('summary'); nx.focus({ preventScroll: true }); return; }
+      if (d.del !== undefined && !preview) return toggleItem(own.rows[Number(d.del)].id);
+      if (d.more) {
+        if (d.more === '?') { found += 24; var was = results.querySelectorAll('.kid-t').length; paintSearch(); paintTiles(); var f1 = results.querySelectorAll('.kid-t')[was]; if (f1) f1.focus({ preventScroll: true }); }
+        else { var n0 = shown[d.more] || 12, box = t.parentNode; shown[d.more] = n0 + 24; box.innerHTML = platGames(d.more); paintTiles(); box.querySelectorAll('.kid-t')[n0].focus({ preventScroll: true }); }
+        return;
+      }
+      if (t.id === 'kidFloat') return out.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+      if (d.host !== undefined && !preview) { GFKid.addTo(own, d.hw); notice = ''; persist(); render(); return; }
       if (d.unbundle !== undefined && !preview) { own.rows[d.unbundle].mode = 'bought'; notice = ''; persist(); render(); return; }
       if (d.pending) {
         if (d.pending !== 'drop') own.pending.forEach(function (p) { var r = own.rows.filter(function (x) { return x.id === p.id; })[0]; if (r && !(r.mem[d.pending] && r.mem[d.pending].paid)) r.mem[d.pending] = { paid: p.paid, year: p.year }; });
@@ -554,22 +680,23 @@
         case 'merge': return startMerge();
         case 'merge-go': var ch = {}; document.querySelectorAll('.kid-conf input:checked').forEach(function (x) { ch[x.name.slice(3)] = x.value; }); return doMerge(ch);
         case 'replace': return startReplace();
-        case 'replace-go': backup('replace'); own = { v: 2, cur: preview.cur, rows: cleanRows(preview.rows), pending: [] }; persist(); return exitPreview('Your list was replaced. The old one is saved as a backup.', 'replace');
+        case 'replace-go': backup('replace'); own = { v: 2, cur: preview.cur, rows: cleanRows(preview.rows), pending: [], kept: {} }; persist(); return exitPreview('Your list was replaced. The old one is saved as a backup.', 'replace');
         case 'cancel': return confirmBox('');
         case 'mine': return exitPreview('');
         case 'dismiss': linkError = null; cleanUrl(); return render();
         case 'undo': return restoreBackup();
       }
-      if (t.id === 'kidClear' && !preview) { if (!own.rows.length) return; backup('clear'); own.rows = []; own.pending = []; persist(); notice = 'List cleared.'; undo = 'clear'; render(); }
-      if (t.id === 'kidShare' || t.id === 'kidCard') openShare();
-      if (t.id === 'kidReceipt') { if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('24px "VT323"'), document.fonts.load('15px "Press Start 2P"')]).then(receipt, receipt); else receipt(); }
+      if (t.id === 'kidClear' && !preview) { if (!own.rows.length) return; backup('clear'); own.rows = []; own.pending = []; persist(); notice = 'List cleared.'; undo = 'clear'; low = true; render(); }
+      if (t.id === 'kidCard') openShare();
     });
+    $('kidReceipt').addEventListener('click', function () { { if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('24px "VT323"'), document.fonts.load('15px "Press Start 2P"')]).then(receipt, receipt); else receipt(); } });
     window.addEventListener('popstate', function () { if (preview && !new URLSearchParams(location.search).get('i')) exitPreview(''); });
     render();
   }
 
   // Exposed for the automated tests only.
-  window.GFTools = { parseShared: function (s) { items(); return parseShared(new URLSearchParams(s)); }, migrate: function (o) { items(); return migrate(o); } };
+  window.GFTools = { parseShared: function (s) { items(); return parseShared(new URLSearchParams(s)); }, migrate: function (o) { items(); return migrate(o); },
+    bill: function (rows, cur) { items(); return bill(cleanRows(rows), cur); }, popular: function (k) { items(); return popular(k).map(function (i) { return i.id; }); }, owned: function (rows) { items(); return ownedPlatforms(rows).map(function (p) { return p.key; }); }, shareParam: shareParam };
   function start() { if ($('calcAmount')) initCalc(); if ($('cmpA')) initCompare(); if ($('kidAdd')) initChildhood(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

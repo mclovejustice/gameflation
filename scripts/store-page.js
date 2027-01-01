@@ -73,7 +73,7 @@ module.exports = function makeStore(ctx) {
   }
   const US = (aff.amazon || {}).US || {}, UK = (aff.amazon || {}).UK || {};
   // Where a gift actually goes decides its shop label, filter, disclosure and tracking. Unknown shops fail the build.
-  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' }, neca: { name: 'NECA', host: /^store\.necaonline\.com$/, on: 'at' }, gamestop: { name: 'GameStop', host: /^www\.gamestop\.com$/, on: 'at' }, fangamer: { name: 'Fangamer', host: /^www\.fangamer\.com$/, on: 'at' },
+  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, grid: { name: 'GRID Studio', host: /^www\.gridstudio\.cc$/, on: 'at' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' }, neca: { name: 'NECA', host: /^store\.necaonline\.com$/, on: 'at' }, gamestop: { name: 'GameStop', host: /^www\.gamestop\.com$/, on: 'at' }, fangamer: { name: 'Fangamer', host: /^www\.fangamer\.com$/, on: 'at' },
     // Maker shops added January 2027 for gifts that are sold direct and may not be on Amazon.
     bethesda: { name: 'Bethesda Gear', host: /^gear\.bethesda\.net$/, on: 'at' }, blizzard: { name: 'Blizzard Gear', host: /^gear\.blizzard\.com$/, on: 'at' }, laced: { name: 'Laced Records', host: /^www\.lacedrecords\.com$/, on: 'at' }, iam8bit: { name: 'iam8bit', host: /^www\.iam8bit\.com$/, on: 'at' }, youtooz: { name: 'Youtooz', host: /^youtooz\.com$/, on: 'at' }, lita: { name: 'Light in the Attic', host: /^lightintheattic\.net$/, on: 'at' }, bandcamp: { name: 'Bandcamp', host: /^valvehl\.bandcamp\.com$/, on: 'on' }, modretro: { name: 'ModRetro', host: /^modretro\.com$/, on: 'at' }, stoneage: { name: 'Stone Age Gamer', host: /^stoneagegamer\.com$/, on: 'at' }, kingice: { name: 'King Ice', host: /^www\.kingice\.com$/, on: 'at' }, squareenix: { name: 'the Square Enix Store', host: /^na\.store\.square-enix-games\.com$/, on: 'at' } };
   function dest(it, country) {
@@ -150,6 +150,9 @@ module.exports = function makeStore(ctx) {
       // spread the picks across gift types before repeating one
       for (const pass of [0, 1]) for (const it of turned) { if (picks.length >= max) break; if (picks.includes(it)) continue; if (!pass && picks.some((p) => p.type === it.type)) continue; picks.push(it); }
     }
+    // A gift the owner wants seen on every page for one console: first on a plain page, last where the series has its own gifts.
+    const pin = platform && store.items.find((it) => list(it.pinFor).includes(platform));
+    if (pin && !picks.includes(pin)) { if (picks.length >= max) picks.pop(); if (picks.length && Math.min(...picks.map(tier)) <= 2) picks.push(pin); else picks.unshift(pin); }
     if (picks.length < 2) return '';
     const top = Math.min(...picks.map(tier)), f = frs[0];
     const [head, more, n] = top <= 2 && f ? [`Gifts for ${f} fans`, `/retro-store/?fr=${encodeURIComponent(f)}`, store.items.filter((x) => list(x.franchise).includes(f)).length]

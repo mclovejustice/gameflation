@@ -189,7 +189,7 @@ function openCatalogueModal(game) {
         ${game.publisher ? `<div class="info-row"><span class="info-label">Publisher</span><span class="info-val">${GF.esc(game.publisher)}</span></div>` : ''}
         ${game.sales ? `<div class="info-row"><span class="info-label">Sales</span><span class="info-val">${GF.esc(game.sales)}</span></div>` : ''}
         <div class="info-row"><span class="info-label">Rating</span><span class="info-val" style="color:var(--accent)">${stars}</span></div>
-        <div class="info-row modal-actions"><button class="share-btn" onclick="shareGameById('${game.id}')">Share this game</button><a class="share-btn" href="/games/${game.id}/">Open full page</a></div>
+        <div class="info-row modal-actions"><button class="share-btn" onclick="shareGameById('${game.id}')">Share this game</button><a class="share-btn" href="/what-did-your-childhood-cost/?add=${game.id}" data-kid="${game.id}">+ My Childhood</a><a class="share-btn" href="/games/${game.id}/">Open full page</a></div>
         <div class="hours-block">
           <div class="hours-block-title">Hours worked to buy at launch</div>
           <div class="hours-cols">${gfHoursCol(game, 'USD')}${gfHoursCol(game, 'GBP')}</div>
@@ -382,7 +382,7 @@ function openConsoleModal(c) {
       <div class="price-breakdown-header">Launch price vs today'S MONEY</div>
       <div class="price-grid">${col('USD', c.origUSD)}${col('GBP', c.origGBP)}${col('JPY', c.origJPY)}</div>
     </div>
-    <p class="gf-actions" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><a class="share-btn" href="${GF.hwUrl(c)}">Open full page</a> <a class="share-btn" href="/what-did-your-childhood-cost/?add=${c.id}">＋ Add to my childhood list</a></p>
+    <p class="gf-actions" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><a class="share-btn" href="${GF.hwUrl(c)}">Open full page</a> <a class="share-btn" href="/what-did-your-childhood-cost/?add=${c.id}" data-kid="${c.id}">+ My Childhood</a></p>
     <div class="inflation-note">Adjusted with official consumer price indices (BLS, ONS, Statistics Bureau of Japan) from the launch year's annual average. ${c.priceNote ? GF.esc(c.priceNote) + ' ' : ''}${c.priceSource ? `Launch prices checked against <a href="${GF.esc(c.priceSource)}" target="_blank" rel="noopener">Wikipedia</a>${c.priceChecked ? ' on ' + GF.esc(c.priceChecked) : ''}; any figure it does not give is our best typical price. ` : 'Launch prices are typical prices for the platform and year. '}<a href="/about/methodology/">Methodology</a></div>`;
 }
 

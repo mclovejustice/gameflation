@@ -935,7 +935,7 @@ a.tab{display:block;text-decoration:none}
     <button type="button" class="gf-theme" id="gfTheme" aria-label="Switch to light mode" title="Switch to light mode" onclick="gfToggleTheme()"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z"/></svg></button>
     <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
   </div>
-  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/insights/">Insights</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/?tab=explainer" onclick="return gfNavTab('explainer')">How it works</a><a href="/years/">Years</a><a href="/retro-store/">Gift store</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
+  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/insights/">Insights</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/?tab=explainer" onclick="return gfNavTab('explainer')">How it works</a><a href="/years/">Years</a><a href="/retro-store/">Gift store</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">My Childhood<b class="kid-n" data-kid-n hidden></b></a></nav>
   <!-- Mobile hamburger nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="tab" onclick="switchTab('games',this);closeMobileNav()">Games</button>
@@ -946,7 +946,7 @@ a.tab{display:block;text-decoration:none}
     <button class="tab" onclick="switchTab('franchises',this);closeMobileNav()">Franchises</button>
     <button class="tab" onclick="switchTab('facts',this);closeMobileNav()">Fun facts</button>
     <button class="tab" onclick="switchTab('explainer',this);closeMobileNav()">How it works</button>
-    <a class="tab" href="/what-did-your-childhood-cost/">Childhood cost</a>
+    <a class="tab" href="/what-did-your-childhood-cost/">My Childhood<b class="kid-n" data-kid-n hidden></b></a>
     <a class="tab" href="/compare/">Compare two</a>
     <a class="tab" href="/video-game-inflation-calculator/">Calculator</a>
     <a class="tab" href="/years/">By year</a>
@@ -2806,6 +2806,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   },200);
 });
 </script>
+<script src="/assets/gf-collection.js" defer></script>
 <style>.gf-top{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#FF8A3D;color:#120B22;border:2px solid #120B22;border-radius:0;box-shadow:4px 4px 0 #120B22;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .18s,transform .18s,visibility .18s;-webkit-tap-highlight-color:transparent}.gf-top.on{opacity:1;visibility:visible;transform:none}.gf-top:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #120B22}.gf-top:focus-visible{outline:3px solid #F7C948;outline-offset:2px}.gf-top svg{width:22px;height:22px;display:block}body.scroll-locked .gf-top{display:none}@media(prefers-reduced-motion:reduce){.gf-top{transition:none}}@media print{.gf-top{display:none}}</style>
 <button type="button" class="gf-top" id="gfTop" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 13h6v7h6v-7h6z" fill="currentColor"/></svg></button>
 <script>(function(){var b=document.getElementById('gfTop');if(!b)return;if(b.parentNode!==document.body)document.body.appendChild(b);var t=0;function f(){t=0;b.classList.toggle('on',(window.pageYOffset||document.documentElement.scrollTop)>600)}window.addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(f)},{passive:true});b.addEventListener('click',function(){window.scrollTo(0,0);b.blur()});f()})();</script>

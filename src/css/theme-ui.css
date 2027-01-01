@@ -97,7 +97,7 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .cc-hrs i{background:var(--muted-bar);border:0}
 .gf-ui .cc-shelf b{color:var(--accent-text)}
 .gf-ui .cx-bar button[aria-pressed="true"],.gf-ui .ff-chips button[aria-pressed="true"],.gf-ui .hh-seg button[aria-pressed="true"],.gf-ui .kid-dlg-fmt button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--btn-ink)}
-.cx-bar button,.ff-chips button,.hh-seg button,.tl-form,.tl-pick,.gl-bar,.gl-f input,.gl-f select,.gl-reset,.gf-years a,.rs-max,.kid-chip{border-radius:6px}
+.cx-bar button,.ff-chips button,.hh-seg button,.tl-form,.tl-pick,.gl-bar,.gl-f input,.gl-f select,.gl-reset,.gf-years a,.rs-max{border-radius:6px}
 .gf-ui .tl-err,[aria-invalid="true"]{color:var(--danger)}
 .gf-ui .gf-toast{background:var(--elev);color:var(--text);border:1px solid var(--border-strong);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
 .gf-top{background:var(--elev)!important;color:var(--text)!important;border:1px solid var(--border-strong)!important;border-radius:6px!important;box-shadow:0 4px 14px rgba(0,0,0,.25)!important}
@@ -226,14 +226,6 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .rs-frs .rs-fr-t b{margin:0}.rs-fr-t i{font-style:normal}
 
 /* Childhood calculator: handhelds as photo tiles */
-.gf-ui .kid-quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
-.gf-ui .kid-quick[hidden]{display:none}
-.kid-quick .tl-lab{grid-column:1/-1}
-.gf-ui .kid-tile{flex-direction:column;justify-content:center;gap:6px;min-height:126px;padding:10px 6px;font-size:13px;line-height:1.25;text-align:center}
-.kid-pic{display:grid;place-items:center;width:100%;height:68px}
-.kid-pic img{display:block;max-width:86%;max-height:68px;width:auto;height:auto;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
-@media(min-width:620px){.gf-ui .kid-quick{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(min-width:900px){.gf-ui .kid-quick{grid-template-columns:repeat(6,minmax(0,1fr))}}
 
 /* Source notes as till receipts: paper in both themes */
 .sr-list{list-style:none;margin:0;padding:16px;display:grid;gap:18px}
@@ -284,3 +276,7 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .gf-ui .gf-about>:last-child{margin-bottom:0}
 .gf-ui .gf-about a:focus-visible{outline-color:#fff}
 @media(min-width:700px){.gf-ui .gf-main .gf-about{padding:28px 30px 24px}.gf-ui .gf-about::before{font-size:130px}}
+/* My Childhood: the count in the menu, the add buttons and the short confirmation, on every page */
+.kid-n{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:6px;padding:0 5px;border-radius:10px;background:var(--accent);color:var(--btn-ink);font-size:12px;font-weight:700;line-height:1}.kid-n[hidden]{display:none}
+.gf-ui .share-btn.kid-on,.gf-ui .gf-main .share-btn.kid-on,.gf-ui .hh-add.kid-on{border-color:var(--green);color:var(--green)}
+.kid-toast{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:950;display:flex;justify-content:space-between;align-items:center;gap:14px;max-width:440px;margin:0 auto;padding:12px 16px;border-radius:8px;background:#F4E9CC;color:#17241E;font:600 15px 'Inter',sans-serif;box-shadow:0 4px 16px #0007;opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.kid-toast.on{opacity:1;visibility:visible}.kid-toast a{color:#17241E;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
