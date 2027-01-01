@@ -397,3 +397,5 @@ Unclear or did not work as written:
 2027-01-01 22:18 | super-play-001 | experiment: new family Super Play (UK SNES); launch round-up with UK Release boxes | 2 | 0
 2027-01-01 22:18 | super-play-003-january-1993-uk | read (UK; review boxes; none for prices we need) | 0 | 0
 2027-01-01 22:18 | super-play-014 | read (UK; few boxes scan; none for prices we need) | 0 | 0
+2027-01-01 22:20 | super-play-022 | read (UK; few boxes scan; NHL 94 SNES) | 1 | 0
+2027-01-01 22:20 | super-play-037 | read (UK; few boxes scan; Mortal Kombat 3 SNES) | 1 | 0

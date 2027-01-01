@@ -6752,11 +6752,17 @@
      "date": "1995-10-20",
      "dateSource": "wikipedia",
      "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mortal_Kombat_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/super-play-003-january-1993-uk",
+     "note": "Price printed in the magazine's review box for the official UK release (£59.99), in its November 1995 issue, around the October launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mortal_Kombat_3",
+     "sourceType": "magazine",
+     "source": "Super Play (UK) issue 37, November 1995, UK release review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -6939,12 +6945,18 @@
      "currency": "GBP",
      "date": "1994-03-31",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/NHL_%2794"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/super-play-003-january-1993-uk",
+     "note": "Price printed in the magazine's review box (£44.99), in its August 1994 issue, about four months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/NHL_%2794",
+     "sourceType": "magazine",
+     "source": "Super Play (UK) issue 22, August 1994, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

@@ -1990,5 +1990,29 @@
   "source": "Super Play (UK) issue 1, November 1992, UK release review box",
   "url": "https://archive.org/details/super-play-003-january-1993-uk",
   "note": "Price printed in the magazine's review box for the official UK release (£39.99), in its November 1992 issue, about five months after the UK launch."
+ },
+ {
+  "title": "NHL 94",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Super Play (UK) issue 22, August 1994, review box",
+  "url": "https://archive.org/details/super-play-003-january-1993-uk",
+  "note": "Price printed in the magazine's review box (£44.99), in its August 1994 issue, about four months after the UK launch."
+ },
+ {
+  "title": "Mortal Kombat 3",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Super Play (UK) issue 37, November 1995, UK release review box",
+  "url": "https://archive.org/details/super-play-003-january-1993-uk",
+  "note": "Price printed in the magazine's review box for the official UK release (£59.99), in its November 1995 issue, around the October launch."
  }
 ]
