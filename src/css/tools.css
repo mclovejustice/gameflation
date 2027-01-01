@@ -461,3 +461,5 @@ body:has(.rs-mbar) .gf-top{bottom:calc(78px + env(safe-area-inset-bottom,0px))}
 @media(hover:hover){.vs-grid a:hover{border-color:var(--accent)}}
 .vs-grid img{display:block;width:100%;height:auto}
 .vs-grid span{display:block;padding:10px 12px}
+
+.rs-guide .rs-chero{display:block}.rs-guide .cx-kicker{margin:10px 0 4px}

@@ -103,6 +103,10 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert(/Gifts by franchise/.test(fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8')), 'the store does not link to the gift pages');
   });
   t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1 + giftPages)); // + 1: retro store, plus its gift pages by franchise
+  t('no page is larger than the 2 MB of HTML Googlebot reads', () => {
+    const big = []; (function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (/\.html$/.test(f.name) && fs.statSync(p).size > 2050000) big.push(p + ' ' + fs.statSync(p).size); } })(DIST);
+    assert.deepStrictEqual(big, []);
+  });
   t('retro store: every gift has a card, a sponsored link and no price figure', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), h = fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8');
     assert.strictEqual((h.match(/<li class="rs-c"/g) || []).length, st.items.length);

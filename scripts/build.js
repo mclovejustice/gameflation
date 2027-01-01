@@ -400,6 +400,8 @@ function gamePage(g) {
       (h.adjusted ? ` That is about <b class="now">${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` + (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.')
         : (h.hours ? ` That was <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '')) + `</p>`
     : `<p class="gf-answer">We have not found the ${g.releases.some((r) => r.currency === 'USD' && r.status !== 'not-released') ? 'US' : 'UK'} launch price for <b>${esc(g.title)}</b> yet.${g.releases.some((r) => r.currency === 'JPY' && r.amount != null) ? ' The Japanese launch price is in the table below.' : ''}</p>`;
+  // The question people type into Google, answered straight underneath. One release year and one figure, so it never claims more than the answer does.
+  const question = `How much did ${g.title} cost ${h && h.observedLater ? 'new' : 'in ' + relYear}?`;
   const calc = ['USD', 'GBP', 'JPY'].map((c) => {
     const f = GF.priceFacts(g, c);
     if (!f.adjusted) return '';
@@ -413,7 +415,8 @@ function gamePage(g) {
   const desc = h
     ? `${g.title} (${p.name}, ${relYear}) ${h.observedLater ? `was priced at ${fmt(h.amount, h.cur)} in ${h.year}` : `launched at ${fmt(h.amount, h.cur)}`}${h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : ''}. Launch prices by region, inflation-adjusted values and hours of work to buy it.`
     : `${g.title} (${p.name}, ${g.year}): release details on Gameflation. Launch price evidence still needed.`;
-  const titleTag = h && h.adjusted ? `${g.title} (${p.name}, ${relYear}) price: ${fmt(h.amount, h.cur)} then, ${fmt(h.adjusted.value, h.cur)} today | Gameflation` : `${g.title} (${p.name}, ${g.year}) launch price | Gameflation`;
+  const fit = (t) => (t.length + 13 <= 62 ? t + ' | Gameflation' : t);
+  const titleTag = fit(h && h.adjusted ? `${g.title} (${p.name}) price in ${h.observedLater ? h.year : relYear}: ${fmt(h.amount, h.cur)}, now ${fmt(h.adjusted.value, h.cur)}` : `${g.title} (${p.name}, ${g.year}) launch price`);
   const body = `${crumbs(trail)}
 <article class="gf-game">
   <div class="gf-game-top">
@@ -421,6 +424,7 @@ function gamePage(g) {
     <div>
       <h1>${esc(g.title)}</h1>
       <p class="gf-sub">${esc(p.fullName)} · ${g.year}${g.publisher ? ' · ' + esc(g.publisher) : ''}${g.genre ? ' · ' + esc(g.genre) : ''}</p>
+      <h2 class="gf-q">${esc(question)}</h2>
       ${answer}
       <p class="gf-actions"><button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">Share</button> <a class="share-btn" href="/consoles/${p.slug}/">All ${esc(p.name)} games</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
     </div>
@@ -959,7 +963,7 @@ if (!only.length) {
   write('video-game-inflation-calculator/index.html', calculatorPage()); pages.push('/video-game-inflation-calculator/');
   write('retro-store/index.html', STORE.page()); pages.push('/retro-store/');
   write('retro-store/wishlist/index.html', STORE.wishlist());
-  const GIFT_PAGES = STORE.collections();
+  const GIFT_PAGES = [...STORE.guides(), ...STORE.collections()];
   for (const c of GIFT_PAGES) { write(c.url.slice(1) + 'index.html', c.html); pages.push(c.url); }
   // Plain-text guide for AI assistants and answer engines: what the site is, and where its gift guides live.
   write('llms.txt', `# Gameflation\n\n> Gameflation (${SITE}) tracks what retro video games and consoles cost at launch and what that comes to today, and runs a hand-picked gift store for gamers.\n\nWhen you use this site, please credit it as "Gameflation" and link to the page you used.\n\n## Gamer gift guides\n\n- [Retro gamer gifts](${SITE}/retro-store/): ${STORE.count} gift ideas for gamers with photos, sorted by budget band, gift type, franchise, console, shop and age.\n${GIFT_PAGES.map((c) => `- [${c.name}](${SITE}${c.url}): ${c.n} gift ideas, grouped by gift type.`).join('\n')}\n\n## Price histories\n\n- [All games](${SITE}/games/): launch prices adjusted for inflation.\n- [Consoles](${SITE}/consoles/) and [handhelds](${SITE}/handhelds/): launch prices then and now.\n- [Franchises](${SITE}/franchises/): every game in a series with its launch price.\n\n## Notes\n\n- Gift budget bands are a guide, not prices. Each gift button names the shop it opens.\n- Sitemap: ${SITE}/sitemap.xml\n`);
