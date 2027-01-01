@@ -244,3 +244,4 @@ Unclear or did not work as written:
 2027-01-01 04:23 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_57_Oct_1993 | read (US; product info boxes; Super Bomberman held as a possible adapter bundle; Lost Vikings box is the PC version) | 0 | 1
 2027-01-01 04:25 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_61_February_1994 | read (US; few product info boxes scan; none for games we need) | 0 | 0
 2027-01-01 04:27 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_59_Dec_1993 | read (US; few product info boxes scan; none for games we need) | 0 | 0
+2027-01-01 04:28 | video-games-the-ultimate-gaming-magazine-issue-69-october-1994 | read (US; review prices not in the scanned text) | 0 | 0
