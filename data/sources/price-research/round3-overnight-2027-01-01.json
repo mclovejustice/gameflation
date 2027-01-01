@@ -144,5 +144,17 @@
     "source": "Video Games & Computer Entertainment (US), November 1990, review heading",
     "url": "https://archive.org/details/vgce_90-11",
     "note": "Price printed in the heading of the magazine's review (\"Nintendo, For the Nintendo Entertainment System ($42.99)\"), about four months after the US launch."
+  },
+  {
+    "title": "The Lucky Dime Caper Starring Donald Duck",
+    "platform": "gg",
+    "region": "US",
+    "currency": "USD",
+    "amount": 39.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Video Games & Computer Entertainment (US), March 1992, review heading",
+    "url": "https://archive.org/details/vgce_92-03",
+    "note": "Price printed in the heading of the magazine's review (\"Sega, For the Sega Game Gear ($39.95)\"), about five months after the US launch."
   }
 ]

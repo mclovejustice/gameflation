@@ -69825,13 +69825,17 @@
      "currency": "USD",
      "date": "1991-10",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/vgce_92-03",
+     "sourceType": "magazine",
+     "source": "Video Games & Computer Entertainment (US), March 1992, review heading",
+     "note": "Price printed in the heading of the magazine's review (\"Sega, For the Sega Game Gear ($39.95)\"), about five months after the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
