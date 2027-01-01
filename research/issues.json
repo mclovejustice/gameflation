@@ -257,7 +257,7 @@
 "GamefanVolume6Issue04April1998": {"status": "queued", "date": "1998-04"},
 "GamefanVolume6Issue05May1998": {"status": "queued", "date": "1998-05"},
 "GamefanVolume6Issue06June1998": {"status": "queued", "date": "1998-06"},
-"GamefanVolume6Issue08August1998": {"status": "queued", "date": "1998-08"},
+"GamefanVolume6Issue08August1998": {"status": "no-relevant-content", "date": "1998-08", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Only shop adverts print prices"},
 "GamefanVolume7Issue01January1999": {"status": "queued", "date": "1999-01"},
 "GamefanVolume7Issue03March1999": {"status": "queued", "date": "1999-03"},
 "GamefanVolume7Issue05May1999": {"status": "queued", "date": "1999-05"},

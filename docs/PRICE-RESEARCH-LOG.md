@@ -295,3 +295,4 @@ Unclear or did not work as written:
 2027-01-01 10:26 | computer-entertainer-8-9 | read (US; review MSR lines; none for games we need) | 0 | 0
 2027-01-01 12:23 | game-pro-issue-75-october-1995_202308 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 12:23 | game-pro-issue-14-september-1990 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:24 | GamefanVolume6Issue08August1998 | read (US; shop adverts only) | 0 | 0
