@@ -94,3 +94,9 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | never | |
 | Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |
 | Collectors' sites that name the page a price was printed on (leads only) | US and UK | never | |
+
+## VideoGames and VG&CE review headings (US, noted 1 January 2027)
+- VG&CE 1990 to mid-1993 prints the price in each review heading ("Capcom / For the Nintendo Game Boy ($29.95)"). The finder misses many: search the text for "For the Sega", "For the Nintendo" and "For the Super" and read the title above each. Several text files drop "(" or the price, so check the lines by eye.
+- File names vary: look at the metadata. `vgce_91-11` and later patterns use `vgce_YY-MM_djvu.xml` or `VG&CE-Month-Year_djvu.xml`.
+- The successor, VideoGames (ids `Video_Games_The_Ultimate_Gaming_Magazine_Issue_NN_...`, issues 56 to 92), was new to the register. Issue 56 has review headings; 57 to 61 use "PRODUCT INFO / PRICE:" boxes that often do not scan, and 69 prints none in its text. Try 62 to 68 and 70 on before judging it.
+- Still unread and likely useful: `vgce_89-09`, `video-games-computer-entertainment-may-1990`, `-september-1992`, `-november-1992`, `-issue-10-november-1989`, `-february-1989`.
