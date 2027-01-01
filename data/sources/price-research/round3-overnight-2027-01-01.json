@@ -168,5 +168,29 @@
     "source": "Video Games & Computer Entertainment (US), August 1990, review heading",
     "url": "https://archive.org/details/vgce_90-08",
     "note": "Price printed in the heading of the magazine's review of the Master System version (\"Sega, For the Sega Master System ($39.95)\"), in the year of the US launch."
+  },
+  {
+    "title": "Streets of Rage 2",
+    "platform": "genesis",
+    "region": "US",
+    "currency": "USD",
+    "amount": 69.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "GamePro (US), February 1993, review box",
+    "url": "https://archive.org/details/game-pro-issue-43-february-1993",
+    "note": "Price printed in the box at the end of the magazine's review of the Genesis game, about two months after the US launch."
+  },
+  {
+    "title": "Super Mario Land 2: 6 Golden Coins",
+    "platform": "gb",
+    "region": "US",
+    "currency": "USD",
+    "amount": 29.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "GamePro (US), February 1993, review box",
+    "url": "https://archive.org/details/game-pro-issue-43-february-1993",
+    "note": "Price printed in the box at the end of the magazine's review, about three months after the US launch."
   }
 ]

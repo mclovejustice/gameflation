@@ -262,3 +262,4 @@ Unclear or did not work as written:
 2027-01-01 04:54 | vgce_92-03 | read (US; review headings; The Lucky Dime Caper) | 1 | 0
 2027-01-01 04:55 | vgce_90-06 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 04:57 | vgce_90-08 | read (US; review headings; Golden Axe on Master System) | 1 | 0
+2027-01-01 06:16 | game-pro-issue-43-february-1993 | read (US; review boxes; Streets of Rage 2, Super Mario Land 2) | 2 | 0
