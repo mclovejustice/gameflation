@@ -1374,7 +1374,7 @@
 "vgce_89-04": {"status": "no-relevant-content", "date": "1989-04", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review headings are for games we do not need)"},
 "vgce_89-09": {"status": "queued", "date": "1989-09"},
 "vgce_90-02": {"status": "fully-extracted", "date": "1990-02", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (US; review headings; other headings are for games we do not need)"},
-"vgce_90-06": {"status": "queued", "date": "1990-06"},
+"vgce_90-06": {"status": "fully-extracted", "date": "1990-06", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; none for games we need)"},
 "vgce_90-08": {"status": "queued", "date": "1990-08"},
 "vgce_90-09": {"status": "fully-extracted", "date": "1990-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; none for games we need)"},
 "vgce_90-11": {"status": "fully-extracted", "date": "1990-11", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; Final Fantasy)"},
