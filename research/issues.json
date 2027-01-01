@@ -16,7 +16,7 @@
 "64-magazine-27": {"status": "queued", "date": "1999-05"},
 "64-magazine-28": {"status": "queued", "date": "1999-06"},
 "64-magazine-30": {"status": "queued", "date": "1999-08"},
-"64-magazine-31": {"status": "queued", "date": "1999-09"},
+"64-magazine-31": {"status": "fully-extracted", "date": "1999-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (UK; review boxes mostly imports; none for games we need)"},
 "64-magazine-32": {"status": "queued", "date": "1999-10"},
 "64-magazine-33": {"status": "queued", "date": "1999-11"},
 "64-magazine-34": {"status": "queued", "date": "1999-12"},
