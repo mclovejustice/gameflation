@@ -1328,5 +1328,53 @@
   "source": "GamePro (US) issue 45, April 1993, review box",
   "url": "https://archive.org/details/game-pro-issue-45-april-1993",
   "note": "Price printed in the magazine's review box a few months after the US release."
+ },
+ {
+  "title": "A Link to the Past",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 31, February 1992, review box",
+  "url": "https://archive.org/details/GamePro_Issue_031_February_1992",
+  "note": "Price printed in the magazine's review box shortly before the US release."
+ },
+ {
+  "title": "Metroid II: Return of Samus",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 19.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 31, February 1992, review box",
+  "url": "https://archive.org/details/GamePro_Issue_031_February_1992",
+  "note": "Price printed in the magazine's review box a few months after the US release."
+ },
+ {
+  "title": "Mega Man II",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 31, February 1992, review box",
+  "url": "https://archive.org/details/GamePro_Issue_031_February_1992",
+  "note": "Price printed in the magazine's review box around the US release."
+ },
+ {
+  "title": "Sonic the Hedgehog",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 31, February 1992, review box",
+  "url": "https://archive.org/details/GamePro_Issue_031_February_1992",
+  "note": "Price printed in the magazine's review box around the US release."
  }
 ]
