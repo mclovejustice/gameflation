@@ -11726,12 +11726,18 @@
      "currency": "GBP",
      "date": "1993-09",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Rocket_Knight_Adventures"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/mega-tech-27",
+     "note": "Price printed in the magazine's Game Index of Mega Drive games it had reviewed, about six months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Rocket_Knight_Adventures",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK), issue 27, early 1994, Game Index",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -11790,12 +11796,18 @@
      "currency": "GBP",
      "date": "1993-09",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/mega-tech-27",
+     "note": "Price printed in the magazine's Game Index of Mega Drive games it had reviewed, about six months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Shinobi_III%3A_Return_of_the_Ninja_Master",
+     "sourceType": "magazine",
+     "source": "MegaTech (UK), issue 27, early 1994, Game Index",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

@@ -408,5 +408,29 @@
     "source": "PlayStation Plus (UK), volume 2 issue 6, early 1997, information box beside the article",
     "url": "https://archive.org/details/playstation-plus-vol-2-issue-6",
     "note": "Price printed in the box beside the magazine's article on the game, listed under its European name Jet Rider (Sony, release March), around the time of the UK launch."
+  },
+  {
+    "title": "Rocket Knight Adventures",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MegaTech (UK), issue 27, early 1994, Game Index",
+    "url": "https://archive.org/details/mega-tech-27",
+    "note": "Price printed in the magazine's Game Index of Mega Drive games it had reviewed, about six months after the UK launch."
+  },
+  {
+    "title": "Shinobi III",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MegaTech (UK), issue 27, early 1994, Game Index",
+    "url": "https://archive.org/details/mega-tech-27",
+    "note": "Price printed in the magazine's Game Index of Mega Drive games it had reviewed, about six months after the UK launch."
   }
 ]
