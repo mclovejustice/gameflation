@@ -2014,5 +2014,17 @@
   "source": "Super Play (UK) issue 37, November 1995, UK release review box",
   "url": "https://archive.org/details/super-play-003-january-1993-uk",
   "note": "Price printed in the magazine's review box for the official UK release (£59.99), in its November 1995 issue, around the October launch."
+ },
+ {
+  "title": "Wario Land 4",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.95,
+  "status": "documented",
+  "sourceType": "website review",
+  "source": "nsidr, review of Wario Land 4, 5 November 2001",
+  "url": "https://www.nsidr.com/archive/review-wario-land-4-gba",
+  "note": "Suggested retail price ($29.95) stated in a review published on 5 November 2001, two weeks before the US release."
  }
 ]

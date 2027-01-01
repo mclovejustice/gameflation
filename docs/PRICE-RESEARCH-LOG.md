@@ -399,3 +399,4 @@ Unclear or did not work as written:
 2027-01-01 22:18 | super-play-014 | read (UK; few boxes scan; none for prices we need) | 0 | 0
 2027-01-01 22:20 | super-play-022 | read (UK; few boxes scan; NHL 94 SNES) | 1 | 0
 2027-01-01 22:20 | super-play-037 | read (UK; few boxes scan; Mortal Kombat 3 SNES) | 1 | 0
+2027-01-01 22:21 | search: Wikipedia pass, 19 Mario games (full articles) plus web searches | no Wikipedia prices; Wario Land 4 US MSRP from a November 2001 review | 1 | 0 (lead: Super Mario Bros. 3 US $49.95, 1990 Sears catalogue, use only if no list price is found)

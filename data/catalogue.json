@@ -46160,13 +46160,17 @@
      "currency": "USD",
      "date": "2001-11-18",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nsidr.com/archive/review-wario-land-4-gba",
+     "sourceType": "website review",
+     "source": "nsidr, review of Wario Land 4, 5 November 2001",
+     "note": "Suggested retail price ($29.95) stated in a review published on 5 November 2001, two weeks before the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
