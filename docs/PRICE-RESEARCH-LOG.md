@@ -338,3 +338,6 @@ Unclear or did not work as written:
 2027-01-01 13:00 | video-games-computer-entertainment-issue-44-september-1992 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 13:00 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_67_August_1994 | read (US; scan hard to read) | 0 | 0
 2027-01-01 14:28 | verify: 13 published prices re-read | 11 right, 2 unclear (prices left as they are), 0 wrong. Unclear: soccer-nes US (PDF host wanted a browser check; cached text mixes columns); castlevania-ii-belmonts-revenge-game-boy UK (its £24 is a US-import shop advert, not a UK list price: for Dan to decide). Two random picks citing Sega Retro (blocked) were swapped for other prices | 0 | 0
+2027-01-01 14:30 | GamePro_Issue_111_October_1998 | read (US; review boxes; Devil Dice) | 1 | 0
+2027-01-01 14:30 | GamePro_Issue_107_Volume_09_Number_08_1997-08_IDG_Publishing_US | read (US; scan hard to read) | 0 | 0
+2027-01-01 14:33 | game-pro-issue-165-june-2002 | read (US; review boxes; Spider-Man PS2) | 1 | 0
