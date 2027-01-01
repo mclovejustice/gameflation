@@ -57,11 +57,17 @@
      "date": "1987-05-15",
      "dateSource": "wikipedia",
      "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/thegamesmachine-02",
+     "note": "The magazine's review gave the cartridge price as £19.99, about seven months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+     "sourceType": "magazine",
+     "source": "The Games Machine (UK) issue 2, December 1987 to January 1988, review",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

@@ -1146,5 +1146,17 @@
     "note": "The newsletter gave only an approximate price, about 1 month after its US release, so it has not been used.",
     "heldAmount": 55,
     "heldReason": "The newsletter printed the price as approximate."
+  },
+  {
+    "title": "Super Mario Bros.",
+    "platform": "nes",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 19.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "The Games Machine (UK) issue 2, December 1987 to January 1988, review",
+    "url": "https://archive.org/details/thegamesmachine-02",
+    "note": "The magazine's review gave the cartridge price as £19.99, about seven months after the UK launch."
   }
 ]

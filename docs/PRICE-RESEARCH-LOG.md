@@ -285,3 +285,6 @@ Unclear or did not work as written:
 2027-01-01 06:38 | mega-issue-17-february-1994 | read (UK; chart with prices; Aladdin) | 1 | 0
 2027-01-01 06:39 | nintendo-magazine-system-uk-25-october-1994 | read (UK; prices not readable) | 0 | 0
 2027-01-01 06:46 | search | archive leads checked after this run's reading; Road Rash (Mega Drive) confirmed by Console XS with the Mean Machines review for timing | 1 | 0
+2027-01-01 08:30 | computer-entertainer (42 issues, 1986 to 1989) | US newsletter; game reviews print "(MSR $xx.xx)". PDF text from ataricompendium.com (some files answered with a bot check and were taken from archive.org instead) | 42 | 9 (approximate prices)
+2027-01-01 08:30 | thegamesmachine-02 | read (UK, Dec 1987; review boxes print the cartridge price; page 125 is mail order) | 1 | 0
+2027-01-01 08:31 | famous: pokemon-gold-and-silver UK, pokemon-red-and-blue UK and JP, super-mario-bros-nes US and UK, sonic-the-hedgehog US, ocarina-of-time US, the-legend-of-zelda US and JP | SMB US and UK and Zelda US found; others: no new list price (Ocarina of Time still disagrees) | 0 | 0

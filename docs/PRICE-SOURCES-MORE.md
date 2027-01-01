@@ -100,3 +100,9 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 - File names vary: look at the metadata. `vgce_91-11` and later patterns use `vgce_YY-MM_djvu.xml` or `VG&CE-Month-Year_djvu.xml`.
 - The successor, VideoGames (ids `Video_Games_The_Ultimate_Gaming_Magazine_Issue_NN_...`, issues 56 to 92), was new to the register. Issue 56 has review headings; 57 to 61 use "PRODUCT INFO / PRICE:" boxes that often do not scan, and 69 prints none in its text. Try 62 to 68 and 70 on before judging it.
 - Still unread and likely useful: `vgce_89-09`, `video-games-computer-entertainment-may-1990`, `-september-1992`, `-november-1992`, `-issue-10-november-1989`, `-february-1989`.
+
+## Computer Entertainer (US newsletter, 1982 to 1990), found 1 January 2027
+- Address: archive.org `computer-entertainer-<volume>-<number>` (5-1 = April 1986), file `ComputerEntertainer_<v>-<n>_djvu.xml`. PDF copies at `https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_<mmmyy>.pdf` (e.g. `aug87`).
+- Region US. Price type: list price, printed as "(MSR $xx.xx)" at the END of each review; February 1986 (4-11) also lists the Nintendo series prices. Skip its mail-order "Subscriber Buying Service" lists. "MSR approx." is held, not used.
+- Reliability high. Easy to read. Gave 42 prices on the first pass (NES and Master System). Reviews of computer and Atari versions share titles: check the platform.
+- Still to try: 4-7 to 4-10, 4-12, 5-1, 5-2, later issues for 1989 to 1990 games, Genesis and Game Boy. Issues marked queued in the register still need harvesting into the archive.
