@@ -57,13 +57,17 @@
     "title": "New Super Mario Bros.",
     "year": 2006,
     "usd": 34.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/super-mario-5.webp",
     "artW": 256,
     "artH": 230,
     "artSource": "Wikipedia: New Super Mario Bros.",
-    "text": "The first proper side-scrolling Mario since Yoshi's Island in 1995, and a whole generation had grown up in the gap. It went back to running right and jumping on things, then added a mushroom that made Mario big enough to smash through the level. It sold more than 30 million copies and is the best-selling game on the DS."
+    "text": "The first proper side-scrolling Mario since Yoshi's Island in 1995, and a whole generation had grown up in the gap. It went back to running right and jumping on things, then added a mushroom that made Mario big enough to smash through the level. It sold more than 30 million copies and is the best-selling game on the DS.",
+    "usdSource": {
+     "name": "GameSpot, 2006",
+     "url": "https://www.gamespot.com/articles/new-mario-smashes-half-a-mil/1100-6153037"
+    }
    },
    {
     "title": "Super Mario Galaxy",
@@ -105,13 +109,17 @@
     "title": "Super Mario Odyssey",
     "year": 2017,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/super-mario-9.webp",
     "artW": 300,
     "artH": 300,
     "artSource": "Wikipedia: Super Mario Odyssey",
-    "text": "After years of tighter, more linear levels, Odyssey went back to the big open playgrounds of Super Mario 64 and Sunshine. Mario's hat is alive, and throwing it at an enemy lets you take control of whatever it lands on. The team had so many odd ideas that a sandbox was the only way to fit them all in."
+    "text": "After years of tighter, more linear levels, Odyssey went back to the big open playgrounds of Super Mario 64 and Sunshine. Mario's hat is alive, and throwing it at an enemy lets you take control of whatever it lands on. The team had so many odd ideas that a sandbox was the only way to fit them all in.",
+    "usdSource": {
+     "name": "Nintendo press release, 27 October 2017",
+     "url": "https://realotakugamer.com/nintendo-celebrates-the-launch-of-super-mario-odyssey-in-style/30375"
+    }
    },
    {
     "title": "Super Mario Bros. Wonder",
@@ -2267,14 +2275,18 @@
     "title": "Halo 3",
     "year": 2007,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/halo-2.webp",
     "artW": 256,
     "artH": 325,
     "artSource": "Wikipedia: Halo 3",
     "text": "Billed as the one to finish the fight. Four people could play through the story together, now online as well as on the sofa. It shipped with 11 multiplayer maps and gained 13 more over the next two years, along with a zombie mode inspired by the matches fans had been making up in Halo 2.",
-    "video": "VrnECPjRXBg"
+    "video": "VrnECPjRXBg",
+    "usdSource": {
+     "name": "Microsoft, 24 September 2007",
+     "url": "https://news.microsoft.com/2007/09/24/starting-at-midnight-the-worldwide-wait-for-halo-3-ends"
+    }
    },
    {
     "title": "Halo 3: ODST",
@@ -2581,13 +2593,17 @@
     "title": "Call of Duty 4: Modern Warfare",
     "year": 2007,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-2.webp",
     "artW": 261,
     "artH": 380,
     "artSource": "Wikipedia: Call of Duty 4: Modern Warfare",
-    "text": "Infinity Ward left the Second World War behind, and the series was never the same size again. The campaign takes you from a sinking ship to crawling through Chernobyl in camouflage. Online, you earned better weapons and perks by playing, and everybody else has been borrowing that ever since."
+    "text": "Infinity Ward left the Second World War behind, and the series was never the same size again. The campaign takes you from a sinking ship to crawling through Chernobyl in camouflage. Online, you earned better weapons and perks by playing, and everybody else has been borrowing that ever since.",
+    "usdSource": {
+     "name": "Activision press release, 6 November 2007",
+     "url": "https://investor.activision.com/news-releases/news-release-details/call-dutyr-4-modern-warfaretm-now-available"
+    }
    },
    {
     "title": "Call of Duty: World at War",
