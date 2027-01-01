@@ -373,3 +373,4 @@ Unclear or did not work as written:
 2027-01-01 18:24 | game-pro-issue-159-december-2001 | read (US; review boxes; Ace Combat 04, Simpsons Road Rage PS2, Tony Hawk 3 PS1) | 3 | 0
 2027-01-01 18:26 | game-pro-issue-161-february-2002 | read (US; review boxes; Dynasty Warriors 3, Golden Sun, Amped) | 3 | 0
 2027-01-01 18:27 | game-pro-issue-157-october-2001 | read (US; review boxes; Mario Kart Super Circuit, Advance Wars) | 2 | 0
+2027-01-01 18:29 | game-pro-issue-147-december-2000_202212 | second look (US; Midnight Club PS2); Crash Bash still has no readable price | 1 | 0

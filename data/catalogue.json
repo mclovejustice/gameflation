@@ -38837,13 +38837,17 @@
      "currency": "USD",
      "date": "2000-10-26",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-147-december-2000_202212",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000, review box",
+     "note": "Price printed in the magazine's review box (by Rockstar Games, $49.99) around the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
