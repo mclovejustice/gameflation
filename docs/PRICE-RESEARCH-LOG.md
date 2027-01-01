@@ -256,3 +256,4 @@ Unclear or did not work as written:
 2027-01-01 04:44 | vgce_91-09 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 04:46 | vgce_91-11 | read (US; review headings; Mega Man: Dr. Wily's Revenge) | 1 | 0
 2027-01-01 04:47 | vgce_90-11 | read (US; review headings; Final Fantasy) | 1 | 0
+2027-01-01 04:50 | vgce_90-09 | read (US; review headings; none for games we need) | 0 | 0
