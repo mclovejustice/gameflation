@@ -1928,5 +1928,43 @@
   "source": "Mean Machines (UK) issue 5, February 1991, review box",
   "url": "https://archive.org/details/Mean_Machines_Issue_05_1991-02_EMAP_Images_GB",
   "note": "Price printed in the review box of the Mega Drive version (by Sega, £34.99, release date March), around the UK launch."
+ },
+ {
+  "title": "007: The World Is Not Enough",
+  "platform": "n64",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "press release",
+  "source": "Electronic Arts press release, 18 October 2000, as posted by SPOnG",
+  "url": "https://spong.com/press_release/775/Bond-is-Back-To-Console-Us",
+  "note": "The publisher's own announcement: the Nintendo 64 version carries a suggested retail price of $49.95, issued as the game shipped at its US launch."
+ },
+ {
+  "title": "Rugrats: Search for Reptar",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 44.95,
+  "status": "documented",
+  "sourceType": "news article",
+  "source": "IGN (US), \"Rugrats Ships\", 24 November 1998",
+  "url": "https://www.ign.com/articles/1998/11/24/rugrats-ships",
+  "note": "News report on the day the game shipped: on sale nationwide in North America at a price of $44.95."
+ },
+ {
+  "title": "Super Mario World 2: Yoshi's Island",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "heldAmount": 70,
+  "heldReason": "The newspaper table rounds prices to whole dollars.",
+  "sourceType": "newspaper",
+  "source": "The Washington Post, \"Buy It, Rent It, Forget It\", 29 November 1995",
+  "url": "https://www.washingtonpost.com/archive/business/technology/1995/11/29/buy-it-rent-it-forget-it/d0cb6152-5df6-40dd-a0df-9ca26bc7a7df",
+  "note": "A newspaper table gives $70 for the Super NES version about two months after the US launch."
  }
 ]

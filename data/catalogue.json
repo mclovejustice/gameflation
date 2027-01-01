@@ -13271,11 +13271,17 @@
      "currency": "USD",
      "date": "2000",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://spong.com/press_release/775/Bond-is-Back-To-Console-Us",
+     "note": "The publisher's own announcement: the Nintendo 64 version carries a suggested retail price of $49.95, issued as the game shipped at its US launch.",
+     "sourceType": "press release",
+     "source": "Electronic Arts press release, 18 October 2000, as posted by SPOnG",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -24836,11 +24842,17 @@
      "currency": "USD",
      "date": "1998",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/1998/11/24/rugrats-ships",
+     "note": "News report on the day the game shipped: on sale nationwide in North America at a price of $44.95.",
+     "sourceType": "news article",
+     "source": "IGN (US), \"Rugrats Ships\", 24 November 1998",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
