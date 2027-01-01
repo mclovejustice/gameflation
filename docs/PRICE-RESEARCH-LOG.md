@@ -346,3 +346,6 @@ Unclear or did not work as written:
 2027-01-01 14:35 | playstation-plus-38 | no archive.org item under this id | 0 | 0
 2027-01-01 14:36 | game-pro-issue-166-july-2002 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 14:36 | Computer_and_Video_Games_Issue_203_1998-10_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:38 | game-pro-issue-168-september-2002 | read (US; review boxes; Tekken 4) | 1 | 0
+2027-01-01 14:38 | Game_Players_Issue_37_February_1994 | read (US; shop advert prices only) | 0 | 0
+2027-01-01 14:38 | Computer_and_Video_Games_Issue_184_1997-03_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
