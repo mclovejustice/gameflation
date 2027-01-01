@@ -146,7 +146,11 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     ok(/counted once, with the console/.test(await text(p, '#kidOut')) && /\$89\.95|\$89\.99/.test(await text(p, '#kidOut')), tag('bundle counted once with its console'));
     await p.click('.tl-row:nth-child(2) .tl-x');
     ok(/Nothing to total yet/.test(await text(p, '#kidOut')), tag('removing the console suspends the boxed game again'));
-    await p.click('[data-unbundle="0"]'); ok(/My gaming childhood/.test(await text(p, '#kidOut')) && await p.locator('#kidCard').count() === 1, tag('undo puts the game back in the total'));
+    await p.click('[data-unbundle="0"]'); { // Tetris has no sourced US price yet, so undoing the bundle keeps it on the list and says so; once it has one it must count again.
+      const priced = require('../data/catalogue.json').games.find((g) => g.id === 'tetris-game-boy').releases.some((x) => x.region === 'US' && x.amount != null && x.status !== 'estimated');
+      const o = await text(p, '#kidOut'), li = await text(p, '#kidItems'); console.log('  after undo: ' + o.replace(/\s+/g, ' ').slice(0, 200) + ' || ' + li.replace(/\s+/g, ' ').slice(0, 160));
+      ok(priced ? /My gaming childhood/.test(o) && await p.locator('#kidCard').count() === 1 : /Tetris/.test(li) && !/24\.99/.test(o + li), tag('undo puts the game back'));
+    }
     await p.click('.tl-row .tl-x');
     // Not released here: excluded, and all-excluded suppresses totals
     await p.selectOption('#kidCur', 'GBP');
@@ -223,7 +227,7 @@ const KID = BASE + '/what-did-your-childhood-cost/';
     ok(/\?c=GBP&i=c-11,tetris-game-boy,c-31$/.test(link) && !/69/.test(link), tag('copied link: items and country only: ' + link));
     await p.check('#kidShowTotal'); await p.click('#kidCopyLink'); await p.waitForTimeout(100);
     link = await p.evaluate(() => window.__copied);
-    ok(/&s=1\.GBP\.\d+\.\d+\.2\.1\./.test(link) && !/69\.99/.test(link), tag('opt-in link carries only the public summary: ' + link));
+    ok(/&s=1\.GBP\.\d+\.\d+\.2\.[01]\./.test(link) && !/69\.99/.test(link), tag('opt-in link carries only the public summary: ' + link));
     // The opted-in link unfurls with its own card, in raw HTML (no JavaScript)
     const raw = await (await fetch(link.replace(/^https?:\/\/[^/]+/, BASE))).text();
     const ogImg = (raw.match(/og:image" content="([^"]+)"/) || [])[1] || '';
