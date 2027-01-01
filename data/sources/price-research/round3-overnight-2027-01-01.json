@@ -432,5 +432,17 @@
     "source": "MegaTech (UK), issue 27, early 1994, Game Index",
     "url": "https://archive.org/details/mega-tech-27",
     "note": "Price printed in the magazine's Game Index of Mega Drive games it had reviewed, about six months after the UK launch."
+  },
+  {
+    "title": "NBA Jam",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MEGA (UK), issue 22, July 1994, chart of Mega Drive games",
+    "url": "https://archive.org/details/mega-issue-22-july-1994",
+    "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Acclaim, Price: £49.99\"), within months of the UK launch. MegaTech's December 1994 index printed £44.99."
   }
 ]
