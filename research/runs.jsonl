@@ -300,3 +300,5 @@
 {"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-068", "issue": "68", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
 {"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-070", "issue": "70", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
 {"when": "2027-01-01T22:27Z", "publication": "web search", "role": "sources", "method": "search", "accepted": 15.0, "requests": 1.0, "id": "Nintendo_Power_Issue001-Issue127", "reason": "source: Nintendo Power release lists"}
+{"when": "2027-01-01T22:29Z", "publication": "Nintendo Power", "id": "nintendo-power-041", "issue": "41", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "no release-list prices printed"}
+{"when": "2027-01-01T22:29Z", "publication": "Nintendo Power", "id": "nintendo-power-043", "issue": "43", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "no release-list prices printed"}
