@@ -9989,12 +9989,18 @@
      "currency": "GBP",
      "date": "1991-03",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse"
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Mean_Machines_Issue_05_1991-02_EMAP_Images_GB",
+     "note": "Price printed in the review box of the Mega Drive version (by Sega, £34.99, release date March), around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse",
+     "sourceType": "magazine",
+     "source": "Mean Machines (UK) issue 5, February 1991, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

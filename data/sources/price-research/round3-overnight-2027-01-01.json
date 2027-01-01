@@ -1916,5 +1916,17 @@
   "source": "GamePro (US) issue 174, March 2003, review box",
   "url": "https://archive.org/details/game-pro-issue-174-march-2003",
   "note": "Price printed in the magazine's review box (by Tecmo, $49.99) within about two months of the US launch."
+ },
+ {
+  "title": "Castle of Illusion",
+  "platform": "genesis",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Mean Machines (UK) issue 5, February 1991, review box",
+  "url": "https://archive.org/details/Mean_Machines_Issue_05_1991-02_EMAP_Images_GB",
+  "note": "Price printed in the review box of the Mega Drive version (by Sega, £34.99, release date March), around the UK launch."
  }
 ]
