@@ -239,7 +239,7 @@
     if (maxVal()) { var mb = btn('Up to $' + maxVal() + ' ×', function () { MAX.value = ''; run(true); }); mb.className = 'rs-chip'; mb.setAttribute('aria-label', 'Remove filter Up to $' + maxVal()); chips.appendChild(mb); }
     chips.hidden = !chips.children.length;
     $$('[data-filter-count]').forEach(function (e) { e.textContent = chips.children.length || ''; });
-    $$('[data-clear-all]').forEach(function (e) { e.hidden = !chips.children.length; });
+    var on = chips.children.length + (Q.value.trim() ? 1 : 0); $$('[data-clear-all]').forEach(function (e) { e.hidden = !on; }); $$('[data-clear-count]').forEach(function (e) { e.textContent = on || ''; });
     $$('.rs-fr-t').forEach(function (t) { t.classList.toggle('on', t.getAttribute('data-fr') === F.fr.value); t.setAttribute('aria-pressed', t.getAttribute('data-fr') === F.fr.value ? 'true' : 'false'); });
   }
   function reset(keepQ) { for (var k in F) if (F[k]) F[k].value = ''; if (MAX) MAX.value = ''; if (!keepQ) Q.value = ''; if (SORT) SORT.value = ''; }
