@@ -240,6 +240,19 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   });
   t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
+  t('game pages use the Magazine look: platform strip, price panel that matches the answer, highlighted row, and no invented figures', () => {
+    const css = fs.readFileSync(path.join(DIST, 'assets/pages.css'), 'utf8'); assert(css.includes('.mg-panel{'));
+    for (const g of games) {
+      const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8'), ans = h.match(/<h2 class="gf-q">[^<]*<\/h2>\s*<div class="mg-answer"><p class="gf-answer">([\s\S]*?)<\/p>/), pan = (h.match(/<div class="mg-panel">[\s\S]*?<\/div>(?=<\/div>(?:<p class="gf-note">|\s*<p class="gf-actions">))/) || [''])[0];
+      assert(ans, g.id + ': the answer is not straight after the question'); assert(/class="mg-tag" style="--t:#[0-9A-F]{6}"/i.test(h), g.id + ' strip'); assert(/gf-art" style="aspect-ratio:\d+\/\d+"/.test(h), g.id + ' cover shape');
+      assert.strictEqual(!!pan, !/We have not found/.test(ans[1]), g.id + ' panel'); assert.strictEqual((h.match(/<tr class="mg-on">/g) || []).length, pan ? 1 : 0, g.id + ' row'); if (!pan) continue;
+      assert(!/NaN|undefined|Infinity|null/.test(pan), g.id); const price = pan.match(/<strong>([^<]+)<\/strong>/g).map((x) => x.replace(/<[^>]+>/g, '')); price.forEach((x) => assert(ans[1].includes(x), `${g.id}: ${x} is not in the answer`));
+      const c = { $: 'USD', '£': 'GBP', '¥': 'JPY' }[price[0][0]], f = GF.priceFacts(g, c), w = [...pan.matchAll(/width:([\d.]+)%/g)].map((m) => +m[1]);
+      assert.strictEqual(price.length, f.adjusted ? 2 : 1, g.id); assert.strictEqual(/ hours<\/b>/.test(pan), !!f.hours, g.id + ' hours');
+      if (f.adjusted) { const pct = (f.adjusted.exact / f.amount - 1) * 100; assert(pan.includes(`${Math.abs(pct).toFixed(1)}%</b> inflation since ${f.year}`), g.id + ' inflation'); assert(Math.abs(w[0] / w[1] - f.amount / f.adjusted.exact) < 0.001 && Math.max(...w) === 100, g.id + ' bars'); }
+      assert.strictEqual(/typical launch price/.test(pan), f.status === 'estimated' && !f.observedLater, g.id + ' label'); assert.strictEqual(/earliest price found/.test(pan), !!f.observedLater, g.id + ' label');
+    }
+  });
   t('versus graphics: every one shown exists in both sizes, says what the page says, and is the share picture', () => {
     const drawn = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/versus-graphics.json'), 'utf8')).graphics;
     pairs.forEach((u) => {
