@@ -105,4 +105,4 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 - Address: archive.org `computer-entertainer-<volume>-<number>` (5-1 = April 1986), file `ComputerEntertainer_<v>-<n>_djvu.xml`. PDF copies at `https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_<mmmyy>.pdf` (e.g. `aug87`).
 - Region US. Price type: list price, printed as "(MSR $xx.xx)" at the END of each review; February 1986 (4-11) also lists the Nintendo series prices. Skip its mail-order "Subscriber Buying Service" lists. "MSR approx." is held, not used.
 - Reliability high. Easy to read. Gave 42 prices on the first pass (NES and Master System). Reviews of computer and Atari versions share titles: check the platform.
-- Still to try: 4-7 to 4-10, 4-12, 5-1, 5-2, later issues for 1989 to 1990 games, Genesis and Game Boy. Issues marked queued in the register still need harvesting into the archive.
+- Still to try: 4-7 to 4-10, 4-12, 5-1, 5-2, later issues for 1989 to 1990 games, Genesis and Game Boy. Issues marked queued in the register still need harvesting into the archive (5-8, 5-11, 5-12, 7-3, 8-1 to 8-4, 8-6, 8-9).
