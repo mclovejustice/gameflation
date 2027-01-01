@@ -209,7 +209,7 @@ function labelTables(html, fallback) {
   }
   return out + html.slice(last);
 }
-function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass }) {
+function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass, head }) {
   body = labelTables(body, title);
   if (!image) { image = SITE + '/art/social-card.jpg'; imageSize = [1200, 630]; imageAlt = 'Gameflation: game prices then and now, with the box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot'; }
   const img = image;
@@ -242,7 +242,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&text=0123456789&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+${head ? head + '\n' : ''}<link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/pages.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
@@ -380,9 +380,15 @@ function sourceReceipt(g, r) {
 }
 // Insights: figures first, because game pages mention their place in them.
 const INSIGHTS = require('./insights-page'), INSIGHT_DATA = INSIGHTS.compute({ GF, GAMES, HW: data.hardware, PLAT, franchises: data.franchises });
+let INSIGHT_PICS = [];
 function insightsPage() {
-  const P = INSIGHTS.render({ GF, esc, crumbs, crumbsLd, SITE, target, YEARS, BY_ID, PLAT, artOk }, INSIGHT_DATA);
-  return shell({ title: P.title, description: P.desc, canonical: P.url, body: P.html, jsonld: P.jsonld, scripts: '<script src="/assets/gf-insights.js" defer></script>' });
+  const reg = path.join(ROOT, 'data/insights-graphics.json'), pics = fs.existsSync(reg) ? JSON.parse(fs.readFileSync(reg, 'utf8')).graphics : {};
+  const P = INSIGHTS.render({ GF, esc, crumbs, crumbsLd, SITE, target, YEARS, BY_ID, PLAT, artOk, pics }, INSIGHT_DATA); INSIGHT_PICS = P.pics;
+  if (process.env.GF_INSIGHTS_OUT) fs.writeFileSync(process.env.GF_INSIGHTS_OUT, JSON.stringify({ hashes: P.hashes, strips: Object.fromEntries(P.genres.map((n) => [INSIGHTS.stripSlug(n), INSIGHTS.genreCovers(INSIGHT_DATA, n, artOk)])) }));
+  else if (P.pics.length < P.ids.length) console.log(`note: ${P.ids.length - P.pics.length} Insights share pictures are out of date and hidden. Run node scripts/insights-graphics.js`);
+  return shell({ title: P.title, description: P.desc, canonical: P.url, body: P.html, jsonld: P.jsonld, mainClass: 'gf-main gf-main-wide', scripts: '<script src="/assets/gf-insights.js" defer></script>',
+    head: '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@900&display=swap" rel="stylesheet">',
+    ...(P.image ? { image: P.image, imageSize: [1200, 630], imageAlt: 'Are video games actually getting more expensive? The average game, then and in today’s money.' } : {}) });
 }
 const ORDINAL = ['the', 'the second', 'the third', 'the fourth', 'the fifth', 'the sixth', 'the seventh', 'the eighth', 'the ninth', 'the tenth', 'the eleventh', 'the twelfth'];
 const dearest = (g) => { const i = INSIGHT_DATA.expensive.findIndex((r) => r.g === g); return i < 0 ? '' : `<p class="gf-note">In today’s money this is <a href="/insights/#most-expensive-games">${ORDINAL[i]} most expensive game at launch</a> in our catalogue.</p>`; };
@@ -1019,8 +1025,8 @@ if (!only.length) {
 write('404.html', notFoundPage());
 write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/childhood.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi);
 const today = new Date().toISOString().slice(0, 10);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
+  ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod>${u === '/insights/' ? INSIGHT_PICS.map((x) => `<image:image><image:loc>${SITE}${x}</image:loc></image:image>`).join('') : ''}</url>`).join('\n') + `\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 for (const f of ['art', 'banner.jpg', 'banner.png', 'favicon.png', 'apple-touch-icon.png', 'google962ad5dfc21f39ce.html']) copy(f);
 // Share cards: the browser copy of the card renderer, and the static childhood card used as the

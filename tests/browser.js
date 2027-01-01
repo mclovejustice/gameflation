@@ -80,15 +80,18 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   ok(!/\{\{/.test(factsTxt) && /\$129/.test(factsTxt), 'fun facts computed (NES 1990 $49.99 -> $129)');
   await pf.goto(BASE + '/?tab=explainer'); await pf.waitForTimeout(400);
   ok(/\$156/.test(await pf.locator('#exResult').innerText()) && (await pf.locator('#painList .pain-row').count()) >= 5, 'How it works figures computed');
-  if (CHARTJS) {
+  {
     const ch = await newPage(); await ch.goto(BASE + '/?tab=charts'); await ch.waitForURL('**/insights/');
-    for (let y = 0, H = await ch.evaluate(() => document.documentElement.scrollHeight); y < H; y += 500) { await ch.evaluate((v) => scrollTo(0, v), y); await ch.waitForTimeout(60); }
-    await ch.waitForTimeout(700);
-    const drawn = await ch.evaluate(() => [...document.querySelectorAll('canvas[data-chart]')].filter((c) => c.width > 0 && window.Chart && Chart.getChart(c)).length);
-    ok(drawn === 15, `insights charts drawn: ${drawn}/15`);
-    await ch.selectOption('#inFr', 'sonic-the-hedgehog'); ok(/Sonic/.test(await ch.locator('[data-chart="franchise"]').getAttribute('aria-label')), 'franchise picker redraws');
-    ok(ch.errs.length === 0, 'charts no errors: ' + ch.errs.join('; '));
-    await ch.screenshot({ path: SHOTS + '/charts.png', fullPage: false });
+    const open = () => ch.evaluate(() => [...document.querySelectorAll('.in-s>details[open]')].map((d) => d.parentNode.id).join());
+    ok((await open()) === 'prices-over-time', 'insights: first question open, the rest closed');
+    await ch.click('#prices-by-console summary'); ok((await open()).includes('prices-by-console') && ch.url().endsWith('#prices-by-console'), 'insights: a tap opens a question and puts its link in the address');
+    await ch.click('#inAll'); ok((await open()).split(',').length === 14 && (await ch.locator('#inAll').innerText()) === 'Close all', 'insights: open all');
+    await ch.selectOption('#inFr', 'sonic-the-hedgehog'); ok(/Sonic/.test(await ch.locator('#inFrName').innerText()) && (await ch.locator('#igFr .ig-d img, #igFr .ig-d em').count()) > 3, 'franchise picker redraws');
+    const small = await ch.evaluate(() => [...document.querySelectorAll('.in-g')].filter((g) => g.getBoundingClientRect().height < 80).length); ok(small === 0, 'insights: every picture has size');
+    await ch.goto(BASE + '/years/'); await ch.goto(BASE + '/insights/#hours-of-work'); await ch.waitForTimeout(300);
+    ok((await open()) === 'hours-of-work' && Math.abs(await ch.evaluate(() => document.getElementById('hours-of-work').getBoundingClientRect().top)) < 40, 'insights: a link to one question opens it and lands on it');
+    ok(ch.errs.length === 0, 'insights no errors: ' + ch.errs.join('; '));
+    await ch.screenshot({ path: SHOTS + '/insights.png', fullPage: false });
   }
   // Both display modes, phone widths, no sideways scrolling
   for (const [w, h] of [[360, 780], [390, 844], [768, 1024], [1280, 900]]) {
