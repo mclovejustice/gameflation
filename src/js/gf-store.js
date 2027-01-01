@@ -207,6 +207,9 @@
       var show = {}; r.main.forEach(function (x) { show[x[1].id] = 1; });
       secs.forEach(function (s) { var m = 0; $$('.rs-c', s).forEach(function (e) { var a = $('a[data-gid]', e), on = !!show[a.getAttribute('data-gid')]; e.hidden = !on; if (on) m++; }); s.hidden = !m; });
     }
+    // Help me buy and the two lists always come after the results: after the last section while a filter is on, after the first one otherwise.
+    var after = any ? secs[secs.length - 1] : secs[0], extra = [$('#hmb')].concat($$('.rs-dd'));
+    if (after && extra[0] && after.nextElementSibling !== extra[0]) extra.forEach(function (e) { after.parentNode.insertBefore(e, after.nextSibling); after = e; });
     var n = r.main.length;
     cnt.hidden = !any; cnt.textContent = any ? 'Showing ' + n + ' of ' + cards.length + ' gifts' + (r.alt.length && textual ? ', plus ' + r.alt.length + ' related' : '') + (sorted === 'lo' || sorted === 'hi' ? '. Sorted by budget band, not exact price.' : '') + budgetNote() : '';
     renderNone(r, n);

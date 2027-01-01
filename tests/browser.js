@@ -111,6 +111,8 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
     ok(!(await st.locator('.rs-mbar [data-clear-all]').isVisible()), 'store: no Clear in the bar with nothing to clear');
     await st.fill('#rsQ', 'zelda mug'); await st.waitForTimeout(700); ok(await st.evaluate(() => { const f = document.getElementById('rsFlat'); return !f.hidden && f.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: search results come before Help me buy');
     await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(600); ok(await st.evaluate(() => document.getElementById('rsFlat').hidden && !document.getElementById('rsQ').value && document.querySelector('.rs-mbar [data-clear-all]').hidden), 'store: Clear in the phone bar empties the search and filters');
+    await st.goto(BASE + '/retro-store/?fr=Zelda', { waitUntil: 'domcontentloaded' }); await st.waitForTimeout(600); ok(await st.evaluate(() => { const last = [...document.querySelectorAll('.rs-sec .rs-c')].filter((c) => c.checkVisibility()).pop(); return last.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: with a filter on, Help me buy follows every result');
+    await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(500); ok(await st.evaluate(() => document.querySelector('.rs-sec').nextElementSibling.id === 'hmb'), 'store: clearing puts it back');
     ok(st.errs.length === 0, 'store no errors: ' + st.errs.join('; '));
   }
   // Both display modes, phone widths, no sideways scrolling

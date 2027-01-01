@@ -293,3 +293,4 @@ body.gf-ui{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif
 .rs-mbar [hidden],.rs-clr[hidden]{display:none!important}.gf-ui .rs-mbar [data-clear-all]{color:var(--accent-text)}
 .rs-clr{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:55;min-height:48px;padding:0 20px;background:var(--text);color:var(--bg);border:0;border-radius:24px;box-shadow:0 6px 18px #0006;font:700 15px 'Inter',sans-serif;cursor:pointer}.rs-clr b{margin-left:4px;padding:2px 8px;border-radius:10px;background:var(--accent);color:var(--btn-ink);font-size:13px}.rs-clr:focus-visible{outline:3px solid var(--accent);outline-offset:3px}@media(max-width:700px){.rs-clr{display:none}}
 .gf-ui .hmb[open] .hmb-l{display:none}@media(max-width:700px){.gf-ui.gf-page .rs-dd .rs-byfr-l a{align-items:flex-start;text-align:left}.gf-ui.gf-page .rs-dd .rs-byfr-l a>*{margin:0;width:100%}}
+.gf-ui .hmb .hmb-btn{min-height:46px}
