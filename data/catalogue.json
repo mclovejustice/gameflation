@@ -13725,12 +13725,18 @@
      "currency": "USD",
      "date": "1997-11-24",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/1997/09/30/yes-nintendo-drops-game-prices",
+     "note": "IGN reported Nintendo's announcement that Diddy Kong Racing would have a suggested retail price of $59.95, about two months before its US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing",
+     "sourceType": "contemporary games news article",
+     "source": "IGN, 30 September 1997, news article",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -14239,12 +14245,18 @@
      "currency": "USD",
      "date": "1997-08-22",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/International_Superstar_Soccer_64"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/1997/08/08/iss64-hits-shelves-tomorrow",
+     "note": "IGN gave the suggested retail price as $59.99 on the day before the game went on sale.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/International_Superstar_Soccer_64",
+     "sourceType": "contemporary games news article",
+     "source": "IGN, August 1997, news article",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -15407,12 +15419,18 @@
      "currency": "USD",
      "date": "2000-03-06",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/pokemon-stadium-shipped/1100-2541702",
+     "note": "GameSpot reported a suggested retail price of $69.95 around the game's US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, 2000, news article",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -15535,12 +15553,18 @@
      "currency": "USD",
      "date": "1998-03-13",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Snowboard_Kids"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/1998/03/14/snowboard-kids-in-stores-today",
+     "note": "IGN reported a retail price of $59.95 on the day the game went on sale.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Snowboard_Kids",
+     "sourceType": "contemporary games news article",
+     "source": "IGN, 14 March 1998, news article",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -16763,12 +16787,18 @@
      "currency": "USD",
      "date": "1998-03-10",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Yoshi%27s_Story"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/1998/03/10/yoshis-here",
+     "note": "IGN reported a retail price of $59.99 as the game reached US shops.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Yoshi%27s_Story",
+     "sourceType": "contemporary games news article",
+     "source": "IGN, 10 March 1998, news article",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -22183,12 +22213,18 @@
      "currency": "USD",
      "date": "2000-11-14",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Driver_2"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/driver-returns-to-the-playstation/1100-2655184",
+     "note": "GameSpot reported a suggested retail price of $49.95 when the game was released.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Driver_2",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, November 2000, news article",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -65000,13 +65036,17 @@
      "currency": "USD",
      "date": "2003-11-25",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamespot.com/articles/max-payne-2-coming-to-xbox-next/1100-6084344",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, November 2003, news article",
+     "note": "GameSpot reported that the Xbox version would retail for $49.99, shortly before it went on sale.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",

@@ -158,3 +158,4 @@
 {"when": "2027-01-01T06:33Z", "publication": "Computer Entertainer", "id": "computer-entertainer-8-8", "issue": "8-8", "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "no review for an unsourced game"}
 {"when": "2027-01-01T06:33Z", "publication": "Computer Entertainer", "id": "computer-entertainer-4-12", "issue": "4-12", "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "no review for an unsourced game"}
 {"when": "2027-01-01T06:33Z", "publication": "Computer Entertainer", "id": "computer-entertainer-5-2", "issue": "5-2", "accepted": 2.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T08:24Z", "publication": "GameSpot and IGN launch news", "role": "sources", "accepted": 7.0, "requests": 35.0, "minutes": 12.0, "method": "search", "reason": "most missing games not yet found one by one; one rounded price held"}

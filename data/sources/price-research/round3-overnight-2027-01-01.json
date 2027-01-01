@@ -1158,5 +1158,103 @@
     "source": "The Games Machine (UK) issue 2, December 1987 to January 1988, review",
     "url": "https://archive.org/details/thegamesmachine-02",
     "note": "The magazine's review gave the cartridge price as £19.99, about seven months after the UK launch."
+  },
+  {
+    "title": "Diddy Kong Racing",
+    "platform": "n64",
+    "region": "US",
+    "currency": "USD",
+    "amount": 59.95,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "IGN, 30 September 1997, news article",
+    "url": "https://www.ign.com/articles/1997/09/30/yes-nintendo-drops-game-prices",
+    "note": "IGN reported Nintendo's announcement that Diddy Kong Racing would have a suggested retail price of $59.95, about two months before its US launch."
+  },
+  {
+    "title": "International Superstar Soccer 64",
+    "platform": "n64",
+    "region": "US",
+    "currency": "USD",
+    "amount": 59.99,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "IGN, August 1997, news article",
+    "url": "https://www.ign.com/articles/1997/08/08/iss64-hits-shelves-tomorrow",
+    "note": "IGN gave the suggested retail price as $59.99 on the day before the game went on sale."
+  },
+  {
+    "title": "Yoshi's Story",
+    "platform": "n64",
+    "region": "US",
+    "currency": "USD",
+    "amount": 59.99,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "IGN, 10 March 1998, news article",
+    "url": "https://www.ign.com/articles/1998/03/10/yoshis-here",
+    "note": "IGN reported a retail price of $59.99 as the game reached US shops."
+  },
+  {
+    "title": "Snowboard Kids",
+    "platform": "n64",
+    "region": "US",
+    "currency": "USD",
+    "amount": 59.95,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "IGN, 14 March 1998, news article",
+    "url": "https://www.ign.com/articles/1998/03/14/snowboard-kids-in-stores-today",
+    "note": "IGN reported a retail price of $59.95 on the day the game went on sale."
+  },
+  {
+    "title": "Pokémon Stadium",
+    "platform": "n64",
+    "region": "US",
+    "currency": "USD",
+    "amount": 69.95,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "GameSpot, 2000, news article",
+    "url": "https://www.gamespot.com/articles/pokemon-stadium-shipped/1100-2541702",
+    "note": "GameSpot reported a suggested retail price of $69.95 around the game's US launch."
+  },
+  {
+    "title": "Driver 2",
+    "platform": "ps1",
+    "region": "US",
+    "currency": "USD",
+    "amount": 49.95,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "GameSpot, November 2000, news article",
+    "url": "https://www.gamespot.com/articles/driver-returns-to-the-playstation/1100-2655184",
+    "note": "GameSpot reported a suggested retail price of $49.95 when the game was released."
+  },
+  {
+    "title": "Max Payne 2: The Fall of Max Payne",
+    "platform": "xbox",
+    "region": "US",
+    "currency": "USD",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "contemporary games news article",
+    "source": "GameSpot, November 2003, news article",
+    "url": "https://www.gamespot.com/articles/max-payne-2-coming-to-xbox-next/1100-6084344",
+    "note": "GameSpot reported that the Xbox version would retail for $49.99, shortly before it went on sale."
+  },
+  {
+    "title": "Chrono Cross",
+    "platform": "ps1",
+    "region": "US",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "heldAmount": 40,
+    "heldReason": "GameSpot gives a rounded \"US$40\", which may not be the exact list price.",
+    "sourceType": "contemporary games news article",
+    "source": "GameSpot, 2000, news article",
+    "url": "https://www.gamespot.com/articles/chrono-cross-available-now/1100-2616047",
+    "note": "GameSpot printed a rounded suggested retail price when the game shipped. It has not been used."
   }
 ]

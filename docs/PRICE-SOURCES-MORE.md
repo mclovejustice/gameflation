@@ -76,6 +76,12 @@ Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write
 A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: GoldenEye 007 $69.95 (108), Star Fox 64 $79.95 (106), Wave Race 64 $64.95 (99), Super Mario 64 $66.99 (97), Killer Instinct Gold $79.99 (101), Ocarina of Time $59.99 (124).
 
 
+### GameSpot and IGN launch news (US, tested 1 January 2027): KEEP GOING
+- gamespot.com/articles/... "ships", "released", "glides into stores" items and ign.com/articles/... "in stores today" items often end "carries a suggested retail price of US$49.95" or "retails for $59.99". List price, reliable, free, no scans. Platforms: N64, PlayStation, Xbox, PS2, probably Game Boy. IGN suits N64 in 1997 and 1998; GameSpot suits 1999 to 2003.
+- Find them with Parallel Search ("gamespot <game> ships suggested retail price", "ign <game> in stores today retails for"), then fetch the page. GameSpot's dates are often wrong: go by the story. Some GameSpot pages refuse the fetch (403): leave those.
+- A round figure such as "US$40" is held. Game Boy Advance items mostly give only the system price or a range: no use.
+- First pass: 7 prices from about 30 searches. Most missing games have not been searched one by one, so many more are likely. Overlap with what we had: none.
+
 ## Hunting grounds (SOURCES runs: take the one tried longest ago, then update its line)
 
 Ideas, not proven sources. The usual rules decide what counts as a price.
@@ -91,7 +97,7 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Press kits on old CD-ROMs and bulletin boards (discmaster.textfiles.com), other years | US and UK | never | |
 | Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | never | |
 | Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | never | |
-| Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | never | |
+| Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | 2027-01-01 (US) | GameSpot and IGN launch news: 7 US prices on the first pass, see above. Keep searching game by game; UK not tried |
 | Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |
 | Collectors' sites that name the page a price was printed on (leads only) | US and UK | never | |
 
