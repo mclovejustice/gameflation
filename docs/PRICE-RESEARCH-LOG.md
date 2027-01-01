@@ -381,3 +381,4 @@ Unclear or did not work as written:
 2027-01-01 18:34 | game-pro-issue-174-march-2003 | read (US; review boxes; Devil May Cry 2, Dead or Alive Xtreme Beach Volleyball) | 2 | 0
 2027-01-01 18:35 | 64-magazine-31 | read (UK; review boxes mostly imports; none for games we need) | 0 | 0
 2027-01-01 18:37 | GamePro_Issue_103_February_1998 | read (US; scan hard to read) | 0 | 0
+2027-01-01 18:38 | game-pro-issue-152-may-2001 | read (US; review boxes; none for games we need) | 0 | 0
