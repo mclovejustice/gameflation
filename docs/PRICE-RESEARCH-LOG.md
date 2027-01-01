@@ -310,3 +310,4 @@ Unclear or did not work as written:
 2027-01-01 12:38 | Mean_Machines_Issue_04_1991-01_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
 2027-01-01 12:40 | nintendo-magazine-system-uk-27-december-1994 | read (UK; review boxes; none for games we need) | 0 | 0
 2027-01-01 12:41 | computer-entertainer-8-3 | read (US; Game Boy launch games Alleyway, Baseball, Tennis, Super Mario Land) | 4 | 0
+2027-01-01 12:41 | computer-entertainer-8-4 | read (US; none for games we need) | 0 | 0
