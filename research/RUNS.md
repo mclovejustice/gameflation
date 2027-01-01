@@ -23,9 +23,17 @@ For each game: open its English article, and read the whole text for "retail pri
 3. Before using it, check it is the launch price, in that country, on that console. Not a later cut, a collector's edition, an arcade machine, or a "today's money" figure.
 4. If a better source from the time disagrees, use the better source and say so in the note.
 5. Nothing there: run one plain web search, "<game> <console> <year> launch price", before going to magazines. GameSpot, IGN and retro sites often quote it.
-Never replace a sourced price with Wikipedia's only because they differ. Put the clash in the log for the VERIFY run.
+Never replace a sourced price with Wikipedia's only because they differ: record a clash (below).
 
 **WIKIPEDIA PASS** (takes over the EXTRACT slots until the list is empty; `role.py` says when): `python3 scripts/research/wikipedia.py next 20`. Web_fetch takes up to 20 addresses in one call: ask for "launch or retail price in US dollars and pounds, with the citation". Read anything promising in full. Apply and save as usual, then mark every game read with `wikipedia.py done <id> ...`, found or not. Do about 60 games a run.
+
+**CROSS-CHECK OF EVERY PRICE** (Dan, 1 January 2027: "cross-reference to all existing prices. We can't have errors."). The same list carries on through the games that already have a source, until every game has been compared. For each, compare Wikipedia's figure, and one plain web search for the top 100 games, with every price we show.
+- Agrees, allowing a cent or a few pence ($69.95 and $69.99): mark it done.
+- Differs: `wikipedia.py clash <id> <region> <other amount> url=<address> note="..."`, then look into it in the same run if there is time. Open both sources. Right game, console, country, edition and date? The one printed nearest launch wins; a list price beats a shop price. Then `wikipedia.py settle <id> <region> <kept|changed> note="why"`.
+- An ESTIMATED price never wins against a source.
+- If the sources can't be told apart, leave the price and the clash open. Open clashes go to Dan in the weekly report.
+**VERIFY runs start with `wikipedia.py clashes`** and settle the open ones before their usual 10 checks.
+A price changed in the catalogue must match everywhere. After applying, search `data/franchises.json`, `data/history.json`, `data/editorial.json` and `data/hardware.json` for the old figure beside that game's name.
 The list also holds "series:" entries: games on a series page with no page of their own. Nothing checked them before. Put any price found in the log as "series price: <series> | <game> | <price> | <address>", and change `usd` and `usdStatus` for that game in `data/franchises.json`.
 
 ## When the magazines dry up
@@ -63,6 +71,7 @@ Folder "Gameflation price research cache" in Dan's Drive, id `11ZPGNs11eK9hkqc7S
 Archive.org needs 45 seconds between requests, one at a time. Ask for the next issue while you process and check the last one, instead of sleeping. Never shorten the gap.
 
 ## Weekly report (its own scheduled task, not one of the 12 runs)
+Also run `python3 scripts/research/wikipedia.py clashes` and tell Dan, in one or two sentences: how many games are cross-checked and how many are left, how many prices were corrected, and any open clash, with both figures.
 Dan's private dashboard is the Claude artifact "Gameflation price research" (`e02b37ec-395f-4ae4-996f-b3d755ec45aa`).
 1. `python3 scripts/research/dashboard.py --write` writes `research/weekly/<date>.json`, `latest.md`, and the six dashboard files in `research/weekly/board/` (not committed).
 2. Upload those six with the artifact tool `upload_asset`, then `python3 scripts/research/dashboard.py datasets summary=<url> history=<url> regions=<url> platforms=<url> sources=<url> famous=<url>`.

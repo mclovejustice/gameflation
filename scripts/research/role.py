@@ -44,7 +44,7 @@ if __name__ == '__main__':
     job = role(hour, mode, good)
     import wikipedia
     left = len(wikipedia.todo())
-    if left and job.startswith('EXTRACT'): job = f'WIKIPEDIA PASS ({left} games left), then EXTRACT'
+    if left and job.startswith('EXTRACT'): job = f'WIKIPEDIA PASS and CROSS-CHECK ({left} games left), then EXTRACT'
     print('ROLE:', job)
     print('Every role: check Wikipedia for a price before looking anywhere else (RUNS.md, "Wikipedia first").')
     print(f'Mode {mode}: last {n} magazine issues gave {got:.0f} prices (source hunting starts under {NEED} from {WINDOW}).')
