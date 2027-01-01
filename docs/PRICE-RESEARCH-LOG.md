@@ -281,3 +281,5 @@ Unclear or did not work as written:
 2027-01-01 06:33 | mega-issue-22-july-1994 | read (UK; chart with prices; NBA Jam) | 1 | 0
 2027-01-01 06:35 | mega-issue-10-july-1993 | read (UK; chart with prices) | 2 | 0
 2027-01-01 06:37 | mega-issue-27-december-1994 | read (UK; chart with prices) | 2 | 0
+2027-01-01 06:37 | mega-issue-30-march-1995 | read (UK; chart with prices; none for games we need) | 0 | 0
+2027-01-01 06:38 | mega-issue-17-february-1994 | read (UK; chart with prices; Aladdin) | 1 | 0

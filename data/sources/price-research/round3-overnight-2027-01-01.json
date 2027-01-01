@@ -492,5 +492,17 @@
     "source": "MEGA (UK), issue 27, December 1994, chart of Mega Drive games",
     "url": "https://archive.org/details/mega-issue-27-december-1994",
     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Konami, £44.99\"), about two months after the UK launch. Listed under its European name Probotector."
+  },
+  {
+    "title": "Disney's Aladdin",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 44.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MEGA (UK), issue 17, February 1994, chart of Mega Drive games",
+    "url": "https://archive.org/details/mega-issue-17-february-1994",
+    "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, Price: £44.99\"), about four months after the UK launch."
   }
 ]

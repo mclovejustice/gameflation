@@ -9529,12 +9529,18 @@
      "currency": "GBP",
      "date": "1993-10-22",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_%28Genesis_video_game%29"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/mega-issue-17-february-1994",
+     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, Price: £44.99\"), about four months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_%28Genesis_video_game%29",
+     "sourceType": "magazine",
+     "source": "MEGA (UK), issue 17, February 1994, chart of Mega Drive games",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
