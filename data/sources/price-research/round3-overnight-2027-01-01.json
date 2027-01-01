@@ -1450,5 +1450,17 @@
   "source": "VideoGames & Computer Entertainment (US) issue 23, December 1990, review",
   "url": "https://archive.org/details/VGCE23Dec1990",
   "note": "Price printed in the heading of the magazine's review, where the game is called Teenage Mutant Ninja Turtles II, around the US release."
+ },
+ {
+  "title": "Tecmo Bowl",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer Entertainer (US newsletter), April 1989, review",
+  "url": "https://archive.org/details/computer-entertainer-8-1",
+  "note": "Price printed with the newsletter's review, about two months after the US release."
  }
 ]

@@ -331,3 +331,4 @@ Unclear or did not work as written:
 2027-01-01 12:55 | VGCE23Dec1990 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 12:56 | VGCE23Dec1990 | second look at the review headings: TMNT II: The Arcade Game (NES) | 1 | 0
 2027-01-01 12:56 | VGCE27Apr1991 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:57 | computer-entertainer-8-1 | read (US; Tecmo Bowl) | 1 | 0
