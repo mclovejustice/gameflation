@@ -120,5 +120,17 @@
     "source": "Video Games & Computer Entertainment (US) issue 52, May 1993, review heading",
     "url": "https://archive.org/details/Video_Games_Computer_Entertainment_Issue_52_May_1993",
     "note": "Price printed in the heading of the magazine's review (\"Natsume, For the Super NES ($64.95)\"), in the issue dated about a month before the US launch."
+  },
+  {
+    "title": "Mega Man: Dr. Wily's Revenge",
+    "platform": "gb",
+    "region": "US",
+    "currency": "USD",
+    "amount": 29.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Video Games & Computer Entertainment (US), November 1991, review heading",
+    "url": "https://archive.org/details/vgce_91-11",
+    "note": "Price printed in the heading of the magazine's review (\"Capcom, For the Nintendo Game Boy ($29.95)\"), in the issue dated about a month before the US launch."
   }
 ]

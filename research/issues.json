@@ -1380,7 +1380,7 @@
 "vgce_90-11": {"status": "queued", "date": "1990-11"},
 "vgce_91-09": {"status": "fully-extracted", "date": "1991-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; none for games we need)"},
 "vgce_91-10": {"status": "fully-extracted", "date": "1991-10", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 3, "note": "read (US; Super NES preview list prints launch prices; other review headings are for games we do not need)"},
-"vgce_91-11": {"status": "queued", "date": "1991-11"},
+"vgce_91-11": {"status": "fully-extracted", "date": "1991-11", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; Mega Man: Dr. Wily's Revenge)"},
 "vgce_91-12": {"status": "no-relevant-content", "date": "1991-12", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review headings are for games we do not need; price lists are shop adverts)"},
 "vgce_92-03": {"status": "queued", "date": "1992-03"},
 "vgce_92-05": {"status": "fully-extracted", "date": "1992-05", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headers 'For the ... ($price)'; none for games we need; Desert Strike Genesis 49.95 agrees with ours)"},

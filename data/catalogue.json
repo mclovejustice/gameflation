@@ -19189,12 +19189,18 @@
      "currency": "USD",
      "date": "1991-12",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man%3A_Dr._Wily%27s_Revenge"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/vgce_91-11",
+     "note": "Price printed in the heading of the magazine's review (\"Capcom, For the Nintendo Game Boy ($29.95)\"), in the issue dated about a month before the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man%3A_Dr._Wily%27s_Revenge",
+     "sourceType": "magazine",
+     "source": "Video Games & Computer Entertainment (US), November 1991, review heading",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
