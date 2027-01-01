@@ -7587,12 +7587,18 @@
      "currency": "GBP",
      "date": "1992-09-24",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/super-play-003-january-1993-uk",
+     "note": "Price printed in the magazine's review box for the official UK release (£39.99), in its November 1992 issue, about two months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/SimCity_%281989_video_game%29",
+     "sourceType": "magazine",
+     "source": "Super Play (UK) issue 1, November 1992, UK release review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -8792,12 +8798,18 @@
      "currency": "GBP",
      "date": "1992-06-04",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_R-Type"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/super-play-003-january-1993-uk",
+     "note": "Price printed in the magazine's review box for the official UK release (£39.99), in its November 1992 issue, about five months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_R-Type",
+     "sourceType": "magazine",
+     "source": "Super Play (UK) issue 1, November 1992, UK release review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

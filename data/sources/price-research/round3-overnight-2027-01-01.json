@@ -1966,5 +1966,29 @@
   "source": "The Washington Post, \"Buy It, Rent It, Forget It\", 29 November 1995",
   "url": "https://www.washingtonpost.com/archive/business/technology/1995/11/29/buy-it-rent-it-forget-it/d0cb6152-5df6-40dd-a0df-9ca26bc7a7df",
   "note": "A newspaper table gives $70 for the Super NES version about two months after the US launch."
+ },
+ {
+  "title": "SimCity",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Super Play (UK) issue 1, November 1992, UK release review box",
+  "url": "https://archive.org/details/super-play-003-january-1993-uk",
+  "note": "Price printed in the magazine's review box for the official UK release (£39.99), in its November 1992 issue, about two months after the UK launch."
+ },
+ {
+  "title": "Super R-Type",
+  "platform": "snes",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Super Play (UK) issue 1, November 1992, UK release review box",
+  "url": "https://archive.org/details/super-play-003-january-1993-uk",
+  "note": "Price printed in the magazine's review box for the official UK release (£39.99), in its November 1992 issue, about five months after the UK launch."
  }
 ]

@@ -124,3 +124,9 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 - Region US. Price type: list price, printed as "(MSR $xx.xx)" at the END of each review; February 1986 (4-11) also lists the Nintendo series prices. Skip its mail-order "Subscriber Buying Service" lists. "MSR approx." is held, not used.
 - Reliability high. Easy to read. Gave 42 prices on the first pass (NES and Master System). Reviews of computer and Atari versions share titles: check the platform.
 - Still to try: 4-7 to 4-10, 4-12, 5-1, 5-2, later issues for 1989 to 1990 games, Genesis and Game Boy. Issues marked queued in the register still need harvesting into the archive (5-8, 5-11, 5-12, 7-3, 8-1 to 8-4, 8-6, 8-9).
+
+## Super Play (UK SNES monthly, November 1992 to 1996), found 1 January 2027
+- All issues are in ONE archive.org item: `super-play-003-january-1993-uk`. File names under the folder `Super play 1 to 47/`: `super play 001 - november 1992 (UK)_djvu.xml` (1 to 4 are named this way), then `super play 05_djvu.xml` to `super play 47_djvu.xml`. Issue n is dated November 1992 plus n-1 months. In the register as `super-play-NNN`.
+- Region UK, SNES. Price type: list price in review boxes ("Game: / Publisher: / Price:") under a "UK Release" heading; short reviews print "Publisher/£49.99/8 Mbit". "US Release", "Japanese Release" and "Approx." prices are imports: never use them. Skip mail-order adverts.
+- Read with `python3 scripts/research/boxes.py <text file>` as well as the usual two finders (the harvester misses these boxes).
+- Issue 1 reviews every game then on official UK sale: 2 needed prices. 47 UK SNES prices were still estimated or unknown on 1 January 2027.

@@ -394,3 +394,6 @@ Unclear or did not work as written:
 2027-01-01 20:36 | game-pro-issue-176-may-2003 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 20:46 | GamePro_Issue_088_November_1996 | poor scan, no needed price | 0 | 0
 2027-01-01 20:47 | NextGeneration45Sep1998 | no needed price | 0 | 0
+2027-01-01 22:18 | super-play-001 | experiment: new family Super Play (UK SNES); launch round-up with UK Release boxes | 2 | 0
+2027-01-01 22:18 | super-play-003-january-1993-uk | read (UK; review boxes; none for prices we need) | 0 | 0
+2027-01-01 22:18 | super-play-014 | read (UK; few boxes scan; none for prices we need) | 0 | 0
