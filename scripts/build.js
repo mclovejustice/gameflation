@@ -432,6 +432,7 @@ function gamePage(g) {
   <h2 class="px">Launch prices by territory</h2>
   <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
+${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.name), platform: g.platform })}
   ${fullSetBlock(g)}
   <details class="gf-details"><summary>How it is calculated</summary><div>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
@@ -448,7 +449,6 @@ function gamePage(g) {
     ${frs.map((f) => `<li>The <a href="/franchises/${f.slug}/">${esc(f.name)}</a> franchise price history</li>`).join('')}
   </ul>
   ${similar.length ? `<h2>Other ${esc(p.name)} games from around ${g.year}</h2><ul class="gf-links">${similar.map((x) => `<li><a href="/games/${x.id}/">${esc(x.title)}</a> (${x.year})</li>`).join('')}</ul>` : ''}
-${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.name), platform: g.platform })}
 </article>`;
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), Object.assign({ '@type': 'VideoGame', name: g.title, url: SITE + url, gamePlatform: p.fullName, datePublished: String(g.year) },
     g.publisher ? { publisher: { '@type': 'Organization', name: g.publisher } } : {}, g.genre ? { genre: g.genre } : {}, g.art && artOk(g.art) ? { image: abs(g.art) } : {})] };
