@@ -154,7 +154,7 @@
 "GamePro_Issue_101_Volume_09_Number_02_1997-02_IDG_Publishing_US": {"status": "fully-extracted", "date": "1997-02", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 2, "note": "read (US; review boxes)"},
 "GamePro_Issue_102_January_1998": {"status": "queued", "date": "1998-01"},
 "GamePro_Issue_102_Volume_09_Number_03_1997-03_IDG_Publishing_US": {"status": "poor-ocr", "date": "1997-03", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; only six dollar boxes scan, none for games we need)"},
-"GamePro_Issue_103_February_1998": {"status": "queued", "date": "1998-02"},
+"GamePro_Issue_103_February_1998": {"status": "poor-ocr", "date": "1998-02", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "only three price boxes scan; none for games we need"},
 "GamePro_Issue_103_Volume_09_Number_04_1997-04_IDG_Publishing_US": {"status": "poor-ocr", "date": "1997-04", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; only six dollar boxes scan, none for games we need)"},
 "GamePro_Issue_104_Volume_09_Number_05_1997-05_IDG_Publishing_US": {"status": "poor-ocr", "date": "1997-05", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; only five dollar boxes scan, none for games we need)"},
 "GamePro_Issue_105_April_1998": {"status": "queued", "date": "1998-04"},
