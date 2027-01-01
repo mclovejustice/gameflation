@@ -318,3 +318,4 @@ Unclear or did not work as written:
 2027-01-01 12:44 | GamePro_Issue_034_May_1992 | read (US; review boxes; Top Gear) | 1 | 0
 2027-01-01 12:45 | GamePro_Issue_038_September_1992 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:45 | GamePro_Issue_047_June_1993 | read (US; few readable prices) | 0 | 0
+2027-01-01 12:45 | GamePro_Video_Game_Greatest_Hits_1991-07_IDG_Publishing_US | read (US; none for games we need) | 0 | 0

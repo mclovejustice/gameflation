@@ -171,7 +171,7 @@
 "GamePro_Issue_120_July_1999": {"status": "poor-ocr", "date": "1999-07", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; only five dollar boxes scan, none for games we need)"},
 "GamePro_Issue_122_September_1999": {"status": "poor-ocr", "date": "1999-09", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; only four dollar boxes scan, none for games we need)"},
 "GamePro_SWATPro_Issue_04_March_1992": {"status": "queued", "date": "1992-03"},
-"GamePro_Video_Game_Greatest_Hits_1991-07_IDG_Publishing_US": {"status": "queued", "date": "1991-07"},
+"GamePro_Video_Game_Greatest_Hits_1991-07_IDG_Publishing_US": {"status": "fully-extracted", "date": "1991-07", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "No price for a game we need"},
 "Game_Informer_Issue_006_September-October_1992": {"status": "queued", "date": "1992-10"},
 "Game_Informer_Issue_041_September_1996": {"status": "queued", "date": "1996-09"},
 "Game_Informer_Issue_054r_October_1997": {"status": "queued", "date": "1997-10"},
