@@ -118,7 +118,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro Game Gear list, citing: GamePro, March 1992, p.72; VideoGames & Computer Entertainment, March 1992, p.64",
   "url": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
-  "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-01.json"
  },
  {
   "title": "The Lucky Dime Caper Starring Donald Duck",
@@ -130,7 +131,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro Game Gear list, citing: Sega Force, February 1992, p.79; Sega Power, July 1991, p.20",
   "url": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
-  "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the UK Game Gear price as £24.99. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-01.json"
  },
  {
   "title": "Deep Duck Trouble Starring Donald Duck",
@@ -214,7 +216,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro Game Gear list, citing: ACE, September 1991, p.74; Raze, September 1991, p.16",
   "url": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_Kingdom",
-  "note": "Sega Retro lists the UK Game Gear price as £19.99. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the UK Game Gear price as £19.99. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-01.json"
  },
  {
   "title": "Super Monaco GP",

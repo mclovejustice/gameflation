@@ -21,7 +21,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro release table, citing: ACE, March 1992, p.87; Sega Power, April 1992, p.47",
   "url": "https://segaretro.org/Sonic_the_Hedgehog_(8-bit)",
-  "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the UK Game Gear price as £29.99. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-01.json"
  },
  {
   "title": "Sonic the Hedgehog 2",
