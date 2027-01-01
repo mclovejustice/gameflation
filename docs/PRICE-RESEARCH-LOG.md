@@ -312,3 +312,4 @@ Unclear or did not work as written:
 2027-01-01 12:41 | computer-entertainer-8-3 | read (US; Game Boy launch games Alleyway, Baseball, Tennis, Super Mario Land) | 4 | 0
 2027-01-01 12:41 | computer-entertainer-8-4 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:42 | game-pro-issue-45-april-1993 | read (US; review boxes; G.G. Shinobi II) | 1 | 0
+2027-01-01 12:43 | computer-entertainer-8-2 | read (US; none for games we need) | 0 | 0
