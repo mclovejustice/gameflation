@@ -281,7 +281,7 @@
 "GamefanVolume8Issue11November2000": {"status": "queued", "date": "2000-11"},
 "GamefanVolume8Issue12December2000": {"status": "queued", "date": "2000-12"},
 "Mean_Machines_Issue_01_1990-10_EMAP_Images_GB": {"status": "queued", "date": "1990-10"},
-"Mean_Machines_Issue_02_1990-11_EMAP_Images_GB": {"status": "queued", "date": "1990-11"},
+"Mean_Machines_Issue_02_1990-11_EMAP_Images_GB": {"status": "fully-extracted", "date": "1990-11", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (UK; review boxes; none for games we need)"},
 "Mean_Machines_Issue_03_1990-12_EMAP_Images_GB": {"status": "fully-extracted", "date": "1990-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; none for games we need"},
 "Mean_Machines_Issue_04_1991-01_EMAP_Images_GB": {"status": "fully-extracted", "date": "1991-01", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; none for games we need"},
 "Mean_Machines_Issue_05_1991-02_EMAP_Images_GB": {"status": "fully-extracted", "date": "1991-02", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (UK; review boxes; Castle of Illusion)"},
