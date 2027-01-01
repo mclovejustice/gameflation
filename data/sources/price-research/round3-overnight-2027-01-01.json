@@ -1510,5 +1510,17 @@
   "source": "GamePro (US) issue 168, September 2002, review box",
   "url": "https://archive.org/details/game-pro-issue-168-september-2002",
   "note": "Price printed in the magazine's review box for the PlayStation 2 version, around the US release."
+ },
+ {
+  "title": "Ace Combat 2",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 108, September 1997, review box",
+  "url": "https://archive.org/details/GamePro_Issue_108_Volume_09_Number_09_1997-09_IDG_Publishing_US",
+  "note": "Price printed in the magazine's review box, about a month after the US release."
  }
 ]
