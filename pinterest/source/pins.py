@@ -39,13 +39,13 @@ def rows(items,css,num=True,band=False,sz=37,sub=27,gap=20,c2='#5b5470'):
         if i: assert i in S,i
         o+=f'<div style="display:flex;gap:26px;align-items:baseline;padding:{gap}px 0;{css}">'+(f'<span style="font-family:Abril;font-size:{sz+16}px;width:58px;flex:none;color:{RED}">{n}</span>' if num else '')+f'<div><div style="font-weight:800;font-size:{sz}px;line-height:1.15">{name}</div><div style="font-size:{sub}px;color:{c2};margin-top:5px;line-height:1.3;font-weight:500">{note}</div></div></div>'
     return o
-bf=[('ghost-light','Pac-Man ghost light','Changes color and pulses to music'),('ocarina','A playable ocarina','With the Ocarina of Time songs written out'),('masters-of-doom','Masters of Doom','The book about the two friends who made Doom'),('nes-coasters','NES cartridge coasters','The gift that gets used every day'),('gb-heat-mug','Game Boy heat-change mug','The screen lights up when the coffee goes in'),('zelda-uno','UNO: The Legend of Zelda','Date night, sorted')]
+bf=[('ocarina','A playable ocarina','With the Ocarina of Time songs written out'),('masters-of-doom','Masters of Doom','The book about the two friends who made Doom'),('nes-coasters','NES cartridge coasters','The gift that gets used every day'),('gb-heat-mug','Game Boy heat-change mug','The screen lights up when the coffee goes in'),('zelda-uno','UNO: The Legend of Zelda','Date night, sorted')]
 assert all(S[i[0]]['band']=='a' for i in bf)
-P['02-boyfriend-under-25']=f'''<body style="background:#f4ede2"><div class="a" style="left:0;top:0;width:1000px;height:455px;background:{RED}"></div>
-{T(60,58,880,'6 gifts for your gamer boyfriend','font-family:Abril;font-size:118px;line-height:1.0;color:#fff0d0')}
+P['02-boyfriend-under-25-v2']=f'''<body style="background:#f4ede2"><div class="a" style="left:0;top:0;width:1000px;height:455px;background:{RED}"></div>
+{T(60,58,880,'5 gifts for your gamer boyfriend','font-family:Abril;font-size:118px;line-height:1.0;color:#fff0d0')}
 <div class="a" style="right:52px;top:350px;width:196px;height:196px;border-radius:50%;background:{YEL};display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(9deg)"><span class="mono" style="font-size:27px">all under</span><span class="anton" style="font-size:88px">$25</span></div>
 {T(60,482,700,'Our guide prices. Check the shop for today’s.','font-size:27px;font-weight:600;color:#5b5470')}
-{T(60,540,880,rows(bf,'border-top:3px solid #1a1030',gap=14),'')}
+{T(60,540,880,rows(bf,'border-top:3px solid #1a1030',gap=23),'')}
 {foot(cta='More under $25')}'''
 
 # 3 checklist

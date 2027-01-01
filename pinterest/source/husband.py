@@ -19,11 +19,11 @@ P['23-husband-translator']=f'''<body style="background:#f7d9c4">
 <div class="a" style="left:60px;top:330px;width:880px;display:flex;justify-content:space-between;font-size:30px;font-family:SpaceM;font-weight:700"><span>He says</span><span>You buy</span></div>
 <div class="a" style="left:60px;top:400px;width:880px">{''.join(f'<div style="height:178px;position:relative"><div style="position:absolute;left:0;top:0;width:620px;background:#fffdf6;border-radius:30px 30px 30px 4px;padding:20px 30px;font-size:39px;font-weight:700;line-height:1.2">{a}</div><div style="position:absolute;right:0;top:80px;background:#7a1f3d;color:#fff0d0;border-radius:30px 30px 4px 30px;padding:18px 30px;font-size:35px;font-weight:700">{b}</div></div>' for a,b in tr)}</div>
 {foot(cta='Gifts for him')}'''
-by=[('Zelda','The collector’s chess set'),('Doom','Masters of Doom, the book'),('Pac-Man','A six-inch working arcade'),('Sega','Mega Drive/Genesis: Collected Works'),('His Game Boy','The Box Art Collection'),('“My old consoles”','A Bluetooth receiver for them')]
-P['24-husband-wont-shut-up']=f'''<body style="background:#fffdf6"><div class="a" style="left:0;top:0;width:1000px;height:520px;background:#2743d2"></div>
+by=[('Zelda','The collector’s chess set'),('Doom','Masters of Doom, the book'),('Pac-Man','A six-inch working arcade'),('His Game Boy','The Box Art Collection'),('“My old consoles”','A Bluetooth receiver for them')]
+P['24-husband-wont-shut-up-v2']=f'''<body style="background:#fffdf6"><div class="a" style="left:0;top:0;width:1000px;height:520px;background:#2743d2"></div>
 {T(60,56,880,'What to buy your gamer husband','font-size:124px;color:#fff','anton')}
 {T(60,375,880,'Pick the thing he never stops talking about.','font-size:40px;font-weight:700;color:#ffd42f')}
-<div class="a" style="left:60px;top:560px;width:880px">{''.join(f'<div style="height:134px;border-bottom:4px solid #1a1030;padding-top:20px"><div class="anton" style="font-size:52px;color:#ee3a24;line-height:1">{a}</div><div style="font-size:36px;font-weight:700;margin-top:10px">{b}</div></div>' for a,b in by)}</div>
+<div class="a" style="left:60px;top:560px;width:880px">{''.join(f'<div style="height:158px;border-bottom:4px solid #1a1030;padding-top:32px"><div class="anton" style="font-size:52px;color:#ee3a24;line-height:1">{a}</div><div style="font-size:36px;font-weight:700;margin-top:10px">{b}</div></div>' for a,b in by)}</div>
 {foot(cta='Gift ideas for him')}'''
 P['25-husband-valentine']=f'''<body style="background:#33091d"><div class="a" style="left:60px;top:60px;width:880px;height:1270px;background:#fff0d0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)"></div>
 <div class="a" style="left:82px;top:82px;width:836px;height:1226px;border:4px dashed #b3123a"></div>
