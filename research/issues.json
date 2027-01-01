@@ -70,7 +70,7 @@
 "Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB": {"status": "fully-extracted", "date": "1997-12", "last": "2027-01-01", "tries": 1, "accepted": 4, "tool": "layout-1", "requests": 1.0, "cache": "1M2k3YRIwwb09jvpDF5C_bYQSmFDGgFzd", "note": "UK; Christmas buyers' guide reprints review prices; 4 N64 games"},
 "Computer_and_Video_Games_Issue_194_1998-01_EMAP_Images_GB": {"status": "queued", "date": "1998-01"},
 "Computer_and_Video_Games_Issue_195_1998-02_EMAP_Images_GB": {"status": "queued", "date": "1998-02"},
-"Computer_and_Video_Games_Issue_196_1998-03_EMAP_Images_GB": {"status": "queued", "date": "1998-03"},
+"Computer_and_Video_Games_Issue_196_1998-03_EMAP_Images_GB": {"status": "fully-extracted", "date": "1998-03", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Review boxes and adverts read; no list price for a game we need"},
 "Computer_and_Video_Games_Issue_197_1998-04_EMAP_Images_GB": {"status": "queued", "date": "1998-04"},
 "Computer_and_Video_Games_Issue_198_1998-05_EMAP_Images_GB": {"status": "partially-extracted", "date": "1998-05", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "cache": "1TuGNnfq3KSpgVQcDSzbQTt-NZO-_iv9y", "note": "UK; Wario Land II price unreadable in the scan"},
 "Computer_and_Video_Games_Issue_199_1998-06_EMAP_Images_GB": {"status": "fully-extracted", "date": "1998-06", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "cache": "1ylli8sMnQvT9nytATy4qRu5_RKzP8LtM", "note": "UK; few prices, none needed"},
