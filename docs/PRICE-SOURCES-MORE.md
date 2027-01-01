@@ -61,6 +61,11 @@ Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write
 - **New York Daily News**, 1997: "PRODUCT INFO ... Price". Two found so far.
 - Not read yet: LA Times columns named in the "Next week" lines (Ocarina of Time and Tomb Raider III, about 14 December 1998; Metal Gear Solid, late 1998), The Spokesman-Review 1995 to 1999, Deseret News, Orlando Sentinel.
 
+### Checked 1 January 2027 (US, free web pages)
+- **Associated Press in LA Times "OC High"**: more columns exist than were first read (Alien 3, Saturday Night Slam Masters, Vegas Stakes, Yoshi's Safari, General Chaos, Aero the Acro-Bat, Mutant League Football, 1994 soccer round-up), all for games not in the catalogue. Searches by title found no column for the missing SNES and Genesis games. Price type: list price in the headline. Reliability good, access easy, likely to fill few gaps. Add games to the catalogue before reading more.
+- **Chicago Tribune annual games issues** (November or December): "Title, platform, $price." lines. 1993 and 1995 are clean (platforms Genesis, SNES, Game Boy, Game Gear, Saturn, PlayStation), addresses chicagotribune.com/1993/11/26/the-future-is-now-in-electronic-games and /1995/11/24/nows-the-time-for-electronic-games-to-give-us-a-charge. Easy to extract, none of the needed games. 1997 (/1997/12/18/new-technology-pumps-life-into-the-video-game-market) prints round figures such as $45 for Final Fantasy VII: not list prices. 1992 gives only ranges ($50 to $70). 1991 and 1990 are mostly computer games. The 1994 issue found was computer games only.
+- **Deseret News**, December 1995: suggested retail prices, PC titles only. **Sun-Sentinel** 1997: computer games, round figures. **Spokesman-Review** 1996 roundup: price ranges only.
+
 ### Press kits and news agencies (official prices)
 - **UPI Archives** (upi.com/Archives): company statements with "suggested retail price", 1988 to 1995. Star Fox came from here; its Sonic 2 prices match ours exactly. Search "UPI Archives" with Nintendo of America or Sega of America.
 - **Bulletin-board press kits on discmaster.textfiles.com**: Nintendo of America's May 1995 E3 lists print an MSRP for every first-party Super NES and Game Boy game. Its two price lists are used; its third-party list has no prices. Search the site for other years and for Sega, Sony and Konami.
@@ -69,3 +74,41 @@ Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write
 
 ### Leads to check in the magazine itself
 A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: GoldenEye 007 $69.95 (108), Star Fox 64 $79.95 (106), Wave Race 64 $64.95 (99), Super Mario 64 $66.99 (97), Killer Instinct Gold $79.99 (101), Ocarina of Time $59.99 (124).
+
+
+### GameSpot and IGN launch news (US, tested 1 January 2027): KEEP GOING
+- gamespot.com/articles/... "ships", "released", "glides into stores" items and ign.com/articles/... "in stores today" items often end "carries a suggested retail price of US$49.95" or "retails for $59.99". List price, reliable, free, no scans. Platforms: N64, PlayStation, Xbox, PS2, probably Game Boy. IGN suits N64 in 1997 and 1998; GameSpot suits 1999 to 2003.
+- Find them with Parallel Search ("gamespot <game> ships suggested retail price", "ign <game> in stores today retails for"), then fetch the page. GameSpot's dates are often wrong: go by the story. Some GameSpot pages refuse the fetch (403): leave those.
+- A round figure such as "US$40" is held. Game Boy Advance items mostly give only the system price or a range: no use.
+- First pass: 7 prices from about 30 searches. Most missing games have not been searched one by one, so many more are likely. Overlap with what we had: none.
+
+## Hunting grounds (SOURCES runs: take the one tried longest ago, then update its line)
+
+Ideas, not proven sources. The usual rules decide what counts as a price.
+
+| Ground | Region | Last tried | Result |
+| --- | --- | --- | --- |
+| Newspaper review columns: papers listed above as "Not read yet" | US | 2027-01-01 | LA Times/AP OC High columns, Chicago Tribune holiday round-ups, Spokesman-Review, Deseret News, Orlando Sentinel, Sun-Sentinel: no price we still need |
+| Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | never | |
+| Trade papers: CTW, MCV | UK | never | |
+| Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
+| Publisher catalogues, leaflets packed in game boxes, order forms (Nintendo, Sega, Capcom, Konami, Acclaim, EA) | US and UK | never | |
+| Press releases and news wires: Business Wire, PR Newswire, UPI, launch news on publishers' own sites | US and UK | never | |
+| Press kits on old CD-ROMs and bulletin boards (discmaster.textfiles.com), other years | US and UK | never | |
+| Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | never | |
+| Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | never | |
+| Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | 2027-01-01 (US) | GameSpot and IGN launch news: 7 US prices on the first pass, see above. Keep searching game by game; UK not tried |
+| Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |
+| Collectors' sites that name the page a price was printed on (leads only) | US and UK | never | |
+
+## VideoGames and VG&CE review headings (US, noted 1 January 2027)
+- VG&CE 1990 to mid-1993 prints the price in each review heading ("Capcom / For the Nintendo Game Boy ($29.95)"). The finder misses many: search the text for "For the Sega", "For the Nintendo" and "For the Super" and read the title above each. Several text files drop "(" or the price, so check the lines by eye.
+- File names vary: look at the metadata. `vgce_91-11` and later patterns use `vgce_YY-MM_djvu.xml` or `VG&CE-Month-Year_djvu.xml`.
+- The successor, VideoGames (ids `Video_Games_The_Ultimate_Gaming_Magazine_Issue_NN_...`, issues 56 to 92), was new to the register. Issue 56 has review headings; 57 to 61 use "PRODUCT INFO / PRICE:" boxes that often do not scan, and 69 prints none in its text. Try 62 to 68 and 70 on before judging it.
+- Still unread and likely useful: `vgce_89-09`, `video-games-computer-entertainment-may-1990`, `-september-1992`, `-november-1992`, `-issue-10-november-1989`, `-february-1989`.
+
+## Computer Entertainer (US newsletter, 1982 to 1990), found 1 January 2027
+- Address: archive.org `computer-entertainer-<volume>-<number>` (5-1 = April 1986), file `ComputerEntertainer_<v>-<n>_djvu.xml`. PDF copies at `https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_<mmmyy>.pdf` (e.g. `aug87`).
+- Region US. Price type: list price, printed as "(MSR $xx.xx)" at the END of each review; February 1986 (4-11) also lists the Nintendo series prices. Skip its mail-order "Subscriber Buying Service" lists. "MSR approx." is held, not used.
+- Reliability high. Easy to read. Gave 42 prices on the first pass (NES and Master System). Reviews of computer and Atari versions share titles: check the platform.
+- Still to try: 4-7 to 4-10, 4-12, 5-1, 5-2, later issues for 1989 to 1990 games, Genesis and Game Boy. Issues marked queued in the register still need harvesting into the archive (5-8, 5-11, 5-12, 7-3, 8-1 to 8-4, 8-6, 8-9).
