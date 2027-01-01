@@ -26040,7 +26040,9 @@
    "age": [
     "teen",
     "adult"
-   ]
+   ],
+   "asin": "1647222680",
+   "asinTitle": "The Elder Scrolls: The Official Cookbook Gift Set"
   },
   {
    "id": "skyrim-tarot-deck",
@@ -26064,7 +26066,9 @@
    "age": [
     "teen",
     "adult"
-   ]
+   ],
+   "asin": "1647225493",
+   "asinTitle": "The Elder Scrolls V: Skyrim Tarot Deck and Guidebook"
   },
   {
    "id": "fallout-pip-boy-3000-replica",
@@ -26288,7 +26292,9 @@
    "source": "https://www.darkhorse.com/Books/3008-349/Halo-Encyclopedia-HC",
    "img": "https://images.darkhorse.com/covers/600/30/3008349.jpg",
    "imgSource": "darkhorse.com product page: Halo Encyclopedia HC",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "1506728448",
+   "asinTitle": "Halo Encyclopedia, Hardcover"
   },
   {
    "id": "elden-ring-art-books",
@@ -26332,7 +26338,9 @@
    "source": "https://noblecollection.com/Item--i-PRP-MC-3727",
    "img": "https://www.noblecollection.com/ItemImages/Large/PRP-MC-3727.jpg",
    "imgSource": "noblecollection.com product page: Minecraft Torch Illuminating Collector Replica",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0CJYHPTLR",
+   "asinTitle": "The Noble Collection Minecraft Torch Illuminating Collector"
   },
   {
    "id": "ff-moogle-cube-plush",
@@ -26662,7 +26670,9 @@
    "source": "https://divoom.com/products/pixoo-64",
    "img": "https://divoom.com/cdn/shop/files/pixoo-64-64-2_ff1ae5f8-cf82-4af2-9d22-d76c6d0d0713.png?v=1798619555&width=800",
    "imgSource": "divoom.com product page: Divoom Pixoo-64 II WiFi 64x64 Pixel Art LED Display & Social Media Cou",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0GSVDMR7Q",
+   "asinTitle": "Divoom Pixoo 64 Dual-Band WiFi 64x64 Pixel Art Display"
   },
   {
    "id": "divoom-ditoo-pro",
@@ -26682,7 +26692,9 @@
    "source": "https://divoom.com/products/divoom-pro",
    "img": "https://divoom.com/cdn/shop/files/ditoopro-1_a03d9218-eab8-4a56-ab03-68915fcf2269.jpg?v=1779964055&width=800",
    "imgSource": "divoom.com product page: Divoom Ditoo-Pro Retro Pixel Art Bluetooth Speaker with DIY LED Displa",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B084TSLMC6",
+   "asinTitle": "Divoom Ditoo Retro Pixel Art 15W Bluetooth Speaker (Pink), model Ditoo-Pro"
   },
   {
    "id": "fg-napstablook-lamp",
@@ -26746,7 +26758,9 @@
    "source": "https://insighteditions.com/products/fallout-the-vault-dwellers-official-cookbook-gift-set",
    "img": "https://cdn.shopify.com/s/files/1/0421/4502/2103/files/84020-93349-cover.jpg?v=1699060901&width=800",
    "imgSource": "insighteditions.com product page: Fallout: The Vault Dweller's Official Cookbook Gift Set",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "1647222664",
+   "asinTitle": "Fallout: The Vault Dweller's Official Cookbook Gift Set"
   },
   {
    "id": "buffalo-ultimate-pac-man",
