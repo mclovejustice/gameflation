@@ -15486,12 +15486,18 @@
      "currency": "GBP",
      "date": "2000-04-07",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/nintendo-s-super-furry-animals-261821.html",
+     "note": "Price printed with the newspaper's Nintendo 64 review (\"Nintendo, £49.99\"), in the month of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Nintendo's super furry animals\", 17 April 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -27361,12 +27367,18 @@
      "currency": "GBP",
      "date": "2000-08-25",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Parasite_Eve_II"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-5369480.html",
+     "note": "Price printed with the newspaper's PlayStation review (\"Square, £29.99\"), around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Parasite_Eve_II",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games\", August 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -54871,13 +54883,17 @@
      "currency": "GBP",
      "date": "2000-06-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/game-reviews-5370775.html",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Game Reviews\", June 2000",
+     "note": "Price printed with the newspaper's Dreamcast review (\"Sega, £29.99\"), around the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

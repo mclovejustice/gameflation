@@ -87,7 +87,7 @@ A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: Golden
 - Region UK. Price type: list price printed with a review. Reliability high. Free, no scans: find with Parallel Search, fetch up to 20 pages in one call.
 - Platforms: PlayStation, N64, Game Boy, GBA, Dreamcast, PS2, GameCube, Xbox. Likely the best source yet for the unknown UK Xbox, PS2, GameCube and GBA prices.
 - **Hold round figures** (£35, £40): year-end round-ups and some Independent reviews round them. Guardian Christmas round-ups split by platform section: check which section a title is under (Knights of the Old Republic was listed under PC).
-- First pass: about 16 searches, 51 pages, 182 prices archived, 11 applied, 5 held. Only a few of the missing games were searched by name.
+- First pass (1 January 2027): 77 pages, 256 prices archived, 14 applied, 5 held. Only a few of the missing games were searched by name. The Sally Chatterton columns of 2000 have neighbouring article numbers (…/game-reviews-53707xx), and about one neighbour in three is another games column. The Guardian series page /games/series/gameswatch lists articles (page 1 only; later pages refuse).
 
 ## Hunting grounds (SOURCES runs: take the one tried longest ago, then update its line)
 
@@ -96,7 +96,7 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Ground | Region | Last tried | Result |
 | --- | --- | --- | --- |
 | Newspaper review columns: papers listed above as "Not read yet" | US | 2027-01-01 | LA Times/AP OC High columns, Chicago Tribune holiday round-ups, Spokesman-Review, Deseret News, Orlando Sentinel, Sun-Sentinel: no price we still need |
-| Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | 2027-01-01 | Guardian and Independent websites: 11 prices on the first pass, many more likely. See "UK newspaper reviews" above. Times, Radio Times and regional papers not tried |
+| Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | 2027-01-01 | Guardian and Independent websites: 14 prices on the first pass, many more likely. See "UK newspaper reviews" above. Times, Radio Times and regional papers not tried |
 | Trade papers: CTW, MCV | UK | never | |
 | Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
 | Publisher catalogues, leaflets packed in game boxes, order forms (Nintendo, Sega, Capcom, Konami, Acclaim, EA) | US and UK | never | |

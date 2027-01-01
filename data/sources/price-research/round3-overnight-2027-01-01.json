@@ -1724,5 +1724,41 @@
   "note": "Printed as £19.99 \"plus Logic 3 mat\" for PlayStation 1 and 2; unclear whether the mat is included.",
   "heldAmount": 19.99,
   "heldReason": "Printed as £19.99 \"plus Logic 3 mat\" for PlayStation 1 and 2; unclear whether the mat is included."
+ },
+ {
+  "title": "ChuChu Rocket!",
+  "platform": "dc",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Independent, \"Game Reviews\", June 2000",
+  "url": "https://www.independent.co.uk/news/business/analysis-and-features/game-reviews-5370775.html",
+  "note": "Price printed with the newspaper's Dreamcast review (\"Sega, £29.99\"), around the UK launch."
+ },
+ {
+  "title": "Parasite Eve II",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Independent, \"Games\", August 2000",
+  "url": "https://www.independent.co.uk/news/business/analysis-and-features/games-5369480.html",
+  "note": "Price printed with the newspaper's PlayStation review (\"Square, £29.99\"), around the UK launch."
+ },
+ {
+  "title": "Pokémon Stadium",
+  "platform": "n64",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Independent, \"Nintendo's super furry animals\", 17 April 2000",
+  "url": "https://www.independent.co.uk/news/business/analysis-and-features/nintendo-s-super-furry-animals-261821.html",
+  "note": "Price printed with the newspaper's Nintendo 64 review (\"Nintendo, £49.99\"), in the month of the UK launch."
  }
 ]

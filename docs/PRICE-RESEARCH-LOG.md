@@ -355,3 +355,4 @@ Unclear or did not work as written:
 2027-01-01 14:40 | Computer_and_Video_Games_Issue_188_1997-07_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
 2027-01-01 14:40 | Electronic_Gaming_Monthly_63_October_1994_U | archive.org server error; try another run | 0 | 0
 2027-01-01 16:18 | search: Guardian and Independent game reviews (UK, role=sources) | new source found; 51 pages read, 182 prices archived | 11 | 5
+2027-01-01 16:20 | search: more Guardian and Independent reviews (UK, role=sources) | 26 more pages read, 74 prices archived | 3 | 0
