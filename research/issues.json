@@ -1033,7 +1033,7 @@
 "mega-tech-26": {"status": "fully-extracted", "date": "1994-02", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "cache": "1jP4CToRRGd1cI8h_iLLXUtDQF9tmwoGs", "note": "UK; Game Index guide, same list as issue 29, so not a second source"},
 "mega-tech-27": {"status": "fully-extracted", "date": "1994-03", "last": "2027-01-01", "tries": 1, "accepted": 2, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "Game Index of reviewed games with prices, pages about 105 to 113; shop advert after it"},
 "mega-tech-36-1994-12": {"status": "fully-extracted", "date": "1994-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "index with prices; its NBA Jam £44.99 is lower than MEGA July 1994, so not used"},
-"mega-tech-uk-01": {"status": "queued", "date": null},
+"mega-tech-uk-01": {"status": "fully-extracted", "date": null, "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (UK; review boxes; 15 catalogue matches, none for prices we need)"},
 "mega-tech-uk-02": {"status": "queued", "date": null},
 "mega-tech-uk-03": {"status": "queued", "date": null},
 "mega-tech-uk-04": {"status": "queued", "date": null},
