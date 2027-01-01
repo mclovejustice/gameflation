@@ -1316,5 +1316,17 @@
   "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
   "url": "https://archive.org/details/computer-entertainer-8-3",
   "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release."
+ },
+ {
+  "title": "The G.G. Shinobi II: The Silent Fury",
+  "platform": "gg",
+  "region": "US",
+  "currency": "USD",
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 45, April 1993, review box",
+  "url": "https://archive.org/details/game-pro-issue-45-april-1993",
+  "note": "Price printed in the magazine's review box a few months after the US release."
  }
 ]

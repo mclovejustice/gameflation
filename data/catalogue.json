@@ -70005,13 +70005,17 @@
      "currency": "USD",
      "date": "1992-12",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-45-april-1993",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 45, April 1993, review box",
+     "note": "Price printed in the magazine's review box a few months after the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
