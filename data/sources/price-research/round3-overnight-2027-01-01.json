@@ -82,5 +82,17 @@
     "source": "Computer and Video Games (UK) issue 193, December 1997, Christmas buyers' guide",
     "url": "https://archive.org/details/Computer_and_Video_Games_Issue_193_1997-12_EMAP_Images_GB",
     "note": "Price printed in the magazine's Christmas buyers' guide beside its June issue review, about seven months after the UK launch. The same issue reports a later £10 cut to Nintendo's game prices."
+  },
+  {
+    "title": "Street Fighter II Turbo",
+    "platform": "snes",
+    "region": "US",
+    "currency": "USD",
+    "amount": 69.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "VideoGames (US) issue 56, September 1993, review heading",
+    "url": "https://archive.org/details/Video_Games_The_Ultimate_Gaming_Magazine_Issue_56_Sept_1993",
+    "note": "Price printed in the heading of the magazine's review (\"Capcom, For the Super NES ($69.95)\"), in the issue dated the month after the US launch."
   }
 ]

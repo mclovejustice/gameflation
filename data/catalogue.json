@@ -7870,12 +7870,18 @@
      "currency": "USD",
      "date": "1993-08-01",
      "dateSource": "wikipedia",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Video_Games_The_Ultimate_Gaming_Magazine_Issue_56_Sept_1993",
+     "note": "Price printed in the heading of the magazine's review (\"Capcom, For the Super NES ($69.95)\"), in the issue dated the month after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_II_Turbo",
+     "sourceType": "magazine",
+     "source": "VideoGames (US) issue 56, September 1993, review heading",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
