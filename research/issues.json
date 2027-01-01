@@ -1132,7 +1132,7 @@
 "nintendo-magazine-system-uk-24-september-1994": {"status": "fully-extracted", "date": "1994-09", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "review boxes read; priced boxes are for games we do not list"},
 "nintendo-magazine-system-uk-25-october-1994": {"status": "poor-ocr", "date": "1994-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 1.0, "note": "almost no prices readable in the scan"},
 "nintendo-magazine-system-uk-26-november-1994": {"status": "fully-extracted", "date": "1994-11", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 2, "note": "read"},
-"nintendo-magazine-system-uk-27-december-1994": {"status": "queued", "date": "1994-12"},
+"nintendo-magazine-system-uk-27-december-1994": {"status": "partially-extracted", "date": "1994-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 3.0, "note": "Several review prices scan badly; none for games we need"},
 "nintendo-magazine-system-uk-36-september-1995": {"status": "queued", "date": "1995-09"},
 "nintendo-magazine-system-uk-40-january-1996": {"status": "queued", "date": "1996-01"},
 "nintendo-magazine-system-uk-41-february-1996": {"status": "queued", "date": "1996-02"},
