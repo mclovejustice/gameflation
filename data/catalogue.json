@@ -17218,12 +17218,18 @@
      "currency": "USD",
      "date": "1989-07-31",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Land"
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Land",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -18350,11 +18356,17 @@
      "currency": "USD",
      "date": "1989",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -18411,12 +18423,18 @@
      "currency": "USD",
      "date": "1989-08-01",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Alleyway_%28video_game%29"
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Alleyway_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -18542,11 +18560,17 @@
      "currency": "USD",
      "date": "1989",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",

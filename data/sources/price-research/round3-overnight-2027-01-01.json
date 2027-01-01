@@ -1268,5 +1268,53 @@
   "source": "GamePro (US) issue 20, March 1991, review",
   "url": "https://archive.org/details/game-pro-issue-20-march-1991",
   "note": "Price printed with the magazine's review, shortly before the US release."
+ },
+ {
+  "title": "Alleyway",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 24.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+  "url": "https://archive.org/details/computer-entertainer-8-3",
+  "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release."
+ },
+ {
+  "title": "Baseball",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 24.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+  "url": "https://archive.org/details/computer-entertainer-8-3",
+  "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release."
+ },
+ {
+  "title": "Tennis",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 24.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+  "url": "https://archive.org/details/computer-entertainer-8-3",
+  "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release."
+ },
+ {
+  "title": "Super Mario Land",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 24.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+  "url": "https://archive.org/details/computer-entertainer-8-3",
+  "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release."
  }
 ]
