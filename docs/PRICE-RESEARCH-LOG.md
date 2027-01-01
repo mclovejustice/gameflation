@@ -290,3 +290,5 @@ Unclear or did not work as written:
 2027-01-01 08:31 | famous: pokemon-gold-and-silver UK, pokemon-red-and-blue UK and JP, super-mario-bros-nes US and UK, sonic-the-hedgehog US, ocarina-of-time US, the-legend-of-zelda US and JP | SMB US and UK and Zelda US found; others: no new list price (Ocarina of Time still disagrees) | 0 | 0
 2027-01-01 08:43 | computer-entertainer (11 issues) | harvested from archive.org into the research archive; no new prices to apply | 0 | 0
 2027-01-01 10:25 | search (GameSpot and IGN launch news, US) | new source: list prices in news stories; Diddy Kong Racing, ISS64, Yoshi's Story, Snowboard Kids, Pokémon Stadium, Driver 2, Max Payne 2 Xbox; Chrono Cross held (rounded) | 7 | 1
+2027-01-01 10:26 | game-pro-issue-79-february-1996 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 10:26 | game-pro-issue-080-march-1996 | read (US; review boxes; none for games we need) | 0 | 0
