@@ -320,3 +320,4 @@ Unclear or did not work as written:
 2027-01-01 12:45 | GamePro_Issue_047_June_1993 | read (US; few readable prices) | 0 | 0
 2027-01-01 12:45 | GamePro_Video_Game_Greatest_Hits_1991-07_IDG_Publishing_US | read (US; none for games we need) | 0 | 0
 2027-01-01 12:45 | GamePro_SWATPro_Issue_04_March_1992 | read (US; no price boxes) | 0 | 0
+2027-01-01 12:47 | Video_Games_Computer_Entertainment_Issue_28_May_1991 | read (US; none for games we need) | 0 | 0
