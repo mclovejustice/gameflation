@@ -292,3 +292,4 @@ Unclear or did not work as written:
 2027-01-01 10:25 | search (GameSpot and IGN launch news, US) | new source: list prices in news stories; Diddy Kong Racing, ISS64, Yoshi's Story, Snowboard Kids, Pokémon Stadium, Driver 2, Max Payne 2 Xbox; Chrono Cross held (rounded) | 7 | 1
 2027-01-01 10:26 | game-pro-issue-79-february-1996 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 10:26 | game-pro-issue-080-march-1996 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 10:26 | computer-entertainer-8-9 | read (US; review MSR lines; none for games we need) | 0 | 0
