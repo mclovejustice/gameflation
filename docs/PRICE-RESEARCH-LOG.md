@@ -300,3 +300,4 @@ Unclear or did not work as written:
 2027-01-01 12:26 | game-pro-issue-15-october-1990 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 12:27 | Computer_and_Video_Games_Issue_196_1998-03_EMAP_Images_GB | read (UK; review boxes; shop adverts not used) | 0 | 0
 2027-01-01 12:28 | Computer_and_Video_Games_Issue_197_1998-04_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
+2027-01-01 12:30 | NextGeneration44Aug1998 | read (US; no list prices printed) | 0 | 0

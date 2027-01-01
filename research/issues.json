@@ -329,7 +329,7 @@
 "NextGeneration41May1998": {"status": "queued", "date": "1998-05"},
 "NextGeneration42Jun1998": {"status": "queued", "date": "1998-06"},
 "NextGeneration43Jul1998": {"status": "queued", "date": "1998-07"},
-"NextGeneration44Aug1998": {"status": "queued", "date": "1998-08"},
+"NextGeneration44Aug1998": {"status": "no-relevant-content", "date": "1998-08", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 3.0, "note": "No review prices printed"},
 "NextGeneration45Sep1998": {"status": "queued", "date": "1998-09"},
 "NextGeneration46Oct1998": {"status": "queued", "date": "1998-10"},
 "NextGeneration47Nov1998": {"status": "queued", "date": "1998-11"},
