@@ -68072,13 +68072,17 @@
      "currency": "USD",
      "date": "2002-09-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-169-october-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 169, October 2002, review box",
+     "note": "Price printed in the magazine's review box, about a month after the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",

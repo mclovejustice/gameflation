@@ -341,3 +341,6 @@ Unclear or did not work as written:
 2027-01-01 14:30 | GamePro_Issue_111_October_1998 | read (US; review boxes; Devil Dice) | 1 | 0
 2027-01-01 14:30 | GamePro_Issue_107_Volume_09_Number_08_1997-08_IDG_Publishing_US | read (US; scan hard to read) | 0 | 0
 2027-01-01 14:33 | game-pro-issue-165-june-2002 | read (US; review boxes; Spider-Man PS2) | 1 | 0
+2027-01-01 14:35 | game-pro-issue-169-october-2002 | read (US; review boxes; Mega Man Zero) | 1 | 0
+2027-01-01 14:35 | Computer_and_Video_Games_Issue_202_1998-09_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:35 | playstation-plus-38 | no archive.org item under this id | 0 | 0

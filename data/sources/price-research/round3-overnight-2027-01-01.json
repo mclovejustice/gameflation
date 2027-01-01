@@ -1486,5 +1486,17 @@
   "source": "GamePro (US) issue 165, June 2002, review box",
   "url": "https://archive.org/details/game-pro-issue-165-june-2002",
   "note": "Price printed in the magazine's review box for the PlayStation 2 version, about two months after the US release."
+ },
+ {
+  "title": "Mega Man Zero",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 169, October 2002, review box",
+  "url": "https://archive.org/details/game-pro-issue-169-october-2002",
+  "note": "Price printed in the magazine's review box, about a month after the US release."
  }
 ]
