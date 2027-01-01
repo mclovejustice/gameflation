@@ -1396,7 +1396,7 @@
 "video-games-computer-entertainment-february-1989": {"status": "queued", "date": "1989-02"},
 "video-games-computer-entertainment-issue-09-october-1989": {"status": "queued", "date": "1989-10"},
 "video-games-computer-entertainment-issue-10-november-1989": {"status": "queued", "date": "1989-11"},
-"video-games-computer-entertainment-issue-12-january-1990": {"status": "queued", "date": "1990-01"},
+"video-games-computer-entertainment-issue-12-january-1990": {"status": "partially-extracted", "date": "1990-01", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "read (US; only two review headings with prices scan; none for games we need)"},
 "video-games-computer-entertainment-issue-44-september-1992": {"status": "queued", "date": "1992-09"},
 "video-games-computer-entertainment-issue-46-november-1992": {"status": "queued", "date": "1992-11"},
 "video-games-computer-entertainment-march-1993": {"status": "fully-extracted", "date": "1993-03", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; none for games we need)"},
