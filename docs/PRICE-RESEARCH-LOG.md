@@ -349,3 +349,5 @@ Unclear or did not work as written:
 2027-01-01 14:38 | game-pro-issue-168-september-2002 | read (US; review boxes; Tekken 4) | 1 | 0
 2027-01-01 14:38 | Game_Players_Issue_37_February_1994 | read (US; shop advert prices only) | 0 | 0
 2027-01-01 14:38 | Computer_and_Video_Games_Issue_184_1997-03_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:39 | game-pro-issue-170-november-2002 | read (US; none for games we need) | 0 | 0
+2027-01-01 14:39 | GamePro_Issue_109_Volume_09_Number_10_1997-10_IDG_Publishing_US | read (US; none for games we need) | 0 | 0
