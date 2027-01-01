@@ -216,6 +216,6 @@ Branch `ds-photo` (31 December 2026, evening): own photo for the original DS; `s
 - 14 new gift guides (`GUIDES` in `scripts/store-page.js`): Nintendo, PlayStation, Sega, Game Boy, NES and SNES, Nintendo 64, arcade, LEGO, amiibo, Funko Pop, books, mugs, stocking stuffers, big gifts.
 - Game pages ask and answer "How much did X cost in YEAR?" and titles lead with the price.
 
-## 1 January 2027: Insights as dropdowns, and Magazine game pages (branch `insights-look`, not live)
+## 1 January 2027: Insights as dropdowns, Magazine game pages, gift slider, store helper (live; rollback: branch `backup/before-magazine-2027-01-01`)
 - Design rules for both are in docs/DESIGN.md. Read it before changing how a game page or /insights/ looks.
 - After prices or the inflation month change, run `node scripts/insights-graphics.js` (usage at the top of the file). Until then the build hides any share picture that no longer matches.
