@@ -415,3 +415,4 @@ series price: pokemon | Pokémon Sun & Moon | $39.99 | Forbes, 2016 | https://ww
 series price: pokemon | Pokémon Sword & Shield | $59.99 | Twinfinite, 2019 | https://twinfinite.net/guides/pokemon-sword-shield-how-much-it-costs-to-buy
 series price: pokemon | Pokémon Scarlet & Violet | $59.99 | Nintendo news page, 2022 | https://www.nintendo.com/us/whatsnew/pokemon-scarlet-and-pokemon-violet-are-finally-here
 2027-01-02 00:27 | Nintendo_Power_Issue001-Issue127 (issues 32, 40, 42, 44-68, 70) | new US source: release lists with suggested retail prices in issues 44 to 67 | 15 | 1 (Super Bomberman, Multitap included)
+2027-01-02 00:31 | game-pro-issue-177-june-2003 | 41 prices archived, no needed game | 0 | 0

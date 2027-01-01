@@ -819,7 +819,7 @@
 "game-pro-issue-174-march-2003": {"status": "fully-extracted", "date": "2003-03", "last": "2027-01-01", "tries": 1, "accepted": 2, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review boxes; Devil May Cry 2, Dead or Alive Xtreme Beach Volleyball)"},
 "game-pro-issue-175-april-2003": {"status": "queued", "date": "2003-04"},
 "game-pro-issue-176-may-2003": {"status": "fully-extracted", "date": "2003-05", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 1.0, "note": "18 price boxes; none for games we need"},
-"game-pro-issue-177-june-2003": {"status": "queued", "date": "2003-06"},
+"game-pro-issue-177-june-2003": {"status": "fully-extracted", "date": "2003-06", "last": "2027-01-02", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "30 review boxes read; none is a game we still need"},
 "game-pro-issue-178-july-2003": {"status": "queued", "date": "2003-07"},
 "game-pro-issue-18-january-1991": {"status": "fully-extracted", "date": "1991-01", "alt": "GamePro_Issue_018_January_1991", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; none for games we need"},
 "game-pro-issue-180-september-2003": {"status": "partially-extracted", "date": "2003-09", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 0, "note": "sampled only (US)"},
