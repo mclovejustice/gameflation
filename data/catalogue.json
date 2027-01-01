@@ -9443,12 +9443,18 @@
      "currency": "USD",
      "date": "1992-04-16",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29"
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_034_May_1992",
+     "note": "Price printed in the magazine's review box around the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 34, May 1992, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",

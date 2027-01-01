@@ -1388,5 +1388,17 @@
   "source": "GamePro (US) issue 33, April 1992, review box",
   "url": "https://archive.org/details/GamePro_Issue_033_April_1992",
   "note": "Price printed in the magazine's review box around the US release."
+ },
+ {
+  "title": "Top Gear",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 54.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 34, May 1992, review box",
+  "url": "https://archive.org/details/GamePro_Issue_034_May_1992",
+  "note": "Price printed in the magazine's review box around the US release."
  }
 ]

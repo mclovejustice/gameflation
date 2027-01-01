@@ -128,7 +128,7 @@
 "GamePro_Issue_017_December_1990": {"status": "fully-extracted", "date": "1990-12", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 6, "note": "read (US; Game Boy holiday catalogue; 1989 games such as Tennis, Golf, Baseball, Alleyway and Super Mario Land left alone as more than a year after launch)"},
 "GamePro_Issue_031_February_1992": {"status": "fully-extracted", "date": "1992-02", "last": "2027-01-01", "tries": 1, "accepted": 4, "tool": "layout-1", "requests": 1.0, "note": "ALttP $49.95, Metroid II $19.95, Mega Man II GB $29.95, Sonic GG $39.95"},
 "GamePro_Issue_033_April_1992": {"status": "fully-extracted", "date": "1992-04", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 1.0, "note": "Kid Chameleon $59.95"},
-"GamePro_Issue_034_May_1992": {"status": "queued", "date": "1992-05"},
+"GamePro_Issue_034_May_1992": {"status": "fully-extracted", "date": "1992-05", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 1.0, "note": "Top Gear SNES $54.95"},
 "GamePro_Issue_038_September_1992": {"status": "queued", "date": "1992-09"},
 "GamePro_Issue_047_June_1993": {"status": "queued", "date": "1993-06"},
 "GamePro_Issue_055_February_1994": {"status": "fully-extracted", "date": "1994-02", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "US; review and Sega CD preview boxes; priced boxes are for games or platforms we do not need"},
