@@ -73,17 +73,20 @@ module.exports = function makeStore(ctx) {
   }
   const US = (aff.amazon || {}).US || {}, UK = (aff.amazon || {}).UK || {};
   // Where a gift actually goes decides its shop label, filter, disclosure and tracking. Unknown shops fail the build.
-  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, grid: { name: 'GRID Studio', host: /^www\.gridstudio\.cc$/, on: 'at' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' }, neca: { name: 'NECA', host: /^store\.necaonline\.com$/, on: 'at' }, gamestop: { name: 'GameStop', host: /^www\.gamestop\.com$/, on: 'at' }, fangamer: { name: 'Fangamer', host: /^www\.fangamer\.com$/, on: 'at' },
+  const MERCH = { amazon: { name: 'Amazon', host: /(^|\.)amazon\.(com|co\.uk)$/, on: 'on' }, etsy: { name: 'Etsy', host: /(^|\.)etsy\.com$/, on: 'on' }, grid: { name: 'GRID Studio', host: /^gridstudio\.cc$/, on: 'at' }, sega: { name: 'Sega Shop', host: /^shop\.sega\.com$/, on: 'at' }, lego: { name: 'LEGO', host: /^www\.lego\.com$/, on: 'at' }, neca: { name: 'NECA', host: /^store\.necaonline\.com$/, on: 'at' }, gamestop: { name: 'GameStop', host: /^www\.gamestop\.com$/, on: 'at' }, fangamer: { name: 'Fangamer', host: /^www\.fangamer\.com$/, on: 'at' },
     // Maker shops added January 2027 for gifts that are sold direct and may not be on Amazon.
     bethesda: { name: 'Bethesda Gear', host: /^gear\.bethesda\.net$/, on: 'at' }, blizzard: { name: 'Blizzard Gear', host: /^gear\.blizzard\.com$/, on: 'at' }, laced: { name: 'Laced Records', host: /^www\.lacedrecords\.com$/, on: 'at' }, iam8bit: { name: 'iam8bit', host: /^www\.iam8bit\.com$/, on: 'at' }, youtooz: { name: 'Youtooz', host: /^youtooz\.com$/, on: 'at' }, lita: { name: 'Light in the Attic', host: /^lightintheattic\.net$/, on: 'at' }, bandcamp: { name: 'Bandcamp', host: /^valvehl\.bandcamp\.com$/, on: 'on' }, modretro: { name: 'ModRetro', host: /^modretro\.com$/, on: 'at' }, stoneage: { name: 'Stone Age Gamer', host: /^stoneagegamer\.com$/, on: 'at' }, kingice: { name: 'King Ice', host: /^www\.kingice\.com$/, on: 'at' }, squareenix: { name: 'the Square Enix Store', host: /^na\.store\.square-enix-games\.com$/, on: 'at' } };
   function dest(it, country) {
     const raw = it.url || (it.shop === 'etsy' ? `https://www.etsy.com/search?q=${encodeURIComponent(it.search)}` : link(it, null, country)), host = new URL(raw).hostname;
     const shop = Object.keys(MERCH).find((k) => MERCH[k].host.test(host));
     if (!shop) throw new Error('store.json: ' + it.id + ' links to a shop the store does not know: ' + host);
-    const href = it.url ? it.url : link(it, null, country);
+    // GRID Studio pays commission only on links in exactly the form its affiliate page hands out: product number plus these three fields.
+    const grid = shop === 'grid' && (aff.grid || {}).referral;
+    if (grid && !/^https:\/\/gridstudio\.cc\/products\/\d{20,}$/.test(it.url)) throw new Error('store.json: a GRID Studio link needs the plain product number address: ' + it.id);
+    const href = grid ? `${it.url}?source_type=sales_plugin_af&slt=sales_plugin_af&referral_code=${encodeURIComponent(grid)}` : it.url ? it.url : link(it, null, country);
     if (shop !== 'amazon' && /[?&]tag=/.test(href)) throw new Error('store.json: an Amazon tracking ID is on a non-Amazon link: ' + it.id);
     const direct = shop === 'amazon' ? /\/dp\/[A-Z0-9]{10}/.test(raw) : shop === 'etsy' ? /\/listing\//.test(raw) : true;
-    const isPaid = shop === 'amazon' ? !!(country === 'UK' ? UK : US).tag && /[?&]tag=/.test(href) : shop === 'etsy' ? !!aff.etsyLinkTemplate && !it.url : false;
+    const isPaid = shop === 'amazon' ? !!(country === 'UK' ? UK : US).tag && /[?&]tag=/.test(href) : shop === 'etsy' ? !!aff.etsyLinkTemplate && !it.url : !!grid;
     return { href, shop, shopName: MERCH[shop].name, kind: direct ? 'direct' : 'search', paid: isPaid, label: `${direct ? 'View' : 'Find'} ${MERCH[shop].on} ${MERCH[shop].name}` };
   }
   const paid = (it) => dest(it).paid;
