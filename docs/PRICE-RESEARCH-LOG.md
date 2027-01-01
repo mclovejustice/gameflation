@@ -362,3 +362,5 @@ Unclear or did not work as written:
 2027-01-01 18:17 | game-pro-issue-156-september-2001-1 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 18:17 | game-pro-issue-163-april-2002 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 18:17 | Computer_and_Video_Games_Issue_187_1997-06_EMAP_Images_GB | read (UK; shop adverts only; none for games we need) | 0 | 0
+2027-01-01 18:17 | Electronic_Gaming_Monthly_064_November_1994_U | read (US; no review prices) | 0 | 0
+2027-01-01 18:18 | Computer_and_Video_Games_Issue_0240 | read (UK; review boxes 'COST:'; Mario Party 3, Advance Wars) | 2 | 0

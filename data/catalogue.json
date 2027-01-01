@@ -15015,12 +15015,18 @@
      "currency": "GBP",
      "date": "2001-11-16",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_3"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
+     "note": "Price printed in the magazine's review box (\"£44.99, out November 16\") around the game's UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_3",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 240, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -50460,13 +50466,17 @@
      "currency": "GBP",
      "date": "2002-01-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 240, review box",
+     "note": "Price printed in the magazine's review box (Nintendo, £34.99), in an issue from autumn 2001, shortly before the game's UK release in January 2002.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

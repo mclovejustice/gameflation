@@ -1760,5 +1760,29 @@
   "source": "The Independent, \"Nintendo's super furry animals\", 17 April 2000",
   "url": "https://www.independent.co.uk/news/business/analysis-and-features/nintendo-s-super-furry-animals-261821.html",
   "note": "Price printed with the newspaper's Nintendo 64 review (\"Nintendo, £49.99\"), in the month of the UK launch."
+ },
+ {
+  "title": "Mario Party 3",
+  "platform": "n64",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 240, review box",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
+  "note": "Price printed in the magazine's review box (\"£44.99, out November 16\") around the game's UK launch."
+ },
+ {
+  "title": "Advance Wars",
+  "platform": "gba",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 34.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Computer and Video Games (UK) issue 240, review box",
+  "url": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
+  "note": "Price printed in the magazine's review box (Nintendo, £34.99), in an issue from autumn 2001, shortly before the game's UK release in January 2002."
  }
 ]
