@@ -1,6 +1,6 @@
 # Daily game descriptions
 
-STATUS: WAITING FOR HIS OK
+STATUS: APPROVED
 
 King Daniel asked for this on 31 December 2026: about 40 games a day get a proper "About the game", starting with games that have none or one line. 691 games were thin on day one.
 
@@ -26,6 +26,7 @@ Only King Daniel's own yes in a chat changes WAITING to APPROVED. If he asks for
 
 ## His notes
 - 31 December 2026, going live: no push before 13 January 2027, when his Netlify credits reset, so don't ask about one before then (this replaces "every seventh day, or when 200 or more are waiting"). On the 13 January run, ask him for one big push: every description waiting, plus the new prices waiting on branch `price-round3`. After that, ask once a week. If he says yes, merge both branches into the latest main, build and test with 0 failed, and push once. He can still ask for a push sooner at any time.
+- 1 January 2027: he read the first batch and said yes, carry on every day in this style.
 
 ## To fix
 - nba-jam-mega-drive: publisher is listed as Acclaim. Wikipedia says the Mega Drive version came out under its Arena Entertainment label.
