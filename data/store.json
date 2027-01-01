@@ -25765,7 +25765,9 @@
    "source": "https://us.tomy.com/club-mocchi-mocchi-metroid-prime-samus-helmet-mega-plush-toy-13-5/",
    "img": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/products/4361/images/24186/T12498N_1__06393.1762279157.386.513.jpg?c=1",
    "imgSource": "us.tomy.com product page: Club Mocchi- Mocchi- Metroid Prime – Samus Helmet – Mega Plush Toy – 1",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0FZY1RTV8",
+   "asinTitle": "Club Mocchi Mocchi- Metroid Prime Samus Helmet Plush - 13.5 Inch"
   },
   {
    "id": "mocchi-morph-ball-plush",
@@ -25805,7 +25807,9 @@
    "source": "https://us.tomy.com/club-mocchi-mocchi-kirby-dream-buffet-mega-plush-toy-15-inch/",
    "img": "https://cdn11.bigcommerce.com/s-bo5kvbk80m/products/4201/images/20534/T12642_SH_A01__52967.1741370103.386.513.jpg?c=1",
    "imgSource": "us.tomy.com product page: Club Mocchi- Mocchi- Kirby™ – Dream Buffet – Mega Plush Toy – 15 inch",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0DY1RX7RB",
+   "asinTitle": "Club Mocchi Mocchi- Kirby Dream Buffet Collectible Plush - 15 Inch"
   },
   {
    "id": "little-buddy-kirby-full-sleepy-plush",
@@ -25907,7 +25911,9 @@
    "source": "https://bossfightbooks.com/products/goldeneye-007-deluxe-hardcover-edition-by-alyse-knorr",
    "img": "https://cdn.shopify.com/s/files/1/0313/4361/files/BFB_Covers_with_Color_Background_5.png?v=1721335433&width=800",
    "imgSource": "bossfightbooks.com product page: GoldenEye 007 (Deluxe Hardcover Edition) by Alyse Knorr",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "1940535301",
+   "asinTitle": "GoldenEye 007, Hardcover"
   },
   {
    "id": "bfb-majoras-mask",
@@ -25974,12 +25980,12 @@
    "name": "The Elder Scrolls V: Skyrim – The Adventure Game",
    "maker": "Modiphius",
    "why": "Skyrim as a big-box board game, with a campaign you can reset and play through again.",
-   "band": "d",
+   "band": "c",
    "section": "fans",
    "fan": "pc",
    "glyph": "cards",
    "search": "Skyrim The Adventure Game board game Modiphius",
-   "url": "https://gear.bethesda.net/products/the-elder-scrolls-v-skyrim-adventure-board-game-core-game",
+   "url": null,
    "type": "Toys and games",
    "franchise": "The Elder Scrolls",
    "console": null,
@@ -25991,7 +25997,9 @@
    "age": [
     "teen",
     "adult"
-   ]
+   ],
+   "asin": "B0BHTQ6NM7",
+   "asinTitle": "The Elder Scrolls V: Skyrim The Adventure Game, Modiphius, core game"
   },
   {
    "id": "elder-scrolls-sweet-roll-plush",
@@ -26961,7 +26969,9 @@
    "source": "https://www.nintendo.com/us/store/products/nintendo-sound-clock-alarmo-121311/",
    "img": "https://assets.nintendo.com/image/upload/c_fill,w_800/q_auto/f_auto/ncom/My%20Nintendo%20Store/EN-US/Hardware/nintendo-sound-clock-alarmo-121311/121311-nintendo-sound-clock-alarmo-mario-face-front-1200x675",
    "imgSource": "nintendo.com product page: Nintendo Sound Clock: Alarmo",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B09NJPQR39",
+   "asinTitle": "Nintendo Sound Clock: Alarmo"
   },
   {
    "id": "mondo-castlevania-puzzle",
