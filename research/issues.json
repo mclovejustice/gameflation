@@ -814,7 +814,7 @@
 "game-pro-issue-168-september-2002": {"status": "fully-extracted", "date": "2002-09", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 1.0, "note": "read (US; review boxes; Tekken 4)"},
 "game-pro-issue-169-october-2002": {"status": "fully-extracted", "date": "2002-10", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 1.0, "note": "read (US; review boxes; Mega Man Zero)"},
 "game-pro-issue-170-november-2002": {"status": "fully-extracted", "date": "2002-11", "alt": "GamePro_Issue_170_November_2002_U", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "read (US; review boxes; none for games we need)"},
-"game-pro-issue-171-december-2002": {"status": "queued", "date": "2002-12"},
+"game-pro-issue-171-december-2002": {"status": "fully-extracted", "date": "2002-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; holiday issue; TimeSplitters 2 box is the PS2 review, not GameCube)"},
 "game-pro-issue-173-february-2003": {"status": "queued", "date": "2003-02"},
 "game-pro-issue-174-march-2003": {"status": "queued", "date": "2003-03"},
 "game-pro-issue-175-april-2003": {"status": "queued", "date": "2003-04"},
