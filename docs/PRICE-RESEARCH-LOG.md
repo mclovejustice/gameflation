@@ -326,3 +326,4 @@ Unclear or did not work as written:
 2027-01-01 12:51 | vgce_89-09 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 12:53 | video-games-computer-entertainment-february-1989 | read (US; review headings; Fantasy Zone II held) | 0 | 1
 2027-01-01 12:53 | vgce_89-09 | second look at the review headings: Ys: The Vanished Omens (Master System) | 1 | 0
+2027-01-01 12:53 | video-games-computer-entertainment-december-1988 | read (US; none for games we need) | 0 | 0
