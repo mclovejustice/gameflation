@@ -701,11 +701,17 @@
      "currency": "USD",
      "date": "1989",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 43.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/video-games-computer-entertainment-issue-10-november-1989",
+     "note": "Price printed in the heading of the magazine's review, within a few months of the US release.",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 10, November 1989, review",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2114,12 +2120,18 @@
      "currency": "USD",
      "date": "1989-02",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tecmo_Bowl"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-1",
+     "note": "Price printed with the newsletter's review, about two months after the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), April 1989, review",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3631,11 +3643,17 @@
      "currency": "USD",
      "date": "1990",
      "dateSource": "original-dataset",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/VGCE23Dec1990",
+     "note": "Price printed in the heading of the magazine's review, where the game is called Teenage Mutant Ninja Turtles II, around the US release.",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 23, December 1990, review",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -5926,12 +5944,18 @@
      "currency": "USD",
      "date": "1992-04-13",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_031_February_1992",
+     "note": "Price printed in the magazine's review box shortly before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 31, February 1992, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -9139,12 +9163,18 @@
      "currency": "USD",
      "date": "1992-04-16",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29"
+     "amount": 54.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_034_May_1992",
+     "note": "Price printed in the magazine's review box around the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Top_Gear_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 34, May 1992, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -9631,12 +9661,18 @@
      "currency": "GBP",
      "date": "1991-03",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse"
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Mean_Machines_Issue_05_1991-02_EMAP_Images_GB",
+     "note": "Price printed in the review box of the Mega Drive version (by Sega, £34.99, release date March), around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse",
+     "sourceType": "magazine",
+     "source": "Mean Machines (UK) issue 5, February 1991, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -10410,12 +10446,18 @@
      "currency": "USD",
      "date": "1992-03",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Chameleon"
+     "amount": 59.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_033_April_1992",
+     "note": "Price printed in the magazine's review box around the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Chameleon",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 33, April 1992, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -12815,11 +12857,17 @@
      "currency": "USD",
      "date": "2000",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://spong.com/press_release/775/Bond-is-Back-To-Console-Us",
+     "note": "The publisher's own announcement: the Nintendo 64 version carries a suggested retail price of $49.95, issued as the game shipped at its US launch.",
+     "sourceType": "press release",
+     "source": "Electronic Arts press release, 18 October 2000, as posted by SPOnG",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -14478,12 +14526,18 @@
      "currency": "GBP",
      "date": "2001-11-16",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_3"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
+     "note": "Price printed in the magazine's review box (\"£44.99, out November 16\") around the game's UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Party_3",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 240, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -14541,12 +14595,18 @@
      "currency": "GBP",
      "date": "2000-11-03",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Tennis"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2000/nov/09/onlinesupplement8",
+     "note": "Price printed with the newspaper's review (\"£44.99 Camelot/Nintendo\"), in the week after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Tennis",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 9 November 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -14726,12 +14786,18 @@
      "currency": "GBP",
      "date": "2001-10-05",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2001/nov/01/games.shopping",
+     "note": "Price printed with the newspaper's review (\"Nintendo £49.99 N64\"), about four weeks after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Paper_Mario_%28video_game%29",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 1 November 2001",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -14930,12 +14996,18 @@
      "currency": "GBP",
      "date": "2000-04-07",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium"
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/nintendo-s-super-furry-animals-261821.html",
+     "note": "Price printed with the newspaper's Nintendo 64 review (\"Nintendo, £49.99\"), in the month of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Stadium",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Nintendo's super furry animals\", 17 April 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -16331,11 +16403,17 @@
      "date": "1999-10-05",
      "dateSource": "wikipedia",
      "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/1999/sep/30/onlinesupplement15",
+     "note": "Price printed with the newspaper's review (\"Game Boy Colour £24.99 Nintendo\"), a few days before the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 30 September 1999",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -16642,12 +16720,18 @@
      "currency": "USD",
      "date": "1989-07-31",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Land"
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Land",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -16866,12 +16950,18 @@
      "currency": "GBP",
      "date": "2000-10-06",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball"
+     "amount": 26.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-reviews-637863.html",
+     "note": "Price printed with the newspaper's review (\"Nintendo, £26.99\"), in the week of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games Reviews\", 2 October 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -17547,11 +17637,17 @@
      "date": "2000-04-14",
      "dateSource": "wikipedia",
      "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Wario_Land_3"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2000/may/25/onlinesupplement5",
+     "note": "Price printed with the newspaper's review (\"Game Boy Color £24.99 Nintendo\"), about six weeks after the UK launch. The Independent of 21 May 2000 printed the same price.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Wario_Land_3",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 25 May 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -17719,11 +17815,17 @@
      "currency": "USD",
      "date": "1989",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -17779,12 +17881,18 @@
      "currency": "USD",
      "date": "1989-08-01",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Alleyway_%28video_game%29"
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Alleyway_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -17842,12 +17950,18 @@
      "currency": "USD",
      "date": "1991-11",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Metroid_II%3A_Return_of_Samus"
+     "amount": 19.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_031_February_1992",
+     "note": "Price printed in the magazine's review box a few months after the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Metroid_II%3A_Return_of_Samus",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 31, February 1992, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -17899,11 +18013,17 @@
      "currency": "USD",
      "date": "1989",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-8-3",
+     "note": "Price printed in the newsletter's report on Nintendo's Game Boy launch games, shortly before the US release.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1989, report on Nintendo's Game Boy announcement",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -18722,12 +18842,18 @@
      "currency": "USD",
      "date": "1991-05",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mickey%27s_Dangerous_Chase"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-20-march-1991",
+     "note": "Price printed with the magazine's review, shortly before the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mickey%27s_Dangerous_Chase",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 20, March 1991, review",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -18978,12 +19104,18 @@
      "currency": "USD",
      "date": "1992-02",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man_II_%281991_video_game%29"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_031_February_1992",
+     "note": "Price printed in the magazine's review box around the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man_II_%281991_video_game%29",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 31, February 1992, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -19618,12 +19750,18 @@
      "currency": "GBP",
      "date": "1997-11-17",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.the-independent.com/life-style/console-review-final-fantasy-vii-sony-playstation-1288471.html",
+     "note": "Price printed at the end of the newspaper's review (\"On release, pounds 44.99\"), about a month after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+     "sourceType": "newspaper",
+     "source": "The Independent, console review, 13 December 1997",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -21339,12 +21477,18 @@
      "currency": "GBP",
      "date": "2000-09-29",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-reviews-701332.html",
+     "note": "Price printed with the newspaper's PlayStation review (\"Activision, £29.99\"), just before the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games Reviews\", 10 September 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -21969,11 +22113,17 @@
      "currency": "USD",
      "date": "2001",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-159-december-2001",
+     "note": "Price printed in the magazine's review box for the PlayStation version (by Activision, \"$39.99, Available now\") around its US launch.",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 159, December 2001, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -22550,11 +22700,17 @@
      "currency": "GBP",
      "date": "2000",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-reviews-637863.html",
+     "note": "Price printed with the newspaper's PlayStation review (\"Activision, £29.99\"), around the UK launch.",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games Reviews\", 2 October 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -23865,11 +24021,17 @@
      "currency": "USD",
      "date": "1998",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/1998/11/24/rugrats-ships",
+     "note": "News report on the day the game shipped: on sale nationwide in North America at a price of $44.95.",
+     "sourceType": "news article",
+     "source": "IGN (US), \"Rugrats Ships\", 24 November 1998",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -25202,12 +25364,18 @@
      "currency": "GBP",
      "date": "2000-11-24",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_2"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2000/nov/30/shopping.christmas2000",
+     "note": "Price printed with the newspaper's review (\"Sony PlayStation £29.99 Capcom/Virgin\"), in the week after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dino_Crisis_2",
+     "sourceType": "newspaper",
+     "source": "The Guardian, games reviews, 30 November 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -25675,12 +25843,18 @@
      "currency": "USD",
      "date": "1998-09-24",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Devil_Dice"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_111_October_1998",
+     "note": "Price printed in the magazine's review box, about a month after the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Devil_Dice",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 111, October 1998, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -26213,11 +26387,17 @@
      "date": "1997-08-21",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Ace_Combat_2"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_108_Volume_09_Number_09_1997-09_IDG_Publishing_US",
+     "note": "Price printed in the magazine's review box, about a month after the US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Ace_Combat_2",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 108, September 1997, review box",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -26356,12 +26536,18 @@
      "currency": "GBP",
      "date": "2000-08-25",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Parasite_Eve_II"
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-5369480.html",
+     "note": "Price printed with the newspaper's PlayStation review (\"Square, £29.99\"), around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Parasite_Eve_II",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Games\", August 2000",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -33069,13 +33255,17 @@
      "currency": "USD",
      "date": "2002-09-23",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-168-september-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 168, September 2002, review box",
+     "note": "Price printed in the magazine's review box for the PlayStation 2 version, around the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -33679,13 +33869,17 @@
      "currency": "GBP",
      "date": "2002-11-08",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/video-games-ratchet-clank-dancing-stage-party-edition-yoshi-s-island-127298.html",
+     "sourceType": "newspaper",
+     "source": "The Independent, video games reviews, 11 November 2002",
+     "note": "Price printed with the newspaper's review (\"PS2 (SCEE) £39.99\"), in the week of the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -35059,13 +35253,17 @@
      "currency": "USD",
      "date": "2002-04-16",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-165-june-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 165, June 2002, review box",
+     "note": "Price printed in the magazine's review box for the PlayStation 2 version, about two months after the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -35352,13 +35550,17 @@
      "currency": "USD",
      "date": "2001-10-23",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-159-december-2001",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 159, December 2001, review box",
+     "note": "Price printed in the magazine's review box (by Namco, $49.99) around the game's US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -36302,13 +36504,17 @@
      "currency": "USD",
      "date": "2001-11-26",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-161-february-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 161, February 2002, review box",
+     "note": "Price printed in the magazine's review box (by Koei, $49.99) within about three months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -36371,13 +36577,17 @@
      "currency": "USD",
      "date": "2001-11-19",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-159-december-2001",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 159, December 2001, review box",
+     "note": "Price printed in the magazine's review box (published by Electronic Arts, \"$49.99, Available now\") around the game's US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -37748,13 +37958,17 @@
      "currency": "USD",
      "date": "2000-10-26",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-147-december-2000_202212",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 147, December 2000, review box",
+     "note": "Price printed in the magazine's review box (by Rockstar Games, $49.99) around the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -38817,13 +39031,17 @@
      "currency": "USD",
      "date": "2003-01-28",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-174-march-2003",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 174, March 2003, review box",
+     "note": "Price printed with the magazine's review ($49.99) within about two months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -45183,13 +45401,17 @@
      "currency": "USD",
      "date": "2001-08-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-157-october-2001",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 157, October 2001, review box",
+     "note": "Price printed in the magazine's review box (by Nintendo, \"$29.99, Available August\") around the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -46481,13 +46703,17 @@
      "currency": "USD",
      "date": "2001-11-11",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-161-february-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 161, February 2002, review box",
+     "note": "Price printed in the magazine's review box (Camelot, published by Nintendo, $34.99) within about three months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -49381,13 +49607,17 @@
      "currency": "USD",
      "date": "2001-09-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-157-october-2001",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 157, October 2001, review box",
+     "note": "Price printed in the magazine's review box (by Nintendo, $29.99) around the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -49395,13 +49625,17 @@
      "currency": "GBP",
      "date": "2002-01-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
+     "sourceType": "magazine",
+     "source": "Computer and Video Games (UK) issue 240, review box",
+     "note": "Price printed in the magazine's review box (Nintendo, £34.99), in an issue from autumn 2001, shortly before the game's UK release in January 2002.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -52000,13 +52234,17 @@
      "currency": "USD",
      "date": "2001-11-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-161-february-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 161, February 2002, review box",
+     "note": "Price printed in the magazine's review box (published by Microsoft, $49.99) within about three months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -53818,13 +54056,17 @@
      "currency": "GBP",
      "date": "2000-06-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/game-reviews-5370775.html",
+     "sourceType": "newspaper",
+     "source": "The Independent, \"Game Reviews\", June 2000",
+     "note": "Price printed with the newspaper's Dreamcast review (\"Sega, £29.99\"), around the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -60477,13 +60719,17 @@
      "currency": "USD",
      "date": "1989-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/vgce_89-09",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US), September 1989, review",
+     "note": "Price printed in the heading of the magazine's review, about six months after the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -66059,13 +66305,17 @@
      "currency": "USD",
      "date": "2003-01-22",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-174-march-2003",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 174, March 2003, review box",
+     "note": "Price printed in the magazine's review box (by Tecmo, $49.99) within about two months of the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -66073,13 +66323,17 @@
      "currency": "GBP",
      "date": "2003-03-28",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/business/analysis-and-features/games-dead-or-alive-xtreme-beach-volleyball-the-legend-of-zelda-a-link-to-the-past-steel-battalion-devil-may-cry-2-592553.html",
+     "sourceType": "newspaper",
+     "source": "The Independent, games reviews, 29 March 2003",
+     "note": "Price printed with the newspaper's Xbox review (£39.99), at the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -67083,13 +67337,17 @@
      "currency": "USD",
      "date": "2002-09-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-169-october-2002",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 169, October 2002, review box",
+     "note": "Price printed in the magazine's review box, about a month after the US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -68353,13 +68611,13 @@
      "amount": 39.95,
      "status": "documented",
      "priceType": "price as stated in the source (see note)",
-     "evidence": "https://segaretro.org/Sonic_the_Hedgehog_(8-bit)",
-     "sourceType": "magazine scan (via Sega Retro)",
-     "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment, February 1992, p.94",
-     "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us.",
+     "evidence": "https://archive.org/details/GamePro_Issue_031_February_1992",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 31, February 1992, review box",
+     "note": "Price printed in the magazine's review box around the US release.",
      "priceResearch": {
-      "researched": "2026-12-31",
-      "file": "data/sources/price-research/sonic-gamegear-2026-12-31.json"
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
      }
     },
     {
@@ -69133,13 +69391,13 @@
      "amount": 34.99,
      "status": "documented",
      "priceType": "price as stated in the source (see note)",
-     "evidence": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
-     "sourceType": "magazine scan (via Sega Retro)",
-     "source": "Sega Retro Game Gear list, citing: GamePro, April 1993, p.150",
-     "note": "Sega Retro lists the US Game Gear price as $34.99. Taken from their cited source, not checked against the original scan by us.",
+     "evidence": "https://archive.org/details/game-pro-issue-45-april-1993",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 45, April 1993, review box",
+     "note": "Price printed in the magazine's review box a few months after the US release.",
      "priceResearch": {
-      "researched": "2026-12-31",
-      "file": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
      }
     },
     {

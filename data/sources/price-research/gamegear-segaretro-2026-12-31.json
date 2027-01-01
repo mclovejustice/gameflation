@@ -33,7 +33,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro Game Gear list, citing: GamePro, April 1993, p.150",
   "url": "https://segaretro.org/List_of_Game_Gear_games_in_the_United_States",
-  "note": "Sega Retro lists the US Game Gear price as $34.99. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the US Game Gear price as $34.99. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-01.json"
  },
  {
   "title": "The G.G. Shinobi II: The Silent Fury",

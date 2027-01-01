@@ -293,3 +293,104 @@ Unclear or did not work as written:
 2027-01-01 10:26 | game-pro-issue-79-february-1996 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 10:26 | game-pro-issue-080-march-1996 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 10:26 | computer-entertainer-8-9 | read (US; review MSR lines; none for games we need) | 0 | 0
+2027-01-01 12:23 | game-pro-issue-75-october-1995_202308 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:23 | game-pro-issue-14-september-1990 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:24 | GamefanVolume6Issue08August1998 | read (US; shop adverts only) | 0 | 0
+2027-01-01 12:25 | game-pro-issue-18-january-1991 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:26 | game-pro-issue-15-october-1990 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:27 | Computer_and_Video_Games_Issue_196_1998-03_EMAP_Images_GB | read (UK; review boxes; shop adverts not used) | 0 | 0
+2027-01-01 12:28 | Computer_and_Video_Games_Issue_197_1998-04_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
+2027-01-01 12:30 | NextGeneration44Aug1998 | read (US; no list prices printed) | 0 | 0
+2027-01-01 12:32 | computer-entertainer-8-6 | read (US; review MSR lines; none for games we need) | 0 | 0
+2027-01-01 12:32 | game-pro-issue-20-march-1991 | read (US; review boxes; Mickey's Dangerous Chase GB) | 1 | 0
+2027-01-01 12:34 | Computer_and_Video_Games_Issue_194_1998-01_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
+2027-01-01 12:35 | Computer_and_Video_Games_Issue_195_1998-02_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
+2027-01-01 12:36 | nms-31 | read (UK; review boxes mostly TBA; shop adverts not used) | 0 | 0
+2027-01-01 12:37 | Mean_Machines_Issue_03_1990-12_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:38 | Mean_Machines_Issue_04_1991-01_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:40 | nintendo-magazine-system-uk-27-december-1994 | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:41 | computer-entertainer-8-3 | read (US; Game Boy launch games Alleyway, Baseball, Tennis, Super Mario Land) | 4 | 0
+2027-01-01 12:41 | computer-entertainer-8-4 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:42 | game-pro-issue-45-april-1993 | read (US; review boxes; G.G. Shinobi II) | 1 | 0
+2027-01-01 12:43 | computer-entertainer-8-2 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:44 | GamePro_Issue_031_February_1992 | read (US; review boxes; 4 prices) | 4 | 0
+2027-01-01 12:44 | GamePro_Issue_033_April_1992 | read (US; review boxes; Kid Chameleon) | 1 | 0
+2027-01-01 12:44 | GamePro_Issue_034_May_1992 | read (US; review boxes; Top Gear) | 1 | 0
+2027-01-01 12:45 | GamePro_Issue_038_September_1992 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:45 | GamePro_Issue_047_June_1993 | read (US; few readable prices) | 0 | 0
+2027-01-01 12:45 | GamePro_Video_Game_Greatest_Hits_1991-07_IDG_Publishing_US | read (US; none for games we need) | 0 | 0
+2027-01-01 12:45 | GamePro_SWATPro_Issue_04_March_1992 | read (US; no price boxes) | 0 | 0
+2027-01-01 12:47 | Video_Games_Computer_Entertainment_Issue_28_May_1991 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:49 | video-games-computer-entertainment-issue-10-november-1989 | read (US; review headings; Teenage Mutant Ninja Turtles) | 1 | 0
+2027-01-01 12:51 | video-games-computer-entertainment-issue-09-october-1989 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:51 | vgce_89-09 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:53 | video-games-computer-entertainment-february-1989 | read (US; review headings; Fantasy Zone II held) | 0 | 1
+2027-01-01 12:53 | vgce_89-09 | second look at the review headings: Ys: The Vanished Omens (Master System) | 1 | 0
+2027-01-01 12:53 | video-games-computer-entertainment-december-1988 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:54 | video-games-computer-entertainment-may-1990 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:55 | VGCE23Dec1990 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:56 | VGCE23Dec1990 | second look at the review headings: TMNT II: The Arcade Game (NES) | 1 | 0
+2027-01-01 12:56 | VGCE27Apr1991 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:57 | computer-entertainer-8-1 | read (US; Tecmo Bowl) | 1 | 0
+2027-01-01 12:57 | computer-entertainer-7-3 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:58 | computer-entertainer-5-11 | read (US; none for games we need) | 0 | 0
+2027-01-01 12:58 | computer-entertainer-5-12 | read (US; none for games we need) | 0 | 0
+2027-01-01 13:00 | video-games-computer-entertainment-issue-44-september-1992 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 13:00 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_67_August_1994 | read (US; scan hard to read) | 0 | 0
+2027-01-01 14:28 | verify: 13 published prices re-read | 11 right, 2 unclear (prices left as they are), 0 wrong. Unclear: soccer-nes US (PDF host wanted a browser check; cached text mixes columns); castlevania-ii-belmonts-revenge-game-boy UK (its £24 is a US-import shop advert, not a UK list price: for Dan to decide). Two random picks citing Sega Retro (blocked) were swapped for other prices | 0 | 0
+2027-01-01 14:30 | GamePro_Issue_111_October_1998 | read (US; review boxes; Devil Dice) | 1 | 0
+2027-01-01 14:30 | GamePro_Issue_107_Volume_09_Number_08_1997-08_IDG_Publishing_US | read (US; scan hard to read) | 0 | 0
+2027-01-01 14:33 | game-pro-issue-165-june-2002 | read (US; review boxes; Spider-Man PS2) | 1 | 0
+2027-01-01 14:35 | game-pro-issue-169-october-2002 | read (US; review boxes; Mega Man Zero) | 1 | 0
+2027-01-01 14:35 | Computer_and_Video_Games_Issue_202_1998-09_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:35 | playstation-plus-38 | no archive.org item under this id | 0 | 0
+2027-01-01 14:36 | game-pro-issue-166-july-2002 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 14:36 | Computer_and_Video_Games_Issue_203_1998-10_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:38 | game-pro-issue-168-september-2002 | read (US; review boxes; Tekken 4) | 1 | 0
+2027-01-01 14:38 | Game_Players_Issue_37_February_1994 | read (US; shop advert prices only) | 0 | 0
+2027-01-01 14:38 | Computer_and_Video_Games_Issue_184_1997-03_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:39 | game-pro-issue-170-november-2002 | read (US; none for games we need) | 0 | 0
+2027-01-01 14:39 | GamePro_Issue_109_Volume_09_Number_10_1997-10_IDG_Publishing_US | read (US; none for games we need) | 0 | 0
+2027-01-01 14:40 | GamePro_Issue_108_Volume_09_Number_09_1997-09_IDG_Publishing_US | read (US; review boxes; Ace Combat 2) | 1 | 0
+2027-01-01 14:40 | Computer_and_Video_Games_Issue_188_1997-07_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
+2027-01-01 14:40 | Electronic_Gaming_Monthly_63_October_1994_U | archive.org server error; try another run | 0 | 0
+2027-01-01 16:18 | search: Guardian and Independent game reviews (UK, role=sources) | new source found; 51 pages read, 182 prices archived | 11 | 5
+2027-01-01 16:20 | search: more Guardian and Independent reviews (UK, role=sources) | 26 more pages read, 74 prices archived | 3 | 0
+2027-01-01 16:31 | game-pro-issue-164-may-2002 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 16:31 | Computer_and_Video_Games_Issue_185_1997-04_EMAP_Images_GB | read (UK; adverts only; none for games we need) | 0 | 0
+2027-01-01 18:17 | GamePro_Issue_110_Volume_09_Number_11_1997-11_IDG_Publishing_US | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:17 | game-pro-issue-156-september-2001-1 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:17 | game-pro-issue-163-april-2002 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:17 | Computer_and_Video_Games_Issue_187_1997-06_EMAP_Images_GB | read (UK; shop adverts only; none for games we need) | 0 | 0
+2027-01-01 18:17 | Electronic_Gaming_Monthly_064_November_1994_U | read (US; no review prices) | 0 | 0
+2027-01-01 18:18 | Computer_and_Video_Games_Issue_0240 | read (UK; review boxes 'COST:'; Mario Party 3, Advance Wars) | 2 | 0
+2027-01-01 18:19 | GamePro_Issue_095_Volume_08_Number_08_1996-08_IDG_Publishing_US | read (US; few boxes; none for games we need) | 0 | 0
+2027-01-01 18:19 | Computer_and_Video_Games_Issue_169_1995-12_EMAP_Images_GB | read (UK; 67 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:19 | Computer_and_Video_Games_Issue_178_1996-09_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
+2027-01-01 18:21 | Playstation2OfficialMagazineUK033 | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:22 | Computer_and_Video_Games_Issue_171_1996-02_EMAP_Images_GB | read (UK; 34 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:23 | Computer_and_Video_Games_Issue_172_1996-03_EMAP_Images_GB | read (UK; 33 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:24 | game-pro-issue-159-december-2001 | read (US; review boxes; Ace Combat 04, Simpsons Road Rage PS2, Tony Hawk 3 PS1) | 3 | 0
+2027-01-01 18:26 | game-pro-issue-161-february-2002 | read (US; review boxes; Dynasty Warriors 3, Golden Sun, Amped) | 3 | 0
+2027-01-01 18:27 | game-pro-issue-157-october-2001 | read (US; review boxes; Mario Kart Super Circuit, Advance Wars) | 2 | 0
+2027-01-01 18:29 | game-pro-issue-147-december-2000_202212 | second look (US; Midnight Club PS2); Crash Bash still has no readable price | 1 | 0
+2027-01-01 18:30 | mega-tech-uk-01 | read (UK; review boxes; 15 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:30 | Computer_and_Video_Games_Issue_179_1996-10_EMAP_Images_GB | read (UK; few list prices; none for prices we need) | 0 | 0
+2027-01-01 18:31 | Computer_and_Video_Games_Issue_173_1996-04_EMAP_Images_GB | read (UK; adverts mostly; none for prices we need) | 0 | 0
+2027-01-01 18:32 | game-pro-issue-171-december-2002 | read (US; holiday issue; TimeSplitters 2 box is the PS2 review, not GameCube) | 0 | 0
+2027-01-01 18:34 | game-pro-issue-174-march-2003 | read (US; review boxes; Devil May Cry 2, Dead or Alive Xtreme Beach Volleyball) | 2 | 0
+2027-01-01 18:35 | 64-magazine-31 | read (UK; review boxes mostly imports; none for games we need) | 0 | 0
+2027-01-01 18:37 | GamePro_Issue_103_February_1998 | read (US; scan hard to read) | 0 | 0
+2027-01-01 18:38 | game-pro-issue-152-may-2001 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:40 | Mean_Machines_Issue_05_1991-02_EMAP_Images_GB | read (UK; review boxes; Castle of Illusion) | 1 | 0
+2027-01-01 18:40 | Mean_Machines_Issue_02_1990-11_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:41 | Mean_Machines_Issue_01_1990-10_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
+2027-01-01 18:41 | GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US | second look (US; only needed box is the Saturn Resident Evil, not PS1) | 0 | 0
+2027-01-01 20:30 | sources US: publisher press releases (SPOnG, IGN) | batch 1 | 2 | 1 (Yoshi's Island, rounded $70; TWINE PS1: EA release says $44.95, ours $39.99 from GamePro, left as is)
+2027-01-01 20:32 | GamePro_Issue_122_September_1999 | second look (US; only four price boxes scan) | 0 | 0
+2027-01-01 20:33 | game-pro-issue-173-february-2003 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 20:34 | game-informer-issue-16-may-june-1994 | read (US; no prices in reviews) | 0 | 0
+2027-01-01 20:35 | GamePro_Issue_084_July_1996 | read (US; only seven price boxes scan; none for games we need) | 0 | 0
+2027-01-01 20:36 | game-pro-issue-176-may-2003 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 20:46 | GamePro_Issue_088_November_1996 | poor scan, no needed price | 0 | 0
+2027-01-01 20:47 | NextGeneration45Sep1998 | no needed price | 0 | 0

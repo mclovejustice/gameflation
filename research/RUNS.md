@@ -25,7 +25,7 @@ For each game: open its English article, and read the whole text for "retail pri
 5. Nothing there: run one plain web search, "<game> <console> <year> launch price", before going to magazines. GameSpot, IGN and retro sites often quote it.
 Never replace a sourced price with Wikipedia's only because they differ: record a clash (below).
 
-**WIKIPEDIA PASS** (takes over the EXTRACT slots until the list is empty; `role.py` says when): `python3 scripts/research/wikipedia.py next 20`. Web_fetch takes up to 20 addresses in one call: ask for "launch or retail price in US dollars and pounds, with the citation". Read anything promising in full. Apply and save as usual, then mark every game read with `wikipedia.py done <id> ...`, found or not. Do about 60 games a run.
+**WIKIPEDIA PASS** (takes over the EXTRACT slots, and the three extra source-hunting slots, until the list is empty; `role.py` says when): `python3 scripts/research/wikipedia.py next 20`. Web_fetch takes up to 20 addresses in one call: ask for "launch or retail price in US dollars and pounds, with the citation". Read anything promising in full. Apply and save as usual, then mark every game read with `wikipedia.py done <id> ...`, found or not. Do about 60 games a run.
 
 **CROSS-CHECK OF EVERY PRICE** (Dan, 1 January 2027: "cross-reference to all existing prices. We can't have errors."). The same list carries on through the games that already have a source, until every game has been compared. For each, compare Wikipedia's figure, and one plain web search for the top 100 games, with every price we show.
 - Agrees, allowing a cent or a few pence ($69.95 and $69.99): mark it done.

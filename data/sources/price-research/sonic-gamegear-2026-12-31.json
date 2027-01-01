@@ -9,7 +9,8 @@
   "sourceType": "magazine scan (via Sega Retro)",
   "source": "Sega Retro release table, citing: VideoGames & Computer Entertainment, February 1992, p.94",
   "url": "https://segaretro.org/Sonic_the_Hedgehog_(8-bit)",
-  "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us."
+  "note": "Sega Retro lists the US Game Gear price as $39.95. Taken from their cited source, not checked against the original scan by us.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-01.json"
  },
  {
   "title": "Sonic the Hedgehog",
