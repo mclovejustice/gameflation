@@ -364,3 +364,6 @@ Unclear or did not work as written:
 2027-01-01 18:17 | Computer_and_Video_Games_Issue_187_1997-06_EMAP_Images_GB | read (UK; shop adverts only; none for games we need) | 0 | 0
 2027-01-01 18:17 | Electronic_Gaming_Monthly_064_November_1994_U | read (US; no review prices) | 0 | 0
 2027-01-01 18:18 | Computer_and_Video_Games_Issue_0240 | read (UK; review boxes 'COST:'; Mario Party 3, Advance Wars) | 2 | 0
+2027-01-01 18:19 | GamePro_Issue_095_Volume_08_Number_08_1996-08_IDG_Publishing_US | read (US; few boxes; none for games we need) | 0 | 0
+2027-01-01 18:19 | Computer_and_Video_Games_Issue_169_1995-12_EMAP_Images_GB | read (UK; 67 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:19 | Computer_and_Video_Games_Issue_178_1996-09_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
