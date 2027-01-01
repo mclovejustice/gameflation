@@ -1784,5 +1784,41 @@
   "source": "Computer and Video Games (UK) issue 240, review box",
   "url": "https://archive.org/details/Computer_and_Video_Games_Issue_0240",
   "note": "Price printed in the magazine's review box (Nintendo, £34.99), in an issue from autumn 2001, shortly before the game's UK release in January 2002."
+ },
+ {
+  "title": "Ace Combat 04: Shattered Skies",
+  "platform": "ps2",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 159, December 2001, review box",
+  "url": "https://archive.org/details/game-pro-issue-159-december-2001",
+  "note": "Price printed in the magazine's review box (by Namco, $49.99) around the game's US launch."
+ },
+ {
+  "title": "The Simpsons: Road Rage",
+  "platform": "ps2",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 159, December 2001, review box",
+  "url": "https://archive.org/details/game-pro-issue-159-december-2001",
+  "note": "Price printed in the magazine's review box (published by Electronic Arts, \"$49.99, Available now\") around the game's US launch."
+ },
+ {
+  "title": "Tony Hawk's Pro Skater 3",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 159, December 2001, review box",
+  "url": "https://archive.org/details/game-pro-issue-159-december-2001",
+  "note": "Price printed in the magazine's review box for the PlayStation version (by Activision, \"$39.99, Available now\") around its US launch."
  }
 ]
