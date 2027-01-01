@@ -35,7 +35,7 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   await search(page, 'FF7'); ok((await titles(page))[0] === 'Final Fantasy VII', 'FF7 search');
   await search(page, 'Final Fantasy 7'); ok((await titles(page))[0] === 'Final Fantasy VII', 'Final Fantasy 7 search');
   await search(page, 'Pokemon'); ok((await titles(page)).length >= 6, 'Pokemon search');
-  await search(page, 'genesis'); ok((await titles(page)).length === 88, 'Genesis search');
+  await search(page, 'genesis'); ok((await titles(page)).length === 89, 'Genesis search');
   await search(page, 'Tetris'); const tb = await page.locator('#gamesGrid .console-badge').allInnerTexts();
   ok(tb[0].startsWith('NES') && tb[1].startsWith('Game Boy') || tb[1].startsWith('NES') && tb[0].startsWith('Game Boy'), 'Tetris NES and Game Boy distinct');
   await search(page, 'zzqx'); ok(await page.locator('.no-results .reset-btn').count() === 1, 'no-results reset button');
@@ -68,8 +68,8 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   }
   const pc = await newPage(); await pc.goto(BASE + '/?tab=byConsole&console=ps1'); await pc.waitForTimeout(500);
   ok(/133 of 133/.test(await pc.locator('#ps1Count').innerText()), 'console tab link ?tab=byConsole&console=ps1');
-  for (const k of ['nes', 'snes', 'genesis', 'n64', 'gb']) { await pc.evaluate((k) => switchConsole(k, document.querySelector(`.sub-tab[onclick*="'${k}'"]`)), k); await pc.waitForTimeout(150); ok((await pc.locator(`#${k}Grid .game-card`).count()) > 40, 'console tab ' + k); }
-  await pc.evaluate(() => sortGames('gb', 'inflation', document.querySelector('#consolePanel-gb .sort-btn')));
+  for (const k of ['nes', 'snes', 'genesis', 'n64', 'gb', 'ps1', 'ps2', 'gc', 'gba', 'xbox', 'dc', 'saturn', 'sms', 'gg']) { await pc.evaluate((k) => switchConsole(k, document.querySelector(`.sub-tab[onclick*="'${k}'"]`)), k); await pc.waitForTimeout(150); ok((await pc.locator(`#${k}Grid .game-card:visible`).count()) > 39, 'console tab ' + k); }
+  await pc.evaluate(() => sortGames('gb', 'price', document.querySelector('#consolePanel-gb .sort-btn')));
   ok(pc.errs.length === 0, 'console tabs no errors: ' + pc.errs.join('; '));
   const pf = await newPage(); await pf.goto(BASE + '/?tab=franchises&franchise=Super%20Mario'); await pf.waitForTimeout(800);
   ok(await pf.locator('#frModalBg.open').count() === 1, 'franchise link opens');
@@ -80,24 +80,57 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   ok(!/\{\{/.test(factsTxt) && /\$129/.test(factsTxt), 'fun facts computed (NES 1990 $49.99 -> $129)');
   await pf.goto(BASE + '/?tab=explainer'); await pf.waitForTimeout(400);
   ok(/\$156/.test(await pf.locator('#exResult').innerText()) && (await pf.locator('#painList .pain-row').count()) >= 5, 'How it works figures computed');
-  if (CHARTJS) {
-    const ch = await newPage(); await ch.goto(BASE + '/?tab=charts'); await ch.waitForTimeout(1500);
-    const drawn = await ch.evaluate(() => [...document.querySelectorAll('#chartsTab canvas')].filter((c) => c.width > 0 && window.Chart && Chart.getChart(c)).length);
-    ok(drawn === 9, `charts drawn: ${drawn}/9`);
-    ok(ch.errs.length === 0, 'charts no errors: ' + ch.errs.join('; '));
-    await ch.screenshot({ path: SHOTS + '/charts.png', fullPage: false });
+  {
+    const ch = await newPage(); await ch.goto(BASE + '/?tab=charts'); await ch.waitForURL('**/insights/');
+    const open = () => ch.evaluate(() => [...document.querySelectorAll('.in-s>details[open]')].map((d) => d.parentNode.id).join());
+    ok((await open()) === 'prices-over-time', 'insights: first question open, the rest closed');
+    await ch.click('#prices-by-console summary'); ok((await open()).includes('prices-by-console') && ch.url().endsWith('#prices-by-console'), 'insights: a tap opens a question and puts its link in the address');
+    await ch.click('#inAll'); ok((await open()).split(',').length === 14 && (await ch.locator('#inAll').innerText()) === 'Close all', 'insights: open all');
+    await ch.selectOption('#inFr', 'sonic-the-hedgehog'); ok(/Sonic/.test(await ch.locator('#inFrName').innerText()) && (await ch.locator('#igFr .ig-d img, #igFr .ig-d em').count()) > 3, 'franchise picker redraws');
+    const small = await ch.evaluate(() => [...document.querySelectorAll('.in-g')].filter((g) => g.getBoundingClientRect().height < 80).length); ok(small === 0, 'insights: every picture has size');
+    await ch.goto(BASE + '/years/'); await ch.goto(BASE + '/insights/#hours-of-work'); await ch.waitForTimeout(300);
+    ok((await open()) === 'hours-of-work' && Math.abs(await ch.evaluate(() => document.getElementById('hours-of-work').getBoundingClientRect().top)) < 40, 'insights: a link to one question opens it and lands on it');
+    ok(ch.errs.length === 0, 'insights no errors: ' + ch.errs.join('; '));
+    await ch.screenshot({ path: SHOTS + '/insights.png', fullPage: false });
+  }
+  {
+    const gs = await newPage({ viewport: { width: 1280, height: 900 } }); await gs.goto(BASE + '/games/super-metroid-snes/'); await gs.waitForTimeout(400);
+    const at = () => gs.evaluate(() => document.querySelector('.rs-slide .rs-grid').scrollLeft), btn = gs.locator('.rs-arr button');
+    ok((await at()) === 0 && (await btn.first().isDisabled()) && !(await btn.last().isDisabled()), 'gift slider starts at the left');
+    await btn.last().click(); await gs.waitForTimeout(900); ok((await at()) > 400 && !(await btn.first().isDisabled()), 'gift slider moves on: ' + await at());
+    for (let i = 0; i < 6 && !(await btn.last().isDisabled()); i++) { await btn.last().click(); await gs.waitForTimeout(900); } ok(await btn.last().isDisabled(), 'gift slider stops at the end'); ok(gs.errs.length === 0, 'gift slider no errors: ' + gs.errs.join('; '));
+  }
+  {
+    const st = await newPage({ viewport: { width: 390, height: 844 } }); await st.goto(BASE + '/retro-store/', { waitUntil: 'domcontentloaded' }); await st.waitForTimeout(500);
+    ok(await st.locator('[data-surprise]').count() === 0 && await st.locator('.rs-help').count() === 1, 'store: one helper button, no Surprise me');
+    const order = await st.evaluate(() => { const y = (s) => document.querySelector(s).getBoundingClientRect().top; return y('.rs-sec') < y('#hmb') && y('#hmb') < y('.rs-dd-k') && y('.rs-dd-k') < y('.rs-dd-f'); }); ok(order, 'store: gifts first, then Help me buy, then the two lists');
+    ok(await st.locator('.rs-dd[open]').count() === 0, 'store: both lists start closed');
+    await st.click('.rs-help'); await st.waitForTimeout(700); ok(await st.evaluate(() => document.getElementById('hmb').open && Math.abs(document.getElementById('hmb').getBoundingClientRect().top) < 60), 'store: the yellow button opens Help me buy and lands on it');
+    await st.click('#hmbGo'); await st.waitForTimeout(600); ok((await st.locator('#hmbGrid .rs-c').count()) > 0, 'store: Help me buy finds gifts');
+    await st.click('.hmb-o label:has(input[name="hmbB"][value="25"])'); await st.click('#hmbF [data-hmb-clear]'); await st.waitForTimeout(300); ok(await st.evaluate(() => document.getElementById('hmbOut').hidden && document.querySelector('input[name=hmbB]:checked').value === '100' && !document.querySelector('#hmbGrid .rs-c')), 'store: Clear empties Help me buy');
+    ok(!(await st.locator('.rs-mbar [data-clear-all]').isVisible()), 'store: no Clear in the bar with nothing to clear');
+    await st.fill('#rsQ', 'zelda mug'); await st.waitForTimeout(700); ok(await st.evaluate(() => { const f = document.getElementById('rsFlat'); return !f.hidden && f.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: search results come before Help me buy');
+    await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(600); ok(await st.evaluate(() => document.getElementById('rsFlat').hidden && !document.getElementById('rsQ').value && document.querySelector('.rs-mbar [data-clear-all]').hidden), 'store: Clear in the phone bar empties the search and filters');
+    await st.goto(BASE + '/retro-store/?fr=Zelda', { waitUntil: 'domcontentloaded' }); await st.waitForTimeout(600); ok(await st.evaluate(() => { const last = [...document.querySelectorAll('.rs-sec .rs-c')].filter((c) => c.checkVisibility()).pop(); return last.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: with a filter on, Help me buy follows every result');
+    await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(500); ok(await st.evaluate(() => document.querySelector('.rs-sec').nextElementSibling.id === 'hmb'), 'store: clearing puts it back');
+    ok(st.errs.length === 0, 'store no errors: ' + st.errs.join('; '));
+  }
+  {
+    const fx = await newPage({ viewport: { width: 1280, height: 900 } }), slugs = (await (await fx.request.get(BASE + '/sitemap.xml')).text()).match(/\/franchises\/[a-z0-9-]+\//g), faults = [];
+    for (const w of [1280, 1000, 390]) { await fx.setViewportSize({ width: w, height: 900 }); for (const u of slugs) { await fx.goto(BASE + u, { waitUntil: 'domcontentloaded' }); const r = await fx.evaluate(() => [[...document.querySelectorAll('.fx-chart .fx-c-bar i')].filter((e) => { const b = e.getBoundingClientRect(); return b.width < 8 || b.height < 8; }).length, [...document.querySelectorAll('.fx-chart .fx-c-name')].filter((e) => e.clientHeight && e.scrollHeight > e.clientHeight + 2).length, document.documentElement.scrollWidth - innerWidth]); if (r[0] || r[1] || r[2] > 1) faults.push(u + w + ':' + r); } }
+    ok(slugs.length >= 31 && !faults.length, 'franchise charts: every bar shows and no name is cut off: ' + faults.join(' '));
   }
   // Both display modes, phone widths, no sideways scrolling
   for (const [w, h] of [[360, 780], [390, 844], [768, 1024], [1280, 900]]) {
     for (const mode of ['first', 'toggled']) {
       const p = await newPage({ viewport: { width: w, height: h } });
       await p.goto(BASE + '/?q=zelda'); await p.waitForTimeout(400);
-      if (mode === 'toggled') await p.evaluate(() => toggleTheme());
+      if (mode === 'toggled') await p.evaluate(() => gfToggleTheme());
       const over = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       ok(over <= 1, `no sideways scroll on homepage at ${w}px (${mode}): ${over}`);
       await p.screenshot({ path: `${SHOTS}/home-${w}-${mode}.png` });
       await p.goto(BASE + '/games/the-legend-of-zelda-nes/'); await p.waitForTimeout(300);
-      if (mode === 'toggled') await p.evaluate(() => gfToggle());
+      if (mode === 'toggled') await p.evaluate(() => gfToggleTheme());
       const over2 = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       ok(over2 <= 1, `no sideways scroll on game page at ${w}px (${mode}): ${over2}`);
       await p.screenshot({ path: `${SHOTS}/game-${w}-${mode}.png`, fullPage: true });

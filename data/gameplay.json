@@ -1,0 +1,13 @@
+{
+ "_about": "Gameplay screenshots by game id. Published only when cleared is true. See docs/gameplay-screenshots.md.",
+ "games": {
+  "sonic-and-knuckles-mega-drive": {
+   "img": "/art/gameplay-preview/sonic-and-knuckles.png",
+   "w": 320,
+   "h": 224,
+   "alt": "Knuckles running through Mushroom Hill Zone",
+   "credit": "© Sega",
+   "cleared": false
+  }
+ }
+}

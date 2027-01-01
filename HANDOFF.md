@@ -194,3 +194,33 @@ Game Boy Advance, Xbox, Dreamcast, Saturn and Master System added the same way a
 
 ## 29 Dec 2026: audit remediation (branch audit-remediation, PR open, not merged)
 See docs/AUDIT-REPORT.md, docs/AUDIT-PROGRESS.md, docs/audit-date-corrections.csv, docs/audit-unresolved.csv. Key code: `resolveFranchisePrices` (build.js), `GF.readMarket/writeMarket`, `priceFacts().releaseYear/observedLater`, `data/date-exceptions.json`. Catalogue is now 974 games (SNES "Super Street Fighter II Turbo" never existed; URL redirects).
+
+## 31 Dec 2026 — Charcoal redesign with light mode (branch `gameflation-charcoal-redesign`)
+
+* **Rollback:** the site before this release is commit `50ae47fc68008fc9ba32264eb636c82b7b08b893`, kept as branch `backup/before-redesign-2026-12-31` (and zipped in Daniel's Drive, Claude and Chat > Gameflation).
+* Colours, fonts and radii come from `src/css/theme.css` (dark by default, `data-theme="light"` on `<html>`). `src/css/theme-ui.css` is the shared interface layer, loaded last. The 8-bit/normal switch and `gfMode` are retired; the sun/moon button stores `gfTheme`.
+* Fonts: Inter for everything functional, Press Start 2P for the wordmark and game titles, VT323 for receipts. No emoji in menus, buttons or headings.
+* Franchise pages keep their own colours in both themes (`.fx` remaps the tokens to `--fx-*`).
+* Browser tests: `node tests/browser-theme.js` (themes, persistence, 11 widths, AA contrast).
+* Price sources that disagree, kept at the live figure until checked: Sonic & Knuckles US, Sonic 3 UK, The G.G. Shinobi II UK, Lemmings Game Gear UK (see `supersededBy` in the research files).
+
+## Visual touches branch (31 December 2026, not live)
+Branch `visual-touches`: pictures on the three homepage tools, product pictures on the gift store series buttons, handheld photo tiles in the childhood calculator, source notes printed as receipts (`sourceReceipt` in scripts/build.js), and the original colours back on the fun facts tiles. Gameplay screenshots are a trial only: docs/gameplay-screenshots.md.
+
+Released together on 31 December 2026: `visual-touches` + `console-cards` + Bubsy (Mega Drive and SNES; US and UK SNES launch prices still to find). Previous live commit, for rollback: 52d31a7.
+
+Branch `ds-photo` (31 December 2026, evening): own photo for the original DS; `scripts/pictures.js` draws the homepage inflation coins and the kid blowing on a cartridge (original art, no game characters); "About the game" sits on a card in the console maker's colour.
+
+## 1 January 2027: SEO pass (branch `seo/gift-pages-2027-01`, not live)
+- Googlebot reads only the first 2 MB of a page's HTML. `/retro-store/` was 2.63 MB, so the Etsy section, the links to the franchise gift pages and the structured data were never read. Repeated icons are now drawn once per page (`slim` in `scripts/store-page.js`), the guide links sit after the first section, and the page is 1.92 MB. A test fails the build if any page passes 2.05 MB. The store will hit that again at roughly 90 more gifts: then the figures section should move to its own guides.
+- 14 new gift guides (`GUIDES` in `scripts/store-page.js`): Nintendo, PlayStation, Sega, Game Boy, NES and SNES, Nintendo 64, arcade, LEGO, amiibo, Funko Pop, books, mugs, stocking stuffers, big gifts.
+- Game pages ask and answer "How much did X cost in YEAR?" and titles lead with the price.
+
+## 1 January 2027: Insights as dropdowns, Magazine game pages, gift slider, store helper (live; rollback: branch `backup/before-magazine-2027-01-01`)
+- Design rules for both are in docs/DESIGN.md. Read it before changing how a game page or /insights/ looks.
+- After prices or the inflation month change, run `node scripts/insights-graphics.js` (usage at the top of the file). Until then the build hides any share picture that no longer matches.
+
+## GRID Studio affiliate (1 January 2027)
+- Code lives in `data/affiliate.json` (`grid.referral`). Every gridstudio.cc link gets it at build time, in the exact form the GRID affiliate page hands out.
+- Items in `data/store.json` use `https://gridstudio.cc/products/<product number>`; the number comes from the GRID affiliate page. The build stops on any other form.
+- `pinFor` puts a console's frame on all its game pages. Sold out on 1 January, add when back: NES, SNES, N64, DualShock 2 and DualSense controllers, DS Lite, 3DS, PS Vita, Xbox Series S.

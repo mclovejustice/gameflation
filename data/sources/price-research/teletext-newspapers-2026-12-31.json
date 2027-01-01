@@ -439,7 +439,8 @@
   "source": "Digitiser, Teletext, 29 January 1993, review of Lemmings",
   "url": "https://www.superpage58.com/digitiser-video-game-reviews-archive-lemmings-sega-game-gear-1993.htm",
   "note": "Digitiser, the games pages on Teletext, gave the price as £24.99 in its review of 29 January 1993, the month after it came out. Screen kept by Super Page 58.",
-  "screen": "https://www.superpage58.com/images/vault/1993/01-jan/29/digitiser-screenshot-archive-1993-01-29-373-1.png"
+  "screen": "https://www.superpage58.com/images/vault/1993/01-jan/29/digitiser-screenshot-archive-1993-01-29-373-1.png",
+  "supersededBy": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
  },
  {
   "title": "The G.G. Shinobi II: The Silent Fury",
@@ -452,7 +453,8 @@
   "source": "Digitiser, Teletext, 18 January 1993, review of The G.G. Shinobi II: The Silent Fury",
   "url": "https://www.superpage58.com/digitiser-video-game-reviews-archive-shinobi-2-silent-fury-sega-game-gear-1993.htm",
   "note": "Digitiser, the games pages on Teletext, gave the price as £24.99 in its review of 18 January 1993. Screen kept by Super Page 58.",
-  "screen": "https://superpage58.com/images/vault/1993/01-jan/18/digitiser-screenshot-archive-1993-01-18-372-1.png"
+  "screen": "https://superpage58.com/images/vault/1993/01-jan/18/digitiser-screenshot-archive-1993-01-18-372-1.png",
+  "supersededBy": "data/sources/price-research/gamegear-segaretro-2026-12-31.json"
  },
  {
   "title": "Sonic Chaos",
@@ -1143,7 +1145,8 @@
   "sourceType": "newspaper report",
   "source": "Los Angeles Times, 15 October 1994",
   "url": "https://www.latimes.com/archives/la-xpm-1994-10-15-ca-50485-story.html",
-  "note": "A Los Angeles Times report of 15 October 1994, three days before launch, said Sonic & Knuckles and Donkey Kong Country would each sell for $69.95."
+  "note": "A Los Angeles Times report of 15 October 1994, three days before launch, said Sonic & Knuckles and Donkey Kong Country would each sell for $69.95.",
+  "supersededBy": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
  },
  {
   "title": "Star Fox 64",

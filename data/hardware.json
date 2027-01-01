@@ -770,7 +770,7 @@
   "origGBP": 249.99,
   "origJPY": 25000,
   "units": "32.93M",
-  "img": "/art/consoles/c-22.webp",
+  "img": "/art/consoles/c-22-cut.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_64",
   "desc": "64-bit power and a revolutionary 3D controller. Mario 64, Zelda: OoT, GoldenEye. Cartridges kept third parties away.",
   "priceStatus": {
@@ -982,7 +982,7 @@
   "origGBP": 149,
   "origJPY": 25000,
   "units": "21.74M",
-  "img": "/art/consoles/c-28.webp",
+  "img": "/art/consoles/c-28-cut.webp",
   "wiki": "https://en.wikipedia.org/wiki/GameCube",
   "desc": "Nintendo lunchbox. Resident Evil 4, Wind Waker, Metroid Prime. Underappreciated library on a mini-disc format.",
   "priceStatus": {
@@ -1092,7 +1092,7 @@
   "origGBP": 99,
   "origJPY": 15000,
   "units": "154M",
-  "img": "/art/consoles/c-31.webp",
+  "img": "/art/consoles/c-31-original.webp",
   "wiki": "https://en.wikipedia.org/wiki/Nintendo_DS",
   "desc": "Dual screens, touch interface, wireless play. Second best-selling console ever at 154 million. Brain Training sold to everyone's parents.",
   "priceStatus": {
@@ -1112,12 +1112,13 @@
   ],
   "imgCut": true,
   "imgW": 560,
-  "imgH": 466,
+  "imgH": 508,
   "imgCredit": {
    "author": "Evan-Amos",
    "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png"
-  }
+   "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.png"
+  },
+  "vsImg": "/art/consoles/c-31.webp"
  },
  {
   "id": "c-32",
@@ -1307,7 +1308,7 @@
   "origGBP": 229,
   "origJPY": 24980,
   "units": "16M",
-  "img": "/art/consoles/c-37.webp",
+  "img": "/art/consoles/c-37-cut.webp",
   "wiki": "https://en.wikipedia.org/wiki/PlayStation_Vita",
   "desc": "Stunning hardware let down by proprietary memory cards and Sony abandoning it. Became an indie darling in its twilight.",
   "priceStatus": {

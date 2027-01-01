@@ -26,3 +26,29 @@ Next source to try: the NECA store catalogue feed (store.necaonline.com/products
 ## Pokémon Center plush (found 29 Dec 2026, official store pages, no usable photo source yet)
 
 Chikorita Pokédex-size, Sprigatito 19-inch, Fuecoco 9-inch, Dedenne Pokémon Dreams, Mega Gallade, Dedenne Comfy Friends, Palkia, Greedent, Teal Mask Ogerpon, Gardevoir Holiday Wishes, Keldeo Sitting Cuties, Dialga Origin Forme, Sleeping Vaporeon 21-inch, Yamper, Charmander Soda Pop, Mega Blastoise, Sylveon, Vaporeon, Mandibuzz Sitting Cuties, Toxel Comfy Friends. These would link to pokemoncenter.com.
+
+## Paladone heat-change mugs (found 31 Dec 2026, exact Amazon pages, no non-Amazon photo yet)
+
+| Product | Amazon ID | Band |
+|---|---|---|
+| Minecraft Creeper heat change mug | B08TP9Y2NQ | a |
+| Minecraft XL heat change mug (550ml) | B082XHB4JX | b |
+| PlayStation 5 heat change mug (white, silver icons), Paladone PP7922PS | none found | a |
+| Super Mario Kart heat change mug | none found | ? |
+| Super Mario Bowser XL heat change mug | none found | ? |
+
+## Mario mugs from Dan's Jungle Scout export (31 Dec 2026): licensed, exact Amazon pages, no non-Amazon photo yet
+
+| Product | Maker | Amazon ID |
+|---|---|---|
+| Super Mario Heat Change Mug | Paladone | B0CV4PRFHK |
+| Super Mario Ceramic Mug 300ml | Paladone | B0CWPXNLJW |
+| Yoshi Egg coffee mug | Paladone | B07MQBYBRN |
+| Donkey Kong barrel shaped mug | Paladone | B079MJK5KD |
+| Super Mario Warp Pipe travel mug (450ml steel) | Paladone | B082Q1N7QQ |
+| Question Block shaped mug | Paladone | B06WD76D1Q |
+| Luigi Icon 40oz tumbler | Pyramid America | B0DNGJQ8GT |
+| Princess Peach 40oz pink tumbler | Pyramid America | B0DNGGYWDM |
+| Bowser 40oz tumbler | Pyramid America | B0HFT7V5X1 |
+| Super Mario gift set: mug, coaster and keyring | Pyramid International | B07H8F7MR5 |
+| Super Mario (Gold Coin Rush) heat change mug | Pyramid International | B0799N5NW4 |

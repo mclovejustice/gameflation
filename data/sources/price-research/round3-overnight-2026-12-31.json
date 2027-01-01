@@ -1139,7 +1139,8 @@
   "sourceType": "magazine",
   "source": "Computer and Video Games (UK) issue 155, October 1994, buyers’ guide",
   "url": "https://archive.org/stream/Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB/Computer_and_Video_Games_Issue_155_1994-10_EMAP_Images_GB_djvu.txt",
-  "note": "Price printed in the magazine’s buyers’ guide, about eight months after the UK release."
+  "note": "Price printed in the magazine’s buyers’ guide, about eight months after the UK release.",
+  "supersededBy": "data/sources/price-research/megadrive-sonic-mk-2026-12-31.json"
  },
  {
   "title": "Sonic the Hedgehog 2",

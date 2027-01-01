@@ -1,0 +1,43 @@
+{
+ "_about": "Facts used only on /insights/ that the game catalogue does not hold: two modern launch prices, the US wage for those years, and what cartridges and CDs cost to make. Everything else on the page is worked out from the catalogue when the site is built.",
+ "modern": [
+  {
+   "id": "nba-2k21",
+   "title": "NBA 2K21",
+   "label": "$69.99 game, 2020",
+   "platform": "PlayStation 5 and Xbox Series X",
+   "year": 2020,
+   "usd": 69.99,
+   "source": "Video Games Chronicle, July 2020",
+   "url": "https://www.videogameschronicle.com/news/the-first-priced-ps5-and-xbox-series-x-game-is-70-65/",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "mario-kart-world",
+   "title": "Mario Kart World",
+   "label": "$79.99 game, 2025",
+   "platform": "Switch 2",
+   "year": 2025,
+   "usd": 79.99,
+   "source": "Gematsu, April 2025",
+   "url": "https://www.gematsu.com/2025/04/mario-kart-world-announced-for-switch-2",
+   "checked": "2027-01-01"
+  }
+ ],
+ "wages": {
+  "note": "Average of the twelve monthly figures for each year, same series as data/sources/wages.json (CEU0500000008, production and nonsupervisory employees, total private, not seasonally adjusted).",
+  "url": "https://fred.stlouisfed.org/data/CEU0500000008.txt",
+  "checked": "2027-01-01",
+  "hourly": {
+   "2020": 24.69,
+   "2025": 31.35
+  }
+ },
+ "media": {
+  "cdUsd": 1,
+  "n64CartUsd": 30,
+  "source": "Wikipedia, citing Forbes and Next Generation magazine, 1996",
+  "url": "https://en.wikipedia.org/wiki/Nintendo_64_Game_Pak",
+  "checked": "2027-01-01"
+ }
+}

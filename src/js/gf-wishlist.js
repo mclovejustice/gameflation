@@ -97,33 +97,33 @@
   function poster(ids) {
     var box = $('#wlPoster'); box.hidden = false; box.innerHTML = ''; box.appendChild(el('p', 'wl-note', 'Drawing your poster…'));
     var W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H; var ctx = cv.getContext('2d'), art = coverArt(ids), top = ordered(ids).slice(0, 3), pin = state.pin && ids.indexOf(state.pin) >= 0 ? state.pin : top[0];
-    var fonts = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('96px Anton'), document.fonts.load('700 24px "Space Mono"')]).catch(function () {}) : Promise.resolve();
+    var fonts = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('700 96px Inter'), document.fonts.load('600 24px Inter')]).catch(function () {}) : Promise.resolve();
     Promise.all([fonts, Promise.all(art.imgs.map(function (a) { return load(a.src); })), load(D.gifts[pin].i, true)]).then(function (r) {
       var arts = r[1].filter(Boolean), photo = r[2], AH = 470;
-      ctx.fillStyle = '#120B22'; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = '#171819'; ctx.fillRect(0, 0, W, H);
       if (arts.length === 1) cover(ctx, arts[0], 0, 0, W, AH);
       else if (arts.length) { var pw = W / arts.length; arts.forEach(function (im, i) { ctx.save(); ctx.beginPath(); var sk = 46, x0 = i * pw; ctx.moveTo(x0 + (i ? sk : 0), 0); ctx.lineTo(x0 + pw + (i < arts.length - 1 ? sk : 0), 0); ctx.lineTo(x0 + pw - (i < arts.length - 1 ? sk : 0), AH); ctx.lineTo(x0 - (i ? sk : 0), AH); ctx.closePath(); ctx.clip(); cover(ctx, im, x0 - sk, 0, pw + sk * 2, AH); ctx.restore(); }); }
-      else { ctx.fillStyle = '#FF8A3D'; ctx.fillRect(0, 0, W, AH); ctx.fillStyle = 'rgba(18,11,34,.2)'; for (var yy = 12; yy < AH; yy += 22) for (var xx = 12; xx < W; xx += 22) { ctx.beginPath(); ctx.arc(xx, yy, 3, 0, 7); ctx.fill(); } }
-      var g = ctx.createLinearGradient(0, AH - 200, 0, AH); g.addColorStop(0, 'rgba(18,11,34,0)'); g.addColorStop(1, '#120B22'); ctx.fillStyle = g; ctx.fillRect(0, AH - 200, W, 200);
+      else { ctx.fillStyle = '#FF624D'; ctx.fillRect(0, 0, W, AH); ctx.fillStyle = 'rgba(23,24,25,.2)'; for (var yy = 12; yy < AH; yy += 22) for (var xx = 12; xx < W; xx += 22) { ctx.beginPath(); ctx.arc(xx, yy, 3, 0, 7); ctx.fill(); } }
+      var g = ctx.createLinearGradient(0, AH - 200, 0, AH); g.addColorStop(0, 'rgba(23,24,25,0)'); g.addColorStop(1, '#171819'); ctx.fillStyle = g; ctx.fillRect(0, AH - 200, W, 200);
       // pixel border
-      ctx.fillStyle = '#F7C948'; for (var bx = 0; bx < W; bx += 36) { ctx.fillRect(bx, AH + 150, 18, 8); }
-      ctx.textBaseline = 'alphabetic'; ctx.fillStyle = '#000'; ctx.font = '132px Anton, Impact, sans-serif'; ctx.fillText('MY GAMING', 46, AH + 26); ctx.fillStyle = '#F7C948'; ctx.fillText('MY GAMING', 40, AH + 20);
+      ctx.fillStyle = '#F4EFE6'; for (var bx = 0; bx < W; bx += 36) { ctx.fillRect(bx, AH + 150, 18, 8); }
+      ctx.textBaseline = 'alphabetic'; ctx.fillStyle = '#000'; ctx.font = '700 95px Inter, Arial, sans-serif'; ctx.fillText('MY GAMING', 46, AH + 26); ctx.fillStyle = '#F4EFE6'; ctx.fillText('MY GAMING', 40, AH + 20);
       ctx.fillStyle = '#000'; ctx.fillText('WISHLIST', 46, AH + 142); ctx.fillStyle = '#fff'; ctx.fillText('WISHLIST', 40, AH + 136);
       // badge
-      ctx.save(); ctx.translate(W - 130, 130); ctx.rotate(0.16); ctx.fillStyle = '#120B22'; ctx.beginPath(); ctx.arc(6, 6, 96, 0, 7); ctx.fill(); ctx.fillStyle = '#FF4D6D'; ctx.beginPath(); ctx.arc(0, 0, 96, 0, 7); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.font = '84px Anton, Impact, sans-serif'; ctx.fillText(String(ids.length), 0, 18); ctx.font = '700 24px "Space Mono", monospace'; ctx.fillText(ids.length === 1 ? 'GIFT' : 'GIFTS', 0, 56); ctx.restore(); ctx.textAlign = 'left';
+      ctx.save(); ctx.translate(W - 130, 130); ctx.rotate(0.16); ctx.fillStyle = '#171819'; ctx.beginPath(); ctx.arc(6, 6, 96, 0, 7); ctx.fill(); ctx.fillStyle = '#FF624D'; ctx.beginPath(); ctx.arc(0, 0, 96, 0, 7); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.font = '700 60px Inter, Arial, sans-serif'; ctx.fillText(String(ids.length), 0, 18); ctx.font = '600 22px Inter, Arial, sans-serif'; ctx.fillText(ids.length === 1 ? 'GIFT' : 'GIFTS', 0, 56); ctx.restore(); ctx.textAlign = 'left';
       // spotlight: the most wanted gift
       var y = AH + 190, pg = D.gifts[pin];
-      ctx.fillStyle = '#F7C948'; ctx.fillRect(40, y, W - 80, 300); ctx.fillStyle = '#fff'; ctx.fillRect(56, y + 16, 268, 268);
+      ctx.fillStyle = '#F4EFE6'; ctx.fillRect(40, y, W - 80, 300); ctx.fillStyle = '#fff'; ctx.fillRect(56, y + 16, 268, 268);
       var drew = false; if (photo) { try { var r2 = Math.min(248 / photo.width, 248 / photo.height), dw = photo.width * r2, dh = photo.height * r2; ctx.drawImage(photo, 56 + (268 - dw) / 2, y + 16 + (268 - dh) / 2, dw, dh); ctx.getImageData(0, 0, 1, 1); drew = true; } catch (e) { drew = false; ctx.fillStyle = '#fff'; ctx.fillRect(56, y + 16, 268, 268); } }
-      if (!drew) { ctx.fillStyle = '#120B22'; ctx.font = '170px Anton, Impact, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(pg.n.charAt(0).toUpperCase(), 190, y + 210); ctx.textAlign = 'left'; }
-      ctx.fillStyle = '#120B22'; ctx.font = '700 24px "Space Mono", monospace'; ctx.fillText('MOST WANTED', 350, y + 58);
-      ctx.font = '58px Anton, Impact, sans-serif'; wrap(ctx, pg.n.toUpperCase(), W - 80 - 330, 3).forEach(function (l, i) { ctx.fillText(l, 350, y + 124 + i * 64); });
+      if (!drew) { ctx.fillStyle = '#171819'; ctx.font = '700 122px Inter, Arial, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(pg.n.charAt(0).toUpperCase(), 190, y + 210); ctx.textAlign = 'left'; }
+      ctx.fillStyle = '#171819'; ctx.font = '600 22px Inter, Arial, sans-serif'; ctx.fillText('MOST WANTED', 350, y + 58);
+      ctx.font = '700 42px Inter, Arial, sans-serif'; wrap(ctx, pg.n.toUpperCase(), W - 80 - 330, 3).forEach(function (l, i) { ctx.fillText(l, 350, y + 124 + i * 64); });
       ctx.font = '600 26px Inter, Arial, sans-serif'; ctx.fillText(fit(ctx, pg.m + ' · ' + pg.b, W - 80 - 330), 350, y + 276);
       // numbered picks
       y += 330; var rest = ordered(ids).filter(function (x) { return x !== pin; }).slice(0, 2);
-      rest.forEach(function (id, i) { var q = D.gifts[id]; ctx.fillStyle = '#2A1C4A'; ctx.fillRect(40, y, W - 80, 104); ctx.fillStyle = '#F7C948'; ctx.fillRect(40, y, 104, 104); ctx.fillStyle = '#120B22'; ctx.font = '70px Anton, Impact, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(String(i + 2), 92, y + 78); ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; ctx.font = '700 36px Inter, Arial, sans-serif'; ctx.fillText(fit(ctx, q.n, W - 80 - 140), 164, y + 48); ctx.fillStyle = '#B9A8E0'; ctx.font = '600 24px Inter, Arial, sans-serif'; ctx.fillText(fit(ctx, q.m + ' · ' + q.b, W - 80 - 140), 164, y + 84); y += 120; });
-      var more = ids.length - 1 - rest.length; if (more > 0) { ctx.fillStyle = '#F7C948'; ctx.font = '54px Anton, Impact, sans-serif'; ctx.fillText('+ ' + more + ' MORE ON THE FULL LIST', 40, y + 56); }
-      ctx.fillStyle = '#FF8A3D'; ctx.fillRect(0, H - 86, W, 86); ctx.fillStyle = '#120B22'; ctx.font = '44px Anton, Impact, sans-serif'; ctx.fillText('GAMEFLATION', 40, H - 30); ctx.font = '700 24px "Space Mono", monospace'; ctx.textAlign = 'right'; ctx.fillText('gameflation.com/retro-store', W - 40, H - 34); ctx.textAlign = 'left';
+      rest.forEach(function (id, i) { var q = D.gifts[id]; ctx.fillStyle = '#2A2D2E'; ctx.fillRect(40, y, W - 80, 104); ctx.fillStyle = '#F4EFE6'; ctx.fillRect(40, y, 104, 104); ctx.fillStyle = '#171819'; ctx.font = '700 50px Inter, Arial, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(String(i + 2), 92, y + 78); ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; ctx.font = '700 36px Inter, Arial, sans-serif'; ctx.fillText(fit(ctx, q.n, W - 80 - 140), 164, y + 48); ctx.fillStyle = '#B9A8E0'; ctx.font = '600 24px Inter, Arial, sans-serif'; ctx.fillText(fit(ctx, q.m + ' · ' + q.b, W - 80 - 140), 164, y + 84); y += 120; });
+      var more = ids.length - 1 - rest.length; if (more > 0) { ctx.fillStyle = '#F4EFE6'; ctx.font = '700 39px Inter, Arial, sans-serif'; ctx.fillText('+ ' + more + ' MORE ON THE FULL LIST', 40, y + 56); }
+      ctx.fillStyle = '#FF624D'; ctx.fillRect(0, H - 86, W, 86); ctx.fillStyle = '#171819'; ctx.font = '700 32px Inter, Arial, sans-serif'; ctx.fillText('GAMEFLATION', 40, H - 30); ctx.font = '600 22px Inter, Arial, sans-serif'; ctx.textAlign = 'right'; ctx.fillText('gameflation.com/retro-store', W - 40, H - 34); ctx.textAlign = 'left';
       box.innerHTML = ''; box.appendChild(cv);
       var acts = el('div', 'wl-bar'); box.appendChild(acts);
       function act(label, fn) { var x = el('button', 'wl-btn', label); x.type = 'button'; x.addEventListener('click', fn); acts.appendChild(x); }

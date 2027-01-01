@@ -1,0 +1,80 @@
+{
+ "note": "Written by scripts/insights-graphics.js. Do not edit.",
+ "graphics": {
+  "prices-over-time": {
+   "hash": "234d906e03cf48e3",
+   "w": 1080,
+   "h": 1252
+  },
+  "prices-by-decade": {
+   "hash": "cf8266d0fb714bc9",
+   "w": 1080,
+   "h": 1077
+  },
+  "80-dollar-games": {
+   "hash": "b9040cb107d40f44",
+   "w": 1080,
+   "h": 685
+  },
+  "franchise-prices": {
+   "hash": "c149d6f1bb67440a",
+   "w": 1080,
+   "h": 1220
+  },
+  "most-expensive-games": {
+   "hash": "bb8da054c9168163",
+   "w": 1080,
+   "h": 951
+  },
+  "prices-by-console": {
+   "hash": "34592a1ee5680d51",
+   "w": 1080,
+   "h": 1108
+  },
+  "prices-by-genre": {
+   "hash": "7b63add54ccfdb08",
+   "w": 1080,
+   "h": 1268
+  },
+  "prices-by-publisher": {
+   "hash": "416aff077d850403",
+   "w": 1080,
+   "h": 1102
+  },
+  "cartridges-vs-discs": {
+   "hash": "6a1e5bf88f97d7f9",
+   "w": 1080,
+   "h": 1006
+  },
+  "hours-of-work": {
+   "hash": "60ddba601c80b3b3",
+   "w": 1080,
+   "h": 694
+  },
+  "what-50-dollars-bought": {
+   "hash": "5a1de75976005a21",
+   "w": 1080,
+   "h": 1097
+  },
+  "games-per-console": {
+   "hash": "4560a58c96bde9f3",
+   "w": 1080,
+   "h": 1222
+  },
+  "cost-of-getting-started": {
+   "hash": "7c91c2be32d187c0",
+   "w": 1080,
+   "h": 1112
+  },
+  "most-affordable-generation": {
+   "hash": "26a6c64870864231",
+   "w": 1080,
+   "h": 933
+  },
+  "card": {
+   "hash": "234d906e03cf48e3",
+   "w": 1200,
+   "h": 630
+  }
+ }
+}

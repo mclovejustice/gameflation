@@ -1,0 +1,52 @@
+[
+ {
+  "title": "Bubsy in: Claws Encounters of the Furred Kind",
+  "genre": "Platformer",
+  "publisher": "Accolade",
+  "whyPicked": "cult favourite",
+  "whyNote": "A wisecracking bobcat chasing stolen yarn balls, pushed hard as the next Sonic. One of the best-remembered faces of the 1990s mascot boom.",
+  "reportedSales": null,
+  "salesSource": null,
+  "platform": "snes",
+  "altTitles": {
+   "JP": "Yamaneko Bubsy no Daibouken",
+   "EU": null
+  },
+  "developer": "Accolade / Solid Software",
+  "releases": [
+   {
+    "region": "US",
+    "date": "1993-05",
+    "currency": "USD",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "US launch price not found yet. GamePro shop adverts of September and October 1993 list Bubsy at $49, but do not say which console, so that price is not used."
+   },
+   {
+    "region": "UK",
+    "date": "1993-08",
+    "currency": "GBP",
+    "amount": null,
+    "status": "unknown",
+    "sourceType": null,
+    "source": null,
+    "url": null,
+    "note": "UK launch price not found yet. A shop advert in Computer and Video Games, August 1993, lists the American import at £49.99, which is an import price, so it is not used."
+   },
+   {
+    "region": "JP",
+    "date": "1994-06-17",
+    "currency": "JPY",
+    "amount": 9800,
+    "status": "documented",
+    "sourceType": "retro game database",
+    "source": "GAME Data Room and game-soft / Super Famicom Soft List (GitHub): やまねこバブジーの大冒険",
+    "url": "http://tk-nz.game.coocan.jp/gamedatabase/software/DB_NTC2_SFC1994.html",
+    "note": "¥9,800 in two separately compiled Japanese software lists (GAME Data Room and game-soft / Super Famicom Soft List (GitHub)). These are later databases, not adverts or price lists from the time."
+   }
+  ]
+ }
+]

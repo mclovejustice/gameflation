@@ -1,0 +1,27 @@
+/* Gameflation theme tokens: charcoal (default) and warm ivory (data-theme="light" on <html>).
+   Every interface colour comes from here. Franchise pages keep their own --fx-* colours. */
+:root{
+  color-scheme:dark;
+  --bg:#171819;--bg2:#1D1F20;--card:#232526;--card2:#1D1F20;--elev:#2A2D2E;--plate:#3A3E40;
+  --text:#F5F5F0;--text2:#B8B8B8;--text3:#A0A4A6;
+  --border:#393B3C;--border2:#393B3C;--border-strong:#484B4D;
+  --accent:#FF624D;--accent-text:#FF7663;--btn-ink:#171819;--focus:#F5F5F0;
+  --label:#FFFDF6;--label-ink:#171819;--paper:#F4EFE6;--paper-ink:#171819;
+  --green:#6FCF97;--sky:#8FC1E3;--yellow:#E8C56B;--red:#FF8A7A;--danger:#FF9A8C;--heart:#FF5C73;--brick:#FF624D;
+  --chart-1:#8D9396;--chart-2:#FF624D;--chart-3:#8FC1E3;--muted-bar:#8D9396;--ghost:rgba(255,255,255,.08);
+  --header-bg:var(--bg);--tabs-bg:var(--bg);--controls-bg:var(--bg2);--price-bg:var(--bg2);--price-adj:var(--bg2);--hours-bg:var(--bg2);
+  --accent2:var(--text);--dark:var(--btn-ink);
+  --font-main:'Inter',sans-serif;--font-vt:'Inter',sans-serif;--font-pixel:'Press Start 2P',monospace;
+  --font-size-base:14px;--font-size-title:clamp(18px,4vw,30px);--font-size-card:14px;--font-size-small:12px;--font-size-label:13px;
+  --radius:6px;--card-shadow:0 0 0;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#F8F7F2;--bg2:#F1F0EA;--card:#FFFFFF;--card2:#F1F0EA;--elev:#FFFFFF;--plate:#E6E4DB;
+  --text:#191919;--text2:#505456;--text3:#65696B;
+  --border:#DDDCD5;--border2:#DDDCD5;--border-strong:#C8C8C0;
+  --accent:#CE3425;--accent-text:#B82C1B;--btn-ink:#FFFFFF;--focus:#191919;
+  --label:#191919;--label-ink:#FFFFFF;--paper:#FFFDF6;
+  --green:#1E7145;--sky:#1F5F8B;--yellow:#7A5600;--red:#B3261E;--danger:#B3261E;--heart:#CF2744;--brick:#CE3425;
+  --chart-1:#7B8184;--chart-2:#CE3425;--chart-3:#1F5F8B;--muted-bar:#6C7275;--ghost:rgba(0,0,0,.07);
+}
