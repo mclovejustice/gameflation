@@ -1399,7 +1399,7 @@
 "video-games-computer-entertainment-issue-12-january-1990": {"status": "queued", "date": "1990-01"},
 "video-games-computer-entertainment-issue-44-september-1992": {"status": "queued", "date": "1992-09"},
 "video-games-computer-entertainment-issue-46-november-1992": {"status": "queued", "date": "1992-11"},
-"video-games-computer-entertainment-march-1993": {"status": "queued", "date": "1993-03"},
+"video-games-computer-entertainment-march-1993": {"status": "fully-extracted", "date": "1993-03", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; none for games we need)"},
 "video-games-computer-entertainment-may-1990": {"status": "queued", "date": "1990-05"},
 "video-games-the-ultimate-gaming-magazine-issue-69-october-1994": {"status": "poor-ocr", "date": "1994-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "minutes": 2.0, "note": "read (US; review prices not in the scanned text)"}
 }
