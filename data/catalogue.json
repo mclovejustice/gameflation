@@ -9940,12 +9940,18 @@
      "currency": "GBP",
      "date": "1994-10-11",
      "dateSource": "wikipedia",
-     "amount": 54.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Contra%3A_Hard_Corps"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/mega-issue-27-december-1994",
+     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Konami, £44.99\"), about two months after the UK launch. Listed under its European name Probotector.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Contra%3A_Hard_Corps",
+     "sourceType": "magazine",
+     "source": "MEGA (UK), issue 27, December 1994, chart of Mega Drive games",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",
@@ -11879,11 +11885,17 @@
      "date": "1994-10-18",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/mega-issue-27-december-1994",
+     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, £49.99\"), about two months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles",
+     "sourceType": "magazine",
+     "source": "MEGA (UK), issue 27, December 1994, chart of Mega Drive games",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "JP",

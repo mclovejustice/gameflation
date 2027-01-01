@@ -468,5 +468,29 @@
     "source": "MEGA (UK), issue 10, July 1993, chart of Mega Drive games",
     "url": "https://archive.org/details/mega-issue-10-july-1993",
     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, Price: £39.99\"), about eight months after the UK launch in November 1992."
+  },
+  {
+    "title": "Sonic & Knuckles",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 49.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MEGA (UK), issue 27, December 1994, chart of Mega Drive games",
+    "url": "https://archive.org/details/mega-issue-27-december-1994",
+    "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, £49.99\"), about two months after the UK launch."
+  },
+  {
+    "title": "Contra: Hard Corps",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 44.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MEGA (UK), issue 27, December 1994, chart of Mega Drive games",
+    "url": "https://archive.org/details/mega-issue-27-december-1994",
+    "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Konami, £44.99\"), about two months after the UK launch. Listed under its European name Probotector."
   }
 ]
