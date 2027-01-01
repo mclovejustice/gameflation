@@ -102,7 +102,26 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     }
     assert(/Gifts by franchise/.test(fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8')), 'the store does not link to the gift pages');
   });
-  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1 + giftPages + 1)); // + 1: Insights. + 1: retro store, plus its gift pages by franchise
+  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1 + giftPages + 1 + 24)); // + 24: the gift planner, six pages in four languages. + 1: Insights. + 1: retro store, plus its gift pages by franchise
+  // ---------- Gamer Gift Planner ----------
+  {
+    const PL = require('../src/js/gf-planner.js'), G = require('../data/planner/gifts.json'), LG = ['en', 'de', 'fr', 'es'].map((l) => require('../data/planner/' + l + '.js'));
+    const urls = LG.flatMap((L) => ['', ...G.events.map((e) => L.slugs[e] + '/')].map((x) => L.base + x)), read = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
+    t('planner: right Father\'s Day per country', () => { const on = (l, y) => PL.iso(PL.rule('fathers-day', l, y)); assert.deepStrictEqual([on('en', 2027), on('de', 2027), on('fr', 2027), on('es', 2027), on('de', 2026), on('en', 2026)], ['2027-06-20', '2027-05-06', '2027-06-20', '2027-03-19', '2026-05-14', '2026-06-21']); assert.strictEqual(PL.iso(PL.next('valentines', 'en', new Date(2027, 1, 14))), '2027-02-14'); assert.strictEqual(PL.iso(PL.next('valentines', 'en', new Date(2027, 1, 15))), '2028-02-14'); });
+    for (const L of LG) t(`planner ${L.lang}: every mix of answers gives a main gift, an extra and a free idea`, () => {
+      const data = JSON.parse(read(L.base).match(/id="gpData">([\s\S]*?)<\/script>/)[1]);
+      for (const ev of G.events) for (const fan of Object.keys(L.ui.fan)) for (const kind of Object.keys(L.ui.kind)) for (const time of Object.keys(ev === 'fathers-day' ? L.ui.from : L.ui.time)) for (const band of 'abcd') for (const left of [null, 3, 60]) {
+        const a = { ev, fan, kind, time, band }, m = PL.rank(data.gifts, a, 'main', left), x = PL.rank(data.gifts, a, 'extra', left), f = PL.rankFree(G.free, a), id = JSON.stringify(a);
+        assert(m.length > 1 && x.length > 1 && f.length, id); assert(m.every((g) => g.b <= band) && x.every((g) => g.b === 'a'), id); assert(left !== 3 || !m[0].h, id); assert([fan, 'any'].includes(m[0].f) || fan === 'any', id);
+      }
+    });
+    for (const u of urls) t(`planner page ${u}`, () => {
+      const h = read(u), L = LG.find((x) => u.startsWith(x.base)); assert(h.includes(`<html lang="${L.lang}">`)); assert.strictEqual((h.match(/rel="alternate" hreflang=/g) || []).length, 5);
+      for (const m of h.matchAll(/rel="alternate" hreflang="[^"]+" href="https:\/\/gameflation\.com([^"]+)"/g)) assert(urls.includes(m[1]), m[1]);
+      for (const m of h.matchAll(/https:\/\/www\.amazon\.[^"\\ ]+/g)) assert(/^https:\/\/www\.amazon\.com\/.*tag=gameflation-20/.test(m[0]), m[0]);
+      assert(h.includes(L.ui.disclosure.replace(/'/g, '&#39;')) || h.includes(L.ui.disclosure)); assert(!/undefined|\{[ntue]\}<|NaN/.test(h.slice(h.indexOf('<main'), h.indexOf('id="gpData"'))));
+    });
+  }
   // ---------- Insights ----------
   {
     const IP = require('../scripts/insights-page'), I = IP.compute({ GF, GAMES: games, HW: data.hardware, PLAT: Object.fromEntries(data.platforms.map((p) => [p.key, p])), franchises: data.franchises });

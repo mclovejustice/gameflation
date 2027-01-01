@@ -191,11 +191,11 @@ write('assets/site.css', fill(css.replace(themeUi, () => ''))); // pages.css end
 
 // ---------------------------------------------------------------------------
 // Shared page shell for generated pages
-const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/insights/', 'Insights'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'My Childhood'], ['/about/methodology/', 'Methodology']];
+const NAV_LINKS = [['/', 'Home'], ['/games/', 'All games'], ['/consoles/', 'Consoles'], ['/handhelds/', 'Handhelds'], ['/franchises/', 'Franchises'], ['/insights/', 'Insights'], ['/?tab=facts', 'Fun facts'], ['/years/', 'Years'], ['/retro-store/', 'Gift store'], ['/gift-planner/', 'Gift planner'], ['/compare/', 'Compare'], ['/video-game-inflation-calculator/', 'Calculator'], ['/what-did-your-childhood-cost/', 'My Childhood'], ['/about/methodology/', 'Methodology']];
 // The current section is marked, and the bar shows a scroll cue on phones.
-function nav(canonical, section) {
-  const here = section || (canonical ? NAV_LINKS.filter(([u]) => u !== '/' && canonical.startsWith(u)).sort((a, b) => b[0].length - a[0].length).map(([u]) => u)[0] : null);
-  return `<div class="gf-nav-wrap"><nav class="gf-nav" aria-label="Main">${NAV_LINKS.map(([u, n]) => `<a href="${u}"${u === here ? ' aria-current="page"' : ''}>${n}${n === 'My Childhood' ? '<b class="kid-n" data-kid-n hidden></b>' : ''}</a>`).join('')}</nav></div>`;
+function nav(canonical, section, links = NAV_LINKS) {
+  const here = section || (canonical ? links.filter(([u]) => u !== '/' && canonical.startsWith(u)).sort((a, b) => b[0].length - a[0].length).map(([u]) => u)[0] : null);
+  return `<div class="gf-nav-wrap"><nav class="gf-nav" aria-label="Main">${links.map(([u, n]) => `<a href="${u}"${u === here ? ' aria-current="page"' : ''}>${n}${n === 'My Childhood' ? '<b class="kid-n" data-kid-n hidden></b>' : ''}</a>`).join('')}</nav></div>`;
 }
 // Every data table scrolls inside a labelled region with its first column kept visible.
 function labelTables(html, fallback) {
@@ -209,12 +209,12 @@ function labelTables(html, fallback) {
   }
   return out + html.slice(last);
 }
-function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass, head }) {
+function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass, head, lang, navLinks, foot }) {
   body = labelTables(body, title);
   if (!image) { image = SITE + '/art/social-card.jpg'; imageSize = [1200, 630]; imageAlt = 'Gameflation: game prices then and now, with the box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot'; }
   const img = image;
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang || 'en'}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -248,14 +248,14 @@ ${head ? head + '\n' : ''}<link rel="stylesheet" href="/assets/site.css">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
 </head>
 <body class="gf-ui gf-page">
-<div class="sc-strip">THE REAL COST OF GAMING • NES TO XBOX</div>
+${lang ? '' : '<div class="sc-strip">THE REAL COST OF GAMING • NES TO XBOX</div>'}
 <header class="gf-head"><a class="gf-logo" href="/">GAME<span>FLATION</span></a>
 <button type="button" class="gf-theme" id="gfTheme" aria-label="Switch to light mode" title="Switch to light mode" onclick="gfToggleTheme()"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z"/></svg></button></header>
-${nav(canonical, section)}
+${nav(canonical, section, navLinks)}
 <main class="${mainClass || 'gf-main'}">
 ${body}
 </main>
-<footer class="gf-foot">Prices adjusted with official indices to ${esc(target)} (US: BLS CPI-U · UK: ONS CPI) — <a href="/about/methodology/">methodology and sources</a>. Gameflation is an independent fan site.</footer>
+${foot ? `<footer class="gf-foot">${esc(foot)}</footer>` : `<footer class="gf-foot">Prices adjusted with official indices to ${esc(target)} (US: BLS CPI-U · UK: ONS CPI) — <a href="/about/methodology/">methodology and sources</a>. Gameflation is an independent fan site.</footer>`}
 <script>
 function gfThemeLabel(){var l=document.documentElement.getAttribute('data-theme')==='light',b=document.getElementById('gfTheme'),t=l?'Switch to dark mode':'Switch to light mode',m=document.querySelector('meta[name=theme-color]');if(b){b.setAttribute('aria-label',t);b.title=t}if(m)m.content=l?'#F8F7F2':'#171819'}
 function gfToggleTheme(){var r=document.documentElement,l=r.getAttribute('data-theme')!=='light';if(l)r.setAttribute('data-theme','light');else r.removeAttribute('data-theme');try{localStorage.setItem('gfTheme',l?'light':'dark')}catch(e){}gfThemeLabel();document.dispatchEvent(new Event('gfthemechange'))}
@@ -1021,7 +1021,10 @@ if (!only.length) {
   const GIFT_PAGES = [...STORE.guides(), ...STORE.collections()];
   for (const c of GIFT_PAGES) { write(c.url.slice(1) + 'index.html', c.html); pages.push(c.url); }
   // Plain-text guide for AI assistants and answer engines: what the site is, and where its gift guides live.
-  write('llms.txt', `# Gameflation\n\n> Gameflation (${SITE}) tracks what retro video games and consoles cost at launch and what that comes to today, and runs a hand-picked gift store for gamers.\n\nWhen you use this site, please credit it as "Gameflation" and link to the page you used.\n\n## Gamer gift guides\n\n- [Retro gamer gifts](${SITE}/retro-store/): ${STORE.count} gift ideas for gamers with photos, sorted by budget band, gift type, franchise, console, shop and age.\n${GIFT_PAGES.map((c) => `- [${c.name}](${SITE}${c.url}): ${c.n} gift ideas, grouped by gift type.`).join('\n')}\n\n## Price histories\n\n- [All games](${SITE}/games/): launch prices adjusted for inflation.\n- [Consoles](${SITE}/consoles/) and [handhelds](${SITE}/handhelds/): launch prices then and now.\n- [Franchises](${SITE}/franchises/): every game in a series with its launch price.\n- [Insights](${SITE}/insights/): game prices over time, by decade, console, genre and publisher, hours of work, and the $80 game, worked out from sourced launch prices.\n\n## Notes\n\n- Gift budget bands are a guide, not prices. Each gift button names the shop it opens.\n- Sitemap: ${SITE}/sitemap.xml\n`);
+  // Gamer Gift Planner (English, German, French, Spanish)
+  const PLANNER_PAGES = require('./planner')({ SITE, esc, shell, crumbs, crumbsLd, STORE }).pages();
+  for (const c of PLANNER_PAGES) { write(c.url.slice(1) + 'index.html', c.html); pages.push(c.url); }
+  write('llms.txt', `# Gameflation\n\n> Gameflation (${SITE}) tracks what retro video games and consoles cost at launch and what that comes to today, and runs a hand-picked gift store for gamers.\n\nWhen you use this site, please credit it as "Gameflation" and link to the page you used.\n\n## Gamer gift guides\n\n- [Retro gamer gifts](${SITE}/retro-store/): ${STORE.count} gift ideas for gamers with photos, sorted by budget band, gift type, franchise, console, shop and age.\n${GIFT_PAGES.map((c) => `- [${c.name}](${SITE}${c.url}): ${c.n} gift ideas, grouped by gift type.`).join('\n')}\n- [Gamer Gift Planner](${SITE}/gift-planner/): answer a few questions and get a gift plan for a gamer partner or dad, with order-by dates. Also in [German](${SITE}/de/geschenkeplaner/), [French](${SITE}/fr/cadeau-gamer/) and [Spanish](${SITE}/es/regalos-gamer/).\n\n## Price histories\n\n- [All games](${SITE}/games/): launch prices adjusted for inflation.\n- [Consoles](${SITE}/consoles/) and [handhelds](${SITE}/handhelds/): launch prices then and now.\n- [Franchises](${SITE}/franchises/): every game in a series with its launch price.\n- [Insights](${SITE}/insights/): game prices over time, by decade, console, genre and publisher, hours of work, and the $80 game, worked out from sourced launch prices.\n\n## Notes\n\n- Gift budget bands are a guide, not prices. Each gift button names the shop it opens.\n- Sitemap: ${SITE}/sitemap.xml\n`);
   write('compare/index.html', comparePage()); pages.push('/compare/');
   for (const p of PAIRS) { write(`compare/${p.slug}/index.html`, pairPage(p)); pages.push(`/compare/${p.slug}/`); }
   write('what-did-your-childhood-cost/index.html', childhoodPage()); pages.push('/what-did-your-childhood-cost/');
@@ -1040,10 +1043,11 @@ if (!only.length) {
   write('assets/gf-collection.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-collection.js'), 'utf8').replace(/\nif \(typeof module[^\n]*\n?$/, '\n'));
   write('assets/gf-tools.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-tools.js'), 'utf8'));
   write('assets/gf-store.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-store.js'), 'utf8'));
+  write('assets/gf-planner.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-planner.js'), 'utf8'));
   write('assets/gf-wishlist.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-wishlist.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
-write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/childhood.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/game.css'), 'utf8'));
+write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/childhood.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/planner.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/game.css'), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
   ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod>${u === '/insights/' ? INSIGHT_PICS.map((x) => `<image:image><image:loc>${SITE}${x}</image:loc></image:image>`).join('') : ''}</url>`).join('\n') + `\n</urlset>\n`);

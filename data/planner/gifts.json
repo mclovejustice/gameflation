@@ -1,0 +1,26 @@
+{
+ "_about": "Gifts the Gamer Gift Planner can suggest. id points at data/store.json. fan: which answer it suits (any = everyone). kind: use, build, show, play. hand: made to order. only: languages it is offered in (English-language products).",
+ "gifts": [
+  {"id":"mario-heat-mug","fan":"mario","kind":"use"},{"id":"mario-mushroom-salt-pepper","fan":"mario","kind":"use"},{"id":"princess-peach-heat-mug","fan":"mario","kind":"use"},{"id":"lego-mario-72032","fan":"mario","kind":"build"},{"id":"mario-mushroom-light","fan":"mario","kind":"show"},{"id":"game-and-watch","fan":"mario","kind":"play"},{"id":"lego-mario-72057","fan":"mario","kind":"build"},{"id":"nintendo-alarmo","fan":"mario","kind":"use"},{"id":"lego-mario-72037","fan":"mario","kind":"build"},
+  {"id":"huzzle-hyrule-crest","fan":"zelda","kind":"play"},{"id":"zelda-hyrule-jigsaw","fan":"zelda","kind":"build"},{"id":"huzzle-master-sword","fan":"zelda","kind":"play"},{"id":"triforce-light","fan":"zelda","kind":"show"},{"id":"zelda-chess","fan":"zelda","kind":"play"},{"id":"lego-oot-final-battle","fan":"zelda","kind":"build"},
+  {"id":"gen-one-starters-mug","fan":"pokemon","kind":"use"},{"id":"funko-gengar","fan":"pokemon","kind":"show"},{"id":"lego-72151","fan":"pokemon","kind":"build"},{"id":"lego-arcanine","fan":"pokemon","kind":"build"},{"id":"lego-72152","fan":"pokemon","kind":"build"},
+  {"id":"playstation-heat-mug","fan":"playstation","kind":"use"},{"id":"ps-icons-light","fan":"playstation","kind":"show"},{"id":"lego-playstation","fan":"playstation","kind":"build"},
+  {"id":"lego-77001","fan":"sonic","kind":"build"},{"id":"geeki-tikis-sonic","fan":"sonic","kind":"use"},{"id":"lego-40627","fan":"sonic","kind":"build"},{"id":"lego-77000","fan":"sonic","kind":"build"},
+  {"id":"tetris-heat-mug","fan":"arcade","kind":"use"},{"id":"ghost-light","fan":"arcade","kind":"show"},{"id":"tetris-light","fan":"arcade","kind":"show"},{"id":"micro-player","fan":"arcade","kind":"play"},{"id":"lego-donkey-kong-arcade","fan":"arcade","kind":"build"},
+  {"id":"noble-minecraft-torch","fan":"minecraft","kind":"show"},
+  {"id":"elder-scrolls-cookbook-gift-set","fan":"epic","kind":"use","only":["en"]},{"id":"fallout-cookbook-gift-set","fan":"epic","kind":"use","only":["en"]},{"id":"halo-encyclopedia","fan":"epic","kind":"show","only":["en"]},{"id":"skyrim-adventure-board-game","fan":"epic","kind":"play","only":["en"]},
+  {"id":"gb-heat-mug","fan":"any","kind":"use"},{"id":"lego-retro-console","fan":"any","kind":"build"},{"id":"etsy-coasters","fan":"any","kind":"use","hand":true},{"id":"lego-game-boy","fan":"any","kind":"build"},{"id":"etsy-led-sign","fan":"any","kind":"show","hand":true},{"id":"etsy-pixel-art","fan":"any","kind":"show","hand":true},{"id":"divoom-pixoo-64","fan":"any","kind":"show"},{"id":"divoom-ditoo-pro","fan":"any","kind":"use"},{"id":"retro-keyboard","fan":"any","kind":"use"},{"id":"etsy-shadow-box","fan":"any","kind":"show","hand":true},{"id":"atari-gamestation-mega","fan":"any","kind":"play"}
+ ],
+ "show": {"main":["lego-game-boy","gb-heat-mug","huzzle-master-sword","ps-icons-light","lego-72151","noble-minecraft-torch"],"valentines":["princess-peach-heat-mug","etsy-led-sign","mario-mushroom-light","lego-72151","game-and-watch","divoom-pixoo-64"],"birthday":["lego-game-boy","micro-player","huzzle-master-sword","ps-icons-light","divoom-ditoo-pro","lego-mario-72037"],"fathers-day":["gb-heat-mug","micro-player","tetris-heat-mug","mario-mushroom-salt-pepper","lego-retro-console","lego-game-boy"],"anniversary":["etsy-shadow-box","etsy-led-sign","zelda-chess","triforce-light","etsy-pixel-art","lego-oot-final-battle"],"christmas":["lego-mario-72032","zelda-hyrule-jigsaw","nintendo-alarmo","tetris-light","lego-arcanine","ghost-light"]},
+ "events": ["valentines","birthday","fathers-day","anniversary","christmas"],
+ "free": [
+  {"id":"coupons","ev":["valentines","birthday","anniversary","christmas"],"time":["new","while","years","kids"]},
+  {"id":"player2","ev":["valentines","anniversary","birthday"],"time":["new","while","years"]},
+  {"id":"levels","ev":["valentines","anniversary"],"time":["while","years","kids"]},
+  {"id":"quest","ev":["valentines","birthday","christmas","fathers-day"],"time":["new","while","kids","fromkids","both"]},
+  {"id":"breakfast","ev":["valentines","birthday","fathers-day"],"time":["new","while","years","kids","fromkids","both"]},
+  {"id":"clean","ev":["birthday","fathers-day","christmas"],"time":["years","while","kids","me","both"]},
+  {"id":"drawing","ev":["fathers-day","birthday","christmas"],"time":["kids","fromkids","both"]},
+  {"id":"savepoint","ev":["anniversary","valentines"],"time":["while","years","kids"]}
+ ]
+}
