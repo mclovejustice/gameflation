@@ -1400,5 +1400,17 @@
   "source": "GamePro (US) issue 34, May 1992, review box",
   "url": "https://archive.org/details/GamePro_Issue_034_May_1992",
   "note": "Price printed in the magazine's review box around the US release."
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 43.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 10, November 1989, review",
+  "url": "https://archive.org/details/video-games-computer-entertainment-issue-10-november-1989",
+  "note": "Price printed in the heading of the magazine's review, within a few months of the US release."
  }
 ]

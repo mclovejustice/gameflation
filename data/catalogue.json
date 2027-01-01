@@ -762,11 +762,17 @@
      "currency": "USD",
      "date": "1989",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 43.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/video-games-computer-entertainment-issue-10-november-1989",
+     "note": "Price printed in the heading of the magazine's review, within a few months of the US release.",
+     "sourceType": "magazine",
+     "source": "VideoGames & Computer Entertainment (US) issue 10, November 1989, review",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
