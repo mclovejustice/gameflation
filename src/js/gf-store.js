@@ -239,6 +239,7 @@
     if (maxVal()) { var mb = btn('Up to $' + maxVal() + ' ×', function () { MAX.value = ''; run(true); }); mb.className = 'rs-chip'; mb.setAttribute('aria-label', 'Remove filter Up to $' + maxVal()); chips.appendChild(mb); }
     chips.hidden = !chips.children.length;
     $$('[data-filter-count]').forEach(function (e) { e.textContent = chips.children.length || ''; });
+    $$('[data-clear-all]').forEach(function (e) { e.hidden = !chips.children.length; });
     $$('.rs-fr-t').forEach(function (t) { t.classList.toggle('on', t.getAttribute('data-fr') === F.fr.value); t.setAttribute('aria-pressed', t.getAttribute('data-fr') === F.fr.value ? 'true' : 'false'); });
   }
   function reset(keepQ) { for (var k in F) if (F[k]) F[k].value = ''; if (MAX) MAX.value = ''; if (!keepQ) Q.value = ''; if (SORT) SORT.value = ''; }
@@ -251,6 +252,8 @@
   if (SORT) SORT.addEventListener('change', function () { try { root.localStorage.setItem('gfStoreSort', SORT.value); } catch (e) {} run(true); });
   var qt; Q.addEventListener('input', function () { clearTimeout(qt); qt = setTimeout(function () { run(true); }, 120); });
   $('#rsReset').addEventListener('click', function () { reset(); run(true); });
+  // The same clear, reachable from anywhere down the page: in the bottom bar on a phone, floating on a computer.
+  $$('[data-clear-all]').forEach(function (b) { b.addEventListener('click', function () { reset(); run(true); $('#rsTop').scrollIntoView({ block: 'start' }); }); });
   var goBtn = $('#rsGo'); if (goBtn) goBtn.addEventListener('click', function () { run(true); var n = cnt ? cnt.textContent.replace(/\s+/g, ' ').trim() : ''; toast(n ? 'Filters applied: ' + n : 'Filters applied'); var top = $('#rsCount') || $('#rsTop'); if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   doc.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('[data-set]'); if (!t) return;
@@ -258,16 +261,6 @@
     if (kv[0] === 'q') Q.value = kv[1]; else if (F[kv[0]]) { F[kv[0]].value = same ? '' : kv[1]; if (kv[0] === 'band' && MAX) MAX.value = ''; }
     run(true); var top = $('#rsTop'); if (top && t.hasAttribute('data-jump')) top.scrollIntoView({ behavior: 'smooth' });
   });
-  // Surprise me: one random gift from whatever is currently showing, avoiding the last few.
-  var sur = $('#rsSur'), seen = [];
-  function surprise() {
-    var pool = last.main.map(function (x) { return x[1]; }); if (!pool.length) pool = cards;
-    var fresh = pool.filter(function (c) { return seen.indexOf(c.id) < 0; }); if (!fresh.length) { seen = []; fresh = pool; }
-    var c = fresh[Math.floor(Math.random() * fresh.length)]; seen.push(c.id); if (seen.length > 8) seen.shift();
-    sur.hidden = false; var g = $('.rs-grid', sur); g.innerHTML = ''; g.appendChild(c.el.cloneNode(true)); $('.rs-c', g).hidden = false; paintHearts();
-    track('store_surprise', { product_id: c.id }); sur.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }
-  $$('[data-surprise]').forEach(function (b) { b.addEventListener('click', surprise); });
   var fd = $('#rsFd');
   if (fd && root.matchMedia && root.matchMedia('(max-width:700px)').matches) fd.open = false; // filters start folded away on a phone
   var mbS = $('#mbSearch'), mbF = $('#mbFilters');
@@ -283,7 +276,11 @@
 
   // ---------------------------------------------------------------- Gift Goblin (uses the same matcher as the search box)
   var box = $('#hmb'); if (!box) return;
-  box.hidden = false; if (location.hash === '#hmb') box.open = true;
+  box.hidden = false;
+  // The help panel sits after the gifts, a long way down, so the jump is instant. Checked twice because cards above can settle after the first jump.
+  function toHelp() { box.open = true; box.scrollIntoView({ block: 'start' }); setTimeout(function () { if (Math.abs(box.getBoundingClientRect().top) > 90) box.scrollIntoView({ block: 'start' }); }, 250); }
+  $$('a[href="#hmb"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); toHelp(); }); });
+  if (location.hash === '#hmb') toHelp();
   var MID = { a: 15, b: 40, c: 100, d: 250 }, LOW = { a: 5, b: 25, c: 60, d: 150 }, HIGH = { a: 25, b: 60, c: 150, d: null };
   var out = $('#hmbOut'), grid = $('#hmbGrid'), head = $('#hmbHead'), say = $('#hmbSay'), wild = $('#hmbWild'), wildGrid = $('#hmbWildGrid');
   var state = { picks: [], locked: {}, removed: {}, shown: {} };
@@ -354,6 +351,7 @@
     $('#hmbSaveAll').hidden = !picks.length;
   }
   $('#hmbGo').addEventListener('click', function () { state.locked = {}; state.removed = {}; state.picks = []; render(true); var a = answers(); track('gift_helper', { budget: a.budget, mode: a.mode, size: a.size, picks: state.picks.length }); out.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  $$('[data-hmb-clear]', box).forEach(function (b) { b.addEventListener('click', function () { $('#hmbF').reset(); state.picks = []; state.locked = {}; state.removed = {}; state.shown = {}; out.hidden = true; grid.innerHTML = ''; wildGrid.innerHTML = ''; wild.hidden = true; box.scrollIntoView({ block: 'start' }); }); });
   $('#hmbAgain').addEventListener('click', function () { track('gift_helper_shuffle', {}); render(true); });
   $('#hmbSaveAll').addEventListener('click', function () { var l = Wish.ids(); state.picks.forEach(function (c) { if (l.indexOf(c.id) < 0) l.push(c.id); }); Wish.set(l); toast('Saved ' + state.picks.length + ' to your Wishlist.', 'View Wishlist', function () { root.location.href = '/retro-store/wishlist/'; }); });
   $('#hmbBC').addEventListener('input', function () { if (this.value) $$('input[name="hmbB"]', box).forEach(function (i) { i.checked = false; }); });

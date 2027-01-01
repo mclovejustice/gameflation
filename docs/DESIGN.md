@@ -28,3 +28,11 @@ Content rules:
 ## Shop shelf: /insights/ (approved 1 January 2027)
 
 Full-width panels in red, paper, green, sky and charcoal with white price stickers, each question a dropdown. Pictures are made from box art, console photos and real prices (`scripts/insights-art.js`, `src/css/insights.css`). Share pictures come from `scripts/insights-graphics.js`.
+
+## Gift store: /retro-store/ (Daniel, 1 January 2027)
+
+- One helper only: "Help me buy" (the Gift Goblin). No random "Surprise me" button.
+- Yellow #FFC83D belongs to Help me buy and nothing else, so it stands out.
+- Gifts come first. Help me buy sits after the first run of gifts, or after the results of a search. The yellow button at the top jumps to it.
+- "Shop by console and type" (green #264B3C) and "Gifts by franchise" (blue #9CC9E6) are drop-downs that start closed. Their links stay in the HTML for search engines.
+- Anything a shopper can set can be cleared from where they are: Clear inside Help me buy, and a Clear button that stays on screen while a search or filter is on.

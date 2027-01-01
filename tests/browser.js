@@ -100,6 +100,19 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
     await btn.last().click(); await gs.waitForTimeout(900); ok((await at()) > 400 && !(await btn.first().isDisabled()), 'gift slider moves on: ' + await at());
     for (let i = 0; i < 6 && !(await btn.last().isDisabled()); i++) { await btn.last().click(); await gs.waitForTimeout(900); } ok(await btn.last().isDisabled(), 'gift slider stops at the end'); ok(gs.errs.length === 0, 'gift slider no errors: ' + gs.errs.join('; '));
   }
+  {
+    const st = await newPage({ viewport: { width: 390, height: 844 } }); await st.goto(BASE + '/retro-store/', { waitUntil: 'domcontentloaded' }); await st.waitForTimeout(500);
+    ok(await st.locator('[data-surprise]').count() === 0 && await st.locator('.rs-help').count() === 1, 'store: one helper button, no Surprise me');
+    const order = await st.evaluate(() => { const y = (s) => document.querySelector(s).getBoundingClientRect().top; return y('.rs-sec') < y('#hmb') && y('#hmb') < y('.rs-dd-k') && y('.rs-dd-k') < y('.rs-dd-f'); }); ok(order, 'store: gifts first, then Help me buy, then the two lists');
+    ok(await st.locator('.rs-dd[open]').count() === 0, 'store: both lists start closed');
+    await st.click('.rs-help'); await st.waitForTimeout(700); ok(await st.evaluate(() => document.getElementById('hmb').open && Math.abs(document.getElementById('hmb').getBoundingClientRect().top) < 60), 'store: the yellow button opens Help me buy and lands on it');
+    await st.click('#hmbGo'); await st.waitForTimeout(600); ok((await st.locator('#hmbGrid .rs-c').count()) > 0, 'store: Help me buy finds gifts');
+    await st.click('.hmb-o label:has(input[name="hmbB"][value="25"])'); await st.click('#hmbF [data-hmb-clear]'); await st.waitForTimeout(300); ok(await st.evaluate(() => document.getElementById('hmbOut').hidden && document.querySelector('input[name=hmbB]:checked').value === '100' && !document.querySelector('#hmbGrid .rs-c')), 'store: Clear empties Help me buy');
+    ok(!(await st.locator('.rs-mbar [data-clear-all]').isVisible()), 'store: no Clear in the bar with nothing to clear');
+    await st.fill('#rsQ', 'zelda mug'); await st.waitForTimeout(700); ok(await st.evaluate(() => { const f = document.getElementById('rsFlat'); return !f.hidden && f.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: search results come before Help me buy');
+    await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(600); ok(await st.evaluate(() => document.getElementById('rsFlat').hidden && !document.getElementById('rsQ').value && document.querySelector('.rs-mbar [data-clear-all]').hidden), 'store: Clear in the phone bar empties the search and filters');
+    ok(st.errs.length === 0, 'store no errors: ' + st.errs.join('; '));
+  }
   // Both display modes, phone widths, no sideways scrolling
   for (const [w, h] of [[360, 780], [390, 844], [768, 1024], [1280, 900]]) {
     for (const mode of ['first', 'toggled']) {
