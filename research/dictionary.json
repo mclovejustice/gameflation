@@ -902,7 +902,7 @@
 "thunder-force-iii-mega-drive": {"platform": "genesis", "names": ["Thunder Force III"], "japanese": ["サンダーフォースIII", "サンダーフォースⅢ"], "codes": ["T-18033"]},
 "timesplitters-2-gamecube": {"platform": "gc", "names": ["TimeSplitters 2"]},
 "tiny-toon-adventures-busters-hidden-treasure-mega-drive": {"platform": "genesis", "names": ["Tiny Toon Adventures: Buster's Hidden Treasure"], "japanese": ["タイニートゥーンアドベンチャーズ", "タイニートゥーンアドベンチャー"]},
-"tmnt-ii-the-arcade-game-nes": {"platform": "nes", "names": ["TMNT II: The Arcade Game", "Teenage Mutant Hero Turtles II", "Turtles II"], "japanese": ["T.M.N.T.", "ティーンエイジ ミュータント ニンジャ タートルズ TEENAGE MUTANT NINJA TURTLES (T.M.N.T)"]},
+"tmnt-ii-the-arcade-game-nes": {"platform": "nes", "names": ["TMNT II: The Arcade Game", "Teenage Mutant Hero Turtles II", "Turtles II", "Teenage Mutant Ninja Turtles II"], "japanese": ["T.M.N.T.", "ティーンエイジ ミュータント ニンジャ タートルズ TEENAGE MUTANT NINJA TURTLES (T.M.N.T)"]},
 "tmnt-iv-turtles-in-time-snes": {"platform": "snes", "names": ["TMNT IV: Turtles in Time", "Teenage Mutant Hero Turtles IV", "Turtles IV", "Turtles in Time"], "japanese": ["T.M.N.T.タートルズインタイム", "ティーンエイジミュータントニンジャタートルズタートルズインタイム", "T.M.N.T. タートルズインタイム", "T.M.N.T. タートルズ イン タイム"]},
 "toejam-and-earl-mega-drive": {"platform": "genesis", "names": ["ToeJam & Earl"]},
 "toejam-earl-iii-mission-to-earth-xbox": {"platform": "xbox", "names": ["ToeJam & Earl III: Mission to Earth"]},

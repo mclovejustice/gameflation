@@ -1438,5 +1438,17 @@
   "heldAmount": 43.0,
   "heldReason": "Printed about 14 months after the US release, as a round figure unlike usual list prices. Needs a second source.",
   "note": "Held: not used."
+ },
+ {
+  "title": "TMNT II: The Arcade Game",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 54.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US) issue 23, December 1990, review",
+  "url": "https://archive.org/details/VGCE23Dec1990",
+  "note": "Price printed in the heading of the magazine's review, where the game is called Teenage Mutant Ninja Turtles II, around the US release."
  }
 ]

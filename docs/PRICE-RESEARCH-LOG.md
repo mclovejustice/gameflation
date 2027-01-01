@@ -329,3 +329,5 @@ Unclear or did not work as written:
 2027-01-01 12:53 | video-games-computer-entertainment-december-1988 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:54 | video-games-computer-entertainment-may-1990 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 12:55 | VGCE23Dec1990 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:56 | VGCE23Dec1990 | second look at the review headings: TMNT II: The Arcade Game (NES) | 1 | 0
+2027-01-01 12:56 | VGCE27Apr1991 | read (US; review headings; none for games we need) | 0 | 0
