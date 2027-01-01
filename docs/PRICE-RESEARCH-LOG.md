@@ -273,3 +273,4 @@ Unclear or did not work as written:
 2027-01-01 06:25 | console-xs-01 | read (UK, June/July 1992; full software guide with list prices); disagrees with two verified prices, left as they are: Ninja Gaiden NES 34.99 vs 39.99, Castlevania: The Adventure 24.99 vs 19.99 | 16 | 0
 2027-01-01 06:27 | console-xs-02 | read (UK; no price guide; adverts only or games not needed) | 0 | 0
 2027-01-01 06:27 | console-xs-03 | read (UK; no price guide; adverts only or games not needed) | 0 | 0
+2027-01-01 06:28 | console-xs-04 | read (UK, Christmas 1992; no price guide) | 0 | 0

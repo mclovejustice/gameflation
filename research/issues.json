@@ -428,7 +428,7 @@
 "console-xs-01": {"status": "fully-extracted", "date": "1992-06", "last": "2027-01-01", "tries": 1, "accepted": 16, "tool": "layout-1", "requests": 2.0, "minutes": 5.0, "note": "June/July 1992; full A to Z guide with UK prices for Mega Drive, Master System, Game Gear, NES and Game Boy; imports unpriced; last pages are shop adverts"},
 "console-xs-02": {"status": "no-relevant-content", "date": "1992-08", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "no software price guide in this issue; prices are in adverts"},
 "console-xs-03": {"status": "no-relevant-content", "date": "1992-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "no software price guide in this issue; prices are in adverts"},
-"console-xs-04": {"status": "queued", "date": null},
+"console-xs-04": {"status": "no-relevant-content", "date": "1992-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 1.0, "note": "Christmas 1992; no software price guide; prices are accessories and adverts"},
 "diehard-gamefan-issue-17-april-1994": {"status": "queued", "date": "1994-04"},
 "egm-2-issue-03-september-1994": {"status": "no-relevant-content", "date": "1994-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "cache": "14bMJJoTejCvvKV9ZfQEBt-0VZEAZCvje", "note": "US; prices are shop adverts, plus one peripheral in news"},
 "egm-2-issue-33-march-1997_202105": {"status": "queued", "date": "1997-03"},
