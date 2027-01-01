@@ -384,3 +384,4 @@ Unclear or did not work as written:
 2027-01-01 18:38 | game-pro-issue-152-may-2001 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 18:40 | Mean_Machines_Issue_05_1991-02_EMAP_Images_GB | read (UK; review boxes; Castle of Illusion) | 1 | 0
 2027-01-01 18:40 | Mean_Machines_Issue_02_1990-11_EMAP_Images_GB | read (UK; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:41 | Mean_Machines_Issue_01_1990-10_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
