@@ -302,3 +302,4 @@ Unclear or did not work as written:
 2027-01-01 12:28 | Computer_and_Video_Games_Issue_197_1998-04_EMAP_Images_GB | read (UK; no list price for games we need) | 0 | 0
 2027-01-01 12:30 | NextGeneration44Aug1998 | read (US; no list prices printed) | 0 | 0
 2027-01-01 12:32 | computer-entertainer-8-6 | read (US; review MSR lines; none for games we need) | 0 | 0
+2027-01-01 12:32 | game-pro-issue-20-march-1991 | read (US; review boxes; none for games we need) | 0 | 0
