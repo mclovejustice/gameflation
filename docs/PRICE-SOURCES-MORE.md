@@ -61,6 +61,11 @@ Reader: `python3 scripts/research/newspaper.py` (`links`, then `read ... --write
 - **New York Daily News**, 1997: "PRODUCT INFO ... Price". Two found so far.
 - Not read yet: LA Times columns named in the "Next week" lines (Ocarina of Time and Tomb Raider III, about 14 December 1998; Metal Gear Solid, late 1998), The Spokesman-Review 1995 to 1999, Deseret News, Orlando Sentinel.
 
+### Checked 1 January 2027 (US, free web pages)
+- **Associated Press in LA Times "OC High"**: more columns exist than were first read (Alien 3, Saturday Night Slam Masters, Vegas Stakes, Yoshi's Safari, General Chaos, Aero the Acro-Bat, Mutant League Football, 1994 soccer round-up), all for games not in the catalogue. Searches by title found no column for the missing SNES and Genesis games. Price type: list price in the headline. Reliability good, access easy, likely to fill few gaps. Add games to the catalogue before reading more.
+- **Chicago Tribune annual games issues** (November or December): "Title, platform, $price." lines. 1993 and 1995 are clean (platforms Genesis, SNES, Game Boy, Game Gear, Saturn, PlayStation), addresses chicagotribune.com/1993/11/26/the-future-is-now-in-electronic-games and /1995/11/24/nows-the-time-for-electronic-games-to-give-us-a-charge. Easy to extract, none of the needed games. 1997 (/1997/12/18/new-technology-pumps-life-into-the-video-game-market) prints round figures such as $45 for Final Fantasy VII: not list prices. 1992 gives only ranges ($50 to $70). 1991 and 1990 are mostly computer games. The 1994 issue found was computer games only.
+- **Deseret News**, December 1995: suggested retail prices, PC titles only. **Sun-Sentinel** 1997: computer games, round figures. **Spokesman-Review** 1996 roundup: price ranges only.
+
 ### Press kits and news agencies (official prices)
 - **UPI Archives** (upi.com/Archives): company statements with "suggested retail price", 1988 to 1995. Star Fox came from here; its Sonic 2 prices match ours exactly. Search "UPI Archives" with Nintendo of America or Sega of America.
 - **Bulletin-board press kits on discmaster.textfiles.com**: Nintendo of America's May 1995 E3 lists print an MSRP for every first-party Super NES and Game Boy game. Its two price lists are used; its third-party list has no prices. Search the site for other years and for Sega, Sony and Konami.
@@ -77,7 +82,7 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 
 | Ground | Region | Last tried | Result |
 | --- | --- | --- | --- |
-| Newspaper review columns: papers listed above as "Not read yet" | US | never | |
+| Newspaper review columns: papers listed above as "Not read yet" | US | 2027-01-01 | LA Times/AP OC High columns, Chicago Tribune holiday round-ups, Spokesman-Review, Deseret News, Orlando Sentinel, Sun-Sentinel: no price we still need |
 | Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | never | |
 | Trade papers: CTW, MCV | UK | never | |
 | Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
