@@ -13,7 +13,7 @@ let passed = 0, failed = 0;
 const fails = [];
 function t(name, fn) { try { fn(); passed++; } catch (e) { failed++; fails.push(`${name}: ${e.message}`); } }
 
-const v = validate(data);
+const v = validate(data); require('../scripts/validate').hideGuesses(data); // the site never shows a guess, so the tests see what visitors see
 t('data validation has no errors', () => assert.deepStrictEqual(v.errors, []));
 
 // Same shape the browser gets
@@ -264,7 +264,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     for (const g of games) {
       const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8'), ans = h.match(/<h2 class="gf-q">[^<]*<\/h2>\s*<div class="mg-answer"><p class="gf-answer">([\s\S]*?)<\/p>/), pan = (h.match(/<div class="mg-panel">[\s\S]*?<\/div>(?=<\/div>(?:<p class="gf-note">|\s*<p class="gf-actions">))/) || [''])[0];
       assert(ans, g.id + ': the answer is not straight after the question'); assert(/class="mg-tag" style="--t:#[0-9A-F]{6}"/i.test(h), g.id + ' strip'); assert(/gf-art" style="aspect-ratio:\d+\/\d+"/.test(h), g.id + ' cover shape');
-      assert.strictEqual(!!pan, !/We have not found/.test(ans[1]), g.id + ' panel'); assert.strictEqual((h.match(/<tr class="mg-on">/g) || []).length, pan ? 1 : 0, g.id + ' row'); if (!pan) continue;
+      assert.strictEqual(!!pan, !/We haven’t confirmed/.test(ans[1]), g.id + ' panel'); assert.strictEqual((h.match(/<tr class="mg-on">/g) || []).length, pan ? 1 : 0, g.id + ' row'); if (!pan) continue;
       assert(!/NaN|undefined|Infinity|null/.test(pan), g.id); const price = pan.match(/<strong>([^<]+)<\/strong>/g).map((x) => x.replace(/<[^>]+>/g, '')); price.forEach((x) => assert(ans[1].includes(x), `${g.id}: ${x} is not in the answer`));
       const c = { $: 'USD', '£': 'GBP', '¥': 'JPY' }[price[0][0]], f = GF.priceFacts(g, c), w = [...pan.matchAll(/width:([\d.]+)%/g)].map((m) => +m[1]);
       assert.strictEqual(price.length, f.adjusted ? 2 : 1, g.id); assert.strictEqual(/ hours<\/b>/.test(pan), !!f.hours, g.id + ' hours');
@@ -311,7 +311,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     assert.deepStrictEqual(bad, []);
   });
   t('franchise charts show every game in the series, with a reason where there is no US price', () => { for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'), c = h.match(/<ol class="fx-chart[\s\S]*?<\/ol>/); if (!c) continue; assert.strictEqual((c[0].match(/<li/g) || []).length, f.games.length, f.slug); assert.strictEqual((c[0].match(/fx-c-none/g) || []).length, f.games.filter((g) => g.usd == null).length, f.slug); } });
-  t('franchise pages: one h1, chart on the page, game cards for every entry, no holder text', () => { for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'); const txt = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' '); assert.strictEqual((h.match(/<h1[\s>]/g) || []).length, 1, f.slug); assert(h.includes('class="fx-chart'), f.slug + ' chart'); assert.strictEqual((h.match(/<li class="fx-g">/g) || []).length, f.games.length, f.slug + ' cards'); assert(!/\[[A-Za-z][^\]]{6,}\]|goes here|lorem ipsum|undefined|NaN|[$£¥]0(?![\d.,])/.test(txt), f.slug + ' holder text'); assert(!h.includes('OPEN THE CHART'), f.slug); } });
+  t('franchise pages: one h1, chart on the page, game cards for every entry, no holder text', () => { for (const f of data.franchises) { const h = fs.readFileSync(path.join(DIST, 'franchises', f.slug, 'index.html'), 'utf8'); const txt = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' '); assert.strictEqual((h.match(/<h1[\s>]/g) || []).length, 1, f.slug); assert.strictEqual(h.includes('class="fx-chart'), f.games.filter((g) => g.usd != null).length > 1, f.slug + ' chart'); assert.strictEqual((h.match(/<li class="fx-g">/g) || []).length, f.games.length, f.slug + ' cards'); assert(!/\[[A-Za-z][^\]]{6,}\]|goes here|lorem ipsum|undefined|NaN|[$£¥]0(?![\d.,])/.test(txt), f.slug + ' holder text'); assert(!h.includes('OPEN THE CHART'), f.slug); } });
   t('franchise index: a preview card for every franchise', () => { const h = fs.readFileSync(path.join(DIST, 'franchises/index.html'), 'utf8'); assert.strictEqual((h.match(/class="fx-card"/g) || []).length, data.franchises.length); });
   t('sitemap URLs all exist', () => locs.forEach((u) => assert(exists(u), u)));
   t('sitemap has no duplicates', () => assert.strictEqual(new Set(locs).size, locs.length));
@@ -514,7 +514,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     t('my childhood: the same item is never counted twice', () => { const o = X.K.read(); assert(X.K.addTo(o, 'c-11')); assert(!X.K.addTo(o, 'c-11')); assert.strictEqual(o.rows.length, 1); assert.strictEqual(X.T.bill([row('c-11'), row('c-11')], 'USD').lines.length, 1); });
     t('my childhood: a boxed game is counted once with its console, waits without it, and is never assumed', () => {
       const alone = X.T.bill([row('c-11')], 'USD').total, both = X.T.bill([row('c-11'), row('tetris-game-boy', 'bundled')], 'USD'); assert.strictEqual(both.total, alone); assert.strictEqual(both.boxed.length, 1);
-      assert.strictEqual(X.T.bill([row('tetris-game-boy', 'bundled')], 'USD').waiting.length, 1); assert(X.T.bill([row('c-11'), row('tetris-game-boy')], 'USD').total > alone, 'Tetris was assumed to be in the box');
+      assert.strictEqual(X.T.bill([row('tetris-game-boy', 'bundled')], 'USD').waiting.length, 1); assert(((b) => b.total > alone || /Tetris/.test(b.all.gaps.join()))(X.T.bill([row('c-11'), row('tetris-game-boy')], 'USD')), 'Tetris was assumed to be in the box');
     });
     t('my childhood: a missing price makes a named gap, never a zero', () => { const b = X.T.bill([row('c-13'), row('chrono-trigger-snes')], 'GBP'); assert.strictEqual(b.all.adjusted, 1); assert(/Chrono Trigger/.test(b.all.gaps.join())); });
     t('my childhood: saved lists from both versions survive a button press on another page', () => {
@@ -551,6 +551,14 @@ t('parser: ambiguous 1,234 and 1.234 rejected with guidance in USD/GBP', () => {
 t('parser: whole yen', () => { assert.strictEqual(pm('5,800', 'JPY').value, 5800); assert.strictEqual(pm('¥5800', 'JPY').value, 5800); assert.strictEqual(pm('5800.5', 'JPY').ok, false); });
 t('parser: rejects negatives, junk, NaN, infinity, overflow, malformed grouping', () => { for (const x of ['-5', '−5', '25abc', '1.2.3', 'NaN', 'Infinity', '1e9', '99999999', '12,34,567', '1,,2', '1.', '$', '49.999']) assert.strictEqual(pm(x).ok, false, x); });
 t('parser: blank is not zero; zero is a value', () => { assert.strictEqual(pm('').blank, true); assert.strictEqual(pm('   ').blank, true); assert.strictEqual(pm('0').value, 0); });
+t('no guessed price is anywhere on the site', () => {
+  const site = fs.readFileSync(path.join(__dirname, '../dist/assets/gf-data.js'), 'utf8'); assert(!site.includes('"estimated"'), 'a guess is in the site data');
+  for (const g of require('../data/catalogue.json').games) for (const r of g.releases) if (r.status === 'estimated') {
+    const row = (fs.readFileSync(path.join(__dirname, '../dist/games', g.id, 'index.html'), 'utf8').match(/<h2 class="px mg-rule">Launch prices by territory[\s\S]*?<\/table>/) || [''])[0].split('<tr').find((x) => x.includes(r.regionName)) || '';
+    assert(row.includes('Not confirmed yet') && !/[$£¥]\d/.test(row), g.id + ' ' + r.region);
+  }
+  for (const f of require('../data/franchises.json')) { const h = fs.readFileSync(path.join(__dirname, '../dist/franchises', f.slug, 'index.html'), 'utf8'); assert(!/each with its US launch price/.test(h) || !/not confirmed yet/.test(h), f.slug); }
+});
 t('every source note is a receipt that keeps its link, amount and "not checked" caveat', () => {
   let n = 0;
   for (const g of require('../data/catalogue.json').games) {

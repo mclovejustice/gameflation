@@ -8,7 +8,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const SITE = 'https://gameflation.com';
-const { validate, loadData } = require('./validate');
+const { validate, loadData } = require('./validate'), HIDE = require('./validate').hideGuesses;
 const GF = require('../src/js/gf-core');
 
 const args = process.argv.slice(2);
@@ -21,6 +21,8 @@ if (problems.errors.length) {
   process.exit(1);
 }
 problems.warnings.forEach((w) => console.warn('warning: ' + w));
+const HIDDEN = HIDE(data);
+console.log(`${HIDDEN} guessed prices kept off the site until they have a source`);
 // Longer write-ups for the best-known games (data/editorial.json), attached as game.story.
 const EDITORIAL = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/editorial.json'), 'utf8')).games;
 for (const [id, text] of Object.entries(EDITORIAL)) {
@@ -375,7 +377,7 @@ function receiptText(r) {
 }
 function sourceReceipt(g, r) {
   const t = receiptText(r), region = RECEIPT_REGION[r.region] || r.regionName;
-  const amount = r.amount != null ? fmt(r.amount, r.currency) : r.status === 'not-released' ? 'Not released' : 'Not found yet';
+  const amount = r.amount != null ? fmt(r.amount, r.currency) : r.status === 'not-released' ? 'Not released' : 'Not confirmed yet';
   return `<li><div class="sr"><p class="sr-top">${esc(region)} price <span aria-hidden="true">/</span> ${esc(GF.STATUS[r.status].label)}</p><p class="sr-row"><b>${esc(g.title)}</b> <b class="sr-amt">${amount}</b></p><div class="sr-body">${t.cite ? `<p>${esc(t.cite)}</p>` : ''}<p>${esc(t.note)}</p></div></div>${r.evidence ? `<a href="${esc(r.evidence)}" target="_blank" rel="noopener">Source: ${esc(srcHost(r.evidence))} ↗</a>` : ''}</li>`;
 }
 // Insights: figures first, because game pages mention their place in them.
@@ -400,7 +402,7 @@ function gamePage(g) {
   const rows = g.releases.map((r) => {
     const f = GF.priceFacts(g, r.currency);
     const when = r.status === 'not-released' ? '—' : esc(r.date || '—');
-    const price = r.status === 'not-released' ? 'Not released' : f.amount == null ? 'Unknown' : fmt(f.amount, r.currency);
+    const price = r.status === 'not-released' ? 'Not released' : f.amount == null ? 'Not confirmed yet' : fmt(f.amount, r.currency);
     const today = f.adjusted ? fmt(f.adjusted.value, r.currency) : '—';
     const hrs = f.hours ? `${f.hours.hours.toFixed(1)}h` : '—';
     return `<tr${h && h.release === r ? ' class="mg-on"' : ''}><th scope="row">${GF.FLAG[r.currency]} ${esc(r.regionName)}</th><td>${when}</td><td>${price}</td><td>${chip(r.status)}</td><td>${today}</td><td>${hrs}</td></tr>`;
@@ -414,7 +416,7 @@ function gamePage(g) {
         : `<b>${esc(g.title)}</b> launched ${whereOf(h.release)} in ${relYear} at <b>${fmt(h.amount, h.cur)}</b>${evTag}.`) +
       (h.adjusted ? ` That is about <b class="now">${fmt(h.adjusted.value, h.cur)}</b> in ${esc(h.adjusted.targetPeriod)} money` + (h.hours ? `, or <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '.')
         : (h.hours ? ` That was <b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${h.cur === 'USD' ? 'US' : 'UK'} hourly wage of the time.` : '')) + `</p>`
-    : `<p class="gf-answer">We have not found the ${g.releases.some((r) => r.currency === 'USD' && r.status !== 'not-released') ? 'US' : 'UK'} launch price for <b>${esc(g.title)}</b> yet.${g.releases.some((r) => r.currency === 'JPY' && r.amount != null) ? ' The Japanese launch price is in the table below.' : ''}</p>`;
+    : `<p class="gf-answer">We haven’t confirmed the ${g.releases.some((r) => r.currency === 'USD' && r.status !== 'not-released') ? 'US' : 'UK'} launch price for <b>${esc(g.title)}</b> yet.${g.releases.some((r) => r.currency === 'JPY' && r.amount != null) ? ' The Japanese launch price is in the table below.' : ''}</p>`;
   // The question people type into Google, answered straight underneath. One release year and one figure, so it never claims more than the answer does.
   const question = `How much did ${g.title} cost ${h && h.observedLater ? 'new' : 'in ' + relYear}?`;
   const calc = ['USD', 'GBP', 'JPY'].map((c) => {
@@ -424,12 +426,12 @@ function gamePage(g) {
     return `<li>${fmt(f.amount, c)} × ${a.targetIndex} (${esc(a.targetPeriod)}) ÷ ${a.baseIndex} (${f.year} annual average) = <b>${fmt(a.value, c)}</b> ${GF.nearest(c)}. <span class="calc-src">${esc(a.publisher)}, ${esc(a.series)}.</span></li>`;
   }).join('');
   const hoursNotes = ['USD', 'GBP'].map((c) => { const f = GF.priceFacts(g, c); return f.hours ? `<li>${c === 'USD' ? 'US' : 'UK'}: ${fmt(f.amount, c)} ÷ ${GF.SYMBOL[c]}${f.hours.wage.toFixed(2)} an hour (${f.year}) = ${f.hours.hours.toFixed(1)} hours. <span class="calc-src">${esc(f.hours.measure)} — ${esc(f.hours.publisher)}.</span></li>` : ''; }).join('');
-  const evidence = g.releases.filter((r) => r.evidence || r.status !== 'estimated').map((r) => sourceReceipt(g, r)).join('');
+  const evidence = g.releases.filter((r) => r.evidence || (r.status !== 'estimated' && !r.guess)).map((r) => sourceReceipt(g, r)).join('');
   const frs = franchisesFor(g);
   const similar = GAMES.filter((x) => x.platform === g.platform && x.id !== g.id && Math.abs(x.year - g.year) <= 1).sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title)).slice(0, 6);
   const desc = h
     ? `${g.title} (${p.name}, ${relYear}) ${h.observedLater ? `was priced at ${fmt(h.amount, h.cur)} in ${h.year}` : `launched at ${fmt(h.amount, h.cur)}`}${h.adjusted ? ` — about ${fmt(h.adjusted.value, h.cur)} in ${h.adjusted.targetPeriod} money` : ''}. Launch prices by region, inflation-adjusted values and hours of work to buy it.`
-    : `${g.title} (${p.name}, ${g.year}): release details on Gameflation. Launch price evidence still needed.`;
+    : `${g.title} (${p.name}, ${g.year}): when it came out, and its launch prices so far. We only show prices we have a source for.`;
   const fit = (t) => (t.length + 13 <= 62 ? t + ' | Gameflation' : t);
   const titleTag = fit(h && h.adjusted ? `${g.title} (${p.name}) price in ${h.observedLater ? h.year : relYear}: ${fmt(h.amount, h.cur)}, now ${fmt(h.adjusted.value, h.cur)}` : `${g.title} (${p.name}, ${g.year}) launch price`);
   const body = `${crumbs(trail)}
@@ -446,7 +448,7 @@ function gamePage(g) {
   </div>
   <h2 class="px mg-rule">Launch prices by territory</h2>
   <div class="gf-table-wrap"><table class="gf-table mg-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
+  <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Every price shown has a source. Where we haven’t confirmed one yet, we say so.</p>
 ${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.name), platform: g.platform, slide: 12 })}
   ${fullSetBlock(g)}
   <details class="gf-details"><summary>How it is calculated</summary><div>
@@ -506,7 +508,7 @@ function gameCards(list) {
   const mixed = list.some((x) => x.platform !== list[0].platform);
   return `<ul class="gc-grid">${list.map((g) => {
     const h = headline(g);
-    const price = h ? `${fmt(h.amount, h.cur)}${h.adjusted ? ` → <b>${fmt(h.adjusted.value, h.cur)}</b> today` : ''}` : 'US price not found yet';
+    const price = h ? `${fmt(h.amount, h.cur)}${h.adjusted ? ` → <b>${fmt(h.adjusted.value, h.cur)}</b> today` : ''}` : 'US price not confirmed yet';
     return `<li><a class="gc" href="/games/${g.id}/"><div class="gc-art">${art(g, false)}</div><span class="gc-t">${esc(g.title)}</span><span class="gc-m">${g.year}${mixed ? ' · ' + esc(PLAT[g.platform].name) : ''}</span><span class="gc-p">${price}</span>${h && h.status !== 'estimated' ? chip(h.status) : ''}</a></li>`;
   }).join('')}</ul>`;
 }
@@ -524,7 +526,7 @@ function consolePage(p) {
 <p class="gf-actions"><a class="share-btn" href="/?tab=byConsole&amp;console=${p.key}">Browse with filters</a></p>
 ${hubHardware(p)}
 ${gameCards(list)}
-<p class="gf-note">Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
+<p class="gf-note">Every price shown has a source. Where we haven’t confirmed one yet, we say so. <a href="/about/methodology/">How the figures are worked out</a>.</p>
 ${STORE.recs({ key: p.key, platform: p.key, max: 3 })}`;
   const ld = { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `${p.fullName} game prices`, url: SITE + url }] };
   return shell({ title: `${p.name} game prices then and now (${list.length} games) | Gameflation`, description: `Launch prices of ${list.length} ${p.fullName} games in dollars, pounds and yen, adjusted for inflation with official price indices.`, canonical: url, body, jsonld: ld });
@@ -701,7 +703,7 @@ ${hw.length ? `<h2>Consoles launched in ${y}</h2>${hwCards(hw, true)}${hw.some((
 <h2>Games released in ${y}</h2>
 ${gameCards(list)}
 ${INSIGHT_DATA.years.some((x) => x.year === y) ? `<p>See where ${y} sits in <a href="/insights/#prices-over-time">game prices over time</a>.</p>` : ''}
-<p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Launch prices are the typical price for the platform and year unless a source is shown. <a href="/about/methodology/">How the figures are worked out</a>.</p>
+<p class="gf-note">The year is the game's first release in the catalogue; other territories can differ and are listed on each game page. Every price shown has a source. Where we haven’t confirmed one yet, we say so. <a href="/about/methodology/">How the figures are worked out</a>.</p>
 <p class="gf-pager">${prev ? `<a class="share-btn" href="/years/${prev}/">← ${prev}</a>` : '<span></span>'}<a class="share-btn" href="/years/">All years</a>${next ? `<a class="share-btn" href="/years/${next}/">${next} →</a>` : '<span></span>'}</p>`;
   return shell({ title: `Video game prices in ${y}: what games cost then and now | Gameflation`, description: `What ${list.length} games released in ${y} cost at launch${usd.length ? `, on average ${fmt(Math.round(avg(usd.map((f) => f.amount)) * 100) / 100, 'USD')} in the US,` : ''} and what that comes to in today's money. NES to PlayStation, adjusted with official price indices.`, canonical: url, body,
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbsLd(trail), { '@type': 'CollectionPage', name: `Video game prices in ${y}`, url: SITE + url }] } });

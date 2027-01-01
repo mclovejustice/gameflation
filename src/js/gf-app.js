@@ -164,7 +164,7 @@ function gfCalcDetails(game) {
   const notes = (game.releases || []).filter(r => r.status !== 'estimated' || r.evidence).map(r =>
     `<li><b>${r.currency}:</b> ${GF.esc(r.note || '')}${r.evidence ? ` <a href="${GF.esc(r.evidence)}" target="_blank" rel="noopener">Source</a>` : ''}</li>`).join('');
   return `<details class="calc-details"><summary>How this is calculated</summary><ul>${rows || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}</ul>
-    <p>Only the year is known for most launches, so the launch year's annual average index is used. Launch prices are the typical price for the platform and year unless a source is shown.</p>${notes ? `<ul>${notes}</ul>` : ''}
+    <p>Only the year is known for most launches, so the launch year's annual average index is used. Every price shown has a source. Where we haven’t confirmed one yet, we say so.</p>${notes ? `<ul>${notes}</ul>` : ''}
     <p><a href="/about/methodology/">Methodology and sources</a></p></details>`;
 }
 function openCatalogueModal(game) {

@@ -62,10 +62,11 @@ function compute({ GF, GAMES, HW, PLAT, franchises }) {
     return { key: p.key, name: p.name, hw: p.hw, year: y, price: p.hw.origUSD, game: e.avg, n: e.n, then: p.hw.origUSD + 3 * e.avg, hwAdj: a.exact, gamesAdj: 3 * e.adj, now: a.exact + 3 * e.adj, hours: p.hw.origUSD / h.wage + 3 * e.hours };
   }).filter(Boolean).sort((a, b) => b.now - a.now);
   for (const G of gens) { const s = start.filter((x) => G.plats.includes(x.key)); G.start = s.length ? avg(s.map((x) => x.hours)) : null; G.startNow = s.length ? avg(s.map((x) => x.now)) : null; G.startN = s.length; }
-  const fr = franchises.map((f) => {
+  // A series needs four sourced prices before we say anything about how it changed.
+  const fr = franchises.filter((f) => f.games.filter((e) => e.usd).length >= 4).map((f) => {
     const pts = f.games.filter((e) => e.usd).map((e) => { const a = GF.adjust(e.usd, 'USD', e.year); return { title: e.title, year: e.year, usd: e.usd, adj: a ? a.exact : e.usd, est: !SOURCED.has(e.usdStatus), art: e.art || null, ref: e.ref || null }; }).sort((a, b) => a.year - b.year);
     return { slug: f.slug, name: f.name, pts, first: pts[0], last: pts[pts.length - 1], peak: pts.reduce((a, b) => (b.adj > a.adj ? b : a)) };
-  }).filter((f) => f.pts.length >= 4);
+  });
   return { S, rows, home, years, ukYears, decades, modern, plats, genres, publishers, gens, expensive, cd, cdAll, ratio, start, fr, facts: FACTS };
 }
 
@@ -181,11 +182,11 @@ function render(ctx, D) {
     const F = D.fr, cheaper = F.filter((f) => f.last.adj < f.first.adj), def = F.find((f) => f.slug === 'super-mario') || F[0], drop = [...F].sort((a, c) => a.last.adj / a.first.adj - c.last.adj / c.first.adj)[0];
     add({ id: 'franchise-prices', nav: 'Franchise prices', q: 'How have video game franchise prices changed over time?',
       alt: `${def.name}: from ${w(def.first.adj)} in today's money for ${def.first.title} (${def.first.year}) to ${w(def.last.adj)} for ${def.last.title} (${def.last.year})`,
-      a: `Most series got cheaper. In ${b(`${cheaper.length} of the ${F.length}`)} franchises we follow, the newest game costs less in today’s money than the first one did.`,
+      a: `${cheaper.length > F.length / 2 ? 'Most series got cheaper. ' : ''}In ${b(`${cheaper.length} of the ${F.length}`)} series with enough sourced prices, the newest one we can price costs less in today’s money than the first.`,
       t: [`<a href="/franchises/${esc(drop.slug)}/">${esc(drop.name)}</a> fell furthest, from ${w(drop.first.adj)} for <i>${esc(drop.first.title)}</i> in ${drop.first.year} to ${w(drop.last.adj)} for <i>${esc(drop.last.title)}</i> in ${drop.last.year}. ${when(def.peak !== def.last, `<a href="/franchises/${esc(def.slug)}/">${esc(def.name)}</a> peaked at ${w(def.peak.adj)} with <i>${esc(def.peak.title)}</i> in ${def.peak.year}.`)}`,
-        `Pick a series above to see its own line. Some prices, mostly after 2008, are estimates: the usual price of a new game on that machine at the time, not one we have a source for. The table marks them.`],
+        `Pick a series above to see its own line. Only prices with a source are used, so some games are missing from the lines until we confirm theirs.`],
       table: table(['Franchise', 'First game', NOW, 'Newest game', NOW, 'Change'], F.map((f) => [`<a href="/franchises/${esc(f.slug)}/">${esc(f.name)}</a>`, `${esc(f.first.title)}, ${f.first.year}: ${$(f.first.usd)}${f.first.est ? ' (est.)' : ''}`, w(f.first.adj), `${esc(f.last.title)}, ${f.last.year}: ${$(f.last.usd)}${f.last.est ? ' (est.)' : ''}`, w(f.last.adj), (f.last.adj < f.first.adj ? '−' : '+') + Math.abs(Math.round((f.last.adj / f.first.adj - 1) * 100)) + '%'])),
-      m: `This is the one question here that uses estimated prices, because most games from after 2008 have only an estimate so far. Of the ${F.length} newest games, ${F.filter((f) => f.last.est).length} are estimates. Games from 2026 are shown at their own price, with no adjustment. Remakes and handheld games are included where they are part of the series.` });
+      m: `Only series with at least four sourced US prices are here, and the first and newest games are the first and newest we have a source for. Games from 2026 are shown at their own price, with no adjustment. Remakes and handheld games are included where they are part of the series.` });
   }
   // 10. Hours of work
   {
@@ -308,7 +309,7 @@ ${s.pic ? `<figure class="in-pic"><img src="${src}" width="${k.w}" height="${k.h
 <p class="in-how">${order.length} questions. Tap one to open it.<button type="button" id="inAll" hidden>Open all</button></p></div>
 ${panels}
 <section class="in-method" id="method" aria-labelledby="h-method"><div class="in-w"><h2 id="h-method">Where the numbers come from</h2>
-<div class="in-t"><p>We hold ${S.all} US launch prices. ${S.n} of them come from an advert, a magazine, a price list or another source you can check, and those are the ones used here. The other ${S.all - S.n} are estimates, and only the franchise question uses any. ${S.byStatus['shop-price'] ? `${S.byStatus['shop-price']} of the sourced prices are what one named shop charged, which could be a few dollars under the official price.` : ''}</p>
+<div class="in-t"><p>We hold ${S.n} US launch prices. Every one comes from an advert, a magazine, a price list or another source you can check, and those are the ones used here. Games whose launch price we haven’t confirmed are left out. ${S.byStatus['shop-price'] ? `${S.byStatus['shop-price']} of the sourced prices are what one named shop charged, which could be a few dollars under the official price.` : ''}</p>
 <p>Today’s money means US prices moved to ${esc(target)} with the official consumer price index. The figures describe the games in our catalogue, which leans towards well-known ones, so they aren’t a survey of every game ever sold. They are launch prices, never what a copy is worth now.</p>
 <p>The page rebuilds itself when a price is added or corrected. <a href="/about/methodology/">Full method and sources</a>, or <a href="/games/">look up a game</a>.</p></div></div></section>
 <script type="application/json" id="inData">${JSON.stringify({ franchise: L['franchise-prices'].sets }).replace(/</g, '\\u003c')}</script>`;

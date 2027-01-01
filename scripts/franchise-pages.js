@@ -69,7 +69,7 @@ module.exports = function makeFranchisePages(ctx) {
     const priced = list.filter((e) => e.usd != null);
     if (priced.length < 2) return '';
     // Every game in the series gets a place. One that never had a US price shows the reason where its bar would be, never a made-up figure.
-    const rows = list, why = (e) => `<li class="fx-c-none"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-why">${esc(e.priceLabel || 'US price not found yet')}</span></li>`;
+    const rows = list, why = (e) => `<li class="fx-c-none"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-why">${esc(e.priceLabel || 'US price not confirmed yet')}</span></li>`;
     const longest = Math.max(...rows.map((e) => e.title.length)); // upright bars only where the names fit under them
     const top = Math.max(...priced.map((e) => e.adj || e.usd)) * 1.04;
     return `<section class="fx-panel fx-chartbox"><h2>What each one really cost</h2><p class="fx-small">US launch price, and the same money in ${esc(target)} terms.</p>
@@ -80,7 +80,7 @@ module.exports = function makeFranchisePages(ctx) {
   function gameCard(e) {
     const g = e.g;
     const img = cover(g, 'fx-g-art', true) || ((e.art && artOk(e.art)) ? `<img class="fx-g-art" src="${esc(encodeURI(e.art))}" alt="${esc(e.title)} cover art" width="${e.artW || 480}" height="${e.artH || 480}" loading="lazy" decoding="async">` : '');
-    const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : `<span>${e.priceLabel ? esc(e.priceLabel) : 'US price not found yet'}</span>`;
+    const price = e.usd != null ? `<b>${money(e.usd)}</b> <span>then</span>${e.adj ? ` · <b class="fx-now">${round(e.adj)}</b> <span>now</span>` : ''}` : `<span>${e.priceLabel ? esc(e.priceLabel) : 'US price not confirmed yet'}</span>`;
     // One block of text per card, so nothing is said twice: the merged write-up (about.json) when there is one, else the
     // editorial paragraph followed by the video story, else whichever of story or short description exists.
     // Entries without a catalogue page carry their own text in franchises.json; `video` is a key in history.json sources.
@@ -111,10 +111,14 @@ ${g ? `<a class="fx-g-more" href="/games/${g.id}/">Full price history</a>` : ''}
     const stats = [
       first ? [money(first.usd), `${first === list[0] ? 'first game' : 'first with a price'}, ${first.year}`, false] : null,
       first && first.adj ? [round(first.adj), "in today's money", true] : null,
-      [String(f.games.length), 'games charted', false],
+      [String(f.games.length), 'games in the series', false],
       f.totalSales && f.totalSales !== 'null' ? [esc(f.totalSales), 'copies sold (reported)', false] : null,
     ].filter(Boolean).map(([v, l, hot]) => `<div class="fx-stat${hot ? ' fx-hot' : ''}"><b>${v}</b><span>${l}</span></div>`).join('');
-    const lede = `${f.games.length} ${esc(f.name)} games from ${list[0].year} to ${list[list.length - 1].year}, each with its US launch price and what that comes to in ${esc(target)} money.${dear && first && dear !== first ? ` Going by the prices listed here, the dearest in real terms was ${esc(dear.title)} (${dear.year}) at ${round(dear.adj)}.` : ''}`;
+    const span = `${f.games.length} ${esc(f.name)} games from ${list[0].year} to ${list[list.length - 1].year}`;
+    const top = dear && first && dear !== first ? ` ${priced.length === list.length ? 'The' : 'Of the ones we can price, the'} dearest in real terms was ${esc(dear.title)} (${dear.year}) at ${round(dear.adj)}.` : '';
+    const lede = priced.length === list.length ? `${span}, each with its US launch price and what that comes to in ${esc(target)} money.${top}`
+      : priced.length ? `${span}. We have a source for the US launch price of ${priced.length} of them, shown here with what it comes to in ${esc(target)} money. The rest stay blank until we find one.${top}`
+      : `${span}. We haven’t confirmed their US launch prices yet, and we only show a price when we have a source for it.`;
     const decades = [...new Set(list.map((e) => Math.floor(e.year / 10) * 10))];
     const more = alsoInCatalogue(f, list);
     const body = `<div class="fx" style="${t.css}">

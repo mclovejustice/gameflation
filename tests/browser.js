@@ -153,7 +153,7 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   ok(/\/consoles\/playstation\//.test(html) && /\/games\/super-mario-bros-nes\//.test(html), 'homepage no-JS links present');
   await nj.goto(BASE + '/games/chrono-trigger-snes/');
   const txt = await nj.locator('main').innerText();
-  ok(/Chrono Trigger/.test(txt) && /Not released/.test(txt) && /\$69\.99/.test(txt), 'game page useful without JS');
+  ok(/Chrono Trigger/.test(txt) && /Not released/.test(txt) && /Not confirmed yet/.test(txt), 'game page useful without JS');
   await nj.screenshot({ path: SHOTS + '/game-nojs.png', fullPage: true });
   await nj.goto(BASE + '/consoles/playstation/'); ok((await nj.locator('.gc-grid li a').count()) === 133, 'console page lists 133 games without JS');
   // 404

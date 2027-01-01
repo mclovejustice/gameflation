@@ -11,7 +11,7 @@ var GF = (function () {
     'documented':   { label: 'Documented',   short: 'Documented',   help: 'Taken from a reliable secondary source that cites the period.' },
     'shop-price':   { label: 'Shop price',   short: 'Shop price',   help: 'What a named shop charged around launch, from its own catalogue or advert. The official price may have been different.' },
     'estimated':    { label: 'Estimated',    short: 'Estimated',    help: 'A typical launch price for the platform and era, not yet checked against evidence.' },
-    'unknown':      { label: 'Unknown',      short: 'Unknown',      help: 'No price evidence yet, so no figure is shown.' },
+    'unknown':      { label: 'Not confirmed yet', short: 'Not confirmed yet', help: 'We have no source for this price yet, so no figure is shown.' },
     'not-released': { label: 'Not released', short: 'Not released', help: 'There was no official release in this market.' }
   };
   var SYMBOL = { USD: '$', GBP: '£', JPY: '¥' };

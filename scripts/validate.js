@@ -17,6 +17,20 @@ function loadData() {
   };
 }
 
+// No guessed price is ever shown (King Daniel, 1 January 2027). The guesses stay in data/ so the price research knows what to look
+// for, but the site is built as if they were not there: "estimated" becomes "unknown", with no figure, until a source is found.
+function hideGuesses(d) {
+  let n = 0;
+  for (const g of d.catalogue.games) for (const r of g.releases) if (r.status === 'estimated') { r.status = 'unknown'; r.amount = null; r.note = null; r.priceType = null; delete r.observed; r.guess = true; n++; }
+  const by = Object.fromEntries(d.catalogue.games.map((g) => [g.id, g]));
+  for (const f of d.franchises) for (const e of f.games) {
+    const r = e.ref && by[e.ref] && by[e.ref].releases.find((x) => x.region === 'US'), own = e.usdStatus === 'estimated';
+    if (r && r.amount != null) { e.usd = r.amount; e.usdStatus = r.status; } else if (own || (r && r.guess)) { e.usd = null; e.usdStatus = 'unknown'; if (!e.ref) n++; }
+  }
+  for (const h of d.hardware) for (const c of ['USD', 'GBP', 'JPY']) if (h['orig' + c] != null && ((h.priceStatus || {})[c] || 'estimated') === 'estimated') { h['orig' + c] = null; h.priceStatus = { ...(h.priceStatus || {}), [c]: 'unknown' }; n++; }
+  return n;
+}
+
 const STATUSES = ['verified', 'documented', 'shop-price', 'estimated', 'unknown', 'not-released'];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -80,7 +94,7 @@ function validate(d) {
   for (const [k, v] of Object.entries(counts)) if (d.expected[k] !== v) err(`count changed: ${k} is ${v}, expected ${d.expected[k]} (update data/expected-counts.json if intended)`);
   return { errors, warnings, counts };
 }
-module.exports = { validate, loadData };
+module.exports = { validate, loadData, hideGuesses };
 if (require.main === module) {
   const r = validate(loadData());
   r.warnings.forEach((w) => console.warn('warning: ' + w));
