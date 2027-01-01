@@ -367,3 +367,4 @@ Unclear or did not work as written:
 2027-01-01 18:19 | GamePro_Issue_095_Volume_08_Number_08_1996-08_IDG_Publishing_US | read (US; few boxes; none for games we need) | 0 | 0
 2027-01-01 18:19 | Computer_and_Video_Games_Issue_169_1995-12_EMAP_Images_GB | read (UK; 67 catalogue matches, none for prices we need) | 0 | 0
 2027-01-01 18:19 | Computer_and_Video_Games_Issue_178_1996-09_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
+2027-01-01 18:21 | Playstation2OfficialMagazineUK033 | read (UK; review boxes; none for games we need) | 0 | 0

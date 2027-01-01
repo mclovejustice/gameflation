@@ -349,7 +349,7 @@
 "Planet_Game_Boy_Issue_03_2000-03_Future_Publishing_GB": {"status": "queued", "date": "2000-03"},
 "Planet_Game_Boy_Issue_04_2000-06_Future_Publishing_GB": {"status": "queued", "date": "2000-06"},
 "Planet_Game_Boy_Summer_2000": {"status": "queued", "date": null},
-"Playstation2OfficialMagazineUK033": {"status": "queued", "date": null},
+"Playstation2OfficialMagazineUK033": {"status": "fully-extracted", "date": null, "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "read (UK; review boxes; none for games we need)"},
 "Total_Game_Boy_Issue_01": {"status": "fully-extracted", "date": null, "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "cache": "1yTsTeZMo5upgxePYRujHRoN2ridWtWUz", "note": "UK; new family; review boxes print PRICE, none needed"},
 "Total_Game_Boy_Issue_02": {"status": "queued", "date": null},
 "Total_Game_Boy_Issue_04": {"status": "queued", "date": null},
