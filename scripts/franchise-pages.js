@@ -153,7 +153,7 @@ var k=s.value,l=li.slice();l.sort(function(a,b){if(k==='az')return a._n<b._n?-1:
 l.forEach(function(e){ul.appendChild(e)});c.textContent=n===li.length?'All '+n+' series':n+' of '+li.length+' series';none.hidden=n>0}
 q.addEventListener('input',run);m.addEventListener('change',run);s.addEventListener('change',run);run()})();</script>`;
     return shell({ title: 'Game franchises | Gameflation', description: 'Price histories for classic game franchises, adjusted for inflation.', canonical: '/franchises/', mainClass: 'gf-main gf-main-wide', scripts: js,
-      body: `<div class="fx-index">${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><p class="gf-answer">${data.franchises.length} series, each with every game's launch price and what it comes to today.</p>${bar}<ul class="fx-cards">${data.franchises.map(card).join('')}</ul><p class="gl-none" id="fxNone" hidden>No series match. Clear the search or pick another maker.</p></div>` });
+      body: `<div class="fx-index">${crumbs([['Home', '/'], ['Franchises', '/franchises/']])}<h1>Franchise price histories</h1><p class="gf-answer">${data.franchises.length} series, each with every game's launch price and what it comes to today. <a href="/insights/#franchise-prices">See how they compare over time</a>.</p>${bar}<ul class="fx-cards">${data.franchises.map(card).join('')}</ul><p class="gl-none" id="fxNone" hidden>No series match. Clear the search or pick another maker.</p></div>` });
   }
   return { page, index, theme, contrast, fanPicks };
 };

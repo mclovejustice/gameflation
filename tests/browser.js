@@ -81,9 +81,12 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   await pf.goto(BASE + '/?tab=explainer'); await pf.waitForTimeout(400);
   ok(/\$156/.test(await pf.locator('#exResult').innerText()) && (await pf.locator('#painList .pain-row').count()) >= 5, 'How it works figures computed');
   if (CHARTJS) {
-    const ch = await newPage(); await ch.goto(BASE + '/?tab=charts'); await ch.waitForTimeout(1500);
-    const drawn = await ch.evaluate(() => [...document.querySelectorAll('#chartsTab canvas')].filter((c) => c.width > 0 && window.Chart && Chart.getChart(c)).length);
-    ok(drawn === 9, `charts drawn: ${drawn}/9`);
+    const ch = await newPage(); await ch.goto(BASE + '/?tab=charts'); await ch.waitForURL('**/insights/');
+    for (let y = 0, H = await ch.evaluate(() => document.documentElement.scrollHeight); y < H; y += 500) { await ch.evaluate((v) => scrollTo(0, v), y); await ch.waitForTimeout(60); }
+    await ch.waitForTimeout(700);
+    const drawn = await ch.evaluate(() => [...document.querySelectorAll('canvas[data-chart]')].filter((c) => c.width > 0 && window.Chart && Chart.getChart(c)).length);
+    ok(drawn === 15, `insights charts drawn: ${drawn}/15`);
+    await ch.selectOption('#inFr', 'sonic-the-hedgehog'); ok(/Sonic/.test(await ch.locator('[data-chart="franchise"]').getAttribute('aria-label')), 'franchise picker redraws');
     ok(ch.errs.length === 0, 'charts no errors: ' + ch.errs.join('; '));
     await ch.screenshot({ path: SHOTS + '/charts.png', fullPage: false });
   }

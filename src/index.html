@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>/* the charts moved to their own page */if(/[?&]tab=charts(&|$)/.test(location.search))location.replace("/insights/")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gameflation — Retro Game Prices Adjusted for Inflation</title>
 <meta name="description" content="What did retro games actually cost? See launch prices for {{GAME_COUNT}} classic NES, SNES, Mega Drive, N64, PlayStation, PS2, GameCube, Xbox, Dreamcast, Saturn and Game Boy games — adjusted for inflation with official price indices in USD, GBP and JPY. Compare how many hours you'd need to work to buy them then vs now.">
@@ -934,14 +935,14 @@ a.tab{display:block;text-decoration:none}
     <button type="button" class="gf-theme" id="gfTheme" aria-label="Switch to light mode" title="Switch to light mode" onclick="gfToggleTheme()"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z"/></svg></button>
     <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
   </div>
-  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/?tab=charts" onclick="return gfNavTab('charts')">Charts</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/?tab=explainer" onclick="return gfNavTab('explainer')">How it works</a><a href="/years/">Years</a><a href="/retro-store/">Gift store</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
+  <nav class="sc-nav" aria-label="Main"><a href="/games/">Games</a><a href="/consoles/">Consoles</a><a href="/handhelds/">Handhelds</a><a href="/franchises/">Franchises</a><a href="/insights/">Insights</a><a href="/?tab=facts" onclick="return gfNavTab('facts')">Fun facts</a><a href="/?tab=explainer" onclick="return gfNavTab('explainer')">How it works</a><a href="/years/">Years</a><a href="/retro-store/">Gift store</a><a href="/compare/">Compare</a><a href="/video-game-inflation-calculator/">Calculator</a><a href="/what-did-your-childhood-cost/">Childhood cost</a></nav>
   <!-- Mobile hamburger nav -->
   <div class="mobile-nav" id="mobileNav">
     <button class="tab" onclick="switchTab('games',this);closeMobileNav()">Games</button>
     <button class="tab" onclick="switchTab('byConsole',this);closeMobileNav()">Games by console</button>
     <button class="tab" onclick="switchTab('consoles',this);closeMobileNav()">Consoles</button>
     <a class="tab" href="/handhelds/">Handhelds</a>
-    <button class="tab" onclick="switchTab('charts',this);closeMobileNav()">Charts</button>
+    <a class="tab" href="/insights/">Insights</a>
     <button class="tab" onclick="switchTab('franchises',this);closeMobileNav()">Franchises</button>
     <button class="tab" onclick="switchTab('facts',this);closeMobileNav()">Fun facts</button>
     <button class="tab" onclick="switchTab('explainer',this);closeMobileNav()">How it works</button>
@@ -1427,90 +1428,6 @@ a.tab{display:block;text-decoration:none}
   </div>
 </div>
 
-<!-- FUN CHARTS TAB -->
-<div id="chartsTab" class="tab-content">
-  <div class="main" style="max-width:900px;margin:0 auto;padding:24px 16px;display:flex;flex-direction:column;gap:40px">
-
-    <!-- Chart 1: Avg price by decade -->
-    <div class="chart-card">
-      <div class="chart-title">Average game price by decade</div>
-      <div class="chart-sub">Average US launch price of catalogue games by decade, and the same prices in {{CPI_TARGET}} money (US CPI-U).</div>
-      <div class="chart-legend">
-        <span class="legend-item"><span class="legend-box" style="background:var(--chart-1)"></span>Nominal price</span>
-        <span class="legend-item"><span class="legend-line" style="border-color:var(--chart-2)"></span>Today's equivalent</span>
-      </div>
-      <div style="position:relative;width:100%;height:280px"><canvas id="chart-decade" role="img" aria-label="Average game prices by decade, nominal vs inflation adjusted"></canvas></div>
-    </div>
-
-    <!-- Chart 2: Hours worked to buy -->
-    <div class="chart-card">
-      <div class="chart-title">Hours of work to buy a new game</div>
-      <div class="chart-sub">Average hours of work to buy a catalogue game in each year: US launch price ÷ BLS average hourly earnings; UK launch price ÷ ONS median hourly pay (from 1997).</div>
-      <div class="chart-legend">
-        <span class="legend-item"><span class="legend-box" style="background:var(--chart-2)"></span>USA</span>
-        <span class="legend-item"><span class="legend-box" style="background:var(--chart-3)"></span>UK</span>
-      </div>
-      <div style="position:relative;width:100%;height:280px"><canvas id="chart-hours" role="img" aria-label="Hours of work needed to buy a game by year"></canvas></div>
-    </div>
-
-    <!-- Chart 3: Price by genre -->
-    <div class="chart-card">
-      <div class="chart-title">Average launch price by genre</div>
-      <div class="chart-sub">Average US launch price for each genre with at least five priced games in the catalogue.</div>
-      <div style="position:relative;height:380px"><canvas id="chart-genre" role="img" aria-label="Average launch price by genre horizontal bar chart"></canvas></div>
-    </div>
-
-    <!-- Chart 4: Publisher comparison -->
-    <div class="chart-card">
-      <div class="chart-title">Average launch price by publisher</div>
-      <div class="chart-sub">Average US launch price for publishers with at least six priced games in the catalogue.</div>
-      <div style="position:relative;height:320px"><canvas id="chart-publisher" role="img" aria-label="Average launch price by publisher"></canvas></div>
-    </div>
-
-    <!-- Chart 5: Most expensive inflation adjusted -->
-    <div class="chart-card">
-      <div class="chart-title">Most expensive catalogue games in today's money</div>
-      <div class="chart-sub">The twelve catalogue games with the highest US launch price in today's money (US CPI-U).</div>
-      <div style="position:relative;height:420px"><canvas id="chart-expensive" role="img" aria-label="Most expensive retro games adjusted for inflation"></canvas></div>
-    </div>
-
-    <!-- Chart 6: Console avg price -->
-    <div class="chart-card">
-      <div class="chart-title">Average game price per console</div>
-      <div class="chart-sub">Average US launch price of the games in each console library, then and in today's money.</div>
-      <div class="chart-legend">
-        <span class="legend-item"><span class="legend-box" style="background:var(--chart-1)"></span>Nominal</span>
-        <span class="legend-item"><span class="legend-box" style="background:var(--chart-2)"></span>Today (adjusted)</span>
-      </div>
-      <div style="position:relative;width:100%;height:320px"><canvas id="chart-console" role="img" aria-label="Average game price per console nominal vs adjusted"></canvas></div>
-    </div>
-
-    <!-- Chart 7: Console vs games ratio -->
-    <div class="chart-card">
-      <div class="chart-title">How many games could you buy for the price of the console?</div>
-      <div class="chart-sub">Console launch price divided by the average US launch price of its games in the catalogue.</div>
-      <div style="position:relative;height:420px"><canvas id="chart-ratio" role="img" aria-label="Number of games you could buy for the price of each console"></canvas></div>
-    </div>
-
-    <!-- Chart 8: Price scatter by year -->
-    <div class="chart-card">
-      <div class="chart-title">Game prices over time</div>
-      <div class="chart-sub">Every catalogue game with a US launch price, plotted by year.</div>
-      <div style="position:relative;width:100%;height:320px"><canvas id="chart-scatter" role="img" aria-label="Scatter plot of all game prices by launch year"></canvas></div>
-    </div>
-
-    <!-- Chart 9: What $50 bought across eras -->
-    <div class="chart-card">
-      <div class="chart-title">What did $50 buy in each era?</div>
-      <div class="chart-sub">How many average-priced catalogue games $50 bought in that year, and what that $50 is worth today (US CPI-U).</div>
-      <div style="position:relative;width:100%;height:260px"><canvas id="chart-fifty" role="img" aria-label="Purchasing power of 50 dollars in each gaming era"></canvas></div>
-    </div>
-
-  </div>
-</div>
-
-
-
 <div id="franchisesTab" class="tab-content">
   <div class="main" style="padding:24px 12px 40px">
     <div style="max-width:1000px;margin:0 auto 20px">
@@ -1718,18 +1635,14 @@ const CONSOLE_COLORS={'NES':'#8b1a00','SNES':'#6a0080','Mega Drive':'#001a8b','N
 
 
 
-let chartsInited=false;
-// Charts read their colours from the theme, so they are redrawn when it changes.
-document.addEventListener('gfthemechange',()=>{if(chartsInited)initFunCharts();});
 function switchTab(tab,btn){
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
   document.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));
   btn.classList.add('active');
   document.querySelectorAll(`.tab[onclick*="switchTab('${tab}'"]`).forEach(t=>t.classList.add('active'));
-  const map={games:'gamesTab',byConsole:'byConsoleTab',consoles:'consolesTab',charts:'chartsTab',franchises:'franchisesTab',facts:'factsTab',explainer:'explainerTab'};
+  const map={games:'gamesTab',byConsole:'byConsoleTab',consoles:'consolesTab',franchises:'franchisesTab',facts:'factsTab',explainer:'explainerTab'};
   document.getElementById(map[tab]).classList.add('active');
   document.getElementById('controls').style.display=tab==='games'?'flex':'none';
-  if(tab==='charts'&&!chartsInited){chartsInited=true;setTimeout(initFunCharts,50);}
   if(tab==='franchises'){franchisesInited=false;renderFranchises();}
   if(tab==='facts')renderFacts();
   // Push URL state — but not if we're in the middle of restoring from URL
@@ -2395,6 +2308,14 @@ function renderFranchiseCards(list){
   });
 }
 
+function gfChartLib(done){
+  if(typeof Chart!=='undefined'){requestAnimationFrame(done);return;}
+  const s=document.createElement('script');
+  s.src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js';
+  s.onload=done;
+  s.onerror=()=>{const w=document.querySelector('.fr-chart-wrap');if(w)w.style.display='none';};
+  document.head.appendChild(s);
+}
 let frChartInst=null;
 function openFranchiseModal(fr){
   if(!fr) return;
@@ -2488,10 +2409,11 @@ function openFranchiseModal(fr){
       <div class="fr-facts">${factsHtml}</div>
     </div>`;
 
-  // Build the chart once DOM is ready
-  requestAnimationFrame(()=>{
+  // The chart library is only fetched when a franchise is opened; the price table below it works without.
+  const frCanvas=document.getElementById('frChart');
+  gfChartLib(()=>{
     const canvas=document.getElementById('frChart');
-    if(!canvas||typeof Chart==='undefined') return;
+    if(!canvas||canvas!==frCanvas||typeof Chart==='undefined') return;
     if(frChartInst){frChartInst.destroy();frChartInst=null;}
     const labels=fr.games.map(g=>g.t.length>22?g.t.substring(0,20)+'…':g.t);
     const nomData=fr.games.map(g=>g.usd||null);
@@ -2883,27 +2805,6 @@ document.addEventListener('DOMContentLoaded',()=>{
     if((urlTab||urlConsole||urlQ||urlPlatform||urlEra)&&!urlGame&&!urlFranchise) gfShowTabContent(false);
   },200);
 });
-</script>
-<script>
-// Chart.js CDN with fallback message if unavailable
-(function(){
-  const s=document.createElement('script');
-  s.src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js';
-  s.onerror=function(){
-    // CDN failed — show a friendly note inside the charts tab
-    document.querySelectorAll('.chart-card').forEach(card=>{
-      if(!card.querySelector('.chart-cdn-error')){
-        const note=document.createElement('div');
-        note.className='chart-cdn-error';
-        note.style.cssText='padding:16px;color:var(--text3);font-size:var(--font-size-small);text-align:center;letter-spacing:0';
-        note.textContent='Chart.js could not be loaded. Check your connection and reload.';
-        card.appendChild(note);
-      }
-    });
-    chartsInited=false; // allow retry on next tab visit
-  };
-  document.head.appendChild(s);
-})();
 </script>
 <style>.gf-top{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#FF8A3D;color:#120B22;border:2px solid #120B22;border-radius:0;box-shadow:4px 4px 0 #120B22;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .18s,transform .18s,visibility .18s;-webkit-tap-highlight-color:transparent}.gf-top.on{opacity:1;visibility:visible;transform:none}.gf-top:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #120B22}.gf-top:focus-visible{outline:3px solid #F7C948;outline-offset:2px}.gf-top svg{width:22px;height:22px;display:block}body.scroll-locked .gf-top{display:none}@media(prefers-reduced-motion:reduce){.gf-top{transition:none}}@media print{.gf-top{display:none}}</style>
 <button type="button" class="gf-top" id="gfTop" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 3 13h6v7h6v-7h6z" fill="currentColor"/></svg></button>

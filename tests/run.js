@@ -73,7 +73,7 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       depth++;
     }
     const tabs = Object.keys(at).filter((k) => /Tab$/.test(k)), panels = Object.keys(at).filter((k) => /^consolePanel-/.test(k));
-    assert(tabs.length >= 7 && panels.length >= 14, 'tabs or panels missing');
+    assert(tabs.length >= 6 && panels.length >= 14, 'tabs or panels missing');
     assert.deepStrictEqual(tabs.filter((k) => at[k] !== at.gamesTab), []);
     assert.deepStrictEqual(panels.filter((k) => at[k] !== at.byConsoleTab + 1), []);
   });
@@ -102,7 +102,43 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     }
     assert(/Gifts by franchise/.test(fs.readFileSync(path.join(DIST, 'retro-store', 'index.html'), 'utf8')), 'the store does not link to the gift pages');
   });
-  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1 + giftPages)); // + 1: retro store, plus its gift pages by franchise
+  t('sitemap lists every game, console, handheld, franchise, year, tool and match-up page', () => assert.strictEqual(locs.length, 1 + games.length + data.platforms.length + data.franchises.length + 4 + yearSet.length + 1 + 3 + pairs.length + 1 + hwPages + 1 + giftPages + 1)); // + 1: Insights. + 1: retro store, plus its gift pages by franchise
+  // ---------- Insights ----------
+  {
+    const IP = require('../scripts/insights-page'), I = IP.compute({ GF, GAMES: games, HW: data.hardware, PLAT: Object.fromEntries(data.platforms.map((p) => [p.key, p])), franchises: data.franchises });
+    const ih = fs.readFileSync(path.join(DIST, 'insights', 'index.html'), 'utf8'), home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8'), spec = JSON.parse(ih.match(/id="inData">([\s\S]*?)<\/script>/)[1]);
+    const text = ih.slice(ih.indexOf('<main'), ih.indexOf('id="inData"')), ids = [...text.matchAll(/<section class="in-s" id="([^"]+)"/g)].map((m) => m[1]).filter((x) => x !== 'method');
+    const sourced = games.map((g) => GF.priceFacts(g, 'USD')).filter((f) => f.amount != null && f.adjusted && ['verified', 'documented', 'shop-price'].includes(f.status));
+    t('insights: one question per section, each with its own answer, chart, table, method note and share link', () => {
+      assert.strictEqual(ids.length, 14); assert.strictEqual(new Set(ids).size, 14);
+      for (const id of ids) { const a = text.indexOf(`id="${id}"`), sec = text.slice(a, text.indexOf('</section>', a)); for (const x of ['<h2', 'class="in-a"', 'data-chart="', '<table', 'class="gf-note"', 'class="in-share"']) assert(sec.includes(x), id + ' lacks ' + x); assert(text.includes(`href="#${id}"`), id + ' is not in the jump menu'); }
+      assert.strictEqual((text.match(/<h1/g) || []).length, 1);
+      [...text.matchAll(/data-chart="([^"]+)"/g)].forEach((m) => assert(spec[m[1]], 'no data for chart ' + m[1]));
+    });
+    t('insights: no broken figures in the text', () => assert(!/NaN|undefined|null|Infinity|\$\{|\$-|>\s*hours</.test(text.replace(/aria-label="[^"]*"/g, ''))));
+    t('insights: only sourced prices are counted, and the count shown is right', () => { assert.strictEqual(I.S.n, sourced.length); assert(text.includes(`<b>${sourced.length}</b> US launch prices`)); assert(I.rows.every((r) => r.status !== 'estimated')); });
+    t('insights: averages, medians and adjusted prices match a separate sum from the catalogue', () => {
+      const y94 = sourced.filter((f) => f.year === 1994), a = y94.reduce((s, f) => s + f.amount, 0) / y94.length, j = y94.reduce((s, f) => s + f.amount * data.cpi.USD.target.value / data.cpi.USD.annual['1994'], 0) / y94.length, got = I.years.find((y) => y.year === 1994);
+      assert(Math.abs(got.avg - a) < 1e-9 && Math.abs(got.adj - j) < 1e-6 && got.n === y94.length);
+      const srt = y94.map((f) => f.amount).sort((p, q) => p - q), mid = srt.length % 2 ? srt[(srt.length - 1) / 2] : (srt[srt.length / 2 - 1] + srt[srt.length / 2]) / 2; assert(Math.abs(got.median - mid) < 1e-9);
+      const s = I.start.find((x) => x.key === 'snes'); assert(Math.abs(s.then - (199 + 3 * s.game)) < 1e-9);
+      assert(Math.abs(I.modern.find((m) => m.id === 'mario-kart-world').hours - 79.99 / 31.35) < 1e-9);
+    });
+    t('insights: the chart, the table and the sentence give the same figure', () => {
+      assert.deepStrictEqual(spec.console.series[1].data, [...I.plats].sort((a, b) => b.adj - a.adj).map((p) => Math.round(p.adj)));
+      const top = I.expensive[0], sec = text.slice(text.indexOf('id="most-expensive-games"'), text.indexOf('</section>', text.indexOf('id="most-expensive-games"')));
+      assert.strictEqual(spec.top.series[0].data[0], Math.round(top.adj)); assert((sec.match(new RegExp('\\$' + Math.round(top.adj) + '(?!\\d)', 'g')) || []).length >= 3);
+    });
+    t('insights: small samples stay out', () => { assert(I.genres.every((g) => g.n >= 8) && I.publishers.every((p) => p.n >= 8) && I.years.every((y) => y.n >= 7) && I.cd.every((x) => x.cn >= 4 && x.dn >= 4) && I.start.every((x) => x.n >= 5)); });
+    t('insights: no gift or affiliate links', () => assert(!/retro-store|amazon\.|sponsored|etsy\./.test(text)));
+    t('insights: its own links and anchors all work', () => { const bad = [...text.matchAll(/href="(\/[^"#]*)(#[^"]*)?"/g)].map((m) => m[1]).filter((u) => !exists(u)); assert.deepStrictEqual(bad, []); [...text.matchAll(/href="#([^"]+)"/g)].forEach((m) => assert(text.includes(`id="${m[1]}"`), m[1])); });
+    t('links to Insights sections from other pages point at sections that exist', () => { const back = {}; for (const u of locs) { if (u === '/insights/' || u.startsWith('/retro-store/')) continue; const h = fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); for (const m of h.matchAll(/\/insights\/#([a-z0-9-]+)/g)) { assert(ids.includes(m[1]), u + ' -> ' + m[1]); back[m[1]] = 1; } } assert(Object.keys(back).length >= 7, Object.keys(back).join()); });
+    t('Charts became Insights in both menus, and the old address leads there', () => {
+      for (const h of [ih, home]) { assert(/href="\/insights\/"[^>]*>Insights</.test(h)); assert(!/>Charts</.test(h)); assert(h.indexOf('>Franchises<') < h.indexOf('>Insights<') && h.indexOf('>Insights<') < h.indexOf('>Fun facts<')); }
+      assert(!/id="chartsTab"|initFunCharts/.test(home)); assert(/tab=charts.*location\.replace\("\/insights\/"\)/.test(home));
+      const toml = fs.readFileSync(path.join(__dirname, '..', 'netlify.toml'), 'utf8'); assert(/query = \{tab = "charts"\}\s+to = "\/insights\/"/.test(toml));
+    });
+  }
   t('no page is larger than the 2 MB of HTML Googlebot reads', () => {
     const big = []; (function walk(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) walk(p); else if (/\.html$/.test(f.name) && fs.statSync(p).size > 2050000) big.push(p + ' ' + fs.statSync(p).size); } })(DIST);
     assert.deepStrictEqual(big, []);
