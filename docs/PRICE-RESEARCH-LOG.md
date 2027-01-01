@@ -294,3 +294,4 @@ Unclear or did not work as written:
 2027-01-01 10:26 | game-pro-issue-080-march-1996 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 10:26 | computer-entertainer-8-9 | read (US; review MSR lines; none for games we need) | 0 | 0
 2027-01-01 12:23 | game-pro-issue-75-october-1995_202308 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 12:23 | game-pro-issue-14-september-1990 | read (US; review boxes; none for games we need) | 0 | 0

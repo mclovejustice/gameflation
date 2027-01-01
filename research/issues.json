@@ -789,7 +789,7 @@
 "game-pro-issue-135-december-1999_202301": {"status": "fully-extracted", "date": "1999-12", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 11, "note": "read (US; holiday shopping guide and review boxes)"},
 "game-pro-issue-137-february-2000": {"status": "no-relevant-content", "date": "2000-02", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review boxes; priced boxes are for games we do not need)"},
 "game-pro-issue-139-april-2000": {"status": "fully-extracted", "date": "2000-04", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 5, "note": "read (US; review boxes)"},
-"game-pro-issue-14-september-1990": {"status": "queued", "date": "1990-09"},
+"game-pro-issue-14-september-1990": {"status": "fully-extracted", "date": "1990-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Review boxes read; none for games we need"},
 "game-pro-issue-141-june-2000": {"status": "fully-extracted", "date": "2000-06", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 2, "note": "read (US; review boxes; Perfect Dark box prints 69.95 but LA Times June 2000 says 60, held)"},
 "game-pro-issue-142-july-2000": {"status": "fully-extracted", "date": "2000-07", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (US; review boxes; other boxes are for games we do not need)"},
 "game-pro-issue-143-august-2000": {"status": "fully-extracted", "date": "2000-08", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (US; review boxes; Spec Ops: Stealth Patrol held, text says 9.99 and box scans as 559.99)"},
