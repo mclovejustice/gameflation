@@ -1856,5 +1856,29 @@
   "source": "GamePro (US) issue 161, February 2002, review box",
   "url": "https://archive.org/details/game-pro-issue-161-february-2002",
   "note": "Price printed in the magazine's review box (published by Microsoft, $49.99) within about three months of the US launch."
+ },
+ {
+  "title": "Mario Kart: Super Circuit",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 157, October 2001, review box",
+  "url": "https://archive.org/details/game-pro-issue-157-october-2001",
+  "note": "Price printed in the magazine's review box (by Nintendo, \"$29.99, Available August\") around the US launch."
+ },
+ {
+  "title": "Advance Wars",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 157, October 2001, review box",
+  "url": "https://archive.org/details/game-pro-issue-157-october-2001",
+  "note": "Price printed in the magazine's review box (by Nintendo, $29.99) around the US launch."
  }
 ]

@@ -802,7 +802,7 @@
 "game-pro-issue-15-october-1990": {"status": "fully-extracted", "date": "1990-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; none for games we need"},
 "game-pro-issue-152-may-2001": {"status": "queued", "date": "2001-05"},
 "game-pro-issue-156-september-2001-1": {"status": "fully-extracted", "date": "2001-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "review boxes and adverts read; no needed price"},
-"game-pro-issue-157-october-2001": {"status": "queued", "date": "2001-10"},
+"game-pro-issue-157-october-2001": {"status": "fully-extracted", "date": "2001-10", "last": "2027-01-01", "tries": 1, "accepted": 2, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review boxes; Mario Kart Super Circuit, Advance Wars)"},
 "game-pro-issue-158-november-2001": {"status": "fully-extracted", "date": "2001-11", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 1, "note": "read (US; review boxes; other boxes for games already sourced or not in catalogue)"},
 "game-pro-issue-159-december-2001": {"status": "fully-extracted", "date": "2001-12", "last": "2027-01-01", "tries": 1, "accepted": 3, "tool": "layout-1", "requests": 2.0, "minutes": 5.0, "note": "holiday issue; review boxes"},
 "game-pro-issue-160-january-2002": {"status": "fully-extracted", "date": "2002-01", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 4, "note": "read (US; review boxes; no price found for Dead or Alive 3, Crash Bandicoot: The Wrath of Cortex, Agent Under Fire)"},

@@ -46272,13 +46272,17 @@
      "currency": "USD",
      "date": "2001-08-26",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-157-october-2001",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 157, October 2001, review box",
+     "note": "Price printed in the magazine's review box (by Nintendo, \"$29.99, Available August\") around the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -50474,13 +50478,17 @@
      "currency": "USD",
      "date": "2001-09-10",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-157-october-2001",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 157, October 2001, review box",
+     "note": "Price printed in the magazine's review box (by Nintendo, $29.99) around the US launch.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
