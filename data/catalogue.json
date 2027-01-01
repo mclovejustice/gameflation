@@ -37,12 +37,18 @@
      "currency": "USD",
      "date": "1985-10",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_jun86.pdf",
+     "note": "The newsletter printed a suggested retail price of $29.95 with its review of the game, about 8 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -111,12 +117,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Duck_Hunt"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_jun86.pdf",
+     "note": "The newsletter printed a suggested retail price of $34.95 in its article on the new ways to buy the Nintendo system, about 8 months after its US release. This was when the game was first sold on its own.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Duck_Hunt",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -400,11 +412,17 @@
      "currency": "USD",
      "date": "1987-08-22",
      "dateSource": "documented",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_aug87.pdf",
+     "note": "The newsletter printed a suggested retail price of $44.95 with its review of the game in the month of its US release.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), August 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -527,12 +545,18 @@
      "currency": "USD",
      "date": "1988-12-01",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_nov88.pdf",
+     "note": "The newsletter printed a suggested retail price of $49.95 with its review of the game, around its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), November 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -594,12 +618,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Excitebike"
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $35 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Excitebike",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -657,12 +687,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Golf_%281984_video_game%29"
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Golf_%281984_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -786,12 +822,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kung-Fu_Master_%28video_game%29"
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kung-Fu_Master_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -850,11 +892,17 @@
      "currency": "USD",
      "date": "1985",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, near its US release. The newsletter printed the figure in round dollars.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -970,12 +1018,18 @@
      "currency": "USD",
      "date": "1987-08",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Metroid_%28video_game%29"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-6-6",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Metroid_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), September 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1033,12 +1087,18 @@
      "currency": "USD",
      "date": "1988-03",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Ice_Hockey_%281988_video_game%29"
+     "amount": 42.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-7-1",
+     "note": "The newsletter printed a suggested retail price of $42.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Ice_Hockey_%281988_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), April 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1091,12 +1151,18 @@
      "currency": "USD",
      "date": "1987-03",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pro_Wrestling_%28NES_video_game%29"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_apr87.pdf",
+     "note": "The newsletter printed a suggested retail price of $34.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pro_Wrestling_%28NES_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), April 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1149,12 +1215,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tennis_%281984_video_game%29"
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tennis_%281984_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1212,12 +1284,18 @@
      "currency": "USD",
      "date": "1987-03",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Volleyball_%28video_game%29"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_may87.pdf",
+     "note": "The newsletter printed a suggested retail price of $29.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Volleyball_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), May 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1270,12 +1348,18 @@
      "currency": "USD",
      "date": "1988-02",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/R.C._Pro-Am"
+     "amount": 42.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-7-1",
+     "note": "The newsletter printed a suggested retail price of $42.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), April 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1333,12 +1417,18 @@
      "currency": "USD",
      "date": "1988-02-12",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Contra_%28video_game%29"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-6-12",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Contra_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), March 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1397,12 +1487,18 @@
      "currency": "USD",
      "date": "1987-09",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Double_Dribble_%28video_game%29"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_nov87.pdf",
+     "note": "The newsletter printed a suggested retail price of $34.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Double_Dribble_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), November 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1460,12 +1556,18 @@
      "currency": "USD",
      "date": "1987-11",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Top_Gun_%281987_video_game%29"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-6-9",
+     "note": "The newsletter printed a suggested retail price of $34.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Top_Gun_%281987_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), December 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1524,12 +1626,18 @@
      "currency": "USD",
      "date": "1987-03",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_jun86.pdf",
+     "note": "The newsletter printed a suggested retail price of $29.95 with its review of the game, when the game was already on sale.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Soccer_%281985_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1597,12 +1705,18 @@
      "currency": "USD",
      "date": "1987-10",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Rad_Racer"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_nov87.pdf",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Rad_Racer",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), November 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1661,11 +1775,17 @@
      "currency": "USD",
      "date": "1985",
      "dateSource": "original-dataset",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, near its US release. The newsletter printed the figure in round dollars.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -1722,12 +1842,18 @@
      "currency": "USD",
      "date": "1987-07",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Icarus"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-6-6",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Kid_Icarus",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), September 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2039,12 +2165,18 @@
      "currency": "USD",
      "date": "1988-07",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Bases_Loaded_%28video_game%29"
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-7-6",
+     "note": "The newsletter printed a suggested retail price of $44.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Bases_Loaded_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), September 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2239,12 +2371,18 @@
      "currency": "USD",
      "date": "1987-09",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Lode_Runner"
+     "amount": 29.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-6-7",
+     "note": "The newsletter printed a suggested retail price of $29.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Lode_Runner",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), October 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2302,12 +2440,18 @@
      "currency": "USD",
      "date": "1988-09",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Xevious"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-7-7",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Xevious",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), October 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2358,12 +2502,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Ice_Climber"
+     "amount": 30,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Ice_Climber",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2491,11 +2641,17 @@
      "currency": "USD",
      "date": "1985",
      "dateSource": "original-dataset",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_jun86.pdf",
+     "note": "The newsletter printed a suggested retail price of $39.95 in its article on the new ways to buy the Nintendo system, near its US release. This was when the game was first sold on its own.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2615,12 +2771,18 @@
      "currency": "USD",
      "date": "1985-10-18",
      "dateSource": "wikipedia",
-     "amount": 14.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Hogan%27s_Alley_%28video_game%29"
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-4-11",
+     "note": "The newsletter printed a suggested retail price of $35 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Hogan%27s_Alley_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2866,11 +3028,17 @@
      "currency": "USD",
      "date": "1986",
      "dateSource": "original-dataset",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-5-5",
+     "note": "The newsletter printed a suggested retail price of $24.95 with its review of the game, near its US release.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), August 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -2976,12 +3144,18 @@
      "currency": "USD",
      "date": "1986-06",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr."
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-5-5",
+     "note": "The newsletter printed a suggested retail price of $24.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), August 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3040,12 +3214,18 @@
      "currency": "USD",
      "date": "1986-06",
      "dateSource": "wikipedia",
-     "amount": 19.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Popeye_%28video_game%29"
+     "amount": 24.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-5-5",
+     "note": "The newsletter printed a suggested retail price of $24.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Popeye_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), August 1986",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3174,12 +3354,18 @@
      "currency": "USD",
      "date": "1988-09",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Adventure_Island_%28video_game%29"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_nov88.pdf",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Adventure_Island_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), November 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3486,12 +3672,18 @@
      "currency": "USD",
      "date": "1987-04-30",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania_%281986_video_game%29"
+     "amount": 34.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-6-3",
+     "note": "The newsletter printed a suggested retail price of $34.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania_%281986_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), June 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3726,12 +3918,18 @@
      "currency": "USD",
      "date": "1988-12",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Blades_of_Steel"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-7-9",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game in the month of its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), December 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3784,12 +3982,18 @@
      "currency": "USD",
      "date": "1988-12",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Skate_or_Die%21"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_feb89.pdf",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Skate_or_Die%21",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1989",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3841,12 +4045,18 @@
      "currency": "USD",
      "date": "1988-11-24",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest"
+     "amount": 43.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-7-10",
+     "note": "The newsletter printed a suggested retail price of $43.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon%27s_Quest",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), January 1989",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3899,12 +4109,18 @@
      "currency": "USD",
      "date": "1988-06",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Metal_Gear_%28video_game%29"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_aug88.pdf",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 2 months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Metal_Gear_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), August 1988",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -3963,12 +4179,18 @@
      "currency": "USD",
      "date": "1987-10",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Punch-Out%21%21_%281987_video_game%29"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_nov87.pdf",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 1 month after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Punch-Out%21%21_%281987_video_game%29",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), November 1987",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -59245,13 +59467,17 @@
      "currency": "USD",
      "date": "1986-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-5-10",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), January 1987",
+     "note": "The newsletter printed a suggested retail price of $35 with its review of the game, about 1 month after its US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -60445,13 +60671,17 @@
      "currency": "USD",
      "date": "1986-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_oct86.pdf",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), October 1986",
+     "note": "The newsletter printed a suggested retail price of $35 with its review of the game, about 1 month after its US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -61399,13 +61629,17 @@
      "currency": "USD",
      "date": "1986-11",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_dec86.pdf",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), December 1986",
+     "note": "The newsletter printed a suggested retail price of $35 with its review of the game, about 1 month after its US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -61838,13 +62072,17 @@
      "currency": "USD",
      "date": "1986-12",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/computer-entertainer-5-10",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), January 1987",
+     "note": "The newsletter printed a suggested retail price of $35 with its review of the game, about 1 month after its US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
@@ -61985,13 +62223,17 @@
      "currency": "USD",
      "date": "1988-01",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ataricompendium.com/archives/newsletters/video_game_update/computer_entertainer_feb88.pdf",
+     "sourceType": "magazine",
+     "source": "Computer Entertainer (US newsletter), February 1988",
+     "note": "The newsletter printed a suggested retail price of $39.95 with its review of the game, about 1 month after its US release.",
+     "priceResearch": {
+      "researched": "2027-01-01",
+      "file": "data/sources/price-research/round3-overnight-2027-01-01.json"
+     }
     },
     {
      "region": "UK",
