@@ -22,6 +22,6 @@ for day,f,i,b,h,t,d,k,o in D:
     pid=f'GF-PIN-202701{day}-IN';dest='https://gameflation.com/insights/#'+i;link='https://gameflation.com/insights/?'+urlencode(dict(utm_source='pinterest',utm_medium='social',utm_campaign='2027w04',utm_term='insights',utm_content=pid.lower()+'-'+f))+'#'+i
     assert len(t)<=100 and len(d)<=500 and os.path.exists(f'{HERE}/../2027-w04/{f}.jpg'),f
     rows.append([t,RAW+f+'.jpg',b,'',d,link,f'2027-01-{day}T19:00:00',k+', '+o])
-    reg.append([pid,f'2027-01-{day}','Awaiting preview approval','Ready',h,b,'Retro fans: prices','',k,o,t,d,dest,link,RAW+f+'.jpg','','','','','','','','','','','','Tall version of the Insights picture. He saw the preview on 1 January 2027. Not uploaded.'])
+    reg.append([pid,f'2027-01-{day}','Ready, not loaded yet','Ready',h,b,'Retro fans: prices','',k,o,t,d,dest,link,RAW+f+'.jpg','','','','','','','','','','','','Tall version of the Insights picture. Go-ahead given 1 January 2027. Not uploaded.'])
 w=csv.writer(open(f'{HERE}/../2027-w04/upload.csv','w',newline='',encoding='utf-8'));w.writerow(['Title','Media URL','Pinterest board','Thumbnail','Description','Link','Publish date','Keywords']);w.writerows(rows)
 print(json.dumps(reg,ensure_ascii=False))
