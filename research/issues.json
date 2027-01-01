@@ -1388,7 +1388,7 @@
 "vgce_92-07": {"status": "queued", "date": "1992-07"},
 "vgce_92-10": {"status": "queued", "date": "1992-10"},
 "vgce_92-12": {"status": "fully-extracted", "date": "1992-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; Sonic 2 heading confirms 54.99; none for games we need)"},
-"vgce_93-01": {"status": "queued", "date": "1993-01"},
+"vgce_93-01": {"status": "fully-extracted", "date": "1993-01", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "minutes": 2.0, "note": "read (US; review headings; none for games we need)"},
 "vgce_93-02": {"status": "queued", "date": "1993-02"},
 "video-games-computer-entertainment-april-1990": {"status": "queued", "date": "1990-04"},
 "video-games-computer-entertainment-april-1993": {"status": "queued", "date": "1993-04"},
