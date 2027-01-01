@@ -324,3 +324,4 @@ Unclear or did not work as written:
 2027-01-01 12:49 | video-games-computer-entertainment-issue-10-november-1989 | read (US; review headings; Teenage Mutant Ninja Turtles) | 1 | 0
 2027-01-01 12:51 | video-games-computer-entertainment-issue-09-october-1989 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 12:51 | vgce_89-09 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 12:53 | video-games-computer-entertainment-february-1989 | read (US; review headings; Fantasy Zone II held) | 0 | 0

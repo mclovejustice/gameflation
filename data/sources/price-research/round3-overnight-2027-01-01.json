@@ -1412,5 +1412,31 @@
   "source": "VideoGames & Computer Entertainment (US) issue 10, November 1989, review",
   "url": "https://archive.org/details/video-games-computer-entertainment-issue-10-november-1989",
   "note": "Price printed in the heading of the magazine's review, within a few months of the US release."
+ },
+ {
+  "title": "Ys: The Vanished Omens",
+  "platform": "sms",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US), September 1989, review",
+  "url": "https://archive.org/details/vgce_89-09",
+  "note": "Price printed in the heading of the magazine's review, about six months after the US release."
+ },
+ {
+  "title": "Fantasy Zone II: The Tears of Opa-Opa",
+  "platform": "sms",
+  "region": "US",
+  "currency": "USD",
+  "amount": null,
+  "status": "unknown",
+  "sourceType": "magazine",
+  "source": "VideoGames & Computer Entertainment (US), February 1989, review",
+  "url": "https://archive.org/details/video-games-computer-entertainment-february-1989",
+  "heldAmount": 43.0,
+  "heldReason": "Printed about 14 months after the US release, as a round figure unlike usual list prices. Needs a second source.",
+  "note": "Held: not used."
  }
 ]
