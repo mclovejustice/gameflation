@@ -1,5 +1,7 @@
 {
  "_about": "Background colour behind each maker's console photos on the console and handheld cards. Daniel's approved colours: leave as they are.",
+ "_platforms": "The strip above the cover on a game page uses the maker colour below unless its platform is listed here (docs/DESIGN.md, Magazine).",
+ "platforms": { "ps1": "#244986", "ps2": "#244986" },
  "default": "#33383A",
  "tones": {
   "Nintendo": "#A31D0E",

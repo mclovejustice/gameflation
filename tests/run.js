@@ -106,14 +106,19 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   // ---------- Insights ----------
   {
     const IP = require('../scripts/insights-page'), I = IP.compute({ GF, GAMES: games, HW: data.hardware, PLAT: Object.fromEntries(data.platforms.map((p) => [p.key, p])), franchises: data.franchises });
-    const ih = fs.readFileSync(path.join(DIST, 'insights', 'index.html'), 'utf8'), home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8'), spec = JSON.parse(ih.match(/id="inData">([\s\S]*?)<\/script>/)[1]);
-    const text = ih.slice(ih.indexOf('<main'), ih.indexOf('id="inData"')), ids = [...text.matchAll(/<section class="in-s" id="([^"]+)"/g)].map((m) => m[1]).filter((x) => x !== 'method');
+    const ih = fs.readFileSync(path.join(DIST, 'insights', 'index.html'), 'utf8'), home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8'), sets = JSON.parse(ih.match(/id="inData">([\s\S]*?)<\/script>/)[1]).franchise;
+    const text = ih.slice(ih.indexOf('<main'), ih.indexOf('id="inData"')), ids = [...text.matchAll(/<section class="in-s [^"]+" id="([^"]+)"/g)].map((m) => m[1]);
+    const panel = (id) => text.slice(text.indexOf(`id="${id}"`), text.indexOf('</section>', text.indexOf(`id="${id}"`))), art = (id) => { const p = panel(id); return p.slice(p.indexOf('<div class="in-g">'), p.indexOf('<div class="in-words">')); };
     const sourced = games.map((g) => GF.priceFacts(g, 'USD')).filter((f) => f.amount != null && f.adjusted && ['verified', 'documented', 'shop-price'].includes(f.status));
     t('insights: one question per section, each with its own answer, chart, table, method note and share link', () => {
       assert.strictEqual(ids.length, 14); assert.strictEqual(new Set(ids).size, 14);
-      for (const id of ids) { const a = text.indexOf(`id="${id}"`), sec = text.slice(a, text.indexOf('</section>', a)); for (const x of ['<h2', 'class="in-a"', 'data-chart="', '<table', 'class="gf-note"', 'class="in-share"']) assert(sec.includes(x), id + ' lacks ' + x); assert(text.includes(`href="#${id}"`), id + ' is not in the jump menu'); }
-      assert.strictEqual((text.match(/<h1/g) || []).length, 1);
-      [...text.matchAll(/data-chart="([^"]+)"/g)].forEach((m) => assert(spec[m[1]], 'no data for chart ' + m[1]));
+      for (const id of ids) { for (const x of ['<details', '<summary>', '<h2', 'class="in-lead"', 'class="in-tag"', '<div class="in-g">', 'class="in-a"', '<table', 'class="gf-note"', 'class="in-share"']) assert(panel(id).includes(x), id + ' lacks ' + x); assert(art(id).length > 300, id + ' has no picture'); }
+      assert.strictEqual((text.match(/<h1/g) || []).length, 1); assert.strictEqual((text.match(/<details open>/g) || []).length, 1, 'one panel open to start with');
+      assert(!/<canvas|chart\.js/i.test(ih)); assert.strictEqual(Object.keys(sets).length, I.fr.length);
+    });
+    t('insights: every question has its own picture file, described, in the sitemap and the structured data, and drawn from the current figures', () => {
+      const reg = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/insights-graphics.json'), 'utf8')).graphics, sm = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8'), ld = JSON.parse(ih.match(/application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+      for (const id of ids) { const u = `/art/insights/${id}.jpg`; if (!panel(id).includes(`<img src="${u}"`)) { assert(!sm.includes(u), id); continue; } assert(fs.existsSync(path.join(DIST, u)) && reg[id], id); assert((panel(id).match(new RegExp(`${u}" width="\\d+" height="\\d+" alt="([^"]+)"`)) || ['', ''])[1].length > 40, id + ' alt'); assert(sm.includes(`<image:loc>https://gameflation.com${u}</image:loc>`), id); assert(ld.some((x) => x['@type'] === 'ImageObject' && x.contentUrl === 'https://gameflation.com' + u), id); }
     });
     t('insights: no broken figures in the text', () => assert(!/NaN|undefined|null|Infinity|\$\{|\$-|>\s*hours</.test(text.replace(/aria-label="[^"]*"/g, ''))));
     t('insights: only sourced prices are counted, and the count shown is right', () => { assert.strictEqual(I.S.n, sourced.length); assert(text.includes(`<b>${sourced.length}</b> US launch prices`)); assert(I.rows.every((r) => r.status !== 'estimated')); });
@@ -124,10 +129,13 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
       const s = I.start.find((x) => x.key === 'snes'); assert(Math.abs(s.then - (199 + 3 * s.game)) < 1e-9);
       assert(Math.abs(I.modern.find((m) => m.id === 'mario-kart-world').hours - 79.99 / 31.35) < 1e-9);
     });
-    t('insights: the chart, the table and the sentence give the same figure', () => {
-      assert.deepStrictEqual(spec.console.series[1].data, [...I.plats].sort((a, b) => b.adj - a.adj).map((p) => Math.round(p.adj)));
-      const top = I.expensive[0], sec = text.slice(text.indexOf('id="most-expensive-games"'), text.indexOf('</section>', text.indexOf('id="most-expensive-games"')));
-      assert.strictEqual(spec.top.series[0].data[0], Math.round(top.adj)); assert((sec.match(new RegExp('\\$' + Math.round(top.adj) + '(?!\\d)', 'g')) || []).length >= 3);
+    t('insights: the picture, the table and the sentence give the same figure', () => {
+      const d = (v) => '$' + Math.round(v).toLocaleString('en-US'), nums = (id) => art(id).replace(/<[^>]+>/g, ' ');
+      const words = (id) => panel(id).replace(art(id), ''), both = (id, v) => { assert(nums(id).includes(v), `${id}: ${v} not in the picture`); assert(words(id).includes(v), `${id}: ${v} not in the text or table`); };
+      I.decades.forEach((x) => both('prices-by-decade', d(x.adj))); I.expensive.slice(0, 6).forEach((x) => both('most-expensive-games', d(x.adj))); both('prices-by-console', d(Math.max(...I.plats.map((x) => x.adj)))); I.genres.slice(0, 5).forEach((x) => both('prices-by-genre', d(x.adj))); I.publishers.slice(0, 12).forEach((x) => both('prices-by-publisher', d(x.adj)));
+      I.start.slice(0, 11).forEach((x) => both('cost-of-getting-started', d(x.now))); I.gens.forEach((x) => { both('hours-of-work', x.hours.toFixed(1)); both('what-50-dollars-bought', Math.round(x.under50 * 100) + '%'); both('most-affordable-generation', String(Math.round(x.start))); });
+      const over = Math.round(I.rows.filter((r) => r.adj > I.modern.find((m) => m.id === 'mario-kart-world').adj).length / I.S.n * 100); assert.strictEqual((art('80-dollar-games').match(/opacity="\.28"/g) || []).length, 100 - over); assert(panel('80-dollar-games').includes(`<b>${over}%</b>`));
+      const tb = panel('franchise-prices'); for (const k of Object.keys(sets)) { const at = tb.indexOf(`/franchises/${k}/">`, tb.indexOf('<table')), row = tb.slice(at, tb.indexOf('</tr>', at)), p = sets[k].p; assert(row.includes(`<td>${d(p[0][1])}</td>`) && row.includes(`<td>${d(p[p.length - 1][1])}</td>`), k + ': the picture and the table differ'); }
     });
     t('insights: small samples stay out', () => { assert(I.genres.every((g) => g.n >= 8) && I.publishers.every((p) => p.n >= 8) && I.years.every((y) => y.n >= 7) && I.cd.every((x) => x.cn >= 4 && x.dn >= 4) && I.start.every((x) => x.n >= 5)); });
     t('insights: no gift or affiliate links', () => assert(!/retro-store|amazon\.|sponsored|etsy\./.test(text)));
@@ -219,19 +227,32 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('gift picks: two or three relevant gifts, never an empty section, and the homepage links to the store', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), by = Object.fromEntries(st.items.map((i) => [i.id, i]));
     const read = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
-    const picks = (h) => { const m = h.match(/<section class="rs-rec"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)"[^>]*data-w="rec"/g)].map((x) => by[x[1]]) : null; };
+    const picks = (h) => { const m = h.match(/<section class="rs-rec[^"]*"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)"[^>]*data-w="rec"/g)].map((x) => by[x[1]]) : null; };
     let withPicks = 0;
-    for (const g of games) { const h = read('games/' + g.id), p = picks(h); assert.strictEqual((h.match(/class="rs-rec"/g) || []).length, p ? 1 : 0); if (!p) continue; withPicks++; assert(p.length >= 2 && p.length <= 3 && p.every(Boolean) && new Set(p).size === p.length, g.id); assert(h.indexOf('class="rs-rec"') > h.indexOf('class="gf-answer"'), g.id + ': gifts sit above the price answer'); }
+    for (const g of games) { const h = read('games/' + g.id), p = picks(h); assert.strictEqual((h.match(/class="rs-rec[^"]*"/g) || []).length, p ? 1 : 0); if (!p) continue; withPicks++; assert(p.length >= 2 && p.length <= 12 && p.every(Boolean) && new Set(p).size === p.length, g.id); assert(p.slice(3).every((x) => x.img), g.id + ': a gift without a photo in the slider'); assert.strictEqual(h.includes('class="rs-arr"'), p.length > 3, g.id); assert(h.indexOf('class="rs-rec') > h.indexOf('class="gf-answer"'), g.id + ': gifts sit above the price answer'); }
     assert(withPicks > 300, 'only ' + withPicks + ' game pages carry gift picks');
     const fr = (u) => picks(read(u)).map((i) => [].concat(i.franchise || []));
     assert(fr('games/the-legend-of-zelda-ocarina-of-time-n64').every((f) => f.includes('Zelda')));
-    assert(fr('games/tetris-game-boy').slice(0, -1).every((f) => f.includes('Tetris')));
+    assert(fr('games/tetris-game-boy').slice(0, 2).every((f) => f.includes('Tetris')));
     assert(fr('franchises/sonic-the-hedgehog').every((f) => f.includes('Sonic')));
     const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
     assert((home.match(/href="\/retro-store\/"/g) || []).length >= 2, 'homepage does not link to the store from the menu and the phone menu');
   });
   t('every console and handheld has exactly one canonical page in the sitemap', () => { const urls = data.hardware.map((h) => GF.hwUrl(h)); assert.strictEqual(new Set(urls).size, urls.length); urls.forEach((u) => assert(locs.includes(u), u)); });
   t('a year hub for every release year', () => yearSet.forEach((y) => { const h = fs.readFileSync(path.join(DIST, 'years', String(y), 'index.html'), 'utf8'); assert.strictEqual((h.match(/<a [^>]*href="\/games\/[^"]+\/"/g) || []).length, games.filter((g) => g.year === y).length, String(y)); }));
+  t('game pages use the Magazine look: platform strip, price panel that matches the answer, highlighted row, and no invented figures', () => {
+    const css = fs.readFileSync(path.join(DIST, 'assets/pages.css'), 'utf8'); assert(css.includes('.mg-panel{'));
+    for (const g of games) {
+      const h = fs.readFileSync(path.join(DIST, 'games', g.id, 'index.html'), 'utf8'), ans = h.match(/<h2 class="gf-q">[^<]*<\/h2>\s*<div class="mg-answer"><p class="gf-answer">([\s\S]*?)<\/p>/), pan = (h.match(/<div class="mg-panel">[\s\S]*?<\/div>(?=<\/div>(?:<p class="gf-note">|\s*<p class="gf-actions">))/) || [''])[0];
+      assert(ans, g.id + ': the answer is not straight after the question'); assert(/class="mg-tag" style="--t:#[0-9A-F]{6}"/i.test(h), g.id + ' strip'); assert(/gf-art" style="aspect-ratio:\d+\/\d+"/.test(h), g.id + ' cover shape');
+      assert.strictEqual(!!pan, !/We have not found/.test(ans[1]), g.id + ' panel'); assert.strictEqual((h.match(/<tr class="mg-on">/g) || []).length, pan ? 1 : 0, g.id + ' row'); if (!pan) continue;
+      assert(!/NaN|undefined|Infinity|null/.test(pan), g.id); const price = pan.match(/<strong>([^<]+)<\/strong>/g).map((x) => x.replace(/<[^>]+>/g, '')); price.forEach((x) => assert(ans[1].includes(x), `${g.id}: ${x} is not in the answer`));
+      const c = { $: 'USD', '£': 'GBP', '¥': 'JPY' }[price[0][0]], f = GF.priceFacts(g, c), w = [...pan.matchAll(/width:([\d.]+)%/g)].map((m) => +m[1]);
+      assert.strictEqual(price.length, f.adjusted ? 2 : 1, g.id); assert.strictEqual(/ hours<\/b>/.test(pan), !!f.hours, g.id + ' hours');
+      if (f.adjusted) { const pct = (f.adjusted.exact / f.amount - 1) * 100; assert(pan.includes(`${Math.abs(pct).toFixed(1)}%</b> inflation since ${f.year}`), g.id + ' inflation'); assert(Math.abs(w[0] / w[1] - f.amount / f.adjusted.exact) < 0.001 && Math.max(...w) === 100, g.id + ' bars'); }
+      assert.strictEqual(/typical launch price/.test(pan), f.status === 'estimated' && !f.observedLater, g.id + ' label'); assert.strictEqual(/earliest price found/.test(pan), !!f.observedLater, g.id + ' label');
+    }
+  });
   t('versus graphics: every one shown exists in both sizes, says what the page says, and is the share picture', () => {
     const drawn = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/versus-graphics.json'), 'utf8')).graphics;
     pairs.forEach((u) => {

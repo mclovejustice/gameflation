@@ -209,7 +209,7 @@ function labelTables(html, fallback) {
   }
   return out + html.slice(last);
 }
-function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass }) {
+function shell({ title, description, canonical, image, imageAlt, body, jsonld, robots, scripts, section, ogUrl, imageSize, mainClass, head }) {
   body = labelTables(body, title);
   if (!image) { image = SITE + '/art/social-card.jpg'; imageSize = [1200, 630]; imageAlt = 'Gameflation: game prices then and now, with the box covers of Super Mario Bros. 3, Sonic the Hedgehog 2 and Crash Bandicoot'; }
   const img = image;
@@ -242,7 +242,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&text=0123456789&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+${head ? head + '\n' : ''}<link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/pages.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XF7ED1Z60"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2XF7ED1Z60');</script>
@@ -380,9 +380,15 @@ function sourceReceipt(g, r) {
 }
 // Insights: figures first, because game pages mention their place in them.
 const INSIGHTS = require('./insights-page'), INSIGHT_DATA = INSIGHTS.compute({ GF, GAMES, HW: data.hardware, PLAT, franchises: data.franchises });
+let INSIGHT_PICS = [];
 function insightsPage() {
-  const P = INSIGHTS.render({ GF, esc, crumbs, crumbsLd, SITE, target, YEARS, BY_ID, PLAT, artOk }, INSIGHT_DATA);
-  return shell({ title: P.title, description: P.desc, canonical: P.url, body: P.html, jsonld: P.jsonld, scripts: '<script src="/assets/gf-insights.js" defer></script>' });
+  const reg = path.join(ROOT, 'data/insights-graphics.json'), pics = fs.existsSync(reg) ? JSON.parse(fs.readFileSync(reg, 'utf8')).graphics : {};
+  const P = INSIGHTS.render({ GF, esc, crumbs, crumbsLd, SITE, target, YEARS, BY_ID, PLAT, artOk, pics }, INSIGHT_DATA); INSIGHT_PICS = P.pics;
+  if (process.env.GF_INSIGHTS_OUT) fs.writeFileSync(process.env.GF_INSIGHTS_OUT, JSON.stringify({ hashes: P.hashes, strips: Object.fromEntries(P.genres.map((n) => [INSIGHTS.stripSlug(n), INSIGHTS.genreCovers(INSIGHT_DATA, n, artOk)])) }));
+  else if (P.pics.length < P.ids.length) console.log(`note: ${P.ids.length - P.pics.length} Insights share pictures are out of date and hidden. Run node scripts/insights-graphics.js`);
+  return shell({ title: P.title, description: P.desc, canonical: P.url, body: P.html, jsonld: P.jsonld, mainClass: 'gf-main gf-main-wide', scripts: '<script src="/assets/gf-insights.js" defer></script>',
+    head: '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@900&display=swap" rel="stylesheet">',
+    ...(P.image ? { image: P.image, imageSize: [1200, 630], imageAlt: 'Are video games actually getting more expensive? The average game, then and in today’s money.' } : {}) });
 }
 const ORDINAL = ['the', 'the second', 'the third', 'the fourth', 'the fifth', 'the sixth', 'the seventh', 'the eighth', 'the ninth', 'the tenth', 'the eleventh', 'the twelfth'];
 const dearest = (g) => { const i = INSIGHT_DATA.expensive.findIndex((r) => r.g === g); return i < 0 ? '' : `<p class="gf-note">In today’s money this is <a href="/insights/#most-expensive-games">${ORDINAL[i]} most expensive game at launch</a> in our catalogue.</p>`; };
@@ -397,7 +403,7 @@ function gamePage(g) {
     const price = r.status === 'not-released' ? 'Not released' : f.amount == null ? 'Unknown' : fmt(f.amount, r.currency);
     const today = f.adjusted ? fmt(f.adjusted.value, r.currency) : '—';
     const hrs = f.hours ? `${f.hours.hours.toFixed(1)}h` : '—';
-    return `<tr><th scope="row">${GF.FLAG[r.currency]} ${esc(r.regionName)}</th><td>${when}</td><td>${price}</td><td>${chip(r.status)}</td><td>${today}</td><td>${hrs}</td></tr>`;
+    return `<tr${h && h.release === r ? ' class="mg-on"' : ''}><th scope="row">${GF.FLAG[r.currency]} ${esc(r.regionName)}</th><td>${when}</td><td>${price}</td><td>${chip(r.status)}</td><td>${today}</td><td>${hrs}</td></tr>`;
   }).join('');
   const whereOf = (r) => ({ 'North America': 'in North America', 'United Kingdom': 'in the United Kingdom', Japan: 'in Japan' })[r.regionName] || 'in ' + esc(r.regionName);
   const evTag = h && h.status !== 'estimated' ? ` (${GF.STATUS[h.status].label.toLowerCase()})` : '';
@@ -429,19 +435,19 @@ function gamePage(g) {
   const body = `${crumbs(trail)}
 <article class="gf-game">
   <div class="gf-game-top">
-    <div class="modal-box-art gf-art">${art(g, true)}</div>
-    <div>
+    <div class="mg-cover"><p class="mg-tag" style="--t:${stripTone(p)}">${esc(p.name)}${/^ps\d/.test(p.key) ? '<span aria-hidden="true">△ ○ × □</span>' : ''}</p><div class="modal-box-art gf-art" style="aspect-ratio:${coverShape(g.art)}">${art(g, true)}</div></div>
+    <div class="mg-copy"><div class="mg-head">
       <h1>${esc(g.title)}</h1>
       <p class="gf-sub">${esc(p.fullName)} · ${g.year}${g.publisher ? ' · ' + esc(g.publisher) : ''}${g.genre ? ' · ' + esc(g.genre) : ''}</p>
-      <h2 class="gf-q">${esc(question)}</h2>
-      ${answer}${dearest(g)}
+      </div><div class="mg-lower"><h2 class="gf-q">${esc(question)}</h2>
+      <div class="mg-answer">${answer}${pricePanel(h)}</div>${dearest(g)}
       <p class="gf-actions">${addToChildhood([g.id], g.title)} <button class="share-btn" type="button" onclick="gfShare(${esc(JSON.stringify(desc.split(' Launch prices')[0]))},'${SITE}${url}')">Share</button> <a class="share-btn" href="/consoles/${p.slug}/">All ${esc(p.name)} games</a> <span id="gfToast" class="gf-toast" hidden>Link copied</span></p>
-    </div>
+    </div></div>
   </div>
-  <h2 class="px">Launch prices by territory</h2>
-  <div class="gf-table-wrap"><table class="gf-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <h2 class="px mg-rule">Launch prices by territory</h2>
+  <div class="gf-table-wrap"><table class="gf-table mg-table"><thead><tr><th scope="col">Territory</th><th scope="col">Released</th><th scope="col">Launch price</th><th scope="col">Source</th><th scope="col">In today's money*</th><th scope="col">Hours of work</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="gf-note">* Japanese prices are adjusted to the ${esc(data.cpi.JPY.target.period)}. Launch prices are the typical price for the platform and year unless a source is shown.</p>
-${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.name), platform: g.platform })}
+${STORE.recs({ gameId: g.id, title: g.title, siteFranchises: frs.map((f) => f.name), platform: g.platform, slide: 12 })}
   ${fullSetBlock(g)}
   <details class="gf-details"><summary>How it is calculated</summary><div>
   <ul class="gf-list">${calc || '<li>No adjusted figure: the launch price or the index for that year is missing.</li>'}${hoursNotes}</ul>
@@ -595,6 +601,26 @@ function hwFacts(h, c) {
 // Console photos are hotlinked; every one has a dimensioned local fallback drawn by the build.
 const FALLBACK_DIR = '/art/consoles/fallback/';
 // Each maker gets its own card colour; the cut-out photo sits on it.
+// Magazine (docs/DESIGN.md): the strip over the cover takes the platform's own colour, else its maker's, else grey.
+const stripTone = (p) => MAKER_TONES.platforms[p.key] || MAKER_TONES.tones[(data.hardware.find((h) => h.id === p.console) || {}).maker] || MAKER_TONES.default;
+// The price panel under the question. Bars share one scale that starts at zero. Anything we can't support is left out, never shown as 0.
+function pricePanel(h) {
+  if (!h) return '';
+  const where = { USD: 'US', GBP: 'UK', JPY: 'Japan' }[h.cur], a = h.adjusted, top = a && Math.max(h.amount, a.exact), bar = (v) => `<i class="mg-bar" aria-hidden="true"><i style="width:${(v / top * 100).toFixed(2)}%"></i></i>`;
+  // Not every price is a sourced launch price, and the label says which kind this is.
+  const kind = h.observedLater ? 'earliest price found' : h.status === 'estimated' ? 'typical launch price' : 'launch price', pct = a && (a.exact / h.amount - 1) * 100;
+  const hours = h.hours ? `<span><b>${h.hours.hours.toFixed(1)} hours</b> of work at the average ${where} wage in ${h.year}</span>` : '', infl = a ? `<span><b>${pct < 0 ? '−' : '+'}${Math.abs(pct).toFixed(1)}%</b> inflation since ${h.year}</span>` : '';
+  return `<div class="mg-panel"><div class="mg-two${a ? '' : ' one'}"><div><small>${where} ${kind} · ${h.year}</small><strong>${fmt(h.amount, h.cur)}</strong>${a ? bar(h.amount) : ''}</div>${a ? `<div class="mg-now"><small>In ${esc(a.targetPeriod.replace(/ annual average$/, ''))} money</small><strong>${fmt(a.value, h.cur)}</strong>${bar(a.exact)}</div>` : ''}</div>${hours || infl ? `<div class="mg-strip">${hours}${infl}</div>` : ''}</div>`;
+}
+// Width and height from the first bytes of a cover, so the box keeps its own shape and nothing jumps when it loads.
+function coverShape(u) {
+  const f = path.join(ROOT, decodeURI(u)), fd = fs.openSync(f, 'r'), b = Buffer.alloc(262144), n = fs.readSync(fd, b, 0, b.length, 0); fs.closeSync(fd);
+  let w, h;
+  if (b.readUInt32BE(0) === 0x89504e47) { w = b.readUInt32BE(16); h = b.readUInt32BE(20); }
+  else if (b.toString('latin1', 0, 4) === 'RIFF') { const k = b.toString('latin1', 12, 16); if (k === 'VP8X') { w = b.readUIntLE(24, 3) + 1; h = b.readUIntLE(27, 3) + 1; } else if (k === 'VP8 ') { w = b.readUInt16LE(26) & 0x3fff; h = b.readUInt16LE(28) & 0x3fff; } else if (k === 'VP8L') { const x = b.readUInt32LE(21); w = (x & 0x3fff) + 1; h = ((x >>> 14) & 0x3fff) + 1; } }
+  else if (b.readUInt16BE(0) === 0xffd8) for (let i = 2; i < n - 9;) { if (b[i] !== 0xff) { i++; continue; } const m = b[i + 1]; if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) { h = b.readUInt16BE(i + 5); w = b.readUInt16BE(i + 7); break; } i += m === 0xff ? 1 : 2 + b.readUInt16BE(i + 2); }
+  return w && h ? `${w}/${h}` : '3/4';
+}
 const hwTone = (h) => `--g:${MAKER_TONES.tones[h.maker] || MAKER_TONES.default}`;
 const hwAttrs = (h) => ` style="${hwTone(h)}" data-y="${h.year}" data-mk="${esc(h.maker)}"${h.imgCut ? '' : ' data-ph="1"'}`;
 function hwImg(h, { lazy = true, cls = 'hw-img' } = {}) {
@@ -1017,10 +1043,10 @@ if (!only.length) {
   write('assets/gf-wishlist.js', fs.readFileSync(path.join(ROOT, 'src/js/gf-wishlist.js'), 'utf8'));
 }
 write('404.html', notFoundPage());
-write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/childhood.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi);
+write('assets/pages.css', fs.readFileSync(path.join(ROOT, 'src/css/pages.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/catalogue.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/tools.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/insights.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/childhood.css'), 'utf8') + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/franchise.css'), 'utf8') + '\n' + themeUi + '\n' + fs.readFileSync(path.join(ROOT, 'src/css/game.css'), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
+  ['/', ...pages].map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod>${u === '/insights/' ? INSIGHT_PICS.map((x) => `<image:image><image:loc>${SITE}${x}</image:loc></image:image>`).join('') : ''}</url>`).join('\n') + `\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 for (const f of ['art', 'banner.jpg', 'banner.png', 'favicon.png', 'apple-touch-icon.png', 'google962ad5dfc21f39ce.html']) copy(f);
 // Share cards: the browser copy of the card renderer, and the static childhood card used as the

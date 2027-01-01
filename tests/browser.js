@@ -80,15 +80,40 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
   ok(!/\{\{/.test(factsTxt) && /\$129/.test(factsTxt), 'fun facts computed (NES 1990 $49.99 -> $129)');
   await pf.goto(BASE + '/?tab=explainer'); await pf.waitForTimeout(400);
   ok(/\$156/.test(await pf.locator('#exResult').innerText()) && (await pf.locator('#painList .pain-row').count()) >= 5, 'How it works figures computed');
-  if (CHARTJS) {
+  {
     const ch = await newPage(); await ch.goto(BASE + '/?tab=charts'); await ch.waitForURL('**/insights/');
-    for (let y = 0, H = await ch.evaluate(() => document.documentElement.scrollHeight); y < H; y += 500) { await ch.evaluate((v) => scrollTo(0, v), y); await ch.waitForTimeout(60); }
-    await ch.waitForTimeout(700);
-    const drawn = await ch.evaluate(() => [...document.querySelectorAll('canvas[data-chart]')].filter((c) => c.width > 0 && window.Chart && Chart.getChart(c)).length);
-    ok(drawn === 15, `insights charts drawn: ${drawn}/15`);
-    await ch.selectOption('#inFr', 'sonic-the-hedgehog'); ok(/Sonic/.test(await ch.locator('[data-chart="franchise"]').getAttribute('aria-label')), 'franchise picker redraws');
-    ok(ch.errs.length === 0, 'charts no errors: ' + ch.errs.join('; '));
-    await ch.screenshot({ path: SHOTS + '/charts.png', fullPage: false });
+    const open = () => ch.evaluate(() => [...document.querySelectorAll('.in-s>details[open]')].map((d) => d.parentNode.id).join());
+    ok((await open()) === 'prices-over-time', 'insights: first question open, the rest closed');
+    await ch.click('#prices-by-console summary'); ok((await open()).includes('prices-by-console') && ch.url().endsWith('#prices-by-console'), 'insights: a tap opens a question and puts its link in the address');
+    await ch.click('#inAll'); ok((await open()).split(',').length === 14 && (await ch.locator('#inAll').innerText()) === 'Close all', 'insights: open all');
+    await ch.selectOption('#inFr', 'sonic-the-hedgehog'); ok(/Sonic/.test(await ch.locator('#inFrName').innerText()) && (await ch.locator('#igFr .ig-d img, #igFr .ig-d em').count()) > 3, 'franchise picker redraws');
+    const small = await ch.evaluate(() => [...document.querySelectorAll('.in-g')].filter((g) => g.getBoundingClientRect().height < 80).length); ok(small === 0, 'insights: every picture has size');
+    await ch.goto(BASE + '/years/'); await ch.goto(BASE + '/insights/#hours-of-work'); await ch.waitForTimeout(300);
+    ok((await open()) === 'hours-of-work' && Math.abs(await ch.evaluate(() => document.getElementById('hours-of-work').getBoundingClientRect().top)) < 40, 'insights: a link to one question opens it and lands on it');
+    ok(ch.errs.length === 0, 'insights no errors: ' + ch.errs.join('; '));
+    await ch.screenshot({ path: SHOTS + '/insights.png', fullPage: false });
+  }
+  {
+    const gs = await newPage({ viewport: { width: 1280, height: 900 } }); await gs.goto(BASE + '/games/super-metroid-snes/'); await gs.waitForTimeout(400);
+    const at = () => gs.evaluate(() => document.querySelector('.rs-slide .rs-grid').scrollLeft), btn = gs.locator('.rs-arr button');
+    ok((await at()) === 0 && (await btn.first().isDisabled()) && !(await btn.last().isDisabled()), 'gift slider starts at the left');
+    await btn.last().click(); await gs.waitForTimeout(900); ok((await at()) > 400 && !(await btn.first().isDisabled()), 'gift slider moves on: ' + await at());
+    for (let i = 0; i < 6 && !(await btn.last().isDisabled()); i++) { await btn.last().click(); await gs.waitForTimeout(900); } ok(await btn.last().isDisabled(), 'gift slider stops at the end'); ok(gs.errs.length === 0, 'gift slider no errors: ' + gs.errs.join('; '));
+  }
+  {
+    const st = await newPage({ viewport: { width: 390, height: 844 } }); await st.goto(BASE + '/retro-store/', { waitUntil: 'domcontentloaded' }); await st.waitForTimeout(500);
+    ok(await st.locator('[data-surprise]').count() === 0 && await st.locator('.rs-help').count() === 1, 'store: one helper button, no Surprise me');
+    const order = await st.evaluate(() => { const y = (s) => document.querySelector(s).getBoundingClientRect().top; return y('.rs-sec') < y('#hmb') && y('#hmb') < y('.rs-dd-k') && y('.rs-dd-k') < y('.rs-dd-f'); }); ok(order, 'store: gifts first, then Help me buy, then the two lists');
+    ok(await st.locator('.rs-dd[open]').count() === 0, 'store: both lists start closed');
+    await st.click('.rs-help'); await st.waitForTimeout(700); ok(await st.evaluate(() => document.getElementById('hmb').open && Math.abs(document.getElementById('hmb').getBoundingClientRect().top) < 60), 'store: the yellow button opens Help me buy and lands on it');
+    await st.click('#hmbGo'); await st.waitForTimeout(600); ok((await st.locator('#hmbGrid .rs-c').count()) > 0, 'store: Help me buy finds gifts');
+    await st.click('.hmb-o label:has(input[name="hmbB"][value="25"])'); await st.click('#hmbF [data-hmb-clear]'); await st.waitForTimeout(300); ok(await st.evaluate(() => document.getElementById('hmbOut').hidden && document.querySelector('input[name=hmbB]:checked').value === '100' && !document.querySelector('#hmbGrid .rs-c')), 'store: Clear empties Help me buy');
+    ok(!(await st.locator('.rs-mbar [data-clear-all]').isVisible()), 'store: no Clear in the bar with nothing to clear');
+    await st.fill('#rsQ', 'zelda mug'); await st.waitForTimeout(700); ok(await st.evaluate(() => { const f = document.getElementById('rsFlat'); return !f.hidden && f.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: search results come before Help me buy');
+    await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(600); ok(await st.evaluate(() => document.getElementById('rsFlat').hidden && !document.getElementById('rsQ').value && document.querySelector('.rs-mbar [data-clear-all]').hidden), 'store: Clear in the phone bar empties the search and filters');
+    await st.goto(BASE + '/retro-store/?fr=Zelda', { waitUntil: 'domcontentloaded' }); await st.waitForTimeout(600); ok(await st.evaluate(() => { const last = [...document.querySelectorAll('.rs-sec .rs-c')].filter((c) => c.checkVisibility()).pop(); return last.getBoundingClientRect().top < document.getElementById('hmb').getBoundingClientRect().top; }), 'store: with a filter on, Help me buy follows every result');
+    await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(500); ok(await st.evaluate(() => document.querySelector('.rs-sec').nextElementSibling.id === 'hmb'), 'store: clearing puts it back');
+    ok(st.errs.length === 0, 'store no errors: ' + st.errs.join('; '));
   }
   // Both display modes, phone widths, no sideways scrolling
   for (const [w, h] of [[360, 780], [390, 844], [768, 1024], [1280, 900]]) {
