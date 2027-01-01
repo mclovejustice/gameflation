@@ -390,3 +390,5 @@ Unclear or did not work as written:
 2027-01-01 20:32 | GamePro_Issue_122_September_1999 | second look (US; only four price boxes scan) | 0 | 0
 2027-01-01 20:33 | game-pro-issue-173-february-2003 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 20:34 | game-informer-issue-16-may-june-1994 | read (US; no prices in reviews) | 0 | 0
+2027-01-01 20:35 | GamePro_Issue_084_July_1996 | read (US; only seven price boxes scan; none for games we need) | 0 | 0
+2027-01-01 20:36 | game-pro-issue-176-may-2003 | read (US; review boxes; none for games we need) | 0 | 0
