@@ -66,11 +66,14 @@ module.exports = function makeFranchisePages(ctx) {
   const round = (v) => fmt(Math.round(v), 'USD');
 
   function chart(list) {
-    const rows = list.filter((e) => e.usd != null);
-    if (rows.length < 2) return '';
-    const top = Math.max(...rows.map((e) => e.adj || e.usd)) * 1.04;
+    const priced = list.filter((e) => e.usd != null);
+    if (priced.length < 2) return '';
+    // Every game in the series gets a place. One that never had a US price shows the reason where its bar would be, never a made-up figure.
+    const rows = list, why = (e) => `<li class="fx-c-none"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-why">${esc(e.priceLabel || 'US price not found yet')}</span></li>`;
+    const longest = Math.max(...rows.map((e) => e.title.length)); // upright bars only where the names fit under them
+    const top = Math.max(...priced.map((e) => e.adj || e.usd)) * 1.04;
     return `<section class="fx-panel fx-chartbox"><h2>What each one really cost</h2><p class="fx-small">US launch price, and the same money in ${esc(target)} terms.</p>
-<ol class="fx-chart${rows.length > 9 ? ' fx-chart-many' : ''}">${rows.map((e) => `<li style="--now:${((e.adj || e.usd) / top).toFixed(3)};--then:${(e.usd / (e.adj || e.usd)).toFixed(3)}"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-bar"><i></i></span><span class="fx-c-val">${e.adj ? `<b class="fx-c-then">${round(e.usd)}</b><span class="fx-c-now">${round(e.adj)}</span>` : `<b class="fx-c-then">${round(e.usd)}</b>`}</span></li>`).join('')}</ol>
+<ol class="fx-chart${rows.length > 9 || longest > 34 ? ' fx-chart-many' : longest > 16 ? ' fx-chart-tall' : ''}">${rows.map((e) => e.usd == null ? why(e) : `<li style="--now:${((e.adj || e.usd) / top).toFixed(3)};--then:${(e.usd / (e.adj || e.usd)).toFixed(3)}"><span class="fx-c-name">${esc(e.title)} <small>${e.year}</small></span><span class="fx-c-bar"><i></i></span><span class="fx-c-val">${e.adj ? `<b class="fx-c-then">${round(e.usd)}</b><span class="fx-c-now">${round(e.adj)}</span>` : `<b class="fx-c-then">${round(e.usd)}</b>`}</span></li>`).join('')}</ol>
 <p class="fx-key"><span><i class="fx-k1"></i>price at launch</span><span><i class="fx-k2"></i>in today's money</span></p></section>`;
   }
 

@@ -115,6 +115,11 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
     await st.click('.rs-mbar [data-clear-all]'); await st.waitForTimeout(500); ok(await st.evaluate(() => document.querySelector('.rs-sec').nextElementSibling.id === 'hmb'), 'store: clearing puts it back');
     ok(st.errs.length === 0, 'store no errors: ' + st.errs.join('; '));
   }
+  {
+    const fx = await newPage({ viewport: { width: 1280, height: 900 } }), slugs = (await (await fx.request.get(BASE + '/sitemap.xml')).text()).match(/\/franchises\/[a-z0-9-]+\//g), faults = [];
+    for (const w of [1280, 1000, 390]) { await fx.setViewportSize({ width: w, height: 900 }); for (const u of slugs) { await fx.goto(BASE + u, { waitUntil: 'domcontentloaded' }); const r = await fx.evaluate(() => [[...document.querySelectorAll('.fx-chart .fx-c-bar i')].filter((e) => { const b = e.getBoundingClientRect(); return b.width < 8 || b.height < 8; }).length, [...document.querySelectorAll('.fx-chart .fx-c-name')].filter((e) => e.clientHeight && e.scrollHeight > e.clientHeight + 2).length, document.documentElement.scrollWidth - innerWidth]); if (r[0] || r[1] || r[2] > 1) faults.push(u + w + ':' + r); } }
+    ok(slugs.length >= 31 && !faults.length, 'franchise charts: every bar shows and no name is cut off: ' + faults.join(' '));
+  }
   // Both display modes, phone widths, no sideways scrolling
   for (const [w, h] of [[360, 780], [390, 844], [768, 1024], [1280, 900]]) {
     for (const mode of ['first', 'toggled']) {
