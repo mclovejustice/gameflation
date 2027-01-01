@@ -13,7 +13,19 @@ Dan asked for this on 1 January 2027, after the site showed a guessed $69.99 for
 import json, os, re, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'); J = lambda p: json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
 CL = os.path.join(ROOT, 'research/price-clashes.json'); LOG = os.path.join(ROOT, 'research/wikipedia-read.json'); OK = ('verified', 'documented', 'not-released')
+# Most famous series first (Dan, 1 January 2027: "the most famous franchises... will be the most scrutinized ones"). The order is ours: change it if he says so.
+FAME = ['super-mario', 'pokemon', 'the-legend-of-zelda', 'sonic-the-hedgehog', 'street-fighter', 'mortal-kombat', 'final-fantasy', 'resident-evil', 'grand-theft-auto', 'halo', 'donkey-kong', 'metal-gear', 'metroid', 'mega-man', 'castlevania', 'crash-bandicoot', 'tomb-raider', 'tekken', 'doom', 'gran-turismo', 'kirby', 'tony-hawks', 'streets-of-rage', 'call-of-duty', 'fifa-ea-sports-fc', 'god-of-war', 'fallout']
+def series():
+    out = {}
+    for f in J('data/franchises.json'):
+        n = FAME.index(f['slug']) if f['slug'] in FAME else len(FAME)
+        for x in f['games']:
+            if x.get('ref'): out[x['ref']] = min(n, out.get(x['ref'], 99))
+    return out
+# Games of a famous series that its series page does not list (Mario Kart, Tetris and so on) count by their title.
+WORDS = [('mario', 0), ('pokemon', 1), ('pokémon', 1), ('zelda', 2), ('sonic', 3), ('street fighter', 4), ('mortal kombat', 5), ('final fantasy', 6), ('resident evil', 7), ('grand theft auto', 8), ('halo', 9), ('donkey kong', 10), ('tetris', 3), ('goldeneye', 4), ('smash bros', 0), ('chrono trigger', 6), ('wario', 0), ('yoshi', 0)]
 def todo():
+    fam = series(); fame = lambda g: min([fam.get(g['id'], 50)] + [n for w, n in WORDS if w in g['title'].lower()])
     read = set(json.load(open(LOG, encoding='utf-8'))) if os.path.exists(LOG) else set(); top = {x: i for i, x in enumerate(J('research/priority-games.json')['ids'])}; out = []
     for g in J('data/catalogue.json')['games']:
         miss = [r['region'] for r in g['releases'] if r['region'] in ('US', 'UK') and r['status'] not in OK]
@@ -21,12 +33,13 @@ def todo():
         if g['id'] in read: continue
         url = next((r['dateEvidence'] for r in g['releases'] if 'en.wikipedia.org' in str(r.get('dateEvidence'))), None)
         m = re.match(r'([\d.]+)\s*M', str(g.get('sales') or ''))
-        out.append(((0 if miss else 1, top.get(g['id'], 999), -(float(m[1]) if m else 0), -(g.get('rating') or 0)), g['id'], g['title'], g['platform'], g['year'], ['needs ' + '+'.join(miss) if miss else 'cross-check', '; we show ' + ', '.join(have) if have else ''], url or 'search for the article'))
+        out.append(((fame(g), 0 if miss else 1, top.get(g['id'], 999), -(float(m[1]) if m else 0), -(g.get('rating') or 0)), g['id'], g['title'], g['platform'], g['year'], ['needs ' + '+'.join(miss) if miss else 'cross-check', '; we show ' + ', '.join(have) if have else ''], url or 'search for the article'))
     # Games on a series page that have no page of their own: nothing else ever checks these.
     for f in J('data/franchises.json'):
+        n = FAME.index(f['slug']) if f['slug'] in FAME else 51
         for x in f['games']:
             k = f"series:{f['slug']}:{x['title']}"
-            if not x.get('ref') and x.get('usdStatus') == 'estimated' and k not in read: out.append(((0 if x['year'] < 2006 else 1, 500 if x['year'] < 2006 else 2000, -x['year'], 0), k, x['title'], x.get('platformNote') or 'series page only', x['year'], ['needs US', f"; we show US {x['usd']} estimated"], 'search for the article'))
+            if not x.get('ref') and x.get('usdStatus') == 'estimated' and k not in read: out.append(((n, 0 if x['year'] < 2006 else 1, 500, -x['year'], 0), k, x['title'], x.get('platformNote') or 'series page only', x['year'], ['needs US', f"; we show US {x['usd']} estimated"], 'search for the article'))
     return sorted(out, key=lambda x: x[0])
 if __name__ == '__main__':
     a = sys.argv[1:] or ['left']
