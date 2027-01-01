@@ -404,3 +404,14 @@ Unclear or did not work as written:
 2027-01-01 22:26 | super-play-008 | read (UK; few boxes scan; none for prices we need) | 0 | 0
 2027-01-01 22:26 | super-play-013 | read (UK; few boxes scan; none for prices we need) | 0 | 0
 2027-01-01 22:26 | super-play-026 | read (UK; few boxes scan; none for prices we need) | 0 | 0
+2027-01-02 00:27 | search: Wikipedia pass, 60 Mario and Pokémon games plus web searches | Wikipedia gave no new prices; Super Mario RPG US from Nintendo's 1996 press release; 9 series prices | 1 | 0
+series price: super-mario | Super Mario Galaxy | $49.99 | Ars Technica, 2007 | https://arstechnica.com/gaming/2007/11/super-mario-galaxy-review
+series price: super-mario | Super Mario Galaxy 2 | $49.99 | Ars Technica, 2010 | https://arstechnica.com/gaming/2010/05/mario-galaxy-2-review-embargo-friday
+series price: super-mario | Super Mario 3D World | $59.99 | Nintendo announcement, 2013 | https://www.engadget.com/2013-08-28-zelda-a-link-between-worlds-and-mario-party-island-tour-hit-3d.html
+series price: super-mario | Super Mario Bros. Wonder | $59.99 | Nintendo press release, 2023 | https://www.businesswire.com/news/home/20231020976343/en/Jump-Into-the-Unexpected-Super-Mario-Bros.-Wonder-Launches-Today-for-Nintendo-Switch
+series price: pokemon | Pokémon Black & White | $34.99 | Nintendo press release, 2010 | https://purenintendo.com/pokemon-black-and-white-version-launching-in-north-america-on-march-6
+series price: pokemon | Pokémon X & Y | $39.99 | PCMag, 2013 | https://www.pcmag.com/news/pokemon-xy-nintendo-2ds-bundles-arrive-dec-6
+series price: pokemon | Pokémon Sun & Moon | $39.99 | Forbes, 2016 | https://www.forbes.com/sites/davidewalt/2016/11/10/whats-the-difference-between-pokemon-sun-and-moon
+series price: pokemon | Pokémon Sword & Shield | $59.99 | Twinfinite, 2019 | https://twinfinite.net/guides/pokemon-sword-shield-how-much-it-costs-to-buy
+series price: pokemon | Pokémon Scarlet & Violet | $59.99 | Nintendo news page, 2022 | https://www.nintendo.com/us/whatsnew/pokemon-scarlet-and-pokemon-violet-are-finally-here
+2027-01-02 00:27 | Nintendo_Power_Issue001-Issue127 (issues 32, 40, 42, 44-68, 70) | new US source: release lists with suggested retail prices in issues 44 to 67 | 15 | 1 (Super Bomberman, Multitap included)

@@ -2,6 +2,12 @@
  "_about": "Magazine families. match = pattern on the archive.org id (first match wins). platforms = catalogue keys it covers. Used by scripts/research/issues.py.",
  "series": [
   {
+   "name": "Nintendo Power",
+   "match": "(?i)^nintendo-power-\\d",
+   "region": "US",
+   "platforms": "snes,nes,gb"
+  },
+  {
    "name": "The Games Machine",
    "match": "(?i)^thegamesmachine",
    "region": "UK",

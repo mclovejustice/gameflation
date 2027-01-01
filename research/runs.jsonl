@@ -270,3 +270,33 @@
 {"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-008", "issue": "8", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
 {"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-013", "issue": "13", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
 {"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-026", "issue": "26", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-032", "issue": "32", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-040", "issue": "40", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-042", "issue": "42", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-044", "issue": "44", "candidates": 8.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-045", "issue": "45", "candidates": 14.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-046", "issue": "46", "candidates": 14.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-047", "issue": "47", "candidates": 16.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-048", "issue": "48", "candidates": 13.0, "accepted": 2.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-049", "issue": "49", "candidates": 13.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-050", "issue": "50", "candidates": 14.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-051", "issue": "51", "candidates": 12.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-052", "issue": "52", "candidates": 9.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-053", "issue": "53", "candidates": 13.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-054", "issue": "54", "candidates": 14.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-055", "issue": "55", "candidates": 16.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-056", "issue": "56", "candidates": 13.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-057", "issue": "57", "candidates": 15.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-058", "issue": "58", "candidates": 10.0, "accepted": 2.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-059", "issue": "59", "candidates": 11.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-060", "issue": "60", "candidates": 9.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-061", "issue": "61", "candidates": 7.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-062", "issue": "62", "candidates": 9.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-063", "issue": "63", "candidates": 4.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-064", "issue": "64", "candidates": 4.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-065", "issue": "65", "candidates": 9.0, "accepted": 2.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-066", "issue": "66", "candidates": 14.0, "accepted": 1.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-067", "issue": "67", "candidates": 8.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-068", "issue": "68", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "Nintendo Power", "id": "nintendo-power-070", "issue": "70", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text"}
+{"when": "2027-01-01T22:27Z", "publication": "web search", "role": "sources", "method": "search", "accepted": 15.0, "requests": 1.0, "id": "Nintendo_Power_Issue001-Issue127", "reason": "source: Nintendo Power release lists"}

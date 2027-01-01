@@ -73,37 +73,49 @@
     "title": "Super Mario Galaxy",
     "year": 2007,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/super-mario-6.webp",
     "artW": 256,
     "artH": 362,
     "artSource": "Wikipedia: Super Mario Galaxy",
-    "text": "Mario had already gone 3D, so Nintendo's Tokyo team sent him into space. The idea of running all the way around a small round planet came from a GameCube demo called Super Mario 128, shown in 2000 and never sold as a game. It was also the first Mario with a full orchestra behind it."
+    "text": "Mario had already gone 3D, so Nintendo's Tokyo team sent him into space. The idea of running all the way around a small round planet came from a GameCube demo called Super Mario 128, shown in 2000 and never sold as a game. It was also the first Mario with a full orchestra behind it.",
+    "usdSource": {
+     "name": "Ars Technica review, 14 November 2007",
+     "url": "https://arstechnica.com/gaming/2007/11/super-mario-galaxy-review"
+    }
    },
    {
     "title": "Super Mario Galaxy 2",
     "year": 2010,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/super-mario-7.webp",
     "artW": 250,
     "artH": 354,
     "artSource": "Wikipedia: Super Mario Galaxy 2",
-    "text": "This began as a souped-up edition of the first game, with the working title Super Mario Galaxy More. The team kept coming up with new ideas until it had outgrown that plan and become a sequel in its own right, two and a half years later. Yoshi came along for the ride."
+    "text": "This began as a souped-up edition of the first game, with the working title Super Mario Galaxy More. The team kept coming up with new ideas until it had outgrown that plan and become a sequel in its own right, two and a half years later. Yoshi came along for the ride.",
+    "usdSource": {
+     "name": "Ars Technica review, 22 May 2010",
+     "url": "https://arstechnica.com/gaming/2010/05/mario-galaxy-2-review-embargo-friday"
+    }
    },
    {
     "title": "Super Mario 3D World",
     "year": 2013,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/super-mario-8.webp",
     "artW": 250,
     "artH": 353,
     "artSource": "Wikipedia: Super Mario 3D World",
-    "text": "The one where Mario turns into a cat. The Super Bell lets him climb walls and scratch enemies, and up to four players can pile into the same level. It came out on the Wii U, which not many people owned, so far more copies were sold when it was reissued on the Switch."
+    "text": "The one where Mario turns into a cat. The Super Bell lets him climb walls and scratch enemies, and up to four players can pile into the same level. It came out on the Wii U, which not many people owned, so far more copies were sold when it was reissued on the Switch.",
+    "usdSource": {
+     "name": "Nintendo announcement, 28 August 2013",
+     "url": "https://www.engadget.com/2013-08-28-zelda-a-link-between-worlds-and-mario-party-island-tour-hit-3d.html"
+    }
    },
    {
     "title": "Super Mario Odyssey",
@@ -125,13 +137,17 @@
     "title": "Super Mario Bros. Wonder",
     "year": 2023,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/super-mario-10.webp",
     "artW": 298,
     "artH": 296,
     "artSource": "Wikipedia: Super Mario Bros. Wonder",
-    "text": "Producer Takashi Tezuka wanted to reinvent 2D Mario, and he got his wish. Touch a Wonder Flower and the level loses its mind: pipes start crawling, the view flips, the rules change. It was the first new side-scrolling Mario in over a decade."
+    "text": "Producer Takashi Tezuka wanted to reinvent 2D Mario, and he got his wish. Touch a Wonder Flower and the level loses its mind: pipes start crawling, the view flips, the rules change. It was the first new side-scrolling Mario in over a decade.",
+    "usdSource": {
+     "name": "Nintendo press release, 20 October 2023",
+     "url": "https://www.businesswire.com/news/home/20231020976343/en/Jump-Into-the-Unexpected-Super-Mario-Bros.-Wonder-Launches-Today-for-Nintendo-Switch"
+    }
    }
   ]
  },
@@ -1598,61 +1614,81 @@
     "title": "Pokémon Black & White",
     "year": 2011,
     "usd": 34.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/pokemon-7.webp",
     "artW": 471,
     "artH": 211,
     "artSource": "Wikipedia: Pokémon Black and White",
-    "text": "Game Freak wanted it to feel like starting from the beginning, so until you finish the story every wild Pokémon you meet is new. The region is based on New York, and the villains ask an awkward question: is it fair to keep them in balls at all?"
+    "text": "Game Freak wanted it to feel like starting from the beginning, so until you finish the story every wild Pokémon you meet is new. The region is based on New York, and the villains ask an awkward question: is it fair to keep them in balls at all?",
+    "usdSource": {
+     "name": "Nintendo press release, 27 December 2010",
+     "url": "https://purenintendo.com/pokemon-black-and-white-version-launching-in-north-america-on-march-6"
+    }
    },
    {
     "title": "Pokémon X & Y",
     "year": 2013,
     "usd": 39.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/pokemon-8.webp",
     "artW": 476,
     "artH": 209,
     "artSource": "Wikipedia: Pokémon X and Y",
-    "text": "The jump to full 3D, in a region modelled on France. It added the Fairy type and Mega Evolution, and let you dress your own trainer. It was also the first Pokémon to come out everywhere at once, and four million copies went in the first weekend."
+    "text": "The jump to full 3D, in a region modelled on France. It added the Fairy type and Mega Evolution, and let you dress your own trainer. It was also the first Pokémon to come out everywhere at once, and four million copies went in the first weekend.",
+    "usdSource": {
+     "name": "PCMag, 4 December 2013",
+     "url": "https://www.pcmag.com/news/pokemon-xy-nintendo-2ds-bundles-arrive-dec-6"
+    }
    },
    {
     "title": "Pokémon Sun & Moon",
     "year": 2016,
     "usd": 39.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/pokemon-9.webp",
     "artW": 474,
     "artH": 210,
     "artSource": "Wikipedia: Pokémon Sun and Moon",
-    "text": "Released for the series' 20th birthday and set on islands inspired by Hawaii. The gyms were replaced by a string of island trials, and some old Pokémon came back in tropical forms, including an Exeggutor with a very long neck."
+    "text": "Released for the series' 20th birthday and set on islands inspired by Hawaii. The gyms were replaced by a string of island trials, and some old Pokémon came back in tropical forms, including an Exeggutor with a very long neck.",
+    "usdSource": {
+     "name": "Forbes, 10 November 2016",
+     "url": "https://www.forbes.com/sites/davidewalt/2016/11/10/whats-the-difference-between-pokemon-sun-and-moon"
+    }
    },
    {
     "title": "Pokémon Sword & Shield",
     "year": 2019,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/pokemon-10.webp",
     "artW": 446,
     "artH": 223,
     "artSource": "Wikipedia: Pokémon Sword and Shield",
-    "text": "Pokémon's first new generation on a home console, set in a region based on Britain, with gym battles in packed football-style stadiums. Fans were angry that many older Pokémon were left out, and gave the row a name: Dexit. It has sold more than 27 million copies regardless."
+    "text": "Pokémon's first new generation on a home console, set in a region based on Britain, with gym battles in packed football-style stadiums. Fans were angry that many older Pokémon were left out, and gave the row a name: Dexit. It has sold more than 27 million copies regardless.",
+    "usdSource": {
+     "name": "Twinfinite, November 2019",
+     "url": "https://twinfinite.net/guides/pokemon-sword-shield-how-much-it-costs-to-buy"
+    }
    },
    {
     "title": "Pokémon Scarlet & Violet",
     "year": 2022,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/pokemon-11.webp",
     "artW": 420,
     "artH": 237,
     "artSource": "Wikipedia: Pokémon Scarlet and Violet",
-    "text": "The first fully open-world main games, set in a region based on Spain and Portugal. You can take on the gyms, the bandits and the giant Pokémon in whatever order you like, with up to three friends. It launched with plenty of glitches and sold in huge numbers anyway."
+    "text": "The first fully open-world main games, set in a region based on Spain and Portugal. You can take on the gyms, the bandits and the giant Pokémon in whatever order you like, with up to three friends. It launched with plenty of glitches and sold in huge numbers anyway.",
+    "usdSource": {
+     "name": "Nintendo news page, 18 November 2022",
+     "url": "https://www.nintendo.com/us/whatsnew/pokemon-scarlet-and-pokemon-violet-are-finally-here"
+    }
    }
   ]
  },
@@ -2092,7 +2128,7 @@
     "title": "Super Metroid",
     "year": 1994,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": "super-metroid-snes"
    },
    {
@@ -2476,8 +2512,8 @@
    {
     "title": "Kirby's Adventure",
     "year": 1993,
-    "usd": 49.99,
-    "usdStatus": "estimated",
+    "usd": 39.99,
+    "usdStatus": "documented",
     "ref": "kirbys-adventure-nes"
    },
    {
