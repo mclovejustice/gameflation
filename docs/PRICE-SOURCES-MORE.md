@@ -89,6 +89,11 @@ A blog (retrovolve.com, 2014) quotes GamePro prices by issue. Leads only: Golden
 - **Hold round figures** (£35, £40): year-end round-ups and some Independent reviews round them. Guardian Christmas round-ups split by platform section: check which section a title is under (Knights of the Old Republic was listed under PC).
 - First pass (1 January 2027): 77 pages, 256 prices archived, 14 applied, 5 held. Only a few of the missing games were searched by name. The Sally Chatterton columns of 2000 have neighbouring article numbers (…/game-reviews-53707xx), and about one neighbour in three is another games column. The Guardian series page /games/series/gameswatch lists articles (page 1 only; later pages refuse).
 
+## Publisher press releases and ship-day news (US, tested 1 January 2027): occasional finds
+- spong.com/press_release/... keeps publishers' own releases, some ending "MSRP of $49.95" (The World Is Not Enough). IGN "<game> Ships" items of 1998 sometimes print the price (Rugrats, $44.95). sony.mediaroom.com releases and the EA, THQ and Enix releases tried print no price. micro-64.com/database/press/ has only 16 N64 releases and none gave a needed price.
+- Region US. Price type: list price announced at shipping. Reliable, free, no scans, but slow: about 50 searches gave 2 prices. Nintendo World Report press releases were already used (December 2026). Capcom's and Sony's 1990s and 2002 releases that print prices are only on web.archive.org, which is blocked.
+- The Washington Post's "Buy It, Rent It, Forget It" table (29 November 1995) gives prices in whole dollars: held only. Entertainment Weekly reviews tried showed no prices.
+
 ## Hunting grounds (SOURCES runs: take the one tried longest ago, then update its line)
 
 Ideas, not proven sources. The usual rules decide what counts as a price.
@@ -100,9 +105,9 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Trade papers: CTW, MCV | UK | never | |
 | Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
 | Publisher catalogues, leaflets packed in game boxes, order forms (Nintendo, Sega, Capcom, Konami, Acclaim, EA) | US and UK | never | |
-| Press releases and news wires: Business Wire, PR Newswire, UPI, launch news on publishers' own sites | US and UK | never | |
+| Press releases and news wires: Business Wire, PR Newswire, UPI, launch news on publishers' own sites | US and UK | 2027-01-01 (US) | SPOnG releases and IGN ship-day news: 2 prices, see above. UK not tried |
 | Press kits on old CD-ROMs and bulletin boards (discmaster.textfiles.com), other years | US and UK | never | |
-| Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | never | |
+| Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | 2027-01-01 | Entertainment Weekly only, one quick look: no prices seen. Others not tried |
 | Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | never | |
 | Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | 2027-01-01 (US) | GameSpot and IGN launch news: 7 US prices on the first pass, see above. Keep searching game by game; UK not tried |
 | Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |

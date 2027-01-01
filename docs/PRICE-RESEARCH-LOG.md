@@ -387,3 +387,6 @@ Unclear or did not work as written:
 2027-01-01 18:41 | Mean_Machines_Issue_01_1990-10_EMAP_Images_GB | read (UK; review boxes and adverts; none for prices we need) | 0 | 0
 2027-01-01 18:41 | GamePro_Issue_111_Volume_09_Number_12_1997-12_IDG_Publishing_US | second look (US; only needed box is the Saturn Resident Evil, not PS1) | 0 | 0
 2027-01-01 20:30 | sources US: publisher press releases (SPOnG, IGN) | batch 1 | 2 | 1 (Yoshi's Island, rounded $70; TWINE PS1: EA release says $44.95, ours $39.99 from GamePro, left as is)
+2027-01-01 20:32 | GamePro_Issue_122_September_1999 | second look (US; only four price boxes scan) | 0 | 0
+2027-01-01 20:33 | game-pro-issue-173-february-2003 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 20:34 | game-informer-issue-16-may-june-1994 | read (US; no prices in reviews) | 0 | 0
