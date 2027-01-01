@@ -1423,7 +1423,7 @@
 "ultra-game-players-issue-111-june-1998": {"status": "no-relevant-content", "date": "1998-06", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "cache": "1FEs8bLrfq4tZjSsdjOf9ckH-VGkB0zdc", "note": "US; reviews print no prices"},
 "vgce_02": {"status": "partially-extracted", "date": null, "tool": "text-1", "last": "2026-12-31", "tries": 2, "accepted": 1, "note": "full read (US; review headings; other headings are for games we do not need or released more than a year earlier)"},
 "vgce_89-04": {"status": "no-relevant-content", "date": "1989-04", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (US; review headings are for games we do not need)"},
-"vgce_89-09": {"status": "queued", "date": "1989-09"},
+"vgce_89-09": {"status": "fully-extracted", "date": "1989-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Review headings are for games not needed"},
 "vgce_90-02": {"status": "fully-extracted", "date": "1990-02", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (US; review headings; other headings are for games we do not need)"},
 "vgce_90-06": {"status": "fully-extracted", "date": "1990-06", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; none for games we need)"},
 "vgce_90-08": {"status": "fully-extracted", "date": "1990-08", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; Golden Axe on Master System)"},
