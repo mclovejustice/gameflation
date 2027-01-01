@@ -344,3 +344,5 @@ Unclear or did not work as written:
 2027-01-01 14:35 | game-pro-issue-169-october-2002 | read (US; review boxes; Mega Man Zero) | 1 | 0
 2027-01-01 14:35 | Computer_and_Video_Games_Issue_202_1998-09_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
 2027-01-01 14:35 | playstation-plus-38 | no archive.org item under this id | 0 | 0
+2027-01-01 14:36 | game-pro-issue-166-july-2002 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 14:36 | Computer_and_Video_Games_Issue_203_1998-10_EMAP_Images_GB | read (UK; none for games we need) | 0 | 0
