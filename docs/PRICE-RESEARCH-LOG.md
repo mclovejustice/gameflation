@@ -335,3 +335,4 @@ Unclear or did not work as written:
 2027-01-01 12:57 | computer-entertainer-7-3 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:58 | computer-entertainer-5-11 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:58 | computer-entertainer-5-12 | read (US; none for games we need) | 0 | 0
+2027-01-01 13:00 | video-games-computer-entertainment-issue-44-september-1992 | read (US; review headings; none for games we need) | 0 | 0
