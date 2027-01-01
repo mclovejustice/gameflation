@@ -799,7 +799,7 @@
 "game-pro-issue-147-december-2000_202212": {"status": "partially-extracted", "date": "2000-12", "tool": "text-1", "last": "2026-12-30", "tries": 1, "accepted": 5, "note": "read (US; review boxes; accessory prices rejected; Crash Bash price unreadable)"},
 "game-pro-issue-148-january-2001": {"status": "partially-extracted", "date": "2001-01", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (US; review boxes; Hey You, Pikachu! box scans as 2549.99, unclear whether it includes the microphone, not applied, another issue needed)"},
 "game-pro-issue-149-february-2001": {"status": "fully-extracted", "date": "2001-02", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 2, "note": "read (US; review boxes)"},
-"game-pro-issue-15-october-1990": {"status": "queued", "date": "1990-10"},
+"game-pro-issue-15-october-1990": {"status": "fully-extracted", "date": "1990-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; none for games we need"},
 "game-pro-issue-152-may-2001": {"status": "queued", "date": "2001-05"},
 "game-pro-issue-156-september-2001-1": {"status": "queued", "date": "2001-09"},
 "game-pro-issue-157-october-2001": {"status": "queued", "date": "2001-10"},
