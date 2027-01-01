@@ -371,3 +371,4 @@ Unclear or did not work as written:
 2027-01-01 18:22 | Computer_and_Video_Games_Issue_171_1996-02_EMAP_Images_GB | read (UK; 34 catalogue matches, none for prices we need) | 0 | 0
 2027-01-01 18:23 | Computer_and_Video_Games_Issue_172_1996-03_EMAP_Images_GB | read (UK; 33 catalogue matches, none for prices we need) | 0 | 0
 2027-01-01 18:24 | game-pro-issue-159-december-2001 | read (US; review boxes; Ace Combat 04, Simpsons Road Rage PS2, Tony Hawk 3 PS1) | 3 | 0
+2027-01-01 18:26 | game-pro-issue-161-february-2002 | read (US; review boxes; Dynasty Warriors 3, Golden Sun, Amped) | 3 | 0
