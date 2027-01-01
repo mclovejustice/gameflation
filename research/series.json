@@ -152,6 +152,7 @@
    "region": "UK",
    "platforms": "genesis,sms,gg,saturn"
   },
+  {"name": "MEGA", "match": "^mega-issue-", "region": "UK", "platforms": "genesis"},
   {
    "name": "MegaTech",
    "match": "^mega-?tech",

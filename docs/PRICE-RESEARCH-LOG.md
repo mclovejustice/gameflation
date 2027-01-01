@@ -279,3 +279,4 @@ Unclear or did not work as written:
 2027-01-01 06:31 | mega-tech-27 | read (UK, early 1994; Game Index with prices) | 2 | 0
 2027-01-01 06:33 | mega-tech-36-1994-12 | read (UK; price index; NBA Jam £44.99 there not used) | 0 | 0
 2027-01-01 06:33 | mega-issue-22-july-1994 | read (UK; chart with prices; NBA Jam) | 1 | 0
+2027-01-01 06:35 | mega-issue-10-july-1993 | read (UK; chart with prices) | 2 | 0

@@ -444,5 +444,29 @@
     "source": "MEGA (UK), issue 22, July 1994, chart of Mega Drive games",
     "url": "https://archive.org/details/mega-issue-22-july-1994",
     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Acclaim, Price: £49.99\"), within months of the UK launch. MegaTech's December 1994 index printed £44.99."
+  },
+  {
+    "title": "Streets of Rage 2",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 44.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MEGA (UK), issue 10, July 1993, chart of Mega Drive games",
+    "url": "https://archive.org/details/mega-issue-10-july-1993",
+    "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, Price: £44.99\"), about six months after the UK launch."
+  },
+  {
+    "title": "Sonic the Hedgehog 2",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "MEGA (UK), issue 10, July 1993, chart of Mega Drive games",
+    "url": "https://archive.org/details/mega-issue-10-july-1993",
+    "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, Price: £39.99\"), about eight months after the UK launch in November 1992."
   }
 ]
