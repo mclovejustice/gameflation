@@ -526,7 +526,14 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
     t('my childhood: search by full title reaches every game, and every game is in its console group', () => { const miss = games.filter((g) => !X.G.searchAll(g.title, 5000).games.some((x) => x.id === g.id)).map((g) => g.id); assert.deepStrictEqual(miss, []); assert.strictEqual(data.platforms.reduce((n, p) => n + X.T.popular(p.key).length, 0), games.length); });
     t('my childhood: consoles you had come first in the game list, with no console needed', () => { assert.deepStrictEqual(J(X.T.owned([row('c-13'), row('c-22')])), ['snes', 'n64']); assert.deepStrictEqual(J(X.T.owned([])), []); });
   }
-  t('every Game Boy game page shows the framed Game Boy', () => { for (const g of games.filter((x) => x.platform === 'gb')) assert(pageOf('/games/' + g.id + '/').includes('https://www.gridstudio.cc/products/game-boy'), g.id); assert(pageOf('/consoles/game-boy/').includes('gridstudio.cc/products/game-boy')); });
+  t('GRID Studio: every link carries the affiliate code, is marked sponsored, and each console’s frame is on its game pages', () => {
+    const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')).items.filter((i) => /gridstudio\.cc/.test(i.url || '')), q = '?source_type=sales_plugin_af&amp;slt=sales_plugin_af&amp;referral_code=TGW86WN3CSFU"';
+    assert(st.length >= 23); assert.strictEqual(new Set(st.map((i) => i.url)).size, st.length);
+    const shop = pageOf('/retro-store/'); for (const i of st) assert(shop.includes(`href="${i.url}${q} rel="sponsored nofollow noopener"`), i.id);
+    for (const f of walk(DIST)) for (const m of fs.readFileSync(f, 'utf8').matchAll(/<a [^>]*gridstudio\.cc[^>]*>/g)) assert(m[0].includes(q) && /rel="sponsored /.test(m[0]), f + ' ' + m[0].slice(0, 200));
+    for (const i of st) for (const p of i.pinFor || []) for (const g of games.filter((x) => x.platform === p)) assert(pageOf('/games/' + g.id + '/').includes(i.url), g.id + ' has no ' + i.id);
+    assert(pageOf('/consoles/game-boy/').includes(st.find((i) => i.id === 'grid-studio').url));
+  });
   t('my childhood: one menu entry with a count, and add buttons on every game and hardware page', () => {
     for (const u of ['/', '/games/chrono-trigger-snes/', '/consoles/playstation-5/', '/handhelds/game-boy-pocket/', '/consoles/game-boy/']) { const h = pageOf(u), nav = h.slice(h.indexOf('<nav class="' + (u === '/' ? 'sc-nav' : 'gf-nav')), h.indexOf('</nav>', h.indexOf('<nav class="' + (u === '/' ? 'sc-nav' : 'gf-nav')))); assert.strictEqual((nav.match(/what-did-your-childhood-cost/g) || []).length, 1, u); assert(/My Childhood<b class="kid-n" data-kid-n hidden>/.test(nav), u); assert(h.includes('/assets/gf-collection.js'), u); }
     for (const f of walk(DIST)) for (const m of fs.readFileSync(f, 'utf8').matchAll(/<a [^>]*\?add=[^>]*>/g)) assert(/data-kid=/.test(m[0]), f + ' has an add link that leaves the page');

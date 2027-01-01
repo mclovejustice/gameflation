@@ -219,3 +219,8 @@ Branch `ds-photo` (31 December 2026, evening): own photo for the original DS; `s
 ## 1 January 2027: Insights as dropdowns, Magazine game pages, gift slider, store helper (live; rollback: branch `backup/before-magazine-2027-01-01`)
 - Design rules for both are in docs/DESIGN.md. Read it before changing how a game page or /insights/ looks.
 - After prices or the inflation month change, run `node scripts/insights-graphics.js` (usage at the top of the file). Until then the build hides any share picture that no longer matches.
+
+## GRID Studio affiliate (1 January 2027)
+- Code lives in `data/affiliate.json` (`grid.referral`). Every gridstudio.cc link gets it at build time, in the exact form the GRID affiliate page hands out.
+- Items in `data/store.json` use `https://gridstudio.cc/products/<product number>`; the number comes from the GRID affiliate page. The build stops on any other form.
+- `pinFor` puts a console's frame on all its game pages. Sold out on 1 January, add when back: NES, SNES, N64, DualShock 2 and DualSense controllers, DS Lite, 3DS, PS Vita, Xbox Series S.
