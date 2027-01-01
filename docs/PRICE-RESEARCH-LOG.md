@@ -241,3 +241,4 @@ Unclear or did not work as written:
 2027-01-01 02:21 | web search (US newspaper columns: LA Times/AP, Chicago Tribune, Deseret News, Orlando Sentinel, Sun-Sentinel, Spokesman-Review) | source hunt; new readings archived, nothing for a missing price. 1080 Snowboarding: LA Times 6 April 1998 prints 59.99, ours is sourced at 49.99, left. Mortal Kombat Genesis stays held | 0 | 0
 2027-01-01 04:20 | total-issue-37-january-1995 | second look (UK; review boxes; needed games only in shop adverts) | 0 | 0
 2027-01-01 04:21 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_56_Sept_1993 | read (US; review headings; Street Fighter II Turbo) | 1 | 0
+2027-01-01 04:23 | Video_Games_The_Ultimate_Gaming_Magazine_Issue_57_Oct_1993 | read (US; product info boxes; Super Bomberman held as a possible adapter bundle; Lost Vikings box is the PC version) | 0 | 1
