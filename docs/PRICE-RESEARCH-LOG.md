@@ -358,3 +358,7 @@ Unclear or did not work as written:
 2027-01-01 16:20 | search: more Guardian and Independent reviews (UK, role=sources) | 26 more pages read, 74 prices archived | 3 | 0
 2027-01-01 16:31 | game-pro-issue-164-may-2002 | read (US; review boxes; none for games we need) | 0 | 0
 2027-01-01 16:31 | Computer_and_Video_Games_Issue_185_1997-04_EMAP_Images_GB | read (UK; adverts only; none for games we need) | 0 | 0
+2027-01-01 18:17 | GamePro_Issue_110_Volume_09_Number_11_1997-11_IDG_Publishing_US | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:17 | game-pro-issue-156-september-2001-1 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:17 | game-pro-issue-163-april-2002 | read (US; review boxes; none for games we need) | 0 | 0
+2027-01-01 18:17 | Computer_and_Video_Games_Issue_187_1997-06_EMAP_Images_GB | read (UK; shop adverts only; none for games we need) | 0 | 0
