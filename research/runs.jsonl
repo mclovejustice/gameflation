@@ -266,3 +266,7 @@
 {"when": "2027-01-01T20:18Z", "publication": "Super Play", "id": "super-play-014", "issue": "14", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
 {"when": "2027-01-01T20:20Z", "publication": "Super Play", "id": "super-play-022", "issue": "22", "accepted": 1.0, "requests": 1.0, "method": "layout+text", "role": "experiment"}
 {"when": "2027-01-01T20:20Z", "publication": "Super Play", "id": "super-play-037", "issue": "37", "accepted": 1.0, "requests": 1.0, "method": "layout+text", "role": "experiment"}
+{"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-005", "issue": "5", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
+{"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-008", "issue": "8", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
+{"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-013", "issue": "13", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}
+{"when": "2027-01-01T20:26Z", "publication": "Super Play", "id": "super-play-026", "issue": "26", "accepted": 0.0, "requests": 1.0, "method": "layout+text", "role": "experiment", "reason": "few price boxes scan; none for games we need"}

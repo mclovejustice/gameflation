@@ -130,3 +130,4 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 - Region UK, SNES. Price type: list price in review boxes ("Game: / Publisher: / Price:") under a "UK Release" heading; short reviews print "Publisher/£49.99/8 Mbit". "US Release", "Japanese Release" and "Approx." prices are imports: never use them. Skip mail-order adverts.
 - Read with `python3 scripts/research/boxes.py <text file>` as well as the usual two finders (the harvester misses these boxes).
 - Issue 1 reviews every game then on official UK sale: 2 needed prices. 47 UK SNES prices were still estimated or unknown on 1 January 2027.
+- Yield, first run: nine issues (1, 3, 5, 8, 13, 14, 22, 26, 37) gave 4 needed prices. Most middle issues scan only a handful of boxes; issue 1 was by far the best. Try the other early issues (2, 4) first, then those around a missing game's launch. Page pictures would likely find more.
