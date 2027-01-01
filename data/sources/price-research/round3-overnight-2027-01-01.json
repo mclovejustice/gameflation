@@ -599,31 +599,31 @@
     "sourceType": "magazine",
     "source": "Computer Entertainer (US newsletter), February 1986",
     "url": "https://archive.org/details/computer-entertainer-4-11",
-    "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, near its US release. The newsletter printed the figure in round dollars."
+    "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, near its US release. The newsletter printed the figure in round dollars. A review in May 1986 gave $24.95; the earlier figure is used."
   },
   {
     "title": "Golf",
     "platform": "nes",
     "region": "US",
     "currency": "USD",
-    "amount": 30,
+    "amount": 29.95,
     "status": "documented",
     "sourceType": "magazine",
-    "source": "Computer Entertainer (US newsletter), February 1986",
-    "url": "https://archive.org/details/computer-entertainer-4-11",
-    "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars."
+    "source": "Computer Entertainer (US newsletter), May 1986",
+    "url": "https://archive.org/details/computer-entertainer-5-2",
+    "note": "The newsletter's review gave a suggested retail price of $29.95, about seven months after the first US sales. Its February 1986 list of series prices had rounded this to $30."
   },
   {
     "title": "Tennis",
     "platform": "nes",
     "region": "US",
     "currency": "USD",
-    "amount": 30,
+    "amount": 29.95,
     "status": "documented",
     "sourceType": "magazine",
-    "source": "Computer Entertainer (US newsletter), February 1986",
-    "url": "https://archive.org/details/computer-entertainer-4-11",
-    "note": "The newsletter printed a suggested retail price of $30 in its report on the Nintendo system, which gave the price of each series of games, about 4 months after its US release. The newsletter printed the figure in round dollars."
+    "source": "Computer Entertainer (US newsletter), May 1986",
+    "url": "https://archive.org/details/computer-entertainer-5-2",
+    "note": "The newsletter's review gave a suggested retail price of $29.95, about seven months after the first US sales. Its February 1986 list of series prices had rounded this to $30."
   },
   {
     "title": "Ice Climber",
