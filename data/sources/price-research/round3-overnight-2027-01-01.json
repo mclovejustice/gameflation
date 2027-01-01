@@ -132,5 +132,17 @@
     "source": "Video Games & Computer Entertainment (US), November 1991, review heading",
     "url": "https://archive.org/details/vgce_91-11",
     "note": "Price printed in the heading of the magazine's review (\"Capcom, For the Nintendo Game Boy ($29.95)\"), in the issue dated about a month before the US launch."
+  },
+  {
+    "title": "Final Fantasy",
+    "platform": "nes",
+    "region": "US",
+    "currency": "USD",
+    "amount": 42.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Video Games & Computer Entertainment (US), November 1990, review heading",
+    "url": "https://archive.org/details/vgce_90-11",
+    "note": "Price printed in the heading of the magazine's review (\"Nintendo, For the Nintendo Entertainment System ($42.99)\"), about four months after the US launch."
   }
 ]
