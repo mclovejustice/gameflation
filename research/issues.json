@@ -400,7 +400,7 @@
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_64_May_1994": {"status": "queued", "date": "1994-05"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_65_June_1994": {"status": "queued", "date": "1994-06"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_66_July_1994": {"status": "queued", "date": "1994-07"},
-"Video_Games_The_Ultimate_Gaming_Magazine_Issue_67_August_1994": {"status": "queued", "date": "1994-08"},
+"Video_Games_The_Ultimate_Gaming_Magazine_Issue_67_August_1994": {"status": "poor-ocr", "date": "1994-08", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Only 3 pages carry readable prices"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_68_September_1994": {"status": "queued", "date": "1994-09"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_69_October_1994": {"status": "queued", "date": "1994-10"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_70_November_1994": {"status": "queued", "date": "1994-11"},
