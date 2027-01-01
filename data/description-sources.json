@@ -1,5 +1,324 @@
 {
  "_about": "Where each description written by the daily job came from. For checking; not shown on the site. games: id -> list of {url, supports}. skipped: id -> reason.",
- "games": {},
+ "games": {
+  "pokemon-yellow-game-boy": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Yellow",
+    "supports": "anime design, Eevee rival, Ikue Otani, beach mini-game unlock, Volkswagen Beetle"
+   },
+   {
+    "url": "https://tcrf.net/Pok%C3%A9mon_Yellow",
+    "supports": "Japanese title, Pikachu's Beach, unused Officer Jenny sprites"
+   }
+  ],
+  "gran-turismo-2-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gran_Turismo_2",
+    "supports": "rushed release, Vector M12, 223/219 events, replacements, UK first weekend"
+   },
+   {
+    "url": "https://tcrf.net/Bugs:Gran_Turismo_2",
+    "supports": "rushed for Christmas 1999, M12 LM in 295 hp race on NTSC-U 1.0, Tahiti Maze Rally 2 ghost car"
+   }
+  ],
+  "crash-bandicoot-2-cortex-strikes-back-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_2:_Cortex_Strikes_Back",
+    "supports": "Cerny levels, Coco origin, Japanese death animation, fog dropped"
+   },
+   {
+    "url": "https://all-things-andy-gavin.com/2011/02/06/making-crash-bandicoot-part-5/",
+    "supports": "Andy Gavin on the death animation changed for Japan"
+   }
+  ],
+  "crash-bandicoot-warped-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped",
+    "supports": "schedule, three engines, shadow request, PocketStation support, Spyro demo"
+   },
+   {
+    "url": "https://tcrf.net/Crash_Bandicoot:_Warped",
+    "supports": "Konami Code Spyro demo, Japanese version lacks it and has PocketStation game, European difficulty changes"
+   }
+  ],
+  "final-fantasy-viii-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+    "supports": "school idea, Edea, Fujin and Raijin, European delay and uniform"
+   },
+   {
+    "url": "https://blog.playstation.com/2021/10/29/final-fantasy-viii-yoshinori-kitase-on-taking-the-series-in-a-bold-new-direction/",
+    "supports": "Kitase on salary, tired RPG loop, gunblade, wish for voices leading to FFX"
+   }
+  ],
+  "pokemon-crystal-game-boy": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+    "supports": "adapter, January 2001, closure date, female protagonist, not compatible with original Game Boy"
+   },
+   {
+    "url": "https://kotaku.com/that-time-nintendo-took-the-game-boy-and-pokemon-onli-1836423946",
+    "supports": "ten yen trades and battles, online-only Battle Tower, adapter sales, features removed overseas"
+   }
+  ],
+  "final-fantasy-ix-ps1": [
+   {
+    "url": "https://www.rpgsite.net/feature/9950-final-fantasy-ix-at-20-years-old-developers-reflect-on-the-creation-of-a-classic",
+    "supports": "Honolulu office, Titanic artists, weekly calls, Lani and Pele, Uematsu trip, Dark Crystal"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Final_Fantasy_IX",
+    "supports": "Hawaii development, PlayOnline guide complaints, Dark Crystal"
+   }
+  ],
+  "wario-land-super-mario-land-3-game-boy": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wario_Land:_Super_Mario_Land_3",
+    "supports": "endings by coin total, 99,999 coins and planet, R&D1 staff"
+   },
+   {
+    "url": "https://gameboyessentials.com/articles/dmg-wj",
+    "supports": "developers felt constrained using Mario, R&D1, Mario takes statue by helicopter"
+   }
+  ],
+  "pokemon-emerald-gba": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Emerald",
+    "supports": "both teams, rematches, Battle Frontier, wireless adapter, e-Reader, Space Needle final"
+   },
+   {
+    "url": "https://www.nintendoworldreport.com/pr/10384",
+    "supports": "Nintendo press release: contest, 14 finalists, Space Needle, Nagoya trip, Battle Frontier"
+   }
+  ],
+  "diddy-kong-racing-n64": [
+   {
+    "url": "https://www.timeextension.com/features/the-making-of-diddy-kong-racing-the-game-that-overtook-mario-kart",
+    "supports": "Pro-Am 64, rebrand rush, tracks finished, 14 people, sprite wheels, TV campaign"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing",
+    "supports": "Timber lead, Banjo-Kazooie delay, Diddy chosen, team of 14, Banjo and Conker"
+   }
+  ],
+  "driver-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Driver_(video_game)",
+    "supports": "The Driver film, tutorial scene, scrapyard recording, hidden Newcastle"
+   },
+   {
+    "url": "https://kotaku.com/f1-lewis-hamilton-driver-ps1-classic-opening-level-1851407195",
+    "supports": "tutorial checklist, time limit, players never finishing, Lewis Hamilton"
+   }
+  ],
+  "mario-kart-super-circuit-gba": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mario_Kart:_Super_Circuit",
+    "supports": "developer, only Mario Kart by the studio, first reused tracks, 40 tracks, single-cartridge limits"
+   },
+   {
+    "url": "https://www.gamespot.com/articles/mario-kart-receives-a-name-change/1100-2776611/",
+    "supports": "name change reported ahead of August 2001 release"
+   }
+  ],
+  "tekken-2-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tekken_2",
+    "supports": "seven months, Roger, memory, home modes, endings"
+   },
+   {
+    "url": "https://shmuplations.com/tekken/",
+    "supports": "2010 roundtable: arcade struggles, home version made it popular, Bruce banned"
+   }
+  ],
+  "super-mario-world-super-mario-advance-2-gba": [
+   {
+    "url": "https://www.mariowiki.com/Super_Mario_World:_Super_Mario_Advance_2",
+    "supports": "Luigi, damage rule, colours, voices, 96 exits, two-player mode removed"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+    "supports": "Luigi playable, save anywhere, damage rule, alternate map after all exits"
+   }
+  ],
+  "tomb-raider-ii-ps1": [
+   {
+    "url": "https://gamesradar.com/one-iconic-tomb-raider-2-character-was-a-very-last-minute-addition",
+    "supports": "Gavin Rummery on Winston, three days, Joss, freezer"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tomb_Raider_II",
+    "supports": "engine reuse, climbing, vehicles, ponytail, Saturn cancelled mid-1997, Sony deal"
+   }
+  ],
+  "super-mario-advance-4-super-mario-bros-3-gba": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Mario_Advance_4:_Super_Mario_Bros._3",
+    "supports": "All-Stars basis, e-Reader needs, 38 stages, card sets, Europe, Wii U 2016"
+   },
+   {
+    "url": "http://nintendoeverything.com/super-mario-advance-4-super-mario-bros-3s-wii-u-vc-release-will-support-e-reader-levels/",
+    "supports": "e-Reader levels available from Wii U data select screen"
+   }
+  ],
+  "donkey-kong-land-game-boy": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Land",
+    "supports": "Machacek, Battletoads engine, new levels, flying pigs, one character, Cranky story, yellow cartridge"
+   },
+   {
+    "url": "https://gamesradar.com/donkey-kong-got-his-original-game-boy-spin-off-because-it-was-too-hard-to-port-donkey-kong-country",
+    "supports": "Stamper and Machacek, write from scratch, Battletoads precedent, one character on screen"
+   }
+  ],
+  "final-fantasy-x-2-ps2": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Final_Fantasy_X-2",
+    "supports": "first direct sequel, team a third the size, one year, asset reuse, tone, composers, backlash"
+   },
+   {
+    "url": "http://www.siliconera.com/2014/03/18/square-enix-made-final-fantasy-x-2/",
+    "supports": "Kitase: name disapproved once, Final Fantasy XI considered"
+   }
+  ],
+  "wario-land-3-game-boy": [
+   {
+    "url": "https://www.mariowiki.com/Wario_Land_3",
+    "supports": "48 of 100 treasures, day and night, golf with Para-Goom and entry fee, musical coins"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Wario_Land_3",
+    "supports": "100 treasures, day and night, golf, eight music coins, only final boss causes game over"
+   }
+  ],
+  "spyro-year-of-the-dragon-ps1": [
+   {
+    "url": "https://www.gamedeveloper.com/business/keeping-the-pirates-at-bay",
+    "supports": "Gavin Dodd: Spyro 2 crack, 3 to 4 weeks, effects on copies, two months"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spyro:_Year_of_the_Dragon",
+    "supports": "title origin, two months, Ratchet & Clank prototype, last Insomniac Spyro"
+   }
+  ],
+  "tony-hawks-pro-skater-2-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Pro_Skater_2",
+    "supports": "manual cut from first game, acquisition, Spider-Man, Fin.K.L., BMX demo"
+   },
+   {
+    "url": "https://www.inverse.com/gaming/tony-hawk-pro-skater-2-25-year-anniversary",
+    "supports": "manual linking tricks, Activision buying Neversoft, release a year after the first"
+   }
+  ],
+  "kingdom-hearts-ii-ps2": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_II",
+    "supports": "Mickey approval, Timeless River, Pride Lands, new engine, Christopher Lee, Final Mix"
+   },
+   {
+    "url": "https://khwiki.com/Kingdom_Hearts_II",
+    "supports": "Mickey clearance, engine rebuilt, Hydra and musket changes, Final Mix Japan release"
+   }
+  ],
+  "mario-tennis-n64": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mario_Tennis",
+    "supports": "Waluigi, Daisy, Birdo, girlfriends, Transfer Pak stats, removed in re-releases"
+   },
+   {
+    "url": "https://www.mariowiki.com/Mario_Tennis_(N64)",
+    "supports": "debuts, Transfer Pak characters Alex, Harry, Nina, Kate, missing from Virtual Console"
+   }
+  ],
+  "rayman-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rayman_(video_game)",
+    "supports": "Atari ST prototype, SNES CD, 1993 cancellation, Jaguar, launch title, US dates 7 and 19 September 1995, fairy tales"
+   },
+   {
+    "url": "https://www.gamedeveloper.com/production/michel-ancel-unearths-rayman-s-long-lost-snes-debut-after-25-years",
+    "supports": "SNES version found 2016, playable, made before the Jaguar version"
+   }
+  ],
+  "spyro-2-riptos-rage-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spyro_2:_Ripto%27s_Rage!",
+    "supports": "PAL title, Ripto name, Tom Kenny, Copeland, 2007 withdrawal, 2012 return"
+   },
+   {
+    "url": "https://www.gamedeveloper.com/business/keeping-the-pirates-at-bay",
+    "supports": "Spyro 2 cracked in a little over a week, led to stronger protection"
+   },
+   {
+    "url": "https://blog.playstation.com/archive/2012/12/07/spyro-the-dragon-returns-to-psn-next-week/",
+    "supports": "2012 European release uses NTSC code, English only"
+   }
+  ],
+  "yoshis-island-super-mario-advance-3-gba": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Yoshi%27s_Island",
+    "supports": "no extra chip, six new levels, Totaka, dizzy effect, art style story"
+   },
+   {
+    "url": "http://www.nintendolife.com/reviews/wiiu-eshop/super_mario_advance_3_yoshis_island_gba",
+    "supports": "smaller view, frame rate drops, more levels"
+   }
+  ],
+  "donkey-kong-land-2-game-boy": [
+   {
+    "url": "https://www.mariowiki.com/Donkey_Kong_Land_2",
+    "supports": "merged world, replaced levels, layouts, Japanese title, banana border"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Land_2",
+    "supports": "Kirkhope, Wise music, renamed stages, different designs, Japanese title, Super Game Boy border"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Land",
+    "supports": "first game called Super Donkey Kong GB in Japan"
+   }
+  ],
+  "jak-and-daxter-the-precursor-legacy-ps2": [
+   {
+    "url": "https://www.gamesradar.com/uk/jak-and-daxter-the-precursor-legacy-anniversary-making-of",
+    "supports": "devkit trip and locked room, twelve minutes, no loading, distant scenery, Mushu"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jak_and_Daxter:_The_Precursor_Legacy",
+    "supports": "GOAL, only Gavin understood it, devkit in 1999, cut pet-like character"
+   }
+  ],
+  "resident-evil-3-nemesis-ps1": [
+   {
+    "url": "https://www.crimson-head.com/interviews/kazuhiro-aoyama",
+    "supports": "Aoyama: spin-off, random mansion, hospital expanded, police station reused"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_3:_Nemesis",
+    "supports": "spin-off promoted, cruise ship project cancelled, staff growth, Jill, T-1000"
+   }
+  ],
+  "nba-jam-mega-drive": [
+   {
+    "url": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)",
+    "supports": "Genesis save flaw and flyer, Super Clean Floors, Jordan rights, rigged Bulls shots"
+   },
+   {
+    "url": "https://www.mentalfloss.com/fun/video-games/11-essential-talking-points-nba-jam",
+    "supports": "Turmell a Pistons fan, Bulls last-second shots, Jordan absent"
+   }
+  ],
+  "star-wars-rogue-squadron-n64": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Rogue_Squadron",
+    "supports": "Fractalus, missions rejected, Naboo Starfighter secret, Buick"
+   },
+   {
+    "url": "https://www.timeextension.com/features/interview-factor-5s-julian-eggebrecht-on-star-wars-indiana-jones-and-choosing-n64-over-ps1",
+    "supports": "Eggebrecht: Fractalus became Rogue Squadron under the LucasArts and Nintendo deal"
+   }
+  ]
+ },
  "skipped": {}
 }
