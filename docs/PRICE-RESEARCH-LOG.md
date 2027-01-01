@@ -375,3 +375,4 @@ Unclear or did not work as written:
 2027-01-01 18:27 | game-pro-issue-157-october-2001 | read (US; review boxes; Mario Kart Super Circuit, Advance Wars) | 2 | 0
 2027-01-01 18:29 | game-pro-issue-147-december-2000_202212 | second look (US; Midnight Club PS2); Crash Bash still has no readable price | 1 | 0
 2027-01-01 18:30 | mega-tech-uk-01 | read (UK; review boxes; 15 catalogue matches, none for prices we need) | 0 | 0
+2027-01-01 18:30 | Computer_and_Video_Games_Issue_179_1996-10_EMAP_Images_GB | read (UK; few list prices; none for prices we need) | 0 | 0

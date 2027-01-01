@@ -55,7 +55,7 @@
 "Computer_and_Video_Games_Issue_176_1996-07_EMAP_Images_GB": {"status": "queued", "date": "1996-07"},
 "Computer_and_Video_Games_Issue_177_1996-08_EMAP_Images_GB": {"status": "queued", "date": "1996-08"},
 "Computer_and_Video_Games_Issue_178_1996-09_EMAP_Images_GB": {"status": "fully-extracted", "date": "1996-09", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "read (UK; review boxes and adverts; none for prices we need)"},
-"Computer_and_Video_Games_Issue_179_1996-10_EMAP_Images_GB": {"status": "queued", "date": "1996-10"},
+"Computer_and_Video_Games_Issue_179_1996-10_EMAP_Images_GB": {"status": "fully-extracted", "date": "1996-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (UK; few list prices; none for prices we need)"},
 "Computer_and_Video_Games_Issue_180_1996-11_EMAP_Images_GB": {"status": "queued", "date": "1996-11"},
 "Computer_and_Video_Games_Issue_181_1996-12_EMAP_Images_GB": {"status": "queued", "date": "1996-12"},
 "Computer_and_Video_Games_Issue_182_1997-01_EMAP_Images_GB": {"status": "queued", "date": "1997-01"},
