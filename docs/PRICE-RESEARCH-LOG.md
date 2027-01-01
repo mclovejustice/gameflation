@@ -314,3 +314,4 @@ Unclear or did not work as written:
 2027-01-01 12:42 | game-pro-issue-45-april-1993 | read (US; review boxes; G.G. Shinobi II) | 1 | 0
 2027-01-01 12:43 | computer-entertainer-8-2 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:44 | GamePro_Issue_031_February_1992 | read (US; review boxes; 4 prices) | 4 | 0
+2027-01-01 12:44 | GamePro_Issue_033_April_1992 | read (US; review boxes; Kid Chameleon) | 1 | 0

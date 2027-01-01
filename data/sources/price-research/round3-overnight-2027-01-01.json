@@ -1376,5 +1376,17 @@
   "source": "GamePro (US) issue 31, February 1992, review box",
   "url": "https://archive.org/details/GamePro_Issue_031_February_1992",
   "note": "Price printed in the magazine's review box around the US release."
+ },
+ {
+  "title": "Kid Chameleon",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 33, April 1992, review box",
+  "url": "https://archive.org/details/GamePro_Issue_033_April_1992",
+  "note": "Price printed in the magazine's review box around the US release."
  }
 ]
