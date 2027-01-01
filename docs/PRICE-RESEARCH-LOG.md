@@ -261,3 +261,4 @@ Unclear or did not work as written:
 2027-01-01 04:53 | video-games-computer-entertainment-issue-12-january-1990 | read (US; only two review headings with prices scan; none for games we need) | 0 | 0
 2027-01-01 04:54 | vgce_92-03 | read (US; review headings; The Lucky Dime Caper) | 1 | 0
 2027-01-01 04:55 | vgce_90-06 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:57 | vgce_90-08 | read (US; review headings; Golden Axe on Master System) | 1 | 0

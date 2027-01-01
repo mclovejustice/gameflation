@@ -156,5 +156,17 @@
     "source": "Video Games & Computer Entertainment (US), March 1992, review heading",
     "url": "https://archive.org/details/vgce_92-03",
     "note": "Price printed in the heading of the magazine's review (\"Sega, For the Sega Game Gear ($39.95)\"), about five months after the US launch."
+  },
+  {
+    "title": "Golden Axe",
+    "platform": "sms",
+    "region": "US",
+    "currency": "USD",
+    "amount": 39.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Video Games & Computer Entertainment (US), August 1990, review heading",
+    "url": "https://archive.org/details/vgce_90-08",
+    "note": "Price printed in the heading of the magazine's review of the Master System version (\"Sega, For the Sega Master System ($39.95)\"), in the year of the US launch."
   }
 ]
