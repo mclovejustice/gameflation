@@ -14,6 +14,20 @@ One scheduled task, one run at a time, so runs never compete. **Start every run 
 
 ChatGPT's plan had 3 runs a day on Japanese sources. Japan reached 83% on 31 December from complete lists, so that time goes to the UK and US.
 
+## Wikipedia first
+Dan's rule, 1 January 2027: **Wikipedia is the first place we look for every price, in every role.** The site showed a guessed $69.99 for Street Fighter II (SNES) while Wikipedia had $74.99. That must not happen again.
+
+For each game: open its English article, and read the whole text for "retail price", "priced at", "$", "£" and "MSRP" (usually under Release, Reception or Sales). Long articles are cut off, so read on to the end. Then:
+1. Follow the citation to the original and use that as the source when it can be read.
+2. If the original can't be reached, use Wikipedia's figure: status "documented", sourceType "encyclopedia (Wikipedia)", url = the article, and a note naming what Wikipedia cites, or saying it cites nothing.
+3. Before using it, check it is the launch price, in that country, on that console. Not a later cut, a collector's edition, an arcade machine, or a "today's money" figure.
+4. If a better source from the time disagrees, use the better source and say so in the note.
+5. Nothing there: run one plain web search, "<game> <console> <year> launch price", before going to magazines. GameSpot, IGN and retro sites often quote it.
+Never replace a sourced price with Wikipedia's only because they differ. Put the clash in the log for the VERIFY run.
+
+**WIKIPEDIA PASS** (takes over the EXTRACT slots until the list is empty; `role.py` says when): `python3 scripts/research/wikipedia.py next 20`. Web_fetch takes up to 20 addresses in one call: ask for "launch or retail price in US dollars and pounds, with the citation". Read anything promising in full. Apply and save as usual, then mark every game read with `wikipedia.py done <id> ...`, found or not. Do about 60 games a run.
+The list also holds "series:" entries: games on a series page with no page of their own. Nothing checked them before. Put any price found in the log as "series price: <series> | <game> | <price> | <address>", and change `usd` and `usdStatus` for that game in `data/franchises.json`.
+
 ## When the magazines dry up
 Dan's rule, 31 December 2026: there must always be a hunt for new sources, and it grows when we need it.
 - When the last 30 magazine issues give fewer than 15 prices, 02:13, 12:13 and 20:13 stop reading magazines and hunt for sources, US, UK, US. With the two fixed SOURCES runs that makes five hunts a day.

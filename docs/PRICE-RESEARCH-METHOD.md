@@ -1,5 +1,13 @@
 # Gameflation launch prices for Claude
 
+## Step 0: Wikipedia first, every time (Dan's rule, 1 January 2027)
+
+Look at the game's Wikipedia article for a price before any magazine, shop list or newspaper. The steps are in `research/RUNS.md`, "Wikipedia first". Then one plain web search. Only then the sources below.
+
+How we got this wrong: Street Fighter II (SNES, 1992) showed a guessed $69.99. Wikipedia says $74.99, and Electronics Boutique's 1992 holiday catalog agrees. We only used Wikipedia for names and dates, and the game had no page of its own, so nothing ever checked it.
+
+**A famous game with no page is a fault.** If a series page lists a pre-2006 game we have no page for, note it in the log under "missing page".
+
 ## Start with one source that covers many games. Save magazine scans for gaps.
 
 1\. Group missing prices by territory, platform and year. Use Wikipedia and Wikidata for local titles, dates and references. Follow citations to the original evidence.
@@ -17,6 +25,8 @@ https\://news.microsoft.com/source/2004/11/08/halo-2-invasion-causes-midnight-ma
 4\. Save source URL, date, exact edition, territory and price type. Keep advertised prices separate from official RRPs. Follow Gameflation’s evidence labels. If text searches fail, search existing OCR for a whole batch and inspect only matching pages. Leave unresolved prices flagged.
 
 ## START HERE (31 Dec 2026, evening): how each issue is read now
+
+**Before reading any issue, do Step 0 at the top of this file: Wikipedia first.**
 
 Full detail and benchmarks: `research/README.md`. This section says HOW to read; the lists below say WHAT to read.
 

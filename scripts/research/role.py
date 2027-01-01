@@ -41,5 +41,10 @@ if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if x.isdigit()]
     hour = int(a[0]) if a else now.astimezone(ZoneInfo('Europe/Sofia')).hour
     mode, n, got, good = state(rows, now)
-    print('ROLE:', role(hour, mode, good))
+    job = role(hour, mode, good)
+    import wikipedia
+    left = len(wikipedia.todo())
+    if left and job.startswith('EXTRACT'): job = f'WIKIPEDIA PASS ({left} games left), then EXTRACT'
+    print('ROLE:', job)
+    print('Every role: check Wikipedia for a price before looking anywhere else (RUNS.md, "Wikipedia first").')
     print(f'Mode {mode}: last {n} magazine issues gave {got:.0f} prices (source hunting starts under {NEED} from {WINDOW}).')
