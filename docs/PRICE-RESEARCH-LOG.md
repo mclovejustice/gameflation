@@ -322,3 +322,4 @@ Unclear or did not work as written:
 2027-01-01 12:45 | GamePro_SWATPro_Issue_04_March_1992 | read (US; no price boxes) | 0 | 0
 2027-01-01 12:47 | Video_Games_Computer_Entertainment_Issue_28_May_1991 | read (US; none for games we need) | 0 | 0
 2027-01-01 12:49 | video-games-computer-entertainment-issue-10-november-1989 | read (US; review headings; Teenage Mutant Ninja Turtles) | 1 | 0
+2027-01-01 12:51 | video-games-computer-entertainment-issue-09-october-1989 | read (US; review headings; none for games we need) | 0 | 0
