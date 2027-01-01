@@ -393,7 +393,7 @@
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_57_Oct_1993": {"status": "fully-extracted", "date": "1993-10", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; product info boxes; Super Bomberman held as a possible adapter bundle; Lost Vikings box is the PC version)"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_58_November_1993": {"status": "queued", "date": "1993-11"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_59_Dec_1993": {"status": "partially-extracted", "date": "1993-12", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "read (US; few product info boxes scan; none for games we need)"},
-"Video_Games_The_Ultimate_Gaming_Magazine_Issue_60_Jan_1994": {"status": "queued", "date": "1994-01"},
+"Video_Games_The_Ultimate_Gaming_Magazine_Issue_60_Jan_1994": {"status": "partially-extracted", "date": "1994-01", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "minutes": 2.0, "note": "read (US; few product info boxes scan; none for games we need)"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_61_February_1994": {"status": "partially-extracted", "date": "1994-02", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "read (US; few product info boxes scan; none for games we need)"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_62_March_1994": {"status": "queued", "date": "1994-03"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_63_April_1994": {"status": "queued", "date": "1994-04"},
