@@ -54,6 +54,9 @@ Find things that print many prices at once: publisher catalogues, distributor an
 `python3 scripts/research/issues.py retry 8`. Use the private cache first (below). Try the other upload of the same issue if the register has an `alt`. If position reading still fails and the series is known to print prices, open the price pages as pictures.
 
 ## FAMOUS GAMES
+**Most famous series first** (Dan, 1 January 2027: they will be the most scrutinised). `wikipedia.py next` is already in that order: Mario, Pokémon, Zelda, Sonic, Street Fighter, Mortal Kombat, Final Fantasy, Resident Evil and so on. Until those series have a source for every US and UK price, take this run's 6 games from the top of that list instead of `priority.py`, and use every kind of source, not only Wikipedia.
+Guessed prices are being taken off the site (branch `hide-guesses`), so a famous game without a source now shows no price at all. That is why these come first.
+
 `python3 scripts/research/priority.py`. Take the first 6 unfinished games not tried in the last 7 days (search the log for "famous:"). For each missing region look properly: publisher announcements, newspapers and news sites from the launch month (`docs/PRICE-SOURCES-MORE.md` lists the columns that print prices), the magazines from the two months around launch (`issues.py` shows which exist). Log one line starting "famous:" with the games tried. Target: every top-100 price sourced.
 
 ## VERIFY
