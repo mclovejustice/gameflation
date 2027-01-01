@@ -284,3 +284,4 @@ Unclear or did not work as written:
 2027-01-01 06:37 | mega-issue-30-march-1995 | read (UK; chart with prices; none for games we need) | 0 | 0
 2027-01-01 06:38 | mega-issue-17-february-1994 | read (UK; chart with prices; Aladdin) | 1 | 0
 2027-01-01 06:39 | nintendo-magazine-system-uk-25-october-1994 | read (UK; prices not readable) | 0 | 0
+2027-01-01 06:46 | search | archive leads checked after this run's reading; Road Rash (Mega Drive) confirmed by Console XS with the Mean Machines review for timing | 1 | 0

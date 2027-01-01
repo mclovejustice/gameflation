@@ -504,5 +504,17 @@
     "source": "MEGA (UK), issue 17, February 1994, chart of Mega Drive games",
     "url": "https://archive.org/details/mega-issue-17-february-1994",
     "note": "Price printed beside the game in the magazine's chart of Mega Drive games (\"Sega, Price: £44.99\"), about four months after the UK launch."
+  },
+  {
+    "title": "Road Rash",
+    "platform": "genesis",
+    "region": "UK",
+    "currency": "GBP",
+    "amount": 39.99,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Console XS (UK), issue 1, June/July 1992, software guide",
+    "url": "https://archive.org/details/console-xs-01",
+    "note": "Price printed in the magazine's guide to Sega and Nintendo games released in the UK, about nine months after Mean Machines reviewed the game at its 1991 launch."
   }
 ]
