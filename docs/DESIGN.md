@@ -16,6 +16,8 @@ The default and only look for `/games/<id>/`. New games get it with no extra wor
 | My Childhood button | Coral #FF785E. Every other button stays quiet. |
 | Territory table | Coral rule beside the heading, slate header #34393E, the row used in the panel in #23392F with its adjusted figure in #A8E7BF. Light mode has its own versions of the last two. |
 
+Gifts on a game page are a row you swipe, or move with arrows on a computer: up to 12, the game's own first, then the series, then the console. Every gift after the third must have a photo.
+
 Content rules:
 - The percentage comes from the unrounded figures, so it can differ slightly from what you get by dividing the two prices shown.
 - It is called inflation. Never suggest it is what a copy is worth now.

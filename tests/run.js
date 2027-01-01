@@ -227,13 +227,13 @@ if (fs.existsSync(path.join(DIST, 'index.html'))) {
   t('gift picks: two or three relevant gifts, never an empty section, and the homepage links to the store', () => {
     const st = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data/store.json'), 'utf8')), by = Object.fromEntries(st.items.map((i) => [i.id, i]));
     const read = (u) => fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8');
-    const picks = (h) => { const m = h.match(/<section class="rs-rec"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)"[^>]*data-w="rec"/g)].map((x) => by[x[1]]) : null; };
+    const picks = (h) => { const m = h.match(/<section class="rs-rec[^"]*"[\s\S]*?<\/section>/); return m ? [...m[0].matchAll(/data-gid="([^"]+)"[^>]*data-w="rec"/g)].map((x) => by[x[1]]) : null; };
     let withPicks = 0;
-    for (const g of games) { const h = read('games/' + g.id), p = picks(h); assert.strictEqual((h.match(/class="rs-rec"/g) || []).length, p ? 1 : 0); if (!p) continue; withPicks++; assert(p.length >= 2 && p.length <= 3 && p.every(Boolean) && new Set(p).size === p.length, g.id); assert(h.indexOf('class="rs-rec"') > h.indexOf('class="gf-answer"'), g.id + ': gifts sit above the price answer'); }
+    for (const g of games) { const h = read('games/' + g.id), p = picks(h); assert.strictEqual((h.match(/class="rs-rec[^"]*"/g) || []).length, p ? 1 : 0); if (!p) continue; withPicks++; assert(p.length >= 2 && p.length <= 12 && p.every(Boolean) && new Set(p).size === p.length, g.id); assert(p.slice(3).every((x) => x.img), g.id + ': a gift without a photo in the slider'); assert.strictEqual(h.includes('class="rs-arr"'), p.length > 3, g.id); assert(h.indexOf('class="rs-rec') > h.indexOf('class="gf-answer"'), g.id + ': gifts sit above the price answer'); }
     assert(withPicks > 300, 'only ' + withPicks + ' game pages carry gift picks');
     const fr = (u) => picks(read(u)).map((i) => [].concat(i.franchise || []));
     assert(fr('games/the-legend-of-zelda-ocarina-of-time-n64').every((f) => f.includes('Zelda')));
-    assert(fr('games/tetris-game-boy').slice(0, -1).every((f) => f.includes('Tetris')));
+    assert(fr('games/tetris-game-boy').slice(0, 2).every((f) => f.includes('Tetris')));
     assert(fr('franchises/sonic-the-hedgehog').every((f) => f.includes('Sonic')));
     const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
     assert((home.match(/href="\/retro-store\/"/g) || []).length >= 2, 'homepage does not link to the store from the menu and the phone menu');

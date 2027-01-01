@@ -93,6 +93,13 @@ const ok = (c, m) => { if (c) pass++; else fails.push(m); };
     ok(ch.errs.length === 0, 'insights no errors: ' + ch.errs.join('; '));
     await ch.screenshot({ path: SHOTS + '/insights.png', fullPage: false });
   }
+  {
+    const gs = await newPage({ viewport: { width: 1280, height: 900 } }); await gs.goto(BASE + '/games/super-metroid-snes/'); await gs.waitForTimeout(400);
+    const at = () => gs.evaluate(() => document.querySelector('.rs-slide .rs-grid').scrollLeft), btn = gs.locator('.rs-arr button');
+    ok((await at()) === 0 && (await btn.first().isDisabled()) && !(await btn.last().isDisabled()), 'gift slider starts at the left');
+    await btn.last().click(); await gs.waitForTimeout(900); ok((await at()) > 400 && !(await btn.first().isDisabled()), 'gift slider moves on: ' + await at());
+    for (let i = 0; i < 6 && !(await btn.last().isDisabled()); i++) { await btn.last().click(); await gs.waitForTimeout(900); } ok(await btn.last().isDisabled(), 'gift slider stops at the end'); ok(gs.errs.length === 0, 'gift slider no errors: ' + gs.errs.join('; '));
+  }
   // Both display modes, phone widths, no sideways scrolling
   for (const [w, h] of [[360, 780], [390, 844], [768, 1024], [1280, 900]]) {
     for (const mode of ['first', 'toggled']) {

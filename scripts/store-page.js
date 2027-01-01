@@ -138,7 +138,7 @@ module.exports = function makeStore(ctx) {
     return [...out];
   }
   function hash(s) { let h = 7; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; }
-  function recs({ key, gameId, title, siteFranchises, platform, consoleName, max = 3 }) {
+  function recs({ key, gameId, title, siteFranchises, platform, consoleName, max = 3, slide = 0 }) {
     const frs = franchisesOf(title, siteFranchises), con = consoleName || CON[platform], fan = FAN[platform];
     const tier = (it) => (gameId && list(it.games).includes(gameId) ? 1 : list(it.franchise).some((f) => frs.includes(f)) ? 2 : con && list(it.console).includes(con) ? 3 : fan && it.fan === fan && it.shop !== 'etsy' && !it.franchise && !it.console ? 4 : 0);
     const pool = store.items.map((it) => [tier(it), it]).filter(([t]) => t), rot = hash(key || gameId || title || '');
@@ -154,11 +154,16 @@ module.exports = function makeStore(ctx) {
     const pin = platform && store.items.find((it) => list(it.pinFor).includes(platform));
     if (pin && !picks.includes(pin)) { if (picks.length >= max) picks.pop(); if (picks.length && Math.min(...picks.map(tier)) <= 2) picks.push(pin); else picks.unshift(pin); }
     if (picks.length < 2) return '';
-    const top = Math.min(...picks.map(tier)), f = frs[0];
+    // Game pages: the same first three, then more of the series' and console's own gifts to scroll through. Only gifts with a photo.
+    const first = picks.length;
+    if (slide) for (const t of [1, 2, 3]) { const l = pool.filter(([x, it]) => x === t && it.img && !picks.includes(it)).map(([, it]) => it), turned = l.map((_, i) => l[(i + rot) % l.length]); for (const pass of [0, 1]) for (const it of turned) { if (picks.length >= slide) break; if (picks.includes(it) || (!pass && picks.slice(-4).some((q) => q.type === it.type))) continue; picks.push(it); } }
+    const top = Math.min(...picks.slice(0, first).map(tier)), f = frs[0], long = picks.length > 3;
     const [head, more, n] = top <= 2 && f ? [`Gifts for ${f} fans`, `/retro-store/?fr=${encodeURIComponent(f)}`, store.items.filter((x) => list(x.franchise).includes(f)).length]
       : top === 3 ? [`For the ${con} collector`, `/retro-store/?con=${encodeURIComponent(con)}`, store.items.filter((x) => list(x.console).includes(con)).length]
       : [`Something for the ${FAN_NAME[fan]} fan`, '/retro-store/', store.items.length];
-    return `<section class="rs-rec" aria-label="Gift ideas"><h2>${esc(head)}</h2><ul class="rs-grid">${picks.map((it, i) => card(it, 'rec', i + 1)).join('')}</ul><p class="rs-more"><a href="${more}">${more === '/retro-store/' ? `Browse all ${n} gifts in the retro store` : `See all ${n} in the retro store`} →</a></p>${anyPaid ? '<p class="gf-note">Gameflation may earn a commission on some purchases, at no cost to you.</p>' : ''}</section>${TRACK}${UKJS}<script src="/assets/gf-store.js" defer></script>`;
+    // When the series runs out and the console's gifts take over, the heading says so, and a series with only a few gifts links to the console instead.
+    const both = long && top <= 2 && f && con && picks.some((it) => tier(it) === 3), few = both && n < 4, title2 = both ? `Gifts for ${f} and ${con} fans` : head, nC = few ? store.items.filter((x) => list(x.console).includes(con)).length : n, url2 = few ? `/retro-store/?con=${encodeURIComponent(con)}` : more, label2 = few ? `See all ${nC} ${con} gifts` : more === '/retro-store/' ? `Browse all ${n} gifts in the retro store` : both ? `See all ${n} ${f} gifts` : `See all ${n} in the retro store`;
+    return `<section class="rs-rec${long ? ' rs-slide' : ''}" aria-label="Gift ideas"><h2>${esc(title2)}</h2>${long ? '<div class="rs-arr" hidden><button type="button" data-dir="-1" aria-label="Previous gifts" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="More gifts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>' : ''}<ul class="rs-grid">${picks.map((it, i) => card(it, 'rec', i + 1)).join('')}</ul><p class="rs-more"><a href="${url2}">${esc(label2)} →</a></p>${anyPaid ? '<p class="gf-note">Gameflation may earn a commission on some purchases, at no cost to you.</p>' : ''}</section>${TRACK}${UKJS}<script src="/assets/gf-store.js" defer></script>`;
   }
   function page() {
     const url = '/retro-store/', trail = [['Home', '/'], ['Retro store', url]];

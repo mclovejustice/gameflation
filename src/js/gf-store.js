@@ -1,3 +1,14 @@
+// Gift slider on game pages: arrows for the mouse; on a phone the row just swipes.
+(function () {
+  if (typeof document === 'undefined') return;
+  [].forEach.call(document.querySelectorAll('.rs-slide'), function (s) {
+    var row = s.querySelector('.rs-grid'), arr = s.querySelector('.rs-arr'); if (!row || !arr) return;
+    var b = arr.querySelectorAll('button'), still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function state() { var max = row.scrollWidth - row.clientWidth; arr.hidden = max < 8; b[0].disabled = row.scrollLeft < 8; b[1].disabled = row.scrollLeft > max - 8; }
+    arr.addEventListener('click', function (e) { var k = e.target.closest('button'); if (!k) return; var c = row.children, step = c[1].offsetLeft - c[0].offsetLeft, n = Math.max(1, Math.floor((row.clientWidth + 16) / step)); row.scrollBy({ left: +k.getAttribute('data-dir') * step * n, behavior: still ? 'auto' : 'smooth' }); });
+    row.addEventListener('scroll', state, { passive: true }); window.addEventListener('resize', state); state();
+  });
+})();
 /* Gameflation gift store: one search engine shared by the storefront search and the Gift Goblin,
    plus filters, sorting, Surprise me and the Wishlist. No dependencies. Works without it: the page is plain links. */
 (function (root) {
