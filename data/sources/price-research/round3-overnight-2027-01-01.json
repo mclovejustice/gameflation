@@ -108,5 +108,17 @@
     "note": "",
     "heldAmount": 69.95,
     "heldReason": "The box may be the price of the Super Bomberman Party Pak, which came with a multiplayer adapter, not of the game alone."
+  },
+  {
+    "title": "Pocky & Rocky",
+    "platform": "snes",
+    "region": "US",
+    "currency": "USD",
+    "amount": 64.95,
+    "status": "documented",
+    "sourceType": "magazine",
+    "source": "Video Games & Computer Entertainment (US) issue 52, May 1993, review heading",
+    "url": "https://archive.org/details/Video_Games_Computer_Entertainment_Issue_52_May_1993",
+    "note": "Price printed in the heading of the magazine's review (\"Natsume, For the Super NES ($64.95)\"), in the issue dated about a month before the US launch."
   }
 ]

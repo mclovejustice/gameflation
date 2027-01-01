@@ -386,7 +386,7 @@
 "VGCE23Dec1990": {"status": "queued", "date": "1990-12"},
 "VGCE27Apr1991": {"status": "queued", "date": "1991-04"},
 "Video_Games_Computer_Entertainment_Issue_28_May_1991": {"status": "queued", "date": "1991-05"},
-"Video_Games_Computer_Entertainment_Issue_52_May_1993": {"status": "queued", "date": "1993-05"},
+"Video_Games_Computer_Entertainment_Issue_52_May_1993": {"status": "fully-extracted", "date": "1993-05", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review headings; Pocky & Rocky)"},
 "Video_Games_Computer_Entertainment_Issue_53_June_1993": {"status": "fully-extracted", "date": "1993-06", "last": "2026-12-31", "tries": 2, "accepted": 1, "tool": "layout-1", "requests": 2.0, "note": "US; review headers print the price after 'For the'; other priced games are not ones we need", "cache": "1_5-sYGPYm05NIkc-pfv56lwic8aehcmb"},
 "Video_Games_Computer_Entertainment_Issue_54_July_1993": {"status": "fully-extracted", "date": "1993-07", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "cache": "1SRxYg1CW0-M20m9gLtRv-JrJvzymDICg", "note": "review headers 'For the Super NES ($xx)' read; none for games we need"},
 "Video_Games_The_Ultimate_Gaming_Magazine_Issue_56_Sept_1993": {"status": "fully-extracted", "date": "1993-09", "last": "2027-01-01", "tries": 1, "accepted": 1, "tool": "layout-1", "requests": 2.0, "minutes": 5.0, "note": "read (US; review headings print prices, e.g. 'For the Super NES ($69.95)'; new family)"},

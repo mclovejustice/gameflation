@@ -250,3 +250,4 @@ Unclear or did not work as written:
 2027-01-01 04:30 | vgce_93-01 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 04:31 | vgce_93-02 | read (US; review headings; none for games we need) | 0 | 0
 2027-01-01 04:34 | vgce_92-07 | read (US; review headings; none for games we need) | 0 | 0
+2027-01-01 04:39 | Video_Games_Computer_Entertainment_Issue_52_May_1993 | read (US; review headings; Pocky & Rocky) | 1 | 0
