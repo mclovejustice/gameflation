@@ -104,7 +104,7 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Ground | Region | Last tried | Result |
 | --- | --- | --- | --- |
 | Newspaper review columns: papers listed above as "Not read yet" | US | 2027-01-01 | LA Times/AP OC High columns, Chicago Tribune holiday round-ups, Spokesman-Review, Deseret News, Orlando Sentinel, Sun-Sentinel: no price we still need |
-| Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | 2027-01-01 | Guardian and Independent websites: 14 prices on the first pass, many more likely. See "UK newspaper reviews" above. Times, Radio Times and regional papers not tried |
+| Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | 2027-01-02 | Guardian and Independent websites: 14 prices on the first pass, many more likely. See "UK newspaper reviews" above. The Northern Echo works (see its section); Times and Radio Times not tried |
 | Trade papers: CTW, MCV | UK | 2027-01-02 (UK) | MCV on archive.org tested: no price usable yet, see "MCV" below. No CTW scans found outside Sega Retro |
 | Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
 | Publisher catalogues, leaflets packed in game boxes, order forms (Nintendo, Sega, Capcom, Konami, Acclaim, EA) | US and UK | never | |
@@ -147,3 +147,11 @@ Archive item `Nintendo_Power_Issue001-Issue127` (issues 1 to 89), files `Nintend
 - UK weekly issues on archive.org have ids like `mcv-005-1998-10-02`, `mcv-66-1999-12-17`, `mcv-340-2005-06-10` (about 30, titled "MCV Magazine issue N"). Ids without an issue date such as `mcv-1999-45`, and "MCV Monatsspiegel", are the GERMAN magazine: don't fetch them.
 - The release pages print "Estimated street price: £39.99" per new title. That is the trade paper's estimate of the shop price, not a list price, so it is a lead only, like other "estimated selling price" figures.
 - Issues 5 and 66 name no game whose UK price we still need. Do not register more unless a needed game's release week matches an issue, and then only as a lead.
+
+## The Northern Echo (UK regional newspaper), tested 2 January 2027
+
+- Address: https://www.thenorthernecho.co.uk/news/<id>.<slug>/ (old game reviews and columns, found by searching the title with "Northern Echo review PlayStation 2 / Xbox Price").
+- Covers: UK, about 2001 to 2005, PS1, PS2, Xbox (GameCube and GBA likely). Reviews print "Format" and "Price: £xx.xx".
+- Price type: the reviewer's printed list price. Reliability: good; check the date is near the UK launch, and skip round figures and "or less" wording.
+- Access: free, no sign-in. Some pages carry a line about American colleagues; the prices are in pounds.
+- Extraction: easy, one article per search hit. First pass gave 7 prices we were missing; many more likely.

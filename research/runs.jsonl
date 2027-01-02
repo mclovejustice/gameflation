@@ -334,3 +334,5 @@
 {"when": "2027-01-02T14:18Z", "role": "sources", "publication": "MCV", "id": "mcv-005-1998-10-02", "issue": "5", "pages": 32.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "estimated street prices, no needed game"}
 {"when": "2027-01-02T14:18Z", "role": "sources", "publication": "MCV", "id": "mcv-66-1999-12-17", "issue": "66", "pages": 32.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "estimated street prices, no needed game"}
 {"when": "2027-01-02T14:18Z", "role": "sources", "publication": "MMC video games report 1995", "accepted": 0.0, "method": "search", "reason": "no full text online"}
+{"when": "2027-01-02T14:21Z", "role": "sources", "publication": "The Northern Echo", "accepted": 7.0, "method": "search", "reason": "round or unclear prices skipped; MechAssault left held (two sources differ)"}
+{"when": "2027-01-02T14:21Z", "role": "sources", "publication": "GamesIndustry.biz publisher announcements", "accepted": 1.0, "method": "search"}

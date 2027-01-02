@@ -756,5 +756,101 @@
   "source": "The Independent (UK), 19 December 1996",
   "url": "https://www.independent.co.uk/news/sony-s-feminist-raider-poised-for-computer-conquest-1315147.html",
   "note": "A news article about the PlayStation said Tomb Raider, sold separately from the console, cost £45, about a month after its UK launch."
+ },
+ {
+  "title": "Harry Potter and the Philosopher's Stone",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 23 November 2001",
+  "url": "https://www.thenorthernecho.co.uk/news/7092099.wizard-game-harrys-fans/",
+  "note": "A newspaper review printed £29.99 for the PlayStation version, about a week after its UK launch."
+ },
+ {
+  "title": "Devil May Cry 3: Dante's Awakening",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 8 April 2005",
+  "url": "https://www.thenorthernecho.co.uk/news/6956087.devil-hard-game/",
+  "note": "A newspaper review printed £39.99, about two weeks after the UK launch."
+ },
+ {
+  "title": "Forza Motorsport",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 30 June 2005",
+  "url": "https://www.thenorthernecho.co.uk/news/6947120.forza-sends-sony-back-pits/",
+  "note": "A newspaper review printed £39.99, about seven weeks after the UK launch."
+ },
+ {
+  "title": "RalliSport Challenge 2",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 18 June 2004",
+  "url": "https://www.thenorthernecho.co.uk/news/6987182.whole-lot-sand-dust/",
+  "note": "A newspaper review printed £39.99, about a month after the UK launch."
+ },
+ {
+  "title": "Mercenaries: Playground of Destruction",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 11 February 2005",
+  "url": "https://www.thenorthernecho.co.uk/news/6961998.burtons-bytes-back-golden-age-gaming/",
+  "note": "A newspaper review printed £39.99 for the PS2 and Xbox versions, around the UK launch."
+ },
+ {
+  "title": "Destroy All Humans!",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 1 July 2005",
+  "url": "https://www.thenorthernecho.co.uk/news/6947027.burtons-bytes/",
+  "note": "A newspaper review printed £39.99 for the PS2 and Xbox versions, about a week after the UK launch."
+ },
+ {
+  "title": "ToeJam & Earl III: Mission to Earth",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Northern Echo (UK regional newspaper), 14 February 2003",
+  "url": "https://www.thenorthernecho.co.uk/news/7042460.forget-robo-wars---mech-assault-reigns-supreme/",
+  "note": "A newspaper review printed £44.99, a few weeks before the UK launch."
+ },
+ {
+  "title": "Fable",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "publisher announcement",
+  "source": "Microsoft announcement on GamesIndustry.biz, 14 October 2004",
+  "url": "https://www.gamesindustry.biz/itrsquos-no-fairy-tale-ldquofablerdquo-from-microsoft-game-studios-becomes-fastest-selling-xbox-title-in-europe",
+  "note": "Microsoft's own announcement gave an estimated retail price of £39.99, about a week after the UK launch."
  }
 ]

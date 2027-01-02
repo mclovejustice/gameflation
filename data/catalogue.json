@@ -20264,11 +20264,17 @@
      "currency": "GBP",
      "date": "2001",
      "dateSource": "original-dataset",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/7092099.wizard-game-harrys-fans/",
+     "note": "A newspaper review printed £29.99 for the PlayStation version, about a week after its UK launch.",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 23 November 2001",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -36610,13 +36616,17 @@
      "currency": "GBP",
      "date": "2005-03-25",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/6956087.devil-hard-game/",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 8 April 2005",
+     "note": "A newspaper review printed £39.99, about two weeks after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -48576,13 +48586,17 @@
      "currency": "GBP",
      "date": "2004-10-08",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.gamesindustry.biz/itrsquos-no-fairy-tale-ldquofablerdquo-from-microsoft-game-studios-becomes-fastest-selling-xbox-title-in-europe",
+     "sourceType": "publisher announcement",
+     "source": "Microsoft announcement on GamesIndustry.biz, 14 October 2004",
+     "note": "Microsoft's own announcement gave an estimated retail price of £39.99, about a week after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -50928,13 +50942,17 @@
      "currency": "GBP",
      "date": "2005-05-13",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/6947120.forza-sends-sony-back-pits/",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 30 June 2005",
+     "note": "A newspaper review printed £39.99, about seven weeks after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -52428,13 +52446,17 @@
      "currency": "GBP",
      "date": "2004-05-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/6987182.whole-lot-sand-dust/",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 18 June 2004",
+     "note": "A newspaper review printed £39.99, about a month after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -52656,13 +52678,17 @@
      "currency": "GBP",
      "date": "2005-02-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/6961998.burtons-bytes-back-golden-age-gaming/",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 11 February 2005",
+     "note": "A newspaper review printed £39.99 for the PS2 and Xbox versions, around the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -66231,13 +66257,17 @@
      "currency": "GBP",
      "date": "2005-06-24",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/6947027.burtons-bytes/",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 1 July 2005",
+     "note": "A newspaper review printed £39.99 for the PS2 and Xbox versions, about a week after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -66519,13 +66549,17 @@
      "currency": "GBP",
      "date": "2003-03-07",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thenorthernecho.co.uk/news/7042460.forget-robo-wars---mech-assault-reigns-supreme/",
+     "sourceType": "newspaper",
+     "source": "The Northern Echo (UK regional newspaper), 14 February 2003",
+     "note": "A newspaper review printed £44.99, a few weeks before the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
