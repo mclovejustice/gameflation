@@ -26237,7 +26237,9 @@
    "img": "https://cdn.shopify.com/s/files/1/1140/8354/products/LTB-1307-CA_c5803a3f-c2a1-45c7-a7e9-b4ac73c43b7e.jpg?v=1647634582&width=800",
    "imgSource": "toynk.com product page: Animal Crossing 8\" Plush Isabelle",
    "added": "2027-01",
-   "stocking": true
+   "stocking": true,
+   "asin": "B00ZOKW5I6",
+   "asinTitle": "Little Buddy Animal Crossing New Leaf Isabelle 8\" Plush (1307)"
   },
   {
    "id": "mega-man-e-tank-tin",
@@ -26258,7 +26260,9 @@
    "img": "https://images.bigbadtoystore.com/images/product/167878/d7c8ac2c-a555-4346-934c-5467ffa2c716/original.jpg",
    "imgSource": "bigbadtoystore.com product page: Mega Man Classic E-Tank Tin Storage Can",
    "added": "2027-01",
-   "stocking": true
+   "stocking": true,
+   "asin": "B09L5YSMSB",
+   "asinTitle": "Mega Man Classic Energy Tank Coin Bank Storage Tin, Toynk"
   },
   {
    "id": "mega-man-12-inch-plush",
@@ -26340,7 +26344,9 @@
    "source": "https://www.toynk.com/products/the-legend-of-zelda-3-piece-rupee-treasure-chest-replica",
    "img": "https://cdn.shopify.com/s/files/1/1140/8354/files/PYR-RUP10001-C-1.jpg?v=1764556450&width=800",
    "imgSource": "toynk.com product page: The Legend of Zelda 3-Piece Rupee Treasure Chest Replica",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0G63SFCSR",
+   "asinTitle": "The Legend of Zelda 3-Piece Rupee Treasure Chest Prop Replica, Pyramid America"
   },
   {
    "id": "mocchi-korok-plush",
@@ -26945,7 +26951,9 @@
    "source": "https://www.hyperkinstore.com/products/supaboy-portable-prime",
    "img": "https://www.hyperkinstore.com/cdn/shop/files/Prime.png?v=1793131350&width=800",
    "imgSource": "hyperkinstore.com product page: Hyperkin SupaBoy Portable - Prime",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0HFBFYBS2",
+   "asinTitle": "Hyperkin SupaBoy Portable Pocket Console for SNES/SFC - Prime"
   },
   {
    "id": "modretro-earthworm-jim-n64",
@@ -27161,8 +27169,8 @@
    "id": "buffalo-ultimate-pac-man",
    "name": "Ultimate Pac-Man board game",
    "maker": "Buffalo Games",
-   "why": "Pac-Man for two to four players round a table: everyone runs their own Pac-Man and sets the ghosts on each other. New for early 2027.",
-   "band": "b",
+   "why": "Pac-Man for two to four players round a table: everyone runs their own Pac-Man and sets the ghosts on each other.",
+   "band": "a",
    "section": "small",
    "fan": "arcade",
    "glyph": "ghost",
@@ -27175,7 +27183,9 @@
    "source": "https://www.buffalogames.com/products/ultimate-pac-man",
    "img": "https://cdn.shopify.com/s/files/1/0966/4947/8440/files/e9e30fd8-d9b6-4ada-a2e3-d2763e2ecfd6.jpg?v=1794822918&width=800",
    "imgSource": "buffalogames.com product page: Ultimate Pac-Man Tabletop Board Game",
-   "added": "2027-01"
+   "added": "2027-01",
+   "asin": "B0FRHNC6QQ",
+   "asinTitle": "Ultimate PAC-MAN Board Game, Buffalo Games"
   },
   {
    "id": "king-ice-halo-lan-party-dog-tags",
