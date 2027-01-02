@@ -555,12 +555,14 @@ series price: streets-of-rage | Streets of Rage 4 | 24.99 | https://www.pcmag.co
 2027-01-02 18:18 | game-pro-issue-175-april-2003 | readable, no prices for games we need | 0 | 0
 2027-01-02 18:19 | total-32 | adverts only, no list prices | 0 | 0
 2027-01-02 20:20 | Wikipedia pass: 19 games read, then web searches for US PS2 and N64 prices | no prices (Retrovolve says GamePro 99 has Wave Race 64 at $64.95: lead only) | 0 | 0
-2027-01-02 20:22 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | poor scan, Wave Race 64 price not readable | 0 | 0
-2027-01-02 20:30 | GamePro_Issue_102_January_1998 | Crash Bandicoot 2 $49.99, Fighting Force $49.95 | 2 | 0
-2027-01-02 20:32 | game-pro-issue-182-november-2003 | readable, 25 review boxes, none for games we need | 0 | 0
-2027-01-02 20:36 | GamePro_Issue_087_October_1996 | guide adverts only | 0 | 0
-2027-01-02 20:37 | GamePro_Issue_083_June_1996 | a few review boxes, none for games we need | 0 | 0
-2027-01-02 20:38 | Ultra_Game_Players_90_November_1996_U | mail-order prices only | 0 | 0
-2027-01-02 20:45 | GamePro_Issue_071_June_1995 | no prices for games we need | 0 | 0
-2027-01-02 20:47 | GamePro_Issue_105_April_1998 | no prices for games we need | 0 | 0
-2027-01-02 20:50 | Computer_and_Video_Games_Issue_175_1996-06 | shop adverts only | 0 | 0
+2027-01-02 20:21 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | poor scan, Wave Race 64 price not readable | 0 | 0
+2027-01-02 20:23 | GamePro_Issue_102_January_1998 | Crash Bandicoot 2 $49.99, Fighting Force $49.95 | 2 | 0
+2027-01-02 20:24 | game-pro-issue-182-november-2003 | readable, 25 review boxes, none for games we need | 0 | 0
+2027-01-02 20:26 | GamePro_Issue_087_October_1996 | guide adverts only | 0 | 0
+2027-01-02 20:26 | GamePro_Issue_083_June_1996 | a few review boxes, none for games we need | 0 | 0
+2027-01-02 20:26 | Ultra_Game_Players_90_November_1996_U | mail-order prices only | 0 | 0
+2027-01-02 20:27 | GamePro_Issue_071_June_1995 | no prices for games we need | 0 | 0
+2027-01-02 20:27 | GamePro_Issue_105_April_1998 | no prices for games we need | 0 | 0
+2027-01-02 20:27 | Computer_and_Video_Games_Issue_175_1996-06 | shop adverts only | 0 | 0
+2027-01-02 20:28 | Mean_Machines_Issue_09_1991-06 | review box prices only for games we do not list | 0 | 0
+2027-01-02 20:29 | game-pro-issue-181-october-2003 | readable, none for games we need | 0 | 0
