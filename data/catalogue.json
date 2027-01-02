@@ -34940,13 +34940,17 @@
      "currency": "GBP",
      "date": "2004-11-12",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/nov/18/games.onlinesupplement",
+     "sourceType": "newspaper",
+     "source": "The Guardian, Games watch, 18 November 2004",
+     "note": "The Guardian's review column printed £39.99 under the game's UK name, Ratchet & Clank 3, about a week after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",

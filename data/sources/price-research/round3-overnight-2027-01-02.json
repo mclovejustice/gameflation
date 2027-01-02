@@ -1056,5 +1056,17 @@
   "source": "The Guardian, Games watch, 3 March 2005",
   "url": "https://www.theguardian.com/technology/2005/mar/03/games.onlinesupplement",
   "note": "The Guardian's review column printed £39.99 for the Xbox game, in the week of the UK launch."
+ },
+ {
+  "title": "Ratchet & Clank: Up Your Arsenal",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Guardian, Games watch, 18 November 2004",
+  "url": "https://www.theguardian.com/technology/2004/nov/18/games.onlinesupplement",
+  "note": "The Guardian's review column printed £39.99 under the game's UK name, Ratchet & Clank 3, about a week after the UK launch."
  }
 ]
