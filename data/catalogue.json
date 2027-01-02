@@ -35312,13 +35312,17 @@
      "currency": "USD",
      "date": "2005-11-14",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/2005/11/17/the-huge-holiday-checklist",
+     "sourceType": "contemporary games news article",
+     "source": "IGN, The Huge Holiday Checklist, 17 November 2005",
+     "note": "IGN's holiday shopping list of 17 November 2005 gave a suggested retail price of $49.99 for the PlayStation 2 game, the week of its release.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -68261,13 +68265,17 @@
      "currency": "USD",
      "date": "2005-12-05",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.ign.com/articles/2005/11/17/the-huge-holiday-checklist",
+     "sourceType": "contemporary games news article",
+     "source": "IGN, The Huge Holiday Checklist, 17 November 2005",
+     "note": "IGN's holiday shopping list of 17 November 2005 gave a suggested retail price of $29.99, shortly before the game's release.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",

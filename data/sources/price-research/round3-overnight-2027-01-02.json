@@ -672,5 +672,29 @@
   "source": "Los Angeles Times, 15 July 1999, review price box",
   "url": "https://www.latimes.com/archives/la-xpm-1999-jul-15-fi-56194-story.html",
   "note": "Los Angeles Times review of 15 July 1999, about two months after launch, listed the price as $39.95."
+ },
+ {
+  "title": "Mario Tennis: Power Tour",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "contemporary games news article",
+  "source": "IGN, The Huge Holiday Checklist, 17 November 2005",
+  "url": "https://www.ign.com/articles/2005/11/17/the-huge-holiday-checklist",
+  "note": "IGN's holiday shopping list of 17 November 2005 gave a suggested retail price of $29.99, shortly before the game's release."
+ },
+ {
+  "title": "WWE SmackDown! vs. Raw 2006",
+  "platform": "ps2",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "contemporary games news article",
+  "source": "IGN, The Huge Holiday Checklist, 17 November 2005",
+  "url": "https://www.ign.com/articles/2005/11/17/the-huge-holiday-checklist",
+  "note": "IGN's holiday shopping list of 17 November 2005 gave a suggested retail price of $49.99 for the PlayStation 2 game, the week of its release."
  }
 ]
