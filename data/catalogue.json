@@ -433,12 +433,18 @@
      "currency": "USD",
      "date": "1990-10",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Dr._Mario"
+     "amount": 34.95,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1991-sears-christmas-wishbook-catalog",
+     "note": "$34.95 at Sears, Christmas 1991 catalog, just under a year after launch. This is one shop's price; the official price has not been found.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Dr._Mario",
+     "sourceType": "shop catalogue",
+     "source": "Sears Christmas Wishbook, 1991",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -3163,12 +3169,18 @@
      "currency": "USD",
      "date": "1990-11",
      "dateSource": "wikipedia",
-     "amount": 44.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man_3"
+     "amount": 49.95,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1991-sears-christmas-wishbook-catalog",
+     "note": "$49.95 at Sears, Christmas 1991 catalog, about ten months after launch. This is one shop's price; the official price has not been found.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mega_Man_3",
+     "sourceType": "shop catalogue",
+     "source": "Sears Christmas Wishbook, 1991",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -9756,12 +9768,18 @@
      "currency": "USD",
      "date": "1990-12",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse"
+     "amount": 46.99,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1991-sears-christmas-wishbook-catalog",
+     "note": "$46.99 at Sears, Christmas 1991 catalog, about nine months after launch. This is one shop's price; the official price has not been found.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Castle_of_Illusion_Starring_Mickey_Mouse",
+     "sourceType": "shop catalogue",
+     "source": "Sears Christmas Wishbook, 1991",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -69637,13 +69655,17 @@
      "currency": "USD",
      "date": "1991-06",
      "dateSource": "hand-picked research 2026-12-30",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price has not been found yet."
+     "amount": 34.99,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1991-sears-christmas-wishbook-catalog",
+     "sourceType": "shop catalogue",
+     "source": "Sears Christmas Wishbook, 1991",
+     "note": "$34.99 at Sears, Christmas 1991 catalog, a few months after launch. This is one shop's price; the official price has not been found.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
