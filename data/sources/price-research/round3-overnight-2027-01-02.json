@@ -708,5 +708,17 @@
   "source": "The Guardian, Games reviews, 14 December 2000",
   "url": "https://www.theguardian.com/technology/2000/dec/14/onlinesupplement4",
   "note": "The Guardian's review, printed about a month after the UK release, gave the PlayStation price as £29.99."
+ },
+ {
+  "title": "Driver",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.95,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "Los Angeles Times, Aaron Curtiss game column, 23 September 1999",
+  "url": "https://www.latimes.com/archives/la-xpm-1999-sep-23-fi-13370-story.html",
+  "note": "The Los Angeles Times review box printed a price of $39.95 for the PlayStation game, about three months after its US release."
  }
 ]

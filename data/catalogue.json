@@ -20587,12 +20587,18 @@
      "currency": "USD",
      "date": "1999-07-08",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Driver_%28video_game%29"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-sep-23-fi-13370-story.html",
+     "note": "The Los Angeles Times review box printed a price of $39.95 for the PlayStation game, about three months after its US release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Driver_%28video_game%29",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, Aaron Curtiss game column, 23 September 1999",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
