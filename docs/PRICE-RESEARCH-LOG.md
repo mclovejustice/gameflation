@@ -558,3 +558,6 @@ series price: streets-of-rage | Streets of Rage 4 | 24.99 | https://www.pcmag.co
 2027-01-02 20:22 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | poor scan, Wave Race 64 price not readable | 0 | 0
 2027-01-02 20:30 | GamePro_Issue_102_January_1998 | Crash Bandicoot 2 $49.99, Fighting Force $49.95 | 2 | 0
 2027-01-02 20:32 | game-pro-issue-182-november-2003 | readable, 25 review boxes, none for games we need | 0 | 0
+2027-01-02 20:36 | GamePro_Issue_087_October_1996 | guide adverts only | 0 | 0
+2027-01-02 20:37 | GamePro_Issue_083_June_1996 | a few review boxes, none for games we need | 0 | 0
+2027-01-02 20:38 | Ultra_Game_Players_90_November_1996_U | mail-order prices only | 0 | 0
