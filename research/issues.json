@@ -780,6 +780,7 @@
 "game-players-issue-88-september-1996": {"status": "queued", "date": "1996-09"},
 "game-players-january-1995": {"status": "queued", "date": "1995-01"},
 "game-players-june-1991": {"status": "queued", "date": "1991-06"},
+"game-players-nintendo-buyers-guide-vol.-1-no.-1b-600dpi": {"status": "no-relevant-content", "date": "1989-01", "last": "2027-01-02", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "US buyer's guide; no game prices printed"},
 "game-pro-issue-039-october-1992": {"status": "fully-extracted", "date": "1992-10", "alt": "GamePro_Issue_039_October_1992", "last": "2026-12-31", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 3.0, "note": "read (US; review boxes; priced boxes are for games or platforms we do not need)"},
 "game-pro-issue-080-march-1996": {"status": "fully-extracted", "date": "1996-03", "alt": "GamePro_Issue_090_Volume_08_Number_03_1996-03_IDG_Publishing_US", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "read (US; review boxes; none for games we need)"},
 "game-pro-issue-1-may-1989-600dpi": {"status": "no-relevant-content", "date": "1989-05", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "note": "second upload of GamePro issue 1, which has no game list prices"},

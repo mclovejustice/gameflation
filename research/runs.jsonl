@@ -328,3 +328,4 @@
 {"when": "2027-01-02T08:28Z", "publication": "Los Angeles Times columns", "role": "sources", "pages": 7.0, "candidates": 1.0, "accepted": 1.0, "requests": 5.0, "method": "search"}
 {"when": "2027-01-02T08:29Z", "publication": "GameSpot", "role": "sources", "accepted": 1.0, "method": "search"}
 {"when": "2027-01-02T08:30Z", "publication": "GameSpot", "role": "sources", "accepted": 1.0, "method": "search"}
+{"when": "2027-01-02T08:30Z", "publication": "Game Player's Nintendo Buyer's Guide", "id": "game-players-nintendo-buyers-guide-vol.-1-no.-1b-600dpi", "role": "sources", "pages": 120.0, "pagesWithPrices": 0.0, "accepted": 0.0, "requests": 3.0, "method": "layout+text", "reason": "prints no game prices"}

@@ -111,8 +111,8 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Press releases and news wires: Business Wire, PR Newswire, UPI, launch news on publishers' own sites | US and UK | 2027-01-01 (US) | SPOnG releases and IGN ship-day news: 2 prices, see above. UK not tried |
 | Press kits on old CD-ROMs and bulletin boards (discmaster.textfiles.com), other years | US and UK | never | |
 | Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | 2027-01-01 | Entertainment Weekly only, one quick look: no prices seen. Others not tried |
-| Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | never | |
-| Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | 2027-01-01 (US) | GameSpot and IGN launch news: 7 US prices on the first pass, see above. Keep searching game by game; UK not tried |
+| Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | 2027-01-02 (US) | Game Player's Nintendo Buyer's Guide 1b (1988-89, text scan) prints no game prices. Still to try: Game Players Buyers Guide to Nintendo Games vol 2 no 5, EGM buyer's guides 1992, 1993, 1995, Gamers' Republic 1999 (all on archive.org) |
+| Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | 2027-01-02 (US) | GameSpot and IGN launch news: 7 US prices on the first pass, then 2 more (GameSpot ship-day news says "retails for"); see above. Keep searching game by game; UK not tried |
 | Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |
 | Collectors' sites that name the page a price was printed on (leads only) | US and UK | never | |
 
@@ -137,3 +137,8 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 
 ## Nintendo Power (US), 1992 to 1994: Now Playing release lists (found 2 January 2027)
 Archive item `Nintendo_Power_Issue001-Issue127` (issues 1 to 89), files `Nintendo Power Issue NNN Month Year_djvu.txt` under `https://archive.org/download/Nintendo_Power_Issue001-Issue127/`. Issues 44 to 67 print "Company / Suggested Retail Price / Release Date" for every SNES, Game Boy and NES release: maker's list prices from Nintendo's own magazine. Search the text for "Suggested Ret". Issues 32, 40, 42, 68 and 70 do not. 41 and 43 were checked and have no release lists. Reliability high; many entries say "Not Available". Read each against its platform (the Memory Size line helps), and watch for two-column blocks where two games share one block. Super Bomberman's price includes the Multitap. Register ids are `nintendo-power-NNN`. Already read: 44 to 67. Still open: the few needed games these issues name without a price, and any games added to the catalogue later (search the evidence archive first).
+
+## Noted 2 January 2027 (US)
+- Los Angeles Times columns by Aaron Curtiss: reviews before 1998 have no price boxes. Of 18 more columns read, one needed price (Driver, September 1999). Columns also print Dance Dance Revolution at $30, confirmed at $29.99 by GameSpot.
+- Lead only, not used: retrovolve.com/n64-games-were-ridiculously-expensive-when-they-first-came-out quotes GamePro prices for N64 games, including Wave Race 64 $64.95 (GamePro 99) and Turok $79.99 (GamePro 103). Both issues scan badly: they need page pictures.
+- sony.mediaroom.com holds Sony's US press releases by year. The launch releases read (The Getaway, ATV Offroad Fury 2, the December 2001 line-up) print no price.
