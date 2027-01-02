@@ -501,3 +501,14 @@ series price: tomb-raider | Tomb Raider: Legend | 49.99 | https://www.gamespot.c
 series price: tomb-raider | Tomb Raider (2013) | 59.99 | https://www.usatoday.com/story/tech/gaming/2013/03/05/tomb-raider-review/1964153
 series price: tomb-raider | Rise of the Tomb Raider | 59.99 | https://www.pcmag.com/reviews/rise-of-the-tomb-raider-for-xbox-one
 series price: tomb-raider | Shadow of the Tomb Raider | 59.99 | https://www.windowscentral.com/shadow-tomb-raider-post-launch-content-and-editions-detailed-preorder-here
+2027-01-02 12:31 | Series pages: web searches for modern entries (Tekken, Doom, Gran Turismo, Kirby) | 10 series-page prices sourced, all matching the old guesses | 10 | 0
+series price: tekken | Tekken 8 | 69.99 | https://www.gematsu.com/2023/08/tekken-8-launches-january-26-2024
+series price: tekken | Tekken 7 | 59.99 | https://www.bandainamcoent.com/news/tekken-7-is-now-available-on-ps4-xbox-one-and-steam
+series price: tekken | Tekken 6 | 59.99 | https://www.gameindustry.com/news-industry-happenings/2-5-million-tekken-6-games-sell-from-launch
+series price: doom | Doom (2016) | 59.99 | https://arstechnica.com/gaming/2016/02/new-doom-launches-may-13-including-120-collectors-edition
+series price: doom | Doom Eternal | 59.99 | https://www.windowscentral.com/doom-eternal-and-64-launch-all-platforms
+series price: gran-turismo | Gran Turismo 5 Prologue | 39.99 | https://sony.mediaroom.com/2008-04-15-Gran-Turismo-5-Prologue-Races-Onto-PLAYSTATION-3-in-North-America
+series price: gran-turismo | Gran Turismo 6 | 59.99 | https://www.prnewswire.com/news-releases/the-spirit-of-racing-returns-gran-turismo-6-launches-exclusively-on-playstation3-234740491.html
+series price: gran-turismo | Gran Turismo 7 | 69.99 | https://www.gran-turismo.com/us/products/gt7
+series price: kirby | Kirby and the Forgotten Land | 59.99 | https://www.businesswire.com/news/home/20220112005336/en/5127441/Nintendo-News-Explore-a-Mysterious-World-With-Kirby-and-the-Forgotten-Land-on-March-25
+series price: kirby | Kirby's Return to Dream Land Deluxe | 59.99 | https://www.pcmag.com/reviews/kirbys-return-to-dreamland-deluxe

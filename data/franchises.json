@@ -1377,13 +1377,17 @@
     "title": "Gran Turismo 5 Prologue",
     "year": 2008,
     "usd": 39.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/gran-turismo-4.webp",
     "artW": 296,
     "artH": 336,
     "artSource": "Wikipedia: Gran Turismo 5 Prologue",
-    "text": "A taster with a price tag. Sony sold this slice of Gran Turismo 5 while people waited for the real thing, which took another couple of years. They clearly did not mind: it sold more than five million copies."
+    "text": "A taster with a price tag. Sony sold this slice of Gran Turismo 5 while people waited for the real thing, which took another couple of years. They clearly did not mind: it sold more than five million copies.",
+    "usdSource": {
+     "name": "Sony press release, 15 April 2008",
+     "url": "https://sony.mediaroom.com/2008-04-15-Gran-Turismo-5-Prologue-Races-Onto-PLAYSTATION-3-in-North-America"
+    }
    },
    {
     "title": "Gran Turismo 5",
@@ -1401,25 +1405,33 @@
     "title": "Gran Turismo 6",
     "year": 2013,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/gran-turismo-6.webp",
     "artW": 250,
     "artH": 288,
     "artSource": "Wikipedia: Gran Turismo 6",
-    "text": "A PlayStation 3 game that came out a few weeks after the PlayStation 4 did, which did it no favours. It polished what Gran Turismo 5 had started, added officially approved FIA content, and even let you drive on the Moon."
+    "text": "A PlayStation 3 game that came out a few weeks after the PlayStation 4 did, which did it no favours. It polished what Gran Turismo 5 had started, added officially approved FIA content, and even let you drive on the Moon.",
+    "usdSource": {
+     "name": "Sony press release, 6 December 2013",
+     "url": "https://www.prnewswire.com/news-releases/the-spirit-of-racing-returns-gran-turismo-6-launches-exclusively-on-playstation3-234740491.html"
+    }
    },
    {
     "title": "Gran Turismo 7",
     "year": 2022,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/gran-turismo-7.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Gran Turismo 7",
-    "text": "A return to buying a second-hand hatchback and working your way up, with a café that sends you out to collect cars and tells you their history. An update soon after launch made the best cars much slower to earn. Players were furious, and series creator Kazunori Yamauchi apologised and handed out credits."
+    "text": "A return to buying a second-hand hatchback and working your way up, with a café that sends you out to collect cars and tells you their history. An update soon after launch made the best cars much slower to earn. Players were furious, and series creator Kazunori Yamauchi apologised and handed out credits.",
+    "usdSource": {
+     "name": "Official Gran Turismo product page",
+     "url": "https://www.gran-turismo.com/us/products/gt7"
+    }
    }
   ]
  },
@@ -2126,37 +2138,49 @@
     "title": "Tekken 6",
     "year": 2009,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tekken-6.webp",
     "artW": 265,
     "artH": 376,
     "artSource": "Wikipedia: Tekken 6",
-    "text": "The first main Tekken on a console that was not made by Sony, with an Xbox 360 version alongside the PlayStation 3 one. It had been in arcades for two years by then. It gave struggling players a burst of extra strength when their health ran low, and that idea has been in the series ever since."
+    "text": "The first main Tekken on a console that was not made by Sony, with an Xbox 360 version alongside the PlayStation 3 one. It had been in arcades for two years by then. It gave struggling players a burst of extra strength when their health ran low, and that idea has been in the series ever since.",
+    "usdSource": {
+     "name": "Namco Bandai announcement, 30 October 2009",
+     "url": "https://www.gameindustry.com/news-industry-happenings/2-5-million-tekken-6-games-sell-from-launch"
+    }
    },
    {
     "title": "Tekken 7",
     "year": 2017,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tekken-7.webp",
     "artW": 265,
     "artH": 376,
     "artSource": "Wikipedia: Tekken 7",
-    "text": "The Mishima family feud comes to a head, with Heihachi and his son Kazuya settling it by a volcano. When both players go for a hit at the last moment, the game drops into slow motion and everyone holds their breath. It was the first Tekken on PC."
+    "text": "The Mishima family feud comes to a head, with Heihachi and his son Kazuya settling it by a volcano. When both players go for a hit at the last moment, the game drops into slow motion and everyone holds their breath. It was the first Tekken on PC.",
+    "usdSource": {
+     "name": "Bandai Namco announcement, 2 June 2017",
+     "url": "https://www.bandainamcoent.com/news/tekken-7-is-now-available-on-ps4-xbox-one-and-steam"
+    }
    },
    {
     "title": "Tekken 8",
     "year": 2024,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tekken-8.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Tekken 8",
-    "text": "Every main Tekken before it had started life in an arcade. This one went straight to people's homes. It rewards you for attacking and never letting up, and the story is the final showdown between Jin and his father Kazuya."
+    "text": "Every main Tekken before it had started life in an arcade. This one went straight to people's homes. It rewards you for attacking and never letting up, and the story is the final showdown between Jin and his father Kazuya.",
+    "usdSource": {
+     "name": "Gematsu, 22 August 2023",
+     "url": "https://www.gematsu.com/2023/08/tekken-8-launches-january-26-2024"
+    }
    }
   ]
  },
@@ -2424,25 +2448,33 @@
     "title": "Doom (2016)",
     "year": 2016,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/doom-4.webp",
     "artW": 260,
     "artH": 370,
     "artSource": "Wikipedia: Doom (2016 video game)",
-    "text": "It nearly came out as something very different. A game called Doom 4 was announced in 2008, then scrapped and started again in 2011. What arrived was loud, fast and simple: never stop moving, and tear a demon apart when you need health."
+    "text": "It nearly came out as something very different. A game called Doom 4 was announced in 2008, then scrapped and started again in 2011. What arrived was loud, fast and simple: never stop moving, and tear a demon apart when you need health.",
+    "usdSource": {
+     "name": "Ars Technica, 4 February 2016",
+     "url": "https://arstechnica.com/gaming/2016/02/new-doom-launches-may-13-including-120-collectors-edition"
+    }
    },
    {
     "title": "Doom Eternal",
     "year": 2020,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/doom-5.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Doom Eternal",
-    "text": "Hell has come to Earth and the Slayer is not pleased. It is faster and fussier than the 2016 game: chainsaw enemies for ammo, burn them for armour, finish them by hand for health. Fight any other way and you will not last long."
+    "text": "Hell has come to Earth and the Slayer is not pleased. It is faster and fussier than the 2016 game: chainsaw enemies for ammo, burn them for armour, finish them by hand for health. Fight any other way and you will not last long.",
+    "usdSource": {
+     "name": "Windows Central, 20 March 2020",
+     "url": "https://www.windowscentral.com/doom-eternal-and-64-launch-all-platforms"
+    }
    }
   ]
  },
@@ -2752,25 +2784,33 @@
     "title": "Kirby and the Forgotten Land",
     "year": 2022,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/kirby-7.webp",
     "artW": 316,
     "artH": 316,
     "artSource": "Wikipedia: Kirby and the Forgotten Land",
-    "text": "His first main adventure in full 3D, set in the overgrown ruins of what looks a lot like our world. He can also stretch his mouth over a whole car, a vending machine or a traffic cone and use that instead. It is the best-selling Kirby game, with more than 7.5 million sold."
+    "text": "His first main adventure in full 3D, set in the overgrown ruins of what looks a lot like our world. He can also stretch his mouth over a whole car, a vending machine or a traffic cone and use that instead. It is the best-selling Kirby game, with more than 7.5 million sold.",
+    "usdSource": {
+     "name": "Nintendo press release, 12 January 2022",
+     "url": "https://www.businesswire.com/news/home/20220112005336/en/5127441/Nintendo-News-Explore-a-Mysterious-World-With-Kirby-and-the-Forgotten-Land-on-March-25"
+    }
    },
    {
     "title": "Kirby's Return to Dream Land Deluxe",
     "year": 2023,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/kirby-8.webp",
     "artW": 264,
     "artH": 378,
     "artSource": "Wikipedia: Kirby's Return to Dream Land",
-    "text": "A tidied-up version of the 2011 Wii game, itself the first traditional Kirby on a home console in eleven years. Four players help a stranded alien called Magolor fix his ship. The Switch version adds new powers, a lot of minigames and an extra chapter about what Magolor did next."
+    "text": "A tidied-up version of the 2011 Wii game, itself the first traditional Kirby on a home console in eleven years. Four players help a stranded alien called Magolor fix his ship. The Switch version adds new powers, a lot of minigames and an extra chapter about what Magolor did next.",
+    "usdSource": {
+     "name": "PCMag review, 22 February 2023",
+     "url": "https://www.pcmag.com/reviews/kirbys-return-to-dreamland-deluxe"
+    }
    }
   ]
  },
