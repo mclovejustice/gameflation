@@ -720,5 +720,17 @@
   "source": "Los Angeles Times, Aaron Curtiss game column, 23 September 1999",
   "url": "https://www.latimes.com/archives/la-xpm-1999-sep-23-fi-13370-story.html",
   "note": "The Los Angeles Times review box printed a price of $39.95 for the PlayStation game, about three months after its US release."
+ },
+ {
+  "title": "Dance Dance Revolution",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "contemporary games news article",
+  "source": "GameSpot, Dance Dance Revolution ships, 30 March 2001",
+  "url": "http://www.gamespot.com/articles/dance-dance-revolution-ships/1100-2702695",
+  "note": "GameSpot's report that the PlayStation game had shipped to US shops in March 2001 gave its retail price as $29.99 for the game on its own, without the dance pad."
  }
 ]
