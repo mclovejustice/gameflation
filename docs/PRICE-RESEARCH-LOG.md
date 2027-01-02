@@ -444,3 +444,5 @@ series price: pokemon | Pokémon Diamond & Pearl | $34.99 | https://www.foxnews.
 2027-01-02 04:29 | total-issue-19-july-1993 | second look: needs page pictures, no browser this run | 0 | 0
 2027-01-02 04:29 | search: Wikipedia pass, Sonic, Street Fighter and Mortal Kombat entries (33) plus web searches | no new catalogue prices; Street Fighter IV series price sourced | 1 | 0
 series price: street-fighter | Street Fighter IV | 59.99 | https://www.destructoid.com/reviews/destructoid-review-street-fighter-iv
+2027-01-02 04:30 | search: Wikipedia pass, Mortal Kombat and Final Fantasy (15) plus web searches | no new catalogue prices; Mortal Kombat 11 series price sourced | 1 | 0
+series price: mortal-kombat | Mortal Kombat 11 | 59.99 | https://warnerbrosgames.com/article/official-mortal-kombat-11-launch-announcement

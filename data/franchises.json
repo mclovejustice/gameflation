@@ -1101,7 +1101,11 @@
     "title": "Mortal Kombat 11",
     "year": 2019,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
+    "usdSource": {
+     "name": "Warner Bros. Interactive press release, 23 April 2019",
+     "url": "https://warnerbrosgames.com/article/official-mortal-kombat-11-launch-announcement"
+    },
     "ref": null,
     "art": "/art/franchises/games/mortal-kombat-10.webp",
     "artW": 273,
