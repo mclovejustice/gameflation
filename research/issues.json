@@ -946,7 +946,7 @@
 "gbx-11": {"status": "queued", "date": null},
 "gbx-2001-07-01": {"status": "fully-extracted", "date": "2001-07", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 1, "note": "read (UK; DAMAGE:.£xx.xx review boxes; GBX is a good GBA source for 2001 to 2002)"},
 "gbx-2001-12-06": {"status": "no-relevant-content", "date": "2001-12", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (UK; GBA DAMAGE review boxes; none for games we need)"},
-"gbx-2002-02-08": {"status": "poor-ocr", "date": "2002-02", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (UK; review boxes; none matched to a game we need, Breath of Fire box not in the scanned text)"},
+"gbx-2002-02-08": {"status": "poor-ocr", "date": "2002-02", "tool": "layout-1", "last": "2027-01-02", "tries": 2, "accepted": 0, "note": "second look with word positions (UK; Breath of Fire and Pac-Man Collection pages scan with no price; needs page pictures)", "again": "layout-1", "requests": 2.0, "minutes": 2.0},
 "gbx-issue-05-november-2001": {"status": "queued", "date": "2001-11"},
 "mean-machines-sega-03": {"status": "queued", "date": "1992-12"},
 "mean-machines-sega-09": {"status": "queued", "date": "1993-07"},

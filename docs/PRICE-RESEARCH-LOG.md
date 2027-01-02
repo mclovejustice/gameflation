@@ -448,3 +448,4 @@ series price: street-fighter | Street Fighter IV | 59.99 | https://www.destructo
 series price: mortal-kombat | Mortal Kombat 11 | 59.99 | https://warnerbrosgames.com/article/official-mortal-kombat-11-launch-announcement
 2027-01-02 04:31 | search: Final Fantasy GBA and series entries, Mortal Kombat cross-checks | no new catalogue prices; Final Fantasy XV series price sourced | 1 | 0
 series price: final-fantasy | Final Fantasy XV | 59.99 | https://press.na.square-enix.com/SQUARE-ENIX-ANNOUNCES-FINAL-FANTASY-XV-UNIVERSE-A-FULL-SCALE-CG-MOVIE-
+2027-01-02 04:32 | gbx-2002-02-08 | second look (UK; no readable price for Breath of Fire or Pac-Man Collection) | 0 | 0
