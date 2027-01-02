@@ -312,5 +312,17 @@
   "source": "JCPenney Christmas catalog, 1994",
   "url": "https://archive.org/details/1994-jcpenney-christmas-wishbook-catalog",
   "note": "$69.99 at JCPenney, Christmas 1994, about five months after launch. This is one shop's price; the official price has not been found."
+ },
+ {
+  "title": "Kirby's Block Ball",
+  "platform": "gb",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "shop-price",
+  "sourceType": "shop catalogue",
+  "source": "JCPenney Christmas catalog, 1996",
+  "url": "https://archive.org/details/1996-jcpenney-christmas-wishbook-catalog",
+  "note": "$29.99 at JCPenney, Christmas 1996, about six months after launch. This is one shop's price; the official price has not been found."
  }
 ]

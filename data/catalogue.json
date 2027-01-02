@@ -31396,13 +31396,17 @@
      "currency": "USD",
      "date": "1996-05",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A contemporary US launch price was not located."
+     "amount": 29.99,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1996-jcpenney-christmas-wishbook-catalog",
+     "sourceType": "shop catalogue",
+     "source": "JCPenney Christmas catalog, 1996",
+     "note": "$29.99 at JCPenney, Christmas 1996, about six months after launch. This is one shop's price; the official price has not been found.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
