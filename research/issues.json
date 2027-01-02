@@ -829,7 +829,7 @@
 "game-pro-issue-18-january-1991": {"status": "fully-extracted", "date": "1991-01", "alt": "GamePro_Issue_018_January_1991", "last": "2027-01-01", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read; none for games we need"},
 "game-pro-issue-180-september-2003": {"status": "fully-extracted", "date": "2003-09", "tool": "layout-1", "last": "2027-01-02", "tries": 2, "accepted": 0, "note": "second look, whole issue with word positions (US; 19 price boxes; none for games we need)", "again": "layout-1", "requests": 2.0, "minutes": 2.0},
 "game-pro-issue-181-october-2003": {"status": "queued", "date": "2003-10"},
-"game-pro-issue-182-november-2003": {"status": "queued", "date": "2003-11"},
+"game-pro-issue-182-november-2003": {"status": "fully-extracted", "date": "2003-11", "last": "2027-01-02", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "minutes": 2.0, "note": "review boxes read; none for games we need"},
 "game-pro-issue-183-december-2003": {"status": "queued", "date": "2003-12"},
 "game-pro-issue-184-january-2004": {"status": "queued", "date": "2004-01"},
 "game-pro-issue-185-february-2004": {"status": "queued", "date": "2004-02"},

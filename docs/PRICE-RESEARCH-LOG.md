@@ -557,3 +557,4 @@ series price: streets-of-rage | Streets of Rage 4 | 24.99 | https://www.pcmag.co
 2027-01-02 20:20 | Wikipedia pass: 19 games read, then web searches for US PS2 and N64 prices | no prices (Retrovolve says GamePro 99 has Wave Race 64 at $64.95: lead only) | 0 | 0
 2027-01-02 20:22 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | poor scan, Wave Race 64 price not readable | 0 | 0
 2027-01-02 20:30 | GamePro_Issue_102_January_1998 | Crash Bandicoot 2 $49.99, Fighting Force $49.95 | 2 | 0
+2027-01-02 20:32 | game-pro-issue-182-november-2003 | readable, 25 review boxes, none for games we need | 0 | 0
