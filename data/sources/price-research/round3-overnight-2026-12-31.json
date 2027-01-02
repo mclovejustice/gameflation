@@ -263,7 +263,8 @@
   "sourceType": "magazine",
   "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
   "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
-  "note": "Price printed in the magazine's list of recommended games, about a year after the UK launch."
+  "note": "Price printed in the magazine's list of recommended games, about a year after the UK launch.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-02.json"
  },
  {
   "title": "Oddworld: Abe's Exoddus",
@@ -287,7 +288,8 @@
   "sourceType": "magazine",
   "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
   "url": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
-  "note": "Price printed for Crash Bandicoot 3 in the magazine's list of recommended games, about eleven months after the UK launch."
+  "note": "Price printed for Crash Bandicoot 3 in the magazine's list of recommended games, about eleven months after the UK launch.",
+  "supersededBy": "data/sources/price-research/round3-overnight-2027-01-02.json"
  },
  {
   "title": "Metal Gear Solid",

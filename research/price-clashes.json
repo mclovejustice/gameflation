@@ -30,5 +30,47 @@
   "note": "Retro site, second hand",
   "result": "kept",
   "why": "MEGA issue 27 printed £49.99 two months after launch"
+ },
+ {
+  "id": "crash-bandicoot-warped-ps1",
+  "region": "UK",
+  "shown": 34.99,
+  "status": "documented",
+  "other": 39.99,
+  "url": "https://archive.org/details/Arcade_Issue_02_1999-01_Future_Publishing_GB",
+  "note": "Arcade issue 2 review box at launch; ours was a list about 11 months later",
+  "result": "changed",
+  "why": "Arcade review box printed at UK launch is nearer than the later recommended-games list"
+ },
+ {
+  "id": "tomb-raider-iii-ps1",
+  "region": "UK",
+  "shown": 39.99,
+  "status": "documented",
+  "other": 44.99,
+  "url": "https://archive.org/details/Arcade_Issue_02_1999-01_Future_Publishing_GB",
+  "note": "Arcade issue 2 review box at launch; ours was a list about a year later",
+  "result": "changed",
+  "why": "Arcade review box printed at UK launch is nearer than the later recommended-games list"
+ },
+ {
+  "id": "madden-nfl-2000-ps1",
+  "region": "UK",
+  "shown": 39.99,
+  "status": "documented",
+  "other": 35.0,
+  "url": "https://archive.org/details/Arcade_13_1999-12",
+  "note": "Arcade issue 13 review box says 35; left open",
+  "result": null
+ },
+ {
+  "id": "tomb-raider-chronicles-ps1",
+  "region": "US",
+  "shown": 39.99,
+  "status": "documented",
+  "other": 44.99,
+  "url": "https://www.nytimes.com/2000/12/28/technology/game-theory-survival-instinct-makes-way-for-a-knight-in-shining-armor.html",
+  "note": "New York Times, Dec 2000, lists Dreamcast and PlayStation together at 44.99; our GamePro review box says 39.99",
+  "result": null
  }
 ]

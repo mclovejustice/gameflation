@@ -1,6 +1,7 @@
 {
  "_about": "Magazine families. match = pattern on the archive.org id (first match wins). platforms = catalogue keys it covers. Used by scripts/research/issues.py.",
  "series": [
+  {"name": "Arcade", "match": "(?i)^arcade[-_](issue[-_])?\\d", "region": "UK", "platforms": "ps1,n64,gb"},
   {
    "name": "Nintendo Power",
    "match": "(?i)^nintendo-power-\\d",

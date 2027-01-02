@@ -13074,12 +13074,18 @@
      "currency": "GBP",
      "date": "1998-10-09",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding"
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_03_1999-02_Future_Publishing_GB",
+     "note": "Price printed in the magazine's buying guide to N64 games, about four months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/1080%C2%B0_Snowboarding",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 3, February 1999, buying guide",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -14055,12 +14061,18 @@
      "currency": "GBP",
      "date": "1999-10-29",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Jet_Force_Gemini"
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_13_1999-12",
+     "note": "Price printed with the magazine's review (Rare, \"£40\"), around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Jet_Force_Gemini",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 13, December 1999, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -14397,12 +14409,18 @@
      "currency": "GBP",
      "date": "1999-09-14",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_13_1999-12",
+     "note": "Price printed with the magazine's review (Nintendo, \"£45\"), within about three months of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Golf_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 13, December 1999, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -15348,11 +15366,17 @@
      "date": "1999-05-03",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/South_Park_%28video_game%29"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_02_1999-01_Future_Publishing_GB",
+     "note": "Price printed in the magazine's review box, a few months before the UK release.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/South_Park_%28video_game%29",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 2, January 1999, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -16020,12 +16044,18 @@
      "currency": "GBP",
      "date": "1998-12-18",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil"
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_03_1999-02_Future_Publishing_GB",
+     "note": "Price printed in the magazine's buying guide to N64 games, about two months after the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Turok_2%3A_Seeds_of_Evil",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 3, February 1999, buying guide",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -16274,12 +16304,18 @@
      "currency": "GBP",
      "date": "1998-11-30",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/WCW/nWo_Revenge"
+     "amount": 40,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_02_1999-01_Future_Publishing_GB",
+     "note": "Price printed in the magazine's review box (THQ, \"£40, on sale now\"), within about two months of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/WCW/nWo_Revenge",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 2, January 1999, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -20339,17 +20375,17 @@
      "currency": "GBP",
      "date": "1998-12-11",
      "dateSource": "wikipedia",
-     "amount": 34.99,
+     "amount": 39.99,
      "status": "documented",
      "priceType": "price as stated in the source (see note)",
-     "evidence": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
-     "note": "Price printed for Crash Bandicoot 3 in the magazine's list of recommended games, about eleven months after the UK launch.",
+     "evidence": "https://archive.org/details/Arcade_Issue_02_1999-01_Future_Publishing_GB",
+     "note": "Price printed in the magazine's review box (\"£39.99, on sale now\") at the UK launch. A list about eleven months later showed a lower £34.99.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Bandicoot%3A_Warped",
      "sourceType": "magazine",
-     "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
+     "source": "Arcade (UK) issue 2, January 1999, review box",
      "priceResearch": {
-      "researched": "2026-12-31",
-      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
      }
     },
     {
@@ -24735,12 +24771,18 @@
      "currency": "GBP",
      "date": "1999-11-19",
      "dateSource": "wikipedia",
-     "amount": 29.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Pac-Man_World"
+     "amount": 35,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_13_1999-12",
+     "note": "Price printed with the magazine's review (Sony, \"£35\"), around the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Pac-Man_World",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 13, December 1999, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -26030,12 +26072,18 @@
      "currency": "GBP",
      "date": "1999-01-15",
      "dateSource": "wikipedia",
-     "amount": 24.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Devil_Dice"
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_03_1999-02_Future_Publishing_GB",
+     "note": "Price printed in the magazine's review box (Sony, \"£39.99, on sale now\"), within about a month of the UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Devil_Dice",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 3, February 1999, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -28151,17 +28199,17 @@
      "currency": "GBP",
      "date": "1998-11-20",
      "dateSource": "wikipedia",
-     "amount": 39.99,
+     "amount": 44.99,
      "status": "documented",
      "priceType": "price as stated in the source (see note)",
-     "evidence": "https://archive.org/stream/playstation-plus-50/Playstation%20Plus%20%2350_djvu.txt",
-     "note": "Price printed in the magazine's list of recommended games, about a year after the UK launch.",
+     "evidence": "https://archive.org/details/Arcade_Issue_02_1999-01_Future_Publishing_GB",
+     "note": "Price printed in the magazine's review box (\"£44.99, on sale now\") at the UK launch. A list about a year later showed a lower £39.99.",
      "dateEvidence": "https://en.wikipedia.org/wiki/Tomb_Raider_III",
      "sourceType": "magazine",
-     "source": "PlayStation Plus (UK) issue 50, late 1999, Essential 101 game list",
+     "source": "Arcade (UK) issue 2, January 1999, review box",
      "priceResearch": {
-      "researched": "2026-12-31",
-      "file": "data/sources/price-research/round3-overnight-2026-12-31.json"
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
      }
     },
     {
