@@ -419,7 +419,11 @@
     "title": "Final Fantasy XV",
     "year": 2016,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
+    "usdSource": {
+     "name": "Square Enix press release, 30 March 2016",
+     "url": "https://press.na.square-enix.com/SQUARE-ENIX-ANNOUNCES-FINAL-FANTASY-XV-UNIVERSE-A-FULL-SCALE-CG-MOVIE-"
+    },
     "ref": null,
     "art": "/art/franchises/games/final-fantasy-9.webp",
     "artW": 281,
