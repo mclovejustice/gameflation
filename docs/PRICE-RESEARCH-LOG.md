@@ -426,3 +426,8 @@ series price: sonic-the-hedgehog | Sonic Mania | $19.99 | https://www.forbes.com
 series price: sonic-the-hedgehog | Sonic Generations | $49.99 | https://theflickcast.com/2011/11/23/game-review-sonic-generations-for-the-ps3
 series price: pokemon | Pokémon Diamond & Pearl | $34.99 | https://www.foxnews.com/story/review-new-pokemon-games-for-nintendo-ds
 2027-01-02 02:32 | GamePro 63, Super Pro 10, AP review, Grimsby Telegraph (via Wikipedia) | Mortal Kombat SNES UK, Mortal Kombat II SNES US, Mortal Kombat Mega Drive US, Super Street Fighter II SNES UK | 4 | 0
+2027-01-02 02:33 | search: Wikipedia pass, Street Fighter and Mortal Kombat | 4 series prices | 4 | 0
+2027-01-02 02:33 | series price: street-fighter | Street Fighter 6 | 59.99 | https://blog.playstation.com/2022/12/08/street-fighter-6-launches-june-2-2023
+2027-01-02 02:33 | series price: street-fighter | Street Fighter V | 59.99 | https://www.gameindustry.com/news-industry-happenings/street-fighter-v-launches/5
+2027-01-02 02:33 | series price: mortal-kombat | Mortal Kombat 1 | 69.99 | https://press.wbd.com/us/media-release/warner-bros-games-launches-mortal-kombat-1
+2027-01-02 02:33 | series price: mortal-kombat | Deception | 49.99 | https://www.neowin.net/news/mortal-kombat-deception-enters-retail-arena

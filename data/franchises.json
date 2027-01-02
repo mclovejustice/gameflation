@@ -944,25 +944,33 @@
     "title": "Street Fighter V",
     "year": 2016,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/street-fighter-8.webp",
     "artW": 300,
     "artH": 298,
     "artSource": "Wikipedia: Street Fighter V",
-    "text": "It had a rough start in 2016, with so little to do on your own that sales missed Capcom's target. Years of updates turned it around. With about eight million sold, it has now overtaken the original Street Fighter II as the best-selling Street Fighter on home consoles."
+    "text": "It had a rough start in 2016, with so little to do on your own that sales missed Capcom's target. Years of updates turned it around. With about eight million sold, it has now overtaken the original Street Fighter II as the best-selling Street Fighter on home consoles.",
+    "usdSource": {
+     "name": "Capcom release, reported by Gameindustry.com, 22 February 2016",
+     "url": "https://www.gameindustry.com/news-industry-happenings/street-fighter-v-launches/5"
+    }
    },
    {
     "title": "Street Fighter 6",
     "year": 2023,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/street-fighter-9.webp",
     "artW": 282,
     "artH": 354,
     "artSource": "Wikipedia: Street Fighter 6",
-    "text": "This one was built to let newcomers in. There is a simple control scheme that does the hard moves for you, and a World Tour mode where your own made-up fighter wanders a city picking fights. Players on different consoles can face each other, too."
+    "text": "This one was built to let newcomers in. There is a simple control scheme that does the hard moves for you, and a World Tour mode where your own made-up fighter wanders a city picking fights. Players on different consoles can face each other, too.",
+    "usdSource": {
+     "name": "Capcom, PlayStation Blog, 8 December 2022",
+     "url": "https://blog.playstation.com/2022/12/08/street-fighter-6-launches-june-2-2023"
+    }
    }
   ]
  },
@@ -1048,14 +1056,18 @@
     "title": "Deception",
     "year": 2004,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/mortal-kombat-7.webp",
     "artW": 258,
     "artH": 387,
     "artSource": "Wikipedia: Mortal Kombat: Deception",
     "text": "It has chess in it, played with fighters who battle for every square, and a puzzle game as well. Konquest mode became a full adventure starring Shujinko, a monk tricked into collecting artefacts for the wrong side. If you were losing, you could finish yourself off first and rob your opponent of the pleasure. It was Midway's fastest-selling game at the time.",
-    "video": "Gm9gTQ-N9FY"
+    "video": "Gm9gTQ-N9FY",
+    "usdSource": {
+     "name": "Neowin, 4 October 2004",
+     "url": "https://www.neowin.net/news/mortal-kombat-deception-enters-retail-arena"
+    }
    },
    {
     "title": "Mortal Kombat (2011)",
@@ -1097,13 +1109,17 @@
     "title": "Mortal Kombat 1",
     "year": 2023,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/mortal-kombat-11.webp",
     "artW": 288,
     "artH": 346,
     "artSource": "Wikipedia: Mortal Kombat 1",
-    "text": "The number is not a mistake. Liu Kang became a god at the end of Mortal Kombat 11 and built the universe again his own way, so everyone starts over with a new past. A second fighter can jump in to help you in the middle of a combo."
+    "text": "The number is not a mistake. Liu Kang became a god at the end of Mortal Kombat 11 and built the universe again his own way, so everyone starts over with a new past. A second fighter can jump in to help you in the middle of a combo.",
+    "usdSource": {
+     "name": "Warner Bros. Games press release, 14 September 2023",
+     "url": "https://press.wbd.com/us/media-release/warner-bros-games-launches-mortal-kombat-1"
+    }
    }
   ]
  },

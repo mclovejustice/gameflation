@@ -306,3 +306,4 @@
 {"when": "2027-01-02T00:28Z", "publication": "Wikipedia pass", "id": "search", "accepted": 1.0, "conflicts": 1.0, "method": "search", "role": "extract", "reason": "articles and search results mostly give no launch price"}
 {"when": "2027-01-02T00:32Z", "publication": "Super Pro", "id": "super-pro-10", "issue": "10", "pages": 116.0, "candidates": 231.0, "accepted": 1.0, "method": "layout+text", "requests": 2.0, "reason": "most review boxes could not be matched to a title"}
 {"when": "2027-01-02T00:32Z", "publication": "GamePro", "id": "game-pro-issue-63-october-1994", "issue": "63", "pages": 193.0, "accepted": 1.0, "method": "layout+text", "requests": 2.0, "reason": "only one price needed"}
+{"when": "2027-01-02T00:33Z", "publication": "Wikipedia pass", "id": "search", "accepted": 4.0, "method": "search", "role": "extract", "reason": "no launch price found for the other fighting games"}
