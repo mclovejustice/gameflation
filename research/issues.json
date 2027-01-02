@@ -953,6 +953,8 @@
 "gbx-2001-12-06": {"status": "no-relevant-content", "date": "2001-12", "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (UK; GBA DAMAGE review boxes; none for games we need)"},
 "gbx-2002-02-08": {"status": "poor-ocr", "date": "2002-02", "tool": "layout-1", "last": "2027-01-02", "tries": 2, "accepted": 0, "note": "second look with word positions (UK; Breath of Fire and Pac-Man Collection pages scan with no price; needs page pictures)", "again": "layout-1", "requests": 2.0, "minutes": 2.0},
 "gbx-issue-05-november-2001": {"status": "queued", "date": "2001-11"},
+"mcv-005-1998-10-02": {"status": "no-relevant-content", "date": "1998-10", "last": "2027-01-02", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Read for a SOURCES run: only estimated street prices (lead only), none for games we still need"},
+"mcv-66-1999-12-17": {"status": "no-relevant-content", "date": "1999-12", "last": "2027-01-02", "tries": 1, "accepted": 0, "tool": "layout-1", "requests": 2.0, "note": "Read for a SOURCES run: only estimated street prices (lead only), none for games we still need"},
 "mean-machines-sega-03": {"status": "queued", "date": "1992-12"},
 "mean-machines-sega-09": {"status": "queued", "date": "1993-07"},
 "mean-machines-sega-10": {"status": "queued", "date": "1993-08"},

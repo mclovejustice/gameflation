@@ -105,7 +105,7 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | --- | --- | --- | --- |
 | Newspaper review columns: papers listed above as "Not read yet" | US | 2027-01-01 | LA Times/AP OC High columns, Chicago Tribune holiday round-ups, Spokesman-Review, Deseret News, Orlando Sentinel, Sun-Sentinel: no price we still need |
 | Newspaper and listings-magazine game columns (Guardian, Independent, Times, Radio Times, regional papers) | UK | 2027-01-01 | Guardian and Independent websites: 14 prices on the first pass, many more likely. See "UK newspaper reviews" above. Times, Radio Times and regional papers not tried |
-| Trade papers: CTW, MCV | UK | never | |
+| Trade papers: CTW, MCV | UK | 2027-01-02 (UK) | MCV on archive.org tested: no price usable yet, see "MCV" below. No CTW scans found outside Sega Retro |
 | Trade papers: Playthings, Leisure Line, Video Business, Billboard, HFD | US | never | |
 | Publisher catalogues, leaflets packed in game boxes, order forms (Nintendo, Sega, Capcom, Konami, Acclaim, EA) | US and UK | never | |
 | Press releases and news wires: Business Wire, PR Newswire, UPI, launch news on publishers' own sites | US and UK | 2027-01-01 (US) | SPOnG releases and IGN ship-day news: 2 prices, see above. UK not tried |
@@ -113,7 +113,7 @@ Ideas, not proven sources. The usual rules decide what counts as a price.
 | Parents', computer and general magazines that reviewed games with prices (Entertainment Weekly, Popular Mechanics, PC and family magazines) | US | 2027-01-01 | Entertainment Weekly only, one quick look: no prices seen. Others not tried |
 | Buying guides and yearbooks: annual game guides, consumer guides, encyclopaedias | US and UK | 2027-01-02 (US) | Game Player's Nintendo Buyer's Guide 1b (1988-89, text scan) prints no game prices. Still to try: Game Players Buyers Guide to Nintendo Games vol 2 no 5, EGM buyer's guides 1992, 1993, 1995, Gamers' Republic 1999 (all on archive.org) |
 | Early game websites with prices in reviews or release lists, 1996 to 2005 | US and UK | 2027-01-02 (US) | GameSpot and IGN launch news: 7 US prices on the first pass, then 2 more (GameSpot ship-day news says "retails for"); see above. Keep searching game by game; UK not tried |
-| Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | never | |
+| Court papers, competition inquiries and company reports that list game prices (such as the UK Monopolies and Mergers Commission video games report, 1995) | US and UK | 2027-01-02 (UK) | MMC video games report (Cm 2781, 1995): no full text found online. EU Nintendo decision (2003): no game-by-game prices |
 | Collectors' sites that name the page a price was printed on (leads only) | US and UK | never | |
 
 ## VideoGames and VG&CE review headings (US, noted 1 January 2027)
@@ -142,3 +142,8 @@ Archive item `Nintendo_Power_Issue001-Issue127` (issues 1 to 89), files `Nintend
 - Los Angeles Times columns by Aaron Curtiss: reviews before 1998 have no price boxes. Of 18 more columns read, one needed price (Driver, September 1999). Columns also print Dance Dance Revolution at $30, confirmed at $29.99 by GameSpot.
 - Lead only, not used: retrovolve.com/n64-games-were-ridiculously-expensive-when-they-first-came-out quotes GamePro prices for N64 games, including Wave Race 64 $64.95 (GamePro 99) and Turok $79.99 (GamePro 103). Both issues scan badly: they need page pictures.
 - sony.mediaroom.com holds Sony's US press releases by year. The launch releases read (The Getaway, ATV Offroad Fury 2, the December 2001 line-up) print no price.
+
+## MCV (UK trade weekly), tested 2 January 2027
+- UK weekly issues on archive.org have ids like `mcv-005-1998-10-02`, `mcv-66-1999-12-17`, `mcv-340-2005-06-10` (about 30, titled "MCV Magazine issue N"). Ids without an issue date such as `mcv-1999-45`, and "MCV Monatsspiegel", are the GERMAN magazine: don't fetch them.
+- The release pages print "Estimated street price: £39.99" per new title. That is the trade paper's estimate of the shop price, not a list price, so it is a lead only, like other "estimated selling price" figures.
+- Issues 5 and 66 name no game whose UK price we still need. Do not register more unless a needed game's release week matches an issue, and then only as a lead.
