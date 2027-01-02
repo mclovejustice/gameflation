@@ -304,3 +304,5 @@
 {"when": "2027-01-01T22:29Z", "publication": "Nintendo Power", "id": "nintendo-power-043", "issue": "43", "candidates": 0.0, "accepted": 0.0, "requests": 1.0, "method": "text", "reason": "no release-list prices printed"}
 {"when": "2027-01-01T22:31Z", "publication": "GamePro", "id": "game-pro-issue-177-june-2003", "issue": "177", "pages": 137.0, "candidates": 41.0, "accepted": 0.0, "requests": 2.0, "method": "layout+text", "reason": "no needed game among the price boxes"}
 {"when": "2027-01-02T00:28Z", "publication": "Wikipedia pass", "id": "search", "accepted": 1.0, "conflicts": 1.0, "method": "search", "role": "extract", "reason": "articles and search results mostly give no launch price"}
+{"when": "2027-01-02T00:32Z", "publication": "Super Pro", "id": "super-pro-10", "issue": "10", "pages": 116.0, "candidates": 231.0, "accepted": 1.0, "method": "layout+text", "requests": 2.0, "reason": "most review boxes could not be matched to a title"}
+{"when": "2027-01-02T00:32Z", "publication": "GamePro", "id": "game-pro-issue-63-october-1994", "issue": "63", "pages": 193.0, "accepted": 1.0, "method": "layout+text", "requests": 2.0, "reason": "only one price needed"}

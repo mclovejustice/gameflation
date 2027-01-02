@@ -6648,11 +6648,17 @@
      "currency": "GBP",
      "date": "1993",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/super-pro-10",
+     "note": "Super Pro's review in its September 1993 issue printed the price as £59.99, with release on 13 September.",
+     "sourceType": "magazine review",
+     "source": "Super Pro (UK) issue 10, September 1993, review of Mortal Kombat",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -6696,11 +6702,17 @@
      "currency": "USD",
      "date": "1994",
      "dateSource": "original-dataset",
-     "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 74.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/game-pro-issue-63-october-1994",
+     "note": "GamePro's review of the Super Nintendo version, in its October 1994 issue, printed the price as $74.95 and the release date as 9 September 1994.",
+     "sourceType": "magazine review",
+     "source": "GamePro, issue 63, October 1994, review of Mortal Kombat II",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -9010,11 +9022,17 @@
      "date": "1994-12-02",
      "dateSource": "wikipedia",
      "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II",
+     "note": "The Grimsby Evening Telegraph of 14 November 1994, quoted on Wikipedia, gave £59.99 for the Super Nintendo release on 2 December.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II",
+     "sourceType": "newspaper",
+     "source": "Grimsby Evening Telegraph, 14 November 1994, as quoted in the Wikipedia article on Super Street Fighter II",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -10859,11 +10877,17 @@
      "currency": "USD",
      "date": "1993-09-13",
      "dateSource": "Wikipedia, Mortal Kombat (1992 video game)",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 74.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1993-10-21-vw-48151-story.html",
+     "note": "An Associated Press review of 21 October 1993, five weeks after launch, listed $74.99 for both the Super Nintendo and Genesis versions.",
+     "sourceType": "newspaper review",
+     "source": "Associated Press, 21 October 1993, review by William Schiffmann, printed in the Los Angeles Times",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",

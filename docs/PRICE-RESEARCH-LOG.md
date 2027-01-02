@@ -425,3 +425,4 @@ series price: sonic-the-hedgehog | Sonic Frontiers | $59.99 | https://www.gemats
 series price: sonic-the-hedgehog | Sonic Mania | $19.99 | https://www.forbes.com/sites/olliebarder/2017/05/31/sonic-mania-is-confirmed-for-release-this-august-and-is-priced-very-reasonably
 series price: sonic-the-hedgehog | Sonic Generations | $49.99 | https://theflickcast.com/2011/11/23/game-review-sonic-generations-for-the-ps3
 series price: pokemon | Pokémon Diamond & Pearl | $34.99 | https://www.foxnews.com/story/review-new-pokemon-games-for-nintendo-ds
+2027-01-02 02:32 | GamePro 63, Super Pro 10, AP review, Grimsby Telegraph (via Wikipedia) | Mortal Kombat SNES UK, Mortal Kombat II SNES US, Mortal Kombat Mega Drive US, Super Street Fighter II SNES UK | 4 | 0
