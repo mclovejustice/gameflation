@@ -561,3 +561,6 @@ series price: streets-of-rage | Streets of Rage 4 | 24.99 | https://www.pcmag.co
 2027-01-02 20:36 | GamePro_Issue_087_October_1996 | guide adverts only | 0 | 0
 2027-01-02 20:37 | GamePro_Issue_083_June_1996 | a few review boxes, none for games we need | 0 | 0
 2027-01-02 20:38 | Ultra_Game_Players_90_November_1996_U | mail-order prices only | 0 | 0
+2027-01-02 20:45 | GamePro_Issue_071_June_1995 | no prices for games we need | 0 | 0
+2027-01-02 20:47 | GamePro_Issue_105_April_1998 | no prices for games we need | 0 | 0
+2027-01-02 20:50 | Computer_and_Video_Games_Issue_175_1996-06 | shop adverts only | 0 | 0
