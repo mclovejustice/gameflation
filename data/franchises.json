@@ -932,7 +932,11 @@
     "title": "Street Fighter IV",
     "year": 2009,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
+    "usdSource": {
+     "name": "Destructoid review, 17 February 2009",
+     "url": "https://www.destructoid.com/reviews/destructoid-review-street-fighter-iv"
+    },
     "ref": null,
     "art": "/art/franchises/games/street-fighter-7.webp",
     "artW": 250,

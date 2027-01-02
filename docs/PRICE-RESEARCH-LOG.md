@@ -433,3 +433,14 @@ series price: pokemon | Pokémon Diamond & Pearl | $34.99 | https://www.foxnews.
 2027-01-02 02:33 | series price: mortal-kombat | Deception | 49.99 | https://www.neowin.net/news/mortal-kombat-deception-enters-retail-arena
 2027-01-02 02:40 | GamePro 124 (archive.org item gameproissue009april1990) and archive leads | requires-visual: page images only, no scanned text; no lead from the archive met the rules | 0 | 0
 2027-01-02 04:26 | game-pro-issue-180-september-2003 | second look, whole issue (US; 28 prices archived; none for games we need) | 0 | 0
+2027-01-02 04:29 | GamePro_Issue_099_Volume_09_Number_12_1996-12_IDG_Publishing_US | second look (US; few price boxes scan; none for games we need) | 0 | 0
+2027-01-02 04:29 | GamePro_Issue_100_Volume_09_Number_01_1997-01_IDG_Publishing_US | second look (US; few price boxes scan; none for games we need) | 0 | 0
+2027-01-02 04:29 | GamePro_Issue_102_Volume_09_Number_03_1997-03_IDG_Publishing_US | second look (US; few price boxes scan; none for games we need) | 0 | 0
+2027-01-02 04:29 | GamePro_Issue_103_Volume_09_Number_04_1997-04_IDG_Publishing_US | second look (US; few price boxes scan; none for games we need) | 0 | 0
+2027-01-02 04:29 | GamePro_Issue_104_Volume_09_Number_05_1997-05_IDG_Publishing_US | second look (US; few price boxes scan; none for games we need) | 0 | 0
+2027-01-02 04:29 | Computer_and_Video_Games_Go_Magazine_02 | second look: needs page pictures, no browser this run | 0 | 0
+2027-01-02 04:29 | Computer_and_Video_Games_Go_Magazine_03 | second look: needs page pictures, no browser this run | 0 | 0
+2027-01-02 04:29 | mean-machines-sega-magazine-02 | second look: needs page pictures, no browser this run | 0 | 0
+2027-01-02 04:29 | total-issue-19-july-1993 | second look: needs page pictures, no browser this run | 0 | 0
+2027-01-02 04:29 | search: Wikipedia pass, Sonic, Street Fighter and Mortal Kombat entries (33) plus web searches | no new catalogue prices; Street Fighter IV series price sourced | 1 | 0
+series price: street-fighter | Street Fighter IV | 59.99 | https://www.destructoid.com/reviews/destructoid-review-street-fighter-iv
