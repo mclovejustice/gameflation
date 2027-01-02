@@ -519,3 +519,4 @@ series price: kirby | Kirby's Return to Dream Land Deluxe | 59.99 | https://www.
 2027-01-02 16:21 | search: The Northern Echo game reviews and publisher announcements | new regional newspaper source with printed UK prices | 8 | 0
 2027-01-02 16:23 | search: Guardian and Times game review columns | printed UK prices found for games we lacked | 8 | 0
 2027-01-02 16:24 | search: more Guardian game review columns | printed UK prices; Sonic Heroes left out (two prices for three formats) | 4 | 0
+2027-01-02 16:25 | search: weekly Guardian columns fetched by date | no further matches; source notes updated | 0 | 0

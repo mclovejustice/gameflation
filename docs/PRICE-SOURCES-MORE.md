@@ -155,3 +155,5 @@ Archive item `Nintendo_Power_Issue001-Issue127` (issues 1 to 89), files `Nintend
 - Price type: the reviewer's printed list price. Reliability: good; check the date is near the UK launch, and skip round figures and "or less" wording.
 - Access: free, no sign-in. Some pages carry a line about American colleagues; the prices are in pounds.
 - Extraction: easy, one article per search hit. First pass gave 7 prices we were missing; many more likely.
+
+Follow-up, 2 January 2027 (Guardian and Times columns): the Guardian "Games watch" and "Games reviews" columns (2001 to 2005, theguardian.com/technology/<year>/<month>/<day>/games.shopping or games.onlinesupplement) print "Title Format, £39.99" and fetch free; theguardian.com/games/series/gameswatch lists some of them. Many columns are still unread. The Times and Sunday Times "Games: Reviews" columns show titles and prices in search excerpts even though the page itself often will not load.
