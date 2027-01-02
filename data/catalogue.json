@@ -14738,12 +14738,18 @@
      "currency": "USD",
      "date": "2000-08-28",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Tennis"
+     "amount": 60,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2000-sep-14-fi-20758-story.html",
+     "note": "Los Angeles Times review of 14 September 2000, under a month after launch, listed the price as $60.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Mario_Tennis",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 14 September 2000, review price box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -15414,12 +15420,18 @@
      "currency": "USD",
      "date": "2000-02-28",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/South_Park_Rally"
+     "amount": 59.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-2000-mar-23-fi-11795-story.html",
+     "note": "Los Angeles Times review of 23 March 2000, about a month after launch, listed $59.99 for Nintendo 64.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/South_Park_Rally",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 23 March 2000, review price box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -15470,12 +15482,18 @@
      "currency": "USD",
      "date": "1997-06-23",
      "dateSource": "wikipedia",
-     "amount": 59.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Fox_64"
+     "amount": 69.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.spokesman.com/stories/1997/jul/14/star-fox-64-will-take-you-on-a-galactic-adventure",
+     "note": "A Knight Ridder newspaper review of 14 July 1997, three weeks after launch, gave the estimated selling price as $69.95, including the Rumble Pak.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Star_Fox_64",
+     "sourceType": "newspaper review",
+     "source": "Spokesman-Review, 14 July 1997, Knight Ridder review by Roy Bassave",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -24543,11 +24561,17 @@
      "currency": "USD",
      "date": "1999",
      "dateSource": "original-dataset",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review."
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nytimes.com/1999/07/29/technology/game-theory-smart-simians-run-amok-in-ape-escape.html",
+     "note": "New York Times review of 29 July 1999, around launch, gave the price as $44.95.",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 29 July 1999, Game Theory column",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -37030,13 +37054,17 @@
      "currency": "USD",
      "date": "2001-10-17",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 44.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nytimes.com/2001/12/13/technology/game-theory-the-owls-you-know-the-devil-you-don-t.html",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 13 December 2001, Game Theory column",
+     "note": "New York Times column of 13 December 2001, two months after launch, gave the price as $44.95.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -43036,13 +43064,17 @@
      "currency": "USD",
      "date": "2003-10-21",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://nytimes.com/2004/02/19/technology/game-theory-the-fine-art-of-taunting-the-gamer.html",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 19 February 2004, Game Theory column",
+     "note": "New York Times review of 19 February 2004, four months after launch, gave the price as $49.95.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -49918,13 +49950,17 @@
      "currency": "USD",
      "date": "2003-06-24",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 34.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nytimes.com/2003/11/13/technology/game-theory-warfare-bird-s-eye-and-trench.html",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 13 November 2003, Game Theory column",
+     "note": "New York Times review of 13 November 2003, under five months after launch, gave the price as $34.99.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -52018,13 +52054,17 @@
      "currency": "USD",
      "date": "2001-12-18",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 50,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nytimes.com/2001/11/15/technology/game-theory-to-play-emperor-or-god-or-grunt-in-a-tennis-skirt.html",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 15 November 2001, Game Theory column",
+     "note": "New York Times column of 15 November 2001, a month before the Xbox release, gave the price as $50.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -64921,13 +64961,17 @@
      "currency": "USD",
      "date": "2003-08-26",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nytimes.com/2003/11/13/technology/game-theory-warfare-bird-s-eye-and-trench.html",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 13 November 2003, Game Theory column",
+     "note": "New York Times review of 13 November 2003, under three months after launch, gave the price as $49.99.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -67285,13 +67329,17 @@
      "currency": "USD",
      "date": "2005-05-23",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.nytimes.com/2005/06/03/arts/in-a-realistic-battle-errors-are-costly.html",
+     "sourceType": "newspaper review",
+     "source": "New York Times, 3 June 2005, video game review",
+     "note": "New York Times review of 3 June 2005, under two weeks after launch, gave the price as $29.99.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
