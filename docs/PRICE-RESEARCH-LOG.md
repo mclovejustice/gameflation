@@ -477,3 +477,4 @@ series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infi
 2027-01-02 06:24 | 1996-jcpenney-christmas-wishbook-catalog (text) | shop catalogue: Kirby's Block Ball (Game Boy) US $29.99, no list price found in a search; other titles printed there are already sourced, discounted or over a year old | 1 | 0
 2027-01-02 06:27 | 1991-sears-christmas-wishbook-catalog (text) | shop catalogue: Mega Man 3 US $49.95, Dr. Mario (NES) US $34.95, Castle of Illusion (Genesis) US $46.99, Castle of Illusion (Game Gear) US $34.99; Game Boy prices lost in the text scan; MUSHA $29.99 not used (needs the page picture) | 4 | 0
 2027-01-02 06:33 | 1988-sears-christmas-wishbook-catalog (text) | shop catalogue: After Burner (Master System) US $49.99; archive.org refused the file once, worked after 3 minutes | 1 | 0
+2027-01-02 06:37 | GamePro_Issue_105_Volume_09_Number_06_1997-06_IDG_Publishing_US | read; 3 price boxes, none for games we need | 0 | 0
