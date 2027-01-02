@@ -416,3 +416,12 @@ series price: pokemon | Pokémon Sword & Shield | $59.99 | Twinfinite, 2019 | ht
 series price: pokemon | Pokémon Scarlet & Violet | $59.99 | Nintendo news page, 2022 | https://www.nintendo.com/us/whatsnew/pokemon-scarlet-and-pokemon-violet-are-finally-here
 2027-01-02 00:27 | Nintendo_Power_Issue001-Issue127 (issues 32, 40, 42, 44-68, 70) | new US source: release lists with suggested retail prices in issues 44 to 67 | 15 | 1 (Super Bomberman, Multitap included)
 2027-01-02 00:31 | game-pro-issue-177-june-2003 | 41 prices archived, no needed game | 0 | 0
+2027-01-02 02:28 | search: Wikipedia pass, 60 games (52 catalogue, 8 series entries) plus web searches | Pokémon Trading Card Game UK £29.99 (DVDfever, December 2000); 8 series prices, 1 of them changed (Sonic Generations 39.99 to 49.99); 1 open clash (Pokémon Red & Blue US) | 1 | 0
+series price: the-legend-of-zelda | Tears of the Kingdom | $69.99 | https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-tears-of-the-kingdom-sells-over-10-million-worldwide-in-first-three-days-becoming-the-fastest-selling-game-in-series
+series price: the-legend-of-zelda | Skyward Sword | $49.99 | https://www.engadget.com/2011-08-29-nintendos-legend-of-zelda-skyward-sword-and-golden-wiimote-hea.html
+series price: the-legend-of-zelda | A Link Between Worlds | $39.99 | https://www.engadget.com/2013-08-28-zelda-a-link-between-worlds-and-mario-party-island-tour-hit-3d.html
+series price: the-legend-of-zelda | Breath of the Wild | $59.99 | https://www.ibtimes.co.uk/legend-zelda-breath-wild-will-launch-nintendo-switch-gets-stunning-new-trailer-1600872
+series price: sonic-the-hedgehog | Sonic Frontiers | $59.99 | https://www.gematsu.com/2022/08/sonic-frontiers-launches-november-8-story-trailer
+series price: sonic-the-hedgehog | Sonic Mania | $19.99 | https://www.forbes.com/sites/olliebarder/2017/05/31/sonic-mania-is-confirmed-for-release-this-august-and-is-priced-very-reasonably
+series price: sonic-the-hedgehog | Sonic Generations | $49.99 | https://theflickcast.com/2011/11/23/game-review-sonic-generations-for-the-ps3
+series price: pokemon | Pokémon Diamond & Pearl | $34.99 | https://www.foxnews.com/story/review-new-pokemon-games-for-nintendo-ds

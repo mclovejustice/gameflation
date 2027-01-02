@@ -238,49 +238,65 @@
     "title": "Skyward Sword",
     "year": 2011,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/the-legend-of-zelda-8.webp",
     "artW": 258,
     "artH": 387,
     "artSource": "Wikipedia: The Legend of Zelda: Skyward Sword",
-    "text": "The very start of the Zelda story, explaining where the Master Sword came from. Link lives in a town floating above the clouds, and Zelda is his childhood friend rather than a princess. It took about five years to make and was built around swinging the Wii Remote like a sword."
+    "text": "The very start of the Zelda story, explaining where the Master Sword came from. Link lives in a town floating above the clouds, and Zelda is his childhood friend rather than a princess. It took about five years to make and was built around swinging the Wii Remote like a sword.",
+    "usdSource": {
+     "name": "Nintendo announcement, reported by Engadget, 2011",
+     "url": "https://www.engadget.com/2011-08-29-nintendos-legend-of-zelda-skyward-sword-and-golden-wiimote-hea.html"
+    }
    },
    {
     "title": "A Link Between Worlds",
     "year": 2013,
     "usd": 39.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/the-legend-of-zelda-9.webp",
     "artW": 250,
     "artH": 250,
     "artSource": "Wikipedia: The Legend of Zelda: A Link Between Worlds",
-    "text": "Shigeru Miyamoto asked for it to be set in the world of A Link to the Past, so this is the same map SNES players had learned in the early nineties, with new things in it. Link can flatten himself into a painting and slide along the walls. The project was shelved completely in 2010 when its team was moved elsewhere, then picked up again a year later."
+    "text": "Shigeru Miyamoto asked for it to be set in the world of A Link to the Past, so this is the same map SNES players had learned in the early nineties, with new things in it. Link can flatten himself into a painting and slide along the walls. The project was shelved completely in 2010 when its team was moved elsewhere, then picked up again a year later.",
+    "usdSource": {
+     "name": "Nintendo announcement, reported by Engadget, 2013",
+     "url": "https://www.engadget.com/2013-08-28-zelda-a-link-between-worlds-and-mario-party-island-tour-hit-3d.html"
+    }
    },
    {
     "title": "Breath of the Wild",
     "year": 2017,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/the-legend-of-zelda-10.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: The Legend of Zelda: Breath of the Wild",
-    "text": "Nintendo spent five years questioning everything people took for granted about Zelda. The answer looked a lot like the 1986 original: here is a huge world, go wherever you like. You can climb almost anything, and fire, wind and metal all behave the way you would expect. The Xenoblade studio, Monolith Soft, helped shape the landscape."
+    "text": "Nintendo spent five years questioning everything people took for granted about Zelda. The answer looked a lot like the 1986 original: here is a huge world, go wherever you like. You can climb almost anything, and fire, wind and metal all behave the way you would expect. The Xenoblade studio, Monolith Soft, helped shape the landscape.",
+    "usdSource": {
+     "name": "IBTimes, 13 January 2017",
+     "url": "https://www.ibtimes.co.uk/legend-zelda-breath-wild-will-launch-nintendo-switch-gets-stunning-new-trailer-1600872"
+    }
    },
    {
     "title": "Tears of the Kingdom",
     "year": 2023,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/the-legend-of-zelda-11.webp",
     "artW": 268,
     "artH": 372,
     "artSource": "Wikipedia: The Legend of Zelda: Tears of the Kingdom",
-    "text": "It started as a list of ideas for extra Breath of the Wild content that got too big. The hook is building: glue planks, wheels and fans together and see whether it flies. The team had been watching what players were posting online and wanted to encourage even more of it."
+    "text": "It started as a list of ideas for extra Breath of the Wild content that got too big. The hook is building: glue planks, wheels and fans together and see whether it flies. The team had been watching what players were posting online and wanted to encourage even more of it.",
+    "usdSource": {
+     "name": "Nintendo news release, 17 May 2023",
+     "url": "https://www.nintendo.com/us/whatsnew/the-legend-of-zelda-tears-of-the-kingdom-sells-over-10-million-worldwide-in-first-three-days-becoming-the-fastest-selling-game-in-series"
+    }
    },
    {
     "title": "Echoes of Wisdom",
@@ -521,38 +537,50 @@
    {
     "title": "Sonic Generations",
     "year": 2011,
-    "usd": 39.99,
-    "usdStatus": "estimated",
+    "usd": 49.99,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/sonic-the-hedgehog-8.webp",
     "artW": 295,
     "artH": 337,
     "artSource": "Wikipedia: Sonic Generations",
-    "text": "A 20th birthday party where the guest of honour turns up twice. The chubby Sonic of the Mega Drive plays from the side, the taller modern one runs in 3D, and between them they visit remade levels from right across the series."
+    "text": "A 20th birthday party where the guest of honour turns up twice. The chubby Sonic of the Mega Drive plays from the side, the taller modern one runs in 3D, and between them they visit remade levels from right across the series.",
+    "usdSource": {
+     "name": "The Flickcast review, 23 November 2011",
+     "url": "https://theflickcast.com/2011/11/23/game-review-sonic-generations-for-the-ps3"
+    }
    },
    {
     "title": "Sonic Mania",
     "year": 2017,
     "usd": 19.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/sonic-the-hedgehog-9.webp",
     "artW": 300,
     "artH": 333,
     "artSource": "Wikipedia: Sonic Mania",
-    "text": "Sega handed Sonic to the fans, and it worked. Christian Whitehead and his team came out of the fan-game scene, and they made the Mega Drive sequel people had wanted since 1994, with old zones rebuilt and new ones that fit right in. It sold a million copies in its first year."
+    "text": "Sega handed Sonic to the fans, and it worked. Christian Whitehead and his team came out of the fan-game scene, and they made the Mega Drive sequel people had wanted since 1994, with old zones rebuilt and new ones that fit right in. It sold a million copies in its first year.",
+    "usdSource": {
+     "name": "Forbes, 31 May 2017",
+     "url": "https://www.forbes.com/sites/olliebarder/2017/05/31/sonic-mania-is-confirmed-for-release-this-august-and-is-priced-very-reasonably"
+    }
    },
    {
     "title": "Sonic Frontiers",
     "year": 2022,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/sonic-the-hedgehog-10.webp",
     "artW": 258,
     "artH": 387,
     "artSource": "Wikipedia: Sonic Frontiers",
-    "text": "Sonic gets wide open islands to run around in instead of a line of levels. The shorter, faster stages are still there, hidden inside a place called Cyber Space. Sonic Team started looking for a new direction after Sonic Forces in 2017, and this was the result."
+    "text": "Sonic gets wide open islands to run around in instead of a line of levels. The shorter, faster stages are still there, hidden inside a place called Cyber Space. Sonic Team started looking for a new direction after Sonic Forces in 2017, and this was the result.",
+    "usdSource": {
+     "name": "Sega announcement, reported by Gematsu, 2022",
+     "url": "https://www.gematsu.com/2022/08/sonic-frontiers-launches-november-8-story-trailer"
+    }
    }
   ]
  },
@@ -1602,13 +1630,17 @@
     "title": "Pokémon Diamond & Pearl",
     "year": 2007,
     "usd": 34.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/pokemon-6.webp",
     "artW": 472,
     "artH": 211,
     "artSource": "Wikipedia: Pokémon Diamond and Pearl",
-    "text": "The first main Pokémon games on the DS, and the first you could play online against strangers around the world. They also split every attack into physical or special, which sounds like small print but changed how the whole game is played."
+    "text": "The first main Pokémon games on the DS, and the first you could play online against strangers around the world. They also split every attack into physical or special, which sounds like small print but changed how the whole game is played.",
+    "usdSource": {
+     "name": "Fox News review, 11 May 2007",
+     "url": "https://www.foxnews.com/story/review-new-pokemon-games-for-nintendo-ds"
+    }
    },
    {
     "title": "Pokémon Black & White",

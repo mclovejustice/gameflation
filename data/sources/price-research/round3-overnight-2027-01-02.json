@@ -204,5 +204,17 @@
   "source": "Nintendo Power (US) issue 53, October 1993, Now Playing release list",
   "url": "https://archive.org/details/Nintendo_Power_Issue001-Issue127",
   "note": "Nintendo Power printed $69.95 and said the Multitap adaptor was included."
+ },
+ {
+  "title": "Pokémon Trading Card Game",
+  "platform": "gb",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "DVDfever.co.uk, release notice posted 16 December 2000",
+  "url": "https://dvd-fever.co.uk/prpokemo",
+  "note": "A UK review website wrote, the day after release, that the game came out on 15 December 2000 priced £29.99."
  }
 ]

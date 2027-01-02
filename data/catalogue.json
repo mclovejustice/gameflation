@@ -31871,13 +31871,17 @@
      "currency": "GBP",
      "date": "2000-12-15",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A UK launch price was not located."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://dvd-fever.co.uk/prpokemo",
+     "sourceType": "news",
+     "source": "DVDfever.co.uk, release notice posted 16 December 2000",
+     "note": "A UK review website wrote, the day after release, that the game came out on 15 December 2000 priced £29.99.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",

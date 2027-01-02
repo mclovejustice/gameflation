@@ -1,0 +1,34 @@
+[
+ {
+  "id": "pokemon-red-and-blue-game-boy",
+  "region": "US",
+  "shown": 22.95,
+  "status": "documented",
+  "other": 29.95,
+  "url": "http://billsarchive.com/articles/this-day-in-pokemon-red-blue.html",
+  "note": "A recent retrospective says $29.95 and cites nothing; we show the Los Angeles Times price box of October 1998. Look for a Nintendo announcement.",
+  "result": null
+ },
+ {
+  "id": "the-legend-of-zelda-nes",
+  "region": "US",
+  "shown": 44.95,
+  "status": "documented",
+  "other": 39.95,
+  "url": "https://code198x.com/vault/games/legend-of-zelda",
+  "note": "ANALOG Computing review, October 1987, as quoted by a retro site",
+  "result": "kept",
+  "why": "Computer Entertainer printed a suggested retail price of $44.95 in the launch month"
+ },
+ {
+  "id": "sonic-and-knuckles-mega-drive",
+  "region": "UK",
+  "shown": 49.99,
+  "status": "documented",
+  "other": 38.99,
+  "url": "https://blastproc.com/posts/sonic-3-and-knuckles-1994.html",
+  "note": "Retro site, second hand",
+  "result": "kept",
+  "why": "MEGA issue 27 printed £49.99 two months after launch"
+ }
+]
