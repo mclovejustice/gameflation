@@ -43,7 +43,7 @@ A catalogue shows what one shop charged, not the official price. Use one only wh
 
 If the run has no browser tools, do not use the page-picture sources: log "needs page pictures".
 
-**Text versions read on 2 January 2027 (don't read again):** Sears 1988 and 1991, JCPenney 1990, 1994 and 1996 gave 12 prices (`round3-overnight-2027-01-02.json`). Still unread there because the text scan loses them, so they need page pictures: NES pages of JCPenney 1990, Genesis pages of JCPenney 1994, Game Boy price columns and M.U.S.H.A. ($29.99?) in Sears 1991. `toys-r-us-christmas-1994` and `-catalog-1997` are British leaflets with no game prices; `searscatalog1989` has no games; `jcpenneyspringsummer1998` is pictures only.
+**Text versions read on 2 January 2027 (don't read again):** Sears 1988 and 1991, JCPenney 1990, 1994 and 1996 gave 10 prices (`round3-overnight-2027-01-02.json`). Still unread there because the text scan loses them, so they need page pictures: NES pages of JCPenney 1990, Genesis pages of JCPenney 1994, Game Boy price columns and M.U.S.H.A. ($29.99?) in Sears 1991. `toys-r-us-christmas-1994` and `-catalog-1997` are British leaflets with no game prices; `searscatalog1989` has no games; `jcpenneyspringsummer1998` is pictures only.
 
 ## Teletext and US newspapers (added 31 December 2026, from ChatGPT's brief, checked at source)
 
