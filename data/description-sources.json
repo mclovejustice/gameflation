@@ -318,6 +318,732 @@
     "url": "https://www.timeextension.com/features/interview-factor-5s-julian-eggebrecht-on-star-wars-indiana-jones-and-choosing-n64-over-ps1",
     "supports": "Eggebrecht: Fractalus became Rogue Squadron under the LucasArts and Nintendo deal"
    }
+  ],
+  "harry-potter-and-the-philosophers-stone-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(PlayStation_video_game)",
+    "supports": "Argonaut, Croc engine, Rowling input"
+   },
+   {
+    "url": "https://www.ign.com/articles/2001/11/10/harry-potter-and-the-sorcerers-stone-11",
+    "supports": "Zelda-like controls, no jump button"
+   },
+   {
+    "url": "https://www.latimes.com/archives/la-xpm-2001-dec-06-tt-12064-story.html",
+    "supports": "separate game for each machine"
+   },
+   {
+    "url": "http://game.watch.impress.co.jp/docs/20011122/eas.htm",
+    "supports": "Japanese release day, film same day, 30+ characters dubbed"
+   }
+  ],
+  "dragon-quest-viii-journey-of-the-cursed-king-ps2": [
+   {
+    "url": "https://nintendoeverything.com/level-5-ceo-on-how-the-company-ended-up-developing-dragon-quest-viii",
+    "supports": "Hino, drinks party, 3D demo"
+   },
+   {
+    "url": "https://www.timeextension.com/features/interview-i-did-my-best-to-make-it-work-legendary-localiser-on-final-fantasy-dragon-quest-and-the-total-nightmare-of-xenogears",
+    "supports": "Horii against voices, agreed to try"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dragon_Quest_VIII",
+    "supports": "guv, first main game in PAL regions, title without numeral"
+   },
+   {
+    "url": "https://www.eurogamer.net/i-dragonquestviii-ps2",
+    "supports": "voices and orchestra added for the West"
+   }
+  ],
+  "dragon-quest-vii-ps1": [
+   {
+    "url": "https://classic.rpgfan.com/features/e32k1-enix/index.html",
+    "supports": "team of about 35, 70,000 pages, 30 binders, 20 translators, 5 editors"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dragon_Quest_VII",
+    "supports": "manual advert, Dragon Warrior IV cancelled, 3DS remake 2016"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dragon_Quest_VIII",
+    "supports": "VIII was the first main game in PAL regions"
+   }
+  ],
+  "wave-race-64-n64": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wave_Race_64",
+    "supports": "F-Zero on water, 1995 show, transforming boats, Miyamoto, Stamper"
+   },
+   {
+    "url": "https://tcrf.net/Wave_Race_64",
+    "supports": "Fanta adverts, Wii banners, rumble version, dolphin ghosts"
+   },
+   {
+    "url": "https://www.nintendo.co.jp/n01/n64/software/s_camp/wr/index.html",
+    "supports": "rumble version July 1997, ghosts added"
+   },
+   {
+    "url": "http://nintendoeverything.com/wave-race-64-originally-had-boats-donkey-kongs-tie-and-ground-pound-came-from-miyamoto",
+    "supports": "Rare staff on the jet ski idea"
+   }
+  ],
+  "oddworld-abes-oddysee-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oddworld:_Abe%27s_Oddysee",
+    "supports": "Soul Storm, January 1995, Abe a GoGo, lolly and finger changes kept"
+   },
+   {
+    "url": "https://magogonthemarch.wordpress.com/retro-gamer-the-making-of-oddworld-abes-oddysee-2012",
+    "supports": "Lanning on pre-rendered 2D over PlayStation 3D"
+   },
+   {
+    "url": "https://magogonthemarch.wordpress.com/nathan-interviews-lorne-lanning-again",
+    "supports": "Lanning on the Mudokon Pop and the finger"
+   }
+  ],
+  "f-1-race-game-boy": [
+   {
+    "url": "https://nindb.net/cameos/game-boy/f1-race.html",
+    "supports": "which Nintendo characters appear"
+   },
+   {
+    "url": "https://www.gamesdatabase.org/Media/SYSTEM/Nintendo_Game_Boy//Manual/formated/F-1_Race_-_1990_-_Nintendo.pdf",
+    "supports": "manual: a console and cartridge each, four player adapter"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/F1_Race",
+    "supports": "adapter included, Famicom original, longer tracks, boost instead of gears"
+   },
+   {
+    "url": "http://averypublicsociologist.blogspot.com/2017/12/f-1-race-for-nintendo-game-boy.html",
+    "supports": "adapter bundle, slipstream"
+   }
+  ],
+  "kirbys-dream-land-2-game-boy": [
+   {
+    "url": "https://nintendowire.com/features/kirbys-dream-land-2-making-friends?cmpscreen",
+    "supports": "Shimomura not Sakurai, Rick fire, 28 abilities, Rainbow Drops"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land_2",
+    "supports": "Super Game Boy colours"
+   },
+   {
+    "url": "https://www.mobygames.com/game/4370/kirbys-dream-land-2",
+    "supports": "applause on the title screen"
+   },
+   {
+    "url": "https://www.niwanetwork.org/wiki/Kirby%27s_Dream_Land_2",
+    "supports": "Chao cameo in the Japanese version"
+   }
+  ],
+  "kirbys-pinball-land-game-boy": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kirby's_Pinball_Land",
+    "supports": "HAL's third pinball game after Rollerball and Revenge of the 'Gator"
+   },
+   {
+    "url": "http://www.world-of-nintendo.com/manuals/game_boy/kirbys_pinball_land.shtml",
+    "supports": "manual: squid football bonus game, save keeps score and ball position"
+   },
+   {
+    "url": "https://www.nintendoclassics.net/2023/12/kirbys-pinball-land-30th-anniversary.html",
+    "supports": "three screens per table, bosses, Dedede"
+   },
+   {
+    "url": "https://tcrf.net/Kirby%27s_Pinball_Land",
+    "supports": "Kirby missing from the Western title screen"
+   }
+  ],
+  "pokemon-stadium-2-n64": [
+   {
+    "url": "https://www.gamespot.com/articles/pokmon-stadium-2-hands-on/1100-2697686",
+    "supports": "academy, castle, twelve mini-games"
+   },
+   {
+    "url": "https://www.nintendolife.com/reviews/n64/pokemon-stadium-2",
+    "supports": "Johto then Kanto leaders, Red at the end"
+   },
+   {
+    "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Stadium_2",
+    "supports": "Crystal expands the library, Japanese Mobile System support"
+   },
+   {
+    "url": "http://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Stadium_series_mini-games",
+    "supports": "coins go to the Coin Case"
+   }
+  ],
+  "star-wars-episode-i-racer-n64": [
+   {
+    "url": "https://www.gamesradar.com/the-making-of-star-wars-episode-1-racer",
+    "supports": "Podracer title, POD trademark, three modellers, two extra pods"
+   },
+   {
+    "url": "https://www.timeextension.com/features/the-making-of-star-wars-episode-1-racer-maybe-we-cant-make-a-great-racing-game-but-we-can-make-an-excellent-toy",
+    "supports": "working ahead of the film, rollerblading, two-controller mode"
+   },
+   {
+    "url": "https://pocketmags.com/retro-gamer-magazine/issue-291/articles/the-evolution-of-star-wars-episodei-racer",
+    "supports": "cable code reused from Shadows of the Empire"
+   }
+  ],
+  "chrono-cross-ps1": [
+   {
+    "url": "https://www.chronocompendium.com/Term/Weekly_Famitsu.html",
+    "supports": "Kato on Radical Dreamers and the title"
+   },
+   {
+    "url": "https://csd.varlew.net/interviews/gamepro-team-p1",
+    "supports": "64 characters planned"
+   },
+   {
+    "url": "https://www.chronocompendium.com/Term/GamePro_Interview.html",
+    "supports": "Mitsuda: half a year, Greek ruins; Honeywood on accents generated by the program"
+   },
+   {
+    "url": "https://www.mobygames.com/game/3810/chrono-cross",
+    "supports": "Radical Dreamers as a Satellaview text game"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chrono_Cross",
+    "supports": "Yoshii accent program, 45 characters, no European release"
+   }
+  ],
+  "xenogears-ps1": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Xenogears",
+    "supports": "pitched for Final Fantasy VII, too dark and complicated"
+   },
+   {
+    "url": "https://kotaku.com/the-real-story-behind-xenogears-unfinished-disc-2-1796151112",
+    "supports": "Takahashi on young staff and disc two"
+   },
+   {
+    "url": "https://kotaku.com/how-one-man-stopped-square-enix-from-letting-gamers-kil-5794922",
+    "supports": "translators leaving, Yahweh name change"
+   },
+   {
+    "url": "https://www.timeextension.com/news/2026/02/i-hardly-ever-went-home-behind-the-herculean-effort-to-bring-xenogears-to-the-us",
+    "supports": "Honeywood taking over the translation"
+   }
+  ],
+  "wwf-no-mercy-n64": [
+   {
+    "url": "https://www.gamespot.com/articles/wwf-no-mercy-bug-riddled/1100-2656988",
+    "supports": "what was erased, THQ advice to reset"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WWF_No_Mercy_(video_game)",
+    "supports": "exchange programme, blood removed, Game Boy Color plan"
+   },
+   {
+    "url": "https://www.nesworld.com/index.php?page=wwf-no-mercy-the-bug-that-could-erase-you-savegame",
+    "supports": "reset did not fix it, leftover Game Boy Color modes"
+   },
+   {
+    "url": "https://thegoldandsteelsaga.com/2021/03/16/aki-wrestling",
+    "supports": "no blood but same animation"
+   }
+  ],
+  "wcw-nwo-revenge-n64": [
+   {
+    "url": "https://www.wrestlinginc.com/1136647/the-lies-and-lawsuits-that-changed-wrestling-video-games-forever",
+    "supports": "EA deal announced 12 March 1998"
+   },
+   {
+    "url": "http://micro-64.com/database/press/wcwnworevenge.shtml",
+    "supports": "THQ press release: October 1998, arenas, 40-man battle royal"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WCW/nWo_Revenge",
+    "supports": "last AKI WCW game on N64"
+   },
+   {
+    "url": "https://www.giantbomb.com/wcwnwo-revenge/3030-18320",
+    "supports": "EWF and DAW based on Japanese wrestlers"
+   },
+   {
+    "url": "https://gamefaqs.gamespot.com/n64/199288-wcw-nwo-revenge/reviews/32233",
+    "supports": "Halloween Havoc tombstones"
+   }
+  ],
+  "eyetoy-play-ps2": [
+   {
+    "url": "https://www.latimes.com/archives/la-xpm-2004-jan-18-fi-eyetoy18-story.html",
+    "supports": "demo to 450 developers, Festejo volunteering"
+   },
+   {
+    "url": "https://www.timeextension.com/features/the-making-of-eyetoy-play-the-ps2-casual-hit-that-predated-wii-and-kinect",
+    "supports": "1999, team of eight, George Formby, camera quote from Japan"
+   },
+   {
+    "url": "http://news.bbc.co.uk/2/hi/technology/3123993.stm",
+    "supports": "Festejo on Wishi Washi"
+   }
+  ],
+  "madden-nfl-2004-ps2": [
+   {
+    "url": "https://www.espn.com/nfl/story/_/id/38433223/the-cheat-code-20-years-later-michael-vick-lasting-madden-legacy",
+    "supports": "Moore, 95 speed, injury and fumble compromise, Vick rule, broken leg"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Madden_NFL_2004",
+    "supports": "owner mode, hot dog prices"
+   },
+   {
+    "url": "https://www.ea.com/en-gb/news/top-25-features-madden-nfl-history",
+    "supports": "owner mode new in 2004"
+   }
+  ],
+  "madden-nfl-2005-ps2": [
+   {
+    "url": "https://www.ea.com/en-gb/news/top-25-features-madden-nfl-history",
+    "supports": "Hit Stick as an answer to Vick"
+   },
+   {
+    "url": "https://www.gamespot.com/articles/madden-nfl-2005-walkthrough/1100-6105713",
+    "supports": "how the Hit Stick works and its risk"
+   },
+   {
+    "url": "https://www.gamespot.com/reviews/madden-nfl-2005-review/1900-6104310",
+    "supports": "Tony Bruno show and callers"
+   },
+   {
+    "url": "http://ps2.gamespy.com/playstation-2/madden-nfl-2005-collectors-edition",
+    "supports": "PS2-only Collector's Edition"
+   },
+   {
+    "url": "https://www.espn.com/espn/sportsbusiness/news/story?id=1945691",
+    "supports": "price war, November price cut, exclusive NFL deal"
+   }
+  ],
+  "madden-nfl-06-ps2": [
+   {
+    "url": "https://www.ea.com/en-gb/news/top-25-features-madden-nfl-history",
+    "supports": "vision cone, mixed reaction, Manning"
+   },
+   {
+    "url": "https://www.awn.com/news/eas-madden-nfl-06-spirals-stores",
+    "supports": "passing changed for first time in ten years, Superstar mode details"
+   }
+  ],
+  "fable-xbox": [
+   {
+    "url": "https://primagames.com/eguides/fable-anniversary-eguide/behind-scenes/fable-making-hero/and-so-our-story-begins",
+    "supports": "room in Molyneux's home, Wishworld, Project Ego"
+   },
+   {
+    "url": "https://filmstories.co.uk/features/leaving-albion-the-epic-making-of-fable",
+    "supports": "publishers turned Wishworld down, Dene Carter on trees"
+   },
+   {
+    "url": "https://www.eurogamer.net/lionhead-the-inside-story",
+    "supports": "the acorn claim and forum apology"
+   },
+   {
+    "url": "http://news.bbc.co.uk/2/hi/technology/3724674.stm",
+    "supports": "apology, UK release, co-operative play dropped"
+   },
+   {
+    "url": "https://game.watch.impress.co.jp/docs/20050313/gdc_pm.htm",
+    "supports": "multiplayer existed until the final stages"
+   }
+  ],
+  "tecmo-super-bowl-nes": [
+   {
+    "url": "https://www.louraguse.com/the-fathers-of-tecmo-super-bowl",
+    "supports": "Tomie and Shimoji, Okoye, Jackson, Shimoji unaware of tournaments"
+   },
+   {
+    "url": "https://www.theringer.com/2016/11/17/nfl/the-legend-of-tecmo-super-bowl-8824647ea94d",
+    "supports": "neither a football fan, superheroes"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tecmo_Super_Bowl",
+    "supports": "the three unnamed quarterbacks and the NFLPA contract"
+   },
+   {
+    "url": "https://www.espn.com/nfl/story/_/id/14895437/the-characters-playing-tecmo-super-bowl-keep-passion-alive-uncertain-future",
+    "supports": "Madison tournament size"
+   }
+  ],
+  "r4-ridge-racer-type-4-ps1": [
+   {
+    "url": "https://blog.ja.playstation.com/2018/11/29/20181129-psclassic-r4",
+    "supports": "Kono as first art director, Gran Turismo meeting, reflections"
+   },
+   {
+    "url": "https://www.bandainamcoent.co.jp/corporate/press/namco/1998/1998-november/press-05.html",
+    "supports": "bonus disc, 30 to 60 frames"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ridge_Racer_Type_4",
+    "supports": "320 cars plus Pac-Man"
+   },
+   {
+    "url": "https://game.watch.impress.co.jp/docs/20041222/rrs.htm",
+    "supports": "Okubo and singer Kimara Lovelace"
+   }
+  ],
+  "namco-museum-gba": [
+   {
+    "url": "https://www.gamespot.com/reviews/namco-museum-review/1900-2772295",
+    "supports": "five games, four on the box, screen shapes, Ms. Pac-Man choices"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Namco_Museum_(GBA_video_game)",
+    "supports": "no virtual museum, US launch title, scores not kept"
+   }
+  ],
+  "pac-man-collection-gba": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pac-Man_Collection",
+    "supports": "four games, Ms. Pac-Man left out, Arrangement 1996"
+   },
+   {
+    "url": "https://www.mobygames.com/game/4718/pac-man-collection",
+    "supports": "Arrangement only in arcades before, fifth ghost, dash and warp"
+   },
+   {
+    "url": "https://www.nintendolife.com/reviews/wiiu-eshop/pac_man_collection_gba",
+    "supports": "no battery, restore points on Wii U"
+   },
+   {
+    "url": "http://www.nintendoworldreport.com/hands-on-preview/2713/pac-man-collection-game-boy-advance",
+    "supports": "scores cannot be saved"
+   }
+  ],
+  "mario-and-yoshi-game-boy": [
+   {
+    "url": "https://lavacutcontent.com/satoshi-tajiri-ishihara-interview",
+    "supports": "Tajiri and Ishihara, six months"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Yoshi_(video_game)",
+    "supports": "funding Pokémon, Sugimori, Masuda, titles by region"
+   },
+   {
+    "url": "https://shmuplations.com/gunpeiyokoi",
+    "supports": "Yokoi's suggestion about the early prototype"
+   }
+  ],
+  "nhl-94-mega-drive": [
+   {
+    "url": "https://thehockeynews.com/news/all-access/the-making-of-nhl-94-an-oral-history",
+    "supports": "one-timer shiver, fighting, Ruehle, Washington organist"
+   },
+   {
+    "url": "https://www.bangordailynews.com/2015/02/21/news/retired-developer-who-created-nhl-94-video-game-in-maine-barn-reflects-on-career",
+    "supports": "Maine barn, knew nothing about hockey"
+   },
+   {
+    "url": "https://www.nhl94.com/multimedia/manuals/NHL94_GEN.pdf",
+    "supports": "manual: no fighting or blood"
+   }
+  ],
+  "mario-party-2-n64": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mario%20Party%202",
+    "supports": "stick spinning removed, release dates"
+   },
+   {
+    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-269569.html",
+    "supports": "Nintendo warning for the first game only"
+   },
+   {
+    "url": "https://www.nintendojo.com/features/columns/retro-scope/retro-scope-mario-party-n64-trilogy",
+    "supports": "remade mini-games, battles and duels"
+   }
+  ],
+  "mario-party-3-n64": [
+   {
+    "url": "https://www.ign.com/articles/2001/05/30/mario-party-3",
+    "supports": "70 new mini-games, Waluigi and Daisy, duel partners and salaries"
+   },
+   {
+    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-64/Mario-Party-3-269591.html",
+    "supports": "duel helpers"
+   },
+   {
+    "url": "https://www.mariowiki.com/Mario_Party_3",
+    "supports": "Game Guy takes all coins, seven stamps, Daisy interrupting, 70 new mini-games"
+   }
+  ],
+  "need-for-speed-underground-ps2": [
+   {
+    "url": "https://www.gamespot.com/articles/need-for-speed-underground-qanda/1100-6073460",
+    "supports": "night city setting and its difficulty"
+   },
+   {
+    "url": "https://megagames.com/editorials/need-speed-underground",
+    "supports": "drift mode held back, internet research, night photography"
+   },
+   {
+    "url": "https://www.bestoldgames.net/download/games/need-for-speed-underground/need-for-speed-underground-guide.pdf",
+    "supports": "Marc DeVellis, go-karts"
+   },
+   {
+    "url": "https://www.ign.com/articles/2003/11/15/need-for-speed-underground-3",
+    "supports": "move away from exotic cars and police, Fast and Furious comparison"
+   },
+   {
+    "url": "https://www.micromania.fr/fanzone/articles-online/dossiers/need-for-speed-underground-aux-origines-du-mythe.html",
+    "supports": "Fast and Furious effect, ordinary cars"
+   }
+  ],
+  "dino-crisis-ps1": [
+   {
+    "url": "https://shmuplations.com/dinocrisis",
+    "supports": "Mikami on dinosaurs, doors, few species, cut dinosaurs, The Last Boy Scout"
+   },
+   {
+    "url": "https://www.gamesradar.com/games/survival-horror/dino-crisis-is-more-than-resident-evil-with-dinosaurs-it-shaped-survival-horror-as-we-know-it",
+    "supports": "3D engine, moving camera, raptor chase"
+   },
+   {
+    "url": "https://multiplayer.it/articoli/dino-crisis-quando-il-successo-e-una-bestia-che-morde.html",
+    "supports": "Shu Takumi, later Ace Attorney"
+   },
+   {
+    "url": "https://www.mobygames.com/game/2822/dino-crisis/credits/playstation",
+    "supports": "Takumi credited as main planner"
+   }
+  ],
+  "everybodys-golf-ps1": [
+   {
+    "url": "https://www.funq.jp/even/article/834203",
+    "supports": "Kobayashi interview: promise of 70,000, title story, playing golf then designing"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Everybody's_Golf_(1997_video_game)",
+    "supports": "Camelot, later Mario Golf"
+   },
+   {
+    "url": "https://game.watch.impress.co.jp/docs/feature/1413329.html",
+    "supports": "2.13 million sold"
+   }
+  ],
+  "star-wars-battlefront-ps2": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Battlefront_(2004_video_game)",
+    "supports": "2002 start, six films, cut classes and planets, Morrison, 16 and 32 players"
+   },
+   {
+    "url": "https://www.ultimagame.es/juegos/star-wars-battlefront-2005/noticias",
+    "supports": "Pandemic diary: November 2002, goals"
+   },
+   {
+    "url": "https://www.polygon.com/2019/5/6/18528487/star-wars-battlefront-2-pandemic-classic",
+    "supports": "heroes computer-controlled in the first game"
+   },
+   {
+    "url": "https://gameinformer.com/b/features/archive/2013/01/25/looking-back-at-tt-games-lego-legacy",
+    "supports": "Episode III still to come in spring 2005"
+   }
+  ],
+  "star-wars-battlefront-ii-ps2": [
+   {
+    "url": "https://www.polygon.com/2019/5/6/18528487/star-wars-battlefront-2-pandemic-classic",
+    "supports": "14 months, what was added"
+   },
+   {
+    "url": "http://xbox.gamespy.com/xbox/star-wars-battlefront-2/629327p1.html",
+    "supports": "producer Phillip Hong: same team, space combat, 501st as a salute to fans"
+   },
+   {
+    "url": "https://www.gamespot.com/reviews/star-wars-battlefront-ii-review/1900-6137214",
+    "supports": "one hero a side, 24 players on PS2, four when hosting"
+   }
+  ],
+  "grand-theft-auto-double-pack-xbox": [
+   {
+    "url": "http://xbox.gamespy.com/xbox/grand-theft-auto-double-pack/499307p1.html",
+    "supports": "Rockstar Vienna, oven-mitt hands, lip sync, engine detail, tape deck and CD player"
+   },
+   {
+    "url": "https://www.ign.com/articles/2003/11/05/grand-theft-auto-double-pack",
+    "supports": "custom soundtrack through changer or deck, 1986"
+   },
+   {
+    "url": "https://www.gamingnexus.com/Article/365/Grand-Theft-Auto-Double-Pack",
+    "supports": "loading times"
+   }
+  ],
+  "the-legend-of-zelda-a-link-to-the-past-and-four-swords-gba": [
+   {
+    "url": "http://www.nintendoworldreport.com/preview/3566/the-legend-of-zelda-a-link-to-the-past--four-swords-game-boy-advance",
+    "supports": "Miyamoto, Okamoto, Nagoshi and Shiozawa on stage"
+   },
+   {
+    "url": "https://www.ign.com/articles/2002/12/03/legend-of-zelda-a-link-to-the-past",
+    "supports": "multiplayer only, multiple cartridges"
+   },
+   {
+    "url": "https://alinktothepast.neocities.org/gbachanges",
+    "supports": "Ocarina voice, Mothula fix, new dungeon"
+   },
+   {
+    "url": "https://tcrf.net/The_Legend_of_Zelda:_A_Link_to_the_Past/Game_Boy_Advance_Version",
+    "supports": "how the new dungeon opens"
+   },
+   {
+    "url": "https://en.01nintendo.com/zelda/zelda3/version-differences",
+    "supports": "four Dark Links"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past_and_Four_Swords",
+    "supports": "Flagship, Ocarina voice samples"
+   }
+  ],
+  "1080-snowboarding-n64": [
+   {
+    "url": "https://pocketmags.com/us/retro-gamer-magazine/issue-241/articles/the-making-of-1080-teneighty-snowboarding",
+    "supports": "ski prototype, Miyamoto, one board instead of two"
+   },
+   {
+    "url": "https://sourcegaming.info/2017/07/02/gilesinterview/3",
+    "supports": "nine months, voice of Ricky Winterborn"
+   },
+   {
+    "url": "https://www.ign.com/articles/1998/04/03/1080a-snowboarding-review",
+    "supports": "Mario face, Hilfiger, hidden boarders"
+   },
+   {
+    "url": "https://www.eurogamer.net/meet-the-man-who-smuggled-the-demoscene-into-super-mario-64",
+    "supports": "limb animation, skis and snowboarding"
+   }
+  ],
+  "tom-clancys-splinter-cell-xbox": [
+   {
+    "url": "https://gameinformer.com/2023/08/29/splinter-cell-history",
+    "supports": "The Drift, Manhattan costs, move to Montreal"
+   },
+   {
+    "url": "https://www.pcgamesn.com/splintered-not-stirred-splinter-cell-was-originally-pitched-james-bond-game",
+    "supports": "sci-fi shooter, James Bond pitch, Metal Gear Solid 2 order"
+   },
+   {
+    "url": "https://80.lv/articles/splinter-cell-developers-on-its-initial-idea-design-sound",
+    "supports": "no single director, pairs"
+   },
+   {
+    "url": "https://www.gamespot.com/articles/tom-clancys-splinter-cell-qanda/1100-2882199",
+    "supports": "official line on Clancy"
+   },
+   {
+    "url": "https://edbyrne.work/level-designer-splinter-cell",
+    "supports": "designer Ed Byrne on Clancy"
+   }
+  ],
+  "medal-of-honor-frontline-ps2": [
+   {
+    "url": "https://www.gamingbible.com/features/medal-of-honor-frontlines-best-mission-wasnt-supposed-to-be-20220512",
+    "supports": "late addition, Patterson timeline, 8 to 12 characters, Disneyland"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Medal_of_Honor:_Frontline",
+    "supports": "Omaha level added late after Allied Assault"
+   },
+   {
+    "url": "https://www.gamespot.com/articles/first-look-medal-of-honor-frontline/1100-2693137",
+    "supports": "HO-IX plane and Smithsonian expert Russ Lee"
+   }
+  ],
+  "tony-hawks-pro-skater-3-ps1": [
+   {
+    "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-3-review/1900-2821292",
+    "supports": "Shaba, Los Angeles freeway already broken"
+   },
+   {
+    "url": "http://kraken.ignimgs.com/articles/2001/11/10/tony-hawks-pro-skater-3-5",
+    "supports": "Foundry goal changed, every level different"
+   },
+   {
+    "url": "http://planettonyhawk.gamespy.com/Viewe0a6.html?id=3&view=histories.Detail",
+    "supports": "Neversoft busy, Shaba made Grind Session"
+   },
+   {
+    "url": "https://as.com/meristation/2001/12/10/analisis/1007939280_012601.html",
+    "supports": "money gone, boards hidden in levels"
+   }
+  ],
+  "lego-star-wars-the-video-game-ps2": [
+   {
+    "url": "https://www.lego.com/cdn/cs/set/assets/blt493e62cc4d8fbfa5/bits_n_bricks_s01e09_tt_games_feature_and_transcript.pdf",
+    "supports": "Stone's house, Knights' Kingdom, Jedi and bricks idea"
+   },
+   {
+    "url": "http://rebelscum.com/story/front/LEGO_Star_Wars_A_Video_Gaming_History_186705.asp",
+    "supports": "Lego closing its games arm, Giant, hidden Tantive IV level"
+   },
+   {
+    "url": "https://gameinformer.com/b/features/archive/2013/01/25/looking-back-at-tt-games-lego-legacy",
+    "supports": "Episode III spoilers before the film"
+   },
+   {
+    "url": "https://www.ttgames.com/games/lego-star-wars-the-video-game",
+    "supports": "29 March 2005"
+   }
+  ],
+  "mario-party-4-gamecube": [
+   {
+    "url": "https://www.mariowiki.com/Mario_Party_4",
+    "supports": "birthday story, Bowser, mushrooms, pairs, pre-rendered scenes"
+   },
+   {
+    "url": "https://www.eurogamer.net/r-marioparty4-gc",
+    "supports": "Mega and Mini Mushroom effects"
+   },
+   {
+    "url": "http://www.nintendoworldreport.com/review/3980/mario-party-4-gamecube",
+    "supports": "giants pass stars"
+   }
+  ],
+  "pokemon-colosseum-gamecube": [
+   {
+    "url": "https://www.nintendoworldreport.com/news/9361/pokemon-colosseum-teleconference-notes",
+    "supports": "Stadium-style battle game with RPG added, snagging, double battles, Jirachi disc"
+   },
+   {
+    "url": "https://daily.pokecommunity.com/2022/07/24/new-pokemon-colosseum-developer-information-images-come-to-light",
+    "supports": "Yamana founding the company, hero aged 17"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Colosseum",
+    "supports": "double battles, bonus discs, Nintendo apology to PAL regions"
+   },
+   {
+    "url": "https://pokemondungeon.com/pokemon-colosseum",
+    "supports": "no wild Pokémon, Espeon and Umbreon"
+   }
+  ],
+  "parasite-eve-ps1": [
+   {
+    "url": "https://shmuplations.com/parasiteeve",
+    "supports": "70 staff, 30/70 split, hospital differences, first adaptation on consoles"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Parasite_Eve_(video_game)",
+    "supports": "six months set in Tokyo, Sakaguchi suggesting New York"
+   },
+   {
+    "url": "https://yokoshimomura.com/solo-lead-composer/parasite-eve",
+    "supports": "Shimomura in Los Angeles, inorganic score"
+   }
+  ],
+  "wwf-smackdown-ps1": [
+   {
+    "url": "https://www.gamespot.com/articles/yukes-behind-the-scenes/1100-6139577",
+    "supports": "AKI recommended Yuke's to THQ"
+   },
+   {
+    "url": "https://www.4gamer.net/games/344/G034417/20161028076",
+    "supports": "president Taniguchi on the first offer, the licence and the all-night videos"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WWF_SmackDown!_(video_game)",
+    "supports": "pre-season for created wrestlers"
+   }
   ]
  },
  "skipped": {}
