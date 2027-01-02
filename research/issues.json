@@ -38,7 +38,7 @@
 "64-magazine-NN": {"status": "queued", "date": null},
 "64-magazine-issue-54-september-october-2001": {"status": "queued", "date": "2001-10"},
 "Arcade_13_1999-12": {"status": "partially-extracted", "date": "1999-12", "last": "2027-01-02", "tries": 1, "accepted": 3, "tool": "layout-1", "requests": 1.0, "minutes": 1.0, "note": "review boxes read by eye from plain text; PC section skipped"},
-"Arcade_Issue_01_1998-12_Future_Publishing_GB": {"status": "queued", "date": "1998-12"},
+"Arcade_Issue_01_1998-12_Future_Publishing_GB": {"status": "partially-extracted", "date": "1998-12", "last": "2027-01-02", "tries": 1, "accepted": 3, "tool": "layout-1", "requests": 1.0, "note": "Review boxes read from text; 3 needed UK PS1 prices taken."},
 "Arcade_Issue_02_1999-01_Future_Publishing_GB": {"status": "partially-extracted", "date": "1999-01", "last": "2027-01-02", "tries": 1, "accepted": 4, "tool": "layout-1", "requests": 3.0, "minutes": 3.0, "note": "review boxes read by eye; reader keeps only the advert list"},
 "Arcade_Issue_03_1999-02_Future_Publishing_GB": {"status": "partially-extracted", "date": "1999-02", "last": "2027-01-02", "tries": 1, "accepted": 3, "tool": "layout-1", "requests": 1.0, "minutes": 1.0, "note": "review boxes and buying guide read by eye"},
 "Computer_and_Video_Games_Go_Magazine_01": {"status": "fully-extracted", "date": null, "tool": "text-1", "last": "2026-12-31", "tries": 1, "accepted": 0, "note": "read (UK; Game Boy and Game Gear review prices; Out Run GG scans as 24.001, held; Punisher GB not in catalogue)"},

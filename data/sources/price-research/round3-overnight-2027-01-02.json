@@ -624,5 +624,53 @@
   "source": "New York Times, 13 December 2001, Game Theory column",
   "url": "https://www.nytimes.com/2001/12/13/technology/game-theory-the-owls-you-know-the-devil-you-don-t.html",
   "note": "New York Times column of 13 December 2001, two months after launch, gave the price as $44.95."
+ },
+ {
+  "title": "Cool Boarders 3",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Arcade (UK) issue 1, December 1998, review box",
+  "url": "https://archive.org/details/Arcade_Issue_01_1998-12_Future_Publishing_GB",
+  "note": "Price printed in the review box in Arcade issue 1, dated December 1998, around launch: £44.99."
+ },
+ {
+  "title": "Test Drive 5",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Arcade (UK) issue 1, December 1998, review box",
+  "url": "https://archive.org/details/Arcade_Issue_01_1998-12_Future_Publishing_GB",
+  "note": "Price printed in the review box in Arcade issue 1, dated December 1998, around launch: £39.99."
+ },
+ {
+  "title": "Tenchu: Stealth Assassins",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "Arcade (UK) issue 1, December 1998, review box",
+  "url": "https://archive.org/details/Arcade_Issue_01_1998-12_Future_Publishing_GB",
+  "note": "Price printed in the review box in Arcade issue 1, dated December 1998, around launch: £39.99."
+ },
+ {
+  "title": "Street Fighter Alpha 3",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.95,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "Los Angeles Times, 15 July 1999, review price box",
+  "url": "https://www.latimes.com/archives/la-xpm-1999-jul-15-fi-56194-story.html",
+  "note": "Los Angeles Times review of 15 July 1999, about two months after launch, listed the price as $39.95."
  }
 ]

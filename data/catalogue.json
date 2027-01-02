@@ -24389,12 +24389,18 @@
      "currency": "GBP",
      "date": "1998-12-04",
      "dateSource": "wikipedia",
-     "amount": 34.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Cool_Boarders_3"
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_01_1998-12_Future_Publishing_GB",
+     "note": "Price printed in the review box in Arcade issue 1, dated December 1998, around launch: £44.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Cool_Boarders_3",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 1, December 1998, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -25337,11 +25343,17 @@
      "date": "1998-10-30",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tenchu%3A_Stealth_Assassins"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_01_1998-12_Future_Publishing_GB",
+     "note": "Price printed in the review box in Arcade issue 1, dated December 1998, around launch: £39.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tenchu%3A_Stealth_Assassins",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 1, December 1998, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -26921,11 +26933,17 @@
      "date": "1998-11-06",
      "dateSource": "wikipedia",
      "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Test_Drive_5"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/Arcade_Issue_01_1998-12_Future_Publishing_GB",
+     "note": "Price printed in the review box in Arcade issue 1, dated December 1998, around launch: £39.99.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Test_Drive_5",
+     "sourceType": "magazine",
+     "source": "Arcade (UK) issue 1, December 1998, review box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -27572,12 +27590,18 @@
      "currency": "USD",
      "date": "1999-05-05",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3"
+     "amount": 39.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.latimes.com/archives/la-xpm-1999-jul-15-fi-56194-story.html",
+     "note": "Los Angeles Times review of 15 July 1999, about two months after launch, listed the price as $39.95.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_3",
+     "sourceType": "newspaper review",
+     "source": "Los Angeles Times, 15 July 1999, review price box",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
