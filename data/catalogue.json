@@ -9009,11 +9009,17 @@
      "date": "1994-07-07",
      "dateSource": "wikipedia",
      "amount": 69.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II"
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1994-jcpenney-christmas-wishbook-catalog",
+     "note": "$69.99 at JCPenney, Christmas 1994, about five months after launch. This is one shop's price; the official price has not been found.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II",
+     "sourceType": "shop catalogue",
+     "source": "JCPenney Christmas catalog, 1994",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -30106,13 +30112,17 @@
      "currency": "USD",
      "date": "1994-03",
      "dateSource": "hand-picked research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A contemporary US launch price was not located."
+     "amount": 39.99,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1994-jcpenney-christmas-wishbook-catalog",
+     "sourceType": "shop catalogue",
+     "source": "JCPenney Christmas catalog, 1994",
+     "note": "$39.99 at JCPenney, Christmas 1994, about nine months after launch. This is one shop's price; the official price has not been found.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",

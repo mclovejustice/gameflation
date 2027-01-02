@@ -288,5 +288,29 @@
   "source": "JCPenney Christmas catalog, 1990",
   "url": "https://archive.org/details/1990-jcpenney-christmas-wishbook-catalog",
   "note": "$49.99 at JCPenney, Christmas 1990, a few months after launch. This is one shop's price; the official price has not been found."
+ },
+ {
+  "title": "Mega Man 6",
+  "platform": "nes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 39.99,
+  "status": "shop-price",
+  "sourceType": "shop catalogue",
+  "source": "JCPenney Christmas catalog, 1994",
+  "url": "https://archive.org/details/1994-jcpenney-christmas-wishbook-catalog",
+  "note": "$39.99 at JCPenney, Christmas 1994, about nine months after launch. This is one shop's price; the official price has not been found."
+ },
+ {
+  "title": "Super Street Fighter II",
+  "platform": "snes",
+  "region": "US",
+  "currency": "USD",
+  "amount": 69.99,
+  "status": "shop-price",
+  "sourceType": "shop catalogue",
+  "source": "JCPenney Christmas catalog, 1994",
+  "url": "https://archive.org/details/1994-jcpenney-christmas-wishbook-catalog",
+  "note": "$69.99 at JCPenney, Christmas 1994, about five months after launch. This is one shop's price; the official price has not been found."
  }
 ]

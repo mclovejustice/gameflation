@@ -473,3 +473,4 @@ series price: halo | Halo 4 | 59.99 | https://news.microsoft.com/source/2012/11/
 series price: halo | Halo 5: Guardians | 59.99 | https://news.xbox.com/en-us/2015/10/27/critically-acclaimed-halo-5-guardians-launches-worldwide-with-global-celebration
 series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infinite-pre-order-info-release-date-and-price
 2027-01-02 06:21 | 1990-jcpenney-christmas-wishbook-catalog (text) | shop catalogue: Golden Axe US $59.99 and Michael Jackson's Moonwalker US $49.99 (Genesis), no list price found in searches; NES pages unreadable without page pictures | 2 | 0
+2027-01-02 06:23 | 1994-jcpenney-christmas-wishbook-catalog (text) | shop catalogue: Mega Man 6 (NES) US $39.99 and Super Street Fighter II (SNES) US $69.99, no list price found in searches; Genesis pages too garbled in the text scan | 2 | 0
