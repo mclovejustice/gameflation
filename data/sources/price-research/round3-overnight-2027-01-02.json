@@ -372,5 +372,17 @@
   "source": "Sears Christmas Wishbook, 1991",
   "url": "https://archive.org/details/1991-sears-christmas-wishbook-catalog",
   "note": "$34.99 at Sears, Christmas 1991 catalog, a few months after launch. This is one shop's price; the official price has not been found."
+ },
+ {
+  "title": "After Burner",
+  "platform": "sms",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "shop-price",
+  "sourceType": "shop catalogue",
+  "source": "Sears Christmas Wishbook, 1988",
+  "url": "https://archive.org/details/1988-sears-christmas-wishbook-catalog",
+  "note": "$49.99 at Sears, Christmas 1988 catalog, about six months after launch. This is one shop's price; the official price has not been found."
  }
 ]

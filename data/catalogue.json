@@ -60096,13 +60096,17 @@
      "currency": "USD",
      "date": "1988-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "A launch-period US price was not located in this research pass."
+     "amount": 49.99,
+     "status": "shop-price",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/1988-sears-christmas-wishbook-catalog",
+     "sourceType": "shop catalogue",
+     "source": "Sears Christmas Wishbook, 1988",
+     "note": "$49.99 at Sears, Christmas 1988 catalog, about six months after launch. This is one shop's price; the official price has not been found.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
