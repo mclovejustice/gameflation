@@ -472,3 +472,4 @@ series price: halo | Halo: Reach | 59.99 | https://www.pcmag.com/archive/halo-re
 series price: halo | Halo 4 | 59.99 | https://news.microsoft.com/source/2012/11/06/the-biggest-entertainment-event-of-2012-is-here-halo-4-launches-worldwide-today
 series price: halo | Halo 5: Guardians | 59.99 | https://news.xbox.com/en-us/2015/10/27/critically-acclaimed-halo-5-guardians-launches-worldwide-with-global-celebration
 series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infinite-pre-order-info-release-date-and-price
+2027-01-02 06:21 | 1990-jcpenney-christmas-wishbook-catalog (text) | shop catalogue: Golden Axe US $59.99 and Michael Jackson's Moonwalker US $49.99 (Genesis), no list price found in searches; NES pages unreadable without page pictures | 2 | 0

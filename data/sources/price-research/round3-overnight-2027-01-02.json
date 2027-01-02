@@ -264,5 +264,29 @@
   "source": "Grimsby Evening Telegraph, 14 November 1994, as quoted in the Wikipedia article on Super Street Fighter II",
   "url": "https://en.wikipedia.org/wiki/Super_Street_Fighter_II",
   "note": "The Grimsby Evening Telegraph of 14 November 1994, quoted on Wikipedia, gave £59.99 for the Super Nintendo release on 2 December."
+ },
+ {
+  "title": "Golden Axe",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 59.99,
+  "status": "shop-price",
+  "sourceType": "shop catalogue",
+  "source": "JCPenney Christmas catalog, 1990",
+  "url": "https://archive.org/details/1990-jcpenney-christmas-wishbook-catalog",
+  "note": "$59.99 at JCPenney, Christmas 1990, about ten months after launch. This is one shop's price; the official price has not been found."
+ },
+ {
+  "title": "Michael Jackson's Moonwalker",
+  "platform": "genesis",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "shop-price",
+  "sourceType": "shop catalogue",
+  "source": "JCPenney Christmas catalog, 1990",
+  "url": "https://archive.org/details/1990-jcpenney-christmas-wishbook-catalog",
+  "note": "$49.99 at JCPenney, Christmas 1990, a few months after launch. This is one shop's price; the official price has not been found."
  }
 ]
