@@ -512,3 +512,4 @@ series price: gran-turismo | Gran Turismo 6 | 59.99 | https://www.prnewswire.com
 series price: gran-turismo | Gran Turismo 7 | 69.99 | https://www.gran-turismo.com/us/products/gt7
 series price: kirby | Kirby and the Forgotten Land | 59.99 | https://www.businesswire.com/news/home/20220112005336/en/5127441/Nintendo-News-Explore-a-Mysterious-World-With-Kirby-and-the-Forgotten-Land-on-March-25
 series price: kirby | Kirby's Return to Dream Land Deluxe | 59.99 | https://www.pcmag.com/reviews/kirbys-return-to-dreamland-deluxe
+2027-01-02 12:34 | cross-check: 51 famous-series games read on Wikipedia and searched | no source disagreed with a price shown; nothing new for the games still missing US or UK | 0 | 0
