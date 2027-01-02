@@ -682,25 +682,33 @@
     "title": "Mega Man 10",
     "year": 2010,
     "usd": 9.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/mega-man-8.webp",
     "artW": 250,
     "artH": 333,
     "artSource": "Wikipedia: Mega Man 10",
-    "text": "The joke in Mega Man 9 went down so well that Capcom did it again, 8-bit graphics and all. A robot flu called Roboenza is going around, and you can play as Mega Man or Proto Man. It was the last new game in the series for eight years."
+    "text": "The joke in Mega Man 9 went down so well that Capcom did it again, 8-bit graphics and all. A robot flu called Roboenza is going around, and you can play as Mega Man or Proto Man. It was the last new game in the series for eight years.",
+    "usdSource": {
+     "name": "Capcom, 26 February 2010 (PlayStation 3)",
+     "url": "https://news.capcomusa.com/lets/browse/mega-man-10-official-release-dates"
+    }
    },
    {
     "title": "Mega Man 11",
     "year": 2018,
     "usd": 29.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/mega-man-9.webp",
     "artW": 295,
     "artH": 338,
     "artSource": "Wikipedia: Mega Man 11",
-    "text": "The comeback after eight quiet years, and the first without longtime producer Keiji Inafune, who had left Capcom. It moved to a modern cartoon look and added a gear system that slows time or powers up your shots. It has since sold more than two million copies, the most of any Mega Man game."
+    "text": "The comeback after eight quiet years, and the first without longtime producer Keiji Inafune, who had left Capcom. It moved to a modern cartoon look and added a gear system that slows time or powers up your shots. It has since sold more than two million copies, the most of any Mega Man game.",
+    "usdSource": {
+     "name": "Capcom, 2 October 2018",
+     "url": "http://news.capcomusa.com/2018/10/02/ready-mega-man-11-is-out-now"
+    }
    }
   ]
  },
@@ -1204,73 +1212,97 @@
     "title": "Resident Evil 5",
     "year": 2009,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/resident-evil-6.webp",
     "artW": 256,
     "artH": 314,
     "artSource": "Wikipedia: Resident Evil 5",
-    "text": "The first one designed to be played by two people from start to finish. Chris Redfield, by now the size of a wardrobe, works alongside Sheva Alomar in Africa. It leans much harder on shooting than scares, and it sold in enormous numbers anyway."
+    "text": "The first one designed to be played by two people from start to finish. Chris Redfield, by now the size of a wardrobe, works alongside Sheva Alomar in Africa. It leans much harder on shooting than scares, and it sold in enormous numbers anyway.",
+    "usdSource": {
+     "name": "Capcom press release, 13 March 2009 (Games Press)",
+     "url": "https://www.gamespress.com/en-US/Dead-Rising-2-Fact-Sheet"
+    }
    },
    {
     "title": "Resident Evil 7",
     "year": 2017,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/resident-evil-7.webp",
     "artW": 250,
     "artH": 370,
     "artSource": "Wikipedia: Resident Evil 7: Biohazard",
-    "text": "After two games of explosions, Capcom locked the doors and turned the lights off. You are Ethan Winters, looking for your missing wife in a rotting Louisiana house, and the family who live there want you to stay for dinner. It was the first main game seen through the character's own eyes."
+    "text": "After two games of explosions, Capcom locked the doors and turned the lights off. You are Ethan Winters, looking for your missing wife in a rotting Louisiana house, and the family who live there want you to stay for dinner. It was the first main game seen through the character's own eyes.",
+    "usdSource": {
+     "name": "DualShockers, 24 January 2017",
+     "url": "https://www.dualshockers.com/resident-evil-7-launches-today-ps-vr-ps4-xbox-one-pc-launch-trailer-released"
+    }
    },
    {
     "title": "Resident Evil 2 Remake",
     "year": 2019,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/resident-evil-8.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Resident Evil 2 (2019 video game)",
-    "text": "Capcom had thought about remaking this back in 2002, but producer Shinji Mikami did not want to take people away from Resident Evil 4. Seventeen years later they did it properly, with an over-the-shoulder camera, wet streets, and a Mr. X who follows you around the police station and will not stop."
+    "text": "Capcom had thought about remaking this back in 2002, but producer Shinji Mikami did not want to take people away from Resident Evil 4. Seventeen years later they did it properly, with an over-the-shoulder camera, wet streets, and a Mr. X who follows you around the police station and will not stop.",
+    "usdSource": {
+     "name": "Capcom press release, 25 January 2019",
+     "url": "https://www.savingcontent.com/2019/01/25/resident-evil-2-the-reimagined-horror-classic-is-available-worldwide-on-pc-ps4-and-xbox-one"
+    }
    },
    {
     "title": "Resident Evil Village",
     "year": 2021,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/resident-evil-9.webp",
     "artW": 250,
     "artH": 375,
     "artSource": "Wikipedia: Resident Evil Village",
-    "text": "Ethan's quiet life ends when his baby daughter is taken to a snowy village run by four monstrous lords. One of them, the very tall Lady Dimitrescu, was famous on the internet before the game even came out. It mixes the scares of Resident Evil 7 with the shooting of 4."
+    "text": "Ethan's quiet life ends when his baby daughter is taken to a snowy village run by four monstrous lords. One of them, the very tall Lady Dimitrescu, was famous on the internet before the game even came out. It mixes the scares of Resident Evil 7 with the shooting of 4.",
+    "usdSource": {
+     "name": "Gematsu, 21 January 2021, from Capcom's announcement",
+     "url": "https://www.gematsu.com/2021/01/resident-evil-village-launches-may-7-adds-ps4-and-xbox-one-versions-ps5-visual-demo-now-available"
+    }
    },
    {
     "title": "Resident Evil 4 Remake",
     "year": 2023,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/resident-evil-10.webp",
     "artW": 259,
     "artH": 388,
     "artSource": "Wikipedia: Resident Evil 4 (2023 video game)",
-    "text": "How do you remake one of the most admired games ever made? Carefully. Leon is still rescuing the president's daughter from a village in Spain, but Ashley is far better written, the knife can stop a chainsaw, and the story has been reworked. It has now outsold the original."
+    "text": "How do you remake one of the most admired games ever made? Carefully. Leon is still rescuing the president's daughter from a village in Spain, but Ashley is far better written, the knife can stop a chainsaw, and the story has been reworked. It has now outsold the original.",
+    "usdSource": {
+     "name": "Capcom press release, 24 March 2023",
+     "url": "https://www.gamespress.com/en-US/The-Reawakened-Resident-Evil-4-Arrives-Today-on-PlayStation5-PlayStati"
+    }
    },
    {
     "title": "Resident Evil 9: Requiem",
     "year": 2026,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/resident-evil-11.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Resident Evil Requiem",
-    "text": "The ninth main game, and the return of an older Leon Kennedy, last seen in a big role in 2012. He shares the story with a second lead, and both can be played in first or third person. It was directed by Koshi Nakanishi, who made Resident Evil 7."
+    "text": "The ninth main game, and the return of an older Leon Kennedy, last seen in a big role in 2012. He shares the story with a second lead, and both can be played in first or third person. It was directed by Koshi Nakanishi, who made Resident Evil 7.",
+    "usdSource": {
+     "name": "Gematsu, 29 October 2025, from Capcom's pre-order announcement",
+     "url": "https://www.gematsu.com/2025/10/resident-evil-requiem-pre-orders-now-available"
+    }
    }
   ]
  },
@@ -1551,37 +1583,49 @@
     "title": "Metal Gear Solid 4",
     "year": 2008,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/metal-gear-5.webp",
     "artW": 294,
     "artH": 339,
     "artSource": "Wikipedia: Metal Gear Solid 4: Guns of the Patriots",
-    "text": "Snake is old before his time, his back hurts, and he has one last job. Hideo Kojima used it to tie up nearly every loose end in the series, with some very long cutscenes. It gave PlayStation 3 sales a visible lift and had sold six million by 2014."
+    "text": "Snake is old before his time, his back hurts, and he has one last job. Hideo Kojima used it to tie up nearly every loose end in the series, with some very long cutscenes. It gave PlayStation 3 sales a visible lift and had sold six million by 2014.",
+    "usdSource": {
+     "name": "PlayStation.Blog, 10 April 2008",
+     "url": "https://blog.playstation.com/2008/04/10/metal-gear-solid-4-guns-of-the-patriots-%E2%80%93-product-details-revealed"
+    }
    },
    {
     "title": "Metal Gear Rising",
     "year": 2013,
-    "usd": 49.99,
-    "usdStatus": "estimated",
+    "usd": 59.99,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/metal-gear-6.webp",
     "artW": 250,
     "artH": 307,
     "artSource": "Wikipedia: Metal Gear Rising: Revengeance",
-    "text": "Kojima's own team could not make it work, so it went to PlatinumGames, who turned a stealth series into a sword fight. Raiden can slow time and slice almost anything into as many pieces as you like. The soundtrack kicks in with vocals at exactly the right moment."
+    "text": "Kojima's own team could not make it work, so it went to PlatinumGames, who turned a stealth series into a sword fight. Raiden can slow time and slice almost anything into as many pieces as you like. The soundtrack kicks in with vocals at exactly the right moment.",
+    "usdSource": {
+     "name": "Konami announcement, 20 February 2013",
+     "url": "https://www.gameindustry.com/news-industry-happenings/metal-gear-rising-revengeance-deploys-worldwide/5"
+    }
    },
    {
     "title": "MGSV: The Phantom Pain",
     "year": 2015,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/metal-gear-7.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Metal Gear Solid V: The Phantom Pain",
-    "text": "Hideo Kojima's last game for Konami. It drops you into open country in Afghanistan and Africa and lets you sort things out your own way, then has you attach balloons to soldiers and sheep to send them back to your base. Many fans feel the story stops before it is finished."
+    "text": "Hideo Kojima's last game for Konami. It drops you into open country in Afghanistan and Africa and lets you sort things out your own way, then has you attach balloons to soldiers and sheep to send them back to your base. Many fans feel the story stops before it is finished.",
+    "usdSource": {
+     "name": "Konami, 1 September 2015 (PlayStation 4 and Xbox One)",
+     "url": "https://www.konami.com/games/ca/en/topics/64"
+    }
    }
   ]
  },
@@ -1818,26 +1862,34 @@
     "title": "Grand Theft Auto IV",
     "year": 2008,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/grand-theft-auto-5.webp",
     "artW": 256,
     "artH": 320,
     "artSource": "Wikipedia: Grand Theft Auto IV",
     "text": "Niko Bellic arrives in Liberty City from Eastern Europe, though the game never says exactly where, looking for the men who betrayed his friends in the war. The map is far smaller than San Andreas but packed with detail: comedy clubs, television channels, an internet, and a cousin who keeps ringing.",
-    "video": "YoFfUac40qI"
+    "video": "YoFfUac40qI",
+    "usdSource": {
+     "name": "CBS News and Associated Press, 29 April 2008",
+     "url": "https://www.cbsnews.com/news/grand-theft-auto-iv-hits-store-shelves"
+    }
    },
    {
     "title": "Grand Theft Auto V",
     "year": 2013,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/grand-theft-auto-6.webp",
     "artW": 284,
     "artH": 351,
     "artSource": "Wikipedia: Grand Theft Auto V",
-    "text": "Three criminals instead of one, and you can jump between them at any moment. Michael is a retired bank robber, Franklin is trying to get out of the neighbourhood, and Trevor is Trevor. The heists were the big new idea. Then came GTA Online, which kept it selling for more than ten years."
+    "text": "Three criminals instead of one, and you can jump between them at any moment. Michael is a retired bank robber, Franklin is trying to get out of the neighbourhood, and Trevor is Trevor. The heists were the big new idea. Then came GTA Online, which kept it selling for more than ten years.",
+    "usdSource": {
+     "name": "Variety, 18 September 2013",
+     "url": "https://variety.com/2013/digital/news/grand-theft-auto-v-earns-800-million-in-a-day-more-than-worldwide-haul-of-man-of-steel-1200616706"
+    }
    },
    {
     "title": "Grand Theft Auto VI",
@@ -2129,25 +2181,33 @@
     "title": "Donkey Kong Country Returns",
     "year": 2010,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/donkey-kong-6.webp",
     "artW": 250,
     "artH": 355,
     "artSource": "Wikipedia: Donkey Kong Country Returns",
-    "text": "Rare had been sold to Microsoft, so Nintendo gave its gorilla to the people who made Metroid Prime. Retro Studios brought him back after fourteen years away from the Country series, with levels that crumble as you run through them and mine carts as cruel as ever."
+    "text": "Rare had been sold to Microsoft, so Nintendo gave its gorilla to the people who made Metroid Prime. Retro Studios brought him back after fourteen years away from the Country series, with levels that crumble as you run through them and mine carts as cruel as ever.",
+    "usdSource": {
+     "name": "Ars Technica review, 22 November 2010",
+     "url": "https://arstechnica.com/gaming/2010/11/catching-bananas-throwing-controllers-ars-reviews-donkey-kong-country-returns"
+    }
    },
    {
     "title": "Donkey Kong Country: Tropical Freeze",
     "year": 2014,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/donkey-kong-7.webp",
     "artW": 250,
     "artH": 353,
     "artSource": "Wikipedia: Donkey Kong Country: Tropical Freeze",
-    "text": "Vikings blow a horn, winter arrives, and the Kongs are thrown off their own island. The composer of the SNES games, David Wise, came back to write the music. Not many people had a Wii U to play it on, so it found most of its fans on the Switch."
+    "text": "Vikings blow a horn, winter arrives, and the Kongs are thrown off their own island. The composer of the SNES games, David Wise, came back to write the music. Not many people had a Wii U to play it on, so it found most of its fans on the Switch.",
+    "usdSource": {
+     "name": "Nintendo press release, February 2014",
+     "url": "http://nintendoeverything.com/donkey-kong-country-tropical-freeze-reunites-friends-for-a-new-wii-u-adventure"
+    }
    }
   ]
  },
@@ -2216,26 +2276,34 @@
     "title": "Metroid Prime 3: Corruption",
     "year": 2007,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/metroid-6.webp",
     "artW": 256,
     "artH": 360,
     "artSource": "Wikipedia: Metroid Prime 3: Corruption",
     "text": "Samus has been poisoned by Phazon, and can use it for a burst of huge power if she is willing to pay with her own health. Several planets are in trouble this time, so she gets to call in her ship to bomb things and lift them out of the way. Her weapons stack up as in Super Metroid, with no more swapping beams.",
-    "video": "qPE64QDjvek"
+    "video": "qPE64QDjvek",
+    "usdSource": {
+     "name": "Ars Technica review, 3 September 2007",
+     "url": "https://arstechnica.com/gaming/2007/09/beautiful-corruption-a-review-of-metroid-prime-3"
+    }
    },
    {
     "title": "Metroid Dread",
     "year": 2021,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/metroid-7.webp",
     "artW": 268,
     "artH": 372,
     "artSource": "Wikipedia: Metroid Dread",
-    "text": "Producer Yoshio Sakamoto had wanted to make this since the mid-2000s, but the DS was not up to it. It took until 2021, nineteen years after Fusion, for the story to continue. The dread comes from the EMMI, robots that hunt you through the corridors and kill you almost instantly."
+    "text": "Producer Yoshio Sakamoto had wanted to make this since the mid-2000s, but the DS was not up to it. It took until 2021, nineteen years after Fusion, for the story to continue. The dread comes from the EMMI, robots that hunt you through the corridors and kill you almost instantly.",
+    "usdSource": {
+     "name": "Nintendo press release, 8 October 2021",
+     "url": "https://www.businesswire.com/news/home/20211008005064/en/Nintendo-Switch-OLED-Model-and-Metroid-Dread-Are-Now-Available-in-Stores"
+    }
    }
   ]
  },
@@ -2388,61 +2456,81 @@
     "title": "Halo 3: ODST",
     "year": 2009,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/halo-3.webp",
     "artW": 268,
     "artH": 323,
     "artSource": "Wikipedia: Halo 3: ODST",
-    "text": "No Master Chief. You are an ordinary soldier who drops into a city at night and has to find out what happened to your squad, told like an old detective film with rain and saxophones. It was planned as a small add-on and grew. It also introduced Firefight, where you hold out against wave after wave."
+    "text": "No Master Chief. You are an ordinary soldier who drops into a city at night and has to find out what happened to your squad, told like an old detective film with rain and saxophones. It was planned as a small add-on and grew. It also introduced Firefight, where you hold out against wave after wave.",
+    "usdSource": {
+     "name": "Microsoft fact sheet, June 2009",
+     "url": "https://mb.cision.com/Public/MigratedWpy/93727/664830/ac741d36f1ec84dc.pdf"
+    }
    },
    {
     "title": "Halo: Reach",
     "year": 2010,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/halo-4.webp",
     "artW": 256,
     "artH": 326,
     "artSource": "Wikipedia: Halo: Reach",
-    "text": "Bungie's farewell to Halo is a story you already know ends badly. You are Noble Six, one of a squad of Spartans defending a planet that is going to fall, just before the first game begins. The final mission simply asks how long you can last."
+    "text": "Bungie's farewell to Halo is a story you already know ends badly. You are Noble Six, one of a squad of Spartans defending a planet that is going to fall, just before the first game begins. The final mission simply asks how long you can last.",
+    "usdSource": {
+     "name": "PCMag, 24 May 2010",
+     "url": "https://www.pcmag.com/archive/halo-reach-hits-stores-sept-14-251142"
+    }
    },
    {
     "title": "Halo 4",
     "year": 2012,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/halo-5.webp",
     "artW": 250,
     "artH": 317,
     "artSource": "Wikipedia: Halo 4",
-    "text": "The first main Halo made by somebody else. Bungie had moved on, and Microsoft set up 343 Industries to carry the series. Master Chief wakes up after years adrift, and the heart of the story is Cortana, the voice in his helmet, who is starting to fall apart."
+    "text": "The first main Halo made by somebody else. Bungie had moved on, and Microsoft set up 343 Industries to carry the series. Master Chief wakes up after years adrift, and the heart of the story is Cortana, the voice in his helmet, who is starting to fall apart.",
+    "usdSource": {
+     "name": "Microsoft, 6 November 2012",
+     "url": "https://news.microsoft.com/source/2012/11/06/the-biggest-entertainment-event-of-2012-is-here-halo-4-launches-worldwide-today"
+    }
    },
    {
     "title": "Halo 5: Guardians",
     "year": 2015,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/halo-6.webp",
     "artW": 275,
     "artH": 350,
     "artSource": "Wikipedia: Halo 5: Guardians",
-    "text": "Two teams of Spartans, one led by Master Chief and one sent to bring him in. The adverts promised a bigger hunt than the story delivered. It left out split screen, which upset people who had grown up on it, but the 24-player Warzone mode went down well."
+    "text": "Two teams of Spartans, one led by Master Chief and one sent to bring him in. The adverts promised a bigger hunt than the story delivered. It left out split screen, which upset people who had grown up on it, but the 24-player Warzone mode went down well.",
+    "usdSource": {
+     "name": "Xbox Wire, 27 October 2015",
+     "url": "https://news.xbox.com/en-us/2015/10/27/critically-acclaimed-halo-5-guardians-launches-worldwide-with-global-celebration"
+    }
    },
    {
     "title": "Halo Infinite",
     "year": 2021,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/halo-7.webp",
     "artW": 280,
     "artH": 356,
     "artSource": "Wikipedia: Halo Infinite",
-    "text": "The Chief gets an open world and a grappling hook, and the hook is the best thing to happen to him in years. It was due to launch alongside the Xbox Series X, then held back a year after a poor first showing. The multiplayer was released separately at no charge, 20 years to the day after the first game."
+    "text": "The Chief gets an open world and a grappling hook, and the hook is the best thing to happen to him in years. It was due to launch alongside the Xbox Series X, then held back a year after a poor first showing. The multiplayer was released separately at no charge, 20 years to the day after the first game.",
+    "usdSource": {
+     "name": "Eurogamer, 27 August 2021",
+     "url": "https://www.eurogamer.net/halo-infinite-pre-order-info-release-date-and-price"
+    }
    }
   ]
  },

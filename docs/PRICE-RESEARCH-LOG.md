@@ -449,3 +449,26 @@ series price: mortal-kombat | Mortal Kombat 11 | 59.99 | https://warnerbrosgames
 2027-01-02 04:31 | search: Final Fantasy GBA and series entries, Mortal Kombat cross-checks | no new catalogue prices; Final Fantasy XV series price sourced | 1 | 0
 series price: final-fantasy | Final Fantasy XV | 59.99 | https://press.na.square-enix.com/SQUARE-ENIX-ANNOUNCES-FINAL-FANTASY-XV-UNIVERSE-A-FULL-SCALE-CG-MOVIE-
 2027-01-02 04:32 | gbx-2002-02-08 | second look (UK; no readable price for Breath of Fire or Pac-Man Collection) | 0 | 0
+2027-01-02 06:20 | search: Wikipedia pass (52 articles: Final Fantasy, Resident Evil, GTA, Halo, Donkey Kong, Metal Gear, Metroid, Mega Man) plus web searches | no new catalogue prices (no article prints one we lack); 22 series prices sourced; Metal Gear Rising series price corrected 49.99 to 59.99 | 22 | 0
+series price: mega-man | Mega Man 10 | 9.99 | https://news.capcomusa.com/lets/browse/mega-man-10-official-release-dates
+series price: mega-man | Mega Man 11 | 29.99 | http://news.capcomusa.com/2018/10/02/ready-mega-man-11-is-out-now
+series price: resident-evil | Resident Evil 5 | 59.99 | https://www.gamespress.com/en-US/Dead-Rising-2-Fact-Sheet
+series price: resident-evil | Resident Evil 7 | 59.99 | https://www.dualshockers.com/resident-evil-7-launches-today-ps-vr-ps4-xbox-one-pc-launch-trailer-released
+series price: resident-evil | Resident Evil 2 Remake | 59.99 | https://www.savingcontent.com/2019/01/25/resident-evil-2-the-reimagined-horror-classic-is-available-worldwide-on-pc-ps4-and-xbox-one
+series price: resident-evil | Resident Evil Village | 59.99 | https://www.gematsu.com/2021/01/resident-evil-village-launches-may-7-adds-ps4-and-xbox-one-versions-ps5-visual-demo-now-available
+series price: resident-evil | Resident Evil 4 Remake | 59.99 | https://www.gamespress.com/en-US/The-Reawakened-Resident-Evil-4-Arrives-Today-on-PlayStation5-PlayStati
+series price: resident-evil | Resident Evil 9: Requiem | 69.99 | https://www.gematsu.com/2025/10/resident-evil-requiem-pre-orders-now-available
+series price: metal-gear | Metal Gear Solid 4 | 59.99 | https://blog.playstation.com/2008/04/10/metal-gear-solid-4-guns-of-the-patriots-%E2%80%93-product-details-revealed
+series price: metal-gear | Metal Gear Rising | 59.99 | https://www.gameindustry.com/news-industry-happenings/metal-gear-rising-revengeance-deploys-worldwide/5
+series price: metal-gear | MGSV: The Phantom Pain | 59.99 | https://www.konami.com/games/ca/en/topics/64
+series price: grand-theft-auto | Grand Theft Auto IV | 59.99 | https://www.cbsnews.com/news/grand-theft-auto-iv-hits-store-shelves
+series price: grand-theft-auto | Grand Theft Auto V | 59.99 | https://variety.com/2013/digital/news/grand-theft-auto-v-earns-800-million-in-a-day-more-than-worldwide-haul-of-man-of-steel-1200616706
+series price: donkey-kong | Donkey Kong Country Returns | 49.99 | https://arstechnica.com/gaming/2010/11/catching-bananas-throwing-controllers-ars-reviews-donkey-kong-country-returns
+series price: donkey-kong | Donkey Kong Country: Tropical Freeze | 49.99 | http://nintendoeverything.com/donkey-kong-country-tropical-freeze-reunites-friends-for-a-new-wii-u-adventure
+series price: metroid | Metroid Prime 3: Corruption | 49.99 | https://arstechnica.com/gaming/2007/09/beautiful-corruption-a-review-of-metroid-prime-3
+series price: metroid | Metroid Dread | 59.99 | https://www.businesswire.com/news/home/20211008005064/en/Nintendo-Switch-OLED-Model-and-Metroid-Dread-Are-Now-Available-in-Stores
+series price: halo | Halo 3: ODST | 59.99 | https://mb.cision.com/Public/MigratedWpy/93727/664830/ac741d36f1ec84dc.pdf
+series price: halo | Halo: Reach | 59.99 | https://www.pcmag.com/archive/halo-reach-hits-stores-sept-14-251142
+series price: halo | Halo 4 | 59.99 | https://news.microsoft.com/source/2012/11/06/the-biggest-entertainment-event-of-2012-is-here-halo-4-launches-worldwide-today
+series price: halo | Halo 5: Guardians | 59.99 | https://news.xbox.com/en-us/2015/10/27/critically-acclaimed-halo-5-guardians-launches-worldwide-with-global-celebration
+series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infinite-pre-order-info-release-date-and-price
