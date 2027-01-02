@@ -484,3 +484,4 @@ series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infi
 2027-01-02 08:24 | Arcade (UK) 1 and LA Times | review boxes | 4 | 0
 2027-01-02 08:25 | Cleveland Scene, LA Times | Devil May Cry PS2 US set to the launch-nearest 49.99 (NYT later said 44.95); LA Times holiday gift guide of 30 Nov 2000 quotes shop prices, not used | 1 correction | 0
 2027-01-02 08:27 | IGN holiday checklist 17 Nov 2005 | MSRP table checked against the catalogue | 2 | 0
+2027-01-02 08:29 | Guardian and BBC game review columns (searches) | prices checked against UK gaps | 1 | 0 (Dancing Stage Party Edition £19.99 with mat wording unclear, not used)

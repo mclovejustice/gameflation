@@ -696,5 +696,17 @@
   "source": "IGN, The Huge Holiday Checklist, 17 November 2005",
   "url": "https://www.ign.com/articles/2005/11/17/the-huge-holiday-checklist",
   "note": "IGN's holiday shopping list of 17 November 2005 gave a suggested retail price of $49.99 for the PlayStation 2 game, the week of its release."
+ },
+ {
+  "title": "Spyro: Year of the Dragon",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian, Games reviews, 14 December 2000",
+  "url": "https://www.theguardian.com/technology/2000/dec/14/onlinesupplement4",
+  "note": "The Guardian's review, printed about a month after the UK release, gave the PlayStation price as £29.99."
  }
 ]
