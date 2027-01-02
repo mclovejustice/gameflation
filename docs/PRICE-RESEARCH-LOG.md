@@ -482,3 +482,4 @@ series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infi
 2027-01-02 08:21 | Arcade (UK) 2, 3 and 13 (new family: review boxes print the price) | South Park, WCW/nWo Revenge, Devil Dice, Turok 2, 1080, Jet Force Gemini, Mario Golf, Pac-Man World; Tomb Raider III and Crash 3 corrected to the launch price | 10 | 0 (clashes left open: Madden NFL 2000 UK 39.99 vs 35; Tomb Raider Chronicles US 39.99 vs 44.99)
 2027-01-02 08:23 | US newspaper reviews (LA Times, New York Times, Spokesman-Review) web searches | found printed prices | 10 | Hey You, Pikachu! (LA Times $75, GameSpot $80: sources differ, left as is)
 2027-01-02 08:24 | Arcade (UK) 1 and LA Times | review boxes | 4 | 0
+2027-01-02 08:25 | Cleveland Scene, LA Times | Devil May Cry PS2 US set to the launch-nearest 49.99 (NYT later said 44.95); LA Times holiday gift guide of 30 Nov 2000 quotes shop prices, not used | 1 correction | 0

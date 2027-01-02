@@ -618,12 +618,12 @@
   "platform": "ps2",
   "region": "US",
   "currency": "USD",
-  "amount": 44.95,
+  "amount": 49.99,
   "status": "documented",
   "sourceType": "newspaper review",
-  "source": "New York Times, 13 December 2001, Game Theory column",
-  "url": "https://www.nytimes.com/2001/12/13/technology/game-theory-the-owls-you-know-the-devil-you-don-t.html",
-  "note": "New York Times column of 13 December 2001, two months after launch, gave the price as $44.95."
+  "source": "Cleveland Scene, 29 November 2001, holiday gift guide",
+  "url": "https://www.clevescene.com/arts/holiday-gift-guide-2001-1478348",
+  "note": "Cleveland Scene holiday gift guide of 29 November 2001, six weeks after launch, listed the price as $49.99. (A New York Times column two weeks later gave $44.95.)"
  },
  {
   "title": "Cool Boarders 3",
