@@ -330,3 +330,4 @@
 {"when": "2027-01-02T08:30Z", "publication": "GameSpot", "role": "sources", "accepted": 1.0, "method": "search"}
 {"when": "2027-01-02T08:30Z", "publication": "Game Player's Nintendo Buyer's Guide", "id": "game-players-nintendo-buyers-guide-vol.-1-no.-1b-600dpi", "role": "sources", "pages": 120.0, "pagesWithPrices": 0.0, "accepted": 0.0, "requests": 3.0, "method": "layout+text", "reason": "prints no game prices"}
 {"when": "2027-01-02T10:28Z", "publication": "Web search (series and famous games)", "issue": "0", "id": "wikipedia-pass-2027-01-02-12", "candidates": 12.0, "accepted": 12.0, "method": "search", "role": "wikipedia", "reason": "Wikipedia pages almost never print a launch price"}
+{"when": "2027-01-02T12:17Z", "publication": "VERIFY re-checks", "id": "verify-2027-01-02", "accepted": 0.0, "corroborated": 11.0, "conflicts": 0.0, "method": "search", "reason": "verification run: 11 prices re-opened and matched; 2 clashes kept"}
