@@ -33,3 +33,4 @@ Only King Daniel's own yes in a chat changes WAITING to APPROVED. If he asks for
 
 ## Log
 - 1 January 2027: first batch. 31 written, 0 skipped, 660 thin games left. Stopped at 31 because the limit of 100 web calls was used up. IGN, Eurogamer, PC Gamer and the Internet Archive refused to open, so other sources were used.
+- 2 January 2027: 43 written, 0 skipped, 617 thin games left. About 55 web pages and searches used. WWF SmackDown! 2 (PS1) left for another day: the only detailed page on how it was made gave no sources for its claims. Build and tests passed.
