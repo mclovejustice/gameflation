@@ -2397,26 +2397,34 @@
    {
     "title": "Doom",
     "year": 1993,
-    "usd": 39.99,
-    "usdStatus": "estimated",
+    "usd": 40,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/doom-0.webp",
     "artW": 256,
     "artH": 380,
     "artSource": "Wikipedia: Doom (1993 video game)",
-    "text": "A small team in Texas gave away the first third of the game and let word of mouth do the rest. A marine on the moons of Mars, a gate to Hell, a shotgun. John Carmack's engine made it faster and more convincing than anything else on a PC, and being able to shoot your friends over a network cost a lot of offices a lot of work."
+    "text": "A small team in Texas gave away the first third of the game and let word of mouth do the rest. A marine on the moons of Mars, a gate to Hell, a shotgun. John Carmack's engine made it faster and more convincing than anything else on a PC, and being able to shoot your friends over a network cost a lot of offices a lot of work.",
+    "usdSource": {
+     "name": "Wikipedia, citing id Software's planned price",
+     "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+    }
    },
    {
     "title": "Doom II",
     "year": 1994,
-    "usd": 44.99,
-    "usdStatus": "estimated",
+    "usd": 69.95,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/doom-1.webp",
     "artW": 273,
     "artH": 364,
     "artSource": "Wikipedia: Doom II",
-    "text": "More of the same, which was exactly what people wanted. The big arrival was the Super Shotgun, along with a lot of new demons and a trip back to an Earth that had been overrun. The first game had been sold by post; this one went straight onto shop shelves."
+    "text": "More of the same, which was exactly what people wanted. The big arrival was the Super Shotgun, along with a lot of new demons and a trip back to an Earth that had been overrun. The first game had been sold by post; this one went straight onto shop shelves.",
+    "usdSource": {
+     "name": "The New York Times, 4 October 1994",
+     "url": "https://www.nytimes.com/1994/10/04/science/personal-computers-as-game-thrills-climb-so-do-costs.html"
+    }
    },
    {
     "title": "Doom 64",
@@ -2435,14 +2443,18 @@
     "title": "Doom 3",
     "year": 2004,
     "usd": 54.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "refNote": "Original 2004 release was for PC; the catalogue only holds the 2005 Xbox port, so it is not linked.",
     "art": "/art/franchises/games/doom-3.webp",
     "artW": 480,
     "artH": 681,
     "artSource": "TheGamesDB: DOOM 3 (PC, 2004)",
-    "text": "Id told the original story again as a horror game. The corridors are pitch black, and you can hold a torch or a gun but not both, which people complained about so much that it was later changed. The new engine did things with light and shadow that few PCs in 2004 could keep up with."
+    "text": "Id told the original story again as a horror game. The corridors are pitch black, and you can hold a torch or a gun but not both, which people complained about so much that it was later changed. The new engine did things with light and shadow that few PCs in 2004 could keep up with.",
+    "usdSource": {
+     "name": "Activision press release, 3 August 2004",
+     "url": "https://investor.activision.com/news-releases/news-release-details/raising-hell-id-softwares-doom-3-pc-ships-retail"
+    }
    },
    {
     "title": "Doom (2016)",
@@ -2654,13 +2666,17 @@
     "title": "Tony Hawk's Pro Skater 4",
     "year": 2002,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tony-hawks-3.webp",
     "artW": 256,
     "artH": 318,
     "artSource": "Wikipedia: Tony Hawk's Pro Skater 4",
-    "text": "The two-minute timer is gone. Instead you skate around talking to people, who give you jobs to do when you are ready for them. It was the last game to carry the Pro Skater name for years, and it was remade along with the third in 2025."
+    "text": "The two-minute timer is gone. Instead you skate around talking to people, who give you jobs to do when you are ready for them. It was the last game to carry the Pro Skater name for years, and it was remade along with the third in 2025.",
+    "usdSource": {
+     "name": "Activision press release, 10 October 2002",
+     "url": "https://investor.activision.com/news-releases/news-release-details/tony-hawks-pro-skatertrrade-4-sequel-1-action-sports-video-game"
+    }
    },
    {
     "title": "Tony Hawk's Underground",
@@ -2673,37 +2689,49 @@
     "title": "Tony Hawk's Underground 2",
     "year": 2004,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tony-hawks-5.webp",
     "artW": 256,
     "artH": 327,
     "artSource": "Wikipedia: Tony Hawk's Underground 2",
-    "text": "Tony Hawk and Bam Margera pick teams and set off on a World Destruction Tour, and it is every bit as daft as that sounds. It owes as much to Jackass as to skateboarding. A classic mode with the old two-minute runs was put in for anyone who had missed them."
+    "text": "Tony Hawk and Bam Margera pick teams and set off on a World Destruction Tour, and it is every bit as daft as that sounds. It owes as much to Jackass as to skateboarding. A classic mode with the old two-minute runs was put in for anyone who had missed them.",
+    "usdSource": {
+     "name": "Activision press release, 4 October 2004",
+     "url": "https://investor.activision.com/news-releases/news-release-details/activisions-tony-hawks-underground-2-catapults-retail-shelves"
+    }
    },
    {
     "title": "Tony Hawk's American Wasteland",
     "year": 2005,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tony-hawks-6.webp",
     "artW": 250,
     "artH": 310,
     "artSource": "Wikipedia: Tony Hawk's American Wasteland",
-    "text": "One joined-up Los Angeles to skate across, with your crew building a park out of whatever you can steal. You could ride a BMX as well. It was a launch game for the Xbox 360 and the first in the series to go online on Xbox."
+    "text": "One joined-up Los Angeles to skate across, with your crew building a park out of whatever you can steal. You could ride a BMX as well. It was a launch game for the Xbox 360 and the first in the series to go online on Xbox.",
+    "usdSource": {
+     "name": "Activision press release, 18 October 2005",
+     "url": "https://investor.activision.com/news-releases/news-release-details/activisions-tony-hawks-american-wasteland-skates-retail-shelves"
+    }
    },
    {
     "title": "Tony Hawk's Pro Skater 1+2",
     "year": 2020,
     "usd": 39.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tony-hawks-7.webp",
     "artW": 290,
     "artH": 344,
     "artSource": "Wikipedia: Tony Hawk's Pro Skater 1 + 2",
-    "text": "The first two games remade with the same levels, most of the same songs, and the skaters shown at the age they are now. It sold a million copies in two weeks, faster than any Tony Hawk game before it."
+    "text": "The first two games remade with the same levels, most of the same songs, and the skaters shown at the age they are now. It sold a million copies in two weeks, faster than any Tony Hawk game before it.",
+    "usdSource": {
+     "name": "Activision press release, 4 September 2020",
+     "url": "https://investor.activision.com/news-releases/news-release-details/tony-hawks-pro-skater-1-and-2-available-worldwide-now"
+    }
    }
   ]
  },
@@ -2772,13 +2800,17 @@
     "title": "Kirby's Epic Yarn",
     "year": 2010,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/kirby-6.webp",
     "artW": 256,
     "artH": 360,
     "artSource": "Wikipedia: Kirby's Epic Yarn",
-    "text": "Kirby is turned into a piece of wool, and so is everything else. He unzips the scenery, pulls on loose threads and turns himself into a car or a tank made of string. You cannot die, which makes it one of the gentlest games Nintendo has ever put out. It was made by a studio called Good-Feel."
+    "text": "Kirby is turned into a piece of wool, and so is everything else. He unzips the scenery, pulls on loose threads and turns himself into a car or a tank made of string. You cannot die, which makes it one of the gentlest games Nintendo has ever put out. It was made by a studio called Good-Feel.",
+    "usdSource": {
+     "name": "Kotaku review, 15 October 2010",
+     "url": "https://kotaku.com/review-kirbys-epic-yarn-5664746"
+    }
    },
    {
     "title": "Kirby and the Forgotten Land",
@@ -2849,13 +2881,17 @@
     "title": "Call of Duty 2",
     "year": 2005,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-1.webp",
     "artW": 261,
     "artH": 380,
     "artSource": "Wikipedia: Call of Duty 2",
-    "text": "This is where your health started coming back if you hid for a few seconds, an idea that nearly every shooter copied. It also put a warning on screen when a grenade landed nearby. It was the game to have with an Xbox 360 at launch."
+    "text": "This is where your health started coming back if you hid for a few seconds, an idea that nearly every shooter copied. It also put a warning on screen when a grenade landed nearby. It was the game to have with an Xbox 360 at launch.",
+    "usdSource": {
+     "name": "Activision press release, 25 October 2005",
+     "url": "https://investor.activision.com/news-releases/news-release-details/call-duty-2-storms-retail-shelves"
+    }
    },
    {
     "title": "Call of Duty 4: Modern Warfare",
@@ -2877,85 +2913,113 @@
     "title": "Call of Duty: World at War",
     "year": 2008,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-3.webp",
     "artW": 270,
     "artH": 371,
     "artSource": "Wikipedia: Call of Duty: World at War",
-    "text": "Treyarch went back to 1945 and made it as grim as it could, moving between the Pacific and the road to Berlin. The surprise came after the credits: a small bonus mode where you board up a building against Nazi zombies. It turned into a series of its own."
+    "text": "Treyarch went back to 1945 and made it as grim as it could, moving between the Pacific and the road to Berlin. The surprise came after the credits: a small bonus mode where you board up a building against Nazi zombies. It turned into a series of its own.",
+    "usdSource": {
+     "name": "Activision press release, 11 November 2008",
+     "url": "https://investor.activision.com/news-releases/news-release-details/call-dutyr-world-war-invades-retail-shelves-across-north-america"
+    }
    },
    {
     "title": "Modern Warfare 2",
     "year": 2009,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-4.webp",
     "artW": 261,
     "artH": 380,
     "artSource": "Wikipedia: Call of Duty: Modern Warfare 2",
-    "text": "One of the biggest entertainment launches anyone had seen, and one of the most argued about, thanks to a mission in an airport that you could choose to skip. Online, 25 kills in a row without dying got you a nuclear strike that ended the match for everyone."
+    "text": "One of the biggest entertainment launches anyone had seen, and one of the most argued about, thanks to a mission in an airport that you could choose to skip. Online, 25 kills in a row without dying got you a nuclear strike that ended the match for everyone.",
+    "usdSource": {
+     "name": "Activision press release, 10 November 2009",
+     "url": "https://investor.activision.com/news-releases/news-release-details/call-dutyr-modern-warfarer-2-storms-retail-stores"
+    }
    },
    {
     "title": "Black Ops",
     "year": 2010,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-5.webp",
     "artW": 256,
     "artH": 363,
     "artSource": "Wikipedia: Call of Duty: Black Ops",
-    "text": "The Cold War, brainwashing, and a voice asking what the numbers mean. Treyarch's story jumps between Cuba, Vietnam and a chair in an interrogation room. It brought zombies back too, including a level where you defend the Pentagon as John F. Kennedy."
+    "text": "The Cold War, brainwashing, and a voice asking what the numbers mean. Treyarch's story jumps between Cuba, Vietnam and a chair in an interrogation room. It brought zombies back too, including a level where you defend the Pentagon as John F. Kennedy.",
+    "usdSource": {
+     "name": "Kotaku review, 9 November 2010",
+     "url": "https://kotaku.com/review-call-of-duty-black-ops-redefines-modern-warfar-5684775"
+    }
    },
    {
     "title": "Modern Warfare 3",
     "year": 2011,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-6.webp",
     "artW": 261,
     "artH": 380,
     "artSource": "Wikipedia: Call of Duty: Modern Warfare 3",
-    "text": "World War Three, fought through New York, Paris and Berlin, and the end of the story that started in 2007. A lot of Infinity Ward's senior people had left by then, so Sledgehammer Games came in to help finish it."
+    "text": "World War Three, fought through New York, Paris and Berlin, and the end of the story that started in 2007. A lot of Infinity Ward's senior people had left by then, so Sledgehammer Games came in to help finish it.",
+    "usdSource": {
+     "name": "MassLive review, 21 November 2011",
+     "url": "https://www.masslive.com/entertainment/2011/11/video_game_review_call_of_duty.html"
+    }
    },
    {
     "title": "Black Ops II",
     "year": 2012,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-7.webp",
     "artW": 269,
     "artH": 372,
     "artSource": "Wikipedia: Call of Duty: Black Ops II",
-    "text": "Half of it is set in the 1980s and half in 2025, and for once your choices matter: who lives and how it ends depends on what you do. It was the first Call of Duty to look into the future instead of the past or present."
+    "text": "Half of it is set in the 1980s and half in 2025, and for once your choices matter: who lives and how it ends depends on what you do. It was the first Call of Duty to look into the future instead of the past or present.",
+    "usdSource": {
+     "name": "USA Today review, 13 November 2012",
+     "url": "https://www.usatoday.com/story/tech/gaming/2012/11/13/call-of-duty-black-ops-ii-review/1700649"
+    }
    },
    {
     "title": "Advanced Warfare",
     "year": 2014,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-8.webp",
     "artW": 270,
     "artH": 368,
     "artSource": "Wikipedia: Call of Duty: Advanced Warfare",
-    "text": "Soldiers in powered suits, boosting and dashing through the air, with Kevin Spacey as the man in charge of a private army. It was the first from Sledgehammer as lead studio, which had started out making a Vietnam game before being asked to help with Modern Warfare 3."
+    "text": "Soldiers in powered suits, boosting and dashing through the air, with Kevin Spacey as the man in charge of a private army. It was the first from Sledgehammer as lead studio, which had started out making a Vietnam game before being asked to help with Modern Warfare 3.",
+    "usdSource": {
+     "name": "Saving Content review, November 2014",
+     "url": "https://www.savingcontent.com/2014/11/11/call-of-duty-advanced-warfare-review"
+    }
    },
    {
     "title": "Modern Warfare (2019)",
     "year": 2019,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-9.webp",
     "artW": 282,
     "artH": 352,
     "artSource": "Wikipedia: Call of Duty: Modern Warfare (2019 video game)",
-    "text": "Same name, fresh start. Captain Price is back in a slower, more uncomfortable story, with a night raid on a London house seen through night-vision goggles. It let PlayStation, Xbox and PC players meet online, and a few months later it gave the world Warzone."
+    "text": "Same name, fresh start. Captain Price is back in a slower, more uncomfortable story, with a night raid on a London house seen through night-vision goggles. It let PlayStation, Xbox and PC players meet online, and a few months later it gave the world Warzone.",
+    "usdSource": {
+     "name": "Activision press release, 25 October 2019",
+     "url": "https://investor.activision.com/news-releases/news-release-details/call-duty-modern-warfare-available-now"
+    }
    },
    {
     "title": "Black Ops Cold War",
@@ -2973,13 +3037,17 @@
     "title": "Modern Warfare III",
     "year": 2023,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/call-of-duty-11.webp",
     "artW": 286,
     "artH": 350,
     "artSource": "Wikipedia: Call of Duty: Modern Warfare III (2023 video game)",
-    "text": "Task Force 141 goes after Makarov, the villain from the older trilogy. The campaign was short and widely panned, but every one of the maps from the 2009 Modern Warfare 2 was there online, which was what many people had come for."
+    "text": "Task Force 141 goes after Makarov, the villain from the older trilogy. The campaign was short and widely panned, but every one of the maps from the 2009 Modern Warfare 2 was there online, which was what many people had come for.",
+    "usdSource": {
+     "name": "Call of Duty website, 17 August 2023",
+     "url": "https://www.callofduty.com/blog/2023/08/call-of-duty-modern-warfare-III-pre-order-benefits-game-editions"
+    }
    }
   ]
  },
@@ -3041,26 +3109,34 @@
    {
     "title": "FIFA 2000",
     "year": 1999,
-    "usd": 49.99,
-    "usdStatus": "estimated",
+    "usd": 39.95,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fifa-ea-sports-fc-3.webp",
     "artW": 247,
     "artH": 299,
     "artSource": "Wikipedia: FIFA 2000",
-    "text": "The seventh game in the series, sold in North America with Major League Soccer in the title. Robbie Williams did the theme song, and in return got Port Vale, the club he supports, put in the game."
+    "text": "The seventh game in the series, sold in North America with Major League Soccer in the title. Robbie Williams did the theme song, and in return got Port Vale, the club he supports, put in the game.",
+    "usdSource": {
+     "name": "GameSpot, 2000",
+     "url": "https://www.gamespot.com/articles/ea-ships-fifa-2000/1100-2448764"
+    }
    },
    {
     "title": "FIFA Football 2004",
     "year": 2003,
-    "usd": 49.99,
-    "usdStatus": "estimated",
+    "usd": 49.95,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fifa-ea-sports-fc-4.webp",
     "artW": 280,
     "artH": 354,
     "artSource": "Wikipedia: FIFA Football 2004",
-    "text": "This added a career mode where you could take a small club up through the divisions, and lower leagues to do it in. It also let you control a second player off the ball, so you could send someone on a run yourself. The slogan was Create Brilliance."
+    "text": "This added a career mode where you could take a small club up through the divisions, and lower leagues to do it in. It also let you control a second player off the ball, so you could send someone on a run yourself. The slogan was Create Brilliance.",
+    "usdSource": {
+     "name": "EA press release, 5 November 2003",
+     "url": "https://www.mobygames.com/game/10895/fifa-soccer-2004/adblurbs"
+    }
    },
    {
     "title": "FIFA 07",
@@ -3102,25 +3178,33 @@
     "title": "EA Sports FC 24",
     "year": 2023,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fifa-ea-sports-fc-8.webp",
     "artW": 314,
     "artH": 318,
     "artSource": "Wikipedia: EA Sports FC 24",
-    "text": "After thirty years, EA and FIFA could not agree on a deal and went their separate ways. The name changed and the game did not, really: the clubs, leagues and players were all still there. Women joined the men in Ultimate Team for the first time."
+    "text": "After thirty years, EA and FIFA could not agree on a deal and went their separate ways. The name changed and the game did not, really: the clubs, leagues and players were all still there. Women joined the men in Ultimate Team for the first time.",
+    "usdSource": {
+     "name": "GamingBolt, 13 July 2023",
+     "url": "https://gamingbolt.com/ea-sports-fc-24-launches-on-september-29th-new-trailer-released"
+    }
    },
    {
     "title": "EA Sports FC 25",
     "year": 2024,
     "usd": 69.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fifa-ea-sports-fc-9.webp",
     "artW": 324,
     "artH": 324,
     "artSource": "Wikipedia: EA Sports FC 25",
-    "text": "The second under the new name. The main addition was Rush, a five-a-side mode where everybody controls one player. It also changed how teams are set up, so each player can be given a proper role."
+    "text": "The second under the new name. The main addition was Rush, a five-a-side mode where everybody controls one player. It also changed how teams are set up, so each player can be given a proper role.",
+    "usdSource": {
+     "name": "FIFAUTeam price list",
+     "url": "https://fifauteam.com/fc-25-prices"
+    }
    }
   ]
  },
@@ -3656,37 +3740,49 @@
     "title": "God of War III",
     "year": 2010,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/god-of-war-2.webp",
     "artW": 294,
     "artH": 337,
     "artSource": "Wikipedia: God of War III",
-    "text": "It starts with Kratos riding a Titan up Mount Olympus and gets more violent from there. He works his way through the Greek gods one after another until there are hardly any left. It was the first main game without the series' creator, David Jaffe."
+    "text": "It starts with Kratos riding a Titan up Mount Olympus and gets more violent from there. He works his way through the Greek gods one after another until there are hardly any left. It was the first main game without the series' creator, David Jaffe.",
+    "usdSource": {
+     "name": "GameSpot, 26 February 2010",
+     "url": "https://www.gamespot.com/articles/god-of-war-iii-golden/1100-6252530"
+    }
    },
    {
     "title": "God of War: Ascension",
     "year": 2013,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/god-of-war-3.webp",
     "artW": 250,
     "artH": 289,
     "artSource": "Wikipedia: God of War: Ascension",
-    "text": "A step back in time, to six months after Kratos was tricked into killing his own family. He is trying to break his oath to Ares, with the Furies after him. It was the first in the series with multiplayer, and the last of the Greek stories for a good while."
+    "text": "A step back in time, to six months after Kratos was tricked into killing his own family. He is trying to break his oath to Ares, with the Furies after him. It was the first in the series with multiplayer, and the last of the Greek stories for a good while.",
+    "usdSource": {
+     "name": "Sony press release, 12 March 2013",
+     "url": "https://www.prnewswire.com/news-releases/god-of-war-ascension-the-playstation3-exclusive-prequel-to-critically-acclaimed-god-of-war-series-delivers-pulse-pounding-action-visually-stunning-graphics-exciting-new-multiplayer-and-one-of-gamings-greatest-icons---kr-197296931.html"
+    }
    },
    {
     "title": "God of War (2018)",
     "year": 2018,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/god-of-war-4.webp",
     "artW": 273,
     "artH": 364,
     "artSource": "Wikipedia: God of War (2018 video game)",
-    "text": "Kratos is older, bearded and living in the land of the Norse gods, with a son he does not know how to talk to. The two of them carry his wife's ashes to the top of a mountain. The camera never once cuts away. Throwing the axe and calling it back never gets old."
+    "text": "Kratos is older, bearded and living in the land of the Norse gods, with a son he does not know how to talk to. The two of them carry his wife's ashes to the top of a mountain. The camera never once cuts away. Throwing the axe and calling it back never gets old.",
+    "usdSource": {
+     "name": "Destructoid review, 20 April 2018",
+     "url": "https://www.destructoid.com/reviews/review-god-of-war-ps4"
+    }
    },
    {
     "title": "God of War: Ragnarök",
@@ -3749,49 +3845,65 @@
     "title": "Fallout 3",
     "year": 2008,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fallout-2.webp",
     "artW": 244,
     "artH": 408,
     "artSource": "Wikipedia: Fallout 3",
-    "text": "Bethesda bought the series and rebuilt it as a first-person game in the ruins of Washington, D.C. Stepping out of the vault and waiting for your eyes to adjust is one of the great openings. You can stop time to pick which limb to shoot, and in one town, you decide what to do about the nuclear bomb."
+    "text": "Bethesda bought the series and rebuilt it as a first-person game in the ruins of Washington, D.C. Stepping out of the vault and waiting for your eyes to adjust is one of the great openings. You can stop time to pick which limb to shoot, and in one town, you decide what to do about the nuclear bomb.",
+    "usdSource": {
+     "name": "Ars Technica review, 29 October 2008",
+     "url": "https://arstechnica.com/gaming/2008/10/fallout-3-review"
+    }
    },
    {
     "title": "Fallout: New Vegas",
     "year": 2010,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fallout-3.webp",
     "artW": 300,
     "artH": 358,
     "artSource": "Wikipedia: Fallout: New Vegas",
-    "text": "Made by Obsidian, home to some of the people behind the original games. You are a courier who gets shot in the head over a poker chip and wants to know why. The Mojave is full of factions who all think they should run the place, and nearly every quest can go several ways. It was buggy, and it is adored."
+    "text": "Made by Obsidian, home to some of the people behind the original games. You are a courier who gets shot in the head over a poker chip and wants to know why. The Mojave is full of factions who all think they should run the place, and nearly every quest can go several ways. It was buggy, and it is adored.",
+    "usdSource": {
+     "name": "Ars Technica review, 18 October 2010",
+     "url": "https://arstechnica.com/gaming/2010/10/fallout-new-vegas-review"
+    }
    },
    {
     "title": "Fallout 4",
     "year": 2015,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fallout-4.webp",
     "artW": 285,
     "artH": 350,
     "artSource": "Wikipedia: Fallout 4",
-    "text": "You see the world before the war, for about ten minutes. Then you wake up two hundred years later in Boston, looking for your son. All the rubbish you pick up is useful now, for building guns or whole towns, and plenty of people forgot about the son completely."
+    "text": "You see the world before the war, for about ten minutes. Then you wake up two hundred years later in Boston, looking for your son. All the rubbish you pick up is useful now, for building guns or whole towns, and plenty of people forgot about the son completely.",
+    "usdSource": {
+     "name": "Ars Technica review, 9 November 2015",
+     "url": "https://arstechnica.com/gaming/2015/11/fallout-4-review-check-your-next-gen-expectations-at-the-vault-door"
+    }
    },
    {
     "title": "Fallout 76",
     "year": 2018,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/fallout-5.webp",
     "artW": 285,
     "artH": 350,
     "artSource": "Wikipedia: Fallout 76",
-    "text": "The one where everybody else in the wasteland is a real person. It launched in 2018 with no human characters to talk to and a long list of problems, and had a dreadful time of it. Bethesda added people, stories and years of updates, and it has a loyal crowd in the hills of West Virginia now."
+    "text": "The one where everybody else in the wasteland is a real person. It launched in 2018 with no human characters to talk to and a long list of problems, and had a dreadful time of it. Bethesda added people, stories and years of updates, and it has a loyal crowd in the hills of West Virginia now.",
+    "usdSource": {
+     "name": "Forbes, 10 November 2018",
+     "url": "https://www.forbes.com/sites/brianmazique/2018/11/10/fallout-76-release-date-pre-order-and-special-edition-info-which-version-should-you-buy"
+    }
    }
   ]
  },
@@ -3839,13 +3951,17 @@
     "title": "Streets of Rage 4",
     "year": 2020,
     "usd": 24.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/streets-of-rage-3.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Streets of Rage 4",
-    "text": "Twenty-six years after the third game, a few small studios asked Sega if they could make another one. Axel has a beard now. Everything is drawn by hand, the punches land with a proper crunch, and Yuzo Koshiro came back to do some of the music."
+    "text": "Twenty-six years after the third game, a few small studios asked Sega if they could make another one. Axel has a beard now. Everything is drawn by hand, the punches land with a proper crunch, and Yuzo Koshiro came back to do some of the music.",
+    "usdSource": {
+     "name": "PCMag review, April 2020",
+     "url": "https://www.pcmag.com/reviews/streets-of-rage-4-for-pc"
+    }
    }
   ]
  }

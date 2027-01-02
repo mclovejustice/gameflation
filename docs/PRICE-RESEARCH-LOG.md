@@ -520,3 +520,33 @@ series price: kirby | Kirby's Return to Dream Land Deluxe | 59.99 | https://www.
 2027-01-02 16:23 | search: Guardian and Times game review columns | printed UK prices found for games we lacked | 8 | 0
 2027-01-02 16:24 | search: more Guardian game review columns | printed UK prices; Sonic Heroes left out (two prices for three formats) | 4 | 0
 2027-01-02 16:25 | search: weekly Guardian columns fetched by date | no further matches; source notes updated | 0 | 0
+series price: doom | Doom | 40 | https://en.wikipedia.org/wiki/Doom_(1993_video_game)
+series price: doom | Doom II | 69.95 | https://www.nytimes.com/1994/10/04/science/personal-computers-as-game-thrills-climb-so-do-costs.html
+series price: doom | Doom 3 | 54.99 | https://investor.activision.com/news-releases/news-release-details/raising-hell-id-softwares-doom-3-pc-ships-retail
+series price: kirby | Kirby's Epic Yarn | 49.99 | https://kotaku.com/review-kirbys-epic-yarn-5664746
+series price: tony-hawks | Tony Hawk's Pro Skater 4 | 49.99 | https://investor.activision.com/news-releases/news-release-details/tony-hawks-pro-skatertrrade-4-sequel-1-action-sports-video-game
+series price: tony-hawks | Tony Hawk's Underground 2 | 49.99 | https://investor.activision.com/news-releases/news-release-details/activisions-tony-hawks-underground-2-catapults-retail-shelves
+series price: tony-hawks | Tony Hawk's American Wasteland | 49.99 | https://investor.activision.com/news-releases/news-release-details/activisions-tony-hawks-american-wasteland-skates-retail-shelves
+series price: tony-hawks | Tony Hawk's Pro Skater 1+2 | 39.99 | https://investor.activision.com/news-releases/news-release-details/tony-hawks-pro-skater-1-and-2-available-worldwide-now
+series price: call-of-duty | Call of Duty 2 | 49.99 | https://investor.activision.com/news-releases/news-release-details/call-duty-2-storms-retail-shelves
+series price: call-of-duty | Call of Duty: World at War | 59.99 | https://investor.activision.com/news-releases/news-release-details/call-dutyr-world-war-invades-retail-shelves-across-north-america
+series price: call-of-duty | Modern Warfare 2 | 59.99 | https://investor.activision.com/news-releases/news-release-details/call-dutyr-modern-warfarer-2-storms-retail-stores
+series price: call-of-duty | Black Ops | 59.99 | https://kotaku.com/review-call-of-duty-black-ops-redefines-modern-warfar-5684775
+series price: call-of-duty | Modern Warfare 3 | 59.99 | https://www.masslive.com/entertainment/2011/11/video_game_review_call_of_duty.html
+series price: call-of-duty | Black Ops II | 59.99 | https://www.usatoday.com/story/tech/gaming/2012/11/13/call-of-duty-black-ops-ii-review/1700649
+series price: call-of-duty | Advanced Warfare | 59.99 | https://www.savingcontent.com/2014/11/11/call-of-duty-advanced-warfare-review
+series price: call-of-duty | Modern Warfare (2019) | 59.99 | https://investor.activision.com/news-releases/news-release-details/call-duty-modern-warfare-available-now
+series price: call-of-duty | Modern Warfare III | 69.99 | https://www.callofduty.com/blog/2023/08/call-of-duty-modern-warfare-III-pre-order-benefits-game-editions
+series price: god-of-war | God of War III | 59.99 | https://www.gamespot.com/articles/god-of-war-iii-golden/1100-6252530
+series price: god-of-war | God of War: Ascension | 59.99 | https://www.prnewswire.com/news-releases/god-of-war-ascension-the-playstation3-exclusive-prequel-to-critically-acclaimed-god-of-war-series-delivers-pulse-pounding-action-visually-stunning-graphics-exciting-new-multiplayer-and-one-of-gamings-greatest-icons---kr-197296931.html
+series price: god-of-war | God of War (2018) | 59.99 | https://www.destructoid.com/reviews/review-god-of-war-ps4
+series price: fallout | Fallout 3 | 59.99 | https://arstechnica.com/gaming/2008/10/fallout-3-review
+series price: fallout | Fallout: New Vegas | 59.99 | https://arstechnica.com/gaming/2010/10/fallout-new-vegas-review
+series price: fallout | Fallout 4 | 59.99 | https://arstechnica.com/gaming/2015/11/fallout-4-review-check-your-next-gen-expectations-at-the-vault-door
+series price: fallout | Fallout 76 | 59.99 | https://www.forbes.com/sites/brianmazique/2018/11/10/fallout-76-release-date-pre-order-and-special-edition-info-which-version-should-you-buy
+series price: fifa-ea-sports-fc | FIFA 2000 | 39.95 | https://www.gamespot.com/articles/ea-ships-fifa-2000/1100-2448764
+series price: fifa-ea-sports-fc | FIFA Football 2004 | 49.95 | https://www.mobygames.com/game/10895/fifa-soccer-2004/adblurbs
+series price: fifa-ea-sports-fc | EA Sports FC 24 | 69.99 | https://gamingbolt.com/ea-sports-fc-24-launches-on-september-29th-new-trailer-released
+series price: fifa-ea-sports-fc | EA Sports FC 25 | 69.99 | https://fifauteam.com/fc-25-prices
+series price: streets-of-rage | Streets of Rage 4 | 24.99 | https://www.pcmag.com/reviews/streets-of-rage-4-for-pc
+2027-01-02 18:15 | Wikipedia pass: 59 games read, then web searches (series pages: Call of Duty, Fallout, God of War, Tony Hawk, Doom, FIFA, Kirby, Streets of Rage) | 29 series-page prices sourced; 4 estimates corrected (Doom II 44.99 to 69.95, FIFA 2000 49.99 to 39.95, FIFA Football 2004 49.99 to 49.95, Doom 39.99 to 40); left as they were because two launch prices exist by console: Black Ops Cold War, God of War Ragnarok, FIFA 22; nothing new for the catalogue games | 29 | 3
