@@ -50378,13 +50378,17 @@
      "currency": "USD",
      "date": "2004",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Released in North America in 2004. A US launch price has not been found yet."
+     "amount": 29.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://gamespot.com/articles/astro-boy-games-blast-off/1100-6105052",
+     "sourceType": "contemporary games news article",
+     "source": "GameSpot, Astro Boy games blast off, 17 August 2004",
+     "note": "GameSpot's report of 17 August 2004, as Sega shipped the game, said the Game Boy Advance version would be available for $29.99.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",

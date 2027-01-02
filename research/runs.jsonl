@@ -327,3 +327,4 @@
 {"when": "2027-01-02T06:24Z", "publication": "Arcade", "id": "Arcade_Issue_01_1998-12_Future_Publishing_GB", "issue": "1", "pages": 182.0, "candidates": 73.0, "accepted": 3.0, "requests": 1.0, "method": "layout+text", "reason": "most review-box games already sourced or not in catalogue"}
 {"when": "2027-01-02T08:28Z", "publication": "Los Angeles Times columns", "role": "sources", "pages": 7.0, "candidates": 1.0, "accepted": 1.0, "requests": 5.0, "method": "search"}
 {"when": "2027-01-02T08:29Z", "publication": "GameSpot", "role": "sources", "accepted": 1.0, "method": "search"}
+{"when": "2027-01-02T08:30Z", "publication": "GameSpot", "role": "sources", "accepted": 1.0, "method": "search"}

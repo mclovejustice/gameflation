@@ -732,5 +732,17 @@
   "source": "GameSpot, Dance Dance Revolution ships, 30 March 2001",
   "url": "http://www.gamespot.com/articles/dance-dance-revolution-ships/1100-2702695",
   "note": "GameSpot's report that the PlayStation game had shipped to US shops in March 2001 gave its retail price as $29.99 for the game on its own, without the dance pad."
+ },
+ {
+  "title": "Astro Boy: Omega Factor",
+  "platform": "gba",
+  "region": "US",
+  "currency": "USD",
+  "amount": 29.99,
+  "status": "documented",
+  "sourceType": "contemporary games news article",
+  "source": "GameSpot, Astro Boy games blast off, 17 August 2004",
+  "url": "https://gamespot.com/articles/astro-boy-games-blast-off/1100-6105052",
+  "note": "GameSpot's report of 17 August 2004, as Sega shipped the game, said the Game Boy Advance version would be available for $29.99."
  }
 ]

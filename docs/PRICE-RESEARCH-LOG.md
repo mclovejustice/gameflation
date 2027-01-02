@@ -487,3 +487,4 @@ series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infi
 2027-01-02 08:29 | Guardian and BBC game review columns (searches) | prices checked against UK gaps | 1 | 0 (Dancing Stage Party Edition £19.99 with mat wording unclear, not used)
 2027-01-02 10:28 | search: LA Times game columns (Silent Hill, Final Fantasy VIII, Parasite Eve, Gex, Driver pages) | Driver PS1 US sourced | 1 | 0
 2027-01-02 10:29 | search: GameSpot ship-day news and Sony press releases (PS2, GBA, DDR) | Dance Dance Revolution PS1 US sourced (catalogue shows its US date as 1998; GameSpot dates the US release to March 2001, date left unchanged) | 1 | 0
+2027-01-02 10:30 | search: GameSpot ship-day news (Game Boy Advance) | Astro Boy: Omega Factor US sourced | 1 | 0
