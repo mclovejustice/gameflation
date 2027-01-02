@@ -1008,5 +1008,29 @@
   "source": "Wikipedia, citing the Rochdale Observer, 20 June 1998",
   "url": "https://en.wikipedia.org/wiki/Everybody%27s_Golf_(1997_video_game)",
   "note": "Wikipedia quotes the Rochdale Observer of 20 June 1998 as giving a price of £34.99, about a week after the UK release."
+ },
+ {
+  "title": "Crash Bandicoot 2: Cortex Strikes Back",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.99,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 102, January 1998, review",
+  "url": "https://archive.org/details/GamePro_Issue_102_January_1998",
+  "note": "GamePro's review printed $49.99, about two months after the US launch."
+ },
+ {
+  "title": "Fighting Force",
+  "platform": "ps1",
+  "region": "US",
+  "currency": "USD",
+  "amount": 49.95,
+  "status": "documented",
+  "sourceType": "magazine",
+  "source": "GamePro (US) issue 102, January 1998, review",
+  "url": "https://archive.org/details/GamePro_Issue_102_January_1998",
+  "note": "GamePro's review printed $49.95, about two months after the US launch."
  }
 ]

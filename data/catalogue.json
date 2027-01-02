@@ -20319,11 +20319,17 @@
      "date": "1997-11-06",
      "dateSource": "wikipedia",
      "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back"
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_102_January_1998",
+     "note": "GamePro's review printed $49.99, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 102, January 1998, review",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
@@ -27430,12 +27436,18 @@
      "currency": "USD",
      "date": "1997-11-05",
      "dateSource": "wikipedia",
-     "amount": 49.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Fighting_Force"
+     "amount": 49.95,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://archive.org/details/GamePro_Issue_102_January_1998",
+     "note": "GamePro's review printed $49.95, about two months after the US launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Fighting_Force",
+     "sourceType": "magazine",
+     "source": "GamePro (US) issue 102, January 1998, review",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "UK",
