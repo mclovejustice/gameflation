@@ -948,5 +948,53 @@
   "source": "The Times (UK), game review, 3 January 2004",
   "url": "https://www.thetimes.com/culture/gaming/article/prince-of-persia-the-sands-of-time-phgnt57tfw9",
   "note": "A newspaper review printed £39.99 for the PlayStation 2 and Xbox versions, around the Xbox launch."
+ },
+ {
+  "title": "Resident Evil",
+  "platform": "gc",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 23 May 2002",
+  "url": "https://www.theguardian.com/technology/2002/may/23/games.onlinesupplement",
+  "note": "A newspaper review printed £39.99 for the GameCube version, ahead of its UK release on 13 September 2002."
+ },
+ {
+  "title": "Star Wars: Episode III – Revenge of the Sith",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 5 May 2005",
+  "url": "https://www.theguardian.com/technology/2005/may/05/games.shopping",
+  "note": "A newspaper review printed £39.99 for the Xbox and PlayStation 2 versions, at the UK launch."
+ },
+ {
+  "title": "Spider-Man 2",
+  "platform": "gc",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 15 July 2004",
+  "url": "https://www.theguardian.com/technology/2004/jul/15/games.shopping",
+  "note": "A newspaper review printed £39.99 for the PlayStation 2, Xbox and GameCube versions, about a week after the UK launch."
+ },
+ {
+  "title": "Spider-Man 2",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 15 July 2004",
+  "url": "https://www.theguardian.com/technology/2004/jul/15/games.shopping",
+  "note": "A newspaper review printed £39.99 for the PlayStation 2, Xbox and GameCube versions, in July 2004."
  }
 ]

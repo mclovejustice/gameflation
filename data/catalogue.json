@@ -34773,13 +34773,17 @@
      "currency": "GBP",
      "date": "2005-05-06",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2005/may/05/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 5 May 2005",
+     "note": "A newspaper review printed £39.99 for the Xbox and PlayStation 2 versions, at the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -38378,13 +38382,17 @@
      "currency": "GBP",
      "date": "2005-09-01",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/jul/15/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 15 July 2004",
+     "note": "A newspaper review printed £39.99 for the PlayStation 2, Xbox and GameCube versions, in July 2004.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -41543,13 +41551,17 @@
      "currency": "GBP",
      "date": "2002-09-13",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2002/may/23/games.onlinesupplement",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 23 May 2002",
+     "note": "A newspaper review printed £39.99 for the GameCube version, ahead of its UK release on 13 September 2002.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -45235,13 +45247,17 @@
      "currency": "GBP",
      "date": "2004-07-09",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/jul/15/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 15 July 2004",
+     "note": "A newspaper review printed £39.99 for the PlayStation 2, Xbox and GameCube versions, about a week after the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
