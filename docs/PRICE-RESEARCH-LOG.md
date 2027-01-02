@@ -432,3 +432,4 @@ series price: pokemon | Pokémon Diamond & Pearl | $34.99 | https://www.foxnews.
 2027-01-02 02:33 | series price: mortal-kombat | Mortal Kombat 1 | 69.99 | https://press.wbd.com/us/media-release/warner-bros-games-launches-mortal-kombat-1
 2027-01-02 02:33 | series price: mortal-kombat | Deception | 49.99 | https://www.neowin.net/news/mortal-kombat-deception-enters-retail-arena
 2027-01-02 02:40 | GamePro 124 (archive.org item gameproissue009april1990) and archive leads | requires-visual: page images only, no scanned text; no lead from the archive met the rules | 0 | 0
+2027-01-02 04:26 | game-pro-issue-180-september-2003 | second look, whole issue (US; 28 prices archived; none for games we need) | 0 | 0
