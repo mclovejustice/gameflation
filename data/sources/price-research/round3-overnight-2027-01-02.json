@@ -744,5 +744,17 @@
   "source": "GameSpot, Astro Boy games blast off, 17 August 2004",
   "url": "https://gamespot.com/articles/astro-boy-games-blast-off/1100-6105052",
   "note": "GameSpot's report of 17 August 2004, as Sega shipped the game, said the Game Boy Advance version would be available for $29.99."
+ },
+ {
+  "title": "Tomb Raider",
+  "platform": "ps1",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 45,
+  "status": "documented",
+  "sourceType": "news",
+  "source": "The Independent (UK), 19 December 1996",
+  "url": "https://www.independent.co.uk/news/sony-s-feminist-raider-poised-for-computer-conquest-1315147.html",
+  "note": "A news article about the PlayStation said Tomb Raider, sold separately from the console, cost £45, about a month after its UK launch."
  }
 ]

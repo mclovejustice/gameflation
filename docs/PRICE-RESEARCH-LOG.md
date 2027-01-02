@@ -489,3 +489,15 @@ series price: halo | Halo Infinite | 59.99 | https://www.eurogamer.net/halo-infi
 2027-01-02 10:29 | search: GameSpot ship-day news and Sony press releases (PS2, GBA, DDR) | Dance Dance Revolution PS1 US sourced (catalogue shows its US date as 1998; GameSpot dates the US release to March 2001, date left unchanged) | 1 | 0
 2027-01-02 10:30 | search: GameSpot ship-day news (Game Boy Advance) | Astro Boy: Omega Factor US sourced | 1 | 0
 2027-01-02 10:30 | search: US buyer's guides on archive.org, GameSpot and Square Enix pages for GBA and N64 | Game Player's Nintendo Buyer's Guide prints no prices; no other new prices | 0 | 0
+2027-01-02 12:28 | Wikipedia pass: 60 pages of famous series read in full, then web searches | 11 series-page prices sourced (3 old guesses corrected: Crash Twinsanity 39.99 to 49.99, Order of Ecclesia 34.99 to 29.99, Castlevania 64 49.99 to 59.95) and Tomb Raider UK (Independent, £45); Tomb Raider Chronicles US clash settled (kept) | 12 | 0
+series price: mega-man | Mega Man 9 | 9.99 | https://www.ign.com/articles/2008/09/22/capcom-unleashes-mega-man-9-for-digital-download
+series price: castlevania | Castlevania 64 | 59.95 | https://www.latimes.com/archives/la-xpm-1999-apr-05-fi-24314-story.html
+series price: castlevania | Order of Ecclesia | 29.99 | https://arstechnica.com/gaming/2008/10/review-ecclesia-injects-fresh-blood-into-castlevania-formula
+series price: castlevania | Lords of Shadow | 59.99 | https://www.gamesindustry.biz/castlevania-lords-of-shadow-available-in-the-states-now
+series price: crash-bandicoot | Crash Twinsanity | 49.99 | https://www.gamespot.com/articles/crash-twinsanity-whirls-into-stores/1100-6109067
+series price: crash-bandicoot | Crash N. Sane Trilogy | 39.99 | https://investor.activision.com/news-releases/news-release-details/crash-back-fur-realz-crash-bandicoot-n-sane-trilogy-spins-hands
+series price: crash-bandicoot | Crash Bandicoot 4: It's About Time | 59.99 | https://investor.activision.com/news-releases/news-release-details/crash-bandicoottm-4-its-about-time-available-worldwide-now
+series price: tomb-raider | Tomb Raider: Legend | 49.99 | https://www.gamespot.com/articles/tomb-raider-legend-golden/1100-6146872
+series price: tomb-raider | Tomb Raider (2013) | 59.99 | https://www.usatoday.com/story/tech/gaming/2013/03/05/tomb-raider-review/1964153
+series price: tomb-raider | Rise of the Tomb Raider | 59.99 | https://www.pcmag.com/reviews/rise-of-the-tomb-raider-for-xbox-one
+series price: tomb-raider | Shadow of the Tomb Raider | 59.99 | https://www.windowscentral.com/shadow-tomb-raider-post-launch-content-and-editions-detailed-preorder-here

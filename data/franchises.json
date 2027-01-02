@@ -670,13 +670,17 @@
     "title": "Mega Man 9",
     "year": 2008,
     "usd": 9.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/mega-man-7.webp",
     "artW": 219,
     "artH": 260,
     "artSource": "Wikipedia: Mega Man 9",
-    "text": "In 2008, with everybody else chasing high definition, Capcom made a brand new NES game. It looks, sounds and punishes you like it is 1988, with Mega Man back to his most basic moves. It was also the first in the series you could only download."
+    "text": "In 2008, with everybody else chasing high definition, Capcom made a brand new NES game. It looks, sounds and punishes you like it is 1988, with Mega Man back to his most basic moves. It was also the first in the series you could only download.",
+    "usdSource": {
+     "name": "IGN, 22 September 2008",
+     "url": "https://www.ign.com/articles/2008/09/22/capcom-unleashes-mega-man-9-for-digital-download"
+    }
    },
    {
     "title": "Mega Man 10",
@@ -780,15 +784,19 @@
    {
     "title": "Castlevania 64",
     "year": 1999,
-    "usd": 49.99,
-    "usdStatus": "estimated",
+    "usd": 59.95,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/castlevania-6.webp",
     "artW": 382,
     "artH": 261,
     "artSource": "Wikipedia: Castlevania (1999 video game)",
     "text": "Konami nicknamed it Dracula 3D. It was planned with four heroes, but deadlines cut that to two: Reinhardt Schneider with a whip and Carrie Fernandez with magic. One of the dropped characters ended up as a Frankenstein-style boss. Spend more than 30,000 gold at the demon shopkeeper's and he comes for your soul near the end.",
-    "video": "pGlUVr3nFS4"
+    "video": "pGlUVr3nFS4",
+    "usdSource": {
+     "name": "Los Angeles Times review, 5 April 1999",
+     "url": "https://www.latimes.com/archives/la-xpm-1999-apr-05-fi-24314-story.html"
+    }
    },
    {
     "title": "Castlevania: Circle of the Moon",
@@ -828,27 +836,35 @@
    {
     "title": "Order of Ecclesia",
     "year": 2008,
-    "usd": 34.99,
-    "usdStatus": "estimated",
+    "usd": 29.99,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/castlevania-10.webp",
     "artW": 256,
     "artH": 230,
     "artSource": "Wikipedia: Castlevania: Order of Ecclesia",
     "text": "Shanoa fights with glyphs, magic symbols she absorbs and combines, so there is no whip and no Belmont in the lead. Beating it unlocks a mode where you play as Albus, the friend who stole them. It collected more awards than any other handheld Castlevania.",
-    "video": "qeCORlif1H0"
+    "video": "qeCORlif1H0",
+    "usdSource": {
+     "name": "Ars Technica review, 28 October 2008",
+     "url": "https://arstechnica.com/gaming/2008/10/review-ecclesia-injects-fresh-blood-into-castlevania-formula"
+    }
    },
    {
     "title": "Lords of Shadow",
     "year": 2010,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/castlevania-11.webp",
     "artW": 256,
     "artH": 315,
     "artSource": "Wikipedia: Castlevania: Lords of Shadow",
-    "text": "The Spanish studio MercurySteam started the story again from scratch. It was first announced without a word about Castlevania, and only later revealed to be one. Gabriel Belmont sets out in the Middle Ages to bring his wife back from the dead, and climbs a few giants along the way."
+    "text": "The Spanish studio MercurySteam started the story again from scratch. It was first announced without a word about Castlevania, and only later revealed to be one. Gabriel Belmont sets out in the Middle Ages to bring his wife back from the dead, and climbs a few giants along the way.",
+    "usdSource": {
+     "name": "Konami announcement, 5 October 2010",
+     "url": "https://www.gamesindustry.biz/castlevania-lords-of-shadow-available-in-the-states-now"
+    }
    }
   ]
  },
@@ -1475,38 +1491,50 @@
    {
     "title": "Crash Twinsanity",
     "year": 2004,
-    "usd": 39.99,
-    "usdStatus": "estimated",
+    "usd": 49.99,
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/crash-bandicoot-6.webp",
     "artW": 252,
     "artH": 319,
     "artSource": "Wikipedia: Crash Twinsanity",
-    "text": "Crash and Doctor Cortex are stuck with each other, and it is the funniest the series has been. To stop a pair of evil parrots they fight, roll down hills in a ball and use each other as tools. The levels opened up, too, and the soundtrack was performed a cappella."
+    "text": "Crash and Doctor Cortex are stuck with each other, and it is the funniest the series has been. To stop a pair of evil parrots they fight, roll down hills in a ball and use each other as tools. The levels opened up, too, and the soundtrack was performed a cappella.",
+    "usdSource": {
+     "name": "GameSpot, 28 September 2004",
+     "url": "https://www.gamespot.com/articles/crash-twinsanity-whirls-into-stores/1100-6109067"
+    }
    },
    {
     "title": "Crash N. Sane Trilogy",
     "year": 2017,
     "usd": 39.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/crash-bandicoot-7.webp",
     "artW": 281,
     "artH": 354,
     "artSource": "Wikipedia: Crash Bandicoot N. Sane Trilogy",
-    "text": "The first three games, rebuilt from the ground up by Vicarious Visions. Crash had been missing for years, and it turned out a lot of people wanted him back. It also reminded everyone just how hard the first one is."
+    "text": "The first three games, rebuilt from the ground up by Vicarious Visions. Crash had been missing for years, and it turned out a lot of people wanted him back. It also reminded everyone just how hard the first one is.",
+    "usdSource": {
+     "name": "Activision press release, 30 June 2017",
+     "url": "https://investor.activision.com/news-releases/news-release-details/crash-back-fur-realz-crash-bandicoot-n-sane-trilogy-spins-hands"
+    }
    },
    {
     "title": "Crash Bandicoot 4: It's About Time",
     "year": 2020,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/crash-bandicoot-8.webp",
     "artW": 316,
     "artH": 316,
     "artSource": "Wikipedia: Crash Bandicoot 4: It's About Time",
-    "text": "The number tells you what it thinks of the games in between. It picks up after Warped, with four masks that let Crash slow time or flip gravity, and it is happy to be brutally difficult. Even Cortex and Tawna get their own levels."
+    "text": "The number tells you what it thinks of the games in between. It picks up after Warped, with four masks that let Crash slow time or flip gravity, and it is happy to be brutally difficult. Even Cortex and Tawna get their own levels.",
+    "usdSource": {
+     "name": "Activision press release, 2 October 2020",
+     "url": "https://investor.activision.com/news-releases/news-release-details/crash-bandicoottm-4-its-about-time-available-worldwide-now"
+    }
    }
   ]
  },
@@ -1970,50 +1998,66 @@
     "title": "Tomb Raider: Legend",
     "year": 2006,
     "usd": 49.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tomb-raider-5.webp",
     "artW": 281,
     "artH": 354,
     "artSource": "Wikipedia: Tomb Raider: Legend",
     "text": "Crystal Dynamics took over and went back to chapter one. Lara's mother vanished in a temple in the Himalayas when she was a child, and the trail leads to pieces of Excalibur, King Arthur's sword. Keeley Hawes gave her a new voice, and the hunt takes in seven locations, from Peru to Tokyo.",
-    "video": "s-XErk5Mf2Q"
+    "video": "s-XErk5Mf2Q",
+    "usdSource": {
+     "name": "GameSpot, 30 March 2006",
+     "url": "https://www.gamespot.com/articles/tomb-raider-legend-golden/1100-6146872"
+    }
    },
    {
     "title": "Tomb Raider (2013)",
     "year": 2013,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tomb-raider-6.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Tomb Raider (2013 video game)",
-    "text": "Lara before she was Lara. She is young, shipwrecked on an island and scared, and by the end she is not somebody you would want to cross. It was the first Tomb Raider from Square Enix and the first with multiplayer, and it led to two sequels."
+    "text": "Lara before she was Lara. She is young, shipwrecked on an island and scared, and by the end she is not somebody you would want to cross. It was the first Tomb Raider from Square Enix and the first with multiplayer, and it led to two sequels.",
+    "usdSource": {
+     "name": "USA Today review, 5 March 2013",
+     "url": "https://www.usatoday.com/story/tech/gaming/2013/03/05/tomb-raider-review/1964153"
+    }
    },
    {
     "title": "Rise of the Tomb Raider",
     "year": 2015,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tomb-raider-7.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Rise of the Tomb Raider",
-    "text": "Lara goes to Siberia looking for a lost city and the secret of living forever, with a private army called Trinity after the same thing. Microsoft paid to have it on Xbox first, so PlayStation owners had to wait about a year."
+    "text": "Lara goes to Siberia looking for a lost city and the secret of living forever, with a private army called Trinity after the same thing. Microsoft paid to have it on Xbox first, so PlayStation owners had to wait about a year.",
+    "usdSource": {
+     "name": "PCMag review, 9 November 2015",
+     "url": "https://www.pcmag.com/reviews/rise-of-the-tomb-raider-for-xbox-one"
+    }
    },
    {
     "title": "Shadow of the Tomb Raider",
     "year": 2018,
     "usd": 59.99,
-    "usdStatus": "estimated",
+    "usdStatus": "documented",
     "ref": null,
     "art": "/art/franchises/games/tomb-raider-8.webp",
     "artW": 273,
     "artH": 365,
     "artSource": "Wikipedia: Shadow of the Tomb Raider",
-    "text": "The end of the story that began in 2013. Lara takes a dagger she should have left alone and sets off a Mayan apocalypse, then has to stop it. The jungle is thicker and the tombs are nastier. Eidos-Montréal led this one while Crystal Dynamics was busy with a Marvel game."
+    "text": "The end of the story that began in 2013. Lara takes a dagger she should have left alone and sets off a Mayan apocalypse, then has to stop it. The jungle is thicker and the tombs are nastier. Eidos-Montréal led this one while Crystal Dynamics was busy with a Marvel game.",
+    "usdSource": {
+     "name": "Windows Central, 27 April 2018",
+     "url": "https://www.windowscentral.com/shadow-tomb-raider-post-launch-content-and-editions-detailed-preorder-here"
+    }
    }
   ]
  },

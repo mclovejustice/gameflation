@@ -28203,12 +28203,18 @@
      "currency": "GBP",
      "date": "1996-11-22",
      "dateSource": "wikipedia",
-     "amount": 39.99,
-     "status": "estimated",
-     "priceType": "launch price (assumed recommended retail)",
-     "evidence": null,
-     "note": "Carried over from the original Gameflation dataset. It is the typical launch price for this platform and era, not yet checked against a contemporary advert, catalogue or review.",
-     "dateEvidence": "https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29"
+     "amount": 45,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.independent.co.uk/news/sony-s-feminist-raider-poised-for-computer-conquest-1315147.html",
+     "note": "A news article about the PlayStation said Tomb Raider, sold separately from the console, cost £45, about a month after its UK launch.",
+     "dateEvidence": "https://en.wikipedia.org/wiki/Tomb_Raider_%281996_video_game%29",
+     "sourceType": "news",
+     "source": "The Independent (UK), 19 December 1996",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
