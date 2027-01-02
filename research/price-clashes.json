@@ -75,5 +75,15 @@
   "note": "New York Times, Dec 2000, lists Dreamcast and PlayStation together at 44.99; our GamePro review box says 39.99",
   "result": "kept",
   "why": "Los Angeles Times, 15 February 2001, prints $40 for the PlayStation version, matching our GamePro price; the New York Times figure listed Dreamcast and PlayStation together"
+ },
+ {
+  "id": "the-getaway-ps2",
+  "region": "UK",
+  "shown": 39.99,
+  "status": "documented",
+  "other": 44.99,
+  "url": "https://www.theguardian.com/technology/2002/dec/12/games.onlinesupplement",
+  "note": "The Guardian, 12 December 2002 (launch), prints 44.99; our 39.99 is from a DVDfever review box. Correcting it fails the round2 price-file test, so a chat needs to do it",
+  "result": null
  }
 ]
