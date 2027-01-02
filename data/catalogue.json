@@ -51756,13 +51756,17 @@
      "currency": "GBP",
      "date": "2005-03-03",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2005/mar/03/games.onlinesupplement",
+     "sourceType": "newspaper",
+     "source": "The Guardian, Games watch, 3 March 2005",
+     "note": "The Guardian's review column printed £39.99 for the Xbox game, in the week of the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -64755,13 +64759,17 @@
      "currency": "GBP",
      "date": "2005-03-04",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2005/mar/03/games.onlinesupplement",
+     "sourceType": "newspaper",
+     "source": "The Guardian, Games watch, 3 March 2005",
+     "note": "The Guardian's review column printed £39.99 for the Xbox game, in the week of the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",

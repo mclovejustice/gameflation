@@ -566,3 +566,4 @@ series price: streets-of-rage | Streets of Rage 4 | 24.99 | https://www.pcmag.co
 2027-01-02 20:27 | Computer_and_Video_Games_Issue_175_1996-06 | shop adverts only | 0 | 0
 2027-01-02 20:28 | Mean_Machines_Issue_09_1991-06 | review box prices only for games we do not list | 0 | 0
 2027-01-02 20:29 | game-pro-issue-181-october-2003 | readable, none for games we need | 0 | 0
+2027-01-02 20:30 | search: 21 Guardian game columns, and Wikipedia for 12 more games | 2 UK Xbox prices (Oddworld: Stranger's Wrath, Star Wars: Republic Commando) | 2 | 0

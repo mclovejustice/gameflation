@@ -1032,5 +1032,29 @@
   "source": "GamePro (US) issue 102, January 1998, review",
   "url": "https://archive.org/details/GamePro_Issue_102_January_1998",
   "note": "GamePro's review printed $49.95, about two months after the US launch."
+ },
+ {
+  "title": "Oddworld: Stranger's Wrath",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Guardian, Games watch, 3 March 2005",
+  "url": "https://www.theguardian.com/technology/2005/mar/03/games.onlinesupplement",
+  "note": "The Guardian's review column printed £39.99 for the Xbox game, in the week of the UK launch."
+ },
+ {
+  "title": "Star Wars: Republic Commando",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper",
+  "source": "The Guardian, Games watch, 3 March 2005",
+  "url": "https://www.theguardian.com/technology/2005/mar/03/games.onlinesupplement",
+  "note": "The Guardian's review column printed £39.99 for the Xbox game, in the week of the UK launch."
  }
 ]
