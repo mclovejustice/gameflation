@@ -517,3 +517,4 @@ series price: kirby | Kirby's Return to Dream Land Deluxe | 59.99 | https://www.
 2027-01-02 14:17 | verify: 11 applied prices re-checked, 2 open clashes (Pokemon Red & Blue US, Madden NFL 2000 UK) | all 11 amounts confirmed, both clashes kept; Full Spectrum Warrior's cited page prints no price (GameSpot confirms $49.99: swapping the link fails the round2 file test, so left for a chat); a few archive.org pages were fetched closer together than 45 seconds, none refused | 0 | 0
 2027-01-02 16:18 | search: UK trade paper MCV (issues 5 and 66) and the 1995 Monopolies and Mergers Commission games report | MCV prints only estimated street prices and none for games we need; no report text online | 0 | 0
 2027-01-02 16:21 | search: The Northern Echo game reviews and publisher announcements | new regional newspaper source with printed UK prices | 8 | 0
+2027-01-02 16:23 | search: Guardian and Times game review columns | printed UK prices found for games we lacked | 8 | 0

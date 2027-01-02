@@ -34031,13 +34031,17 @@
      "currency": "GBP",
      "date": "2003-09-12",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "EU/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thetimes.com/sport/football/article/games-reviews-9sj20sxgpmt",
+     "sourceType": "newspaper review",
+     "source": "The Sunday Times (UK), games reviews, 7 September 2003",
+     "note": "A newspaper review printed £39.99 for the PlayStation 2 and other versions, around the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -36395,13 +36399,17 @@
      "currency": "GBP",
      "date": "2003-06-27",
      "dateSource": "best-seller research 2026-12-19",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "PAL/PAL date used; UK-specific date not found. Launch price not located."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2003/jul/10/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 10 July 2003",
+     "note": "A newspaper review printed £39.99, about two weeks after the European launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -41687,13 +41695,17 @@
      "currency": "GBP",
      "date": "2004-03-12",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/apr/01/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 1 April 2004",
+     "note": "A newspaper review printed £39.99, about three weeks after the European launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -49032,13 +49044,17 @@
      "currency": "GBP",
      "date": "2004-05-14",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/may/06/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 6 May 2004",
+     "note": "A newspaper review printed £39.99, about a week before the European launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -49584,13 +49600,17 @@
      "currency": "GBP",
      "date": "2004-09-24",
      "dateSource": "best-seller research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2004/sep/23/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 23 September 2004",
+     "note": "A newspaper review printed £39.99 for the Xbox and PlayStation 2 versions, around the European launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -51626,13 +51646,17 @@
      "currency": "GBP",
      "date": "2002-03-14",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 44.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.theguardian.com/technology/2002/mar/14/games.shopping",
+     "sourceType": "newspaper review",
+     "source": "The Guardian (UK), games reviews, 14 March 2002",
+     "note": "A newspaper review printed £44.99, on the day of the UK launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -52294,13 +52318,17 @@
      "currency": "GBP",
      "date": "2002-11-08",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A UK launch price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thetimes.com/life-style/article/game-review-spq9gw6kdcg",
+     "sourceType": "newspaper review",
+     "source": "The Times (UK), game review, 10 December 2002",
+     "note": "A newspaper review printed £39.99, about a month after the European launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",
@@ -64841,13 +64869,17 @@
      "currency": "GBP",
      "date": "2004-02-20",
      "dateSource": "hand-picked research 2026-12-28",
-     "amount": null,
-     "status": "unknown",
-     "priceType": null,
-     "evidence": null,
-     "sourceType": null,
-     "source": null,
-     "note": "Date is the European (PAL) release. A launch-period UK price was not located in this research pass."
+     "amount": 39.99,
+     "status": "documented",
+     "priceType": "price as stated in the source (see note)",
+     "evidence": "https://www.thetimes.com/culture/gaming/article/prince-of-persia-the-sands-of-time-phgnt57tfw9",
+     "sourceType": "newspaper review",
+     "source": "The Times (UK), game review, 3 January 2004",
+     "note": "A newspaper review printed £39.99 for the PlayStation 2 and Xbox versions, around the Xbox launch.",
+     "priceResearch": {
+      "researched": "2027-01-02",
+      "file": "data/sources/price-research/round3-overnight-2027-01-02.json"
+     }
     },
     {
      "region": "JP",

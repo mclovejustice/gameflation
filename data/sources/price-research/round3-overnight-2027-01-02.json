@@ -852,5 +852,101 @@
   "source": "Microsoft announcement on GamesIndustry.biz, 14 October 2004",
   "url": "https://www.gamesindustry.biz/itrsquos-no-fairy-tale-ldquofablerdquo-from-microsoft-game-studios-becomes-fastest-selling-xbox-title-in-europe",
   "note": "Microsoft's own announcement gave an estimated retail price of £39.99, about a week after the UK launch."
+ },
+ {
+  "title": "Oddworld: Munch's Oddysee",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 44.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 14 March 2002",
+  "url": "https://www.theguardian.com/technology/2002/mar/14/games.shopping",
+  "note": "A newspaper review printed £44.99, on the day of the UK launch."
+ },
+ {
+  "title": "Ninja Gaiden",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 6 May 2004",
+  "url": "https://www.theguardian.com/technology/2004/may/06/games.shopping",
+  "note": "A newspaper review printed £39.99, about a week before the European launch."
+ },
+ {
+  "title": "Dynasty Warriors 4",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 10 July 2003",
+  "url": "https://www.theguardian.com/technology/2003/jul/10/games.shopping",
+  "note": "A newspaper review printed £39.99, about two weeks after the European launch."
+ },
+ {
+  "title": "Final Fantasy Crystal Chronicles",
+  "platform": "gc",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 1 April 2004",
+  "url": "https://www.theguardian.com/technology/2004/apr/01/games.shopping",
+  "note": "A newspaper review printed £39.99, about three weeks after the European launch."
+ },
+ {
+  "title": "Star Wars: Battlefront",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Guardian (UK), games reviews, 23 September 2004",
+  "url": "https://www.theguardian.com/technology/2004/sep/23/games.shopping",
+  "note": "A newspaper review printed £39.99 for the Xbox and PlayStation 2 versions, around the European launch."
+ },
+ {
+  "title": "Blinx: The Time Sweeper",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Times (UK), game review, 10 December 2002",
+  "url": "https://www.thetimes.com/life-style/article/game-review-spq9gw6kdcg",
+  "note": "A newspaper review printed £39.99, about a month after the European launch."
+ },
+ {
+  "title": "Madden NFL 2004",
+  "platform": "ps2",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Sunday Times (UK), games reviews, 7 September 2003",
+  "url": "https://www.thetimes.com/sport/football/article/games-reviews-9sj20sxgpmt",
+  "note": "A newspaper review printed £39.99 for the PlayStation 2 and other versions, around the UK launch."
+ },
+ {
+  "title": "Prince of Persia: The Sands of Time",
+  "platform": "xbox",
+  "region": "UK",
+  "currency": "GBP",
+  "amount": 39.99,
+  "status": "documented",
+  "sourceType": "newspaper review",
+  "source": "The Times (UK), game review, 3 January 2004",
+  "url": "https://www.thetimes.com/culture/gaming/article/prince-of-persia-the-sands-of-time-phgnt57tfw9",
+  "note": "A newspaper review printed £39.99 for the PlayStation 2 and Xbox versions, around the Xbox launch."
  }
 ]
